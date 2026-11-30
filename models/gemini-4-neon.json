@@ -8,7 +8,9 @@
     "types": [
       "generate",
       "batch",
-      "interactions"
+      "interactions",
+      "chat",
+      "responses"
     ],
     "sdk": [
       "@google/genai"
@@ -63,7 +65,7 @@
     "knowledge_cutoff": null,
     "description": "Bringing frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows.",
     "docs": "https://aistudio.google.com/docs/models/gemini-4-neon",
-    "verified_at": "2026-11-18"
+    "verified_at": "2026-11-29"
   },
   "providers": [
     {
@@ -74,6 +76,43 @@
         "interactions": "POST /v1beta/interactions"
       },
       "reasoning_param": "generation_config.thinking_level"
+    },
+    {
+      "id": "databricks",
+      "model": "system.ai.gemini-4-neon",
+      "base_url": "https://<workspace-url>",
+      "endpoints": {
+        "chat": "POST /ai-gateway/mlflow/v1/chat/completions",
+        "responses": "POST /ai-gateway/mlflow/v1/responses",
+        "generate": "POST /ai-gateway/gemini/v1beta/models/{model}:generateContent"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "responses": "reasoning.effort",
+        "generate": "generationConfig.thinkingConfig.thinkingLevel"
+      },
+      "reasoning_efforts": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "features": [
+        "tools",
+        "structured_output"
+      ],
+      "prices": []
     }
   ],
   "aliases": [],
@@ -97,6 +136,46 @@
       "title": "November 18, 2026 release announcement",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
       "retrieved_at": "2026-11-18"
+    },
+    {
+      "title": "Supported foundation models on Databricks — Google Gemini 4 Neon（model service system.ai.gemini-4-neon；only through Unity Gateway，queries to databricks-gemini-4-neon serving endpoint not supported；inputs text/image/video/audio；reasoning cannot be disabled；context/max output match Google）",
+      "url": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models",
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "title": "Query reasoning models（system.ai.gemini-4-neon：reasoning_effort / reasoning.effort low/medium(default)/high；Gemini API thinkingLevel in generationConfig.thinkingConfig）| Databricks",
+      "url": "https://docs.databricks.com/aws/en/machine-learning/model-serving/query-reason-models",
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "title": "Query foundation and embedding models（Unity Gateway unified APIs：POST https://<workspace-url>/ai-gateway/mlflow/v1/chat/completions 与 /ai-gateway/mlflow/v1/responses）| Databricks",
+      "url": "https://docs.databricks.com/aws/en/ai-gateway/query-model-services",
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "title": "Query with the Google Gemini API（/ai-gateway/gemini/v1beta/models/<model>:generateContent；supported models include system.ai.gemini-4-neon）| Databricks",
+      "url": "https://docs.databricks.com/aws/en/machine-learning/model-serving/query-gemini-api",
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "title": "Function calling on Databricks（Gemini 4 Neon supported on pay-per-token endpoints）",
+      "url": "https://docs.databricks.com/aws/en/machine-learning/model-serving/function-calling",
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "title": "Structured outputs on Databricks（supported chat models via response_format）",
+      "url": "https://docs.databricks.com/aws/en/machine-learning/model-serving/structured-outputs",
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "title": "Databricks platform release notes November 2026（Google Gemini 4 Neon now available on Unity Gateway）",
+      "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november",
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "title": "Proprietary Foundation Model Serving pricing（DBU 计价；未列 Gemini 4 Neon）| Databricks",
+      "url": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving",
+      "retrieved_at": "2026-11-29"
     }
   ]
 }
