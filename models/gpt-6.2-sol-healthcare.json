@@ -1,0 +1,79 @@
+{
+  "id": "gpt-6.2-sol-healthcare",
+  "object": "model",
+  "created": 1795478400,
+  "owned_by": "openai",
+  "name": "GPT-6.2 Sol Healthcare",
+  "api": {
+    "types": [
+      "responses"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-24",
+    "knowledge_cutoff": null,
+    "description": "Healthcare model configuration of GPT-6.2 Sol for the Responses API, pairing the model with a harness tailored to clinical questions; when the model uses web search, it searches a dedicated index of medical sources. Available to API organizations; processing PHI requires a BAA with OpenAI. The pricing page lists only promotional pricing ($2 input / $0.10 cached input / $2.50 30m cache write / $10 output per 1M tokens for short context), available at least through December 31, 2026; no standard price is published, so prices are left empty.",
+    "docs": "https://help.openai.com/en/articles/20001656-healthcare-model-configurations-in-the-openai-api",
+    "verified_at": "2026-12-01"
+  },
+  "providers": [
+    {
+      "id": "openai",
+      "model": "gpt-6.2-sol-healthcare",
+      "base_url": "https://api.openai.com",
+      "endpoints": {
+        "responses": "POST /v1/responses"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "GPT-6.2 Sol 的医疗模型配置，供 Responses API 使用，将模型与面向临床问题的 harness 搭配；模型使用网页搜索时会检索专用的医学来源索引。对 API 组织开放；处理受保护健康信息（PHI）需与 OpenAI 签署 BAA。价格页只列出促销价（短上下文每百万 Token 输入 $2、缓存输入 $0.10、30 分钟缓存写入 $2.50、输出 $10），至少持续到 2026 年 12 月 31 日；未公布标准价，因此价格留空。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Changelog（Nov 24, 2026：Healthcare model configurations for the Responses API · gpt-6.2-sol-healthcare · v1/responses）| OpenAI API",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "retrieved_at": "2026-12-01"
+    },
+    {
+      "title": "Pricing（Specialized models · Healthcare model configurations：gpt-6.2-sol-healthcare 仅列促销价，至少持续到 2026-12-31）| OpenAI API",
+      "url": "https://developers.openai.com/api/docs/pricing#healthcare-model-configurations",
+      "retrieved_at": "2026-12-01"
+    },
+    {
+      "title": "Healthcare model configurations in the OpenAI API（对 API 组织开放、Responses API 调用、需开启 web search、PHI 需 BAA）| OpenAI Help Center",
+      "url": "https://help.openai.com/en/articles/20001656-healthcare-model-configurations-in-the-openai-api",
+      "retrieved_at": "2026-12-01"
+    },
+    {
+      "title": "More ways to move care forward with ChatGPT for Healthcare（2026-11-16 公告，未给出 API 模型 ID）| OpenAI",
+      "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare/",
+      "retrieved_at": "2026-12-01"
+    }
+  ]
+}
