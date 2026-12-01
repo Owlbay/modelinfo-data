@@ -6,7 +6,8 @@
   "name": "Inkling 2 Mini",
   "api": {
     "types": [
-      "messages"
+      "messages",
+      "chat"
     ],
     "sdk": [
       "@anthropic-ai/sdk"
@@ -56,7 +57,7 @@
     "knowledge_cutoff": null,
     "description": "Inkling 2 Mini is a general-purpose multimodal model that accepts text and image inputs and generates text outputs.",
     "docs": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-    "verified_at": "2026-11-21"
+    "verified_at": "2026-12-01"
   },
   "providers": [
     {
@@ -77,6 +78,19 @@
           "cache_write": null
         }
       ]
+    },
+    {
+      "id": "fireworks",
+      "model": "accounts/fireworks/models/inkling-2-mini",
+      "base_url": "https://api.fireworks.ai/inference/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null,
+      "reasoning_efforts": [],
+      "features": [
+        "tools"
+      ]
     }
   ],
   "aliases": [],
@@ -95,6 +109,16 @@
       "title": "Anthropic-compatible inference Beta; endpoint, effort, tools, streaming, cache limitation",
       "url": "https://tinker-docs.thinkingmachines.ai/inference/anthropic/",
       "retrieved_at": "2026-11-21"
+    },
+    {
+      "title": "Fireworks Inkling 2 Mini — serverless model ID, pricing and capabilities",
+      "url": "https://fireworks.ai/models/fireworks/inkling-2-mini",
+      "retrieved_at": "2026-12-01"
+    },
+    {
+      "title": "Fireworks Chat Completions endpoint",
+      "url": "https://docs.fireworks.ai/guides/querying-text-models",
+      "retrieved_at": "2026-12-01"
     }
   ]
 }
