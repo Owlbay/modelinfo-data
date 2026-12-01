@@ -1,0 +1,105 @@
+{
+  "id": "gradium-tts-beta-202611",
+  "object": "model",
+  "created": 1795478400,
+  "owned_by": "gradium",
+  "name": "gradium-tts-beta-202611",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "gradium"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "preview",
+    "release_date": "2026-11-24",
+    "knowledge_cutoff": null,
+    "description": "A new Text-to-Speech model is available in beta.",
+    "docs": "https://docs.gradium.ai/guides/text-to-speech",
+    "verified_at": "2026-12-01"
+  },
+  "providers": [
+    {
+      "id": "gradium",
+      "model": "gradium-tts-beta-202611",
+      "base_url": "https://api.gradium.ai",
+      "endpoints": {
+        "audio": "POST /api/speech/tts"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "gradium",
+      "model": "gradium-tts-beta-202611",
+      "base_url": "wss://api.gradium.ai",
+      "endpoints": {
+        "audio": "WS /api/speech/tts"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "一款新的文本转语音模型已以 beta 形式提供。"
+    }
+  },
+  "sources": [
+    {
+      "title": "November 2026 | Gradium release notes",
+      "url": "https://docs.gradium.ai/guides/release-notes/2026-11",
+      "retrieved_at": "2026-12-01"
+    },
+    {
+      "title": "Text-to-Speech (WebSocket) | Gradium API",
+      "url": "https://docs.gradium.ai/guides/text-to-speech",
+      "retrieved_at": "2026-12-01"
+    },
+    {
+      "title": "Text-to-Speech (REST) | Gradium API",
+      "url": "https://docs.gradium.ai/guides/text-to-speech-rest",
+      "retrieved_at": "2026-12-01"
+    },
+    {
+      "title": "API Reference Introduction | Gradium API",
+      "url": "https://docs.gradium.ai/api-reference/introduction",
+      "retrieved_at": "2026-12-01"
+    },
+    {
+      "title": "Installation | Gradium API",
+      "url": "https://docs.gradium.ai/guides/installation",
+      "retrieved_at": "2026-12-01"
+    },
+    {
+      "title": "Credits | Gradium API",
+      "url": "https://docs.gradium.ai/guides/credits",
+      "retrieved_at": "2026-12-01"
+    },
+    {
+      "title": "Pricing | Gradium",
+      "url": "https://gradium.ai/pricing",
+      "retrieved_at": "2026-12-01"
+    }
+  ]
+}
