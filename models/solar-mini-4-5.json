@@ -1,0 +1,111 @@
+{
+  "id": "solar-mini-4-5",
+  "object": "model",
+  "created": 1796256000,
+  "owned_by": "upstage",
+  "name": "Solar Mini 4.5",
+  "api": {
+    "types": [
+      "chat",
+      "responses"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 524288,
+    "input": null,
+    "output": 131072
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "none",
+      "minimal",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.1,
+      "output": 0.4,
+      "cache_read": 0.01,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-03",
+    "knowledge_cutoff": "2026-08",
+    "description": "Cost-efficient compact model for agentic use",
+    "docs": "https://console.upstage.ai/docs/models/solar-mini-4-5",
+    "verified_at": "2026-12-03"
+  },
+  "providers": [
+    {
+      "id": "upstage",
+      "model": "solar-mini-4-5",
+      "base_url": "https://api.upstage.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "responses": "reasoning.effort"
+      }
+    }
+  ],
+  "aliases": [
+    "solar-mini-4-5-261203",
+    "solar-mini-4"
+  ],
+  "sources": [
+    {
+      "title": "Solar Mini 4.5 official release, list prices and aliases",
+      "url": "https://console.upstage.ai/docs/models/solar-mini-4-5",
+      "retrieved_at": "2026-12-03"
+    },
+    {
+      "title": "Solar version history and routing",
+      "url": "https://console.upstage.ai/docs/models/history",
+      "retrieved_at": "2026-12-03"
+    },
+    {
+      "title": "Chat API and SDK",
+      "url": "https://console.upstage.ai/docs/capabilities/generate/chat",
+      "retrieved_at": "2026-12-03"
+    },
+    {
+      "title": "Responses API: Solar Pro 4 and Solar Mini 4.5, POST /responses, reasoning.effort",
+      "url": "https://console.upstage.ai/api/responses",
+      "retrieved_at": "2026-12-03"
+    },
+    {
+      "title": "Reasoning: solar-mini-4-5 effort values (none/minimal off; low–max on)",
+      "url": "https://console.upstage.ai/docs/capabilities/generate/reasoning",
+      "retrieved_at": "2026-12-03"
+    }
+  ]
+}
