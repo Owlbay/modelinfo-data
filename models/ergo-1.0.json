@@ -1,0 +1,121 @@
+{
+  "id": "ergo-1.0",
+  "object": "model",
+  "created": 1796083200,
+  "owned_by": "amazon",
+  "name": "Amazon Ergo-1.0",
+  "api": {
+    "types": [
+      "chat",
+      "responses"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": 131072
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 1,
+      "output": 3,
+      "cache_read": 0.03,
+      "cache_write": 1.25
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching",
+    "batch"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-01",
+    "knowledge_cutoff": "2026-05",
+    "description": "Amazon Ergo-1.0 is an open-weight model built for agentic coding and professional work.",
+    "docs": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
+    "verified_at": "2026-12-01"
+  },
+  "providers": [
+    {
+      "id": "amazon-bedrock",
+      "model": "global.amazon.ergo-1.0",
+      "base_url": "https://bedrock-runtime.us-west-2.amazonaws.com/openai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "responses": "reasoning.effort"
+      }
+    },
+    {
+      "id": "amazon-bedrock",
+      "model": "us.amazon.ergo-1.0",
+      "base_url": "https://bedrock-runtime.us-west-2.amazonaws.com/openai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "responses": "reasoning.effort"
+      },
+      "prices": [
+        {
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "input": 1.1,
+          "output": 3.3,
+          "cache_read": 0.033,
+          "cache_write": 1.375
+        }
+      ]
+    }
+  ],
+  "aliases": [
+    "amazon.ergo-1.0",
+    "us.amazon.ergo-1.0",
+    "global.amazon.ergo-1.0"
+  ],
+  "sources": [
+    {
+      "title": "AWS Ergo model card — pricing, modalities, limits, release and features",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
+      "retrieved_at": "2026-12-01"
+    },
+    {
+      "title": "AWS Ergo coding tools — cross-region IDs, endpoints and reasoning parameters",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0-coding-tools.html",
+      "retrieved_at": "2026-12-01"
+    }
+  ]
+}
