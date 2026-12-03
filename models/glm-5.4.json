@@ -1,0 +1,138 @@
+{
+  "id": "glm-5.4",
+  "object": "model",
+  "created": 1795392000,
+  "owned_by": "zhipu",
+  "name": "GLM-5.4",
+  "api": {
+    "types": [
+      "chat",
+      "messages"
+    ],
+    "sdk": [
+      "openai",
+      "zai-sdk"
+    ]
+  },
+  "limits": {
+    "context": 1048576,
+    "input": null,
+    "output": 131072
+  },
+  "modalities": {
+    "input": [
+      "video",
+      "image",
+      "text",
+      "document"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "high",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 1.4,
+      "output": 4.4,
+      "cache_read": 0.26,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 8,
+      "output": 28,
+      "cache_read": 2,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-23",
+    "knowledge_cutoff": null,
+    "description": "GLM-5.4 is Z.ai's latest flagship model and the first built on the Loop Transformer architecture, reaching intelligence levels comparable to 2T-3T parameter models.",
+    "docs": "https://docs.z.ai/guides/llm/glm-5.4",
+    "verified_at": "2026-12-03"
+  },
+  "providers": [
+    {
+      "id": "zhipu",
+      "model": "glm-5.4",
+      "base_url": "https://api.z.ai",
+      "endpoints": {
+        "chat": "POST /api/paas/v4/chat/completions",
+        "messages": "POST /api/anthropic/v1/messages"
+      },
+      "reasoning_param": "reasoning_effort"
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "GLM-5.4 是 Z.ai 最新的旗舰模型，也是首个采用 Loop Transformer 架构的模型，智能水平可比肩 2T-3T 参数规模的模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "GLM-5.4 | Z.AI Developer Document",
+      "url": "https://docs.z.ai/guides/llm/glm-5.4",
+      "retrieved_at": "2026-12-03"
+    },
+    {
+      "title": "Pricing | Z.AI Developer Document",
+      "url": "https://docs.z.ai/guides/overview/pricing",
+      "retrieved_at": "2026-12-03"
+    },
+    {
+      "title": "Create Chat Completion (reasoning_effort low/high/max for GLM-5.4; max_tokens maximum 131072) | Z.AI Developer Document",
+      "url": "https://docs.z.ai/api-reference/llm/chat-completion",
+      "retrieved_at": "2026-12-03"
+    },
+    {
+      "title": "Introduction (POST https://api.z.ai/api/paas/v4/chat/completions) | Z.AI Developer Document",
+      "url": "https://docs.z.ai/api-reference/introduction",
+      "retrieved_at": "2026-12-03"
+    },
+    {
+      "title": "Claude Code (ANTHROPIC_BASE_URL https://api.z.ai/api/anthropic, GLM-5.4) | Z.AI Developer Document",
+      "url": "https://docs.z.ai/devpack/tool/claude",
+      "retrieved_at": "2026-12-03"
+    },
+    {
+      "title": "GLM-5.4 | 智谱AI开放文档",
+      "url": "https://docs.bigmodel.cn/cn/guide/models/glm-5.4",
+      "retrieved_at": "2026-12-03"
+    },
+    {
+      "title": "模型价格 | 智谱AI开放文档",
+      "url": "https://docs.bigmodel.cn/cn/guide/start/pricing",
+      "retrieved_at": "2026-12-03"
+    },
+    {
+      "title": "新品发布（2026-11-23 GLM-5.4 新一代旗舰模型上线；2026-12-02 GLM-5.4 模型 API 上线） | 智谱AI开放文档",
+      "url": "https://docs.bigmodel.cn/cn/update/new-releases",
+      "retrieved_at": "2026-12-03"
+    },
+    {
+      "title": "Claude API 兼容（/api/anthropic/v1/messages, glm-5.4） | 智谱AI开放文档",
+      "url": "https://docs.bigmodel.cn/cn/guide/develop/claude/introduction",
+      "retrieved_at": "2026-12-03"
+    }
+  ]
+}
