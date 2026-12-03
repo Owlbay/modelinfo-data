@@ -1,0 +1,88 @@
+{
+  "id": "glm-5.4",
+  "object": "model",
+  "created": null,
+  "owned_by": "zhipu",
+  "name": "GLM-5.4",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai",
+      "zai-sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video",
+      "image",
+      "text",
+      "document"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 1.4,
+      "output": 4.4,
+      "cache_read": 0.26,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://docs.z.ai/guides/llm/glm-5.4",
+    "verified_at": "2026-12-02"
+  },
+  "providers": [
+    {
+      "id": "zhipu",
+      "model": "glm-5.4",
+      "base_url": "https://api.z.ai/api/paas/v4",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": "reasoning_effort"
+    }
+  ],
+  "aliases": [],
+  "sources": [
+    {
+      "title": "GLM-5.4 official model overview",
+      "url": "https://docs.z.ai/guides/llm/glm-5.4",
+      "retrieved_at": "2026-12-02"
+    },
+    {
+      "title": "Z.ai standard USD pricing",
+      "url": "https://docs.z.ai/guides/overview/pricing",
+      "retrieved_at": "2026-12-02"
+    },
+    {
+      "title": "GLM-5.4 API endpoint and SDK examples",
+      "url": "https://docs.z.ai/api-reference/introduction",
+      "retrieved_at": "2026-12-02"
+    }
+  ]
+}
