@@ -1,0 +1,91 @@
+{
+  "id": "toolcall-1",
+  "object": "model",
+  "created": null,
+  "owned_by": "scaledown",
+  "name": "Toolcall-1",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 1000000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "document"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.05,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "A constrained model that reads your conversation and tool definitions and returns the tool call to make - never prose, never a hallucinated function.",
+    "docs": "https://docs.scaledown.ai/api-reference/toolcall",
+    "verified_at": "2026-12-03"
+  },
+  "providers": [
+    {
+      "id": "scaledown",
+      "model": "toolcall-1",
+      "base_url": "https://api.scaledown.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "toolcall"
+  ],
+  "translations": {
+    "zh": {
+      "description": "一个受约束的模型，读取对话与工具定义并返回要执行的工具调用——从不输出文本，也从不臆造函数。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Toolcall reference（POST https://api.scaledown.ai/v1/chat/completions，model toolcall-1 / toolcall，输入 $0.05 / 1M、输出免费，Max context 1,000,000 tokens，不支持 stream 与 response_format）| ScaleDown Docs",
+      "url": "https://docs.scaledown.ai/api-reference/toolcall",
+      "retrieved_at": "2026-12-03"
+    },
+    {
+      "title": "Toolcall overview（$0.05 per 1M input tokens、$0 per 1M output tokens；上下文最多 1M tokens，支持文本、图片与文件输入）| ScaleDown Docs",
+      "url": "https://docs.scaledown.ai/api-reference/toolcall-overview",
+      "retrieved_at": "2026-12-03"
+    },
+    {
+      "title": "Introduction（API base URL https://api.scaledown.ai）| ScaleDown Docs",
+      "url": "https://docs.scaledown.ai/introduction",
+      "retrieved_at": "2026-12-03"
+    }
+  ]
+}
