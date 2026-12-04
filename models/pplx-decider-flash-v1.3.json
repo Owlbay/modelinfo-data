@@ -1,0 +1,90 @@
+{
+  "id": "pplx-decider-flash-v1.3",
+  "object": "model",
+  "created": null,
+  "owned_by": "perplexity",
+  "name": "pplx-decider-flash-v1.3",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": [
+      "@perplexity-ai/perplexity_ai",
+      "perplexityai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.01,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://docs.perplexity.ai/docs/decisions/decisions",
+    "verified_at": "2026-12-04"
+  },
+  "providers": [
+    {
+      "id": "perplexity",
+      "model": "pplx-decider-flash-v1.3",
+      "base_url": "https://api.perplexity.ai",
+      "endpoints": {
+        "systemone": "POST /v1/decisions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "pplx-decider-flash-latest",
+    "perplexity/pplx-decider-flash-latest"
+  ],
+  "sources": [
+    {
+      "title": "Decisions: pplx-decider-flash-v1.3 (4B, alias pplx-decider-flash-latest), text and image input, 256K-token context window, Python/TypeScript SDK client.decisions.create",
+      "url": "https://docs.perplexity.ai/docs/decisions/decisions",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Decisions API pricing: pplx-decider-flash-v1.3 $0.01 per 1M input tokens, output tokens free, no per-request fee",
+      "url": "https://docs.perplexity.ai/docs/getting-started/pricing",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Decisions API reference: POST https://api.perplexity.ai/v1/decisions; accepted model names and aliases",
+      "url": "https://docs.perplexity.ai/api-reference/decisions-post",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Changelog (November 2026): pplx-decider-v1.3 and pplx-decider-flash-v1.3; pplx-decider-flash-latest selects pplx-decider-flash-v1.3",
+      "url": "https://docs.perplexity.ai/changelog",
+      "retrieved_at": "2026-12-04"
+    }
+  ]
+}

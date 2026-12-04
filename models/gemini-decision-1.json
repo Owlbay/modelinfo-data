@@ -1,0 +1,105 @@
+{
+  "id": "gemini-decision-1",
+  "object": "model",
+  "created": 1794355200,
+  "owned_by": "google",
+  "name": "Gemini Decision 1",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": [
+      "@google/genai",
+      "google-genai"
+    ]
+  },
+  "limits": {
+    "context": 262144,
+    "input": 262144,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "document"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.1,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-11",
+    "knowledge_cutoff": null,
+    "description": "Gemini Decision 1 is a specialized multimodal model built for the Decisions API.",
+    "docs": "https://aistudio.google.com/docs/models/gemini-decision-1",
+    "verified_at": "2026-12-04"
+  },
+  "providers": [
+    {
+      "id": "google",
+      "model": "gemini-decision-1",
+      "base_url": "https://generativelanguage.googleapis.com",
+      "endpoints": {
+        "systemone": "POST /v1beta/decisions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Gemini Decision 1 是为 Decisions API 打造的专用多模态模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Gemini Decision 1: model code gemini-decision-1, input token limit 262,144, output 0, text/image/video/audio/PDF input, thinking not supported",
+      "url": "https://aistudio.google.com/docs/models/gemini-decision-1.md",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Decisions API guide: Gemini Developer API (v1beta) with Gemini Decision 1 only; 262,144-token context window; google-genai / @google/genai",
+      "url": "https://aistudio.google.com/docs/decisions-api.md",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Decisions API reference: POST https://generativelanguage.googleapis.com/v1beta/decisions",
+      "url": "https://aistudio.google.com/api-reference/decisions/create-decision.md",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Gemini Decision 1 Standard paid tier: USD0.10 per 1M input tokens; output not applicable; caching not available",
+      "url": "https://aistudio.google.com/docs/pricing.md",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Changelog 2026-11-11: Released Gemini Decision 1 (gemini-decision-1) and the Decisions API",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Gemini Decisions API: fast, calibrated multimodal decisions (2026-11-11; Gemini API in Google AI Studio, Google Cloud support coming soon) | Google",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
+      "retrieved_at": "2026-12-04"
+    }
+  ]
+}
