@@ -1,0 +1,138 @@
+{
+  "id": "solar-pro-4-260806-contributor",
+  "object": "model",
+  "created": 1795392000,
+  "owned_by": "upstage",
+  "name": "Solar Pro 4 (Contributor)",
+  "api": {
+    "types": [
+      "chat",
+      "responses"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 524288,
+    "input": null,
+    "output": 131072
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "none",
+      "minimal",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.09,
+      "output": 0.36,
+      "cache_read": 0.018,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-23",
+    "knowledge_cutoff": "2026-02",
+    "description": "The contributor mode version of Solar Pro 4.",
+    "docs": "https://console.upstage.ai/docs/models/solar-pro-4",
+    "verified_at": "2026-12-04"
+  },
+  "providers": [
+    {
+      "id": "upstage",
+      "model": "solar-pro-4-260806-contributor",
+      "base_url": "https://api.upstage.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": "reasoning_effort"
+    }
+  ],
+  "aliases": [
+    "solar-pro-4-contributor"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Solar Pro 4 的 Contributor 模式版本。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Solar Pro 4 | Upstage Docs",
+      "url": "https://console.upstage.ai/docs/models/solar-pro-4",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Model history | Upstage Docs",
+      "url": "https://console.upstage.ai/docs/models/history",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Contributor mode | Upstage Docs",
+      "url": "https://console.upstage.ai/docs/guides/contributor-mode",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "API Pricing | Upstage",
+      "url": "https://www.upstage.ai/pricing",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Chat completions API | Upstage Docs",
+      "url": "https://console.upstage.ai/api/chat",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Responses API | Upstage Docs",
+      "url": "https://console.upstage.ai/api/responses",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Reasoning | Upstage Docs",
+      "url": "https://console.upstage.ai/docs/capabilities/generate/reasoning",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "SDK support — openai (api.sdk only)",
+      "url": "https://github.com/openai/openai-node",
+      "retrieved_at": "2026-10-13"
+    },
+    {
+      "title": "SDK support — @ai-sdk/openai-compatible (api.sdk only)",
+      "url": "https://ai-sdk.dev/providers/openai-compatible-providers",
+      "retrieved_at": "2026-10-13"
+    },
+    {
+      "title": "SDK support — @ai-sdk/openai (api.sdk only)",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/openai",
+      "retrieved_at": "2026-10-13"
+    }
+  ]
+}
