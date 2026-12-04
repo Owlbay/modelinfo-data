@@ -1,0 +1,101 @@
+{
+  "id": "microsoft-decision-1.1",
+  "object": "model",
+  "created": 1794873600,
+  "owned_by": "microsoft",
+  "name": "Microsoft-Decision-1.1",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 32767,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.042,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-17",
+    "knowledge_cutoff": null,
+    "description": "Decision-scoring model that returns calibrated probability scores for fixed answer options instead of generated text.",
+    "docs": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/use-foundry-models-microsoft-decision",
+    "verified_at": "2026-12-04"
+  },
+  "providers": [
+    {
+      "id": "microsoft",
+      "model": "Microsoft-Decision-1.1",
+      "base_url": "https://<your-resource>.services.ai.azure.com",
+      "endpoints": {
+        "systemone": "POST /providers/microsoft/v1/systemone"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "Microsoft-Decision-1.1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "决策打分模型，为固定的答案选项返回经过校准的概率分数，而不是生成文本。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Deploy and use Microsoft-Decision-1.1 in Microsoft Foundry (generally available; GlobalStandard / DataZoneStandard; POST <endpoint>/providers/microsoft/v1/systemone; state + typed noul/choice/score questions; text, JSON or images) | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/use-foundry-models-microsoft-decision",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Microsoft Foundry model catalog — Microsoft-Decision-1.1 (context window 32,767; text and image input; GA; description)",
+      "url": "https://ai.azure.com/catalog/models/Microsoft-Decision-1.1",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Foundry Models sold by Azure — Microsoft-Decision-1.1 generally available; inputs up to 32K tokens; text, JSON or images | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Microsoft-Decision-1.1 is now generally available for fast, low-cost decision making (2026-11-17) | Microsoft",
+      "url": "https://commandline.microsoft.com/microsoft-decision-model-ga/",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Introducing Microsoft-Decision-1.1 (2026-11-18; input $0.042 Global Standard, $0.046 US Data Zone, $0.050 EU/APAC Data Zone per 1M tokens; output tokens free; endpoint https://<your-resource>.services.ai.azure.com + /providers/microsoft/v1/systemone) | Microsoft Community Hub",
+      "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/introducing-microsoft-decision-1-1-build-faster-more-efficient-ai-applications-w/4573877",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Azure Retail Prices API（Microsoft Decision Models：Decision 1.1 Gl 1M Tokens $0.042；Decision 1.1 DZ 1M Tokens $0.046/$0.05）| Microsoft",
+      "url": "https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20%27Microsoft%20Decision%20Models%27",
+      "retrieved_at": "2026-12-04"
+    }
+  ]
+}
