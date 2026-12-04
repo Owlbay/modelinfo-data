@@ -1,0 +1,137 @@
+{
+  "id": "gemini-4-live",
+  "object": "model",
+  "created": 1796169600,
+  "owned_by": "google",
+  "name": "Gemini 4 Live",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "@ai-sdk/google",
+      "@google/genai"
+    ]
+  },
+  "limits": {
+    "context": 131072,
+    "input": 131072,
+    "output": 65536
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "output": [
+      "text",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "minimal",
+      "low",
+      "medium",
+      "high"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.75,
+      "output": 4.5,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-02",
+    "knowledge_cutoff": "2025-01",
+    "description": "Unified real-time audio model on the Live API, fast by default with optional background reasoning via thinking levels on the same endpoint.",
+    "docs": "https://aistudio.google.com/docs/models/gemini-4-live",
+    "verified_at": "2026-12-04"
+  },
+  "providers": [
+    {
+      "id": "google",
+      "model": "gemini-4-live",
+      "base_url": "wss://generativelanguage.googleapis.com",
+      "endpoints": {
+        "realtime": "WS /ws/google.ai.generativelanguage.v1beta.GenerativeService.BidiGenerateContent"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Live API 上的统一实时音频模型，默认快速响应，可通过思考等级在同一端点启用后台推理。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Gemini 4 Live | Gemini API",
+      "url": "https://aistudio.google.com/docs/models/gemini-4-live",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Models | Gemini API",
+      "url": "https://aistudio.google.com/docs/models",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Pricing | Gemini API",
+      "url": "https://aistudio.google.com/docs/pricing",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Release notes | Gemini API",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Live API | Gemini API",
+      "url": "https://aistudio.google.com/docs/live-api",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Official API reference",
+      "url": "https://aistudio.google.com/api-reference/live",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Live API capabilities guide | Gemini API",
+      "url": "https://aistudio.google.com/docs/live-api/capabilities",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate | Google Blog",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Gemini 4 Audio model card | Google DeepMind",
+      "url": "https://deepmind.google/models/model-cards/gemini-4-audio/",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "SDK support — @google/genai (api.sdk only)",
+      "url": "https://github.com/googleapis/js-genai",
+      "retrieved_at": "2026-10-13"
+    },
+    {
+      "title": "SDK support — @ai-sdk/google (api.sdk only)",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/google",
+      "retrieved_at": "2026-10-13"
+    }
+  ]
+}
