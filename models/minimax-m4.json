@@ -1,0 +1,102 @@
+{
+  "id": "minimax-m4",
+  "object": "model",
+  "created": null,
+  "owned_by": "minimax",
+  "name": "MiniMax-M4",
+  "api": {
+    "types": [
+      "messages"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 1000000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.8,
+      "output": 3.1,
+      "cache_read": 0.05,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 5,
+      "output": 20,
+      "cache_read": 0.3,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://platform.minimax.io/docs/guides/models-intro",
+    "verified_at": "2026-12-04"
+  },
+  "providers": [
+    {
+      "id": "minimax",
+      "model": "MiniMax-M4",
+      "base_url": "https://api.minimax.io",
+      "endpoints": {
+        "messages": "POST /anthropic/v1/messages"
+      },
+      "reasoning_param": "output_config.effort"
+    }
+  ],
+  "aliases": [],
+  "sources": [
+    {
+      "title": "MiniMax-M4 API parameters and context",
+      "url": "https://platform.minimax.io/docs/api-reference/text-anthropic-api",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Official USD pricing",
+      "url": "https://platform.minimax.io/docs/pricing/overview",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Official CNY pricing",
+      "url": "https://platform.minimax.cn/docs/pricing/overview",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Official model catalogue",
+      "url": "https://platform.minimax.io/docs/guides/models-intro",
+      "retrieved_at": "2026-12-04"
+    }
+  ]
+}
