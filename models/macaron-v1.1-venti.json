@@ -1,0 +1,119 @@
+{
+  "id": "macaron-v1.1-venti",
+  "object": "model",
+  "created": null,
+  "owned_by": "mindlab",
+  "name": "Macaron-V1.1-Venti",
+  "api": {
+    "types": [
+      "chat",
+      "messages"
+    ],
+    "sdk": [
+      "anthropic",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 1048576,
+    "input": 1048576,
+    "output": 131072
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 1.19,
+      "output": 3.74,
+      "cache_read": 0.22,
+      "cache_write": 0.22
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Built on MindLab's advanced MoL architecture, mindlab/macaron-v1.1-venti delivers comprehensively enhanced Chat, Agent, Coding, and UI4A capabilities.",
+    "docs": "https://www.alibabacloud.com/help/en/model-studio/macaron-v1-1-venti-by-mindlab",
+    "verified_at": "2026-12-04"
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "mindlab/macaron-v1.1-venti",
+      "base_url": "https://{WorkspaceId}.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": "reasoning_effort"
+    },
+    {
+      "id": "alibaba",
+      "model": "mindlab/macaron-v1.1-venti",
+      "base_url": "https://{WorkspaceId}.ap-southeast-1.maas.aliyuncs.com/apps/anthropic",
+      "endpoints": {
+        "messages": "POST /v1/messages"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "mindlab/macaron-v1.1-venti"
+  ],
+  "translations": {
+    "zh": {
+      "description": "mindlab/macaron-v1.1-venti 基于 MindLab 先进的 MoL 架构，全面增强了 Chat、Agent、Coding 和 UI4A 能力。"
+    }
+  },
+  "sources": [
+    {
+      "title": "mindlab/macaron-v1.1-venti（推理服务供应商 MindLab；输入模态 Text；Context Window 1048576、Max Input 1048576、Max Output 131072；Function Calling/Structured Outputs/Context Caching 支持；Singapore International：Input 1.19、Output 3.74、Implicit Cache Hit 0.22、Explicit Cache Creation 0.22 USD per 1M tokens）| Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/macaron-v1-1-venti-by-mindlab",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Macaron-MindLab（仅新加坡地域；OpenAI 兼容 /compatible-mode/v1 chat.completions 与 Anthropic 兼容 /apps/anthropic/v1/messages；hybrid reasoning，reasoning_effort low/medium/high/xhigh/max；stream、response_format、tools 支持）| Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/macaron-mindlab",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Model lifecycle and updates（2026-11-16 mindlab/macaron 系列上架 Model Studio）| Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Model Studio model pricing（mindlab/macaron 系列 Singapore International 输入/输出单价）| Alibaba Cloud",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Mint Recursive Model API parameters（Mind Lab 自有 API 列出 macaron-v1.1-venti、macaron-v1.1-coding-venti；未给出 base URL 与价格）",
+      "url": "https://mint-doc.macaron.im/model-api/parameters",
+      "retrieved_at": "2026-12-04"
+    }
+  ]
+}

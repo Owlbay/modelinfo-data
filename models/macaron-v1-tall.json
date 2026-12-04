@@ -1,0 +1,119 @@
+{
+  "id": "macaron-v1-tall",
+  "object": "model",
+  "created": null,
+  "owned_by": "mindlab",
+  "name": "Macaron-V1-Tall",
+  "api": {
+    "types": [
+      "chat",
+      "messages"
+    ],
+    "sdk": [
+      "anthropic",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 262144,
+    "input": 262144,
+    "output": 65536
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.45,
+      "output": 2.6,
+      "cache_read": 0.08,
+      "cache_write": 0.08
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "mindlab/macaron-v1-tall is built on MindLab's MoL architecture. It is a faster, lighter, and more cost-effective small model, fully optimized for Chat, Agent, Coding, and UI4A experiences.",
+    "docs": "https://www.alibabacloud.com/help/en/model-studio/macaron-v1-tall-by-mindlab",
+    "verified_at": "2026-12-04"
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "mindlab/macaron-v1-tall",
+      "base_url": "https://{WorkspaceId}.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": "reasoning_effort"
+    },
+    {
+      "id": "alibaba",
+      "model": "mindlab/macaron-v1-tall",
+      "base_url": "https://{WorkspaceId}.ap-southeast-1.maas.aliyuncs.com/apps/anthropic",
+      "endpoints": {
+        "messages": "POST /v1/messages"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "mindlab/macaron-v1-tall"
+  ],
+  "translations": {
+    "zh": {
+      "description": "mindlab/macaron-v1-tall 基于 MindLab 的 MoL 架构，是一款更快、更轻、更具性价比的小模型，针对 Chat、Agent、Coding 和 UI4A 体验全面优化。"
+    }
+  },
+  "sources": [
+    {
+      "title": "mindlab/macaron-v1-tall（推理服务供应商 MindLab；输入模态 Text；Context Window 262144、Max Input 262144、Max Output 65536；Function Calling/Structured Outputs/Context Caching 支持；Singapore International：Input 0.45、Output 2.6、Implicit Cache Hit 0.08、Explicit Cache Creation 0.08 USD per 1M tokens）| Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/macaron-v1-tall-by-mindlab",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Macaron-MindLab（仅新加坡地域；OpenAI 兼容 /compatible-mode/v1 chat.completions 与 Anthropic 兼容 /apps/anthropic/v1/messages；hybrid reasoning，reasoning_effort low/medium/high/xhigh/max；stream、response_format、tools 支持）| Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/macaron-mindlab",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Model lifecycle and updates（2026-11-16 mindlab/macaron 系列上架 Model Studio）| Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Model Studio model pricing（mindlab/macaron 系列 Singapore International 输入/输出单价）| Alibaba Cloud",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "mindlab-research/Macaron-V1-Tall 模型卡（Mind Lab 官方 Hugging Face；MIT；Macaron API Platform）| Hugging Face",
+      "url": "https://huggingface.co/mindlab-research/Macaron-V1-Tall",
+      "retrieved_at": "2026-12-04"
+    }
+  ]
+}

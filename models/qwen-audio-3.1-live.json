@@ -1,0 +1,137 @@
+{
+  "id": "qwen-audio-3.1-live",
+  "object": "model",
+  "created": 1795392000,
+  "owned_by": "alibaba",
+  "name": "Qwen-Audio-3.1-Live",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "text",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": 0.00071,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "input": 0.005177,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-23",
+    "knowledge_cutoff": null,
+    "description": "Qwen-Audio-3.1-Live supports real-time, full-duplex voice conversations. While the application or backend model processes tasks, the voice model can continue interacting with the user and speaking task updates and results.",
+    "docs": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-live",
+    "verified_at": "2026-12-04"
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "qwen-audio-3.1-live",
+      "base_url": "wss://{WorkspaceId}.ap-southeast-1.maas.aliyuncs.com",
+      "endpoints": {
+        "realtime": "WS /api-ws/v1/live?model=qwen-audio-3.1-live"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "alibaba",
+      "model": "qwen-audio-3.1-live",
+      "base_url": "wss://{WorkspaceId}.cn-beijing.maas.aliyuncs.com",
+      "endpoints": {
+        "realtime": "WS /api-ws/v1/live?model=qwen-audio-3.1-live"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "CNY",
+          "unit": "second",
+          "input": 0.00333,
+          "output": null,
+          "cache_read": null,
+          "cache_write": null
+        },
+        {
+          "currency": "USD",
+          "unit": "second",
+          "input": 0.000471,
+          "output": null,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Qwen-Audio-3.1-Live 支持实时双工语音对话。应用或后台模型处理任务时，语音模型仍可与用户交谈，并播报任务进度和结果。"
+    }
+  },
+  "sources": [
+    {
+      "title": "qwen-audio-3.1-live（输入/输出模态 Text, Audio；Function Calling 支持；系统指令与函数配置合计最多 65,536 tokens；按会话秒数计费，至少 3 秒；Singapore 0.000710 USD/second，China (Beijing) 0.000471 USD/second）| Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-live",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "qwen-audio-3.1-live（华北2（北京）0.003330 元/秒；新加坡 0.005177 元/秒）| 大模型服务平台百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-audio-3-1-live",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Model lifecycle and updates（2026-11-23 qwen-audio-3.1-live）| Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Model Studio model pricing（qwen-audio-3.1-live Singapore 0.000710 USD/second；China (Beijing) 0.000471 USD/second）| Alibaba Cloud",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Qwen-Audio-Live user guide（Singapore wss://{WorkspaceId}.ap-southeast-1.maas.aliyuncs.com/api-ws/v1/live?model=qwen-audio-3.1-live；session.tools 函数调用）| Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-live",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Qwen-Audio-Live 接入指南（华北2（北京）wss://{WorkspaceId}.cn-beijing.maas.aliyuncs.com/api-ws/v1/live?model=qwen-audio-3.1-live）| 大模型服务平台百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-audio-live",
+      "retrieved_at": "2026-12-04"
+    }
+  ]
+}

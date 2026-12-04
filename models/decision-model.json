@@ -1,0 +1,131 @@
+{
+  "id": "decision-model",
+  "object": "model",
+  "created": 1795564800,
+  "owned_by": "alibaba",
+  "name": "decision-model",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": [
+      "dashscope"
+    ]
+  },
+  "limits": {
+    "context": 268288,
+    "input": 268288,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.042,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 0.306,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-25",
+    "knowledge_cutoff": null,
+    "description": "A structured decision model for high-frequency business decisions. It performs classification, yes-or-no decisions, and scoring in parallel based on text, images, or business context, returning probability distributions and confidence scores.",
+    "docs": "https://www.alibabacloud.com/help/en/model-studio/decision-model-stable",
+    "verified_at": "2026-12-04"
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "decision-model",
+      "base_url": "https://{WorkspaceId}.ap-southeast-1.maas.aliyuncs.com",
+      "endpoints": {
+        "systemone": "POST /compatible-mode/v1/systemone"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "alibaba",
+      "model": "decision-model",
+      "base_url": "https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com",
+      "endpoints": {
+        "systemone": "POST /compatible-mode/v1/systemone"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "CNY",
+          "unit": "1M_tokens",
+          "input": 0.3,
+          "output": null,
+          "cache_read": null,
+          "cache_write": null
+        },
+        {
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "input": 0.042,
+          "output": null,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "面向高频业务判断的结构化决策模型，可根据文本、图片或业务状态并行完成分类、是非判断与评分，并返回概率分布和置信度。"
+    }
+  },
+  "sources": [
+    {
+      "title": "decision-model（Input Modality Text, image；Context Window 268,288；Max Input Length 268,288；Max Output Length —；各地域 Input $0.042 per 1M tokens，无输出价；Function Calling/Structured Outputs/Context Caching/Batch Inference Unsupported）| Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/decision-model-stable",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "decision-model（上下文 268,288；华北2（北京）输入 0.3 元、新加坡输入 0.306 元每百万 Token）| 大模型服务平台百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/decision-model-stable",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Decision Model API（POST /compatible-mode/v1/systemone，TypeSafe System One 协议；state + questions，返回 probabilities/confidence，不生成文本；Singapore 与 China (Beijing) 端点；DashScope Python SDK client.decision.create）| Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/decision-model-api",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Model lifecycle and updates（2026-11-25 decision-model）| Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Model Studio model pricing（Decision Model：decision-model 各地域输入 $0.042 per 1M tokens）| Alibaba Cloud",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "retrieved_at": "2026-12-04"
+    }
+  ]
+}
