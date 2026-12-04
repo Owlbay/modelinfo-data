@@ -1,0 +1,148 @@
+{
+  "id": "doubao-seed-audio-1-5",
+  "object": "model",
+  "created": 1795996800,
+  "owned_by": "bytedance",
+  "name": "Doubao-Seed-Audio-1.5",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "output": [
+      "audio",
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "minute",
+      "input": null,
+      "output": 1,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-30",
+    "knowledge_cutoff": null,
+    "description": "Seed Audio 1.5 is a professional-grade multimodal audio generation model for content creators.",
+    "docs": "https://docs.volcengine.com/docs/ark/seed-audio-1-5?lang=zh",
+    "verified_at": "2026-12-04"
+  },
+  "providers": [
+    {
+      "id": "bytedance",
+      "model": "doubao-seed-audio-1-5-261128",
+      "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+      "endpoints": {
+        "audio": "POST /contents/generations"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "byteplus",
+      "model": "dola-seed-audio-1-5-261128",
+      "base_url": "https://ark.ap-southeast.bytepluses.com/api/v3",
+      "endpoints": {
+        "audio": "POST /contents/generations"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "USD",
+          "unit": "minute",
+          "input": null,
+          "output": 0.15,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [
+    "doubao-seed-audio-1-5-261128"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Seed Audio 1.5 是一款面向内容创作者的专业级多模态音频生成模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Seed Audio 1.5 | 火山方舟",
+      "url": "https://docs.volcengine.com/docs/ark/seed-audio-1-5?lang=zh",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "音频生成 API | 火山方舟",
+      "url": "https://docs.volcengine.com/docs/ark/generate-audio-api?lang=zh",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "模型列表 | 火山方舟",
+      "url": "https://docs.volcengine.com/docs/ark/model-list?lang=zh",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "模型价格 | 火山方舟（音频生成模型：文生音频 / 多模态参考生音频不含视频 1.00 元/分钟，含视频 6.00，视频翻配 4.00，音频分轨 0.35；记录文生音频标准价）",
+      "url": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "模型发布公告 | 火山方舟（202611）",
+      "url": "https://docs.volcengine.com/docs/ark/model-release-announcement?lang=zh",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "产品更新公告 | 火山方舟（202611）",
+      "url": "https://docs.volcengine.com/docs/ark/product-update-announcements?lang=zh",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Introducing Seed Audio 1.5: Audio Creation for Professional Production | ByteDance Seed",
+      "url": "https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Seed Audio 1.5 | ModelArk | BytePlus",
+      "url": "https://docs.byteplus.com/en/docs/modelark/seed-audio-1-5",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Audio generation API | ModelArk | BytePlus",
+      "url": "https://docs.byteplus.com/en/docs/modelark/generate-audio-api",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Model list | ModelArk | BytePlus",
+      "url": "https://docs.byteplus.com/en/docs/modelark/model-list",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Pricing | ModelArk | BytePlus (Audio generation models: text-to-audio / reference-to-audio without video $0.15/min, with video $0.90, dubbing $0.60, track separation $0.05)",
+      "url": "https://docs.byteplus.com/en/docs/modelark/model-pricing",
+      "retrieved_at": "2026-12-04"
+    }
+  ]
+}
