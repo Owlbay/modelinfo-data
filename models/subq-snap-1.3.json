@@ -1,0 +1,91 @@
+{
+  "id": "subq-snap-1.3",
+  "object": "model",
+  "created": 1796342400,
+  "owned_by": "subquadratic",
+  "name": "SubQ Snap 1.3",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 393216,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.04,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-04",
+    "knowledge_cutoff": null,
+    "description": "The default Decision model for fast, structured decisions.",
+    "docs": "https://docs.subq.ai/using-the-api/models/",
+    "verified_at": "2026-12-04"
+  },
+  "providers": [
+    {
+      "id": "subquadratic",
+      "model": "subq-snap-1.3",
+      "base_url": "https://api.subq.ai/v1",
+      "endpoints": {
+        "systemone": "POST /systemone"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "subq-snap-latest"
+  ],
+  "translations": {
+    "zh": {
+      "description": "用于快速、结构化决策的默认决策模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models & pricing — SubQ Snap 1.3 (ID, alias, Decisions endpoint, modalities, 384K context, pricing)",
+      "url": "https://docs.subq.ai/using-the-api/models/",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Release notes — December 4, 2026: SubQ Snap 1.3 is now the default Decision model",
+      "url": "https://docs.subq.ai/using-the-api/release-notes/",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Decisions API — POST /v1/systemone, 384K-token (393,216) context window",
+      "url": "https://docs.subq.ai/endpoints/decisions-api/",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Documents and images — up to 16 images per request",
+      "url": "https://docs.subq.ai/using-the-api/documents-and-images/",
+      "retrieved_at": "2026-12-04"
+    }
+  ]
+}

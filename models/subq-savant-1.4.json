@@ -1,0 +1,134 @@
+{
+  "id": "subq-savant-1.4",
+  "object": "model",
+  "created": 1796169600,
+  "owned_by": "subquadratic",
+  "name": "SubQ Savant 1.4",
+  "api": {
+    "types": [
+      "chat",
+      "responses"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 4000000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "document"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "high",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.1,
+      "output": 0.5,
+      "cache_read": 0.01,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": "2026-12-02",
+    "knowledge_cutoff": null,
+    "description": "The long-context model for text generation. It reads up to 4M tokens in one request and reasons before it answers.",
+    "docs": "https://docs.subq.ai/using-the-api/models/",
+    "verified_at": "2026-12-04"
+  },
+  "providers": [
+    {
+      "id": "subquadratic",
+      "model": "subq-savant-1.4",
+      "base_url": "https://api.subq.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "responses": "reasoning.effort"
+      }
+    }
+  ],
+  "aliases": [
+    "subq-savant-latest"
+  ],
+  "translations": {
+    "zh": {
+      "description": "用于文本生成的长上下文模型。单次请求可读取多达 4M Token，并在回答前进行推理。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models & pricing — SubQ Savant 1.4 (ID, alias, Status: Preview, endpoints, modalities, 4M context, features, pricing, reasoning defaults)",
+      "url": "https://docs.subq.ai/using-the-api/models/",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Release notes — December 2, 2026: SubQ Savant 1.4 now in public preview",
+      "url": "https://docs.subq.ai/using-the-api/release-notes/",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Introducing SubQ Savant, an Ultra-Long Context Reasoning Model (December 2, 2026)",
+      "url": "https://subq.ai/introducing-subq-savant",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Chat Completions API — POST /v1/chat/completions, reasoning_effort, max_tokens, streaming",
+      "url": "https://docs.subq.ai/endpoints/chat-completions-api/",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Responses API — POST /v1/responses, reasoning.effort, max_output_tokens",
+      "url": "https://docs.subq.ai/endpoints/responses-api/",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Generate text — base URL https://api.subq.ai/v1, endpoint comparison",
+      "url": "https://docs.subq.ai/using-the-api/generate-text/",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Sending files — PDF, Word and image input format support",
+      "url": "https://docs.subq.ai/using-the-api/file-inputs/",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Use Savant in a coding agent — context 4000000",
+      "url": "https://docs.subq.ai/cookbook/coding-agents/",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "FAQ — pay-as-you-go, OpenAI SDK, 4M context shared between input and output",
+      "url": "https://docs.subq.ai/using-the-api/faq/",
+      "retrieved_at": "2026-12-04"
+    }
+  ]
+}
