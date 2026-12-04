@@ -1,19 +1,27 @@
 {
   "id": "minimax-m4",
   "object": "model",
-  "created": null,
+  "created": 1796256000,
   "owned_by": "minimax",
   "name": "MiniMax-M4",
   "api": {
     "types": [
+      "chat",
       "messages"
     ],
-    "sdk": []
+    "sdk": [
+      "@ai-sdk/anthropic",
+      "@ai-sdk/minimax",
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "@anthropic-ai/sdk",
+      "openai"
+    ]
   },
   "limits": {
     "context": 1000000,
     "input": null,
-    "output": null
+    "output": 262144
   },
   "modalities": {
     "input": [
@@ -55,14 +63,15 @@
   ],
   "features": [
     "tools",
-    "streaming"
+    "streaming",
+    "caching"
   ],
   "info": {
     "status": "active",
-    "release_date": null,
+    "release_date": "2026-12-03",
     "knowledge_cutoff": null,
-    "description": null,
-    "docs": "https://platform.minimax.io/docs/guides/models-intro",
+    "description": "Natively multimodal open-weight flagship with 2.74 trillion total parameters, 66 billion active parameters per token, and a 1M-token context window, with major advances in long-horizon coding. Developer docs list a 1,000,000-token context window, text, image, and video input, text output, and a maximum of 262,144 output tokens (131,072 recommended). Effort accepts low, medium, high, xhigh, and max, defaults to max, and thinking cannot be disabled. MiniMax says it will open-source the weights after internal and third-party safety evaluations; no license has been published yet.",
+    "docs": "https://platform.minimax.io/docs/guides/text-generation",
     "verified_at": "2026-12-04"
   },
   "providers": [
@@ -71,31 +80,113 @@
       "model": "MiniMax-M4",
       "base_url": "https://api.minimax.io",
       "endpoints": {
+        "chat": "POST /v1/chat/completions",
         "messages": "POST /anthropic/v1/messages"
       },
-      "reasoning_param": "output_config.effort"
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "messages": "output_config.effort"
+      }
     }
   ],
-  "aliases": [],
+  "aliases": [
+    "MiniMax-M4"
+  ],
+  "translations": {
+    "zh": {
+      "description": "原生多模态开放权重旗舰模型，总参数 2.74 万亿、每 token 激活 660 亿，上下文窗口为 1M tokens，长程编程能力大幅提升。开发者文档写明上下文窗口为 1,000,000 tokens，输入支持文本、图像和视频，输出为文本，最大输出 262,144 tokens（推荐 131,072）。effort 取值为 low、medium、high、xhigh 和 max，默认 max，且不能关闭思考。MiniMax 表示将在完成内部与第三方安全评估后开源权重；目前尚未公布许可证。"
+    }
+  },
   "sources": [
     {
-      "title": "MiniMax-M4 API parameters and context",
+      "title": "Model Invocation（MiniMax-M4 上下文 1,000,000；effort low/medium/high/xhigh/max，默认 max，不能关闭思考）| MiniMax API Docs",
+      "url": "https://platform.minimax.io/docs/guides/text-generation",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Models | MiniMax API Docs（MiniMax-M4：2.74T natively multimodal open-weight flagship with a 1M token context window）",
+      "url": "https://platform.minimax.io/docs/guides/models-intro",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Model release notes | MiniMax API Docs（Dec. 3, 2026: MiniMax M4）",
+      "url": "https://platform.minimax.io/docs/release-notes/models",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "MiniMax M4: The Intelligence Frontier Under Compute Constraints（2.74T total / 66B active，1M context，权重待安全评估后开源）| MiniMax",
+      "url": "https://www.minimax.io/blog/m4",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Chat Completions API（POST /v1/chat/completions；MiniMax-M4 max_completion_tokens 推荐 131072、最大 262144；reasoning_effort 默认 max）| MiniMax API Docs",
+      "url": "https://platform.minimax.io/docs/api-reference/text-chat-openai",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Messages API（POST /anthropic/v1/messages；MiniMax-M4 max_tokens 最大 262144；output_config.effort；thinking 只能 adaptive）| MiniMax API Docs",
+      "url": "https://platform.minimax.io/docs/api-reference/text-chat-anthropic",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Text generation (OpenAI-compatible) | MiniMax API Docs",
+      "url": "https://platform.minimax.io/docs/api-reference/text-openai-api",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Text generation (Anthropic-compatible)（tools、stream 支持）| MiniMax API Docs",
       "url": "https://platform.minimax.io/docs/api-reference/text-anthropic-api",
       "retrieved_at": "2026-12-04"
     },
     {
-      "title": "Official USD pricing",
+      "title": "Prompt Caching（示例使用 MiniMax-M4，返回 cache_read_input_tokens / cached_tokens）| MiniMax API Docs",
+      "url": "https://platform.minimax.io/docs/api-reference/text-prompt-caching",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Pricing Overview | MiniMax API Docs（MiniMax-M4 $0.80 / $3.10 / prompt caching read $0.05，无折扣标注）",
       "url": "https://platform.minimax.io/docs/pricing/overview",
       "retrieved_at": "2026-12-04"
     },
     {
-      "title": "Official CNY pricing",
+      "title": "价格总览 | MiniMax 开放平台文档（MiniMax-M4 ¥5.00 / ¥20.00 / 缓存读取 ¥0.30）",
       "url": "https://platform.minimax.cn/docs/pricing/overview",
       "retrieved_at": "2026-12-04"
     },
     {
-      "title": "Official model catalogue",
-      "url": "https://platform.minimax.io/docs/guides/models-intro",
+      "title": "models.dev — SDK npm mapping (api.sdk only)",
+      "url": "https://models.dev/api.json",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "SDK support — @ai-sdk/minimax (api.sdk only)",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/minimax",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "SDK support — openai (api.sdk only)",
+      "url": "https://github.com/openai/openai-node",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "SDK support — @ai-sdk/openai-compatible (api.sdk only)",
+      "url": "https://ai-sdk.dev/providers/openai-compatible-providers",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "SDK support — @ai-sdk/openai (api.sdk only)",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/openai",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "SDK support — @anthropic-ai/sdk (api.sdk only)",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript",
+      "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "SDK support — @ai-sdk/anthropic (api.sdk only)",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/anthropic",
       "retrieved_at": "2026-12-04"
     }
   ]
