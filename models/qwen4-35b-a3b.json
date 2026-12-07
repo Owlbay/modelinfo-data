@@ -1,0 +1,214 @@
+{
+  "id": "qwen4-35b-a3b",
+  "object": "model",
+  "created": 1796342400,
+  "owned_by": "alibaba",
+  "name": "Qwen4-35B-A3B",
+  "api": {
+    "types": [
+      "chat",
+      "responses",
+      "messages",
+      "batch"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 1000000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 0.4,
+      "output": 2.4,
+      "cache_read": 0.02,
+      "cache_write": 0.5
+    },
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.057,
+      "output": 0.339,
+      "cache_read": 0.003,
+      "cache_write": 0.071
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching",
+    "batch"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-04",
+    "knowledge_cutoff": null,
+    "description": "Qwen4-35B-A3B is the open-source version of the flagship Tongyi Qianwen series, released in December 2026.",
+    "docs": "https://help.aliyun.com/en/model-studio/qwen4-35b-a3b",
+    "verified_at": "2026-12-07"
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "qwen4-35b-a3b",
+      "base_url": "https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": "enable_thinking"
+    },
+    {
+      "id": "alibaba",
+      "model": "qwen4-35b-a3b",
+      "base_url": "https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com/apps/anthropic",
+      "endpoints": {
+        "messages": "POST /v1/messages"
+      },
+      "reasoning_param": "thinking.type"
+    },
+    {
+      "id": "alibaba",
+      "model": "qwen4-35b-a3b",
+      "base_url": "https://{WorkspaceId}.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": "enable_thinking",
+      "features": [
+        "tools",
+        "structured_output",
+        "streaming",
+        "caching"
+      ],
+      "prices": [
+        {
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "input": 0.06,
+          "output": 0.36,
+          "cache_read": 0.003,
+          "cache_write": 0.075
+        },
+        {
+          "currency": "CNY",
+          "unit": "1M_tokens",
+          "input": 0.438,
+          "output": 2.625,
+          "cache_read": 0.022,
+          "cache_write": 0.547
+        }
+      ]
+    },
+    {
+      "id": "alibaba",
+      "model": "qwen4-35b-a3b",
+      "base_url": "https://{WorkspaceId}.ap-southeast-1.maas.aliyuncs.com/apps/anthropic",
+      "endpoints": {
+        "messages": "POST /v1/messages"
+      },
+      "reasoning_param": "thinking.type",
+      "features": [
+        "tools",
+        "structured_output",
+        "streaming",
+        "caching"
+      ],
+      "prices": [
+        {
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "input": 0.06,
+          "output": 0.36,
+          "cache_read": 0.003,
+          "cache_write": 0.075
+        },
+        {
+          "currency": "CNY",
+          "unit": "1M_tokens",
+          "input": 0.438,
+          "output": 2.625,
+          "cache_read": 0.022,
+          "cache_write": 0.547
+        }
+      ]
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Qwen4-35B-A3B 是通义千问旗舰系列的开源版本，2026 年 12 月发布。"
+    }
+  },
+  "sources": [
+    {
+      "title": "qwen4-35b-a3b: capabilities, context limits and regional USD pricing",
+      "url": "https://help.aliyun.com/en/model-studio/qwen4-35b-a3b",
+      "retrieved_at": "2026-12-07"
+    },
+    {
+      "title": "qwen4-35b-a3b 模型信息：上下文限制与各地域人民币价格",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen4-35b-a3b",
+      "retrieved_at": "2026-12-07"
+    },
+    {
+      "title": "Model releases and updates: qwen4-35b-a3b on 2026-12-04 (Singapore)",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-07"
+    },
+    {
+      "title": "模型发布与更新：qwen4-35b-a3b 2026-12-04（中国内地）",
+      "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-07"
+    },
+    {
+      "title": "Model Studio model pricing (USD)",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "retrieved_at": "2026-12-07"
+    },
+    {
+      "title": "模型调用计费（人民币）",
+      "url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "retrieved_at": "2026-12-07"
+    },
+    {
+      "title": "Deep thinking: supported models",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/deep-thinking",
+      "retrieved_at": "2026-12-07"
+    },
+    {
+      "title": "OpenAI-compatible Chat endpoints and enable_thinking",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-api-via-openai-chat-completions",
+      "retrieved_at": "2026-12-07"
+    },
+    {
+      "title": "Responses endpoints and supported models",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-api-via-openai-responses",
+      "retrieved_at": "2026-12-07"
+    },
+    {
+      "title": "Anthropic-compatible Messages endpoints and supported models",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/anthropic-api-messages",
+      "retrieved_at": "2026-12-07"
+    }
+  ]
+}
