@@ -1,0 +1,45 @@
+name: uptime
+
+# 每 10 分钟探测 modelinfo.dev 线上服务；失败时 GitHub 会给最后修改本 schedule 的人发邮件。
+# 放在公开的数据仓库里：公开仓库的 Actions 分钟不计费，且本仓库每天有提交，定时任务不会因 60 天无活动被停用。
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: uptime
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: 探测
+        shell: bash
+        run: |
+          set -uo pipefail
+          fail=0
+          # get <名称> <URL> [正文须包含的正则]：最多重试 3 次（间隔 10 秒），排除瞬时抖动
+          get() {
+            local name=$1 url=$2 want=${3:-} body code
+            for i in 1 2 3; do
+              body=$(curl -sS -m 20 -A 'modelinfo-uptime (+https://github.com/Owlbay/modelinfo-data)' -w '\n%{http_code}' "$url" 2>&1) || true
+              code=${body##*$'\n'}; body=${body%$'\n'*}
+              if [ "$code" = 200 ] && { [ -z "$want" ] || grep -Eq "$want" <<<"$body"; }; then
+                echo "✓ $name ($url)"; return 0
+              fi
+              sleep 10
+            done
+            echo "::error title=$name 不可用::$url 返回 $code"; fail=1
+          }
+          # 首页不进边缘缓存，每次回源：能验证源站、应用与内存快照（boot 里的数据版本 > 0）
+          get 前台首页 https://modelinfo.dev/ '"version":[1-9][0-9]*'
+          get 英文页 https://modelinfo.dev/en/models '"version":[1-9][0-9]*'
+          # 公开接口（可能命中边缘缓存，验证 Cloudflare 与缓存内容）
+          get 公开接口 https://modelinfo.dev/v1/models '"object":"list"'
+          get 后台 https://admin.modelinfo.dev/
+          exit $fail
