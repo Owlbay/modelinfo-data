@@ -1,0 +1,108 @@
+{
+  "id": "gemini-nano-banana-3",
+  "object": "model",
+  "created": 1796688000,
+  "owned_by": "google",
+  "name": "Nano Banana 3",
+  "api": {
+    "types": [
+      "images",
+      "interactions",
+      "batch"
+    ],
+    "sdk": [
+      "@google/genai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": 131072,
+    "output": 65536
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "image",
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "minimal",
+      "medium",
+      "high"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 1.5,
+      "output": 30,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "batch"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-08",
+    "knowledge_cutoff": null,
+    "description": "Gemini Nano Banana 3 (`gemini-nano-banana-3`) is Google's image generation and editing model with native alpha transparency, layer decomposition, and object segmentation.",
+    "docs": "https://aistudio.google.com/docs/models/gemini-nano-banana-3",
+    "verified_at": "2026-12-09"
+  },
+  "providers": [
+    {
+      "id": "google",
+      "model": "gemini-nano-banana-3",
+      "base_url": "https://generativelanguage.googleapis.com",
+      "endpoints": {
+        "images": "POST /v1beta/models/{model}:generateContent",
+        "interactions": "POST /v1beta/interactions",
+        "batch": "POST /v1beta/models/{model}:batchGenerateContent"
+      },
+      "reasoning_param": null,
+      "reasoning_params": {
+        "images": null,
+        "interactions": "generation_config.thinking_level",
+        "batch": null
+      }
+    }
+  ],
+  "aliases": [],
+  "sources": [
+    {
+      "title": "Nano Banana 3 — specification and Standard pricing",
+      "url": "https://aistudio.google.com/docs/models/gemini-nano-banana-3.md",
+      "retrieved_at": "2026-12-09"
+    },
+    {
+      "title": "Image generation — Interactions endpoint, SDK and thinking",
+      "url": "https://aistudio.google.com/docs/image-generation.md",
+      "retrieved_at": "2026-12-09"
+    },
+    {
+      "title": "Generate content endpoint",
+      "url": "https://aistudio.google.com/api-reference/generate-content",
+      "retrieved_at": "2026-12-09"
+    },
+    {
+      "title": "Batch endpoint",
+      "url": "https://aistudio.google.com/docs/batch-api.md",
+      "retrieved_at": "2026-12-09"
+    },
+    {
+      "title": "Introducing Nano Banana 3 — December 8, 2026",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "retrieved_at": "2026-12-09"
+    }
+  ]
+}
