@@ -1,0 +1,81 @@
+{
+  "id": "cohere-transcribe-2.0-nano",
+  "object": "model",
+  "created": 1796601600,
+  "owned_by": "cohere",
+  "name": "Cohere Transcribe 2 Nano",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "cohere"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-07",
+    "knowledge_cutoff": null,
+    "description": "A smaller, faster version of Cohere Transcribe 2 for edge devices and high-volume, cost-sensitive workloads.",
+    "docs": "https://docs.cohere.com/docs/transcribe",
+    "verified_at": "2026-12-08"
+  },
+  "providers": [
+    {
+      "id": "cohere",
+      "model": "cohere-transcribe-2.0-nano",
+      "base_url": "https://api.cohere.com",
+      "endpoints": {
+        "audio": "POST /v2/audio/transcriptions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "sources": [
+    {
+      "title": "Cohere model overview — Audio",
+      "url": "https://docs.cohere.com/docs/models",
+      "retrieved_at": "2026-12-08"
+    },
+    {
+      "title": "Cohere Transcribe — Model details and Availability",
+      "url": "https://docs.cohere.com/docs/transcribe",
+      "retrieved_at": "2026-12-08"
+    },
+    {
+      "title": "Announcing Cohere Transcribe 2 and Transcribe 2 Nano",
+      "url": "https://docs.cohere.com/changelog/transcribe-2",
+      "retrieved_at": "2026-12-08"
+    },
+    {
+      "title": "Audio Transcription quickstart",
+      "url": "https://docs.cohere.com/docs/audio-transcription-quickstart",
+      "retrieved_at": "2026-12-08"
+    },
+    {
+      "title": "Create a transcription",
+      "url": "https://docs.cohere.com/v2/reference/create-audio-transcription",
+      "retrieved_at": "2026-12-08"
+    }
+  ]
+}
