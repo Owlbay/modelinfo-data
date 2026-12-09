@@ -1,0 +1,120 @@
+{
+  "id": "muse-ember-1.1",
+  "object": "model",
+  "created": 1796688000,
+  "owned_by": "meta",
+  "name": "Muse Ember 1.1",
+  "api": {
+    "types": [
+      "chat",
+      "messages",
+      "responses"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 1048576,
+    "input": null,
+    "output": 524288
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "document"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "minimal",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.07,
+      "output": 0.35,
+      "cache_read": 0.002,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-08",
+    "knowledge_cutoff": null,
+    "description": "Muse Ember is the efficient execution model in the Muse family, built for high-volume, repeated work.",
+    "docs": "https://dev.meta.ai/docs/muse-ember",
+    "verified_at": "2026-12-09"
+  },
+  "providers": [
+    {
+      "id": "meta",
+      "model": "muse-ember-1.1",
+      "base_url": "https://api.meta.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "messages": "POST /messages",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "messages": "output_config.effort",
+        "responses": "reasoning.effort"
+      }
+    }
+  ],
+  "aliases": [],
+  "sources": [
+    {
+      "title": "Muse Ember — At a glance, Versions, Availability",
+      "url": "https://dev.meta.ai/docs/muse-ember",
+      "retrieved_at": "2026-12-09"
+    },
+    {
+      "title": "Muse Ember 1.1 — Standard prices",
+      "url": "https://dev.meta.ai/docs/pricing-rate-limits",
+      "retrieved_at": "2026-12-09"
+    },
+    {
+      "title": "Reasoning — efforts, SDK, endpoints",
+      "url": "https://dev.meta.ai/docs/reasoning",
+      "retrieved_at": "2026-12-09"
+    },
+    {
+      "title": "Messages endpoint and streaming",
+      "url": "https://dev.meta.ai/docs/api-reference/messages/create-message",
+      "retrieved_at": "2026-12-09"
+    },
+    {
+      "title": "Responses endpoint and streaming",
+      "url": "https://dev.meta.ai/docs/api-reference/responses/create-response",
+      "retrieved_at": "2026-12-09"
+    },
+    {
+      "title": "Muse Ember 1.1 launch — December 8, 2026; free through December 15",
+      "url": "https://research.meta.ai/blog/muse-ember-1-1",
+      "retrieved_at": "2026-12-09"
+    }
+  ]
+}
