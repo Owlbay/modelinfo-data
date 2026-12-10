@@ -1,0 +1,86 @@
+{
+  "id": "happywan-prime",
+  "object": "model",
+  "created": 1796601600,
+  "owned_by": "alibaba",
+  "name": "HappyWan Prime",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": 0.0408,
+      "output": 0.068,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-07",
+    "knowledge_cutoff": null,
+    "description": "happywan-prime is the fast version of the HappyWan all-in-one reference video generation model.",
+    "docs": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/happywan-prime",
+    "verified_at": "2026-12-09"
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "happywan-prime",
+      "base_url": "https://{WorkspaceId}.ap-southeast-1.maas.aliyuncs.com",
+      "endpoints": {
+        "video": "POST /api/v1/services/aigc/video-generation/video-synthesis"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "sources": [
+    {
+      "title": "Model capabilities and Singapore 480P standard pricing",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/happywan-prime",
+      "retrieved_at": "2026-12-09"
+    },
+    {
+      "title": "HappyWan API — model IDs and regional endpoints",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/happywan-video-generation-api-reference",
+      "retrieved_at": "2026-12-09"
+    },
+    {
+      "title": "HappyWan Singapore International pricing",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "retrieved_at": "2026-12-09"
+    },
+    {
+      "title": "Model releases — December 7, 2026 International",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-09"
+    }
+  ]
+}
