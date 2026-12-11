@@ -1,0 +1,87 @@
+{
+  "id": "gemini-transcribe-1",
+  "object": "model",
+  "created": 1796860800,
+  "owned_by": "google",
+  "name": "Gemini Transcribe 1",
+  "api": {
+    "types": [
+      "audio",
+      "interactions"
+    ],
+    "sdk": [
+      "@google/genai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": 1048576,
+    "output": 262144
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 1.25,
+      "output": 7.5,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-10",
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://aistudio.google.com/docs/models/gemini-transcribe-1",
+    "verified_at": "2026-12-11"
+  },
+  "providers": [
+    {
+      "id": "google",
+      "model": "gemini-transcribe-1",
+      "base_url": "https://generativelanguage.googleapis.com",
+      "endpoints": {
+        "audio": "POST /v1beta/models/{model}:generateContent",
+        "interactions": "POST /v1beta/interactions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "sources": [
+    {
+      "title": "Model specification and Standard token pricing",
+      "url": "https://aistudio.google.com/docs/models/gemini-transcribe-1.md",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "title": "Transcription guide — endpoint and SDK",
+      "url": "https://aistudio.google.com/docs/transcribe.md",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "title": "Release notes — December 10, 2026",
+      "url": "https://aistudio.google.com/docs/changelog.md",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "title": "GenerateContent endpoint",
+      "url": "https://aistudio.google.com/api-reference/generate-content",
+      "retrieved_at": "2026-12-11"
+    }
+  ]
+}
