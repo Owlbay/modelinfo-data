@@ -1,0 +1,76 @@
+{
+  "id": "s2-pro",
+  "object": "model",
+  "created": null,
+  "owned_by": "fishaudio",
+  "name": "Fish Audio S2-Pro",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Previous-generation open-source Fish Audio S2 text-to-speech model with 80+ languages and free-form [bracket] natural-language control. The changelog dates it only to March 2026. Billed at $15.00 per million UTF-8 bytes of input text, a unit outside the price enum, so prices is left empty.",
+    "docs": "https://docs.fish.audio/developer-guide/models-pricing/models/legacy",
+    "verified_at": "2026-12-12"
+  },
+  "providers": [
+    {
+      "id": "fishaudio",
+      "model": "s2-pro",
+      "base_url": "https://api.fish.audio",
+      "endpoints": {
+        "audio": "POST /v1/tts"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Fish Audio 上一代开源 S2 语音合成模型，支持 80 多种语言与自由形式的 [方括号] 自然语言控制。changelog 只写到 2026 年 3 月。按输入文本每百万 UTF-8 字节 $15.00 计费，该单位不在价格枚举内，因此 prices 留空。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Legacy Models（S2-Pro：80+ languages, open-source）| Fish Audio Docs",
+      "url": "https://docs.fish.audio/developer-guide/models-pricing/models/legacy.md",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Pricing & Rate Limits（s2-pro $15.00 / M UTF-8 bytes）| Fish Audio Docs",
+      "url": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits.md",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Changelog（Fish Audio S2, March 2026）| Fish Audio Docs",
+      "url": "https://docs.fish.audio/developer-guide/getting-started/changelog.md",
+      "retrieved_at": "2026-12-12"
+    }
+  ]
+}

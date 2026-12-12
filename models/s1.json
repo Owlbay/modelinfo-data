@@ -1,0 +1,76 @@
+{
+  "id": "s1",
+  "object": "model",
+  "created": null,
+  "owned_by": "fishaudio",
+  "name": "Fish Audio S1",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "deprecated",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Deprecated 4B-parameter Fish Audio text-to-speech model with 13 languages and (parenthesis) emotion tags, retiring December 31, 2026, after which s1 requests are served and billed as s3-pro. The changelog dates it only to June 2025. Billed at $15.00 per million UTF-8 bytes of input text, a unit outside the price enum, so prices is left empty.",
+    "docs": "https://docs.fish.audio/developer-guide/models-pricing/models/legacy",
+    "verified_at": "2026-12-12"
+  },
+  "providers": [
+    {
+      "id": "fishaudio",
+      "model": "s1",
+      "base_url": "https://api.fish.audio",
+      "endpoints": {
+        "audio": "POST /v1/tts"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Fish Audio 已弃用的 4B 参数语音合成模型，支持 13 种语言与（圆括号）情绪标签，将于 2026-12-31 下线，之后 s1 请求改由 s3-pro 处理并按 s3-pro 计费。changelog 只写到 2025 年 6 月。按输入文本每百万 UTF-8 字节 $15.00 计费，该单位不在价格枚举内，因此 prices 留空。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Legacy Models（S1：4 billion parameters, 13 languages, deprecated）| Fish Audio Docs",
+      "url": "https://docs.fish.audio/developer-guide/models-pricing/models/legacy.md",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Pricing & Rate Limits（s1 $15.00 / M UTF-8 bytes；retiring December 31, 2026）| Fish Audio Docs",
+      "url": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits.md",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Changelog（Fish Audio S1, June 2025；S1 retirement）| Fish Audio Docs",
+      "url": "https://docs.fish.audio/developer-guide/getting-started/changelog.md",
+      "retrieved_at": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "transcribe-1",
+  "object": "model",
+  "created": null,
+  "owned_by": "fishaudio",
+  "name": "Fish Audio Transcribe 1",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "hour",
+      "input": 0.36,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Deprecated Fish Audio speech-to-text model for short recordings, retiring December 31, 2026. It serves speech-to-text requests whose model header is missing or not an exact match; after retirement those requests move to transcribe-2-pro.",
+    "docs": "https://docs.fish.audio/developer-guide/models-pricing/models/legacy",
+    "verified_at": "2026-12-12"
+  },
+  "providers": [
+    {
+      "id": "fishaudio",
+      "model": "transcribe-1",
+      "base_url": "https://api.fish.audio",
+      "endpoints": {
+        "audio": "POST /v1/asr"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Fish Audio 已弃用的短录音转写模型，将于 2026-12-31 下线。缺少 model 请求头或名称不完全匹配的转写请求都由它处理，下线后改由 transcribe-2-pro 处理。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Legacy Models（transcribe-1, deprecated, retiring December 31, 2026）| Fish Audio Docs",
+      "url": "https://docs.fish.audio/developer-guide/models-pricing/models/legacy.md",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Pricing & Rate Limits（transcribe-1 $0.36 / audio hour）| Fish Audio Docs",
+      "url": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits.md",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Changelog（transcribe-1 retirement）| Fish Audio Docs",
+      "url": "https://docs.fish.audio/developer-guide/getting-started/changelog.md",
+      "retrieved_at": "2026-12-12"
+    }
+  ]
+}

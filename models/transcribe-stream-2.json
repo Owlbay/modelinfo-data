@@ -1,0 +1,85 @@
+{
+  "id": "transcribe-stream-2",
+  "object": "model",
+  "created": 1796169600,
+  "owned_by": "fishaudio",
+  "name": "Fish Audio Transcribe Stream 2",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "hour",
+      "input": 0.26,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-02",
+    "knowledge_cutoff": null,
+    "description": "Fish Audio's recommended realtime speech-to-text model for cascaded voice agents: turn-by-turn transcription over the realtime WebSocket with turn detection, eager end of turn, backchannel detection and a language hint from 52 codes. List price $0.26 per session hour; $0.12 launch price through December 31, 2026.",
+    "docs": "https://docs.fish.audio/developer-guide/models-pricing/models/transcribe-2",
+    "verified_at": "2026-12-12"
+  },
+  "providers": [
+    {
+      "id": "fishaudio",
+      "model": "transcribe-stream-2",
+      "base_url": "wss://api.fish.audio",
+      "endpoints": {
+        "realtime": "WS /v1/asr/realtime"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Fish Audio 推荐的实时语音识别模型，面向级联式语音 Agent：通过实时 WebSocket 逐轮转写，支持话轮检测、提前结束话轮、附和检测，可从 52 种语言代码中给一个提示。标准价每会话小时 $0.26，2026-12-31 前上线价 $0.12。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Transcribe 2（transcribe-stream-2：wss://api.fish.audio/v1/asr/realtime；$0.26 / session hour from January 1, 2027）| Fish Audio Docs",
+      "url": "https://docs.fish.audio/developer-guide/models-pricing/models/transcribe-2.md",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Pricing & Rate Limits（transcribe-stream-2 $0.26 / session hour）| Fish Audio Docs",
+      "url": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits.md",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Changelog（Transcribe 2, December 2, 2026）| Fish Audio Docs",
+      "url": "https://docs.fish.audio/developer-guide/getting-started/changelog.md",
+      "retrieved_at": "2026-12-12"
+    }
+  ]
+}
