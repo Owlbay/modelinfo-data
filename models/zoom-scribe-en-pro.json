@@ -1,0 +1,105 @@
+{
+  "id": "zoom-scribe-en-pro",
+  "object": "model",
+  "created": null,
+  "owned_by": "zoom",
+  "name": "Zoom Scribe API Pro High-Accuracy",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "hour",
+      "input": 0.3,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Zoom's higher-accuracy Pro English speech-recognition model for the Scribe API (Scribe API Pro High-Accuracy), optimized for company names, product terms and domain jargon, in Fast, Batch and Live modes. It requires premium-model access and must be selected explicitly. The listed price is Batch mode; Fast is $0.35 and Live $0.40 per hour.",
+    "docs": "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/",
+    "verified_at": "2026-12-12"
+  },
+  "providers": [
+    {
+      "id": "zoom",
+      "model": "zoom-scribe-en-pro",
+      "base_url": "https://api.zoom.us/v2",
+      "endpoints": {
+        "audio": "POST /aiservices/scribe/transcribe"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "zoom",
+      "model": "zoom-scribe-en-pro",
+      "base_url": "wss://api.zoom.us/v2",
+      "endpoints": {
+        "realtime": "WS /aiservices/scribe/live"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Zoom Scribe API 的高精度 Pro 英语语音识别模型（Scribe API Pro High-Accuracy），针对公司名、产品术语与行业用语优化，可用于 Fast、Batch 与 Live 模式。需开通高级模型权限，且必须显式指定。所列价格为 Batch 模式，Fast 每小时 $0.35，Live 每小时 $0.40。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Speech configuration（config.model：zoom-scribe-en、zoom-scribe-en-pro、zoom-scribe-multilingual；-pro requires premium-model access）| Zoom Developer Docs",
+      "url": "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration.md",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Scribe API（Fast、Batch、Live modes）| Zoom Developer Docs",
+      "url": "https://developers.zoom.us/docs/ai-services/scribe.md",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Fast mode（POST https://api.zoom.us/v2/aiservices/scribe/transcribe）| Zoom Developer Docs",
+      "url": "https://developers.zoom.us/docs/ai-services/scribe/fast-mode.md",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Live mode（wss://api.zoom.us/v2/aiservices/scribe/live）| Zoom Developer Docs",
+      "url": "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Zoom Scribe: Speech-To-Text API — Pricing（Batch 15¢/hour, Fast 20¢/hour, Live 25¢/hour；Pro 30¢/35¢/40¢ per hour）| Zoom",
+      "url": "https://www.zoom.com/en/products/ai-services/scribe-api/",
+      "retrieved_at": "2026-12-12"
+    }
+  ]
+}
