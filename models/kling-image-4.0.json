@@ -1,0 +1,89 @@
+{
+  "id": "kling-image-4.0",
+  "object": "model",
+  "created": 1794873600,
+  "owned_by": "kuaishou",
+  "name": "Kling Image 4.0",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": 0.003,
+      "output": 0.063,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-17",
+    "knowledge_cutoff": null,
+    "description": "Kling Image 4.0 unified understanding-and-generation image model: text-to-image and image-to-image in single-image or series mode (up to 10 coherent images), 2K/4K/8K output, long text rendering. Input price is per reference image or element; output price is per 2K image ($0.094 at 4K, $0.157 at 8K). Long images (webpage designs and e-commerce detail pages) use POST /long-image-generation/kling-4.0 and are priced separately from $0.235 per image.",
+    "docs": "https://kling.ai/document-api/api/image/4-0/image-generation",
+    "verified_at": "2026-12-12"
+  },
+  "providers": [
+    {
+      "id": "kling",
+      "model": "kling-4.0",
+      "base_url": "https://api-singapore.klingai.com",
+      "endpoints": {
+        "images": "POST /image-generation/kling-4.0"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Kling Image 4.0 是理解与生成一体的图像模型，支持单图或组图模式（最多 10 张连贯图像）的文生图与图生图，输出 2K/4K/8K，可渲染长文本。输入价按每张参考图或参考主体计，输出价为每张 2K 图（4K $0.094，8K $0.157）。长图（网页设计与电商详情页）走 POST /long-image-generation/kling-4.0，单独计价，每张 $0.235 起。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Kling AI API Updates（11/17/2026：Kling Image 4.0 API Now Available）",
+      "url": "https://kling.ai/document-api/updates/api",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Kling Image 4.0 Image Generation API（POST /image-generation/kling-4.0；single/series；resolution 2k/4k/8k）",
+      "url": "https://kling.ai/document-api/api/image/4-0/image-generation.md",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Kling Image 4.0 Long Image Generation API（POST /long-image-generation/kling-4.0；1k/2k）",
+      "url": "https://kling.ai/document-api/api/image/4-0/long-image-generation.md",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Kling API Pricing - Image（Kling Image 4.0：reference input $0.003 / image；output 2K $0.063、4K $0.094、8K $0.157 / image）",
+      "url": "https://kling.ai/document-api/pricing/base/image",
+      "retrieved_at": "2026-12-12"
+    }
+  ]
+}
