@@ -1,0 +1,88 @@
+{
+  "id": "midm-k-3.0-pro",
+  "object": "model",
+  "created": 1793318400,
+  "owned_by": "kt",
+  "name": "Mi:dm K 3.0 Pro",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 261795,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.2,
+      "output": 0.8,
+      "cache_read": 0.04,
+      "cache_write": 0.2
+    },
+    {
+      "currency": "KRW",
+      "unit": "1M_tokens",
+      "input": 264,
+      "output": 1056,
+      "cache_read": 53,
+      "cache_write": 264
+    }
+  ],
+  "features": [
+    "caching"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": "2026-10-30",
+    "knowledge_cutoff": null,
+    "description": "KT's MoE reasoning model with 120B total and 12B active parameters, a hybrid of Mamba, MoE and attention layers served from an NVFP4/FP8 quantized checkpoint, offered as a preview on KT Token Factory. Text in, text out, with a 261,795-token context. Token Factory currently shows a 20% discount off the listed price.",
+    "docs": "https://tokenfactory.kt.com/models/kt/midm-k-3.0-pro",
+    "verified_at": "2026-12-12"
+  },
+  "providers": [
+    {
+      "id": "kt",
+      "model": "kt/midm-k-3.0-pro",
+      "base_url": "https://api.tokenfactory.kt.com/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": "reasoning_effort"
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "KT 的 MoE 推理模型，总参数 120B、激活 12B，混合 Mamba、MoE 与注意力层，以 NVFP4/FP8 量化检查点提供服务，目前在 KT Token Factory 以预览版提供。文本输入、文本输出，上下文 261,795 Token。Token Factory 当前在标价基础上打八折。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Mi:dm K 3.0 Pro(Preview)（kt/midm-k-3.0-pro；컨텍스트 261,795；입력 $0.2 / ₩264、출력 $0.8 / ₩1,056、캐시 읽기 $0.04 / ₩53、캐시 쓰기 $0.2 / ₩264 per 1M；출시일 2026-10-30）| KT 토큰팩토리",
+      "url": "https://tokenfactory.kt.com/models/kt/midm-k-3.0-pro",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "KT Token Factory Docs（Base URL https://api.tokenfactory.kt.com/v1；/chat/completions；reasoning_effort）| KT 토큰팩토리",
+      "url": "https://tokenfactory.kt.com/docs",
+      "retrieved_at": "2026-12-12"
+    }
+  ]
+}
