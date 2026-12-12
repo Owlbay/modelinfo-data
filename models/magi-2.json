@@ -1,0 +1,97 @@
+{
+  "id": "magi-2",
+  "object": "model",
+  "created": 1795478400,
+  "owned_by": "sandai",
+  "name": "MAGI-2",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "output": [
+      "video",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.08,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-24",
+    "knowledge_cutoff": null,
+    "description": "Sand AI's audio-video generation model: up to 30 seconds of native 1080p, 25 fps video with synchronized audio (dialogue with lip-sync, foley, ambient sound, music) from text, with omni-reference across images, video and audio, timeline control and video editing. The listed price is real-time API generation; offline batch generation is $0.05 per second.",
+    "docs": "https://platform.sand.ai/docs/get-started/",
+    "verified_at": "2026-12-12"
+  },
+  "providers": [
+    {
+      "id": "sandai",
+      "model": "magi-2",
+      "base_url": "https://api.sand.ai",
+      "endpoints": {
+        "video": "POST /v2/generations"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Sand AI 的音视频生成模型：可从文本生成最长 30 秒的原生 1080p、25 fps 视频并同步生成音频（含口型同步对白、拟音、环境声与音乐），支持图像、视频、音频的全能参考、时间轴控制与视频编辑。所列价格为实时 API 生成，离线批量生成每秒 $0.05。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Quickstart（https://api.sand.ai；POST /v2/generations；model magi-2）| Sand AI Platform",
+      "url": "https://platform.sand.ai/docs/get-started/",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Model & Pricing（magi-2 1080p：Real-time API 0.08 USD/s，Batch API 0.05 USD/s）| Sand AI Platform",
+      "url": "https://platform.sand.ai/docs/model-pricing/",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Balance and billing（Top up：Stripe on the global site, Alipay on the China site）| Sand AI Platform",
+      "url": "https://platform.sand.ai/docs/credits/",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Ark generations（content[] text、reference_image、reference_video、audio_url；duration 4–30 s；1080p；generate_audio）| Sand AI Platform",
+      "url": "https://platform.sand.ai/docs/ark-generations/",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "MAGI-2（November 24, 2026）| Sand AI",
+      "url": "https://sand.ai/blog/magi-2/",
+      "retrieved_at": "2026-12-12"
+    }
+  ]
+}
