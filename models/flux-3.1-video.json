@@ -1,0 +1,86 @@
+{
+  "id": "flux-3.1-video",
+  "object": "model",
+  "created": 1796774400,
+  "owned_by": "black-forest-labs",
+  "name": "FLUX 3.1 Video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.12,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-09",
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://docs.bfl.ai/flux_3_1/flux31_video_overview",
+    "verified_at": "2026-12-12"
+  },
+  "providers": [
+    {
+      "id": "black-forest-labs",
+      "model": "flux-3.1-video",
+      "base_url": "https://api.bfl.ai",
+      "endpoints": {
+        "video": "POST /v1/flux-3.1-video"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "sources": [
+    {
+      "title": "FLUX 3.1 Video（POST /v1/flux-3.1-video；text、image/video/audio references、start_frame；MP4 always with synchronized audio）| BFL Docs",
+      "url": "https://docs.bfl.ai/flux_3_1/flux31_video_overview",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "FLUX 3.1 Video: Ranked #1 for reference-to-video（2026-12-09，BFL API 首日可用）| Black Forest Labs",
+      "url": "https://bfl.ai/blog/flux-3-1-video",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Pricing（FLUX 3.1 Video Quality：Text / Image → Video, HD $0.12 per second）| Black Forest Labs",
+      "url": "https://bfl.ai/pricing",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Pricing（FLUX 3.1 per second of output video by mode and resolution；1 credit = $0.01）| BFL Docs",
+      "url": "https://docs.bfl.ai/quick_start/pricing",
+      "retrieved_at": "2026-12-12"
+    }
+  ]
+}
