@@ -1,0 +1,86 @@
+{
+  "id": "mai-image-2.7-flash",
+  "object": "model",
+  "created": 1794873600,
+  "owned_by": "microsoft",
+  "name": "MAI-Image-2.7-Flash",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 32000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 1.75,
+      "output": 10,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "preview",
+    "release_date": "2026-11-17",
+    "knowledge_cutoff": null,
+    "description": "Same generation and editing capabilities as MAI-Image-2.7, offered as a faster, lower-cost variant.",
+    "docs": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/use-foundry-models-mai-image",
+    "verified_at": "2026-12-12"
+  },
+  "providers": [
+    {
+      "id": "microsoft",
+      "model": "MAI-Image-2.7-Flash",
+      "base_url": "https://<resource-name>.services.ai.azure.com/mai/v1",
+      "endpoints": {
+        "images": "POST /images/generations"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "MAI-Image-2.7-Flash"
+  ],
+  "translations": {
+    "zh": {
+      "description": "与 MAI-Image-2.7 相同的生成与编辑能力，作为更快、更低成本的版本提供。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Deploy and use MAI image models in Microsoft Foundry（MAI-Image-2.7-Flash (Preview)，version 2026-11-02，prompt 最大 32,000 tokens，generations / edits 端点）| Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/use-foundry-models-mai-image",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "MAI Image 2.7: Frontier quality at a fraction of the cost（2026-11-17，Foundry 公开预览）| Microsoft AI",
+      "url": "https://microsoft.ai/news/introducing-mai-image-2-7/",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Azure Retail Prices API（MAI Models：Image 2.7 Flash Txt Inp glbl / Image 2.7 Flash Image Output glbl，Global Standard）| Microsoft",
+      "url": "https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20%27MAI%20Models%27",
+      "retrieved_at": "2026-12-12"
+    }
+  ]
+}
