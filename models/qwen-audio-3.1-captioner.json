@@ -1,0 +1,89 @@
+{
+  "id": "qwen-audio-3.1-captioner",
+  "object": "model",
+  "created": 1795392000,
+  "owned_by": "alibaba",
+  "name": "Qwen-Audio-3.1-Captioner",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 0.8,
+      "output": 2.7,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-23",
+    "knowledge_cutoff": null,
+    "description": "Qwen-Audio-3.1-Captioner 是面向音频全信息理解、复杂声学场景分析与大规模数据处理优化的新一代音频全要素转写与分离模型。",
+    "docs": "https://help.aliyun.com/zh/model-studio/qwen-audio-3-1-captioner",
+    "verified_at": "2026-12-12"
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "qwen-audio-3.1-captioner",
+      "base_url": "https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com",
+      "endpoints": {
+        "audio": "POST /api/v1/services/audio/asr/transcription"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Qwen-Audio-3.1-Captioner is a new-generation all-element audio transcription and separation model optimized for full-information audio understanding, complex acoustic scene analysis, and large-scale data processing."
+    }
+  },
+  "sources": [
+    {
+      "title": "qwen-audio-3.1-captioner | 阿里云百炼（华北 2（北京）；输入 0.8 元 / 输出 2.7 元每百万 Token）",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-audio-3-1-captioner",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "音频打标 HTTP API | 阿里云百炼（POST /api/v1/services/audio/asr/transcription 异步任务；input.file_url 为音频或视频文件）",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-audio-asr-captioner-http-api",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "模型调用计费（Qwen-Audio-Captioner：华北 2（北京））| 阿里云百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "模型上架与更新（2026-11-23 qwen-audio-3.1-captioner）| 阿里云百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-12"
+    }
+  ]
+}
