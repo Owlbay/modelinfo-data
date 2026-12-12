@@ -1,0 +1,76 @@
+{
+  "id": "s3-pro",
+  "object": "model",
+  "created": 1796169600,
+  "owned_by": "fishaudio",
+  "name": "Fish Audio S3 Pro",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-02",
+    "knowledge_cutoff": null,
+    "description": "Fish Audio's recommended text-to-speech model for voice agents, IVR and enterprise use: 68 languages in four tiers, context-aware text normalization for 11 languages, [bracket] directions, scoped tags and multi-speaker dialogue, with Voice Library voices or instant cloning. Billed at $15.00 per million UTF-8 bytes of input text, a unit outside the price enum, so prices is left empty. s3-pro-free is the same model at $0 under fair-use limits.",
+    "docs": "https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro",
+    "verified_at": "2026-12-12"
+  },
+  "providers": [
+    {
+      "id": "fishaudio",
+      "model": "s3-pro",
+      "base_url": "https://api.fish.audio",
+      "endpoints": {
+        "audio": "POST /v1/tts"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Fish Audio 推荐的语音合成模型，面向语音 Agent、IVR 与企业场景：分四档支持 68 种语言，11 种语言有上下文感知的文本规范化，支持 [方括号] 指令、成对作用域标签与多人对话，可用声音库音色或即时克隆。按输入文本每百万 UTF-8 字节 $15.00 计费，该单位不在价格枚举内，因此 prices 留空。s3-pro-free 为同一模型，在合理使用限制内免费。"
+    }
+  },
+  "sources": [
+    {
+      "title": "S3 Pro（Model ID s3-pro, sent as the model request header；POST /v1/tts；68 languages；$15.00 / M UTF-8 bytes）| Fish Audio Docs",
+      "url": "https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro.md",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Pricing & Rate Limits（s3-pro $15.00 / M UTF-8 bytes；s3-pro-free $0）| Fish Audio Docs",
+      "url": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits.md",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Changelog（Fish Audio S3 Pro, December 2, 2026）| Fish Audio Docs",
+      "url": "https://docs.fish.audio/developer-guide/getting-started/changelog.md",
+      "retrieved_at": "2026-12-12"
+    }
+  ]
+}
