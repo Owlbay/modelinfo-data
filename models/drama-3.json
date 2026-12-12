@@ -1,0 +1,74 @@
+{
+  "id": "drama-3",
+  "object": "model",
+  "created": 1791849600,
+  "owned_by": "fishaudio",
+  "name": "Fish Audio Drama 3",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-13",
+    "knowledge_cutoff": null,
+    "description": "Fish Audio text-to-speech model for voice direction and content creation: plain-language [bracket] directions per line, sounds and pauses, scoped tags for specific words, phoneme tags and multi-speaker dialogue. Audio infill (POST /v1/audio/infill) regenerates part of an existing take. Billed at $50.00 per million UTF-8 bytes of input text, a unit outside the price enum, so prices is left empty.",
+    "docs": "https://docs.fish.audio/features/text-to-speech/drama-3",
+    "verified_at": "2026-12-12"
+  },
+  "providers": [
+    {
+      "id": "fishaudio",
+      "model": "drama-3",
+      "base_url": "https://api.fish.audio",
+      "endpoints": {
+        "audio": "POST /v1/tts"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Fish Audio 面向声音导演与内容创作的语音合成模型：可逐句用自然语言 [方括号] 指令导演，插入音效与停顿，用作用域标签限定词语，支持音素标签与多人对话。音频补写（POST /v1/audio/infill）可重生成已有录音的一段。按输入文本每百万 UTF-8 字节 $50.00 计费，该单位不在价格枚举内，因此 prices 留空。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Drama 3（set the model header to drama-3 on POST /v1/tts）| Fish Audio Docs",
+      "url": "https://docs.fish.audio/features/text-to-speech/drama-3.md",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Pricing & Rate Limits（drama-3 $50.00 / M UTF-8 bytes）| Fish Audio Docs",
+      "url": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits.md",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Changelog（Drama 3, October 13, 2026；Drama 3 audio infill, November 18, 2026）| Fish Audio Docs",
+      "url": "https://docs.fish.audio/developer-guide/getting-started/changelog.md",
+      "retrieved_at": "2026-12-12"
+    }
+  ]
+}
