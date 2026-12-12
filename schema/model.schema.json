@@ -146,7 +146,7 @@
   },
   "definitions": {
     "apiType": {
-      "description": "chat 为 OpenAI Chat Completions 兼容，messages 为 Anthropic Messages 兼容，responses 为 OpenAI Responses 兼容，systemone 为 System One 决策接口（POST /v1/systemone）。",
+      "description": "chat 为 OpenAI Chat Completions 兼容，messages 为 Anthropic Messages 兼容，responses 为 OpenAI Responses 兼容，systemone 为 System One 接口（决策模型返回选项概率，抽取模型返回类型化取值，均不生成文本）。",
       "enum": ["chat", "messages", "responses", "interactions", "completions", "generate", "batch", "realtime", "embeddings", "images", "video", "audio", "3d", "rerank", "ocr", "moderation", "systemone"]
     },
     "modality": {
