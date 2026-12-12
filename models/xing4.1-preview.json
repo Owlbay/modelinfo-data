@@ -1,0 +1,90 @@
+{
+  "id": "xing4.1-preview",
+  "object": "model",
+  "created": 1795392000,
+  "owned_by": "teleai",
+  "name": "Xing4.1-Preview",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 1048576,
+    "input": 917504,
+    "output": 131072
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 1.5,
+      "output": 6,
+      "cache_read": 0.03,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "caching",
+    "streaming"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": "2026-11-23",
+    "knowledge_cutoff": null,
+    "description": "Xing4.1-Preview is China Telecom's open-weight sparse MoE model (285B total, 17B active) for agentic coding and long-horizon agent tasks, with MLA plus DeepSeek Sparse Attention and a native 1M context. On Alibaba Cloud Model Studio it is served directly by XingChen (Beijing region only) as a hybrid thinking model, thinking on by default and toggled with enable_thinking.",
+    "docs": "https://help.aliyun.com/zh/model-studio/xing-4-1-preview-by-xing",
+    "verified_at": "2026-12-12"
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "Xing/Xing4.1-Preview",
+      "base_url": "https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": "enable_thinking"
+    }
+  ],
+  "aliases": [
+    "Xing4.1-Preview"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Xing4.1-Preview 是中国电信的开放权重稀疏 MoE 模型（总参数 285B，激活 17B），面向 Agent 编程与长程 Agent 任务，结合 MLA 与 DeepSeek 稀疏注意力，原生支持 1M 上下文。在阿里云百炼上由星辰大模型直供（仅华北2（北京）地域），为混合思考模型，默认开启思考，可用 enable_thinking 切换。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Xing/Xing4.1-Preview（推理服务供应商为星辰大模型；上下文 1048576，最大输入 917504，最大输出 131072；输入 1.5 元、输出 6 元、缓存命中 0.03 元每百万 Token）| 阿里云百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/xing-4-1-preview-by-xing.md",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Xing-星辰大模型（华北2（北京）；OpenAI 兼容；enable_thinking；Function Calling、隐式缓存、json_object）| 阿里云百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/xing.md",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Xing4.1-Preview（2026-11-23 Open-sourced；285B total / 17B active；native 1M context）| XingChen-AGI",
+      "url": "https://github.com/XingChen-AGI/Xing4.1-Preview",
+      "retrieved_at": "2026-12-12"
+    }
+  ]
+}
