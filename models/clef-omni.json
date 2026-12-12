@@ -1,0 +1,81 @@
+{
+  "id": "clef-omni",
+  "object": "model",
+  "created": 1791504000,
+  "owned_by": "cloudflare",
+  "name": "Clef-omni",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 64000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.15,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-09",
+    "knowledge_cutoff": null,
+    "description": "Clef-omni is a multimodal decision model built on a 30B-parameter mixture-of-experts (3B active) backbone.",
+    "docs": "https://developers.cloudflare.com/workers-ai/models/clef-omni/",
+    "verified_at": "2026-12-12"
+  },
+  "providers": [
+    {
+      "id": "cloudflare",
+      "model": "@cf/cloudflare/clef-omni",
+      "base_url": "https://api.cloudflare.com/client/v4",
+      "endpoints": {
+        "systemone": "POST /accounts/{account_id}/ai/run/@cf/cloudflare/clef-omni"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Clef-omni 是一款多模态决策模型，基于 30B 参数（3B 激活）的混合专家骨干。"
+    }
+  },
+  "sources": [
+    {
+      "title": "clef-omni | Workers AI models（@cf/cloudflare/clef-omni：Context Window 64,000 tokens，$0.15 per M input tokens，output 不计费，System One 输入 schema）| Cloudflare Docs",
+      "url": "https://developers.cloudflare.com/workers-ai/models/clef-omni/",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Clef-omni adds audio and video input, Clef-flash is now cheaper, and Clef is faster（2026-10-09） | Cloudflare Changelog",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-10-09-clef-omni-workers-ai/",
+      "retrieved_at": "2026-12-12"
+    }
+  ]
+}

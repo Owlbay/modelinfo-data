@@ -1,0 +1,79 @@
+{
+  "id": "clef-flash",
+  "object": "model",
+  "created": 1790812800,
+  "owned_by": "cloudflare",
+  "name": "Clef-flash",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 24576,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.038,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-01",
+    "knowledge_cutoff": null,
+    "description": "Clef-flash is a fast 9B multimodal decision model that turns a state and a schema of typed questions into decisions.",
+    "docs": "https://developers.cloudflare.com/workers-ai/models/clef-flash/",
+    "verified_at": "2026-12-12"
+  },
+  "providers": [
+    {
+      "id": "cloudflare",
+      "model": "@cf/cloudflare/clef-flash",
+      "base_url": "https://api.cloudflare.com/client/v4",
+      "endpoints": {
+        "systemone": "POST /accounts/{account_id}/ai/run/@cf/cloudflare/clef-flash"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Clef-flash 是一款快速的 9B 多模态决策模型，可将状态与类型化问题的 schema 转化为决策。"
+    }
+  },
+  "sources": [
+    {
+      "title": "clef-flash | Workers AI models（@cf/cloudflare/clef-flash：Context Window 24,576 tokens，$0.038 per M input tokens，output 不计费，System One 输入 schema）| Cloudflare Docs",
+      "url": "https://developers.cloudflare.com/workers-ai/models/clef-flash/",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Introducing Clef: Cloudflare's first open-source decision models, now on Workers AI（2026-10-01） | Cloudflare Changelog",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-10-01-clef-workers-ai/",
+      "retrieved_at": "2026-12-12"
+    }
+  ]
+}

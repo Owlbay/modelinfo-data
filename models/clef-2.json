@@ -1,0 +1,79 @@
+{
+  "id": "clef-2",
+  "object": "model",
+  "created": 1796947200,
+  "owned_by": "cloudflare",
+  "name": "Clef 2",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 65536,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.24,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-11",
+    "knowledge_cutoff": null,
+    "description": "Clef 2 is Cloudflare's most accurate multimodal decision model.",
+    "docs": "https://developers.cloudflare.com/workers-ai/models/clef-2/",
+    "verified_at": "2026-12-12"
+  },
+  "providers": [
+    {
+      "id": "cloudflare",
+      "model": "@cf/cloudflare/clef-2",
+      "base_url": "https://api.cloudflare.com/client/v4",
+      "endpoints": {
+        "systemone": "POST /accounts/{account_id}/ai/run/@cf/cloudflare/clef-2"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Clef 2 是 Cloudflare 最准确的多模态决策模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "clef-2 | Workers AI models（@cf/cloudflare/clef-2：Context Window 65,536 tokens，$0.24 per M input tokens，output 不计费，System One 输入 schema）| Cloudflare Docs",
+      "url": "https://developers.cloudflare.com/workers-ai/models/clef-2/",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Introducing Clef 2: our most accurate decision model, now on Workers AI（2026-12-11） | Cloudflare Changelog",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+      "retrieved_at": "2026-12-12"
+    }
+  ]
+}
