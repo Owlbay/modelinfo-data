@@ -1,0 +1,128 @@
+{
+  "id": "qwen-audio-3.1-understanding",
+  "object": "model",
+  "created": 1796688000,
+  "owned_by": "alibaba",
+  "name": "Qwen-Audio-3.1-Understanding",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 65536,
+    "input": 65536,
+    "output": 65536
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.9,
+      "output": 0.41,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 6,
+      "output": 2.7,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-08",
+    "knowledge_cutoff": null,
+    "description": "Qwen-Audio-3.1-Understanding is an audio-language model that combines speech recognition, speaker-attributed transcription, and general-purpose audio understanding.",
+    "docs": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen-audio-3-1-understanding",
+    "verified_at": "2026-12-12"
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "qwen-audio-3.1-understanding",
+      "base_url": "https://{WorkspaceId}.ap-southeast-1.maas.aliyuncs.com",
+      "endpoints": {
+        "audio": "POST /api/v1/services/aigc/multimodal-generation/generation"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "alibaba",
+      "model": "qwen-audio-3.1-understanding",
+      "base_url": "https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com",
+      "endpoints": {
+        "audio": "POST /api/v1/services/aigc/multimodal-generation/generation"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "CNY",
+          "unit": "1M_tokens",
+          "input": 6,
+          "output": 2.7,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Qwen-Audio-3.1-Understanding 是一款音频语言模型，结合了语音识别、带说话人标注的转写和通用音频理解能力。"
+    }
+  },
+  "sources": [
+    {
+      "title": "qwen-audio-3.1-understanding | Alibaba Cloud Model Studio（上下文、最大输入、最大输出均为 64K；输入 Text, audio，输出 Text；新加坡与北京）",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen-audio-3-1-understanding",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Audio understanding | Alibaba Cloud Model Studio（单轮、单个音频，不超过 10 分钟或 2 GB）",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/audio-understanding",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Audio Understanding HTTP API | Alibaba Cloud Model Studio（POST /api/v1/services/aigc/multimodal-generation/generation，X-DashScope-SSE 流式）",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen-audio-understanding-http-api",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Model Studio model pricing（Qwen-Audio-Understanding：International (Singapore) 输入 $0.9 / 输出 $0.41 每百万 Token）| Alibaba Cloud",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "模型调用计费（Qwen-Audio-Understanding：华北 2（北京）输入 6 元 / 输出 2.7 元每百万 Token）| 阿里云百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Newly released models（2026-12-08 qwen-audio-3.1-understanding）| Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-12"
+    }
+  ]
+}
