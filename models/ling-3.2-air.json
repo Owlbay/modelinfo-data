@@ -1,0 +1,107 @@
+{
+  "id": "ling-3.2-air",
+  "object": "model",
+  "created": 1795478400,
+  "owned_by": "ant",
+  "name": "Ling-3.2-air",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 1048576,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 0.5,
+      "output": 1.5,
+      "cache_read": 0.1,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-24",
+    "knowledge_cutoff": null,
+    "description": "New-generation native multimodal model",
+    "docs": "https://developer.ant-ling.com/en/docs/models/ling",
+    "verified_at": "2026-12-12"
+  },
+  "providers": [
+    {
+      "id": "ant",
+      "model": "Ling-3.2-air",
+      "base_url": "https://api.ant-ling.com",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": "thinking.type"
+    }
+  ],
+  "aliases": [
+    "Ling-3.2-air"
+  ],
+  "translations": {
+    "zh": {
+      "description": "新一代原生多模态模型"
+    }
+  },
+  "sources": [
+    {
+      "title": "Ling | Ant Ling Docs（Ling-3.2-air：124B 总参数、5.5B 激活，上下文 1M，最大输出 256K，text/image/video 输入）",
+      "url": "https://developer.ant-ling.com/en/docs/models/ling",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Changelog | Ant Ling Docs（November 24, 2026 v2.0.7 Open-sourced Ling-3.2-air）",
+      "url": "https://developer.ant-ling.com/en/docs/getting-started/changelog/",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Pricing | Ant Ling Docs（Ling-3.2-air：输入 ¥0.50 / 输出 ¥1.50 / 缓存 ¥0.10 每 1M tokens，不在限时折扣列表）",
+      "url": "https://developer.ant-ling.com/en/docs/models/price",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "OpenAI Compatible | Ant Ling API Reference（model 可选 Ling-3.2-air；stream、tools；thinking.type 适用于 3.2 系列）",
+      "url": "https://developer.ant-ling.com/en/docs/api-reference/chat/openai/",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "FAQ | Ant Ling Docs（Ling-3.2-air 支持 API 调用，1M 上下文输入输出共享）",
+      "url": "https://developer.ant-ling.com/en/docs/faq/",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "SDK support — openai (api.sdk only)",
+      "url": "https://developer.ant-ling.com/en/docs/getting-started/quickstart/",
+      "retrieved_at": "2026-12-12"
+    }
+  ]
+}
