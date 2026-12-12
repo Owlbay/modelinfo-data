@@ -1,0 +1,91 @@
+{
+  "id": "clairic",
+  "object": "model",
+  "created": 1792368000,
+  "owned_by": "cloudflare",
+  "name": "Clairic",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 65536,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "document"
+    ],
+    "output": [
+      "text",
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.24,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "preview",
+    "release_date": "2026-10-19",
+    "knowledge_cutoff": null,
+    "description": "Clairic is Cloudflare's preview extraction model, a System One model that returns typed values instead of generated text: given a state and a schema of typed fields (text spans, numbers, dates, durations, lists, estimates, forecasts), it answers each field in one pass with p_null and a confidence score. It reads text plus up to 32 images or PDF pages; output tokens are not billed.",
+    "docs": "https://developers.cloudflare.com/workers-ai/models/clairic/",
+    "verified_at": "2026-12-12"
+  },
+  "providers": [
+    {
+      "id": "cloudflare",
+      "model": "@cf/cloudflare/clairic",
+      "base_url": "https://api.cloudflare.com/client/v4",
+      "endpoints": {
+        "systemone": "POST /accounts/{account_id}/ai/run/@cf/cloudflare/clairic"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Clairic 是 Cloudflare 的预览版抽取模型，属于 System One 模型，返回类型化取值而不是生成文本：输入状态与类型化字段 schema（文本片段、数字、日期、时长、列表、估计、预测），单次读取后为每个字段给出取值、p_null 与置信度。可读取文本及最多 32 张图片或 PDF 页，输出 Token 不计费。"
+    }
+  },
+  "sources": [
+    {
+      "title": "clairic | Workers AI models（@cf/cloudflare/clairic：Context Window 65,536 tokens，$0.24 per M input tokens，output 不计费，images/documents 最多 32）| Cloudflare Docs",
+      "url": "https://developers.cloudflare.com/workers-ai/models/clairic/",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Pricing（@cf/cloudflare/clairic $0.240、@cf/cloudflare/clairic-flash $0.100 per M input tokens）| Workers AI",
+      "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Clairic is now faster（2026-12-09；launch promo ended 2026-12-01）| Cloudflare Changelog",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-09-clairic-faster-more-images/",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Introducing Clairic: an extraction model for typed values, now on Workers AI（2026-10-19）| Cloudflare Changelog",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-10-19-clairic-workers-ai/",
+      "retrieved_at": "2026-12-12"
+    }
+  ]
+}
