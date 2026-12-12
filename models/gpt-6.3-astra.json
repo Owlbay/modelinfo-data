@@ -1,0 +1,117 @@
+{
+  "id": "gpt-6.3-astra",
+  "object": "model",
+  "created": 1796947200,
+  "owned_by": "openai",
+  "name": "GPT-6.3 Astra",
+  "api": {
+    "types": [
+      "chat",
+      "responses",
+      "batch"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 1050000,
+    "input": 922000,
+    "output": 128000
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 8,
+      "output": 40,
+      "cache_read": 0.4,
+      "cache_write": 10
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching",
+    "batch"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-11",
+    "knowledge_cutoff": "2026-05-18",
+    "description": "Our flagship model for your hardest projects",
+    "docs": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+    "verified_at": "2026-12-12"
+  },
+  "providers": [
+    {
+      "id": "openai",
+      "model": "gpt-6.3-astra",
+      "base_url": "https://api.openai.com",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "responses": "POST /v1/responses",
+        "batch": "POST /v1/batches"
+      },
+      "reasoning_param": "reasoning.effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "responses": "reasoning.effort"
+      }
+    }
+  ],
+  "aliases": [],
+  "sources": [
+    {
+      "title": "Model details, supported endpoints and Standard text-token prices (30-minute cache)",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra.md",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Standard short-context pricing",
+      "url": "https://developers.openai.com/api/docs/pricing",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Release notes — December 11, 2026",
+      "url": "https://developers.openai.com/api/docs/changelog.md",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Reasoning efforts, protocol parameters and SDK",
+      "url": "https://developers.openai.com/api/docs/guides/reasoning",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Audio input in the Responses API",
+      "url": "https://developers.openai.com/api/docs/guides/audio-understanding",
+      "retrieved_at": "2026-12-12"
+    },
+    {
+      "title": "Batch creation endpoint",
+      "url": "https://developers.openai.com/api/docs/guides/batch",
+      "retrieved_at": "2026-12-12"
+    }
+  ]
+}
