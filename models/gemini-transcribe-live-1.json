@@ -1,0 +1,82 @@
+{
+  "id": "gemini-transcribe-live-1",
+  "object": "model",
+  "created": 1796860800,
+  "owned_by": "google",
+  "name": "Gemini Transcribe Live 1",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "@google/genai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": 32768,
+    "output": 8192
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 2.5,
+      "output": 15,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-10",
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://aistudio.google.com/docs/models/gemini-transcribe-live-1",
+    "verified_at": "2026-12-11"
+  },
+  "providers": [
+    {
+      "id": "google",
+      "model": "gemini-transcribe-live-1",
+      "base_url": "wss://generativelanguage.googleapis.com",
+      "endpoints": {
+        "realtime": "WS /ws/google.ai.generativelanguage.v1beta.GenerativeService.BidiGenerateContent"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "sources": [
+    {
+      "title": "Model specification and Standard token pricing",
+      "url": "https://aistudio.google.com/docs/models/gemini-transcribe-live-1.md",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "title": "Transcription guide — endpoint and SDK",
+      "url": "https://aistudio.google.com/docs/live-api/live-transcribe.md",
+      "retrieved_at": "2026-12-11"
+    },
+    {
+      "title": "Release notes — December 10, 2026",
+      "url": "https://aistudio.google.com/docs/changelog.md",
+      "retrieved_at": "2026-12-11"
+    }
+  ]
+}
