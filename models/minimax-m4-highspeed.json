@@ -1,0 +1,161 @@
+{
+  "id": "minimax-m4-highspeed",
+  "object": "model",
+  "created": null,
+  "owned_by": "minimax",
+  "name": "MiniMax-M4-Highspeed",
+  "api": {
+    "types": [
+      "chat",
+      "messages",
+      "responses"
+    ],
+    "sdk": [
+      "@anthropic-ai/sdk",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 1000000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 1.6,
+      "output": 6.2,
+      "cache_read": 0.1,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 10,
+      "output": 40,
+      "cache_read": 0.6,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "High-speed version of MiniMax-M4 with the same performance and ~2–3x output speed (pay-as-you-go only).",
+    "docs": "https://platform.minimax.io/docs/guides/text-generation",
+    "verified_at": "2026-12-15"
+  },
+  "providers": [
+    {
+      "id": "minimax",
+      "model": "MiniMax-M4-Highspeed",
+      "base_url": "https://api.minimax.io",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "messages": "POST /anthropic/v1/messages",
+        "responses": "POST /v1/responses"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "messages": "output_config.effort",
+        "responses": "reasoning.effort"
+      }
+    },
+    {
+      "id": "minimax",
+      "model": "MiniMax-M4-Highspeed",
+      "base_url": "https://api.minimax.cn",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "messages": "POST /anthropic/v1/messages",
+        "responses": "POST /v1/responses"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "messages": "output_config.effort",
+        "responses": "reasoning.effort"
+      }
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "MiniMax-M4 的高速版，效果相同，输出速度约为原版的 2～3 倍，仅限按量付费。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Responses API — model IDs and endpoint",
+      "url": "https://platform.minimax.io/docs/api-reference/responses-create.md",
+      "retrieved_at": "2026-12-15"
+    },
+    {
+      "title": "Compare Models — capabilities and reasoning",
+      "url": "https://platform.minimax.io/docs/guides/text-models-matrix.md",
+      "retrieved_at": "2026-12-15"
+    },
+    {
+      "title": "Model Invocation",
+      "url": "https://platform.minimax.io/docs/guides/text-generation",
+      "retrieved_at": "2026-12-15"
+    },
+    {
+      "title": "模型调用",
+      "url": "https://platform.minimax.cn/docs/guides/text-generation",
+      "retrieved_at": "2026-12-15"
+    },
+    {
+      "title": "Responses API 国内站",
+      "url": "https://platform.minimax.cn/docs/api-reference/responses-create.md",
+      "retrieved_at": "2026-12-15"
+    },
+    {
+      "title": "OpenAI compatibility",
+      "url": "https://platform.minimax.io/docs/api-reference/text-openai-api.md",
+      "retrieved_at": "2026-12-15"
+    },
+    {
+      "title": "Anthropic compatibility",
+      "url": "https://platform.minimax.io/docs/api-reference/text-anthropic-api.md",
+      "retrieved_at": "2026-12-15"
+    },
+    {
+      "title": "Pricing Overview — USD",
+      "url": "https://platform.minimax.io/docs/pricing/overview",
+      "retrieved_at": "2026-12-15"
+    },
+    {
+      "title": "定价概览 — CNY",
+      "url": "https://platform.minimax.cn/docs/pricing/overview",
+      "retrieved_at": "2026-12-15"
+    }
+  ]
+}
