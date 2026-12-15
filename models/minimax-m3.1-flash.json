@@ -7,7 +7,8 @@
   "api": {
     "types": [
       "chat",
-      "messages"
+      "messages",
+      "responses"
     ],
     "sdk": [
       "@ai-sdk/anthropic",
@@ -72,7 +73,7 @@
     "knowledge_cutoff": null,
     "description": "Multimodal agent model for coding and tool use. Developer docs list a 1,000,000-token context window, text, image, and video input, and text output. Effort accepts low, medium, high, xhigh, and max, defaults to max, and cannot be disabled. Hugging Face publishes the weights at approximately 428B total parameters with 23B activated per token, under the MiniMax Community License: non-commercial use is free; commercial use must display “Built with MiniMax M3.1-Flash”; yearly revenue above $20 million USD requires prior written authorization from MiniMax, and otherwise a one-time notice.",
     "docs": "https://platform.minimax.io/docs/guides/text-generation",
-    "verified_at": "2026-11-09"
+    "verified_at": "2026-12-15"
   },
   "providers": [
     {
@@ -81,12 +82,14 @@
       "base_url": "https://api.minimax.io",
       "endpoints": {
         "chat": "POST /v1/chat/completions",
-        "messages": "POST /anthropic/v1/messages"
+        "messages": "POST /anthropic/v1/messages",
+        "responses": "POST /v1/responses"
       },
       "reasoning_param": "reasoning_effort",
       "reasoning_params": {
         "chat": "reasoning_effort",
-        "messages": "output_config.effort"
+        "messages": "output_config.effort",
+        "responses": "reasoning.effort"
       }
     },
     {
@@ -212,6 +215,16 @@
       "title": "Text Models（base URL https://api.fireworks.ai/inference/v1，POST /chat/completions，model accounts/fireworks/models/…）| Fireworks Docs",
       "url": "https://docs.fireworks.ai/guides/querying-text-models",
       "retrieved_at": "2026-11-09"
+    },
+    {
+      "title": "Responses API — model IDs and endpoint",
+      "url": "https://platform.minimax.io/docs/api-reference/responses-create.md",
+      "retrieved_at": "2026-12-15"
+    },
+    {
+      "title": "Compare Models — capabilities and reasoning",
+      "url": "https://platform.minimax.io/docs/guides/text-models-matrix.md",
+      "retrieved_at": "2026-12-15"
     }
   ]
 }
