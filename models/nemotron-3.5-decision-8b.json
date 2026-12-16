@@ -1,0 +1,64 @@
+{
+  "id": "nemotron-3.5-decision-8b",
+  "object": "model",
+  "created": 1797292800,
+  "owned_by": "nvidia",
+  "name": "NVIDIA Nemotron 3.5 Decision 8B",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": 131072,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-15",
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://build.nvidia.com/nvidia/nemotron-3.5-decision-8b",
+    "verified_at": "2026-12-16"
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/nemotron-3.5-decision-8b",
+      "base_url": "https://integrate.api.nvidia.com",
+      "endpoints": {
+        "systemone": "POST /v1/systemone"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "sources": [
+    {
+      "title": "NVIDIA API Catalog — System One endpoint",
+      "url": "https://build.nvidia.com/nvidia/nemotron-3.5-decision-8b",
+      "retrieved_at": "2026-12-16"
+    },
+    {
+      "title": "NVIDIA model card — release date, input limit and decision output",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+      "retrieved_at": "2026-12-16"
+    }
+  ]
+}
