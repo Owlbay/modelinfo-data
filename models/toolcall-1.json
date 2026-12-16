@@ -50,7 +50,7 @@
     "knowledge_cutoff": null,
     "description": "A constrained model that reads your conversation and tool definitions and returns the tool call to make - never prose, never a hallucinated function.",
     "docs": "https://docs.scaledown.ai/api-reference/toolcall",
-    "verified_at": "2026-12-03"
+    "verified_at": "2026-12-16"
   },
   "providers": [
     {
@@ -61,10 +61,26 @@
         "chat": "POST /chat/completions"
       },
       "reasoning_param": null
+    },
+    {
+      "id": "scaledown",
+      "model": "toolcall-fast",
+      "base_url": "https://api.scaledown.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null,
+      "limits": {
+        "context": null,
+        "input": 100000,
+        "output": null
+      }
     }
   ],
   "aliases": [
-    "toolcall"
+    "toolcall",
+    "toolcall-fast",
+    "toolcall-fast-1"
   ],
   "translations": {
     "zh": {
@@ -73,9 +89,9 @@
   },
   "sources": [
     {
-      "title": "Toolcall reference（POST https://api.scaledown.ai/v1/chat/completions，model toolcall-1 / toolcall，输入 $0.05 / 1M、输出免费，Max context 1,000,000 tokens，不支持 stream 与 response_format）| ScaleDown Docs",
+      "title": "Toolcall API — model aliases, fast input limit, endpoint and token rates",
       "url": "https://docs.scaledown.ai/api-reference/toolcall",
-      "retrieved_at": "2026-12-03"
+      "retrieved_at": "2026-12-16"
     },
     {
       "title": "Toolcall overview（$0.05 per 1M input tokens、$0 per 1M output tokens；上下文最多 1M tokens，支持文本、图片与文件输入）| ScaleDown Docs",
