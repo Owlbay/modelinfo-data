@@ -13,9 +13,9 @@
     "sdk": []
   },
   "limits": {
-    "context": null,
-    "input": null,
-    "output": null
+    "context": 1048576,
+    "input": 983040,
+    "output": 65536
   },
   "modalities": {
     "input": [
@@ -28,7 +28,10 @@
   },
   "reasoning": {
     "supported": true,
-    "efforts": []
+    "efforts": [
+      "high",
+      "no_think"
+    ]
   },
   "prices": [
     {
@@ -60,7 +63,7 @@
     "knowledge_cutoff": null,
     "description": "更轻量、更高效的日常主力模型。适合日常办公等高频、规模化场景。",
     "docs": "https://cloud.tencent.com/document/product/1823/132252",
-    "verified_at": "2026-11-18"
+    "verified_at": "2026-12-16"
   },
   "providers": [
     {
@@ -78,9 +81,9 @@
   "aliases": [],
   "sources": [
     {
-      "title": "Hy4 flash protocols, streaming, modalities; K-unit limits left unconverted",
+      "title": "混元调用指南 | 腾讯云 TokenHub（上下文 1024k / 最大输入 960k / 最大输出 64k）",
       "url": "https://cloud.tencent.com/document/product/1823/132252",
-      "retrieved_at": "2026-11-18"
+      "retrieved_at": "2026-12-16"
     },
     {
       "title": "Hy4 flash capabilities",
@@ -101,6 +104,11 @@
       "title": "TokenHub protocol endpoints",
       "url": "https://cloud.tencent.com/document/product/1823/130079",
       "retrieved_at": "2026-11-18"
+    },
+    {
+      "title": "深度思考 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/131208",
+      "retrieved_at": "2026-12-16"
     }
   ]
 }
