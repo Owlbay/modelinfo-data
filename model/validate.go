@@ -147,7 +147,7 @@ func Validate(m Model, reg *Registry) error {
 		add("created", "有 release_date 时 created 不能为空")
 	}
 
-	// prices：官方公布的全部币种，主币种在前；没有公开价时为空数组
+	// prices：官方公布的全部币种，有 USD 时 USD 在前、其余主币种在前；没有公开价时为空数组
 	if m.Prices == nil {
 		add("prices", "不能为 null，没有时写空数组")
 	}
@@ -284,7 +284,7 @@ func provider(add func(string, string, ...any), path string, p Provider, types [
 	}
 }
 
-// prices 检查每个币种的价格，同一币种只能出现一次。
+// prices 检查每个币种的价格，同一币种只能出现一次；有 USD 时必须排第一。
 func prices(add func(string, string, ...any), path string, ps []Price) {
 	seen := map[string]bool{}
 	for i, pr := range ps {
@@ -294,6 +294,9 @@ func prices(add func(string, string, ...any), path string, ps []Price) {
 			add(at, "币种 %s 重复", pr.Currency)
 		}
 		seen[pr.Currency] = true
+		if pr.Currency == "USD" && i != 0 {
+			add(at, "USD 必须排在第一项")
+		}
 	}
 }
 

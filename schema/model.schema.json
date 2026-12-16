@@ -71,7 +71,7 @@
       }
     },
     "prices": {
-      "description": "官方公布的全部币种标价，主币种在前，同一币种只出现一次；不换算汇率；没有公开价时写 [] / Official prices per currency, primary first; never converted.",
+      "description": "官方公布的全部币种标价，有 USD 时 USD 必须排第一、其余主币种在前，同一币种只出现一次；不换算汇率；没有公开价时写 [] / Official prices per currency, USD first when present, then primary first; never converted.",
       "type": "array",
       "items": { "$ref": "#/definitions/price" }
     },

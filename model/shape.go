@@ -246,6 +246,9 @@ func reorder(n jsonx.Node, t reflect.Type) jsonx.Node {
 		for i, it := range n.Items {
 			out.Items[i] = reorder(it, t.Elem())
 		}
+		if t.Elem() == reflect.TypeOf(Price{}) {
+			usdFirst(out.Items)
+		}
 		return out
 	case t.Kind() == reflect.Map && n.Kind == jsonx.Object:
 		out := n
@@ -256,4 +259,15 @@ func reorder(n jsonx.Node, t reflect.Type) jsonx.Node {
 		return out
 	}
 	return n
+}
+
+// usdFirst 把 currency 为 USD 的价格项稳定移到第一位，其余项相对顺序不变。
+func usdFirst(items []jsonx.Node) {
+	for i, it := range items {
+		if v, ok := it.Get("currency"); ok && v.Kind == jsonx.String && v.S == "USD" {
+			copy(items[1:i+1], items[:i])
+			items[0] = it
+			return
+		}
+	}
 }
