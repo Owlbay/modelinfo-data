@@ -20,7 +20,7 @@
   "limits": {
     "context": 10000000,
     "input": 10000000,
-    "output": 8192
+    "output": 32768
   },
   "modalities": {
     "input": [
@@ -37,6 +37,14 @@
     "efforts": []
   },
   "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.072,
+      "output": 0.287,
+      "cache_read": null,
+      "cache_write": null
+    },
     {
       "currency": "CNY",
       "unit": "1M_tokens",
@@ -57,7 +65,7 @@
     "knowledge_cutoff": null,
     "description": "Long-context model that processes large documents uploaded as files, with a 10,000,000-token context window.",
     "docs": "https://help.aliyun.com/zh/model-studio/long-context-qwen-long",
-    "verified_at": "2026-11-05"
+    "verified_at": "2026-12-16"
   },
   "providers": [
     {
@@ -89,7 +97,7 @@
     {
       "title": "Qwen-Long | 大模型服务平台百炼",
       "url": "https://help.aliyun.com/zh/model-studio/long-context-qwen-long",
-      "retrieved_at": "2026-11-05"
+      "retrieved_at": "2026-12-16"
     },
     {
       "title": "模型调用计费 | 大模型服务平台百炼",
@@ -140,6 +148,16 @@
       "title": "OpenAI兼容-Batch（文件输入） | 大模型服务平台百炼",
       "url": "https://help.aliyun.com/zh/model-studio/batch-interfaces-compatible-with-openai",
       "retrieved_at": "2026-11-05"
+    },
+    {
+      "title": "Alibaba Cloud Model Studio model prices",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "retrieved_at": "2026-12-16"
+    },
+    {
+      "title": "Qwen-Long | Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/long-context-qwen-long",
+      "retrieved_at": "2026-12-16"
     }
   ]
 }
