@@ -12,7 +12,7 @@
 
 ## 模型 `models/<id>.json`
 
-前 12 个字段原样进入公开接口 [`/v1/models`](https://modelinfo.dev/v1/models)（前四个与 OpenAI Models API 一致）；`providers`、`aliases`、`translations`、`sources` 是维护字段，不进入 `/v1/models`。
+前 13 个字段（含末尾的 `aliases`）原样进入公开接口 [`/v1/models`](https://modelinfo.dev/v1/models)（前四个与 OpenAI Models API 一致）；`providers`、`translations`、`sources` 是维护字段，不进入 `/v1/models`。
 
 | 字段 | 类型 | 含义与规则 |
 |---|---|---|
@@ -54,7 +54,7 @@
 
 ### Price
 
-`prices` 列出模型厂商官方公布的**全部币种**，每个币种一项，**主币种（厂商主推的币种）在前**，同一币种只出现一次。**不换算汇率**。
+`prices` 列出模型厂商官方公布的**全部币种**，每个币种一项，**有 USD 时 USD 必须排第一**，其余币种按厂商主推的顺序跟在后面（没有 USD 时主币种在前）。模型级 `prices` 与 `providers[].prices` 都适用；`go run ./cmd/check --fix` 会自动把 USD 移到第一位。同一币种只出现一次。**不换算汇率**。
 
 | 字段 | 类型 | 含义 |
 |---|---|---|

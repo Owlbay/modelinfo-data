@@ -2,6 +2,7 @@ package model
 
 import (
 	"bytes"
+	"encoding/json"
 	"os"
 	"path/filepath"
 	"strings"
@@ -57,6 +58,12 @@ func TestValidateRules(t *testing.T) {
 		{"prices 为 null", func(m *Model) { m.Prices = nil }, nil, "prices"},
 		{"价格为负", func(m *Model) { m.Prices[0].Input = f(-1) }, nil, "prices[0]"},
 		{"币种重复", func(m *Model) { m.Prices[1].Currency = "USD" }, nil, "重复"},
+		{"USD 不在第一项", func(m *Model) { m.Prices[0].Currency, m.Prices[1].Currency = "CNY", "USD" }, nil, "prices[1]：USD 必须排在第一项"},
+		{"供应商价格 USD 不在第一项", func(m *Model) {
+			ps := []Price{m.Prices[1], m.Prices[0]}
+			ps[0].Currency, ps[1].Currency = "CNY", "USD"
+			m.Providers[0].Prices = &ps
+		}, nil, "providers[0].prices[1]：USD 必须排在第一项"},
 		{"接口类型不在 api.types", func(m *Model) { m.API.Types = []string{"chat"} }, nil, "api.types"},
 		{"发布日与 created 不一致", func(m *Model) { m.Info.ReleaseDate = ptr("2020-01-01") }, nil, "created"},
 		{"输出大于上下文", func(m *Model) { m.Limits.Output = ptr(int64(1 << 40)) }, nil, "context"},
@@ -138,5 +145,36 @@ func TestFields(t *testing.T) {
 	want := "id,object,created,owned_by,name,api,limits,modalities,reasoning,prices,features,info,providers,aliases,translations,sources"
 	if got := strings.Join(Fields(KindModel), ","); got != want {
 		t.Fatalf("模型字段顺序：%s", got)
+	}
+}
+
+func TestFormatUSDFirst(t *testing.T) {
+	raw := `{"prices":[{"currency":"CNY","unit":"1M_tokens"},{"currency":"EUR","unit":"1M_tokens"},{"currency":"USD","unit":"1M_tokens"}],` +
+		`"providers":[{"prices":[{"currency":"CNY","unit":"1M_tokens"},{"currency":"USD","unit":"1M_tokens"}]}]}`
+	out, err := Format(KindModel, []byte(raw))
+	if err != nil {
+		t.Fatal(err)
+	}
+	var d struct {
+		Prices    []Price `json:"prices"`
+		Providers []struct {
+			Prices []Price `json:"prices"`
+		} `json:"providers"`
+	}
+	if err := json.Unmarshal(out, &d); err != nil {
+		t.Fatal(err)
+	}
+	cur := func(ps []Price) string {
+		var s []string
+		for _, p := range ps {
+			s = append(s, p.Currency)
+		}
+		return strings.Join(s, ",")
+	}
+	if got := cur(d.Prices); got != "USD,CNY,EUR" {
+		t.Errorf("模型级 prices 顺序 = %s", got)
+	}
+	if got := cur(d.Providers[0].Prices); got != "USD,CNY" {
+		t.Errorf("providers[].prices 顺序 = %s", got)
 	}
 }
