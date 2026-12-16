@@ -71,7 +71,7 @@
     "knowledge_cutoff": null,
     "description": "It is now served by DeepSeek-V4.1-Flash-1214, and the calling method remains unchanged.",
     "docs": "https://api-docs.deepseek.com/quick_start/pricing",
-    "verified_at": "2026-12-16"
+    "verified_at": "2026-12-17"
   },
   "providers": [
     {
@@ -88,6 +88,88 @@
         "chat": "reasoning_effort",
         "responses": "reasoning.effort"
       }
+    },
+    {
+      "id": "bytedance",
+      "model": "deepseek-v4-1-flash-261214",
+      "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": null,
+      "reasoning_efforts": [],
+      "prices": [
+        {
+          "currency": "CNY",
+          "unit": "1M_tokens",
+          "input": 2,
+          "output": 8,
+          "cache_read": 0.04,
+          "cache_write": null
+        }
+      ]
+    },
+    {
+      "id": "bytedance",
+      "model": "deepseek-v4-1-flash-261214",
+      "base_url": "https://ark.cn-beijing.volces.com/api/compatible",
+      "endpoints": {
+        "messages": "POST /v1/messages"
+      },
+      "reasoning_param": null,
+      "reasoning_efforts": [],
+      "prices": [
+        {
+          "currency": "CNY",
+          "unit": "1M_tokens",
+          "input": 2,
+          "output": 8,
+          "cache_read": 0.04,
+          "cache_write": null
+        }
+      ]
+    },
+    {
+      "id": "bytedance",
+      "model": "deepseek-v4-1-flash-economy-261214",
+      "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": null,
+      "reasoning_efforts": [],
+      "prices": [
+        {
+          "currency": "CNY",
+          "unit": "1M_tokens",
+          "input": 1.6,
+          "output": 6.4,
+          "cache_read": 0.032,
+          "cache_write": null
+        }
+      ]
+    },
+    {
+      "id": "bytedance",
+      "model": "deepseek-v4-1-flash-economy-261214",
+      "base_url": "https://ark.cn-beijing.volces.com/api/compatible",
+      "endpoints": {
+        "messages": "POST /v1/messages"
+      },
+      "reasoning_param": null,
+      "reasoning_efforts": [],
+      "prices": [
+        {
+          "currency": "CNY",
+          "unit": "1M_tokens",
+          "input": 1.6,
+          "output": 6.4,
+          "cache_read": 0.032,
+          "cache_write": null
+        }
+      ]
     }
   ],
   "aliases": [
@@ -179,6 +261,26 @@
       "title": "SDK support — @ai-sdk/anthropic (api.sdk only)",
       "url": "https://ai-sdk.dev/providers/ai-sdk-providers/anthropic",
       "retrieved_at": "2026-10-13"
+    },
+    {
+      "title": "火山方舟模型发布公告 — DeepSeek 1214",
+      "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-release-announcement",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "火山方舟模型列表与协议支持",
+      "url": "https://docs.volcengine.com/docs/ark/model-list?lang=zh&redirect=1",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "火山方舟北京区请求路径",
+      "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/web-search",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "火山方舟在线推理高峰价格",
+      "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-pricing",
+      "retrieved_at": "2026-12-17"
     }
   ]
 }
