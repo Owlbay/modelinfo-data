@@ -30,7 +30,13 @@
   },
   "reasoning": {
     "supported": true,
-    "efforts": []
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
   },
   "prices": [
     {
@@ -62,7 +68,7 @@
     "knowledge_cutoff": null,
     "description": "Flagship foundation model for long-running engineering work with 1M context.",
     "docs": "https://docs.z.ai/guides/llm/glm-5.2",
-    "verified_at": "2026-11-05"
+    "verified_at": "2026-12-16"
   },
   "providers": [
     {
@@ -150,6 +156,11 @@
       "title": "Thinking for open models (GLM 5.2: model zai-org/glm-5.2-maas, chat_template_kwargs.enable_thinking, POST https://aiplatform.googleapis.com/v1/projects/…/locations/global/endpoints/openapi/chat/completions) | Gemini Enterprise Agent Platform",
       "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/maas/capabilities/thinking",
       "retrieved_at": "2026-11-05"
+    },
+    {
+      "title": "Create Chat Completion（reasoning_effort：supported by GLM-5.2 and above；enum max/xhigh/high/medium/low/minimal/none；GLM-5.2 下 none/minimal 跳过思考，low/medium 映射为 high，xhigh 映射为 max）| Z.AI Developer Document",
+      "url": "https://docs.z.ai/api-reference/llm/chat-completion.md",
+      "retrieved_at": "2026-12-16"
     }
   ]
 }
