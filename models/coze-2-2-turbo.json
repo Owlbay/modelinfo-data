@@ -1,0 +1,109 @@
+{
+  "id": "coze-2-2-turbo",
+  "object": "model",
+  "created": null,
+  "owned_by": "bytedance",
+  "name": "Coze-2.2-turbo",
+  "api": {
+    "types": [
+      "chat",
+      "messages",
+      "responses"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 1048576,
+    "input": 1048576,
+    "output": 262144
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 3,
+      "output": 15,
+      "cache_read": 0.15,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://docs.volcengine.com/docs/ark/model-list?lang=zh&redirect=1",
+    "verified_at": "2026-12-16"
+  },
+  "providers": [
+    {
+      "id": "bytedance",
+      "model": "coze-2-2-turbo-261215",
+      "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "bytedance",
+      "model": "coze-2-2-turbo-261215",
+      "base_url": "https://ark.cn-beijing.volces.com/api/compatible",
+      "endpoints": {
+        "messages": "POST /v1/messages"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "coze-2-2-turbo-261215"
+  ],
+  "sources": [
+    {
+      "title": "火山方舟模型发布公告",
+      "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-release-announcement",
+      "retrieved_at": "2026-12-16"
+    },
+    {
+      "title": "在线推理标准价",
+      "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-pricing",
+      "retrieved_at": "2026-12-16"
+    },
+    {
+      "title": "模型列表",
+      "url": "https://docs.volcengine.com/docs/ark/model-list?lang=zh&redirect=1",
+      "retrieved_at": "2026-12-16"
+    },
+    {
+      "title": "Messages API",
+      "url": "https://docs.volcengine.com/docs/ark/messages-api?lang=zh",
+      "retrieved_at": "2026-12-16"
+    },
+    {
+      "title": "API 接入示例",
+      "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/web-search",
+      "retrieved_at": "2026-12-16"
+    }
+  ]
+}
