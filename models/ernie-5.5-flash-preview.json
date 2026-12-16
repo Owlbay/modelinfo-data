@@ -30,7 +30,11 @@
   },
   "reasoning": {
     "supported": true,
-    "efforts": []
+    "efforts": [
+      "low",
+      "medium",
+      "high"
+    ]
   },
   "prices": [
     {
@@ -60,7 +64,7 @@
     "knowledge_cutoff": null,
     "description": "Baidu ERNIE-5.5-Flash-Preview text generation model on the Qianfan platform.",
     "docs": "https://cloud.baidu.com/doc/qianfan/s/rmh4stp0j",
-    "verified_at": "2026-11-11"
+    "verified_at": "2026-12-16"
   },
   "providers": [
     {
@@ -70,7 +74,7 @@
       "endpoints": {
         "chat": "POST /v2/chat/completions"
       },
-      "reasoning_param": null
+      "reasoning_param": "reasoning_effort"
     }
   ],
   "aliases": [],
@@ -108,7 +112,7 @@
     {
       "title": "深度思考 | 百度千帆",
       "url": "https://cloud.baidu.com/doc/qianfan-docs/s/Wm95lyynv",
-      "retrieved_at": "2026-11-11"
+      "retrieved_at": "2026-12-16"
     },
     {
       "title": "SDK support — openai (api.sdk only)",
