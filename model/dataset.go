@@ -51,7 +51,7 @@ type File struct {
 	Node jsonx.Node
 }
 
-// ModelFile、VendorFile、ProviderFile 是通过校验的文件及其解析结果。
+// ModelFile、VendorFile、ProviderFile、PlanFile 是通过校验的文件及其解析结果。
 type (
 	ModelFile struct {
 		File
@@ -65,6 +65,10 @@ type (
 		File
 		Provider ProviderInfo
 	}
+	PlanFile struct {
+		File
+		Plan Plan
+	}
 )
 
 // Dataset 是整个数据目录中通过校验的数据（按文件名排序）与引用目录。
@@ -72,15 +76,16 @@ type Dataset struct {
 	Vendors   []VendorFile
 	Providers []ProviderFile
 	Models    []ModelFile
+	Plans     []PlanFile // 没有 plans/ 目录时为空
 	Registry  *Registry
 }
 
-// LoadDir 读取并校验数据目录 dir（含 vendors/、providers/、models/），见 Load。
+// LoadDir 读取并校验数据目录 dir（含 vendors/、providers/、models/，可选 plans/），见 Load。
 func LoadDir(dir string) (*Dataset, Issues) { return Load(os.DirFS(dir)) }
 
 // Load 读取并校验数据目录中的全部文件：JSON 语法、结构与字段顺序、取值规则、文件名等于 id、
 // 引用的厂商与供应商存在、模型 ID 与别名不冲突、文件为标准格式（Format 的输出）。
-// 返回通过校验的数据与全部问题；没有问题时 Issues 为 nil。
+// plans/ 目录可以不存在。返回通过校验的数据与全部问题；没有问题时 Issues 为 nil。
 func Load(fsys fs.FS) (*Dataset, Issues) {
 	ds := &Dataset{Registry: &Registry{Vendors: map[string]bool{}, Providers: map[string]bool{}}}
 	var issues Issues
@@ -153,6 +158,11 @@ func checkFile(ds *Dataset, k Kind, f *File, report func(File, error)) {
 		var p ProviderInfo
 		p, f.Node, err = CheckProvider(f.Raw, ds.Registry)
 		id, add = p.ID, func() { ds.Providers = append(ds.Providers, ProviderFile{*f, p}) }
+	case KindPlan:
+		var pl Plan
+		pl, f.Node, err = CheckPlan(f.Raw, ds.Registry)
+		// 取值规则（ValidatePlan）尚未接入：接在这里，CheckPlan 通过后调用。
+		id, add = pl.ID, func() { ds.Plans = append(ds.Plans, PlanFile{*f, pl}) }
 	default:
 		var m Model
 		m, f.Node, err = CheckModel(f.Raw, ds.Registry)

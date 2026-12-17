@@ -25,6 +25,9 @@ func load(t *testing.T, k model.Kind) *jsonschema.Schema {
 // 仓库中的每个文件都要通过对应的 schema（Go 校验的结论由 model 包的 TestRepoData 保证）。
 func TestRepoDataPassesSchema(t *testing.T) {
 	for _, k := range model.Kinds {
+		if k == model.KindPlan {
+			continue // plan.schema.json 由 T03 接入后去掉
+		}
 		s := load(t, k)
 		files, _ := filepath.Glob(filepath.Join("..", k.Dir(), "*.json"))
 		if len(files) == 0 {
