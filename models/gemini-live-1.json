@@ -1,0 +1,137 @@
+{
+  "id": "gemini-live-1",
+  "object": "model",
+  "created": 1797379200,
+  "owned_by": "google",
+  "name": "Gemini Live 1",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "@google/genai",
+      "google-genai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": 131072,
+    "output": 65536
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "output": [
+      "text",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "minimal",
+      "low",
+      "medium",
+      "high"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.75,
+      "output": 4.5,
+      "cache_read": 0.0375,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-16",
+    "knowledge_cutoff": null,
+    "description": "Real-time conversational model for voice and video sessions with configurable background reasoning.",
+    "docs": "https://aistudio.google.com/docs/models/gemini-live-1.md",
+    "verified_at": "2026-12-17"
+  },
+  "providers": [
+    {
+      "id": "google",
+      "model": "gemini-live-1",
+      "base_url": "wss://generativelanguage.googleapis.com",
+      "endpoints": {
+        "realtime": "WS /v1beta/interactions/live"
+      },
+      "reasoning_param": "generation_config.thinking_level"
+    },
+    {
+      "id": "google",
+      "model": "gemini-live-1",
+      "base_url": "https://generativelanguage.googleapis.com",
+      "endpoints": {
+        "realtime": "POST /v1beta/interactions/{id}:webrtc"
+      },
+      "reasoning_param": "generation_config.thinking_level"
+    },
+    {
+      "id": "google",
+      "model": "gemini-live-1",
+      "base_url": "wss://generativelanguage.googleapis.com",
+      "endpoints": {
+        "realtime": "WS /ws/google.ai.generativelanguage.v1beta.GenerativeService.BidiGenerateContent"
+      },
+      "reasoning_param": "generationConfig.thinkingConfig.thinkingLevel"
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "用于语音和视频会话的实时对话模型，支持配置后台推理强度。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Gemini API release notes: December 16, 2026 launch of Gemini Live 1",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Gemini Live 1: 131,072 input and 65,536 output tokens, paid text rates and implicit caching",
+      "url": "https://aistudio.google.com/docs/models/gemini-live-1.md",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Google Live API: model availability, supported transports, input modes and streaming transcripts",
+      "url": "https://aistudio.google.com/docs/live-api",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Live Interactions: SDK packages, WebSocket and WebRTC paths, tools and generation_config.thinking_level values",
+      "url": "https://aistudio.google.com/docs/live-api/live-interactions",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Gemini Developer API paid tier: USD per million text tokens for input, output and implicit cache reads",
+      "url": "https://aistudio.google.com/docs/pricing#gemini-live-1",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "BidiGenerateContent WebSocket endpoint for Gemini Live 1",
+      "url": "https://aistudio.google.com/docs/live-api/get-started-websocket",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "BidiGenerateContent setup: generationConfig.thinkingConfig.thinkingLevel",
+      "url": "https://aistudio.google.com/docs/live-api/thinking",
+      "retrieved_at": "2026-12-17"
+    }
+  ]
+}
