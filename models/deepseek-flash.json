@@ -97,15 +97,24 @@
         "chat": "POST /chat/completions",
         "responses": "POST /responses"
       },
-      "reasoning_param": null,
-      "reasoning_efforts": [],
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "responses": "reasoning.effort"
+      },
+      "reasoning_efforts": [
+        "none",
+        "low",
+        "high",
+        "max"
+      ],
       "prices": [
         {
           "currency": "CNY",
           "unit": "1M_tokens",
-          "input": 2,
-          "output": 8,
-          "cache_read": 0.04,
+          "input": 1,
+          "output": 4,
+          "cache_read": 0.02,
           "cache_write": null
         }
       ]
@@ -117,15 +126,14 @@
       "endpoints": {
         "messages": "POST /v1/messages"
       },
-      "reasoning_param": null,
-      "reasoning_efforts": [],
+      "reasoning_param": "output_config.effort",
       "prices": [
         {
           "currency": "CNY",
           "unit": "1M_tokens",
-          "input": 2,
-          "output": 8,
-          "cache_read": 0.04,
+          "input": 1,
+          "output": 4,
+          "cache_read": 0.02,
           "cache_write": null
         }
       ]
@@ -138,15 +146,24 @@
         "chat": "POST /chat/completions",
         "responses": "POST /responses"
       },
-      "reasoning_param": null,
-      "reasoning_efforts": [],
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "responses": "reasoning.effort"
+      },
+      "reasoning_efforts": [
+        "none",
+        "low",
+        "high",
+        "max"
+      ],
       "prices": [
         {
           "currency": "CNY",
           "unit": "1M_tokens",
-          "input": 1.6,
-          "output": 6.4,
-          "cache_read": 0.032,
+          "input": 0.8,
+          "output": 3.2,
+          "cache_read": 0.016,
           "cache_write": null
         }
       ]
@@ -158,15 +175,14 @@
       "endpoints": {
         "messages": "POST /v1/messages"
       },
-      "reasoning_param": null,
-      "reasoning_efforts": [],
+      "reasoning_param": "output_config.effort",
       "prices": [
         {
           "currency": "CNY",
           "unit": "1M_tokens",
-          "input": 1.6,
-          "output": 6.4,
-          "cache_read": 0.032,
+          "input": 0.8,
+          "output": 3.2,
+          "cache_read": 0.016,
           "cache_write": null
         }
       ]
@@ -278,8 +294,13 @@
       "retrieved_at": "2026-12-17"
     },
     {
-      "title": "火山方舟在线推理高峰价格",
+      "title": "火山方舟在线推理价格 — DeepSeek-V4.1-Flash 空闲时段单价",
       "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-pricing",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "火山方舟 DeepSeek-V4.1-Flash 模型页 — 调用 ID 与推理参数",
+      "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/deepseek-v4-1-flash",
       "retrieved_at": "2026-12-17"
     }
   ]
