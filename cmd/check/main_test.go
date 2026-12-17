@@ -6,6 +6,8 @@ import (
 	"path/filepath"
 	"strings"
 	"testing"
+
+	"github.com/Owlbay/modelinfo-data/model"
 )
 
 // fixture 把仓库中的一组真实数据复制到临时目录，返回目录与模型文件路径。
@@ -251,5 +253,127 @@ func TestCheckPlanReportsAndFilters(t *testing.T) {
 	code, _, errs = runCheck(t, nil, "--dir", dir, p)
 	if code != 1 || !strings.Contains(errs, "plans/demo-plan.json:") {
 		t.Errorf("只看套餐文件时应报它的问题（退出码 %d）：\n%s", code, errs)
+	}
+}
+
+// stalePlan 是一个最小的套餐：verified_at 与 measured_at 为 2026-12-17，活动价 until 为 2026-12-31，
+// 模型清单里有一行 model 为 null、call_ids 能对上 qwen3.8-max 的 ID（可补映射）。
+const stalePlan = `{
+"id": "demo-plan", "object": "plan", "name": "Demo", "owned_by": "alibaba", "provider": null,
+"kind": "personal", "market": "cn", "url": "https://example.cn/plan",
+"access": {"endpoints": [], "api_key_url": null, "docs_url": null, "usage_url": null, "tools": []},
+"tiers": [{"id": "demo-plan-lite", "name": "Lite", "status": "on_sale",
+  "prices": [
+    {"kind": "list", "currency": "CNY", "amount": 40, "period": "month", "per_seat": false, "condition": null, "until": null},
+    {"kind": "first_month", "currency": "CNY", "amount": 10, "period": "month", "per_seat": false, "condition": "限首次订阅", "until": "2026-12-31"}],
+  "quota": {"unit": "credit", "label": "积分", "approximate": false, "windows": [{"window": "month", "amount": 100}]}}],
+"models": [{"model": null, "label": "Q", "call_ids": ["Qwen3.8-Max"], "tiers": [], "capabilities": [], "evidence": "official_doc", "source": "https://example.cn/plan"}],
+"deductions": [], "rules": [], "measurements": [], "estimates": [],
+"verified_at": "2026-12-17",
+"sources": [{"title": "官方", "url": "https://example.cn/plan", "retrieved_at": "2026-12-17"}]
+}`
+
+// stalePlanFixture 在 fixture 上加 plans/demo-plan.json（标准格式）。
+func stalePlanFixture(t *testing.T) string {
+	t.Helper()
+	dir, _ := fixture(t)
+	raw, err := model.Format(model.KindPlan, []byte(stalePlan))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if err := os.MkdirAll(filepath.Join(dir, "plans"), 0o755); err != nil {
+		t.Fatal(err)
+	}
+	if err := os.WriteFile(filepath.Join(dir, "plans", "demo-plan.json"), raw, 0o644); err != nil {
+		t.Fatal(err)
+	}
+	if code, out, errs := runCheck(t, nil, "--dir", dir); code != 0 {
+		t.Fatalf("夹具应通过校验：\n%s%s", out, errs)
+	}
+	return dir
+}
+
+func TestStaleReports(t *testing.T) {
+	dir := stalePlanFixture(t)
+
+	// 不带 --stale：until 已过期的文件照常通过
+	code, out, errs := runCheck(t, nil, "--dir", dir)
+	if code != 0 || !strings.Contains(out, "校验通过：2 个模型、1 个厂商、1 个供应商、1 个套餐") || errs != "" {
+		t.Fatalf("退出码 %d\n%s%s", code, out, errs)
+	}
+
+	// 有待处理项：退出码仍为 0，每项一行，末行是六类计数，没有 GitHub 注解
+	code, out, errs = runCheck(t, map[string]string{"GITHUB_ACTIONS": "true"}, "--dir", dir, "--stale", "--today", "2027-02-01")
+	if code != 0 || errs != "" {
+		t.Fatalf("退出码 %d\n%s%s", code, out, errs)
+	}
+	for _, w := range []string{
+		"plans/demo-plan.json:",
+		"verified_at：目录层已 46 天未整份核对（2026-12-17）",
+		"tiers[0].prices[1].until：活动价已于 2026-12-31 到期，去官方页面确认后删除或改期",
+		"models[0].model：Q 现在可以对上模型 qwen3.8-max",
+		"\n待处理 3 项：目录层待核对 1、待复测 0、活动到期 1、模型下线 0、可补映射 1、可补推算 0。\n",
+	} {
+		if !strings.Contains(out, w) {
+			t.Errorf("输出缺少 %q\n%s", w, out)
+		}
+	}
+	if strings.Contains(out, "::error") {
+		t.Errorf("--stale 不应输出注解：\n%s", out)
+	}
+
+	// 恰好 45 天、until 当天：只剩可补映射
+	_, out, _ = runCheck(t, nil, "--dir", dir, "--stale", "--today", "2026-12-31")
+	if !strings.Contains(out, "待处理 1 项：目录层待核对 0、待复测 0、活动到期 0、模型下线 0、可补映射 1、可补推算 0。") {
+		t.Errorf("输出：\n%s", out)
+	}
+	// --days 生效
+	_, out, _ = runCheck(t, nil, "--dir", dir, "--stale", "--today", "2026-12-31", "--days", "10")
+	if !strings.Contains(out, "目录层待核对 1") {
+		t.Errorf("--days 没有生效：\n%s", out)
+	}
+
+	// 跟文件名只报这些文件
+	_, out, _ = runCheck(t, nil, "--dir", dir, "--stale", "--today", "2027-02-01", filepath.Join(dir, "models", "qwen3.8-max.json"))
+	if out != "没有待处理的过期项。\n" {
+		t.Errorf("只看模型文件时应没有待处理项：\n%s", out)
+	}
+	_, out, _ = runCheck(t, nil, "--dir", dir, "--stale", "--today", "2027-02-01", filepath.Join(dir, "plans", "demo-plan.json"))
+	if !strings.Contains(out, "待处理 3 项") {
+		t.Errorf("输出：\n%s", out)
+	}
+}
+
+func TestStaleNothingPending(t *testing.T) {
+	// 没有 plans/ 目录
+	dir, _ := fixture(t)
+	code, out, errs := runCheck(t, nil, "--dir", dir, "--stale", "--today", "2099-01-01")
+	if code != 0 || out != "没有待处理的过期项。\n" || errs != "" {
+		t.Fatalf("退出码 %d\n%s%s", code, out, errs)
+	}
+}
+
+func TestStaleUsageErrors(t *testing.T) {
+	dir := stalePlanFixture(t)
+	code, out, errs := runCheck(t, nil, "--dir", dir, "--stale", "--fix")
+	if code != 2 || !strings.Contains(errs, "不能与 --fix 同用") || out != "" {
+		t.Errorf("--stale --fix：退出码 %d\n%s%s", code, out, errs)
+	}
+	code, out, errs = runCheck(t, nil, "--dir", dir, "--stale", "--today", "not-a-date")
+	if code != 2 || !strings.Contains(errs, "--today") || out != "" {
+		t.Errorf("--today 非法：退出码 %d\n%s%s", code, out, errs)
+	}
+	code, _, _ = runCheck(t, nil, "--dir", dir, "--stale", "--days", "-1")
+	if code != 2 {
+		t.Errorf("--days 为负：退出码 %d", code)
+	}
+}
+
+func TestStaleUnreadableData(t *testing.T) {
+	dir := stalePlanFixture(t)
+	edit(t, filepath.Join(dir, "plans", "demo-plan.json"), `"market": "cn"`, `"market": "mars"`)
+	code, out, errs := runCheck(t, nil, "--dir", dir, "--stale", "--today", "2099-01-01")
+	if code != 1 || out != "" || !strings.Contains(errs, "请先运行 go run ./cmd/check") {
+		t.Errorf("退出码 %d\n%s%s", code, out, errs)
 	}
 }
