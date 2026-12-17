@@ -520,6 +520,8 @@ func TestValidatePlanAccepts(t *testing.T) {
 			d.Role, d.Condition, d.Until = "promo", ptr("限时 5 折"), ptr("2020-01-01")
 			p.Deductions = append(p.Deductions, d)
 		}},
+		{"kind 是 tool_membership", func(p *Plan) { p.Kind = "tool_membership" }},
+		{"kind 是 app_membership", func(p *Plan) { p.Kind = "app_membership" }},
 		{"区域代号不是 cn/global 时不比较 market", func(p *Plan) { p.Access.Endpoints[0].Region = ptr("ap-southeast-1") }},
 		{"standard 分档位各一条", func(p *Plan) {
 			d := p.Deductions[1]

@@ -12,7 +12,7 @@ import (
 // 套餐枚举字段的取值范围。新增取值时同时更新 schema/plan.schema.json 与 docs/fields.md。
 // 接入协议 access.endpoints[].protocol 用 APITypes，扣费 deductions[].per 用 Units。
 var (
-	PlanKinds         = []string{"personal", "team", "addon", "tool_membership"}
+	PlanKinds         = []string{"personal", "team", "addon", "tool_membership", "app_membership"}
 	PlanMarkets       = []string{"cn", "global"}
 	PlanTierStatuses  = []string{"on_sale", "renewal_only", "discontinued"} // 也是 tiers 的分段顺序
 	PlanPriceKinds    = []string{"list", "auto_renew", "first_month", "first_purchase", "new_customer", "campaign"}
