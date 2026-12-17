@@ -123,7 +123,8 @@ func TestPlanFixtureValid(t *testing.T) {
 	}
 }
 
-// planNullModels 返回把 models 与第二个档位的 quota 改成 null 的标准格式文档。
+// planNullModels 返回把 models 与第二个档位的 quota 改成 null 的标准格式文档
+// （第二个档位没有额度就不能推算，同时删掉推算项）。
 func planNullModels(t *testing.T) []byte {
 	t.Helper()
 	var m map[string]any
@@ -132,6 +133,7 @@ func planNullModels(t *testing.T) []byte {
 	}
 	m["models"] = nil
 	m["tiers"].([]any)[1].(map[string]any)["quota"] = nil
+	m["estimates"] = []any{}
 	b, err := json.Marshal(m)
 	if err != nil {
 		t.Fatal(err)
@@ -291,7 +293,7 @@ func TestLoadPlans(t *testing.T) {
 	// 文件名不等于 id、格式不标准、形状错误、不是 .json
 	ds, issues = Load(planFS(map[string]string{
 		"other.json":  raw,
-		"indent.json": strings.Replace(strings.Replace(raw, "tencentcloud-general-token-plan\"", "indent\"", 1), "  \"object\"", "    \"object\"", 1),
+		"indent.json": strings.Replace(strings.ReplaceAll(raw, "tencentcloud-general-token-plan", "indent"), "  \"object\"", "    \"object\"", 1),
 		"shape.json":  strings.Replace(strings.Replace(raw, "tencentcloud-general-token-plan\"", "shape\"", 1), "  \"market\": \"cn\",\n", "", 1),
 		"README.md":   "x",
 	}))
@@ -309,5 +311,307 @@ func TestLoadPlans(t *testing.T) {
 	// 只有 indent.json 通过内容检查（格式不标准不影响内容校验）
 	if len(ds.Plans) != 1 || ds.Plans[0].Plan.ID != "indent" {
 		t.Errorf("通过校验的套餐：%v", ds.Plans)
+	}
+}
+
+// basePlan 返回样例套餐的解码结果；每次调用都是新的副本，可以随意修改。
+func basePlan(t *testing.T) Plan {
+	t.Helper()
+	p, err := DecodePlan(canonicalPlan(t))
+	if err != nil {
+		t.Fatal(err)
+	}
+	return p
+}
+
+// TestValidatePlanRules：spec §7 第 2–10 条，每条规则至少一个被拒绝的例子。
+func TestValidatePlanRules(t *testing.T) {
+	if err := ValidatePlan(basePlan(t), nil); err != nil {
+		t.Fatalf("样例应通过：%v", err)
+	}
+	const (
+		lite     = "tencentcloud-general-token-plan-lite"
+		standard = "tencentcloud-general-token-plan-standard"
+	)
+	cases := []struct {
+		name string
+		edit func(p *Plan)
+		want string
+	}{
+		// 2. 基本字段与枚举
+		{"id 非法", func(p *Plan) { p.ID = "Bad_ID" }, "id：只能用小写字母、数字与 -"},
+		{"object 不是 plan", func(p *Plan) { p.Object = "model" }, "object：必须是 plan"},
+		{"name 为空", func(p *Plan) { p.Name = " " }, "name：不能为空"},
+		{"kind 非法", func(p *Plan) { p.Kind = "family" }, "kind：只能是 personal"},
+		{"档位 status 非法", func(p *Plan) { p.Tiers[0].Status = "retired" }, "tiers[0].status：只能是 on_sale"},
+		// 3. 档位
+		{"tiers 为空", func(p *Plan) { p.Tiers = []PlanTier{} }, "tiers：至少一项"},
+		{"档位 ID 前缀不符", func(p *Plan) { p.Tiers[0].ID = "tencentcloud-lite" }, "tiers[0].id：必须以产品 ID 加 - 开头"},
+		{"档位 ID 重复", func(p *Plan) { p.Tiers[1].ID = lite }, "tiers[1].id：" + lite + " 重复"},
+		{"档位名重复", func(p *Plan) { p.Tiers[1].Name = "Lite" }, "tiers[1].name：Lite 重复"},
+		// 3a. 档位状态
+		{"档位分段顺序错", func(p *Plan) { p.Tiers[0].Status = "renewal_only" }, "tiers[1].status：档位按 on_sale、renewal_only、discontinued 的顺序分段"},
+		{"停售档位带实测", func(p *Plan) {
+			p.Tiers[0].Status, p.Tiers[1].Status = "discontinued", "discontinued"
+		}, "measurements[0].tier：档位 " + lite + " 已停售"},
+		{"停售档位带推算", func(p *Plan) { p.Tiers[1].Status = "discontinued" }, "estimates[0].tier：档位 " + standard + " 已停售"},
+		// 3b. 站点
+		{"market 非法", func(p *Plan) { p.Market = "intl" }, "market：只能是 cn、global"},
+		{"端点区域与 market 不符", func(p *Plan) { p.Access.Endpoints[0].Region = ptr("global") }, "access.endpoints[0].region：global 与产品的 market（cn）不符"},
+		// 4. 价格
+		{"价格为负", func(p *Plan) { p.Tiers[0].Prices[0].Amount = -1 }, "tiers[0].prices[0].amount：不能为负"},
+		{"币种不是三位大写", func(p *Plan) { p.Tiers[0].Prices[0].Currency = "cny" }, "tiers[0].prices[0].currency：三位大写币种代码"},
+		{"付款周期非法", func(p *Plan) { p.Tiers[0].Prices[0].Period = "week" }, "tiers[0].prices[0].period：只能是 month"},
+		{"两个 list", func(p *Plan) {
+			p.Tiers[1].Prices = append(p.Tiers[1].Prices, p.Tiers[1].Prices[0])
+			p.Tiers[1].Prices[1].Amount = 99
+		}, "tiers[1].prices[1]：同一 (currency, period, per_seat) 只能有一个标价"},
+		{"list 带 until", func(p *Plan) { p.Tiers[0].Prices[0].Until = ptr("2026-12-31") }, "tiers[0].prices[0].until：标价不能有截止日"},
+		{"list 带条件", func(p *Plan) { p.Tiers[0].Prices[0].Condition = ptr("限新用户") }, "tiers[0].prices[0].condition：标价不能有条件"},
+		{"list 不在最前", func(p *Plan) {
+			ps := p.Tiers[0].Prices
+			ps[0], ps[1] = ps[1], ps[0]
+		}, "tiers[0].prices[1]：标价必须排在其他价格形态之前"},
+		{"campaign 无条件无期限", func(p *Plan) {
+			p.Tiers[0].Prices[1].Kind, p.Tiers[0].Prices[1].Condition, p.Tiers[0].Prices[1].Until = "campaign", nil, nil
+		}, "tiers[0].prices[1]：活动价的 condition 与 until 不能同时为 null"},
+		{"价格形态重复", func(p *Plan) { p.Tiers[0].Prices = append(p.Tiers[0].Prices, p.Tiers[0].Prices[1]) }, "tiers[0].prices[2]：同一 (kind, currency, period, per_seat, condition) 只能出现一次"},
+		{"until 不是日期", func(p *Plan) { p.Tiers[0].Prices[1].Until = ptr("12/31") }, "tiers[0].prices[1].until：日期格式为 YYYY-MM-DD"},
+		// 5. 额度
+		{"windows 为空", func(p *Plan) { p.Tiers[0].Quota.Windows = nil }, "tiers[0].quota.windows：至少一项"},
+		{"windows 乱序", func(p *Plan) {
+			p.Tiers[0].Quota.Windows = []PlanWindow{{"month", 780}, {"5h", 50}}
+		}, "tiers[0].quota.windows[1].window：窗口按 5h、day、week、month、quarter、year、total 的顺序排列"},
+		{"window 重复", func(p *Plan) {
+			p.Tiers[0].Quota.Windows = append(p.Tiers[0].Quota.Windows, PlanWindow{"month", 1})
+		}, "tiers[0].quota.windows[1].window：month 重复"},
+		{"window 非法", func(p *Plan) { p.Tiers[0].Quota.Windows[0].Window = "hour" }, "tiers[0].quota.windows[0].window：只能是 5h"},
+		{"额度单位非法", func(p *Plan) { p.Tiers[0].Quota.Unit = "points" }, "tiers[0].quota.unit：只能是 credit"},
+		{"额度为负", func(p *Plan) { p.Tiers[0].Quota.Windows[0].Amount = -1 }, "tiers[0].quota.windows[0].amount：不能为负"},
+		// 6. 接入
+		{"base_url 不是 https", func(p *Plan) { p.Access.Endpoints[0].BaseURL = "http://api.example.cn" }, "access.endpoints[0].base_url：必须以 https:// 或 wss:// 开头"},
+		{"端点重复", func(p *Plan) { p.Access.Endpoints = append(p.Access.Endpoints, p.Access.Endpoints[0]) }, "access.endpoints[1]：(region, protocol, base_url) 重复"},
+		{"协议非法", func(p *Plan) { p.Access.Endpoints[0].Protocol = ptr("anthropic") }, "access.endpoints[0].protocol：只能是 chat"},
+		{"docs_url 不是 https", func(p *Plan) { p.Access.DocsURL = ptr("http://docs.example") }, "access.docs_url：必须是 https 网址"},
+		{"工具名重复", func(p *Plan) { p.Access.Tools = append(p.Access.Tools, p.Access.Tools[0]) }, "access.tools[1].name：Claude Code 重复"},
+		// 7. 可用模型
+		{"模型 tiers 引用不存在的档位", func(p *Plan) { (*p.Models)[2].Tiers = &[]string{"tencentcloud-general-token-plan-pro"} }, "models[2].tiers[0]：档位 tencentcloud-general-token-plan-pro 不在本文件 tiers 中"},
+		{"模型重复", func(p *Plan) { *p.Models = append(*p.Models, (*p.Models)[0]) }, "models[3]：同一 (label, call_ids, tiers) 只能出现一次"},
+		{"source 不在 sources", func(p *Plan) { (*p.Models)[0].Source = ptr("https://cloud.tencent.com/other") }, "models[0].source：必须是本文件 sources 中的某个 url"},
+		{"非 measured 的 source 为 null", func(p *Plan) { (*p.Models)[0].Source = nil }, "models[0].source：不能为 null"},
+		{"measured 模型无对应实测行", func(p *Plan) { (*p.Models)[2].Tiers = &[]string{standard} }, "models[2].evidence：measured 要求 measurements 中有"},
+		{"measured 带 source", func(p *Plan) { (*p.Models)[2].Source = ptr("https://cloud.tencent.com/act/pro/tokenplan") }, "models[2].source：evidence 为 measured 时必须为 null"},
+		{"能力非法", func(p *Plan) { (*p.Models)[1].Capabilities = []string{"chat"} }, "models[1].capabilities[0]：未知取值 chat"},
+		{"evidence 非法", func(p *Plan) { (*p.Models)[0].Evidence = "blog" }, "models[0].evidence：只能是 official_doc"},
+		// 8. 扣费
+		{"扣费五项全空", func(p *Plan) {
+			d := &p.Deductions[0]
+			d.Input, d.Output, d.CacheRead = nil, nil, nil
+		}, "deductions[0]：input、output、cache_read、cache_write、amount 至少一项不为 null"},
+		{"扣费为负", func(p *Plan) { p.Deductions[0].Output = ptr(-1.0) }, "deductions[0].output：不能为负"},
+		{"扣费 per 非法", func(p *Plan) { p.Deductions[0].Per = "1K_tokens" }, "deductions[0].per：只能是 1M_tokens"},
+		{"1M_tokens 用 amount", func(p *Plan) { p.Deductions[0].Amount = ptr(5.0) }, "deductions[0].amount：per 为 1M_tokens 时"},
+		{"扣费 role 非法", func(p *Plan) { p.Deductions[0].Role = "base" }, "deductions[0].role：只能是 standard、promo、variant"},
+		{"非 promo 的扣费带 until", func(p *Plan) { p.Deductions[0].Until = ptr("2026-12-31") }, "deductions[0].until：只有 role 为 promo 的扣费能有截止日"},
+		{"promo 的 until 不是日期", func(p *Plan) {
+			p.Deductions[0].Role, p.Deductions[0].Until = "promo", ptr("2026-1-1")
+		}, "deductions[0].until：日期格式为 YYYY-MM-DD"},
+		{"扣费 tiers 引用不存在的档位", func(p *Plan) { p.Deductions[1].Tiers = []string{"tencentcloud-general-token-plan-max"} }, "deductions[1].tiers[0]：档位 tencentcloud-general-token-plan-max 不在本文件 tiers 中"},
+		{"扣费 tiers 重复", func(p *Plan) { p.Deductions[1].Tiers = []string{lite, lite} }, "deductions[1].tiers：" + lite + " 重复"},
+		{"扣费行重复", func(p *Plan) {
+			d := p.Deductions[1]
+			d.Input = ptr(1.0)
+			p.Deductions = append(p.Deductions, d)
+		}, "deductions[2]：同一 (label, per, tiers, role, condition) 只能出现一次"},
+		{"同一模型同一档位两条 standard", func(p *Plan) {
+			d := p.Deductions[1]
+			d.Tiers, d.Condition = []string{}, ptr("广州")
+			p.Deductions = append(p.Deductions, d)
+		}, "deductions[2].role：同一 (label, per) 下每个档位至多一条 standard，deductions[1] 已覆盖部分档位"},
+		{"同一档位两条 standard（全部档位在前）", func(p *Plan) {
+			d := p.Deductions[0]
+			d.Tiers, d.Condition = []string{standard}, nil
+			p.Deductions = append(p.Deductions, d)
+		}, "deductions[2].role：同一 (label, per) 下档位 " + standard + " 已被 deductions[0] 的 standard 覆盖"},
+		// 9. 实测
+		{"实测档位不在本文件", func(p *Plan) { p.Measurements[0].Tier = "tencentcloud-general-token-plan-max" }, "measurements[0].tier：档位 tencentcloud-general-token-plan-max 不在本文件 tiers 中"},
+		{"实测档位重复", func(p *Plan) { p.Measurements = append(p.Measurements, p.Measurements[0]) }, "measurements[1].tier：档位 " + lite + " 重复"},
+		{"measured_at 不是日期", func(p *Plan) { p.Measurements[0].MeasuredAt = "20261217" }, "measurements[0].measured_at：日期格式为 YYYY-MM-DD"},
+		{"method 不是日期", func(p *Plan) { p.Measurements[0].Method = "v1" }, "measurements[0].method：日期格式为 YYYY-MM-DD"},
+		{"实测行为空", func(p *Plan) { p.Measurements[0].Entries = []PlanEntry{} }, "measurements[0].entries：至少一项"},
+		{"实测行模型重复", func(p *Plan) {
+			m := &p.Measurements[0]
+			m.Entries = append(m.Entries, m.Entries[0])
+		}, "measurements[0].entries[1].model：deepseek-flash 重复"},
+		{"金额超过两位小数", func(p *Plan) { p.Measurements[0].Entries[0].Scenarios[0].Amount30d = ptr(130.125) }, "measurements[0].entries[0].scenarios[0].amount_30d：最多两位小数"},
+		{"missing_window 但有金额", func(p *Plan) { p.Measurements[0].Entries[0].Flags = []string{"missing_window"} }, "measurements[0].entries[0].amount_30d：带 missing_window 标记时为 null"},
+		{"金额为 null 但无 missing_window", func(p *Plan) {
+			e := &p.Measurements[0].Entries[0]
+			e.Amount30d, e.Binding = nil, nil
+		}, "measurements[0].entries[0].amount_30d：带 missing_window 标记时为 null，否则不能为 null"},
+		{"binding 不在 windows", func(p *Plan) { p.Measurements[0].Entries[0].Binding = ptr("week") }, "measurements[0].entries[0].binding：week 不在该行的 windows 中"},
+		{"binding 金额与行不符", func(p *Plan) { p.Measurements[0].Entries[0].Binding = ptr("5h") }, "measurements[0].entries[0].binding：windows 中 5h 的 amount_30d 必须等于该行的 amount_30d"},
+		{"实测窗口非法", func(p *Plan) { p.Measurements[0].Entries[0].Windows[1].Window = "day" }, "measurements[0].entries[0].windows[1].window：只能是 5h、week、month"},
+		{"命中率超出 0–1", func(p *Plan) { p.Measurements[0].Entries[0].CacheHitRate = ptr(1.5) }, "measurements[0].entries[0].cache_hit_rate：必须在 0–1 之间"},
+		{"情景 until 不是日期", func(p *Plan) { p.Measurements[0].Entries[0].Scenarios[0].Until = ptr("下周") }, "measurements[0].entries[0].scenarios[0].until：日期格式为 YYYY-MM-DD"},
+		{"情景 kind 非法", func(p *Plan) { p.Measurements[0].Entries[0].Scenarios[0].Kind = "sale" }, "measurements[0].entries[0].scenarios[0].kind：只能是 bonus、offpeak、promo"},
+		{"标记非法", func(p *Plan) { p.Measurements[0].Entries[0].Flags = []string{"beta"} }, "measurements[0].entries[0].flags[0]：未知取值 beta"},
+		// 9a. 推算
+		{"推算的锚不是实测档位", func(p *Plan) { p.Estimates[0].Anchor = standard }, "estimates[0].anchor：锚 " + standard + " 必须是 measurements 中的档位"},
+		{"推算档位本身有实测", func(p *Plan) {
+			m := p.Measurements[0]
+			m.Tier = standard
+			p.Measurements = append(p.Measurements, m)
+		}, "estimates[0].tier：档位 " + standard + " 已有实测，删除这一项推算"},
+		{"推算档位不在本文件", func(p *Plan) { p.Estimates[0].Tier = "tencentcloud-general-token-plan-max" }, "estimates[0].tier：档位 tencentcloud-general-token-plan-max 不在本文件 tiers 中"},
+		{"推算 basis 非法", func(p *Plan) { p.Estimates[0].Basis = "price_ratio" }, "estimates[0].basis：只能是 quota_ratio"},
+		{"推算条件不成立：额度单位不同", func(p *Plan) { p.Tiers[1].Quota.Label = "点数" }, "estimates[0]：不满足推算条件：两档的额度单位不同"},
+		{"推算条件不成立：窗口种类不同", func(p *Plan) {
+			p.Tiers[1].Quota.Windows = []PlanWindow{{"5h", 100}, {"month", 1560}}
+		}, "estimates[0]：不满足推算条件：两档的额度窗口种类不同"},
+		{"推算的 factor 与复算不符", func(p *Plan) { p.Estimates[0].Factor = 3 }, "estimates[0].factor：与复算值 2 不符，运行 go run ./cmd/check --fix 重算"},
+		{"推算的 factor 超过四位小数", func(p *Plan) { p.Estimates[0].Factor = 2.00001 }, "estimates[0].factor：最多四位小数"},
+		{"推算金额与复算不符", func(p *Plan) { p.Estimates[0].Entries[0].Amount30d = 80 }, "estimates[0].entries[0].amount_30d：与复算值 78 不符（锚行 39 × factor 2），运行 go run ./cmd/check --fix 重算"},
+		{"推算行模型不在锚那一轮", func(p *Plan) { p.Estimates[0].Entries[0].Model = "minimax-m4-highspeed" }, "estimates[0].entries[0].model：锚 " + lite + " 那一轮没有模型 minimax-m4-highspeed 的实测行"},
+		{"推算币种与锚行不同", func(p *Plan) { p.Estimates[0].Entries[0].Currency = "USD" }, "estimates[0].entries[0].currency：必须与锚行相同（CNY）"},
+		{"推算档位重复", func(p *Plan) { p.Estimates = append(p.Estimates, p.Estimates[0]) }, "estimates[1].tier：档位 " + standard + " 重复"},
+		// 10. 来源
+		{"verified_at 为 null", func(p *Plan) { p.VerifiedAt = nil }, "verified_at：不能为 null"},
+		{"verified_at 不是日期", func(p *Plan) { p.VerifiedAt = ptr("2026-12") }, "verified_at：日期格式为 YYYY-MM-DD"},
+		{"sources 为空", func(p *Plan) { p.Sources = []Source{} }, "sources：至少一条官方来源"},
+		{"来源不是 https", func(p *Plan) { p.Sources[0].URL = "http://cloud.tencent.com/act/pro/tokenplan" }, "sources[0].url：必须是 https 网址"},
+		{"来源是第三方聚合站", func(p *Plan) { p.Sources[0].URL = "https://openrouter.ai/x" }, "sources[0].url：openrouter.ai 是第三方聚合站"},
+		{"retrieved_at 不是日期", func(p *Plan) { p.Sources[0].RetrievedAt = "昨天" }, "sources[0].retrieved_at：日期格式为 YYYY-MM-DD"},
+	}
+	for _, c := range cases {
+		t.Run(c.name, func(t *testing.T) {
+			p := basePlan(t)
+			c.edit(&p)
+			err := ValidatePlan(p, nil)
+			if err == nil || !strings.Contains(err.Error(), c.want) {
+				t.Errorf("应报 %q，得到 %v", c.want, err)
+			}
+		})
+	}
+}
+
+// TestValidatePlanAccepts：不该报错的写法。档位 ID 是否带 -legacy 不校验（D21）；随日期变化的条件不进校验（D20）。
+func TestValidatePlanAccepts(t *testing.T) {
+	cases := []struct {
+		name string
+		edit func(p *Plan)
+	}{
+		{"非在售档位的 ID 不带 -legacy", func(p *Plan) { p.Tiers[1].Status = "renewal_only" }},
+		{"在售档位改为停售并挪到末段，ID 不变", func(p *Plan) {
+			p.Tiers[0].Status = "discontinued"
+			p.Tiers[0], p.Tiers[1] = p.Tiers[1], p.Tiers[0]
+			p.Measurements, p.Estimates = []PlanMeasurement{}, []PlanEstimate{}
+			(*p.Models) = (*p.Models)[:2]
+		}},
+		{"活动价 until 是过去的日期", func(p *Plan) {
+			p.Tiers[0].Prices[1].Until = ptr("2020-01-01")
+			p.Tiers[1].Prices = append(p.Tiers[1].Prices, PlanPrice{Kind: "campaign", Currency: "CNY", Amount: 59, Period: "month", Until: ptr("2020-06-30")})
+		}},
+		{"实测与核对日期很旧", func(p *Plan) {
+			p.Measurements[0].MeasuredAt, p.VerifiedAt = "2020-01-01", ptr("2020-01-01")
+		}},
+		{"promo 扣费 until 已过", func(p *Plan) {
+			d := p.Deductions[0]
+			d.Role, d.Condition, d.Until = "promo", ptr("限时 5 折"), ptr("2020-01-01")
+			p.Deductions = append(p.Deductions, d)
+		}},
+		{"区域代号不是 cn/global 时不比较 market", func(p *Plan) { p.Access.Endpoints[0].Region = ptr("ap-southeast-1") }},
+		{"standard 分档位各一条", func(p *Plan) {
+			d := p.Deductions[1]
+			d.Tiers = []string{"tencentcloud-general-token-plan-standard"}
+			p.Deductions = append(p.Deductions, d)
+		}},
+	}
+	for _, c := range cases {
+		t.Run(c.name, func(t *testing.T) {
+			p := basePlan(t)
+			c.edit(&p)
+			if err := ValidatePlan(p, nil); err != nil {
+				t.Errorf("应通过：%v", err)
+			}
+		})
+	}
+}
+
+// TestLoadPlanCrossFile：spec §7 第 11–14 条（跨文件）。
+func TestLoadPlanCrossFile(t *testing.T) {
+	const (
+		id   = "tencentcloud-general-token-plan"
+		name = id + ".json"
+	)
+	raw := string(canonicalPlan(t))
+	withProvider := strings.Replace(raw, `"provider": null`, `"provider": "tc-plan"`, 1)
+	provider := func(owner string) string {
+		return "{\n  \"id\": \"tc-plan\",\n  \"name\": \"TC Plan\",\n  \"url\": null,\n  \"owned_by\": \"" + owner + "\"\n}\n"
+	}
+	// providerModel 返回以 tc-plan 为供应商、base_url 为 u 的 deepseek-flash 模型
+	providerModel := func(u string) string {
+		return strings.Replace(modelDoc("deepseek-flash", "x", ""), `"providers": [],`, `"providers": [
+    {
+      "id": "tc-plan",
+      "model": "deepseek-flash",
+      "base_url": "`+u+`",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],`, 1)
+	}
+	// 另一个产品：ID 是本产品 ID 的前缀，于是可以写出与本产品相同的档位 ID
+	other := strings.Replace(raw, `"id": "`+id+`",`, `"id": "tencentcloud-general-token",`, 1)
+	cases := []struct {
+		name  string
+		files map[string]string // 路径 → 内容，覆盖 planFS 的默认文件
+		want  string            // 空表示应通过
+	}{
+		{"全部通过", map[string]string{"plans/" + name: raw}, ""},
+		{"引用不存在的厂商", map[string]string{"plans/" + name: strings.Replace(raw, `"owned_by": "tencent"`, `"owned_by": "ghost"`, 1)},
+			"plans/" + name + ":5: owned_by：厂商 ghost 不存在"},
+		{"引用不存在的供应商", map[string]string{"plans/" + name: withProvider},
+			"plans/" + name + ":6: provider：供应商 tc-plan 不存在"},
+		{"供应商归属与套餐不同", map[string]string{"plans/" + name: withProvider, "providers/tc-plan.json": provider("x")},
+			"provider：供应商 tc-plan 的 owned_by（x）必须与套餐的 owned_by（tencent）相同"},
+		{"引用不存在的模型", map[string]string{"plans/" + name: strings.Replace(raw, `"model": "minimax-m4-highspeed"`, `"model": "minimax-m9"`, 1)},
+			"models[1].model：模型 minimax-m9 不存在"},
+		{"实测行引用不存在的模型", map[string]string{"plans/" + name: strings.ReplaceAll(raw, `"deepseek-flash"`, `"deepseek-ghost"`)},
+			"measurements[0].entries[0].model：模型 deepseek-ghost 不存在"},
+		{"引用别名", map[string]string{
+			"plans/" + name:                    strings.Replace(raw, `"model": "minimax-m4-highspeed"`, `"model": "mm-fast"`, 2),
+			"models/minimax-m4-highspeed.json": modelDoc("minimax-m4-highspeed", "x", `"mm-fast"`)},
+			"deductions[0].model：mm-fast 是别名，改用规范 ID minimax-m4-highspeed"},
+		{"档位 ID 跨文件重复", map[string]string{"plans/" + name: raw, "plans/tencentcloud-general-token.json": other},
+			"plans/tencentcloud-general-token.json:30: tiers[0].id：档位 ID " + id + "-lite 全仓库唯一，已出现在 plans/" + name},
+		{"档位 ID 等于产品 ID", map[string]string{"plans/" + name: raw,
+			"plans/tencentcloud-general-token.json": strings.ReplaceAll(other, id+"-standard", id)},
+			"tiers[1].id：档位 ID " + id + " 与产品 plans/" + name + " 的 ID 相同"},
+		{"供应商端点在套餐里", map[string]string{"plans/" + name: withProvider, "providers/tc-plan.json": provider("tencent"),
+			"models/deepseek-flash.json": providerModel("https://api.example.cn/anthropic")}, ""},
+		{"供应商端点不在套餐里", map[string]string{"plans/" + name: withProvider, "providers/tc-plan.json": provider("tencent"),
+			"models/deepseek-flash.json": providerModel("https://api.example.cn/v1")},
+			"models/deepseek-flash.json:44: providers[0].base_url：tc-plan 是套餐供应商，base_url https://api.example.cn/v1 必须出现在引用它的套餐（plans/" + name + "）的 access.endpoints 中"},
+		{"没有套餐引用的供应商不查端点", map[string]string{"plans/" + name: raw, "providers/tc-plan.json": provider("tencent"),
+			"models/deepseek-flash.json": providerModel("https://api.example.cn/v1")}, ""},
+	}
+	for _, c := range cases {
+		t.Run(c.name, func(t *testing.T) {
+			fsys := planFS(nil)
+			for p, doc := range c.files {
+				fsys[p] = &fstest.MapFile{Data: []byte(doc)}
+			}
+			_, issues := Load(fsys)
+			got := ""
+			if issues != nil {
+				got = issues.Error()
+			}
+			if c.want == "" && got != "" || c.want != "" && !strings.Contains(got, c.want) {
+				t.Errorf("应报 %q，得到：\n%s", c.want, got)
+			}
+		})
 	}
 }

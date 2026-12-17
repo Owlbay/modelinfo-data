@@ -120,6 +120,19 @@ func Load(fsys fs.FS) (*Dataset, Issues) {
 		}
 	}
 	ds.Registry.Names = NewNames(all)
+	// 供应商归属（供套餐的 provider 检查）；解析不了的供应商文件自身会报错，这里跳过
+	ds.Registry.ProviderOwners = map[string]string{}
+	for _, f := range files[KindProvider] {
+		var v ProviderInfo
+		if strict(f.Raw, &v) != nil {
+			continue
+		}
+		owner := ""
+		if v.OwnedBy != nil {
+			owner = *v.OwnedBy
+		}
+		ds.Registry.ProviderOwners[strings.TrimSuffix(path.Base(f.Path), ".json")] = owner
+	}
 
 	for _, k := range Kinds {
 		for _, f := range files[k] {
@@ -130,6 +143,7 @@ func Load(fsys fs.FS) (*Dataset, Issues) {
 		}
 	}
 	issues = append(issues, checkSiteHosts(ds)...)
+	issues = append(issues, checkPlans(ds)...)
 	slices.SortStableFunc(issues, func(a, b Issue) int {
 		if c := strings.Compare(a.File, b.File); c != 0 {
 			return c
@@ -161,7 +175,6 @@ func checkFile(ds *Dataset, k Kind, f *File, report func(File, error)) {
 	case KindPlan:
 		var pl Plan
 		pl, f.Node, err = CheckPlan(f.Raw, ds.Registry)
-		// 取值规则（ValidatePlan）尚未接入：接在这里，CheckPlan 通过后调用。
 		id, add = pl.ID, func() { ds.Plans = append(ds.Plans, PlanFile{*f, pl}) }
 	default:
 		var m Model
@@ -291,6 +304,62 @@ func checkSiteHosts(ds *Dataset) Issues {
 					out = append(out, Issue{File: pf.Path, Path: fmt.Sprintf("sites[%d].hosts[%d]", i, j), Msg: fmt.Sprintf("没有模型以 %s 为 base_url 主机调用供应商 %s", h, pf.Provider.ID)})
 				}
 			}
+		}
+	}
+	return out
+}
+
+// checkPlans 检查套餐的跨文件规则（spec §7 第 13、14 条），只看通过单文件校验的套餐：
+// 档位 ID 全仓库唯一且不等于任何产品 ID；以套餐供应商（至少有一个套餐的 provider 是它）为 providers[].id 的模型，
+// 其 base_url 出现在引用该供应商的套餐的 access.endpoints 中。
+func checkPlans(ds *Dataset) Issues {
+	var out Issues
+	issue := func(f File, at, msg string, args ...any) {
+		out = append(out, Issue{File: f.Path, Line: jsonx.Locate(f.Raw, at), Path: at, Msg: fmt.Sprintf(msg, args...)})
+	}
+	products := map[string]string{} // 产品 ID → 文件
+	tiers := map[string][]string{}  // 档位 ID → 所在文件
+	for _, pf := range ds.Plans {
+		products[pf.Plan.ID] = pf.Path
+		for _, t := range pf.Plan.Tiers {
+			tiers[t.ID] = append(tiers[t.ID], pf.Path)
+		}
+	}
+	for _, pf := range ds.Plans {
+		for i, t := range pf.Plan.Tiers {
+			at := fmt.Sprintf("tiers[%d].id", i)
+			if f, ok := products[t.ID]; ok {
+				issue(pf.File, at, "档位 ID %s 与产品 %s 的 ID 相同", t.ID, f)
+			}
+			if others := othersThan(tiers[t.ID], pf.Path); len(others) > 0 {
+				issue(pf.File, at, "档位 ID %s 全仓库唯一，已出现在 %s", t.ID, strings.Join(others, "、"))
+			}
+		}
+	}
+
+	// 套餐供应商 → 引用它的套餐文件与这些套餐的全部 base_url
+	plansOf := map[string][]string{}
+	urls := map[string]map[string]bool{}
+	for _, pf := range ds.Plans {
+		if pf.Plan.Provider == nil {
+			continue
+		}
+		id := *pf.Plan.Provider
+		plansOf[id] = append(plansOf[id], pf.Path)
+		if urls[id] == nil {
+			urls[id] = map[string]bool{}
+		}
+		for _, e := range pf.Plan.Access.Endpoints {
+			urls[id][e.BaseURL] = true
+		}
+	}
+	for _, mf := range ds.Models {
+		for i, pv := range mf.Model.Providers {
+			if plansOf[pv.ID] == nil || urls[pv.ID][pv.BaseURL] {
+				continue
+			}
+			issue(mf.File, fmt.Sprintf("providers[%d].base_url", i), "%s 是套餐供应商，base_url %s 必须出现在引用它的套餐（%s）的 access.endpoints 中",
+				pv.ID, pv.BaseURL, strings.Join(plansOf[pv.ID], "、"))
 		}
 	}
 	return out

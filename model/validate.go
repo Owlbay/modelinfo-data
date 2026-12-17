@@ -51,13 +51,17 @@ func Decode(data []byte) (Model, jsonx.Node, error) {
 	return m, n, nil
 }
 
-// Registry 是校验引用所需的目录：模型厂商与供应商的 ID，以及（可选的）模型 ID 与别名的占用情况。
+// Registry 是校验引用所需的目录：模型厂商与供应商的 ID，以及（可选的）模型 ID 与别名的占用情况、供应商归属。
 type Registry struct {
 	Vendors   map[string]bool
 	Providers map[string]bool
 	// Names 是模型 ID 与别名共用的命名空间：名字 → 用它作 ID 或别名的模型 ID。
-	// 为 nil 时 Validate 不检查别名冲突；用 NewNames 从全部模型构建。
+	// 名字是规范 ID 当且仅当列表含它自身；否则它是列表中模型的别名。
+	// 为 nil 时 Validate 不检查别名冲突、ValidatePlan 不检查模型引用；用 NewNames 从全部模型构建。
 	Names map[string][]string
+	// ProviderOwners 是供应商 ID → owned_by（null 时为空串），供 ValidatePlan 检查套餐供应商的归属；
+	// 不在其中的供应商（含为 nil 时）不检查归属。
+	ProviderOwners map[string]string
 }
 
 // NewNames 从全部模型构建 Registry.Names。
