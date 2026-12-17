@@ -71,7 +71,7 @@
     "knowledge_cutoff": null,
     "description": "It is now served by DeepSeek-V4.1-Flash-1214, and the calling method remains unchanged.",
     "docs": "https://api-docs.deepseek.com/quick_start/pricing",
-    "verified_at": "2026-12-16"
+    "verified_at": "2026-12-17"
   },
   "providers": [
     {
@@ -88,6 +88,104 @@
         "chat": "reasoning_effort",
         "responses": "reasoning.effort"
       }
+    },
+    {
+      "id": "bytedance",
+      "model": "deepseek-v4-1-flash-261214",
+      "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "responses": "reasoning.effort"
+      },
+      "reasoning_efforts": [
+        "none",
+        "low",
+        "high",
+        "max"
+      ],
+      "prices": [
+        {
+          "currency": "CNY",
+          "unit": "1M_tokens",
+          "input": 1,
+          "output": 4,
+          "cache_read": 0.02,
+          "cache_write": null
+        }
+      ]
+    },
+    {
+      "id": "bytedance",
+      "model": "deepseek-v4-1-flash-261214",
+      "base_url": "https://ark.cn-beijing.volces.com/api/compatible",
+      "endpoints": {
+        "messages": "POST /v1/messages"
+      },
+      "reasoning_param": "output_config.effort",
+      "prices": [
+        {
+          "currency": "CNY",
+          "unit": "1M_tokens",
+          "input": 1,
+          "output": 4,
+          "cache_read": 0.02,
+          "cache_write": null
+        }
+      ]
+    },
+    {
+      "id": "bytedance",
+      "model": "deepseek-v4-1-flash-economy-261214",
+      "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "responses": "reasoning.effort"
+      },
+      "reasoning_efforts": [
+        "none",
+        "low",
+        "high",
+        "max"
+      ],
+      "prices": [
+        {
+          "currency": "CNY",
+          "unit": "1M_tokens",
+          "input": 0.8,
+          "output": 3.2,
+          "cache_read": 0.016,
+          "cache_write": null
+        }
+      ]
+    },
+    {
+      "id": "bytedance",
+      "model": "deepseek-v4-1-flash-economy-261214",
+      "base_url": "https://ark.cn-beijing.volces.com/api/compatible",
+      "endpoints": {
+        "messages": "POST /v1/messages"
+      },
+      "reasoning_param": "output_config.effort",
+      "prices": [
+        {
+          "currency": "CNY",
+          "unit": "1M_tokens",
+          "input": 0.8,
+          "output": 3.2,
+          "cache_read": 0.016,
+          "cache_write": null
+        }
+      ]
     }
   ],
   "aliases": [
@@ -179,6 +277,31 @@
       "title": "SDK support — @ai-sdk/anthropic (api.sdk only)",
       "url": "https://ai-sdk.dev/providers/ai-sdk-providers/anthropic",
       "retrieved_at": "2026-10-13"
+    },
+    {
+      "title": "火山方舟模型发布公告 — DeepSeek 1214",
+      "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-release-announcement",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "火山方舟模型列表与协议支持",
+      "url": "https://docs.volcengine.com/docs/ark/model-list?lang=zh&redirect=1",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "火山方舟北京区请求路径",
+      "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/web-search",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "火山方舟在线推理价格 — DeepSeek-V4.1-Flash 空闲时段单价",
+      "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-pricing",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "火山方舟 DeepSeek-V4.1-Flash 模型页 — 调用 ID 与推理参数",
+      "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/deepseek-v4-1-flash",
+      "retrieved_at": "2026-12-17"
     }
   ]
 }
