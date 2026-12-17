@@ -111,3 +111,145 @@ func TestEscape(t *testing.T) {
 		t.Fatal(got)
 	}
 }
+
+// planDoc 是 qwen3.8-max 上的一个套餐（两个档位、一项推算），键顺序合法，缩进不标准；经 --fix 得到标准格式。
+const planDoc = `{
+"id": "demo-plan",
+"object": "plan",
+"name": "演示套餐",
+"owned_by": "alibaba",
+"provider": null,
+"kind": "personal",
+"market": "cn",
+"url": "https://example.com/plan",
+"access": {"endpoints": [], "api_key_url": null, "docs_url": null, "usage_url": null, "tools": []},
+"tiers": [
+  {"id": "demo-plan-lite", "name": "Lite", "status": "on_sale",
+   "prices": [{"kind": "list", "currency": "CNY", "amount": 39, "period": "month", "per_seat": false, "condition": null, "until": null}],
+   "quota": {"unit": "credit", "label": "积分", "approximate": false, "windows": [{"window": "month", "amount": 780}]}},
+  {"id": "demo-plan-standard", "name": "Standard", "status": "on_sale",
+   "prices": [{"kind": "list", "currency": "CNY", "amount": 79, "period": "month", "per_seat": false, "condition": null, "until": null}],
+   "quota": {"unit": "credit", "label": "积分", "approximate": false, "windows": [{"window": "month", "amount": 1560}]}}
+],
+"models": null,
+"deductions": [],
+"rules": [],
+"measurements": [
+  {"tier": "demo-plan-lite", "measured_at": "2026-12-17", "method": "2026-12-15",
+   "client": "Example CLI 1.0", "period": null, "verification": null, "note": null,
+   "entries": [
+     {"model": "qwen3.8-max", "condition": null, "currency": "CNY", "amount_30d": 39,
+      "other_states": [], "scenarios": [],
+      "windows": [{"window": "month", "amount": 39, "amount_30d": 39}],
+      "binding": "month", "intervals": 3, "cache_hit_rate": null, "max_change": null,
+      "flags": [], "note": null}
+   ]}
+],
+"estimates": [
+  {"tier": "demo-plan-standard", "anchor": "demo-plan-lite", "basis": "quota_ratio",
+   "factor": 2, "note": null, "entries": [{"model": "qwen3.8-max", "currency": "CNY", "amount_30d": 78}]}
+],
+"verified_at": "2026-12-17",
+"sources": [{"title": "官方定价页", "url": "https://example.com/plan", "retrieved_at": "2026-12-15"}]
+}`
+
+// planFixture 在 fixture 之上放入 demo-plan，并用 --fix 改写为标准格式，返回目录与套餐文件路径。
+func planFixture(t *testing.T) (string, string) {
+	t.Helper()
+	dir, _ := fixture(t)
+	p := filepath.Join(dir, "plans", "demo-plan.json")
+	if err := os.MkdirAll(filepath.Dir(p), 0o755); err != nil {
+		t.Fatal(err)
+	}
+	if err := os.WriteFile(p, []byte(planDoc), 0o644); err != nil {
+		t.Fatal(err)
+	}
+	if code, out, errs := runCheck(t, nil, "--fix", "--dir", dir); code != 0 || !strings.Contains(out, "已改写 plans/demo-plan.json") {
+		t.Fatalf("--fix 应把套餐改写为标准格式（退出码 %d）：\n%s%s", code, out, errs)
+	}
+	return dir, p
+}
+
+func TestCheckPlanPasses(t *testing.T) {
+	dir, _ := planFixture(t)
+	code, out, errs := runCheck(t, nil, "--dir", dir)
+	if code != 0 || !strings.Contains(out, "校验通过：2 个模型、1 个厂商、1 个供应商、1 个套餐。") {
+		t.Fatalf("退出码 %d\n%s%s", code, out, errs)
+	}
+	// 没有 plans/ 时计 0 个套餐
+	dir, _ = fixture(t)
+	_, out, _ = runCheck(t, nil, "--dir", dir)
+	if !strings.Contains(out, "0 个套餐。") {
+		t.Fatalf("没有 plans/ 时应计 0 个套餐：%s", out)
+	}
+}
+
+func TestCheckPlanFix(t *testing.T) {
+	dir, p := planFixture(t)
+	want, _ := os.ReadFile(p)
+	// 把 id 移到 object 之后，打乱键顺序
+	edit(t, p, `"object": "plan",`, `"object": "plan", "id": "demo-plan",`)
+	edit(t, p, `  "id": "demo-plan",
+`, "")
+	code, _, errs := runCheck(t, nil, "--dir", dir)
+	if code != 1 || !strings.Contains(errs, "--fix") {
+		t.Fatalf("打乱键顺序后应报格式问题（退出码 %d）：\n%s", code, errs)
+	}
+	code, out, errs := runCheck(t, nil, "--fix", "--dir", dir)
+	if code != 0 || !strings.Contains(out, "已改写 plans/demo-plan.json") || !strings.Contains(out, "已改写 1 个文件") {
+		t.Fatalf("--fix 后应通过（退出码 %d）：\n%s%s", code, out, errs)
+	}
+	if got, _ := os.ReadFile(p); !bytes.Equal(got, want) {
+		t.Fatalf("--fix 应还原为标准格式：\n%s", got)
+	}
+	_, out, _ = runCheck(t, nil, "--fix", "--dir", dir)
+	if !strings.Contains(out, "已改写 0 个文件") {
+		t.Fatalf("第二次 --fix 应改写 0 个文件：\n%s", out)
+	}
+}
+
+func TestCheckPlanRecalc(t *testing.T) {
+	dir, p := planFixture(t)
+	// 锚档位额度翻倍：推算值与复算不符
+	edit(t, p, `"amount": 780`, `"amount": 1560`)
+	code, _, errs := runCheck(t, nil, "--dir", dir)
+	if code != 1 || !strings.Contains(errs, "复算") || !strings.Contains(errs, "go run ./cmd/check --fix") {
+		t.Fatalf("应报与复算不符并提示 --fix（退出码 %d）：\n%s", code, errs)
+	}
+	code, out, errs := runCheck(t, nil, "--fix", "--dir", dir)
+	if code != 0 || !strings.Contains(out, "已改写 plans/demo-plan.json") {
+		t.Fatalf("--fix 后应通过（退出码 %d）：\n%s%s", code, out, errs)
+	}
+	raw, _ := os.ReadFile(p)
+	if !strings.Contains(string(raw), `"factor": 1,`) || !strings.Contains(string(raw), `"amount_30d": 39`) {
+		t.Fatalf("factor 应减半为 1：\n%s", raw)
+	}
+	_, out, _ = runCheck(t, nil, "--fix", "--dir", dir)
+	if !strings.Contains(out, "已改写 0 个文件") {
+		t.Fatalf("第二次 --fix 应改写 0 个文件：\n%s", out)
+	}
+}
+
+func TestCheckPlanReportsAndFilters(t *testing.T) {
+	dir, p := planFixture(t)
+	m := filepath.Join(dir, "models", "qwen3.8-max.json")
+	edit(t, p, `"owned_by": "alibaba"`, `"owned_by": "nobody"`)
+	code, out, errs := runCheck(t, map[string]string{"GITHUB_ACTIONS": "true"}, "--dir", dir)
+	if code != 1 {
+		t.Fatalf("退出码 %d，应为 1", code)
+	}
+	if !strings.Contains(errs, "plans/demo-plan.json:") || !strings.Contains(errs, "owned_by") {
+		t.Errorf("应报告 plans/demo-plan.json 的行号与字段：\n%s", errs)
+	}
+	if !strings.Contains(out, "::error file=plans/demo-plan.json,line=") {
+		t.Errorf("应输出 GitHub 注解：\n%s", out)
+	}
+	// 只传模型文件：看不到套餐的问题；只传套餐文件：看得到
+	if code, _, errs := runCheck(t, nil, "--dir", dir, m); code != 0 {
+		t.Errorf("只看模型文件时应通过（退出码 %d）：\n%s", code, errs)
+	}
+	code, _, errs = runCheck(t, nil, "--dir", dir, p)
+	if code != 1 || !strings.Contains(errs, "plans/demo-plan.json:") {
+		t.Errorf("只看套餐文件时应报它的问题（退出码 %d）：\n%s", code, errs)
+	}
+}
