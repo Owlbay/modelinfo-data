@@ -168,6 +168,23 @@ func TestStaleEstimate(t *testing.T) {
 		t.Errorf("应建议 standard 为锚：%s", m)
 	}
 
+	// 按比值而不是差选锚：想要 400，候选 100 与 1000，差分别是 300、600，比值是 4 倍、2.5 倍，应选 1000
+	ds = staleDS(t, func(p *Plan) {
+		addTier(p, "pro", "on_sale", 400)
+		for i, amt := range []float64{100, 1000} {
+			p.Tiers[i].Quota = &PlanQuota{Unit: "credit", Label: "积分", Windows: []PlanWindow{{Window: "month", Amount: amt}}}
+		}
+		m := p.Measurements[0]
+		m.Tier = p.Tiers[1].ID
+		p.Measurements = append(p.Measurements, m)
+		p.Estimates = nil
+	})
+	items = StalePlans(ds, today, PlanStaleDays)
+	wantPaths(t, items, StaleEstimate, "tiers[2].id")
+	if m := items[0].Msg; !strings.Contains(m, "建议以 tencentcloud-general-token-plan-standard 为锚") {
+		t.Errorf("比值更近的应是 standard（1000）：%s", m)
+	}
+
 	// 停售的档位不报
 	ds = staleDS(t, func(p *Plan) { addTier(p, "pro", "discontinued", 3120) })
 	wantPaths(t, StalePlans(ds, today, PlanStaleDays), StaleEstimate)

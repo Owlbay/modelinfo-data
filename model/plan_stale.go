@@ -187,7 +187,7 @@ func unestimatedTiers(p Plan) []PlanTier {
 }
 
 // suggestAnchor 在有实测的档位里找满足推算条件（canEstimate）的锚，多个时取 30 天有效额度最接近的一档
-// （差的绝对值最小，并列取实测里靠前的）；没有则返回空串。
+// （比值的对数绝对值 |ln(a/want)| 最小，并列取实测里靠前的）；没有则返回空串。
 func suggestAnchor(p Plan, tier string) string {
 	want, _, ok := PlanQuota30(planTier(p, tier).Quota)
 	if !ok {
@@ -199,7 +199,7 @@ func suggestAnchor(p Plan, tier string) string {
 			continue
 		}
 		a, _, _ := PlanQuota30(planTier(p, m.Tier).Quota)
-		if d := math.Abs(a - want); d < bestDiff {
+		if d := math.Abs(math.Log(a / want)); d < bestDiff {
 			best, bestDiff = m.Tier, d
 		}
 	}
