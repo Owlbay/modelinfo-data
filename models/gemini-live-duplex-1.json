@@ -1,0 +1,106 @@
+{
+  "id": "gemini-live-duplex-1",
+  "object": "model",
+  "created": 1797379200,
+  "owned_by": "google",
+  "name": "Gemini Live Duplex 1",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "@google/genai",
+      "google-genai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio",
+      "video"
+    ],
+    "output": [
+      "text",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high"
+    ]
+  },
+  "prices": [],
+  "features": [
+    "tools",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-16",
+    "knowledge_cutoff": null,
+    "description": "Full-duplex model for continuous two-way audio and live video on the Live Interactions API.",
+    "docs": "https://aistudio.google.com/docs/models/gemini-live-duplex-1.md",
+    "verified_at": "2026-12-17"
+  },
+  "providers": [
+    {
+      "id": "google",
+      "model": "gemini-live-duplex-1",
+      "base_url": "wss://generativelanguage.googleapis.com",
+      "endpoints": {
+        "realtime": "WS /v1beta/interactions/live"
+      },
+      "reasoning_param": "generation_config.thinking_level"
+    },
+    {
+      "id": "google",
+      "model": "gemini-live-duplex-1",
+      "base_url": "https://generativelanguage.googleapis.com",
+      "endpoints": {
+        "realtime": "POST /v1beta/interactions/{id}:webrtc"
+      },
+      "reasoning_param": "generation_config.thinking_level"
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "通过 Live Interactions API 支持连续双向语音与实时视频的全双工模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Gemini API release notes: December 16, 2026 launch of Gemini Live Duplex 1",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Gemini Live Duplex 1: automatic context compaction, audio and video sessions plus separate thinking charges",
+      "url": "https://aistudio.google.com/docs/models/gemini-live-duplex-1.md",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Google Live API: model availability, supported transports, input modes and streaming transcripts",
+      "url": "https://aistudio.google.com/docs/live-api",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Live Interactions: SDK packages, WebSocket and WebRTC paths, tools and generation_config.thinking_level values",
+      "url": "https://aistudio.google.com/docs/live-api/live-interactions",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Gemini Developer API paid tier: session minutes plus thinking tokens",
+      "url": "https://aistudio.google.com/docs/pricing#gemini-live-duplex-1",
+      "retrieved_at": "2026-12-17"
+    }
+  ]
+}
