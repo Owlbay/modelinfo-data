@@ -1,0 +1,98 @@
+{
+  "id": "d1.2",
+  "object": "model",
+  "created": 1794787200,
+  "owned_by": "liquid",
+  "name": "d1.2",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": [
+      "@typesafe-ai/sdk",
+      "typesafe-sdk"
+    ]
+  },
+  "limits": {
+    "context": 65536,
+    "input": 65536,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.02,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-16",
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://docs.liquid.ai/lfm/models/d1",
+    "verified_at": "2026-12-17"
+  },
+  "providers": [
+    {
+      "id": "liquid",
+      "model": "d1.2",
+      "base_url": "https://api.liquid.ai",
+      "endpoints": {
+        "systemone": "POST /decisions/v1/systemone"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "sources": [
+    {
+      "title": "Liquid API models: hosted decision model IDs, inputs, context and availability",
+      "url": "https://docs.liquid.ai/api/models",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Deprecated API Models: d1, d1.1 and d1-ultra still served, d1.2-ultra not deprecated",
+      "url": "https://docs.liquid.ai/lfm/help/deprecations",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Hosted d1 Models: per-question input limits, prices and migration of Noul, Choice and Score requests",
+      "url": "https://docs.liquid.ai/lfm/models/d1",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Decisions: System One endpoint, probability scores and TypeSafe SDKs for basic text questions",
+      "url": "https://docs.liquid.ai/api/guides/decisions",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Liquid API pricing: input and output rates per million tokens",
+      "url": "https://www.liquid.ai/pricing?view=api",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Liquid AI: d1.2 launch and input modalities (2026-11-16)",
+      "url": "https://www.liquid.ai/blog/d1-2",
+      "retrieved_at": "2026-12-17"
+    }
+  ]
+}
