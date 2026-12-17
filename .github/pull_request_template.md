@@ -14,7 +14,9 @@
 
 - [ ] 每个新增或修改的数值都能在上面的**官方来源**中找到；查不到的写了 `null` / `[]`，没有推算或填 0
 - [ ] 价格只列官方币种，没有汇率换算，取的是标准价
-- [ ] 已更新 `sources[].retrieved_at` 与 `info.verified_at`
+- [ ] 已更新 `sources[].retrieved_at` 与 `info.verified_at`（套餐：局部更新只改所用页面的 `sources[].retrieved_at`，整份核对才改 `verified_at`）
+- [ ] 套餐：改了额度或扣费表时已处理该产品的实测与推算（或说明由维护者处理）
+- [ ] 套餐：同一出售方的其他产品是否需要同样的改动，已确认
 - [ ] 本地跑过 `go run ./cmd/check --fix` 且通过（没有 Go 环境可不勾，看 CI 结果）
 - [ ] 这个 PR 只包含一类改动
 
