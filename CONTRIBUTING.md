@@ -2,7 +2,7 @@
 
 感谢你帮忙维护 ModelInfo 的数据！本仓库是 [modelinfo.dev](https://modelinfo.dev) 与 `https://modelinfo.dev/v1/models` 的**唯一数据来源**：PR 合并到 `main` 后会自动导入线上。
 
-> **English summary** — This repo is the single source of truth for modelinfo.dev. One JSON file per model in `models/`, vendors in `vendors/`, API providers in `providers/`. Every value must be found on an **official vendor/provider page** listed in `sources`; third-party aggregators (OpenRouter, Artificial Analysis, Wikipedia, …) don't count. If the official page doesn't say, write `null` (or `[]`) — never guess, never fill in 0. Prices are listed in every currency the vendor officially publishes, primary currency first, never converted. Plans (Token Plan, Coding Plan, subscriptions) live in `plans/`, one file per product, under the same official-source rule; third-party comparison tables are leads only. The `measurements[]` and `estimates[]` sections are maintained by the maintainers. Before opening a PR run `go run ./cmd/check --fix` (Go 1.23+) and keep one kind of change per PR. Field reference: [docs/fields.md](docs/fields.md). Issues and PRs in English are welcome.
+> **English summary** — This repo is the single source of truth for modelinfo.dev. One JSON file per model in `models/`, vendors in `vendors/`, API providers in `providers/`. Every value must be found on an **official vendor/provider page** listed in `sources`; third-party aggregators (OpenRouter, Artificial Analysis, Wikipedia, …) don't count. If the official page doesn't say, write `null` (or `[]`) — never guess, never fill in 0. Prices are listed in every currency the vendor officially publishes, primary currency first, never converted. Plans (Token Plan, Coding Plan, subscriptions) live in `plans/`, one file per product, under the same official-source rule; third-party comparison tables are leads only. The `measurements[]` section is exported by the maintainers from an internal evaluation ledger and must not be hand-edited (open an issue if a measurement looks wrong); `estimates[]` is generated from it by `go run ./cmd/check --fix`. Before opening a PR run `go run ./cmd/check --fix` (Go 1.23+) and keep one kind of change per PR. Field reference: [docs/fields.md](docs/fields.md). Issues and PRs in English are welcome.
 
 ## 目录
 
@@ -18,7 +18,7 @@
 ## 基本原则
 
 1. **每个数值都能在 `sources` 列出的官方页面找到。** 来源必须是模型厂商或供应商的官方页面，第三方聚合站不算。
-   - **例外（套餐）**：`plans/` 里的 `measurements[]`（团队实测）与 `estimates[]`（按额度比例推算）由维护团队维护，依据是公开的方法文档 [docs/plan-quota.md](docs/plan-quota.md)，数值在官方页面上找不到。外部 PR 不新增、不删除这两段的内容；但你改了档位 `quota` 后 `go run ./cmd/check --fix` 重算出的推算数值（`factor` 与金额）可以随 PR 提交。套餐的其余部分（目录层）完全遵守本条。
+   - **例外（套餐）**：`plans/` 里的 `measurements[]`（团队实测）由维护团队从内部评测库导出，依据是公开的方法文档 [docs/plan-quota.md](docs/plan-quota.md)，数值在官方页面上找不到；它是导出件，不接受手改，实测有误请开 issue。`estimates[]`（按额度比例推算）由维护团队建项、`go run ./cmd/check --fix` 生成；你改了档位 `quota` 后 `--fix` 重算出的 `factor` 与各行可以随 PR 提交，但不新增、不删除推算项。套餐的其余部分（目录层）完全遵守本条。
 2. **未知写 `null` 或 `[]`，不推算、不填 0。** 不从模型名、相近模型、SDK 用法推断数值；官方只给计算规则时写 `null`。
 3. **价格只列官方币种，不换算汇率。** 有 USD 时 USD 在前，其余主币种在前；分时段、阶梯价只记标准价（取最低一档）。
 4. **一个 PR 一类改动。** 例如「新增 3 个 Mistral 模型」或「按 OpenAI 价格页更新 5 个模型价格」，不要把新增、调价、改格式混在一起。
@@ -65,10 +65,10 @@
 |---|---|
 | 官方调价 | 改对应档位 `prices[]` 里那几项的 `amount`；月付、季付、年付各是一项，写该周期一次支付的总额，不折成每月。实测与推算不动 |
 | 活动价上线 | 在档位 `prices[]` 加一项，`kind` 选 `campaign`（或 `first_month`、`first_purchase`、`new_customer`），必须写 `condition` 或 `until`。活动改的是扣费单价时，加一条 `role: promo` 的扣费行并写 `until` |
-| 活动到期 | 打开官方页：已结束就删掉那一项；延期就改 `until`；变成常态价就改标价并删掉活动项 |
+| 活动到期 | 打开官方页：已结束就删掉那一项；延期就改 `until`；变成常态价就改标价并删掉活动项。实测行里到期的状态（`entries[].ends` 已过）不在这里删，由维护团队在内部评测库更新计价规则后重新导出 |
 | 新增档位 | 在 `tiers[]` 里按状态分段（在售、仅续订、停售）、标价从低到高插入一项，ID 为 `<产品 id>-<简称>`；模型或扣费按档位不同的，更新对应行的 `tiers`。不要自己加推算项 |
-| 模型增减 | 增加：`models[]` 加一项（`evidence`、`source` 必填，取法与映射规则见 [docs/fields.md](docs/fields.md#可用模型怎么取)）；官方扣费表里有它就加 `deductions[]`；然后查同一出售方的兄弟产品是否也要加：`grep -l '"owned_by": "<出售方>"' plans/*.json`。下线：官方公告已下线就从 `models[]`、`deductions[]` 删除，只公告了日期就保留并在 `rules` 写明日期；查哪些套餐引用了某个模型：`grep -l '"model": "<模型 id>"' plans/*.json` |
-| 额度或扣费调整 | 改 `tiers[].quota` 或 `deductions[]`。注意这会让该产品已有的实测与推算过时（旧实测是在旧额度或旧扣费下测的）：在 PR 里说明，维护团队会在合并前复测或撤下相应的实测与推算；你跑 `--fix` 重算出的推算数值照常提交 |
+| 模型增减 | 增加：`models[]` 加一项（`evidence`、`source` 必填，取法与映射规则见 [docs/fields.md](docs/fields.md#可用模型怎么取)）；官方扣费表里有它就加 `deductions[]`；然后查同一出售方的兄弟产品是否也要加：`grep -l '"owned_by": "<出售方>"' plans/*.json`。下线：官方公告已下线就从 `models[]`、`deductions[]` 删除，只公告了日期就保留并在 `rules` 写明日期；该模型有实测行的，由维护团队处理后重新导出（不手改实测行）；查哪些套餐引用了某个模型：`grep -l '"model": "<模型 id>"' plans/*.json` |
+| 额度或扣费调整 | 改 `tiers[].quota` 或 `deductions[]`。该产品已有的实测是在旧额度或旧扣费下测的，要在同一个 PR 里处理：在 PR 里说明，审核者在合并前重新导出，或整项删除该档位的实测及以它为锚的推算、等下一次导出恢复；你跑 `--fix` 重算出的推算（`factor` 与各行）照常提交 |
 | 仅续订 | 把档位的 `status` 改为 `renewal_only`，挪到在售档位之后；`sources` 加写明「新用户不可购买、老用户可续订」的官方页面。ID 不变 |
 | 停售 | `status` 改为 `discontinued`，挪到最后；`sources` 加写明停售的官方页面或其存档。ID 不变，不删档位，文件保留；其余字段保留停售前的官方值。该档位的实测与推算由维护团队删除 |
 | 新增产品 | 确认出售方在 `vendors/`（没有就先单独开 PR 加）；复制一个同类产品文件改名为 `plans/<id>.json`，**清空全部数值**后逐字段对照官方页面填写，查不到的写 `null` 或 `[]`；`rules` 自己写；`market` 必填；`measurements`、`estimates` 写 `[]` |
@@ -136,11 +136,11 @@ go run ./cmd/check --stale
 | 类别 | 条件 | 怎么处理 |
 |---|---|---|
 | 目录层待核对 | `verified_at` 距今超过 45 天 | 「新增或更新套餐」的整份复核 |
-| 待复测 | `measurements[].measured_at` 距今超过 45 天 | 维护团队安排复测 |
-| 活动到期 | 价格、扣费或实测情景的 `until` 早于今天 | 按「活动到期」：已结束就删、延期就改 `until`、变常态就改标价 |
-| 模型下线 | 套餐引用的模型在 `models/` 里已是 `deprecated` 或 `retired` | 去套餐官方页确认是否仍可用，按「模型增减」处理 |
+| 待复测 | `measurements[].measured_at` 距今超过 45 天 | 维护团队安排复测，结果从内部评测库重新导出 |
+| 活动到期 | 价格、扣费的 `until` 早于今天；实测行 `basis` 为 `policy`、`conditional`、`announced` 且 `ends` 的日期早于今天（截止当天不报，带时分时只比日期）；实测行 `basis` 为 `announced` 且 `starts` 的日期不晚于今天（预告已到生效日） | 价格与扣费按「活动到期」：已结束就删、延期就改 `until`、变常态就改标价。实测行由维护团队在内部评测库更新后重新导出，不在这里手改 |
+| 模型下线 | 套餐的模型清单、扣费或实测行引用的模型在 `models/` 里已是 `deprecated` 或 `retired` | 去套餐官方页确认是否仍可用，按「模型增减」处理；实测行由维护团队处理后重新导出 |
 | 可补映射 | `model: null` 的行，其 `label` 或 `call_ids` 现在对上了某个模型的 ID 或别名 | 把 `model` 填成提示的规范 ID |
-| 可补推算 | 非停售档位既无实测也无推算，而同产品有可作锚的实测档位 | 维护团队决定是否加推算项 |
+| 可补推算 | 非停售档位既无实测也无推算，而同产品有满足推算条件、且至少有一行可镜像的实测档位 | 维护团队决定是否加推算项 |
 
 可以加文件名只看某几个文件；`--days N` 改阈值，`--today YYYY-MM-DD` 用于复现。
 
@@ -163,7 +163,7 @@ go run ./cmd/check --stale
 - [ ] `sources[].retrieved_at`、`info.verified_at` 已更新（套餐：局部更新只改所用页面的 `sources[].retrieved_at`，整份核对才改 `verified_at`）。
 - [ ] 套餐：活动价都有 `condition` 或截止日 `until`。
 - [ ] 套餐：模型清单的每一项都有 `evidence` 与 `source`（`measured` 除外）。
-- [ ] 套餐：改了额度或扣费表的 PR，已处理该产品的实测与推算（或说明由维护者处理）。
+- [ ] 套餐：没有手改 `measurements[]`（实测是从内部评测库导出的，不接受手改）；改了额度或扣费表的 PR，已在说明里写明，由维护者处理该产品的实测与推算。
 - [ ] CI 通过（`go run ./cmd/check`）。
 - [ ] 一个 PR 只包含一类改动，标题说明改了什么，例如 `数据：收录 Mistral Medium 4` 或 `data: update GPT-5 prices`。
 
