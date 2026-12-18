@@ -137,19 +137,20 @@ const planDoc = `{
 "deductions": [],
 "rules": [],
 "measurements": [
-  {"tier": "demo-plan-lite", "measured_at": "2026-12-17", "method": "2026-12-15",
-   "note": null,
+  {"tier": "demo-plan-lite", "measured_at": "2026-12-17", "suite": "2026-12-15", "method": "2026-12-15",
    "entries": [
-     {"model": "qwen3.8-max", "condition": null, "currency": "CNY", "amount_30d": 39,
-      "other_states": [], "scenarios": [],
-      "windows": [{"window": "month", "amount": 39, "amount_30d": 39}],
-      "binding": "month", "intervals": 3, "cache_hit_rate": null, "max_change": null,
-      "flags": [], "note": null}
+     {"model": "qwen3.8-max", "comparison": "matched", "state": "常规", "period": "全天", "basis": "policy",
+      "starts": null, "ends": null, "gift": false, "currency": "CNY", "sets_30d": 50, "amount_30d": 39},
+     {"model": "qwen3.8-max", "comparison": "matched", "state": "含赠", "period": "全天", "basis": "policy",
+      "starts": null, "ends": "2026-12-31", "gift": true, "currency": "CNY", "sets_30d": 60, "amount_30d": 46.8}
    ]}
 ],
 "estimates": [
   {"tier": "demo-plan-standard", "anchor": "demo-plan-lite", "basis": "quota_ratio",
-   "factor": 2, "note": null, "entries": [{"model": "qwen3.8-max", "currency": "CNY", "amount_30d": 78}]}
+   "factor": 2, "note": null, "entries": [
+     {"model": "qwen3.8-max", "comparison": "matched", "state": "常规", "period": "全天", "basis": "policy",
+      "starts": null, "ends": null, "gift": false, "currency": "CNY", "sets_30d": 100, "amount_30d": 78}
+   ]}
 ],
 "verified_at": "2026-12-17",
 "sources": [{"title": "官方定价页", "url": "https://example.com/plan", "retrieved_at": "2026-12-15"}]
@@ -223,8 +224,8 @@ func TestCheckPlanRecalc(t *testing.T) {
 		t.Fatalf("--fix 后应通过（退出码 %d）：\n%s%s", code, out, errs)
 	}
 	raw, _ := os.ReadFile(p)
-	if !strings.Contains(string(raw), `"factor": 1,`) || !strings.Contains(string(raw), `"amount_30d": 39`) {
-		t.Fatalf("factor 应减半为 1：\n%s", raw)
+	if !strings.Contains(string(raw), `"factor": 1,`) || strings.Contains(string(raw), `"sets_30d": 100`) || strings.Contains(string(raw), `"amount_30d": 78`) {
+		t.Fatalf("factor 应减半为 1，推算行随之变为 50 套、39：\n%s", raw)
 	}
 	_, out, _ = runCheck(t, nil, "--fix", "--dir", dir)
 	if !strings.Contains(out, "已改写 0 个文件") {

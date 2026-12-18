@@ -15,7 +15,8 @@ func staleDay(s string) time.Time {
 	return d
 }
 
-// staleDS 用 basePlan 的样例（verified_at 与 measured_at 都是 2026-12-17，活动价与情景的 until 是 2026-12-31）
+// staleDS 用 basePlan 的样例（verified_at 与 measured_at 都是 2026-12-17，活动价的 until 是 2026-12-31；
+// 实测行 entries[0] 为 policy、ends 2026-12-31T12:00，entries[2] 为含赠的 policy、ends 2026-12-31）
 // 构造数据集；mod 可改套餐，models 是 models/ 里的模型（ID、别名、状态）。
 func staleDS(t *testing.T, mod func(*Plan), models ...Model) *Dataset {
 	t.Helper()
@@ -86,12 +87,65 @@ func TestStaleExpired(t *testing.T) {
 	items := StalePlans(ds, staleDay("2026-12-31"), PlanStaleDays)
 	wantPaths(t, items, StaleExpired, "deductions[0].until")
 	items = StalePlans(ds, staleDay("2027-01-01"), PlanStaleDays)
-	wantPaths(t, items, StaleExpired, "tiers[0].prices[1].until", "deductions[0].until", "measurements[0].entries[0].scenarios[0].until")
+	wantPaths(t, items, StaleExpired, "tiers[0].prices[1].until", "deductions[0].until", "measurements[0].entries[0].ends", "measurements[0].entries[2].ends")
 	items = StalePlans(ds, staleDay("2026-12-20"), PlanStaleDays)
 	wantPaths(t, items, StaleExpired)
 	items = StalePlans(ds, staleDay("2026-12-21"), PlanStaleDays)
 	if it := items[0]; it.Kind != StaleExpired || !strings.Contains(it.Msg, "活动价已于 2026-12-20 到期，去官方页面确认后删除或改期") {
 		t.Errorf("条目 = %+v", it)
+	}
+}
+
+// TestStaleEntryDates：实测行的「活动到期」（spec §12.6）。
+func TestStaleEntryDates(t *testing.T) {
+	// entry 把样例实测的 entries[1]（常规 · 高峰，policy）改成给定的依据与起止，其余行的起止清空
+	entry := func(basis string, starts, ends *string) *Dataset {
+		return staleDS(t, func(p *Plan) {
+			es := p.Measurements[0].Entries
+			for i := range es {
+				es[i].Starts, es[i].Ends = nil, nil
+			}
+			es[1].Basis, es[1].Starts, es[1].Ends = basis, starts, ends
+		})
+	}
+	// expired 只看实测行的条目（样例的活动价 until 是 2026-12-31，另有测试）
+	expired := func(ds *Dataset, today string) []string {
+		return slices.DeleteFunc(staleOf(StalePlans(ds, staleDay(today), PlanStaleDays), StaleExpired),
+			func(p string) bool { return !strings.HasPrefix(p, "measurements") })
+	}
+	const ends, starts = "measurements[0].entries[1].ends", "measurements[0].entries[1].starts"
+	check := func(name string, got []string, want ...string) {
+		t.Helper()
+		if !slices.Equal(got, want) {
+			t.Errorf("%s：活动到期 = %v，应为 %v", name, got, want)
+		}
+	}
+
+	// policy、conditional、announced：ends 为昨天报，为今天不报
+	for _, b := range []string{"policy", "conditional"} {
+		check(b+" ends 为昨天", expired(entry(b, nil, ptr("2026-12-17")), "2026-12-18"), ends)
+		check(b+" ends 为今天", expired(entry(b, nil, ptr("2026-12-18")), "2026-12-18"))
+	}
+	check("announced ends 为昨天", expired(entry("announced", ptr("2026-12-01"), ptr("2026-12-17")), "2026-12-18"), starts, ends)
+	// ends 带时分时只比日期：截止当天不报，第二天报
+	ds := entry("policy", nil, ptr("2026-12-31T12:00"))
+	check("ends 带时分，当天", expired(ds, "2026-12-31"))
+	check("ends 带时分，次日", expired(ds, "2027-01-01"), ends)
+	// observed、comparison、pending：ends 已过不报
+	for _, b := range []string{"observed", "comparison", "pending"} {
+		check(b+" ends 已过", expired(entry(b, nil, ptr("2020-01-01")), "2026-12-18"))
+	}
+	// announced：starts 为今天或更早报，为明天不报；starts 带时分只比日期
+	check("announced starts 为今天", expired(entry("announced", ptr("2026-12-18"), nil), "2026-12-18"), starts)
+	check("announced starts 为昨天", expired(entry("announced", ptr("2026-12-17T08:00"), nil), "2026-12-18"), starts)
+	check("announced starts 为今天的晚些时候", expired(entry("announced", ptr("2026-12-18T23:00"), nil), "2026-12-18"), starts)
+	check("announced starts 为明天", expired(entry("announced", ptr("2026-12-19"), nil), "2026-12-18"))
+	// 其他依据的 starts 已到不报
+	check("policy starts 已到", expired(entry("policy", ptr("2026-12-01"), nil), "2026-12-18"))
+
+	items := StalePlans(entry("policy", nil, ptr("2026-12-17")), staleDay("2026-12-18"), PlanStaleDays)
+	if len(items) != 1 || !strings.Contains(items[0].Msg, "实测行「常规 · 高峰」的计费状态已于 2026-12-17 结束，回评测库更新计价规则后重新导出") {
+		t.Errorf("条目 = %v", items)
 	}
 }
 
@@ -104,7 +158,8 @@ func TestStaleModelOffline(t *testing.T) {
 	}
 	// 实测行引用的模型
 	ds := staleDS(t, nil, staleModel("deepseek-flash", "retired"))
-	wantPaths(t, StalePlans(ds, today, PlanStaleDays), StaleModelOff, "models[2].model", "measurements[0].entries[0].model")
+	wantPaths(t, StalePlans(ds, today, PlanStaleDays), StaleModelOff, "models[2].model",
+		"measurements[0].entries[0].model", "measurements[0].entries[1].model", "measurements[0].entries[2].model", "measurements[0].entries[3].model")
 	// 没有下线的模型、models/ 里没有的模型都不报
 	ds = staleDS(t, nil, staleModel("minimax-m4-highspeed", "active"), staleModel("deepseek-flash", ""))
 	wantPaths(t, StalePlans(ds, today, PlanStaleDays), StaleModelOff)
@@ -183,6 +238,27 @@ func TestStaleEstimate(t *testing.T) {
 	wantPaths(t, items, StaleEstimate, "tiers[2].id")
 	if m := items[0].Msg; !strings.Contains(m, "建议以 tencentcloud-general-token-plan-standard 为锚") {
 		t.Errorf("比值更近的应是 standard（1000）：%s", m)
+	}
+
+	// 锚那一轮没有可镜像的行（只剩含赠与对照），不报
+	ds = staleDS(t, func(p *Plan) {
+		addTier(p, "pro", "on_sale", 3120)
+		p.Measurements[0].Entries = p.Measurements[0].Entries[2:]
+	})
+	wantPaths(t, StalePlans(ds, today, PlanStaleDays), StaleEstimate)
+	// 两个实测档位里额度更近的那个没有可镜像的行：建议另一个
+	ds = staleDS(t, func(p *Plan) {
+		addTier(p, "pro", "on_sale", 3120)
+		m := p.Measurements[0]
+		m.Tier = p.Tiers[1].ID
+		m.Entries = m.Entries[2:]
+		p.Measurements = append(p.Measurements, m)
+		p.Estimates = nil
+	})
+	items = StalePlans(ds, today, PlanStaleDays)
+	wantPaths(t, items, StaleEstimate, "tiers[2].id")
+	if m := items[0].Msg; !strings.Contains(m, "建议以 tencentcloud-general-token-plan-lite 为锚") {
+		t.Errorf("standard 没有可镜像的行，应建议 lite：%s", m)
 	}
 
 	// 停售的档位不报

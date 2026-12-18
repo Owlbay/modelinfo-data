@@ -184,11 +184,9 @@ func TestSchemaEnums(t *testing.T) {
 			{"#/definitions/plan_model/properties/evidence", model.PlanEvidence},
 			{"#/definitions/deduction/properties/per", model.Units},
 			{"#/definitions/deduction/properties/role", model.PlanRoles},
-			{"#/definitions/entry/properties/windows/items/properties/window", model.PlanEntryWindows},
-			{"#/definitions/entry/properties/binding", model.PlanEntryWindows},
-			{"#/definitions/entry/properties/flags/items", model.PlanFlags},
-			{"#/definitions/entry/properties/scenarios/items/properties/kind", model.PlanScenarioKinds},
-			{"#/definitions/estimate/properties/basis", model.PlanBases},
+			{"#/definitions/entry/properties/comparison", model.PlanComparisons},
+			{"#/definitions/entry/properties/basis", model.PlanBases},
+			{"#/definitions/estimate/properties/basis", model.PlanEstimateBases},
 		}},
 	} {
 		t.Run(string(c.k), func(t *testing.T) {
@@ -202,7 +200,7 @@ func TestSchemaEnums(t *testing.T) {
 				en, _ := n.Get("enum")
 				var got []string
 				for _, it := range en.Items {
-					if it.Kind == jsonx.String { // protocol、binding 的枚举里另有 null
+					if it.Kind == jsonx.String { // protocol 的枚举里另有 null
 						got = append(got, it.S)
 					}
 				}
@@ -239,7 +237,10 @@ const planFixture = `{
 "tiers": [
   {"id": "tencentcloud-general-token-plan-lite", "name": "Lite", "status": "on_sale",
    "prices": [{"kind": "list", "currency": "CNY", "amount": 39, "period": "month", "per_seat": false, "condition": null, "until": null}],
-   "quota": {"unit": "credit", "label": "积分", "approximate": false, "windows": [{"window": "month", "amount": 780}]}}
+   "quota": {"unit": "credit", "label": "积分", "approximate": false, "windows": [{"window": "month", "amount": 780}]}},
+  {"id": "tencentcloud-general-token-plan-standard", "name": "Standard", "status": "on_sale",
+   "prices": [{"kind": "list", "currency": "CNY", "amount": 79, "period": "month", "per_seat": false, "condition": null, "until": null}],
+   "quota": {"unit": "credit", "label": "积分", "approximate": false, "windows": [{"window": "month", "amount": 1560}]}}
 ],
 "models": [
   {"model": "minimax-m4-highspeed", "label": "MiniMax-M4-Highspeed", "call_ids": ["minimax-m4-highspeed"], "tiers": [], "capabilities": ["text"],
@@ -250,8 +251,22 @@ const planFixture = `{
    "condition": "刊例价", "until": null, "input": 200, "output": 800, "cache_read": 12, "cache_write": null, "amount": null}
 ],
 "rules": ["每月 1 日重置积分"],
-"measurements": [],
-"estimates": [],
+"measurements": [
+  {"tier": "tencentcloud-general-token-plan-lite", "measured_at": "2026-12-16", "suite": "2026-12-15", "method": "2026-12-18",
+   "entries": [
+     {"model": "deepseek-flash", "comparison": "matched", "state": "限时三折", "period": "高峰", "basis": "policy",
+      "starts": "2026-12-15", "ends": "2026-12-31T12:00", "gift": false, "currency": "CNY", "sets_30d": 179.76, "amount_30d": 130.16},
+     {"model": "deepseek-flash", "comparison": "partial", "state": "待核", "period": "全天", "basis": "pending",
+      "starts": null, "ends": null, "gift": false, "currency": "CNY", "sets_30d": null, "amount_30d": null}
+   ]}
+],
+"estimates": [
+  {"tier": "tencentcloud-general-token-plan-standard", "anchor": "tencentcloud-general-token-plan-lite", "basis": "quota_ratio",
+   "factor": 2, "note": null, "entries": [
+     {"model": "deepseek-flash", "comparison": "matched", "state": "限时三折", "period": "高峰", "basis": "policy",
+      "starts": "2026-12-15", "ends": "2026-12-31T12:00", "gift": false, "currency": "CNY", "sets_30d": 359.52, "amount_30d": 260.32}
+   ]}
+],
 "verified_at": "2026-12-17",
 "sources": [
   {"title": "腾讯云：个人及Hy积分价", "url": "https://cloud.tencent.com/document/product/1823/133811", "retrieved_at": "2026-12-15"}
@@ -297,6 +312,23 @@ func TestBrokenPlansRejectedByBoth(t *testing.T) {
 		{"扣费 tiers 为 null", `"tiers": [], "role"`, `"tiers": null, "role"`},
 		{"扣费 until 格式", `"until": null, "input"`, `"until": "2026/12/31", "input"`},
 		{"verified_at 格式", `"verified_at": "2026-12-17"`, `"verified_at": "17/12/2026"`},
+		{"实测缺 suite", `"suite": "2026-12-15", `, ``},
+		{"实测旧字段", `"suite": "2026-12-15",`, `"suite": "2026-12-15", "note": null,`},
+		{"实测行旧字段", `"gift": false,`, `"gift": false, "windows": [],`},
+		{"实测行缺 basis", `"basis": "policy",`, ``},
+		{"comparison 取值", `"comparison": "matched"`, `"comparison": "exact"`},
+		{"实测行 basis 取值", `"basis": "policy"`, `"basis": "official"`},
+		{"starts 写法", `"starts": "2026-12-15"`, `"starts": "2026/12/15"`},
+		{"ends 带秒", `"ends": "2026-12-31T12:00"`, `"ends": "2026-12-31T12:00:00"`},
+		{"gift 类型", `"gift": false`, `"gift": "no"`},
+		{"套数为 0", `"sets_30d": 179.76`, `"sets_30d": 0`},
+		{"金额为负", `"amount_30d": 130.16`, `"amount_30d": -130.16`},
+		{"state 为空", `"state": "限时三折"`, `"state": ""`},
+		{"推算 basis 取值", `"basis": "quota_ratio"`, `"basis": "ratio"`},
+		{"推算行旧写法", `"factor": 2, "note": null, "entries": [
+     {"model": "deepseek-flash", "comparison": "matched", "state": "限时三折", "period": "高峰", "basis": "policy",
+      "starts": "2026-12-15", "ends": "2026-12-31T12:00", "gift": false, "currency": "CNY", "sets_30d": 359.52, "amount_30d": 260.32}`,
+			`"factor": 2, "note": null, "entries": [{"model": "deepseek-flash", "currency": "CNY", "amount_30d": 260.32}`},
 		{"来源为空", `"sources": [
   {"title": "腾讯云：个人及Hy积分价", "url": "https://cloud.tencent.com/document/product/1823/133811", "retrieved_at": "2026-12-15"}
 ]`, `"sources": []`},

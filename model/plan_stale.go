@@ -20,7 +20,7 @@ type StaleKind string
 const (
 	StaleVerify    StaleKind = "目录层待核对" // verified_at 距今超过 days 天
 	StaleRemeasure StaleKind = "待复测"    // measurements[].measured_at 距今超过 days 天
-	StaleExpired   StaleKind = "活动到期"   // until 早于今天
+	StaleExpired   StaleKind = "活动到期"   // until、实测行的 ends 早于今天，或预告行的 starts 已到
 	StaleModelOff  StaleKind = "模型下线"   // 引用的模型 info.status 为 deprecated 或 retired
 	StaleMapping   StaleKind = "可补映射"   // model: null 的行现在能对上唯一的模型
 	StaleEstimate  StaleKind = "可补推算"   // 档位无实测无推算，却满足推算条件
@@ -45,7 +45,9 @@ func (s StaleItem) String() string {
 
 // StalePlans 报告随日期变化的待处理项（spec §12.6）。它不是校验：只看已通过校验的套餐（ds.Plans），
 // 按文件名、行号排序；没有套餐时返回 nil。日期按自然日比较：today 只取年月日，
-// verified_at、measured_at 距 today 超过 days 天才报，until 早于 today 才报。
+// verified_at、measured_at 距 today 超过 days 天才报；until 早于 today 才报；
+// 实测行 basis 为 policy、conditional、announced 且 ends 的日期早于 today 才报（带时分时只比日期），
+// basis 为 announced 且 starts 的日期不晚于 today 时报。
 func StalePlans(ds *Dataset, today time.Time, days int) []StaleItem {
 	if ds == nil || len(ds.Plans) == 0 {
 		return nil
@@ -147,8 +149,17 @@ func StalePlans(ds *Dataset, today time.Time, days int) []StaleItem {
 			for j, e := range m.Entries {
 				ea := fmt.Sprintf("%s.entries[%d]", at, j)
 				offline(ea+".model", &e.Model)
-				for k, s := range e.Scenarios {
-					expired(fmt.Sprintf("%s.scenarios[%d].until", ea, k), s.Until)
+				row := e.State + " · " + e.Period
+				// 只比日期：ends 带时分时，截止当天不报。observed、comparison 的行是对已结束活动的观察或对照，不报。
+				if e.Ends != nil && slices.Contains([]string{"policy", "conditional", "announced"}, e.Basis) {
+					if n, ok := age(dayOf(*e.Ends)); ok && n > 0 {
+						add(ea+".ends", StaleExpired, "实测行「%s」的计费状态已于 %s 结束，回评测库更新计价规则后重新导出（不在这里手改）", row, *e.Ends)
+					}
+				}
+				if e.Starts != nil && e.Basis == "announced" {
+					if n, ok := age(dayOf(*e.Starts)); ok && n >= 0 {
+						add(ea+".starts", StaleExpired, "实测行「%s」预告的计费状态已于 %s 生效，回评测库更新计价规则后重新导出（不在这里手改）", row, *e.Starts)
+					}
 				}
 			}
 		}
@@ -166,6 +177,12 @@ func StalePlans(ds *Dataset, today time.Time, days int) []StaleItem {
 		return a.Line - b.Line
 	})
 	return out
+}
+
+// dayOf 取 YYYY-MM-DD 或 YYYY-MM-DDTHH:MM 的日期部分。
+func dayOf(s string) string {
+	d, _, _ := strings.Cut(s, "T")
+	return d
 }
 
 // unestimatedTiers 返回不是 discontinued、既不在 measurements[].tier 也不在 estimates[].tier 的档位。
@@ -186,8 +203,8 @@ func unestimatedTiers(p Plan) []PlanTier {
 	return out
 }
 
-// suggestAnchor 在有实测的档位里找满足推算条件（canEstimate）的锚，多个时取 30 天有效额度最接近的一档
-// （比值的对数绝对值 |ln(a/want)| 最小，并列取实测里靠前的）；没有则返回空串。
+// suggestAnchor 在有实测的档位里找满足推算条件（canEstimate，且那一轮至少有一行可镜像）的锚，
+// 多个时取 30 天有效额度最接近的一档（比值的对数绝对值 |ln(a/want)| 最小，并列取实测里靠前的）；没有则返回空串。
 func suggestAnchor(p Plan, tier string) string {
 	want, _, ok := PlanQuota30(planTier(p, tier).Quota)
 	if !ok {
@@ -195,7 +212,7 @@ func suggestAnchor(p Plan, tier string) string {
 	}
 	best, bestDiff := "", math.Inf(1)
 	for _, m := range p.Measurements {
-		if canEstimate(p, tier, m.Tier) != nil {
+		if canEstimate(p, tier, m.Tier) != nil || len(mirrorRows(&m)) == 0 {
 			continue
 		}
 		a, _, _ := PlanQuota30(planTier(p, m.Tier).Quota)

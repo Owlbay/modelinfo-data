@@ -154,7 +154,7 @@
 套餐数据分两层：
 
 - **目录层**（`name`、`access`、`tiers`、`models`、`deductions`、`rules`、`sources` 等）：与模型数据同一套规则，每个数值都能在 `sources` 里的官方页面找到。外部贡献者改这一层。
-- **实测层与推算层**（`measurements[]`、`estimates[]`）：团队按 [docs/plan-quota.md](plan-quota.md) 的公开方法测得的汇总结果，是「每个数值都能在官方页面找到」的明确例外，由维护团队维护，贡献者不新增、不删除。
+- **实测层与推算层**（`measurements[]`、`estimates[]`）：团队按 [docs/plan-quota.md](plan-quota.md) 的公开方法测得的汇总结果，是「每个数值都能在官方页面找到」的明确例外。实测由团队的评测库导出，不接受手改；推算由 `--fix` 从实测生成。贡献者不新增、不删除。
 
 ### 文件与 ID
 
@@ -364,39 +364,50 @@
 
 ### Measurement
 
-实测层，由维护团队维护，依据是 [docs/plan-quota.md](plan-quota.md)。一项 = 某个档位的一轮实测；每个档位只保留最近一轮（历史在 git）。外部 PR 不新增、不删除。
+实测层，依据是 [docs/plan-quota.md](plan-quota.md) 的公开方法。一项 = 某个档位的一轮实测；每个档位只保留最近一轮（历史在 git）。
+
+**实测是导出件，不接受手改。** `measurements[]` 由维护团队用导出工具从团队的评测库生成，本仓库只是发布目标：要改一个数，回评测库改、复核后重新导出。外部 PR 修改这一段的不合并；`go run ./cmd/check --fix` 也不碰它。
 
 | 字段 | 类型 | 含义 |
 |---|---|---|
 | `tier` | string | 被测档位的 ID，必须在本文件 `tiers` 中；本文件内不重复 |
-| `measured_at` | string | 测量日期 `YYYY-MM-DD`（北京时间，跨天取结束日）；超过 45 天会被 `--stale` 列为待复测 |
+| `measured_at` | string | 测量日期 `YYYY-MM-DD`（北京时间）：该档位全部样本里最晚的那一天，只到日；超过 45 天会被 `--stale` 列为待复测 |
+| `suite` | string | 题库版本（日期），不晚于 `measured_at` |
 | `method` | string | 方法版本，必须是 `docs/plan-quota.md` 版本记录里的一个 |
-| `note` | string \| null | 备注 |
-| `entries` | Entry[] | 各模型的结果，至少一项，`model` 不重复。各行共用额度，不能相加 |
+| `entries` | Entry[] | 各行，至少一项，`(model, state, period)` 不重复；顺序同评测库，`--fix` 不重排。各行假设独占额度，不能相加 |
 
-Entry：
+Entry：一行是一个（模型, 计费状态, 适用时段）。
 
 | 字段 | 类型 | 含义 |
 |---|---|---|
-| `model` | string | modelinfo 模型 ID，必须存在于 `models/`（规范 ID，不允许 `null`） |
-| `condition` | string \| null | 主值适用的计费状态；不分状态为 `null` |
-| `currency` | string | 金额的币种（按哪个币种的原厂 API 价折算） |
-| `amount_30d` | number \| null | 30 天等价金额（主值），最多两位小数；缺适用窗口时 `null` |
-| `other_states` | `{condition, amount_30d}`[] | 标准口径下的其他计费状态（不是优惠） |
-| `scenarios` | `{kind, label, amount_30d, until}`[] | 优惠情景，不并入主值。`kind`：`bonus` 限时加赠 · `offpeak` 时段折扣 · `promo` 活动（含首月）；`until` 为截止日或 `null` |
-| `windows` | `{window, amount, amount_30d}`[] | 各适用窗口（`5h`、`week`、`month`）的等价金额与折成 30 天的金额；未发布为 `[]` |
-| `binding` | string \| null | 最紧的窗口 |
-| `intervals` | integer \| null | 最紧窗口的有效区间数 |
-| `cache_hit_rate` | number \| null | 读写缓存命中率，0–1 |
-| `max_change` | number \| null | 去掉一段后的最大相对变化，0–1 |
-| `flags` | string[] | `trial` 试算 · `estimate` 估算 · `load_dependent` 随负载变化 · `unstable` 波动较大 · `missing_window` 缺窗口 |
-| `note` | string \| null | 备注 |
+| `model` | string | modelinfo 模型 ID，必须存在于 `models/`（规范 ID，不允许 `null`，不能是别名） |
+| `comparison` | string | 与原厂基准怎么比：`matched` 型号一致，同题同版本 · `proxy` 借用另一版本的原厂成本，金额带这个假设 · `sets_only` 没有匹配的原厂基准，只报套数 · `partial` 题目不全，不外推 |
+| `state` | string | 计费状态，评测库原文（`常规`、`限时三折`、`含赠`、`无活动`…），只给人看，程序不解析 |
+| `period` | string | 适用的计费时段，评测库原文（`全天`、`高峰`、`非峰`、`夜间 22–08`…，北京时间）。是计费时段，不是测量时刻：不能出现带分钟的钟点（如 `14:05`） |
+| `basis` | string | 这一行的依据：`policy` 官方规则 · `observed` 账单观察 · `conditional` 有条件的推算 · `comparison` 无活动时的对照 · `announced` 已预告、尚未生效 · `pending` 待核 |
+| `starts` | string \| null | 该状态的开始，`YYYY-MM-DD` 或 `YYYY-MM-DDTHH:MM`（北京时间）；`null` 表示未登记，不代表一直有效；`basis` 为 `announced` 时必填 |
+| `ends` | string \| null | 该状态的截止，写法同上；只有日期时含当天，精确到分钟时不含该分钟；`null` 不代表永久 |
+| `gift` | boolean | 是否计入限时加赠的额度（每月随订阅固定发放的赠分已并入基础额度，不算） |
+| `currency` | string | 金额的币种（按哪个币种的原厂 API 价折算）；同一轮各行相同 |
+| `sets_30d` | number \| null | 30 天可跑的套数（一套 = 三道同题），大于 0，最多两位小数 |
+| `amount_30d` | number \| null | 30 天同题 API 等价金额 = 原厂一套的成本 × 套数，大于 0，最多两位小数 |
 
-实测层不含月费倍率、Token 数量、请求数、任务指令、平均输入输出规模、逐请求读数。
+行内约束（校验逐行检查）：
+
+| `comparison` | `basis` | `sets_30d` | `amount_30d` |
+|---|---|---|---|
+| `matched`、`proxy` | 非 `pending` | 有 | 有 |
+| `matched`、`proxy` | `pending` | `null` | `null` |
+| `sets_only` | 非 `pending` | 有 | `null` |
+| `partial` | 只能是 `pending` | `null` | `null` |
+
+此外：`starts`、`ends` 都有时 `starts` 不晚于 `ends`（只有日期的 `starts` 从当天 00:00 算，只有日期的 `ends` 到当天结束）；`suite ≤ measured_at`。
+
+全部行都公开，包括对照、预告、待核与含赠的行；哪一行参与比较由应用后端按 `basis`、`gift`、起止日期决定，不靠删行。实测层不含月费倍率、Token 数量、请求数、任务指令、平均输入输出规模、逐请求或逐窗口读数、缓存命中率等用量质检、客户端与版本、测量起止的时分、备注。
 
 ### Estimate
 
-推算层。一项 = 一个没有实测的档位，以同产品一个已实测档位为锚，按两档 30 天有效额度之比把锚的结果放大或缩小。例：Pro（200,000 Credits）以 Lite（20,000 Credits，实测某模型 ¥200）为锚，`factor = 10`，推算 ¥2,000。它不引入新数值，校验逐项复算。
+推算层。一项 = 一个没有实测的档位，以同产品一个已实测档位为锚，按两档 30 天有效额度之比把锚的行放大或缩小。例：Pro（200,000 Credits）以 Lite（20,000 Credits）为锚，`factor = 10`；Lite 实测里某模型有一行「常规 · 全天，35.8 套，¥195.84」，Pro 的推算就有同样的一行「常规 · 全天，358 套，¥1,958.4」。它不引入新数值，校验逐项复算。
 
 | 字段 | 类型 | 含义 |
 |---|---|---|
@@ -405,11 +416,17 @@ Entry：
 | `basis` | string | 目前只有 `quota_ratio`（30 天有效额度之比） |
 | `factor` | number | `有效额度(tier) ÷ 有效额度(anchor)`，最多四位小数 |
 | `note` | string \| null | 备注 |
-| `entries` | EstimateEntry[] | 至少一项，`model` 不重复 |
+| `entries` | Entry[] | 由锚生成，至少一项；与实测行同形（同一组字段、同一个顺序） |
 
-EstimateEntry：`{model, currency, amount_30d}`。`model` 须出现在锚那一轮的 `entries` 里且锚行 `amount_30d` 非 `null`，`currency` 与锚行相同，`amount_30d = round(锚行 amount_30d × factor, 2)`。
+`entries` 整体由工具生成，规则只有三句：
 
-**谁写、谁算**：建不建一项、`anchor`、`note` 由维护团队决定；`factor` 与 `amount_30d` 永远由 `go run ./cmd/check --fix` 按 `model.PlanQuota30` 算，不手填（新建时先写 `0`，跑一次 `--fix`）。你改了某档的 `quota` 后，运行 `--fix` 会重算受影响的推算，这个机械重算的改动可以随你的 PR 提交；忘了跑时校验会报「与复算不符」。新增、删除推算项仍由维护团队做。
+1. **镜像哪些行**：锚那一轮里 `basis` 为 `policy`、`observed`、`conditional` 且 `gift` 为 `false` 的行，按原顺序，一行对一行。对照、预告、待核与含赠的行不镜像（赠分随档位变，不随额度比例变；对照与预告不是当前口径）。这条规则不看日期。
+2. **哪些字段照抄**：`model`、`comparison`、`state`、`period`、`basis`、`starts`、`ends`、`gift`、`currency`。
+3. **哪些字段乘比值**：`sets_30d = round(锚行 sets_30d × factor, 2)`；`amount_30d` 在锚行非 `null` 时为 `round(锚行 amount_30d × factor, 2)`，否则 `null`。
+
+可以推算的条件（不满足就不建这一项）：两档在同一产品、都不是 `discontinued`、`quota.unit` 与 `quota.label` 相同、`windows` 的窗口种类相同、标价币种相同、两档都能算出 30 天有效额度，且锚那一轮至少有一行可镜像。
+
+**谁写、谁算**：建不建一项、`anchor`、`note` 由维护团队决定；`factor` 与整个 `entries` 永远由 `go run ./cmd/check --fix` 生成（`factor` 用 `model.PlanQuota30` 算），不手填（新建时写 `"factor": 0, "entries": []`，跑一次 `--fix`）。锚的实测重新导出、或你改了某档的 `quota` 后，运行 `--fix` 会重新生成受影响的推算，这个机械重算的改动可以随你的 PR 提交；忘了跑时校验会报「与复算不符」。`--fix` 不改 `tier`、`anchor`、`basis`、`note`，不新增、不删除推算项；推算条件不再成立（被推算的档位有了实测、单位变了、锚没有可镜像的行）时由校验报错，维护团队删除这一项。
 
 ## 跨文件规则
 
@@ -423,4 +440,4 @@ EstimateEntry：`{model, currency, amount_30d}`。`model` 须出现在锚那一�
 
 两空格缩进、LF 换行、文件末尾一个换行；字段按上表顺序；数值与字符串按 JavaScript `JSON.stringify` 的写法（`2` 而不是 `2.0`，`1e-7` 而不是 `0.0000001`，中文与 `<>&` 原样不转义）。手写时不必在意，提交前运行 `go run ./cmd/check --fix` 即可。
 
-套餐文件的键顺序同样以 Go 结构体声明顺序为准（即上文各表的顺序）。`--fix` 除重排键外，只把 `prices` 里的 `list` 移到最前、把 `quota.windows` 按窗口顺序排序，并重算已有 `estimates[]` 的 `factor` 与金额；档位、模型、扣费、实测行的顺序保持你写的，由校验报告。
+套餐文件的键顺序同样以 Go 结构体声明顺序为准（即上文各表的顺序）。`--fix` 除重排键外，只把 `prices` 里的 `list` 移到最前、把 `quota.windows` 按窗口顺序排序，并重算已有 `estimates[]` 的 `factor`、整体重新生成它们的 `entries`；不碰 `measurements[]`；档位、模型、扣费、实测行的顺序保持原样，由校验报告。

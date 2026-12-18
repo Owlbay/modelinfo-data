@@ -111,55 +111,34 @@ type PlanDeduction struct {
 	Amount     *float64 `json:"amount"`
 }
 
-// PlanMeasurement 是某个档位最近一轮的团队实测（实测层）。
+// PlanMeasurement 是某个档位最近一轮的团队实测（实测层）。它是评测库的导出件，不手写：
+// 由导出工具从评测库的 results 视图生成，--fix 也不改它的内容。
 type PlanMeasurement struct {
 	Tier       string      `json:"tier"`
-	MeasuredAt string      `json:"measured_at"`
-	Method     string      `json:"method"`
-	Note       *string     `json:"note"`
+	MeasuredAt string      `json:"measured_at"` // 该档位全部样本里最晚的测量日期，只到日
+	Suite      string      `json:"suite"`       // 题库版本（日期），不晚于 measured_at
+	Method     string      `json:"method"`      // 公开方法文档 docs/plan-quota.md 的版本
 	Entries    []PlanEntry `json:"entries"`
 }
 
-// PlanEntry 是一轮实测中一个模型的结果。
+// PlanEntry 是一轮实测中的一行：一个（模型, 计费状态, 适用时段）的 30 天套数与等价金额。
+// 各行假设独占额度，不能相加；哪一行参与比较由消费方按 basis、gift、起止日期决定。
 type PlanEntry struct {
-	Model        string            `json:"model"`
-	Condition    *string           `json:"condition"`
-	Currency     string            `json:"currency"`
-	Amount30d    *float64          `json:"amount_30d"`
-	OtherStates  []PlanState       `json:"other_states"`
-	Scenarios    []PlanScenario    `json:"scenarios"`
-	Windows      []PlanEntryWindow `json:"windows"`
-	Binding      *string           `json:"binding"`
-	Intervals    *int64            `json:"intervals"`
-	CacheHitRate *float64          `json:"cache_hit_rate"`
-	MaxChange    *float64          `json:"max_change"`
-	Flags        []string          `json:"flags"`
-	Note         *string           `json:"note"`
-}
-
-// PlanState 是标准口径下的另一种计费状态的结果（不是优惠）。
-type PlanState struct {
-	Condition string   `json:"condition"`
-	Amount30d *float64 `json:"amount_30d"`
-}
-
-// PlanScenario 是一个优惠情景的结果，不并入主值。
-type PlanScenario struct {
-	Kind      string   `json:"kind"`
-	Label     *string  `json:"label"`
-	Amount30d *float64 `json:"amount_30d"`
-	Until     *string  `json:"until"`
-}
-
-// PlanEntryWindow 是一个适用窗口的等价金额与折成 30 天的金额。
-type PlanEntryWindow struct {
-	Window    string   `json:"window"`
-	Amount    *float64 `json:"amount"`
-	Amount30d *float64 `json:"amount_30d"`
+	Model      string   `json:"model"`
+	Comparison string   `json:"comparison"` // 与原厂基准怎么比，见 PlanComparisons
+	State      string   `json:"state"`      // 计费状态，评测库原文，只给人看
+	Period     string   `json:"period"`     // 适用的计费时段，评测库原文（北京时间），不是测量时刻
+	Basis      string   `json:"basis"`      // 这一行的依据，见 PlanBases
+	Starts     *string  `json:"starts"`     // YYYY-MM-DD 或 YYYY-MM-DDTHH:MM（北京时间）；null 为未登记
+	Ends       *string  `json:"ends"`       // 写法同上；只有日期时含当天，精确到分钟时不含该分钟
+	Gift       bool     `json:"gift"`       // 是否计入限时加赠的额度
+	Currency   string   `json:"currency"`
+	Sets30d    *float64 `json:"sets_30d"`   // 30 天套数；basis 为 pending 时为 null
+	Amount30d  *float64 `json:"amount_30d"` // 30 天同题 API 等价金额；只有 matched、proxy 且非 pending 时有
 }
 
 // PlanEstimate 是一个没有实测的档位，以同产品一个已实测档位为锚、按 30 天有效额度之比推算（推算层）。
-// factor 与各行金额由 go run ./cmd/check --fix 计算，不手填。
+// factor 与 entries 由 go run ./cmd/check --fix 生成，不手填；人只写 tier、anchor、basis、note。
 type PlanEstimate struct {
 	Tier    string              `json:"tier"`
 	Anchor  string              `json:"anchor"`
@@ -169,12 +148,8 @@ type PlanEstimate struct {
 	Entries []PlanEstimateEntry `json:"entries"`
 }
 
-// PlanEstimateEntry 是推算的一行：锚行 amount_30d × factor。
-type PlanEstimateEntry struct {
-	Model     string  `json:"model"`
-	Currency  string  `json:"currency"`
-	Amount30d float64 `json:"amount_30d"`
-}
+// PlanEstimateEntry 是推算的一行，与实测行同形：镜像锚那一轮的一行，sets_30d 与 amount_30d 乘 factor。
+type PlanEstimateEntry = PlanEntry
 
 // DecodePlan 严格解析一个套餐文档：未知字段、JSON 之后的多余内容都报错（重复键由 CheckPlan 的语法检查报告）。
 // 只解码，不校验取值。

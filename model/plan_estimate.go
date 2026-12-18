@@ -1,17 +1,22 @@
 package model
 
 import (
+	"encoding/json"
+	"reflect"
 	"slices"
 
 	"github.com/Owlbay/modelinfo-data/jsonx"
 )
 
-// RecalcPlanEstimates 按 spec §3.7 重算套餐文档里已有 estimates[] 的 factor（四位小数）与各行 amount_30d（两位小数），
-// 返回改写后的文档与是否有变化。只依赖传入的这一个文件。
+// RecalcPlanEstimates 按 spec §3.7 重算套餐文档里已有 estimates[] 的 factor（四位小数），并整体重新生成各项的
+// entries：镜像锚那一轮 basis 为 policy、observed、conditional 且 gift 为 false 的行（按原顺序），
+// 照抄 model、comparison、state、period、basis、starts、ends、gift、currency，sets_30d 与 amount_30d
+// 各乘 factor 后舍入到两位小数（锚行 amount_30d 为 null 时仍为 null）。返回改写后的文档与是否有变化。
+// 只依赖传入的这一个文件。
 //
-// 不新增、不删除推算项，也不增删推算项里的行。某一项不能重算时原样保留，由 ValidatePlan 报错：
-// basis 不是 quota_ratio、推算条件不成立（canEstimate）、被推算的档位已有实测、锚没有实测、
-// 或任一行在锚那一轮里找不到（或锚行 amount_30d 为 null）。
+// 不新增、不删除推算项，不改 tier、anchor、basis、note，也不碰 measurements[]。某一项不能重算时原样保留，
+// 由 ValidatePlan 报错：basis 不是 quota_ratio、推算条件不成立（canEstimate）、被推算的档位已有实测、
+// 锚没有实测、或锚那一轮没有可镜像的行。
 // 没有变化时原样返回 raw；有变化时返回标准格式（Format）。raw 无法严格解码时返回错误。
 func RecalcPlanEstimates(raw []byte) ([]byte, bool, error) {
 	p, err := DecodePlan(raw)
@@ -26,13 +31,8 @@ func RecalcPlanEstimates(raw []byte) ([]byte, bool, error) {
 			continue
 		}
 		updates[i] = u
-		if u.factor != e.Factor {
+		if u.factor != e.Factor || !reflect.DeepEqual(u.entries, e.Entries) {
 			changed = true
-		}
-		for j, a := range u.amounts {
-			if a != e.Entries[j].Amount30d {
-				changed = true
-			}
 		}
 	}
 	if !changed {
@@ -46,14 +46,15 @@ func RecalcPlanEstimates(raw []byte) ([]byte, bool, error) {
 	ests, _ := root.Get("estimates")
 	items := slices.Clone(ests.Items)
 	for i, u := range updates {
-		est := items[i].Set("factor", jsonx.Node{Kind: jsonx.Number, N: u.factor})
-		rows, _ := est.Get("entries")
-		rowItems := slices.Clone(rows.Items)
-		for j, a := range u.amounts {
-			rowItems[j] = rowItems[j].Set("amount_30d", jsonx.Node{Kind: jsonx.Number, N: a})
+		b, err := json.Marshal(u.entries)
+		if err != nil {
+			return nil, false, err
 		}
-		rows.Items = rowItems
-		items[i] = est.Set("entries", rows)
+		rows, err := jsonx.Parse(b)
+		if err != nil {
+			return nil, false, err
+		}
+		items[i] = items[i].Set("factor", jsonx.Node{Kind: jsonx.Number, N: u.factor}).Set("entries", rows)
 	}
 	ests.Items = items
 	root = root.Set("estimates", ests)
@@ -65,32 +66,64 @@ func RecalcPlanEstimates(raw []byte) ([]byte, bool, error) {
 }
 
 type estimateValues struct {
-	factor  float64   // 四位小数
-	amounts []float64 // 与 entries 一一对应，两位小数
+	factor  float64             // 四位小数
+	entries []PlanEstimateEntry // 由锚生成的各行
 }
 
 // recalcEstimate 按 §3.7 复算一项推算；不能复算时 ok 为 false。
 func recalcEstimate(p Plan, e PlanEstimate) (estimateValues, bool) {
-	if e.Basis != "quota_ratio" || measurementOf(p, e.Tier) != nil {
+	if !slices.Contains(PlanEstimateBases, e.Basis) || measurementOf(p, e.Tier) != nil {
 		return estimateValues{}, false
 	}
 	m := measurementOf(p, e.Anchor)
 	if m == nil {
 		return estimateValues{}, false
 	}
+	mirror := mirrorRows(m)
+	if len(mirror) == 0 {
+		return estimateValues{}, false
+	}
 	ratio, err := planFactor(p, e.Tier, e.Anchor)
 	if err != nil {
 		return estimateValues{}, false
 	}
-	v := estimateValues{factor: roundTo(ratio, 4)}
-	for _, row := range e.Entries {
-		a := anchorEntry(m, row.Model)
-		if a == nil || a.Amount30d == nil {
-			return estimateValues{}, false
-		}
-		v.amounts = append(v.amounts, roundTo(*a.Amount30d*v.factor, 2))
+	v := estimateValues{factor: roundTo(ratio, 4), entries: []PlanEstimateEntry{}}
+	for _, j := range mirror {
+		v.entries = append(v.entries, scaleRow(m.Entries[j], v.factor))
 	}
 	return v, true
+}
+
+// mirrorRows 返回一轮实测里推算要镜像的行的下标（spec §3.7 第 1 句）：basis 为 policy、observed、conditional
+// 且 gift 为 false，按原顺序。规则不看日期。
+func mirrorRows(m *PlanMeasurement) []int {
+	var out []int
+	for j, e := range m.Entries {
+		if mirrorable(e) {
+			out = append(out, j)
+		}
+	}
+	return out
+}
+
+// mirrorable 判断一行是否属于推算镜像的范围。
+func mirrorable(e PlanEntry) bool {
+	return !e.Gift && slices.Contains(planMirrorBases, e.Basis)
+}
+
+// scaleRow 按 §3.7 第 2、3 句由锚行生成推算的一行：其余字段照抄，sets_30d 与 amount_30d 乘 factor 后
+// 舍入到两位小数（为 null 时仍为 null）。
+func scaleRow(a PlanEntry, factor float64) PlanEstimateEntry {
+	scale := func(v *float64) *float64 {
+		if v == nil {
+			return nil
+		}
+		r := roundTo(*v*factor, 2)
+		return &r
+	}
+	row := a
+	row.Sets30d, row.Amount30d = scale(a.Sets30d), scale(a.Amount30d)
+	return row
 }
 
 // measurementOf 返回档位 tier 的实测；没有时返回 nil。
@@ -103,12 +136,7 @@ func measurementOf(p Plan, tier string) *PlanMeasurement {
 	return nil
 }
 
-// anchorEntry 返回一轮实测中模型 model 的行；没有时返回 nil。
-func anchorEntry(m *PlanMeasurement, model string) *PlanEntry {
-	for i := range m.Entries {
-		if m.Entries[i].Model == model {
-			return &m.Entries[i]
-		}
-	}
-	return nil
+// hasModel 判断一轮实测里是否有模型 model 的行。
+func hasModel(m PlanMeasurement, model string) bool {
+	return slices.ContainsFunc(m.Entries, func(e PlanEntry) bool { return e.Model == model })
 }

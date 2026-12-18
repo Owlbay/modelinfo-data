@@ -3,8 +3,10 @@ package model
 import (
 	"fmt"
 	"math"
+	"regexp"
 	"slices"
 	"strings"
+	"time"
 
 	"github.com/Owlbay/modelinfo-data/jsonx"
 )
@@ -19,14 +21,19 @@ var (
 	PlanPeriods       = []string{"month", "quarter", "year", "once"}
 	PlanQuotaUnits    = []string{"credit", "token", "request", "currency", "relative"}
 	PlanWindows       = planWindows // quota.windows[].window，也是标准顺序
-	PlanEntryWindows  = []string{"5h", "week", "month"}
 	PlanCapabilities  = []string{"text", "reasoning", "vision", "image_generation", "video_generation", "audio", "3d", "embedding"}
 	PlanEvidence      = []string{"official_doc", "official_api", "client", "measured"}
 	PlanRoles         = []string{"standard", "promo", "variant"}
-	PlanBases         = []string{"quota_ratio"}
-	PlanScenarioKinds = []string{"bonus", "offpeak", "promo"}
-	PlanFlags         = []string{"trial", "estimate", "load_dependent", "unstable", "missing_window"}
+	PlanComparisons   = []string{"matched", "proxy", "sets_only", "partial"}                                // measurements[].entries[].comparison
+	PlanBases         = []string{"policy", "observed", "conditional", "comparison", "announced", "pending"} // measurements[].entries[].basis
+	PlanEstimateBases = []string{"quota_ratio"}                                                             // estimates[].basis
 )
+
+// planMirrorBases 是推算镜像的锚行依据（spec §3.7 第 1 句）；此外锚行的 gift 须为 false。
+var planMirrorBases = []string{"policy", "observed", "conditional"}
+
+// reClock 匹配带分钟的钟点：period 里出现它说明写的是测量时刻而不是计费时段（spec §12.4）。
+var reClock = regexp.MustCompile(`\d{1,2}:\d{2}`)
 
 // recalcHint 附在推算与复算不符的错误末尾。
 const recalcHint = "，运行 go run ./cmd/check --fix 重算"
@@ -331,7 +338,7 @@ func planModels(add func(string, string, ...any), p Plan, tierIDs map[string]boo
 		found := false
 		if m.Tiers != nil {
 			for _, ms := range p.Measurements {
-				if slices.Contains(*m.Tiers, ms.Tier) && anchorEntry(&ms, *m.Model) != nil {
+				if slices.Contains(*m.Tiers, ms.Tier) && hasModel(ms, *m.Model) {
 					found = true
 					break
 				}
@@ -460,80 +467,117 @@ func planMeasurements(add func(string, string, ...any), p Plan, tierIDs map[stri
 		}
 		measured[m.Tier] = true
 		date(add, at+".measured_at", &m.MeasuredAt)
+		date(add, at+".suite", &m.Suite)
 		date(add, at+".method", &m.Method)
+		if reDate.MatchString(m.Suite) && reDate.MatchString(m.MeasuredAt) && m.Suite > m.MeasuredAt {
+			add(at+".suite", "题库版本 %s 晚于测量日期 %s（suite 不能晚于 measured_at）", m.Suite, m.MeasuredAt)
+		}
 		if len(m.Entries) == 0 {
 			add(at+".entries", "至少一项")
 		}
-		models := map[string]bool{}
+		rows := map[string]int{} // (model, state, period) → 第一次出现的下标
 		for j, e := range m.Entries {
 			ep := fmt.Sprintf("%s.entries[%d]", at, j)
 			if !reID.MatchString(e.Model) {
 				add(ep+".model", "模型 ID 格式不对")
-			} else if models[e.Model] {
-				add(ep+".model", "%s 重复", e.Model)
 			}
-			models[e.Model] = true
+			key := e.Model + "\x00" + e.State + "\x00" + e.Period
+			if k, dup := rows[key]; dup {
+				add(ep, "(model, state, period) 与 entries[%d] 重复", k)
+			} else {
+				rows[key] = j
+			}
 			planEntry(add, ep, e)
+			if j > 0 && e.Currency != m.Entries[0].Currency {
+				add(ep+".currency", "同一轮各行的币种相同，entries[0] 为 %s", m.Entries[0].Currency)
+			}
 		}
 	}
 	return measured
 }
 
-// planEntry 检查一行实测（第 9 条）。
+// planEntry 检查一行实测自身的取值（第 9 条；与同一轮其他行有关的规则由 planMeasurements 检查）。
+// 行内约束即 spec §3.6 的约束表：
+//
+//	comparison          basis          sets_30d  amount_30d
+//	matched、proxy      非 pending     有        有
+//	matched、proxy      pending        null      null
+//	sets_only           非 pending     有        null
+//	partial             只能是 pending  null      null
 func planEntry(add func(string, string, ...any), path string, e PlanEntry) {
-	if e.Condition != nil && strings.TrimSpace(*e.Condition) == "" {
-		add(path+".condition", "不能为空字符串，不分状态时写 null")
+	oneOf(add, path+".comparison", e.Comparison, PlanComparisons)
+	oneOf(add, path+".basis", e.Basis, PlanBases)
+	if strings.TrimSpace(e.State) == "" {
+		add(path+".state", "不能为空")
+	}
+	if strings.TrimSpace(e.Period) == "" {
+		add(path+".period", "不能为空")
+	} else if c := reClock.FindString(e.Period); c != "" {
+		add(path+".period", "出现带分钟的钟点 %s：period 写计费时段（如「高峰」「夜间 22–08」），不写测量时刻", c)
+	}
+	starts, okS := entryTime(add, path+".starts", e.Starts, false)
+	ends, okE := entryTime(add, path+".ends", e.Ends, true)
+	if okS && okE && starts > ends {
+		add(path+".starts", "%s 晚于 ends（%s）", *e.Starts, *e.Ends)
+	}
+	if e.Basis == "announced" && e.Starts == nil {
+		add(path+".starts", "basis 为 announced 时不能为 null，写预告的生效时间")
 	}
 	if !reCurrency.MatchString(e.Currency) {
 		add(path+".currency", "三位大写币种代码")
 	}
-	money(add, path+".amount_30d", e.Amount30d)
-	for i, s := range e.OtherStates {
-		at := fmt.Sprintf("%s.other_states[%d]", path, i)
-		if strings.TrimSpace(s.Condition) == "" {
-			add(at+".condition", "不能为空")
-		}
-		money(add, at+".amount_30d", s.Amount30d)
-	}
-	for i, s := range e.Scenarios {
-		at := fmt.Sprintf("%s.scenarios[%d]", path, i)
-		oneOf(add, at+".kind", s.Kind, PlanScenarioKinds)
-		money(add, at+".amount_30d", s.Amount30d)
-		date(add, at+".until", s.Until)
-	}
-	windows := map[string]PlanEntryWindow{}
-	for i, w := range e.Windows {
-		at := fmt.Sprintf("%s.windows[%d]", path, i)
-		if !slices.Contains(PlanEntryWindows, w.Window) {
-			add(at+".window", "只能是 %s", strings.Join(PlanEntryWindows, "、"))
-		} else if _, dup := windows[w.Window]; dup {
-			add(at+".window", "%s 重复", w.Window)
-		}
-		windows[w.Window] = w
-		money(add, at+".amount", w.Amount)
-		money(add, at+".amount_30d", w.Amount30d)
-	}
-	if e.Binding != nil {
-		w, ok := windows[*e.Binding]
-		switch {
-		case !ok:
-			add(path+".binding", "%s 不在该行的 windows 中", *e.Binding)
-		case !samePtr(w.Amount30d, e.Amount30d):
-			add(path+".binding", "windows 中 %s 的 amount_30d 必须等于该行的 amount_30d", *e.Binding)
-		}
-	}
 	for _, f := range []struct {
 		name string
 		v    *float64
-	}{{"cache_hit_rate", e.CacheHitRate}, {"max_change", e.MaxChange}} {
-		if f.v != nil && (*f.v < 0 || *f.v > 1) {
-			add(path+"."+f.name, "必须在 0–1 之间")
+	}{{"sets_30d", e.Sets30d}, {"amount_30d", e.Amount30d}} {
+		switch {
+		case f.v == nil:
+		case *f.v <= 0:
+			add(path+"."+f.name, "必须大于 0")
+		case !hasDecimals(*f.v, 2):
+			add(path+"."+f.name, "最多两位小数")
 		}
 	}
-	enum(add, path+".flags", e.Flags, PlanFlags)
-	if slices.Contains(e.Flags, "missing_window") != (e.Amount30d == nil) {
-		add(path+".amount_30d", "带 missing_window 标记时为 null，否则不能为 null")
+
+	pending := e.Basis == "pending"
+	switch {
+	case pending && e.Sets30d != nil:
+		add(path+".sets_30d", "basis 为 pending（待核）时为 null")
+	case !pending && e.Sets30d == nil:
+		add(path+".sets_30d", "不能为 null（只有 basis 为 pending 时为 null）")
 	}
+	withAmount := (e.Comparison == "matched" || e.Comparison == "proxy") && !pending
+	switch {
+	case withAmount && e.Amount30d == nil:
+		add(path+".amount_30d", "comparison 为 %s 且 basis 不是 pending 时不能为 null", e.Comparison)
+	case !withAmount && e.Amount30d != nil:
+		add(path+".amount_30d", "只有 comparison 为 matched 或 proxy 且 basis 不是 pending 时有金额，这一行应为 null")
+	}
+	switch {
+	case e.Comparison == "partial" && !pending:
+		add(path+".basis", "comparison 为 partial（题目不全）时只能是 pending")
+	case e.Comparison == "sets_only" && pending:
+		add(path+".basis", "comparison 为 sets_only 时不能是 pending")
+	}
+}
+
+// entryTime 检查实测行的 starts、ends（YYYY-MM-DD 或 YYYY-MM-DDTHH:MM，北京时间），返回用于比较先后的键：
+// 只有日期的 starts 取当天 00:00，只有日期的 ends 取当天 24:00（截止日含当天）。为 null 或不合法时 ok 为 false。
+func entryTime(add func(string, string, ...any), path string, v *string, end bool) (key string, ok bool) {
+	if v == nil {
+		return "", false
+	}
+	if _, err := time.Parse("2006-01-02", *v); err == nil {
+		if end {
+			return *v + "T24:00", true
+		}
+		return *v + "T00:00", true
+	}
+	if _, err := time.Parse("2006-01-02T15:04", *v); err == nil && len(*v) == len("2006-01-02T15:04") {
+		return *v, true
+	}
+	add(path, "格式为 YYYY-MM-DD 或 YYYY-MM-DDTHH:MM（北京时间），且是存在的日期与时刻")
+	return "", false
 }
 
 // planEstimates 检查推算（第 3a、9a 条）。
@@ -562,68 +606,115 @@ func planEstimates(add func(string, string, ...any), p Plan, tierIDs, measured m
 		if !anchorOK {
 			add(at+".anchor", "锚 %s 必须是 measurements 中的档位", e.Anchor)
 		}
-		basisOK := slices.Contains(PlanBases, e.Basis)
+		basisOK := slices.Contains(PlanEstimateBases, e.Basis)
 		if !basisOK {
-			add(at+".basis", "只能是 %s", strings.Join(PlanBases, "、"))
+			add(at+".basis", "只能是 %s", strings.Join(PlanEstimateBases, "、"))
 		}
 		if e.Note != nil && strings.TrimSpace(*e.Note) == "" {
 			add(at+".note", "不能为空字符串，没有时写 null")
 		}
-		if len(e.Entries) == 0 {
-			add(at+".entries", "至少一项")
-		}
 		if !hasDecimals(e.Factor, 4) {
 			add(at+".factor", "最多四位小数")
 		}
+
+		// 能由锚生成时逐行比较；否则只检查形状上的最低要求（这一项本身已报错）。
+		var anchor *PlanMeasurement
+		var mirror []int
 		factorOK := false
 		if tierOK && anchorOK && basisOK {
+			anchor = measurementOf(p, e.Anchor)
+			mirror = mirrorRows(anchor)
 			ratio, err := planFactor(p, e.Tier, e.Anchor)
 			switch {
 			case err != nil:
 				add(at, "不满足推算条件：%s", err)
+				anchor = nil
+			case len(mirror) == 0:
+				add(at+".anchor", "锚 %s 那一轮没有可镜像的行（推算只镜像 basis 为 %s 且 gift 为 false 的行），删除这一项推算",
+					e.Anchor, strings.Join(planMirrorBases, "、"))
+				anchor = nil
 			case math.Abs(e.Factor-ratio) > 0.00005+1e-12:
 				add(at+".factor", "与复算值 %s 不符%s", fmtNum(roundTo(ratio, 4)), recalcHint)
 			default:
 				factorOK = true
 			}
 		}
-		var anchor *PlanMeasurement
-		if anchorOK {
-			anchor = measurementOf(p, e.Anchor)
+		if anchor == nil {
+			if len(e.Entries) == 0 {
+				add(at+".entries", "至少一项")
+			}
+			continue
 		}
-		models := map[string]bool{}
-		for j, row := range e.Entries {
-			rp := fmt.Sprintf("%s.entries[%d]", at, j)
-			if models[row.Model] {
-				add(rp+".model", "%s 重复", row.Model)
+		planEstimateRows(add, at, e, anchor, mirror, factorOK)
+	}
+}
+
+// planEstimateRows 比较推算的各行与按 §3.7 三句规则由锚生成的结果（第 9a 条）：行数、顺序、照抄的字段，
+// factorOK 时再比较乘出来的 sets_30d 与 amount_30d。mirror 是锚那一轮要镜像的行的下标。
+func planEstimateRows(add func(string, string, ...any), at string, e PlanEstimate, anchor *PlanMeasurement, mirror []int, factorOK bool) {
+	// 先报镜像了不该镜像的行：此时行数与顺序必然对不上，逐行比较只会产生一串连带的问题。
+	extra := false
+	for j, row := range e.Entries {
+		rp := fmt.Sprintf("%s.entries[%d]", at, j)
+		switch {
+		case row.Gift:
+			add(rp+".gift", "推算不镜像含赠的行（赠分随档位变，不随额度比例变）%s", recalcHint)
+			extra = true
+		case !slices.Contains(planMirrorBases, row.Basis):
+			add(rp+".basis", "推算不镜像 basis 为 %s 的行（只镜像 %s）%s", row.Basis, strings.Join(planMirrorBases, "、"), recalcHint)
+			extra = true
+		}
+	}
+	if extra {
+		return
+	}
+	if len(e.Entries) != len(mirror) {
+		add(at+".entries", "有 %d 行，由锚 %s 生成应为 %d 行%s", len(e.Entries), e.Anchor, len(mirror), recalcHint)
+		return
+	}
+	for j, row := range e.Entries {
+		k := mirror[j]
+		a := anchor.Entries[k]
+		rp := fmt.Sprintf("%s.entries[%d]", at, j)
+		for _, f := range []struct{ name, got, want string }{
+			{"model", row.Model, a.Model},
+			{"comparison", row.Comparison, a.Comparison},
+			{"state", row.State, a.State},
+			{"period", row.Period, a.Period},
+			{"basis", row.Basis, a.Basis},
+			{"starts", textOrNull(row.Starts), textOrNull(a.Starts)},
+			{"ends", textOrNull(row.Ends), textOrNull(a.Ends)},
+			{"gift", fmt.Sprint(row.Gift), fmt.Sprint(a.Gift)},
+			{"currency", row.Currency, a.Currency},
+		} {
+			if f.got != f.want {
+				add(rp+"."+f.name, "与锚行（%s 的 entries[%d]）不同，应为 %s%s", e.Anchor, k, f.want, recalcHint)
 			}
-			models[row.Model] = true
-			if !reCurrency.MatchString(row.Currency) {
-				add(rp+".currency", "三位大写币种代码")
-			}
-			if !hasDecimals(row.Amount30d, 2) {
-				add(rp+".amount_30d", "最多两位小数")
-			}
-			if anchor == nil {
-				continue
-			}
-			a := anchorEntry(anchor, row.Model)
+		}
+		if !factorOK {
+			continue
+		}
+		want := scaleRow(a, e.Factor)
+		for _, f := range []struct {
+			name             string
+			got, want, basis *float64
+		}{{"sets_30d", row.Sets30d, want.Sets30d, a.Sets30d}, {"amount_30d", row.Amount30d, want.Amount30d, a.Amount30d}} {
 			switch {
-			case a == nil:
-				add(rp+".model", "锚 %s 那一轮没有模型 %s 的实测行", e.Anchor, row.Model)
-				continue
-			case a.Amount30d == nil:
-				add(rp+".model", "锚行的 amount_30d 为 null（缺窗口），不能推算")
-				continue
-			}
-			if row.Currency != a.Currency {
-				add(rp+".currency", "必须与锚行相同（%s）", a.Currency)
-			}
-			if want := roundTo(*a.Amount30d*e.Factor, 2); factorOK && math.Abs(row.Amount30d-want) > 1e-9 {
-				add(rp+".amount_30d", "与复算值 %s 不符（锚行 %s × factor %s）%s", fmtNum(want), fmtNum(*a.Amount30d), fmtNum(e.Factor), recalcHint)
+			case f.want == nil && f.got != nil:
+				add(rp+"."+f.name, "锚行的 %s 为 null，这一行也应为 null%s", f.name, recalcHint)
+			case f.want != nil && (f.got == nil || math.Abs(*f.got-*f.want) > 1e-9):
+				add(rp+"."+f.name, "与复算值 %s 不符（锚行 %s × factor %s）%s", fmtNum(*f.want), fmtNum(*f.basis), fmtNum(e.Factor), recalcHint)
 			}
 		}
 	}
+}
+
+// textOrNull 把可空字符串写成错误信息里的样子。
+func textOrNull(s *string) string {
+	if s == nil {
+		return "null"
+	}
+	return *s
 }
 
 // planRefs 检查对其他目录的引用（第 11、12 条）：厂商、供应商存在且供应商归属与套餐相同；
@@ -689,25 +780,11 @@ func oneOf(add func(string, string, ...any), path, v string, allowed []string) {
 	}
 }
 
-// money 检查实测金额最多两位小数（只用于 measurements 与 estimates）。
-func money(add func(string, string, ...any), path string, v *float64) {
-	if v != nil && !hasDecimals(*v, 2) {
-		add(path, "最多两位小数")
-	}
-}
-
 func strOrNull(s *string) string {
 	if s == nil {
 		return "\x00null"
 	}
 	return *s
-}
-
-func samePtr(a, b *float64) bool {
-	if a == nil || b == nil {
-		return a == nil && b == nil
-	}
-	return math.Abs(*a-*b) < 1e-9
 }
 
 func fmtNum(v float64) string { return jsonx.FormatNumber(v) }

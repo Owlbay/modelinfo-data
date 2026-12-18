@@ -8,7 +8,8 @@ import (
 	"testing/fstest"
 )
 
-// planDoc 是一个合法的套餐文档（取自 spec §2 的例子并补全：两个档位、一条带 tiers 的扣费行、一项推算），
+// planDoc 是一个合法的套餐文档（取自 spec §2 的例子并补全：两个档位、一条带 tiers 的扣费行、一项推算）。
+// Lite 的实测有四行：两行 policy、一行含赠（gift）、一行对照（comparison）；Standard 的推算只镜像前两行，factor 2。
 // 键已按标准顺序排列，但缩进不是标准写法；标准格式由 Format 得到。
 const planDoc = `{
 "id": "tencentcloud-general-token-plan",
@@ -53,20 +54,26 @@ const planDoc = `{
 ],
 "rules": ["每月 1 日重置积分"],
 "measurements": [
-  {"tier": "tencentcloud-general-token-plan-lite", "measured_at": "2026-12-17", "method": "2026-12-15",
-   "note": null,
+  {"tier": "tencentcloud-general-token-plan-lite", "measured_at": "2026-12-17", "suite": "2026-12-15", "method": "2026-12-15",
    "entries": [
-     {"model": "deepseek-flash", "condition": "峰谷同步", "currency": "CNY", "amount_30d": 39,
-      "other_states": [{"condition": "仅原厂闲时", "amount_30d": 20}],
-      "scenarios": [{"kind": "promo", "label": "3 折", "amount_30d": 130, "until": "2026-12-31"}],
-      "windows": [{"window": "month", "amount": 39, "amount_30d": 39}, {"window": "5h", "amount": 1.5, "amount_30d": 216}],
-      "binding": "month", "intervals": 3, "cache_hit_rate": null, "max_change": null,
-      "flags": [], "note": "峰谷同步"}
+     {"model": "deepseek-flash", "comparison": "matched", "state": "限时三折", "period": "高峰", "basis": "policy",
+      "starts": "2026-12-15", "ends": "2026-12-31T12:00", "gift": false, "currency": "CNY", "sets_30d": 179.76, "amount_30d": 130.16},
+     {"model": "deepseek-flash", "comparison": "matched", "state": "常规", "period": "高峰", "basis": "policy",
+      "starts": null, "ends": null, "gift": false, "currency": "CNY", "sets_30d": 53.93, "amount_30d": 39.05},
+     {"model": "deepseek-flash", "comparison": "matched", "state": "含赠", "period": "全天", "basis": "policy",
+      "starts": "2026-12-15", "ends": "2026-12-31", "gift": true, "currency": "CNY", "sets_30d": 80.9, "amount_30d": 58.58},
+     {"model": "deepseek-flash", "comparison": "matched", "state": "无活动", "period": "全天", "basis": "comparison",
+      "starts": null, "ends": null, "gift": false, "currency": "CNY", "sets_30d": 53.93, "amount_30d": 39.05}
    ]}
 ],
 "estimates": [
   {"tier": "tencentcloud-general-token-plan-standard", "anchor": "tencentcloud-general-token-plan-lite", "basis": "quota_ratio",
-   "factor": 2, "note": null, "entries": [{"model": "deepseek-flash", "currency": "CNY", "amount_30d": 78}]}
+   "factor": 2, "note": null, "entries": [
+     {"model": "deepseek-flash", "comparison": "matched", "state": "限时三折", "period": "高峰", "basis": "policy",
+      "starts": "2026-12-15", "ends": "2026-12-31T12:00", "gift": false, "currency": "CNY", "sets_30d": 359.52, "amount_30d": 260.32},
+     {"model": "deepseek-flash", "comparison": "matched", "state": "常规", "period": "高峰", "basis": "policy",
+      "starts": null, "ends": null, "gift": false, "currency": "CNY", "sets_30d": 107.86, "amount_30d": 78.1}
+   ]}
 ],
 "verified_at": "2026-12-17",
 "sources": [
@@ -105,11 +112,18 @@ func TestPlanFixtureValid(t *testing.T) {
 	if got := p.Deductions[1].Tiers; len(got) != 1 || got[0] != "tencentcloud-general-token-plan-lite" {
 		t.Errorf("deductions[1].tiers = %v", got)
 	}
-	if e := p.Measurements[0].Entries[0]; e.Intervals == nil || *e.Intervals != 3 || e.Amount30d == nil || *e.Amount30d != 39 {
+	if m := p.Measurements[0]; m.Suite != "2026-12-15" || len(m.Entries) != 4 {
+		t.Errorf("实测解码不对：%+v", m)
+	}
+	if e := p.Measurements[0].Entries[0]; e.State != "限时三折" || e.Ends == nil || *e.Ends != "2026-12-31T12:00" ||
+		e.Sets30d == nil || *e.Sets30d != 179.76 || e.Amount30d == nil || *e.Amount30d != 130.16 {
 		t.Errorf("实测行解码不对：%+v", e)
 	}
-	if p.Estimates[0].Factor != 2 || p.Estimates[0].Entries[0].Amount30d != 78 {
-		t.Errorf("推算解码不对：%+v", p.Estimates[0])
+	if e := p.Measurements[0].Entries[1]; e.Starts != nil || e.Ends != nil || e.Gift {
+		t.Errorf("starts、ends 应为 null，gift 应为 false：%+v", e)
+	}
+	if es := p.Estimates[0]; es.Factor != 2 || len(es.Entries) != 2 || *es.Entries[1].Amount30d != 78.1 {
+		t.Errorf("推算解码不对：%+v", es)
 	}
 
 	// models 为 null、quota 为 null 都合法
@@ -155,7 +169,9 @@ func TestPlanShape(t *testing.T) {
 		{"顺序错", "  \"kind\": \"personal\",\n  \"market\": \"cn\",\n", "  \"market\": \"cn\",\n  \"kind\": \"personal\",\n", "(根)：字段顺序应为"},
 		{"类型错：布尔", `"per_seat": false,`, `"per_seat": "no",`, "tiers[0].prices[0].per_seat：应为 true 或 false"},
 		{"类型错：数值", `"amount": 39,`, `"amount": "39",`, "tiers[0].prices[0].amount：应为数值"},
-		{"类型错：整数", `"intervals": 3,`, `"intervals": 3.5,`, "measurements[0].entries[0].intervals：应为整数"},
+		{"类型错：实测行 starts", `"starts": "2026-12-15",`, `"starts": 20261215,`, "measurements[0].entries[0].starts：应为字符串"},
+		{"实测行缺字段", "          \"gift\": false,\n", "", "measurements[0].entries[0]：缺少字段 gift"},
+		{"实测旧字段", `"suite": "2026-12-15",`, `"suite": "2026-12-15", "note": null,`, "measurements[0].note：未知字段"},
 		{"扣费 tiers 为 null", "      \"tiers\": [],\n      \"role\"", "      \"tiers\": null,\n      \"role\"", "deductions[0].tiers：应为数组"},
 		{"rules 为 null", `"rules": [`, `"rules": null, "x": [`, "rules：应为数组"},
 		{"推算 factor 为 null", `"factor": 2,`, `"factor": null,`, "estimates[0].factor：应为数值"},
@@ -203,7 +219,7 @@ func TestPlanFormatArrays(t *testing.T) {
 	raw := `{"tiers":[{"prices":[` +
 		`{"kind":"auto_renew","currency":"CNY"},{"kind":"list","currency":"CNY"},{"kind":"first_month","currency":"CNY"},{"kind":"list","currency":"USD"}],` +
 		`"quota":{"windows":[{"window":"total"},{"window":"month"},{"window":"5h"},{"window":"year"},{"window":"week"},{"window":"day"},{"window":"quarter"}]}}],` +
-		`"measurements":[{"entries":[{"windows":[{"window":"month"},{"window":"5h"}]}]}]}`
+		`"measurements":[{"entries":[{"model":"b"},{"model":"a"}]}]}`
 	out, err := Format(KindPlan, []byte(raw))
 	if err != nil {
 		t.Fatal(err)
@@ -216,23 +232,21 @@ func TestPlanFormatArrays(t *testing.T) {
 			} `json:"quota"`
 		} `json:"tiers"`
 		Measurements []struct {
-			Entries []struct {
-				Windows []struct{ Window string } `json:"windows"`
-			} `json:"entries"`
+			Entries []struct{ Model string } `json:"entries"`
 		} `json:"measurements"`
 	}
 	if err := json.Unmarshal(out, &d); err != nil {
 		t.Fatal(err)
 	}
-	var prices, windows, entryWindows []string
+	var prices, windows, rows []string
 	for _, p := range d.Tiers[0].Prices {
 		prices = append(prices, p.Kind+":"+p.Currency)
 	}
 	for _, w := range d.Tiers[0].Quota.Windows {
 		windows = append(windows, w.Window)
 	}
-	for _, w := range d.Measurements[0].Entries[0].Windows {
-		entryWindows = append(entryWindows, w.Window)
+	for _, e := range d.Measurements[0].Entries {
+		rows = append(rows, e.Model)
 	}
 	// list 稳定前移；模型价格的 USD 前移不作用于套餐价格（否则 list:USD 会排第一）
 	if got := strings.Join(prices, ","); got != "list:CNY,list:USD,auto_renew:CNY,first_month:CNY" {
@@ -241,8 +255,8 @@ func TestPlanFormatArrays(t *testing.T) {
 	if got := strings.Join(windows, ","); got != "5h,day,week,month,quarter,year,total" {
 		t.Errorf("quota.windows 应按窗口顺序，得到 %s", got)
 	}
-	if got := strings.Join(entryWindows, ","); got != "month,5h" {
-		t.Errorf("实测行的 windows 不应重排，得到 %s", got)
+	if got := strings.Join(rows, ","); got != "b,a" {
+		t.Errorf("实测行不应重排，得到 %s", got)
 	}
 }
 
@@ -437,25 +451,57 @@ func TestValidatePlanRules(t *testing.T) {
 		{"实测档位不在本文件", func(p *Plan) { p.Measurements[0].Tier = "tencentcloud-general-token-plan-max" }, "measurements[0].tier：档位 tencentcloud-general-token-plan-max 不在本文件 tiers 中"},
 		{"实测档位重复", func(p *Plan) { p.Measurements = append(p.Measurements, p.Measurements[0]) }, "measurements[1].tier：档位 " + lite + " 重复"},
 		{"measured_at 不是日期", func(p *Plan) { p.Measurements[0].MeasuredAt = "20261217" }, "measurements[0].measured_at：日期格式为 YYYY-MM-DD"},
+		{"suite 不是日期", func(p *Plan) { p.Measurements[0].Suite = "v3" }, "measurements[0].suite：日期格式为 YYYY-MM-DD"},
 		{"method 不是日期", func(p *Plan) { p.Measurements[0].Method = "v1" }, "measurements[0].method：日期格式为 YYYY-MM-DD"},
+		{"suite 晚于 measured_at", func(p *Plan) { p.Measurements[0].Suite = "2026-12-18" }, "measurements[0].suite：题库版本 2026-12-18 晚于测量日期 2026-12-17"},
 		{"实测行为空", func(p *Plan) { p.Measurements[0].Entries = []PlanEntry{} }, "measurements[0].entries：至少一项"},
-		{"实测行模型重复", func(p *Plan) {
-			m := &p.Measurements[0]
-			m.Entries = append(m.Entries, m.Entries[0])
-		}, "measurements[0].entries[1].model：deepseek-flash 重复"},
-		{"金额超过两位小数", func(p *Plan) { p.Measurements[0].Entries[0].Scenarios[0].Amount30d = ptr(130.125) }, "measurements[0].entries[0].scenarios[0].amount_30d：最多两位小数"},
-		{"missing_window 但有金额", func(p *Plan) { p.Measurements[0].Entries[0].Flags = []string{"missing_window"} }, "measurements[0].entries[0].amount_30d：带 missing_window 标记时为 null"},
-		{"金额为 null 但无 missing_window", func(p *Plan) {
-			e := &p.Measurements[0].Entries[0]
-			e.Amount30d, e.Binding = nil, nil
-		}, "measurements[0].entries[0].amount_30d：带 missing_window 标记时为 null，否则不能为 null"},
-		{"binding 不在 windows", func(p *Plan) { p.Measurements[0].Entries[0].Binding = ptr("week") }, "measurements[0].entries[0].binding：week 不在该行的 windows 中"},
-		{"binding 金额与行不符", func(p *Plan) { p.Measurements[0].Entries[0].Binding = ptr("5h") }, "measurements[0].entries[0].binding：windows 中 5h 的 amount_30d 必须等于该行的 amount_30d"},
-		{"实测窗口非法", func(p *Plan) { p.Measurements[0].Entries[0].Windows[1].Window = "day" }, "measurements[0].entries[0].windows[1].window：只能是 5h、week、month"},
-		{"命中率超出 0–1", func(p *Plan) { p.Measurements[0].Entries[0].CacheHitRate = ptr(1.5) }, "measurements[0].entries[0].cache_hit_rate：必须在 0–1 之间"},
-		{"情景 until 不是日期", func(p *Plan) { p.Measurements[0].Entries[0].Scenarios[0].Until = ptr("下周") }, "measurements[0].entries[0].scenarios[0].until：日期格式为 YYYY-MM-DD"},
-		{"情景 kind 非法", func(p *Plan) { p.Measurements[0].Entries[0].Scenarios[0].Kind = "sale" }, "measurements[0].entries[0].scenarios[0].kind：只能是 bonus、offpeak、promo"},
-		{"标记非法", func(p *Plan) { p.Measurements[0].Entries[0].Flags = []string{"beta"} }, "measurements[0].entries[0].flags[0]：未知取值 beta"},
+		{"实测 (model, state, period) 重复", func(p *Plan) {
+			e := &p.Measurements[0].Entries[3]
+			e.State, e.Period = "常规", "高峰"
+		}, "measurements[0].entries[3]：(model, state, period) 与 entries[1] 重复"},
+		{"comparison 取值非法", func(p *Plan) { p.Measurements[0].Entries[3].Comparison = "exact" }, "measurements[0].entries[3].comparison：只能是 matched、proxy、sets_only、partial"},
+		{"basis 取值非法", func(p *Plan) { p.Measurements[0].Entries[3].Basis = "official" }, "measurements[0].entries[3].basis：只能是 policy、observed、conditional、comparison、announced、pending"},
+		{"state 为空", func(p *Plan) { p.Measurements[0].Entries[3].State = " " }, "measurements[0].entries[3].state：不能为空"},
+		{"period 为空", func(p *Plan) { p.Measurements[0].Entries[3].Period = "" }, "measurements[0].entries[3].period：不能为空"},
+		{"period 含带分钟的钟点", func(p *Plan) { p.Measurements[0].Entries[3].Period = "14:05–14:35" }, "measurements[0].entries[3].period：出现带分钟的钟点 14:05"},
+		{"period 含一位数小时的钟点", func(p *Plan) { p.Measurements[0].Entries[3].Period = "夜间 9:30 起" }, "measurements[0].entries[3].period：出现带分钟的钟点 9:30"},
+		{"starts 格式错", func(p *Plan) { p.Measurements[0].Entries[0].Starts = ptr("2026-12-15 08:00") }, "measurements[0].entries[0].starts：格式为 YYYY-MM-DD 或 YYYY-MM-DDTHH:MM"},
+		{"ends 带秒", func(p *Plan) { p.Measurements[0].Entries[0].Ends = ptr("2026-12-31T12:00:00") }, "measurements[0].entries[0].ends：格式为 YYYY-MM-DD 或 YYYY-MM-DDTHH:MM"},
+		{"ends 不是存在的日期", func(p *Plan) { p.Measurements[0].Entries[2].Ends = ptr("2026-02-30") }, "measurements[0].entries[2].ends：格式为 YYYY-MM-DD 或 YYYY-MM-DDTHH:MM（北京时间），且是存在的日期与时刻"},
+		{"starts 晚于 ends", func(p *Plan) { p.Measurements[0].Entries[2].Starts = ptr("2027-01-01") }, "measurements[0].entries[2].starts：2027-01-01 晚于 ends（2026-12-31）"},
+		{"同一天 starts 的时刻晚于 ends", func(p *Plan) {
+			p.Measurements[0].Entries[0].Starts = ptr("2026-12-31T13:00")
+		}, "measurements[0].entries[0].starts：2026-12-31T13:00 晚于 ends（2026-12-31T12:00）"},
+		{"announced 行没有 starts", func(p *Plan) { p.Measurements[0].Entries[3].Basis = "announced" }, "measurements[0].entries[3].starts：basis 为 announced 时不能为 null"},
+		{"同一轮两种币种", func(p *Plan) { p.Measurements[0].Entries[3].Currency = "USD" }, "measurements[0].entries[3].currency：同一轮各行的币种相同，entries[0] 为 CNY"},
+		{"币种不是三位大写", func(p *Plan) { p.Measurements[0].Entries[0].Currency = "cny" }, "measurements[0].entries[0].currency：三位大写币种代码"},
+		{"pending 行带套数", func(p *Plan) {
+			e := &p.Measurements[0].Entries[3]
+			e.Basis, e.Amount30d = "pending", nil
+		}, "measurements[0].entries[3].sets_30d：basis 为 pending（待核）时为 null"},
+		{"pending 行带金额", func(p *Plan) {
+			e := &p.Measurements[0].Entries[3]
+			e.Basis, e.Sets30d = "pending", nil
+		}, "measurements[0].entries[3].amount_30d：只有 comparison 为 matched 或 proxy 且 basis 不是 pending 时有金额"},
+		{"非 pending 行缺套数", func(p *Plan) { p.Measurements[0].Entries[3].Sets30d = nil }, "measurements[0].entries[3].sets_30d：不能为 null（只有 basis 为 pending 时为 null）"},
+		{"sets_only 行带金额", func(p *Plan) { p.Measurements[0].Entries[3].Comparison = "sets_only" }, "measurements[0].entries[3].amount_30d：只有 comparison 为 matched 或 proxy 且 basis 不是 pending 时有金额，这一行应为 null"},
+		{"matched 行缺金额", func(p *Plan) { p.Measurements[0].Entries[3].Amount30d = nil }, "measurements[0].entries[3].amount_30d：comparison 为 matched 且 basis 不是 pending 时不能为 null"},
+		{"proxy 行缺金额", func(p *Plan) {
+			e := &p.Measurements[0].Entries[3]
+			e.Comparison, e.Amount30d = "proxy", nil
+		}, "measurements[0].entries[3].amount_30d：comparison 为 proxy 且 basis 不是 pending 时不能为 null"},
+		{"partial 行不是 pending", func(p *Plan) {
+			e := &p.Measurements[0].Entries[3]
+			e.Comparison, e.Amount30d = "partial", nil
+		}, "measurements[0].entries[3].basis：comparison 为 partial（题目不全）时只能是 pending"},
+		{"sets_only 行是 pending", func(p *Plan) {
+			e := &p.Measurements[0].Entries[3]
+			e.Comparison, e.Basis, e.Sets30d, e.Amount30d = "sets_only", "pending", nil, nil
+		}, "measurements[0].entries[3].basis：comparison 为 sets_only 时不能是 pending"},
+		{"套数三位小数", func(p *Plan) { p.Measurements[0].Entries[3].Sets30d = ptr(53.931) }, "measurements[0].entries[3].sets_30d：最多两位小数"},
+		{"金额三位小数", func(p *Plan) { p.Measurements[0].Entries[3].Amount30d = ptr(39.055) }, "measurements[0].entries[3].amount_30d：最多两位小数"},
+		{"套数为 0", func(p *Plan) { p.Measurements[0].Entries[3].Sets30d = ptr(0.0) }, "measurements[0].entries[3].sets_30d：必须大于 0"},
+		{"金额为负", func(p *Plan) { p.Measurements[0].Entries[3].Amount30d = ptr(-1.0) }, "measurements[0].entries[3].amount_30d：必须大于 0"},
 		// 9a. 推算
 		{"推算的锚不是实测档位", func(p *Plan) { p.Estimates[0].Anchor = standard }, "estimates[0].anchor：锚 " + standard + " 必须是 measurements 中的档位"},
 		{"推算档位本身有实测", func(p *Plan) {
@@ -469,11 +515,46 @@ func TestValidatePlanRules(t *testing.T) {
 		{"推算条件不成立：窗口种类不同", func(p *Plan) {
 			p.Tiers[1].Quota.Windows = []PlanWindow{{"5h", 100}, {"month", 1560}}
 		}, "estimates[0]：不满足推算条件：两档的额度窗口种类不同"},
+		{"推算条件不成立：锚只剩含赠与对照行", func(p *Plan) {
+			m := &p.Measurements[0]
+			m.Entries = m.Entries[2:]
+		}, "estimates[0].anchor：锚 " + lite + " 那一轮没有可镜像的行"},
+		{"推算条件不成立：锚只剩预告与待核行", func(p *Plan) {
+			es := p.Measurements[0].Entries
+			es[0].Basis = "announced"
+			es[1].Basis, es[1].Sets30d, es[1].Amount30d = "pending", nil, nil
+		}, "estimates[0].anchor：锚 " + lite + " 那一轮没有可镜像的行"},
 		{"推算的 factor 与复算不符", func(p *Plan) { p.Estimates[0].Factor = 3 }, "estimates[0].factor：与复算值 2 不符，运行 go run ./cmd/check --fix 重算"},
 		{"推算的 factor 超过四位小数", func(p *Plan) { p.Estimates[0].Factor = 2.00001 }, "estimates[0].factor：最多四位小数"},
-		{"推算金额与复算不符", func(p *Plan) { p.Estimates[0].Entries[0].Amount30d = 80 }, "estimates[0].entries[0].amount_30d：与复算值 78 不符（锚行 39 × factor 2），运行 go run ./cmd/check --fix 重算"},
-		{"推算行模型不在锚那一轮", func(p *Plan) { p.Estimates[0].Entries[0].Model = "minimax-m4-highspeed" }, "estimates[0].entries[0].model：锚 " + lite + " 那一轮没有模型 minimax-m4-highspeed 的实测行"},
-		{"推算币种与锚行不同", func(p *Plan) { p.Estimates[0].Entries[0].Currency = "USD" }, "estimates[0].entries[0].currency：必须与锚行相同（CNY）"},
+		{"推算少一行", func(p *Plan) { p.Estimates[0].Entries = p.Estimates[0].Entries[:1] }, "estimates[0].entries：有 1 行，由锚 " + lite + " 生成应为 2 行，运行 go run ./cmd/check --fix 重算"},
+		{"推算多一行", func(p *Plan) {
+			e := p.Estimates[0].Entries[1]
+			e.Period = "非峰"
+			p.Estimates[0].Entries = append(p.Estimates[0].Entries, e)
+		}, "estimates[0].entries：有 3 行，由锚 " + lite + " 生成应为 2 行，运行 go run ./cmd/check --fix 重算"},
+		{"推算行为空", func(p *Plan) { p.Estimates[0].Entries = []PlanEstimateEntry{} }, "estimates[0].entries：有 0 行，由锚 " + lite + " 生成应为 2 行"},
+		{"推算行为空且锚不可用", func(p *Plan) {
+			p.Estimates[0].Anchor, p.Estimates[0].Entries = standard, []PlanEstimateEntry{}
+		}, "estimates[0].entries：至少一项"},
+		{"推算照抄字段不同：state", func(p *Plan) { p.Estimates[0].Entries[0].State = "常规" }, "estimates[0].entries[0].state：与锚行（" + lite + " 的 entries[0]）不同，应为 限时三折，运行 go run ./cmd/check --fix 重算"},
+		{"推算照抄字段不同：ends", func(p *Plan) { p.Estimates[0].Entries[0].Ends = nil }, "estimates[0].entries[0].ends：与锚行（" + lite + " 的 entries[0]）不同，应为 2026-12-31T12:00"},
+		{"推算照抄字段不同：顺序", func(p *Plan) {
+			es := p.Estimates[0].Entries
+			es[0], es[1] = es[1], es[0]
+		}, "estimates[0].entries[0].state：与锚行（" + lite + " 的 entries[0]）不同，应为 限时三折"},
+		{"推算套数与复算不符", func(p *Plan) { p.Estimates[0].Entries[0].Sets30d = ptr(360.0) }, "estimates[0].entries[0].sets_30d：与复算值 359.52 不符（锚行 179.76 × factor 2），运行 go run ./cmd/check --fix 重算"},
+		{"推算金额与复算不符", func(p *Plan) { p.Estimates[0].Entries[1].Amount30d = ptr(80.0) }, "estimates[0].entries[1].amount_30d：与复算值 78.1 不符（锚行 39.05 × factor 2），运行 go run ./cmd/check --fix 重算"},
+		{"推算金额应为 null", func(p *Plan) {
+			a := &p.Measurements[0].Entries[1]
+			a.Comparison, a.Amount30d = "sets_only", nil
+			p.Estimates[0].Entries[1].Comparison = "sets_only"
+		}, "estimates[0].entries[1].amount_30d：锚行的 amount_30d 为 null，这一行也应为 null"},
+		{"推算镜像了含赠行", func(p *Plan) {
+			p.Estimates[0].Entries = append(p.Estimates[0].Entries, scaleRow(p.Measurements[0].Entries[2], 2))
+		}, "estimates[0].entries[2].gift：推算不镜像含赠的行"},
+		{"推算镜像了对照行", func(p *Plan) {
+			p.Estimates[0].Entries = append(p.Estimates[0].Entries, scaleRow(p.Measurements[0].Entries[3], 2))
+		}, "estimates[0].entries[2].basis：推算不镜像 basis 为 comparison 的行"},
 		{"推算档位重复", func(p *Plan) { p.Estimates = append(p.Estimates, p.Estimates[0]) }, "estimates[1].tier：档位 " + standard + " 重复"},
 		// 10. 来源
 		{"verified_at 为 null", func(p *Plan) { p.VerifiedAt = nil }, "verified_at：不能为 null"},
@@ -513,7 +594,69 @@ func TestValidatePlanAccepts(t *testing.T) {
 			p.Tiers[1].Prices = append(p.Tiers[1].Prices, PlanPrice{Kind: "campaign", Currency: "CNY", Amount: 59, Period: "month", Until: ptr("2020-06-30")})
 		}},
 		{"实测与核对日期很旧", func(p *Plan) {
-			p.Measurements[0].MeasuredAt, p.VerifiedAt = "2020-01-01", ptr("2020-01-01")
+			m := &p.Measurements[0]
+			m.MeasuredAt, m.Suite, p.VerifiedAt = "2020-01-01", "2019-12-01", ptr("2020-01-01")
+		}},
+		// 9. 实测（与 TestValidatePlanRules 的被拒绝例子一一对应的通过例子）
+		{"同一模型不同 (state, period) 各一行", func(p *Plan) {
+			e := p.Measurements[0].Entries[1]
+			e.Period, e.Sets30d = "非峰", ptr(107.86)
+			p.Measurements[0].Entries = append(p.Measurements[0].Entries, e)
+			es := p.Estimates[0].Entries[1]
+			es.Period, es.Sets30d = "非峰", ptr(215.72)
+			p.Estimates[0].Entries = append(p.Estimates[0].Entries, es)
+		}},
+		{"period 是不带分钟的时段", func(p *Plan) { p.Measurements[0].Entries[3].Period = "夜间 22–08" }},
+		{"suite 等于 measured_at", func(p *Plan) { p.Measurements[0].Suite = "2026-12-17" }},
+		{"starts 等于 ends（都精确到分钟）", func(p *Plan) {
+			p.Measurements[0].Entries[2].Starts, p.Measurements[0].Entries[2].Ends = ptr("2026-12-20T08:00"), ptr("2026-12-20T08:00")
+		}},
+		{"starts 只到日、ends 同一天精确到分钟", func(p *Plan) {
+			p.Measurements[0].Entries[2].Starts, p.Measurements[0].Entries[2].Ends = ptr("2026-12-20"), ptr("2026-12-20T12:00")
+		}},
+		{"starts 精确到分钟、ends 同一天只到日", func(p *Plan) {
+			p.Measurements[0].Entries[2].Starts, p.Measurements[0].Entries[2].Ends = ptr("2026-12-20T12:00"), ptr("2026-12-20")
+		}},
+		{"只有 ends 没有 starts", func(p *Plan) { p.Measurements[0].Entries[2].Starts = nil }},
+		{"announced 行有 starts", func(p *Plan) {
+			e := &p.Measurements[0].Entries[3]
+			e.Basis, e.Starts = "announced", ptr("2027-01-01")
+		}},
+		{"pending 行套数与金额都为 null", func(p *Plan) {
+			e := &p.Measurements[0].Entries[3]
+			e.Basis, e.Sets30d, e.Amount30d = "pending", nil, nil
+		}},
+		{"proxy 行有套数与金额", func(p *Plan) { p.Measurements[0].Entries[3].Comparison = "proxy" }},
+		{"sets_only 行只有套数", func(p *Plan) {
+			e := &p.Measurements[0].Entries[3]
+			e.Comparison, e.Amount30d = "sets_only", nil
+		}},
+		{"partial 行是 pending", func(p *Plan) {
+			e := &p.Measurements[0].Entries[3]
+			e.Comparison, e.Basis, e.Sets30d, e.Amount30d = "partial", "pending", nil, nil
+		}},
+		{"observed 行的 ends 已过", func(p *Plan) {
+			e := &p.Measurements[0].Entries[2]
+			e.Basis, e.Starts, e.Ends = "observed", nil, ptr("2020-01-01")
+		}},
+		{"仅续订档位带实测与推算", func(p *Plan) { p.Tiers[0].Status, p.Tiers[1].Status = "renewal_only", "renewal_only" }},
+		// 9a. 推算
+		{"推算镜像 observed 与 conditional 行", func(p *Plan) {
+			m, es := p.Measurements[0].Entries, p.Estimates[0].Entries
+			m[0].Basis, es[0].Basis = "observed", "observed"
+			m[1].Basis, es[1].Basis = "conditional", "conditional"
+		}},
+		{"锚里的预告、待核行不镜像", func(p *Plan) {
+			m := &p.Measurements[0]
+			m.Entries = append(m.Entries,
+				PlanEntry{Model: "deepseek-flash", Comparison: "matched", State: "调价后", Period: "全天", Basis: "announced",
+					Starts: ptr("2027-01-01"), Currency: "CNY", Sets30d: ptr(40.0), Amount30d: ptr(30.0)},
+				PlanEntry{Model: "deepseek-flash", Comparison: "partial", State: "待核", Period: "全天", Basis: "pending", Currency: "CNY"})
+		}},
+		{"锚行 amount_30d 为 null 时推算行也为 null", func(p *Plan) {
+			a, es := &p.Measurements[0].Entries[1], &p.Estimates[0].Entries[1]
+			a.Comparison, a.Amount30d = "sets_only", nil
+			es.Comparison, es.Amount30d = "sets_only", nil
 		}},
 		{"promo 扣费 until 已过", func(p *Plan) {
 			d := p.Deductions[0]

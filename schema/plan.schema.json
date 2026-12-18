@@ -114,14 +114,14 @@
       }
     },
     "measurements": {
-      "description": "实测层：团队按 docs/plan-quota.md 的公开方法测得的汇总结果，不来自官方页面；没有为 [] / Measurement layer (team-measured summaries).",
+      "description": "实测层：团队按 docs/plan-quota.md 的公开方法测得的汇总结果，不来自官方页面；由评测库导出，不接受手改；没有为 [] / Measurement layer (team-measured summaries exported from the evaluation ledger; never hand-edited).",
       "type": "array",
       "items": {
         "$ref": "#/definitions/measurement"
       }
     },
     "estimates": {
-      "description": "推算层：没有实测的档位，以同产品的实测档位为锚、按 30 天有效额度之比外推；可由实测与目录层复算；没有为 [] / Estimates scaled from a measured anchor tier by quota ratio.",
+      "description": "推算层：没有实测的档位，以同产品的实测档位为锚、按 30 天有效额度之比把锚的行放大或缩小；可由实测与目录层复算；没有为 [] / Estimates scaled from a measured anchor tier by quota ratio.",
       "type": "array",
       "items": {
         "$ref": "#/definitions/estimate"
@@ -665,262 +665,135 @@
       }
     },
     "entry": {
-      "description": "一行实测：只用这一款模型时的 30 天等价金额 / One measured row.",
+      "description": "一行实测：一个（模型, 计费状态, 适用时段）的 30 天套数与等价金额；由评测库导出，不手写。各行假设独占额度，不能相加 / One measured row per (model, billing state, period); exported from the evaluation ledger, never hand-edited.",
       "type": "object",
       "additionalProperties": false,
       "required": [
         "model",
-        "condition",
+        "comparison",
+        "state",
+        "period",
+        "basis",
+        "starts",
+        "ends",
+        "gift",
         "currency",
-        "amount_30d",
-        "other_states",
-        "scenarios",
-        "windows",
-        "binding",
-        "intervals",
-        "cache_hit_rate",
-        "max_change",
-        "flags",
-        "note"
+        "sets_30d",
+        "amount_30d"
       ],
       "properties": {
         "model": {
-          "description": "modelinfo 模型 ID，必须存在于 models/ / modelinfo model ID.",
+          "description": "modelinfo 模型 ID（规范 ID，不是别名），必须存在于 models/ / Canonical modelinfo model ID.",
           "type": "string",
           "pattern": "^[a-z0-9][a-z0-9._-]*$"
         },
-        "condition": {
-          "description": "主值适用的计费状态（如「双方忙时」「峰谷同步」）；不分状态为 null / Billing state of the main value.",
+        "comparison": {
+          "description": "与原厂基准怎么比：matched 型号一致，同题同版本 · proxy 借用另一版本的原厂成本 · sets_only 没有匹配的原厂基准，只报套数 · partial 题目不全，不外推 / How the row compares with the vendor API baseline.",
+          "enum": [
+            "matched",
+            "proxy",
+            "sets_only",
+            "partial"
+          ]
+        },
+        "state": {
+          "description": "计费状态，评测库原文（如「常规」「限时三折」「含赠」「无活动」），只给人看 / Billing state, verbatim from the ledger.",
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "period": {
+          "description": "适用的计费时段，评测库原文（如「全天」「高峰」「非峰」「夜间 22–08」，北京时间）；不是测量时刻，不能含带分钟的钟点 / Billing period (Beijing time); never a measurement time.",
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "basis": {
+          "description": "这一行的依据：policy 官方规则 · observed 账单观察 · conditional 有条件的推算 · comparison 无活动时的对照 · announced 已预告、尚未生效 · pending 待核 / Basis of the row.",
+          "enum": [
+            "policy",
+            "observed",
+            "conditional",
+            "comparison",
+            "announced",
+            "pending"
+          ]
+        },
+        "starts": {
+          "description": "该状态的开始，YYYY-MM-DD 或 YYYY-MM-DDTHH:MM（北京时间）；null 为未登记，不代表一直有效；basis 为 announced 时必填 / Start of the state or null.",
           "type": [
             "string",
             "null"
           ],
-          "pattern": "\\S"
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}(T\\d{2}:\\d{2})?$"
+        },
+        "ends": {
+          "description": "该状态的截止，写法同 starts；只有日期时含当天，精确到分钟时不含该分钟；null 不代表永久 / End of the state or null.",
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}(T\\d{2}:\\d{2})?$"
+        },
+        "gift": {
+          "description": "是否计入限时加赠的额度（每月随订阅发放的固定赠分已并入基础额度，不算）/ Whether limited-time bonus quota is included.",
+          "type": "boolean"
         },
         "currency": {
-          "description": "金额币种（按哪个币种的原厂 API 价折算）/ Currency of the amounts.",
+          "description": "金额的币种（按哪个币种的原厂 API 价折算）；同一轮各行相同 / Currency of the amount; same for all rows of a run.",
           "type": "string",
           "pattern": "^[A-Z]{3}$"
         },
+        "sets_30d": {
+          "description": "30 天可跑的套数（一套 = 三道同题），大于 0，最多两位小数；basis 为 pending 时为 null / Task sets runnable in 30 days; null when pending.",
+          "type": [
+            "number",
+            "null"
+          ],
+          "exclusiveMinimum": 0
+        },
         "amount_30d": {
-          "description": "30 天等价金额（主值），最多两位小数；缺适用窗口为 null / 30-day equivalent amount (main value).",
+          "description": "30 天同题 API 等价金额 = 原厂一套的成本 × 套数，大于 0，最多两位小数；只有 comparison 为 matched 或 proxy 且 basis 不是 pending 时有，否则为 null / 30-day API-equivalent amount; only for matched or proxy rows that are not pending.",
           "type": [
             "number",
             "null"
           ],
-          "minimum": 0
-        },
-        "other_states": {
-          "description": "标准口径下的其他计费状态，不是优惠 / Other billing states.",
-          "type": "array",
-          "items": {
-            "description": "标准口径下的另一种计费状态 / Another billing state.",
-            "type": "object",
-            "additionalProperties": false,
-            "required": [
-              "condition",
-              "amount_30d"
-            ],
-            "properties": {
-              "condition": {
-                "description": "计费状态，如「闲时」/ Billing state.",
-                "type": "string",
-                "pattern": "\\S"
-              },
-              "amount_30d": {
-                "description": "30 天等价金额 / 30-day equivalent amount.",
-                "type": [
-                  "number",
-                  "null"
-                ],
-                "minimum": 0
-              }
-            }
-          }
-        },
-        "scenarios": {
-          "description": "优惠情景，不并入主值 / Discount scenarios.",
-          "type": "array",
-          "items": {
-            "description": "优惠情景 / Discount scenario.",
-            "type": "object",
-            "additionalProperties": false,
-            "required": [
-              "kind",
-              "label",
-              "amount_30d",
-              "until"
-            ],
-            "properties": {
-              "kind": {
-                "description": "bonus 限时加赠 · offpeak 时段折扣 · promo 活动（含首月）/ Scenario kind.",
-                "enum": [
-                  "bonus",
-                  "offpeak",
-                  "promo"
-                ]
-              },
-              "label": {
-                "description": "说明 / Label.",
-                "type": [
-                  "string",
-                  "null"
-                ],
-                "pattern": "\\S"
-              },
-              "amount_30d": {
-                "description": "该情景下的 30 天等价金额 / 30-day equivalent amount.",
-                "type": [
-                  "number",
-                  "null"
-                ],
-                "minimum": 0
-              },
-              "until": {
-                "description": "截止日（含当日，北京时间）；长期或未知为 null / Last valid day or null.",
-                "type": [
-                  "string",
-                  "null"
-                ],
-                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
-              }
-            }
-          }
-        },
-        "windows": {
-          "description": "各适用窗口的等价金额；未发布为 [] / Per-window amounts; [] when not published.",
-          "type": "array",
-          "items": {
-            "description": "一个限制窗口的等价额度 / Equivalent amount for one window.",
-            "type": "object",
-            "additionalProperties": false,
-            "required": [
-              "window",
-              "amount",
-              "amount_30d"
-            ],
-            "properties": {
-              "window": {
-                "description": "限制窗口 / Window.",
-                "enum": [
-                  "5h",
-                  "week",
-                  "month"
-                ]
-              },
-              "amount": {
-                "description": "该窗口的等价金额 / Equivalent amount of the window.",
-                "type": [
-                  "number",
-                  "null"
-                ],
-                "minimum": 0
-              },
-              "amount_30d": {
-                "description": "折成 30 天的金额（测量时不舍入，不能由 amount 再乘系数得到）/ 30-day amount; given by the measurement, not derived.",
-                "type": [
-                  "number",
-                  "null"
-                ],
-                "minimum": 0
-              }
-            }
-          }
-        },
-        "binding": {
-          "description": "最紧的窗口 / Binding window.",
-          "enum": [
-            "5h",
-            "week",
-            "month",
-            null
-          ]
-        },
-        "intervals": {
-          "description": "最紧窗口的有效区间数 / Valid intervals of the binding window.",
-          "type": [
-            "integer",
-            "null"
-          ],
-          "minimum": 1
-        },
-        "cache_hit_rate": {
-          "description": "读写缓存命中率，0–1 / Cache hit rate.",
-          "type": [
-            "number",
-            "null"
-          ],
-          "minimum": 0
-        },
-        "max_change": {
-          "description": "去掉一段后的最大相对变化，0–1 / Max leave-one-out change.",
-          "type": [
-            "number",
-            "null"
-          ],
-          "minimum": 0
-        },
-        "flags": {
-          "description": "状态标记：trial 试算 · estimate 估算 · load_dependent 随负载变化 · unstable 波动较大 · missing_window 缺窗口 / Status flags.",
-          "type": "array",
-          "uniqueItems": true,
-          "items": {
-            "enum": [
-              "trial",
-              "estimate",
-              "load_dependent",
-              "unstable",
-              "missing_window"
-            ]
-          }
-        },
-        "note": {
-          "description": "备注 / Note.",
-          "type": [
-            "string",
-            "null"
-          ],
-          "pattern": "\\S"
+          "exclusiveMinimum": 0
         }
       }
     },
     "measurement": {
-      "description": "一个档位的一轮实测（团队实测，来源规则的明确例外）/ One measurement run of a tier (team-measured; explicit exception to the official-source rule).",
+      "description": "一个档位最近一轮的实测（实测层，来源规则的明确例外）。由评测库导出，不接受手改 / Latest measurement run of a tier; exported from the evaluation ledger, never hand-edited.",
       "type": "object",
       "additionalProperties": false,
       "required": [
         "tier",
         "measured_at",
+        "suite",
         "method",
-        "note",
         "entries"
       ],
       "properties": {
         "tier": {
-          "description": "被测档位的 ID，必须在本文件 tiers 中 / Measured tier ID.",
+          "description": "被测档位的 ID，必须在本文件 tiers 中，本文件内不重复 / Measured tier ID.",
           "type": "string",
           "pattern": "^[a-z0-9-]+$"
         },
         "measured_at": {
-          "description": "测量日期 YYYY-MM-DD（北京时间，跨天取结束日）/ Measurement date.",
+          "description": "测量日期 YYYY-MM-DD（北京时间）：该档位全部样本里最晚的一天，不含时分 / Latest measurement date of the tier.",
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "suite": {
+          "description": "题库版本（日期），不晚于 measured_at / Task suite version (date), not after measured_at.",
           "type": "string",
           "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
         },
         "method": {
-          "description": "方法与任务版本，对应 docs/plan-quota.md 的版本标记 / Method version.",
+          "description": "公开方法文档 docs/plan-quota.md 的版本 / Version of docs/plan-quota.md.",
           "type": "string",
           "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
         },
-        "note": {
-          "description": "备注 / Note.",
-          "type": [
-            "string",
-            "null"
-          ],
-          "pattern": "\\S"
-        },
         "entries": {
-          "description": "各模型的结果，至少一项，model 不重复；各行共用额度，不能相加 / Rows per model; they share one quota and must not be summed.",
+          "description": "各行，至少一项，(model, state, period) 不重复；顺序同评测库 / Rows; (model, state, period) unique; ledger order.",
           "type": "array",
           "minItems": 1,
           "items": {
@@ -930,6 +803,7 @@
       }
     },
     "estimate": {
+      "description": "一个没有实测的档位：以同产品一个已实测档位为锚，按 30 天有效额度之比把锚的行放大或缩小（推算层）。factor 与 entries 由 go run ./cmd/check --fix 生成 / A tier estimated from a measured anchor tier by quota ratio; factor and entries are generated by --fix.",
       "type": "object",
       "additionalProperties": false,
       "required": [
@@ -942,57 +816,40 @@
       ],
       "properties": {
         "tier": {
+          "description": "被推算的档位 ID；不能是已实测档位，本文件内不重复 / Estimated tier ID; must not be measured.",
           "type": "string",
-          "pattern": "^[a-z0-9-]+$",
-          "description": "被推算的档位 ID；不能是已实测档位"
+          "pattern": "^[a-z0-9-]+$"
         },
         "anchor": {
+          "description": "锚档位 ID，必须是 measurements[].tier 之一 / Anchor tier ID, one of measurements[].tier.",
           "type": "string",
-          "pattern": "^[a-z0-9-]+$",
-          "description": "锚档位 ID，必须是 measurements[].tier 之一"
+          "pattern": "^[a-z0-9-]+$"
         },
         "basis": {
-          "type": "string",
+          "description": "推算依据：quota_ratio 30 天有效额度之比 / Estimation basis.",
           "enum": [
             "quota_ratio"
-          ],
-          "description": "推算依据：30 天有效额度之比"
+          ]
         },
         "factor": {
+          "description": "有效额度(tier) ÷ 有效额度(anchor)，最多四位小数；由 --fix 计算 / Effective quota ratio, computed by --fix.",
           "type": "number",
-          "exclusiveMinimum": 0,
-          "description": "有效额度(tier) ÷ 有效额度(anchor)，最多四位小数"
+          "exclusiveMinimum": 0
         },
         "note": {
+          "description": "备注 / Note.",
           "type": [
             "string",
             "null"
-          ]
+          ],
+          "pattern": "\\S"
         },
         "entries": {
+          "description": "由锚生成：镜像锚那一轮 basis 为 policy、observed、conditional 且 gift 为 false 的行，sets_30d 与 amount_30d 乘 factor，其余照抄 / Rows mirrored from the anchor run and scaled by factor.",
           "type": "array",
           "minItems": 1,
           "items": {
-            "type": "object",
-            "additionalProperties": false,
-            "required": [
-              "model",
-              "currency",
-              "amount_30d"
-            ],
-            "properties": {
-              "model": {
-                "type": "string"
-              },
-              "currency": {
-                "type": "string",
-                "pattern": "^[A-Z]{3}$"
-              },
-              "amount_30d": {
-                "type": "number",
-                "minimum": 0
-              }
-            }
+            "$ref": "#/definitions/entry"
           }
         }
       }
