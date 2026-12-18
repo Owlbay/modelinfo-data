@@ -27,7 +27,7 @@ func TestRepoDataPassesSchema(t *testing.T) {
 	for _, k := range model.Kinds {
 		s := load(t, k)
 		files, _ := filepath.Glob(filepath.Join("..", k.Dir(), "*.json"))
-		if len(files) == 0 {
+		if len(files) == 0 && k != model.KindPlan { // 套餐目录允许暂时为空
 			t.Fatalf("%s/ 下没有文件", k.Dir())
 		}
 		for _, f := range files {
@@ -97,9 +97,12 @@ func TestSchemaMatchesGoTypes(t *testing.T) {
 		{model.KindModel, reflect.TypeFor[model.Model]()},
 		{model.KindVendor, reflect.TypeFor[model.Vendor]()},
 		{model.KindProvider, reflect.TypeFor[model.ProviderInfo]()},
+		{model.KindPlan, reflect.TypeFor[model.Plan]()},
 	} {
-		s := load(t, c.k)
-		compare(t, s, s.Root(), c.t, string(c.k))
+		t.Run(string(c.k), func(t *testing.T) {
+			s := load(t, c.k)
+			compare(t, s, s.Root(), c.t, string(c.k))
+		})
 	}
 }
 
@@ -156,32 +159,198 @@ func compare(t *testing.T, s *jsonschema.Schema, sc jsonx.Node, ty reflect.Type,
 
 // schema 中的枚举与 Go 的取值列表相同。
 func TestSchemaEnums(t *testing.T) {
-	s := load(t, model.KindModel)
-	enum := func(path string) []string {
-		n, err := s.Resolve(path)
-		if err != nil {
-			t.Fatal(err)
-		}
-		e, _ := n.Get("enum")
-		var out []string
-		for _, it := range e.Items {
-			out = append(out, it.S)
-		}
-		return out
-	}
 	for _, c := range []struct {
-		path string
-		want []string
+		k     model.Kind
+		cases []enumCase
 	}{
-		{"#/definitions/apiType", model.APITypes},
-		{"#/definitions/modality", model.ModalityIn},
-		{"#/definitions/feature", model.Features},
-		{"#/definitions/price/properties/unit", model.Units},
-		{"#/properties/info/properties/status", model.Statuses},
-		{"#/properties/translations/propertyNames", model.Langs},
+		{model.KindModel, []enumCase{
+			{"#/definitions/apiType", model.APITypes},
+			{"#/definitions/modality", model.ModalityIn},
+			{"#/definitions/feature", model.Features},
+			{"#/definitions/price/properties/unit", model.Units},
+			{"#/properties/info/properties/status", model.Statuses},
+			{"#/properties/translations/propertyNames", model.Langs},
+		}},
+		{model.KindPlan, []enumCase{
+			{"#/properties/kind", model.PlanKinds},
+			{"#/properties/market", model.PlanMarkets},
+			{"#/properties/use", model.PlanUses},
+			{"#/definitions/tier/properties/status", model.PlanTierStatuses},
+			{"#/definitions/price/properties/kind", model.PlanPriceKinds},
+			{"#/definitions/price/properties/period", model.PlanPeriods},
+			{"#/definitions/tier/properties/quota/properties/unit", model.PlanQuotaUnits},
+			{"#/definitions/tier/properties/quota/properties/windows/items/properties/window", model.PlanWindows},
+			{"#/definitions/endpoint/properties/protocol", model.APITypes},
+			{"#/definitions/plan_model/properties/capabilities/items", model.PlanCapabilities},
+			{"#/definitions/plan_model/properties/evidence", model.PlanEvidence},
+			{"#/definitions/deduction/properties/per", model.Units},
+			{"#/definitions/deduction/properties/role", model.PlanRoles},
+			{"#/definitions/entry/properties/comparison", model.PlanComparisons},
+			{"#/definitions/entry/properties/basis", model.PlanBases},
+			{"#/definitions/estimate/properties/basis", model.PlanEstimateBases},
+		}},
 	} {
-		if got := enum(c.path); !slices.Equal(got, c.want) {
-			t.Errorf("%s：schema %v，Go %v", c.path, got, c.want)
+		t.Run(string(c.k), func(t *testing.T) {
+			s := load(t, c.k)
+			for _, e := range c.cases {
+				n, err := s.Resolve(e.path)
+				if err != nil {
+					t.Errorf("%s：%v", e.path, err)
+					continue
+				}
+				en, _ := n.Get("enum")
+				var got []string
+				for _, it := range en.Items {
+					if it.Kind == jsonx.String { // protocol 的枚举里另有 null
+						got = append(got, it.S)
+					}
+				}
+				if !slices.Equal(got, e.want) {
+					t.Errorf("%s：schema %v，Go %v", e.path, got, e.want)
+				}
+			}
+		})
+	}
+}
+
+type enumCase struct {
+	path string
+	want []string
+}
+
+// 套餐的内联夹具（不读 plans/）：一份有效文档，及其上的坏例子。
+const planFixture = `{
+"id": "tencentcloud-general-token-plan",
+"object": "plan",
+"name": "腾讯云 通用 Token Plan",
+"owned_by": "tencent",
+"provider": null,
+"kind": "personal",
+"market": "cn",
+"use": "coding",
+"url": "https://cloud.tencent.com/act/pro/tokenplan",
+"access": {
+  "endpoints": [{"region": "cn", "protocol": "messages", "base_url": "https://api.example.cn/anthropic"}],
+  "api_key_url": null,
+  "docs_url": "https://cloud.tencent.com/document/product/1823/130060",
+  "usage_url": null,
+  "tools": [{"name": "Claude Code", "url": "https://cloud.tencent.com/document/product/1823/130060"}]
+},
+"tiers": [
+  {"id": "tencentcloud-general-token-plan-lite", "name": "Lite", "status": "on_sale",
+   "prices": [{"kind": "list", "currency": "CNY", "amount": 39, "period": "month", "per_seat": false, "condition": null, "until": null}],
+   "quota": {"unit": "credit", "label": "积分", "approximate": false, "windows": [{"window": "month", "amount": 780}]}},
+  {"id": "tencentcloud-general-token-plan-standard", "name": "Standard", "status": "on_sale",
+   "prices": [{"kind": "list", "currency": "CNY", "amount": 79, "period": "month", "per_seat": false, "condition": null, "until": null}],
+   "quota": {"unit": "credit", "label": "积分", "approximate": false, "windows": [{"window": "month", "amount": 1560}]}}
+],
+"models": [
+  {"model": "minimax-m4-highspeed", "label": "MiniMax-M4-Highspeed", "call_ids": ["minimax-m4-highspeed"], "tiers": [], "capabilities": ["text"],
+   "evidence": "official_doc", "source": "https://cloud.tencent.com/document/product/1823/133811"}
+],
+"deductions": [
+  {"model": "minimax-m4-highspeed", "label": "MiniMax-M4-Highspeed", "per": "1M_tokens", "tiers": [], "role": "standard",
+   "condition": "刊例价", "until": null, "input": 200, "output": 800, "cache_read": 12, "cache_write": null, "amount": null}
+],
+"rules": ["每月 1 日重置积分"],
+"measurements": [
+  {"tier": "tencentcloud-general-token-plan-lite", "measured_at": "2026-12-16", "suite": "2026-12-15", "method": "2026-12-18",
+   "entries": [
+     {"model": "deepseek-flash", "comparison": "matched", "state": "限时三折", "period": "高峰", "basis": "policy",
+      "starts": "2026-12-15", "ends": "2026-12-31T12:00", "gift": false, "caveat": null, "currency": "CNY", "sets_30d": 179.76, "amount_30d": 130.16},
+     {"model": "deepseek-flash", "comparison": "partial", "state": "待核", "period": "全天", "basis": "pending",
+      "starts": null, "ends": null, "gift": false, "caveat": null, "currency": "CNY", "sets_30d": null, "amount_30d": null}
+   ]}
+],
+"estimates": [
+  {"tier": "tencentcloud-general-token-plan-standard", "anchor": "tencentcloud-general-token-plan-lite", "basis": "quota_ratio",
+   "factor": 2, "note": null, "entries": [
+     {"model": "deepseek-flash", "comparison": "matched", "state": "限时三折", "period": "高峰", "basis": "policy",
+      "starts": "2026-12-15", "ends": "2026-12-31T12:00", "gift": false, "caveat": null, "currency": "CNY", "sets_30d": 359.52, "amount_30d": 260.32}
+   ]}
+],
+"verified_at": "2026-12-17",
+"sources": [
+  {"title": "腾讯云：个人及Hy积分价", "url": "https://cloud.tencent.com/document/product/1823/133811", "retrieved_at": "2026-12-15"}
+]
+}`
+
+func TestPlanFixtureAccepted(t *testing.T) {
+	n, err := jsonx.Parse([]byte(planFixture))
+	if err != nil {
+		t.Fatal(err)
+	}
+	for _, e := range load(t, model.KindPlan).Validate(n) {
+		t.Errorf("schema：%s", e)
+	}
+	if _, _, err := model.CheckPlan([]byte(planFixture), nil); err != nil {
+		t.Errorf("Go 校验：%v", err)
+	}
+}
+
+// 套餐的坏文档应同时被 schema 与 Go 校验拒绝。
+func TestBrokenPlansRejectedByBoth(t *testing.T) {
+	s := load(t, model.KindPlan)
+	cases := []struct{ name, from, to string }{
+		{"缺少字段", `"market": "cn",`, ``},
+		{"未知字段", `"object": "plan",`, `"object": "plan", "foo": 1,`},
+		{"object 取值", `"object": "plan"`, `"object": "plans"`},
+		{"ID 大写", `"id": "tencentcloud-general-token-plan",`, `"id": "Tencentcloud-general-token-plan",`},
+		{"套餐类型", `"kind": "personal"`, `"kind": "solo"`},
+		{"站点", `"market": "cn"`, `"market": "eu"`},
+		{"用途缺失", `"use": "coding",`, ``},
+		{"用途非法", `"use": "coding"`, `"use": "gaming"`},
+		{"档位状态", `"status": "on_sale"`, `"status": "live"`},
+		{"价格形态", `"kind": "list"`, `"kind": "sale"`},
+		{"价格为负", `"amount": 39`, `"amount": -39`},
+		{"付款周期", `"period": "month", "per_seat"`, `"period": "week", "per_seat"`},
+		{"额度单位", `"unit": "credit"`, `"unit": "points"`},
+		{"额度窗口", `"window": "month"`, `"window": "fortnight"`},
+		{"额度窗口为空", `"windows": [{"window": "month", "amount": 780}]`, `"windows": []`},
+		{"接入协议", `"protocol": "messages"`, `"protocol": "msg"`},
+		{"端点不是 https", `"base_url": "https://api`, `"base_url": "http://api`},
+		{"模型证据", `"evidence": "official_doc"`, `"evidence": "hearsay"`},
+		{"扣费单位", `"per": "1M_tokens"`, `"per": "tokens"`},
+		{"扣费 role 取值", `"role": "standard"`, `"role": "default"`},
+		{"扣费缺 role", `"role": "standard",`, ``},
+		{"扣费 tiers 为 null", `"tiers": [], "role"`, `"tiers": null, "role"`},
+		{"扣费 until 格式", `"until": null, "input"`, `"until": "2026/12/31", "input"`},
+		{"verified_at 格式", `"verified_at": "2026-12-17"`, `"verified_at": "17/12/2026"`},
+		{"实测缺 suite", `"suite": "2026-12-15", `, ``},
+		{"实测旧字段", `"suite": "2026-12-15",`, `"suite": "2026-12-15", "note": null,`},
+		{"实测行旧字段", `"gift": false,`, `"gift": false, "windows": [],`},
+		{"实测行缺 basis", `"basis": "policy",`, ``},
+		{"comparison 取值", `"comparison": "matched"`, `"comparison": "exact"`},
+		{"实测行 basis 取值", `"basis": "policy"`, `"basis": "official"`},
+		{"starts 写法", `"starts": "2026-12-15"`, `"starts": "2026/12/15"`},
+		{"ends 带秒", `"ends": "2026-12-31T12:00"`, `"ends": "2026-12-31T12:00:00"`},
+		{"gift 类型", `"gift": false`, `"gift": "no"`},
+		{"套数为 0", `"sets_30d": 179.76`, `"sets_30d": 0`},
+		{"金额为负", `"amount_30d": 130.16`, `"amount_30d": -130.16`},
+		{"state 为空", `"state": "限时三折"`, `"state": ""`},
+		{"推算 basis 取值", `"basis": "quota_ratio"`, `"basis": "ratio"`},
+		{"推算行旧写法", `"factor": 2, "note": null, "entries": [
+     {"model": "deepseek-flash", "comparison": "matched", "state": "限时三折", "period": "高峰", "basis": "policy",
+      "starts": "2026-12-15", "ends": "2026-12-31T12:00", "gift": false, "caveat": null, "currency": "CNY", "sets_30d": 359.52, "amount_30d": 260.32}`,
+			`"factor": 2, "note": null, "entries": [{"model": "deepseek-flash", "currency": "CNY", "amount_30d": 260.32}`},
+		{"来源为空", `"sources": [
+  {"title": "腾讯云：个人及Hy积分价", "url": "https://cloud.tencent.com/document/product/1823/133811", "retrieved_at": "2026-12-15"}
+]`, `"sources": []`},
+	}
+	for _, c := range cases {
+		doc := strings.Replace(planFixture, c.from, c.to, 1)
+		if doc == planFixture {
+			t.Fatalf("%s：替换没有生效", c.name)
+		}
+		n, err := jsonx.Parse([]byte(doc))
+		if err != nil {
+			t.Fatalf("%s：%v", c.name, err)
+		}
+		if errs := s.Validate(n); len(errs) == 0 {
+			t.Errorf("%s：schema 应拒绝", c.name)
+		}
+		if _, _, err := model.CheckPlan([]byte(doc), nil); err == nil {
+			t.Errorf("%s：Go 校验应拒绝", c.name)
 		}
 	}
 }

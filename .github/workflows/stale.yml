@@ -1,0 +1,21 @@
+name: stale
+
+on:
+  schedule:
+    - cron: "0 1 * * 1" # 每周一 09:00（北京时间）
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  stale:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-go@v6
+        with:
+          go-version-file: go.mod
+      - name: 报告过期项（只写进运行摘要，不开 issue、不发评论）
+        run: go run ./cmd/check --stale | tee -a "$GITHUB_STEP_SUMMARY"

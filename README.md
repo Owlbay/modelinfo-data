@@ -16,7 +16,9 @@
 | `models/` | 每个模型一个 JSON 文件，文件名即模型 ID |
 | `vendors/` | 模型厂商（模型的 `owned_by`） |
 | `providers/` | API 供应商（模型的 `providers[].id`） |
+| `plans/` | 套餐产品（Token Plan、Coding Plan、会员、加量包），每个产品一个 JSON 文件，档位在文件内 |
 | `docs/fields.md` | 全部字段的含义与取值 |
+| `docs/plan-quota.md` | 套餐实测与推算的公开方法（算法、测试方法、发布门槛） |
 | `schema/` | 编辑器用的 JSON Schema |
 | `cmd/check/` | 校验与格式化命令 |
 | `model/`、`jsonx/` | 数据格式的 Go 包（定义、校验、标准格式），modelinfo 应用直接引用 |
@@ -59,7 +61,7 @@ go run ./cmd/check --fix   # 改写为标准格式并校验全部数据（需要
 
 ## 编辑器支持
 
-仓库自带 [`.vscode/settings.json`](.vscode/settings.json)，用 VS Code 打开本仓库即可在 `models/`、`vendors/`、`providers/` 下的文件中获得字段补全、取值下拉与悬停说明，写错时会出现波浪线。
+仓库自带 [`.vscode/settings.json`](.vscode/settings.json)，用 VS Code 打开本仓库即可在 `models/`、`vendors/`、`providers/`、`plans/` 下的文件中获得字段补全、取值下拉与悬停说明，写错时会出现波浪线。
 
 其他编辑器或想手动配置时，把下面的映射加到用户设置（JetBrains 系列在 *Settings → Languages & Frameworks → Schemas and DTDs → JSON Schema Mappings* 中添加同样的映射）：
 
@@ -68,7 +70,8 @@ go run ./cmd/check --fix   # 改写为标准格式并校验全部数据（需要
   "json.schemas": [
     { "fileMatch": ["/models/*.json"], "url": "./schema/model.schema.json" },
     { "fileMatch": ["/vendors/*.json"], "url": "./schema/vendor.schema.json" },
-    { "fileMatch": ["/providers/*.json"], "url": "./schema/provider.schema.json" }
+    { "fileMatch": ["/providers/*.json"], "url": "./schema/provider.schema.json" },
+    { "fileMatch": ["/plans/*.json"], "url": "./schema/plan.schema.json" }
   ]
 }
 ```

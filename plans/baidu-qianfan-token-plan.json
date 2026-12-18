@@ -1,0 +1,802 @@
+{
+  "id": "baidu-qianfan-token-plan",
+  "object": "plan",
+  "name": "百度千帆 Token Plan 个人版",
+  "owned_by": "baidu",
+  "provider": null,
+  "kind": "personal",
+  "market": "cn",
+  "use": "coding",
+  "url": "https://cloud.baidu.com/product/qianfan_home/token_plan_personal.html",
+  "access": {
+    "endpoints": [
+      {
+        "region": "cn",
+        "protocol": "chat",
+        "base_url": "https://qianfan.baidubce.com/v2/tokenplan/personal"
+      },
+      {
+        "region": "cn",
+        "protocol": "messages",
+        "base_url": "https://qianfan.baidubce.com/anthropic/tokenplan/personal"
+      }
+    ],
+    "api_key_url": "https://console.bce.baidu.com/qianfan/resource/token-plan",
+    "docs_url": "https://cloud.baidu.com/doc/qianfan/s/Dmrabu8b6",
+    "usage_url": "https://console.bce.baidu.com/qianfan/resource/token-plan",
+    "tools": [
+      {
+        "name": "OpenClaw",
+        "url": "https://cloud.baidu.com/doc/qianfan/s/Hmracmtc5"
+      },
+      {
+        "name": "Claude Code",
+        "url": "https://cloud.baidu.com/doc/qianfan/s/zmracpp70"
+      },
+      {
+        "name": "OpenCode",
+        "url": "https://cloud.baidu.com/doc/qianfan/s/vmractf0t"
+      },
+      {
+        "name": "Cursor",
+        "url": "https://cloud.baidu.com/doc/qianfan/s/5mracupgh"
+      },
+      {
+        "name": "Cline",
+        "url": "https://cloud.baidu.com/doc/qianfan/s/jmrad57oj"
+      },
+      {
+        "name": "CodeX",
+        "url": "https://cloud.baidu.com/doc/qianfan/s/Ymracy848"
+      },
+      {
+        "name": "Qwen Code",
+        "url": "https://cloud.baidu.com/doc/qianfan/s/omraczp0o"
+      },
+      {
+        "name": "Cherry Studio",
+        "url": "https://cloud.baidu.com/doc/qianfan/s/hmrad6pbq"
+      },
+      {
+        "name": "Kilo CLI",
+        "url": "https://cloud.baidu.com/doc/qianfan/s/2mrad20uo"
+      },
+      {
+        "name": "Kilo Code",
+        "url": "https://cloud.baidu.com/doc/qianfan/s/Umrad3vw5"
+      },
+      {
+        "name": "CC-Switch",
+        "url": "https://cloud.baidu.com/doc/qianfan/s/Tmrad8foj"
+      },
+      {
+        "name": "Hermes Agent",
+        "url": "https://cloud.baidu.com/doc/qianfan/s/0mryt0p7a"
+      },
+      {
+        "name": "DeepSeek Harness",
+        "url": "https://cloud.baidu.com/doc/qianfan/s/Rmszi9dmd"
+      },
+      {
+        "name": "ZCode",
+        "url": "https://cloud.baidu.com/doc/qianfan/s/Lmszjucuk"
+      }
+    ]
+  },
+  "tiers": [
+    {
+      "id": "baidu-qianfan-token-plan-mini",
+      "name": "Mini",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 9.9,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "first_purchase",
+          "currency": "CNY",
+          "amount": 4.9,
+          "period": "month",
+          "per_seat": false,
+          "condition": "双十二新客首购价，仅积分制",
+          "until": "2026-12-21"
+        },
+        {
+          "kind": "campaign",
+          "currency": "CNY",
+          "amount": 4.9,
+          "period": "month",
+          "per_seat": false,
+          "condition": "Mini 限时特惠，套餐失效日期须在 2027-01-31 之前",
+          "until": "2026-12-31"
+        }
+      ],
+      "quota": {
+        "unit": "credit",
+        "label": "积分",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "month",
+            "amount": 1400
+          }
+        ]
+      }
+    },
+    {
+      "id": "baidu-qianfan-token-plan-lite",
+      "name": "Lite",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 39,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "first_purchase",
+          "currency": "CNY",
+          "amount": 19.9,
+          "period": "month",
+          "per_seat": false,
+          "condition": "双十二新客首购价，仅积分制",
+          "until": "2026-12-21"
+        }
+      ],
+      "quota": {
+        "unit": "credit",
+        "label": "积分",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "month",
+            "amount": 11500
+          }
+        ]
+      }
+    },
+    {
+      "id": "baidu-qianfan-token-plan-standard",
+      "name": "Standard",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 100,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "first_purchase",
+          "currency": "CNY",
+          "amount": 49.9,
+          "period": "month",
+          "per_seat": false,
+          "condition": "双十二新客首购价，仅积分制",
+          "until": "2026-12-21"
+        },
+        {
+          "kind": "campaign",
+          "currency": "CNY",
+          "amount": 69.9,
+          "period": "month",
+          "per_seat": false,
+          "condition": "双十二老客续费价，限套餐有效期内续费，可续费套餐的失效日期不晚于 2027-12-31",
+          "until": "2026-12-21"
+        }
+      ],
+      "quota": {
+        "unit": "credit",
+        "label": "积分",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "month",
+            "amount": 22000
+          }
+        ]
+      }
+    },
+    {
+      "id": "baidu-qianfan-token-plan-pro",
+      "name": "Pro",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 200,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "first_purchase",
+          "currency": "CNY",
+          "amount": 99.9,
+          "period": "month",
+          "per_seat": false,
+          "condition": "双十二新客首购价，仅积分制",
+          "until": "2026-12-21"
+        },
+        {
+          "kind": "campaign",
+          "currency": "CNY",
+          "amount": 139.9,
+          "period": "month",
+          "per_seat": false,
+          "condition": "双十二老客续费价，限套餐有效期内续费，可续费套餐的失效日期不晚于 2027-12-31",
+          "until": "2026-12-21"
+        }
+      ],
+      "quota": {
+        "unit": "credit",
+        "label": "积分",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "month",
+            "amount": 45000
+          }
+        ]
+      }
+    },
+    {
+      "id": "baidu-qianfan-token-plan-max",
+      "name": "Max",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 600,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "first_purchase",
+          "currency": "CNY",
+          "amount": 299.9,
+          "period": "month",
+          "per_seat": false,
+          "condition": "双十二新客首购价，仅积分制",
+          "until": "2026-12-21"
+        },
+        {
+          "kind": "campaign",
+          "currency": "CNY",
+          "amount": 459.9,
+          "period": "month",
+          "per_seat": false,
+          "condition": "双十二老客续费价，限套餐有效期内续费，可续费套餐的失效日期不晚于 2027-12-31",
+          "until": "2026-12-21"
+        }
+      ],
+      "quota": {
+        "unit": "credit",
+        "label": "积分",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "month",
+            "amount": 165000
+          }
+        ]
+      }
+    }
+  ],
+  "models": [
+    {
+      "model": null,
+      "label": "qianfan-code-latest",
+      "call_ids": [
+        "qianfan-code-latest"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://cloud.baidu.com/doc/qianfan/s/Dmrabu8b6"
+    },
+    {
+      "model": "ernie-5.5-flash-preview",
+      "label": "ERNIE-5.5-Flash-Preview",
+      "call_ids": [
+        "ernie-5.5-flash-preview"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://cloud.baidu.com/doc/qianfan/s/Dmrabu8b6"
+    },
+    {
+      "model": "ernie-light-dt-1.0",
+      "label": "ERNIE-Light-DT-1.0",
+      "call_ids": [
+        "ernie-light-dt-1.0"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://cloud.baidu.com/doc/qianfan/s/Dmrabu8b6"
+    },
+    {
+      "model": null,
+      "label": "DeepSeek-V4.1-Flash-1017",
+      "call_ids": [
+        "deepseek-v4.1-flash-1017"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://cloud.baidu.com/doc/qianfan/s/Dmrabu8b6"
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "label": "DeepSeek-V4-Pro",
+      "call_ids": [
+        "deepseek-v4-pro-0813"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://cloud.baidu.com/doc/qianfan/s/Dmrabu8b6"
+    },
+    {
+      "model": "glm-5.3",
+      "label": "GLM-5.3",
+      "call_ids": [
+        "glm-5.3"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://cloud.baidu.com/doc/qianfan/s/Dmrabu8b6"
+    },
+    {
+      "model": "glm-5.3-flash",
+      "label": "GLM-5.3-Flash",
+      "call_ids": [
+        "glm-5.3-flash"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://cloud.baidu.com/doc/qianfan/s/Dmrabu8b6"
+    },
+    {
+      "model": null,
+      "label": "Unlimited-OCR-2",
+      "call_ids": [
+        "unlimited-ocr-2"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://cloud.baidu.com/doc/qianfan/s/Dmrabu8b6"
+    },
+    {
+      "model": "deepseek-flash",
+      "label": "DeepSeek V4.1 Flash",
+      "call_ids": [],
+      "tiers": [
+        "baidu-qianfan-token-plan-mini"
+      ],
+      "capabilities": [],
+      "evidence": "measured",
+      "source": null
+    },
+    {
+      "model": "glm-5.4",
+      "label": "GLM-5.4",
+      "call_ids": [],
+      "tiers": [
+        "baidu-qianfan-token-plan-mini"
+      ],
+      "capabilities": [],
+      "evidence": "measured",
+      "source": null
+    }
+  ],
+  "deductions": [],
+  "rules": [
+    "同一价格下有积分制与 Token 制两种计费模式；本文件的额度为积分制的月度积分。Token 制下 Mini、Lite、Pro、Max 每月分别为 1000 万、4200 万、2.3 亿、7 亿 Tokens，不区分输入、输出与缓存，Standard 只有积分制。",
+    "可从 Token 制迁移到积分制（按剩余额度比例折算积分），不支持从积分制转回 Token 制。",
+    "积分制按输入、输出、缓存 Token 分别设置抵扣系数，官方尚未公布各模型的系数表。",
+    "积分制有每 5 小时与每 7 天的积分使用限制，目前限时取消，恢复前会提前通知已购用户；官方未公布具体限额。",
+    "额度在周期内用尽后须等待下一周期恢复，不会消耗其他资源包或账户余额。",
+    "须使用 Token Plan 个人版专属 API Key 与专属 Base URL。",
+    "ERNIE-5.5-Flash-Preview、ERNIE-Light-DT-1.0、DeepSeek-V4.1-Flash-1017、Unlimited-OCR-2 仅积分制可用；DeepSeek-V4-Pro（deepseek-v4-pro-0813）标注即将下线，未写日期。",
+    "model 参数传 qianfan-code-latest 时，实际调用的模型由控制台 Token Plan 个人版详情页的模型选择决定。",
+    "百度搜索工具每次调用扣 3.6 积分，仅积分制可用。",
+    "限时闲时折扣：DeepSeek-V4.1-Flash、DeepSeek-V4-Pro-0813、GLM-5.3 每日 22:00 至次日 08:00 按 2 折抵扣。",
+    "双十二活动期间新客首购 Standard、Pro、Max 首月分别加赠 1,760、4,500、19,800 积分；套餐有效期内首次续费享 6 折。",
+    "仅限在兼容的编程与智能体工具中交互式使用，不可用于自动化脚本或应用后端，违规可能导致订阅暂停或 API Key 封禁。",
+    "每个百度云账号限购一个 Token Plan 个人版；购买后不支持退款、退订与降配，可升级到任意更高档位，升级立即生效、到期日不变，按剩余天数比例补差价与额度。",
+    "支持手动按月续费与到期自动续费（默认关闭），续费只延长有效期；套餐到期后不能续费。"
+  ],
+  "measurements": [
+    {
+      "tier": "baidu-qianfan-token-plan-mini",
+      "measured_at": "2026-12-16",
+      "suite": "2026-12-15",
+      "method": "2026-12-18",
+      "entries": [
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "夜间五折期",
+          "period": "高峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": "2026-12-31",
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 11.4,
+          "amount_30d": 8.25
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "夜间五折期",
+          "period": "08–22 非峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": "2026-12-31",
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 11.4,
+          "amount_30d": 4.13
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "夜间五折期",
+          "period": "夜间 22–08",
+          "basis": "policy",
+          "starts": null,
+          "ends": "2026-12-31",
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 22.79,
+          "amount_30d": 8.25
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "无活动",
+          "period": "高峰",
+          "basis": "comparison",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 11.4,
+          "amount_30d": 8.25
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "无活动",
+          "period": "非峰",
+          "basis": "comparison",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 11.4,
+          "amount_30d": 4.13
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "sets_only",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 2.12,
+          "amount_30d": null
+        }
+      ]
+    }
+  ],
+  "estimates": [
+    {
+      "tier": "baidu-qianfan-token-plan-lite",
+      "anchor": "baidu-qianfan-token-plan-mini",
+      "basis": "quota_ratio",
+      "factor": 8.2143,
+      "note": "线性推算，未考虑高档位的并发等限制",
+      "entries": [
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "夜间五折期",
+          "period": "高峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": "2026-12-31",
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 93.64,
+          "amount_30d": 67.77
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "夜间五折期",
+          "period": "08–22 非峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": "2026-12-31",
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 93.64,
+          "amount_30d": 33.93
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "夜间五折期",
+          "period": "夜间 22–08",
+          "basis": "policy",
+          "starts": null,
+          "ends": "2026-12-31",
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 187.2,
+          "amount_30d": 67.77
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "sets_only",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 17.41,
+          "amount_30d": null
+        }
+      ]
+    },
+    {
+      "tier": "baidu-qianfan-token-plan-standard",
+      "anchor": "baidu-qianfan-token-plan-mini",
+      "basis": "quota_ratio",
+      "factor": 15.7143,
+      "note": "线性推算，未考虑高档位的并发等限制",
+      "entries": [
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "夜间五折期",
+          "period": "高峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": "2026-12-31",
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 179.14,
+          "amount_30d": 129.64
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "夜间五折期",
+          "period": "08–22 非峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": "2026-12-31",
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 179.14,
+          "amount_30d": 64.9
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "夜间五折期",
+          "period": "夜间 22–08",
+          "basis": "policy",
+          "starts": null,
+          "ends": "2026-12-31",
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 358.13,
+          "amount_30d": 129.64
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "sets_only",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 33.31,
+          "amount_30d": null
+        }
+      ]
+    },
+    {
+      "tier": "baidu-qianfan-token-plan-pro",
+      "anchor": "baidu-qianfan-token-plan-mini",
+      "basis": "quota_ratio",
+      "factor": 32.1429,
+      "note": "线性推算，未考虑高档位的并发等限制",
+      "entries": [
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "夜间五折期",
+          "period": "高峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": "2026-12-31",
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 366.43,
+          "amount_30d": 265.18
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "夜间五折期",
+          "period": "08–22 非峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": "2026-12-31",
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 366.43,
+          "amount_30d": 132.75
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "夜间五折期",
+          "period": "夜间 22–08",
+          "basis": "policy",
+          "starts": null,
+          "ends": "2026-12-31",
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 732.54,
+          "amount_30d": 265.18
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "sets_only",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 68.14,
+          "amount_30d": null
+        }
+      ]
+    },
+    {
+      "tier": "baidu-qianfan-token-plan-max",
+      "anchor": "baidu-qianfan-token-plan-mini",
+      "basis": "quota_ratio",
+      "factor": 117.8571,
+      "note": "线性推算，未考虑高档位的并发等限制",
+      "entries": [
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "夜间五折期",
+          "period": "高峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": "2026-12-31",
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 1343.57,
+          "amount_30d": 972.32
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "夜间五折期",
+          "period": "08–22 非峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": "2026-12-31",
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 1343.57,
+          "amount_30d": 486.75
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "夜间五折期",
+          "period": "夜间 22–08",
+          "basis": "policy",
+          "starts": null,
+          "ends": "2026-12-31",
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 2685.96,
+          "amount_30d": 972.32
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "sets_only",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 249.86,
+          "amount_30d": null
+        }
+      ]
+    }
+  ],
+  "verified_at": "2026-12-17",
+  "sources": [
+    {
+      "title": "Token Plan 个人版 - 百度千帆·大模型服务及Agent开发平台",
+      "url": "https://cloud.baidu.com/doc/qianfan/s/Dmrabu8b6",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "百度千帆Token Plan个人版-百度智能云",
+      "url": "https://cloud.baidu.com/product/qianfan_home/token_plan_personal.html",
+      "retrieved_at": "2026-12-17"
+    }
+  ]
+}

@@ -1,0 +1,534 @@
+{
+  "id": "moonshot-kimi-code",
+  "object": "plan",
+  "name": "月之暗面 Kimi Code",
+  "owned_by": "moonshot",
+  "provider": null,
+  "kind": "personal",
+  "market": "cn",
+  "use": "coding",
+  "url": "https://www.kimi.com/membership/pricing",
+  "access": {
+    "endpoints": [
+      {
+        "region": "cn",
+        "protocol": "chat",
+        "base_url": "https://api.kimi.com/coding/v1"
+      },
+      {
+        "region": "cn",
+        "protocol": "responses",
+        "base_url": "https://api.kimi.com/coding/v1"
+      },
+      {
+        "region": "cn",
+        "protocol": "messages",
+        "base_url": "https://api.kimi.com/coding/"
+      }
+    ],
+    "api_key_url": "https://www.kimi.com/code/console",
+    "docs_url": "https://www.kimi.com/code/docs/",
+    "usage_url": "https://www.kimi.com/code/console",
+    "tools": [
+      {
+        "name": "Claude Code",
+        "url": "https://www.kimi.com/code/docs/third-party-tools/claude-code.html"
+      },
+      {
+        "name": "OpenCode",
+        "url": "https://www.kimi.com/code/docs/third-party-tools/opencode.html"
+      },
+      {
+        "name": "Codex",
+        "url": "https://www.kimi.com/code/docs/third-party-tools/codex.html"
+      },
+      {
+        "name": "Hermes Agent",
+        "url": "https://www.kimi.com/code/docs/third-party-tools/hermes.html"
+      }
+    ]
+  },
+  "tiers": [
+    {
+      "id": "moonshot-kimi-code-plus",
+      "name": "Plus",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 99,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 948,
+          "period": "year",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        }
+      ],
+      "quota": {
+        "unit": "relative",
+        "label": "Agent 额度",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "month",
+            "amount": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "moonshot-kimi-code-pro",
+      "name": "Pro",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 199,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 1908,
+          "period": "year",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        }
+      ],
+      "quota": {
+        "unit": "relative",
+        "label": "Agent 额度",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "month",
+            "amount": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "moonshot-kimi-code-max",
+      "name": "Max",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 699,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 6708,
+          "period": "year",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        }
+      ],
+      "quota": {
+        "unit": "relative",
+        "label": "Agent 额度",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "month",
+            "amount": 14
+          }
+        ]
+      }
+    },
+    {
+      "id": "moonshot-kimi-code-ultra",
+      "name": "Ultra",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 1399,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 13428,
+          "period": "year",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        }
+      ],
+      "quota": {
+        "unit": "relative",
+        "label": "Agent 额度",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "month",
+            "amount": 28
+          }
+        ]
+      }
+    },
+    {
+      "id": "moonshot-kimi-code-andante",
+      "name": "Andante",
+      "status": "renewal_only",
+      "prices": [],
+      "quota": null
+    },
+    {
+      "id": "moonshot-kimi-code-moderato",
+      "name": "Moderato",
+      "status": "renewal_only",
+      "prices": [],
+      "quota": null
+    },
+    {
+      "id": "moonshot-kimi-code-allegretto",
+      "name": "Allegretto",
+      "status": "renewal_only",
+      "prices": [],
+      "quota": null
+    },
+    {
+      "id": "moonshot-kimi-code-allegro",
+      "name": "Allegro",
+      "status": "renewal_only",
+      "prices": [],
+      "quota": null
+    }
+  ],
+  "models": [
+    {
+      "model": null,
+      "label": "K3.1 Pro",
+      "call_ids": [
+        "k3.1-pro"
+      ],
+      "tiers": [
+        "moonshot-kimi-code-plus",
+        "moonshot-kimi-code-pro",
+        "moonshot-kimi-code-max",
+        "moonshot-kimi-code-ultra",
+        "moonshot-kimi-code-moderato",
+        "moonshot-kimi-code-allegretto",
+        "moonshot-kimi-code-allegro"
+      ],
+      "capabilities": [
+        "reasoning",
+        "vision"
+      ],
+      "evidence": "official_doc",
+      "source": "https://www.kimi.com/code/docs/kimi-code/models.html"
+    },
+    {
+      "model": null,
+      "label": "K3.1 Pro Highspeed",
+      "call_ids": [
+        "k3.1-pro-highspeed"
+      ],
+      "tiers": [
+        "moonshot-kimi-code-pro",
+        "moonshot-kimi-code-max",
+        "moonshot-kimi-code-ultra",
+        "moonshot-kimi-code-allegretto",
+        "moonshot-kimi-code-allegro"
+      ],
+      "capabilities": [
+        "reasoning",
+        "vision"
+      ],
+      "evidence": "official_doc",
+      "source": "https://www.kimi.com/code/docs/kimi-code/models.html"
+    },
+    {
+      "model": null,
+      "label": "K3",
+      "call_ids": [
+        "k3"
+      ],
+      "tiers": [
+        "moonshot-kimi-code-plus",
+        "moonshot-kimi-code-pro",
+        "moonshot-kimi-code-max",
+        "moonshot-kimi-code-ultra",
+        "moonshot-kimi-code-moderato",
+        "moonshot-kimi-code-allegretto",
+        "moonshot-kimi-code-allegro"
+      ],
+      "capabilities": [
+        "reasoning",
+        "vision"
+      ],
+      "evidence": "official_doc",
+      "source": "https://www.kimi.com/code/docs/kimi-code/models.html"
+    },
+    {
+      "model": null,
+      "label": "K3 256K",
+      "call_ids": [
+        "k3-256k"
+      ],
+      "tiers": [
+        "moonshot-kimi-code-plus",
+        "moonshot-kimi-code-pro",
+        "moonshot-kimi-code-max",
+        "moonshot-kimi-code-ultra",
+        "moonshot-kimi-code-moderato",
+        "moonshot-kimi-code-allegretto",
+        "moonshot-kimi-code-allegro"
+      ],
+      "capabilities": [
+        "reasoning",
+        "vision"
+      ],
+      "evidence": "official_doc",
+      "source": "https://www.kimi.com/code/docs/kimi-code/models.html"
+    },
+    {
+      "model": null,
+      "label": "K2.8 Preview",
+      "call_ids": [
+        "kimi-for-coding"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "reasoning",
+        "vision"
+      ],
+      "evidence": "official_doc",
+      "source": "https://www.kimi.com/code/docs/kimi-code/models.html"
+    },
+    {
+      "model": null,
+      "label": "K2.7 Code Highspeed",
+      "call_ids": [
+        "kimi-for-coding-highspeed"
+      ],
+      "tiers": [
+        "moonshot-kimi-code-pro",
+        "moonshot-kimi-code-max",
+        "moonshot-kimi-code-ultra",
+        "moonshot-kimi-code-allegretto",
+        "moonshot-kimi-code-allegro"
+      ],
+      "capabilities": [
+        "reasoning",
+        "vision"
+      ],
+      "evidence": "official_doc",
+      "source": "https://www.kimi.com/code/docs/kimi-code/models.html"
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "label": "Kimi K3.1 Pro",
+      "call_ids": [],
+      "tiers": [
+        "moonshot-kimi-code-plus",
+        "moonshot-kimi-code-allegretto"
+      ],
+      "capabilities": [],
+      "evidence": "measured",
+      "source": null
+    }
+  ],
+  "deductions": [],
+  "rules": [
+    "Kimi Code 与 Kimi 会员的其他功能共用一个月度额度池，按实际 Token 消耗扣除，任一功能用尽都会影响其他功能。",
+    "额度按订阅周期每月刷新（包年也按月刷新，连续包月每个周期为 30 天），当期未用完的额度清零，不结转。",
+    "各档位额度只公布倍数（Plus 2 倍、Pro 4 倍、Max 14 倍、Ultra 28 倍 Agent 额度），不公布绝对值。",
+    "新套餐（Plus 及以上）的 Kimi Code 有滚动 5 小时用量限额、无周限额；旧套餐（Andante 及以上）另有周限额，以订阅日为起点每 7 天重置；两者都受月度额度池限制。",
+    "新套餐 Go 不含 Kimi Code。",
+    "Andante、Moderato、Allegretto、Allegro 为旧套餐，新版套餐上线前订阅的用户可继续使用、续订或升级到新套餐。",
+    "K3.1 Pro 与 K3 的 1M 上下文需 Pro 或 Allegretto 及以上；高速版需 Pro 或 Allegretto 及以上。",
+    "官方说明 K3.1 Pro Highspeed 的消耗约为普速版的 2 倍，K2.7 Code Highspeed 约为 3 倍，k3（1M）约为 k3-256k 的 2 倍。",
+    "K3 与 K3 256K（k3、k3-256k）将于 2026-12-18 20:00（UTC+8）从 Kimi Code 下线。",
+    "所有登录设备和 API Key 共用同一套额度。",
+    "订阅额度用尽后可开启加油包继续使用，按实际用量扣加油包余额，单价近似 Kimi 开放平台的 API 价格。",
+    "网页直接购买的订阅升级时先付新套餐全额、再按天退还旧套餐剩余价值，升级即时生效；降级需取消自动续费、到期后重新订阅。"
+  ],
+  "measurements": [
+    {
+      "tier": "moonshot-kimi-code-plus",
+      "measured_at": "2026-12-17",
+      "suite": "2026-12-15",
+      "method": "2026-12-18",
+      "entries": [
+        {
+          "model": "kimi-k3.1-pro",
+          "comparison": "matched",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 26.74,
+          "amount_30d": 235.1
+        }
+      ]
+    },
+    {
+      "tier": "moonshot-kimi-code-allegretto",
+      "measured_at": "2026-12-16",
+      "suite": "2026-12-15",
+      "method": "2026-12-18",
+      "entries": [
+        {
+          "model": "kimi-k3.1-pro",
+          "comparison": "matched",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 185.53,
+          "amount_30d": 1631.32
+        }
+      ]
+    }
+  ],
+  "estimates": [
+    {
+      "tier": "moonshot-kimi-code-pro",
+      "anchor": "moonshot-kimi-code-plus",
+      "basis": "quota_ratio",
+      "factor": 2,
+      "note": "线性推算，未考虑高档位的并发等限制",
+      "entries": [
+        {
+          "model": "kimi-k3.1-pro",
+          "comparison": "matched",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 53.48,
+          "amount_30d": 470.2
+        }
+      ]
+    },
+    {
+      "tier": "moonshot-kimi-code-max",
+      "anchor": "moonshot-kimi-code-plus",
+      "basis": "quota_ratio",
+      "factor": 7,
+      "note": "线性推算，未考虑高档位的并发等限制",
+      "entries": [
+        {
+          "model": "kimi-k3.1-pro",
+          "comparison": "matched",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 187.18,
+          "amount_30d": 1645.7
+        }
+      ]
+    },
+    {
+      "tier": "moonshot-kimi-code-ultra",
+      "anchor": "moonshot-kimi-code-plus",
+      "basis": "quota_ratio",
+      "factor": 14,
+      "note": "线性推算，未考虑高档位的并发等限制",
+      "entries": [
+        {
+          "model": "kimi-k3.1-pro",
+          "comparison": "matched",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 374.36,
+          "amount_30d": 3291.4
+        }
+      ]
+    }
+  ],
+  "verified_at": "2026-12-17",
+  "sources": [
+    {
+      "title": "Kimi 价格 | 会员套餐与订阅方案",
+      "url": "https://www.kimi.com/membership/pricing",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Kimi 会员套餐价格与权益对比 - Kimi 帮助中心",
+      "url": "https://www.kimi.com/help/membership/membership-pricing",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Kimi 会员体系介绍 - Kimi 帮助中心",
+      "url": "https://www.kimi.com/help/membership/membership-overview",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Kimi 会员权益更新规则说明 - Kimi 帮助中心",
+      "url": "https://www.kimi.com/help/membership/membership-update-rules",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Kimi 会员如何升级或降级套餐？ - Kimi 帮助中心",
+      "url": "https://www.kimi.com/help/membership/membership-upgrade-downgrade",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Kimi Code 概览 | Kimi Code 文档",
+      "url": "https://www.kimi.com/code/docs/",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "模型配置 | Kimi Code 文档",
+      "url": "https://www.kimi.com/code/docs/kimi-code/models.html",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "会员权益 | Kimi Code 文档",
+      "url": "https://www.kimi.com/code/docs/kimi-code/membership.html",
+      "retrieved_at": "2026-12-17"
+    }
+  ]
+}

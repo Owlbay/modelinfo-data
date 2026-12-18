@@ -1,0 +1,876 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/Owlbay/modelinfo-data/raw/main/schema/plan.schema.json",
+  "title": "ModelInfo 套餐 / Plan",
+  "description": "plans/<id>.json：一个套餐产品（Token Plan / Coding Plan / 编程工具会员 / 加量包）及其各档位。字段顺序为 id、object、name、owned_by、provider、kind、url、access、tiers、models、deductions、rules、measurements、verified_at、sources。草稿：格式见 specs/plans-data/spec.md。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "object",
+    "name",
+    "owned_by",
+    "provider",
+    "kind",
+    "market",
+    "use",
+    "url",
+    "access",
+    "tiers",
+    "models",
+    "deductions",
+    "rules",
+    "measurements",
+    "estimates",
+    "verified_at",
+    "sources"
+  ],
+  "properties": {
+    "id": {
+      "description": "产品 ID，与文件名一致 / Product ID; must equal the file name.",
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "object": {
+      "description": "固定为 plan / Always \"plan\".",
+      "const": "plan"
+    },
+    "name": {
+      "description": "产品显示名，按官方写法 / Display name.",
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "owned_by": {
+      "description": "出售方的厂商 ID，必须存在于 vendors/ / Seller's vendor ID.",
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "provider": {
+      "description": "对应的供应商 ID（providers/ 中专为该套餐端点建的供应商，如 alibaba-token-plan）；没有为 null / Matching provider ID or null.",
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "kind": {
+      "description": "personal 个人订阅 · team 团队与企业 · addon 加量包与资源包 · tool_membership 编程工具会员 · app_membership 应用会员（办公、工作类应用，额度只能在自家应用里用）/ Product kind.",
+      "enum": [
+        "personal",
+        "team",
+        "addon",
+        "tool_membership",
+        "app_membership"
+      ]
+    },
+    "market": {
+      "description": "面向的站点：cn 国内站 · global 国际站；前台按它分区 / Market: cn (China site) or global (international site).",
+      "enum": [
+        "cn",
+        "global"
+      ]
+    },
+    "use": {
+      "description": "用途：coding 编程（Coding Plan、Token Plan、编程工具会员）· office 办公（办公、工作类应用与智能体）；前台在站点之下再按它分区 / Use: coding or office.",
+      "enum": [
+        "coding",
+        "office"
+      ]
+    },
+    "url": {
+      "description": "官方套餐页 / Official plan page.",
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^https://"
+    },
+    "access": {
+      "$ref": "#/definitions/access"
+    },
+    "tiers": {
+      "description": "档位，至少一项，在售的按标价从低到高，停售的在后 / Tiers.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/definitions/tier"
+      }
+    },
+    "models": {
+      "description": "可用模型；整份未核实为 null，官方明确不含模型调用为 [] / Available models; null when unverified.",
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "$ref": "#/definitions/plan_model"
+      }
+    },
+    "deductions": {
+      "description": "扣费单价；没有官方扣费表时 [] / Deduction rates; [] when none is published.",
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/deduction"
+      }
+    },
+    "rules": {
+      "description": "规则与例外，每条一句，由维护者对照官方页面撰写（重置时间、共享范围、叠加限制 …）；没有为 [] / Rules and exceptions, one sentence each.",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      }
+    },
+    "measurements": {
+      "description": "实测层：团队按 docs/plan-quota.md 的公开方法测得的汇总结果，不来自官方页面；由评测库导出，不接受手改；没有为 [] / Measurement layer (team-measured summaries exported from the evaluation ledger; never hand-edited).",
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/measurement"
+      }
+    },
+    "estimates": {
+      "description": "推算层：没有实测的档位，以同产品的实测档位为锚、按 30 天有效额度之比把锚的行放大或缩小；可由实测与目录层复算；没有为 [] / Estimates scaled from a measured anchor tier by quota ratio.",
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/estimate"
+      }
+    },
+    "verified_at": {
+      "description": "目录层最近一次对照官方页面核实的日期；尚未核实为 null（不得合并）/ Last date the catalog layer was verified against official pages.",
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "sources": {
+      "description": "目录层的官方来源，至少一条 / Official sources of the catalog layer.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "description": "一条官方来源 / One official source.",
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "title",
+          "url",
+          "retrieved_at"
+        ],
+        "properties": {
+          "title": {
+            "description": "页面标题 / Page title.",
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "url": {
+            "description": "官方页面 https 网址 / Official page URL.",
+            "type": "string",
+            "pattern": "^https://"
+          },
+          "retrieved_at": {
+            "description": "查阅日期 YYYY-MM-DD / Date retrieved.",
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          }
+        }
+      }
+    }
+  },
+  "definitions": {
+    "price": {
+      "description": "一种官方价格形态 / One official price offer.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "currency",
+        "amount",
+        "period",
+        "per_seat",
+        "condition",
+        "until"
+      ],
+      "properties": {
+        "kind": {
+          "description": "价格形态：list 标价 · auto_renew 连续包月/自动续费价 · first_month 首月价 · first_purchase 首购价 · new_customer 新客价 · campaign 限时活动价（含活动续费）/ Offer kind.",
+          "enum": [
+            "list",
+            "auto_renew",
+            "first_month",
+            "first_purchase",
+            "new_customer",
+            "campaign"
+          ]
+        },
+        "currency": {
+          "description": "ISO 4217 币种，不换汇 / ISO 4217 currency; never converted.",
+          "type": "string",
+          "pattern": "^[A-Z]{3}$"
+        },
+        "amount": {
+          "description": "该付款周期一次支付的总额（年付写全年总额，不折成每月）；官方写明免费为 0 / Total paid per billing period; 0 when officially free.",
+          "type": "number",
+          "minimum": 0
+        },
+        "period": {
+          "description": "付款周期：month · quarter · year · once（一次性，加量包与资源包）/ Billing period.",
+          "enum": [
+            "month",
+            "quarter",
+            "year",
+            "once"
+          ]
+        },
+        "per_seat": {
+          "description": "是否按席位计价 / Priced per seat.",
+          "type": "boolean"
+        },
+        "condition": {
+          "description": "适用条件，按官方说明概括（如「限首次订阅」「连续包月第 2 期起」）；无条件为 null / Eligibility condition or null.",
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "\\S"
+        },
+        "until": {
+          "description": "截止日 YYYY-MM-DD（含当日，北京时间）；长期有效或官方未写为 null / Last valid day or null.",
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        }
+      }
+    },
+    "tier": {
+      "description": "一个档位 / One tier.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "status",
+        "prices",
+        "quota"
+      ],
+      "properties": {
+        "id": {
+          "description": "档位 ID：产品 id + \"-\" + 档位简称，全仓库唯一；实测与前台 /plans/:id 用它 / Tier ID: product id + '-' + slug; globally unique.",
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "name": {
+          "description": "档位名，按官方写法 / Tier name as written officially.",
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "status": {
+          "description": "on_sale 在售 · renewal_only 仅老用户续订（新用户买不到）· discontinued 已停止新购且不能续订（保留停售前的官方值）/ Sale status.",
+          "enum": [
+            "on_sale",
+            "renewal_only",
+            "discontinued"
+          ]
+        },
+        "prices": {
+          "description": "全部官方价格形态；同一 (kind, currency, period, per_seat, condition) 只出现一次；list 在前；没有官方价格时 [] / All official price offers; [] when none is published.",
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/price"
+          }
+        },
+        "quota": {
+          "description": "额度；官方未公布或无法核实为 null / Quota, or null when unknown.",
+          "type": [
+            "object",
+            "null"
+          ],
+          "additionalProperties": false,
+          "required": [
+            "unit",
+            "label",
+            "approximate",
+            "windows"
+          ],
+          "properties": {
+            "unit": {
+              "description": "额度单位的种类：credit（平台自有积分，如积分、Credits、AFP）· token · request（请求/调用次数）· currency（按金额计的额度，币种同标价）· relative（官方只给相对另一档位的倍数）/ Kind of quota unit.",
+              "enum": [
+                "credit",
+                "token",
+                "request",
+                "currency",
+                "relative"
+              ]
+            },
+            "label": {
+              "description": "官方对该单位的叫法，原样照录（如「积分」「Credits」「AFP」）/ Official name of the unit.",
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "approximate": {
+              "description": "官方是否标注为约数（「约」「最多」）/ Whether the official page marks the amounts as approximate.",
+              "type": "boolean"
+            },
+            "windows": {
+              "description": "各限制窗口的额度，至少一项，window 不重复，按 5h、day、week、month、quarter、year、total 排序 / Amount per limit window.",
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "description": "一个限制窗口 / One window.",
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "window",
+                  "amount"
+                ],
+                "properties": {
+                  "window": {
+                    "description": "5h 每 5 小时 · day 每天 · week 每周 · month 每月（或每个付款月）· quarter · year · total 整包有效期内总量 / Limit window.",
+                    "enum": [
+                      "5h",
+                      "day",
+                      "week",
+                      "month",
+                      "quarter",
+                      "year",
+                      "total"
+                    ]
+                  },
+                  "amount": {
+                    "description": "该窗口的额度，单位见 unit；官方写明为 0 时写 0 / Amount in the quota unit.",
+                    "type": "number",
+                    "minimum": 0
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "endpoint": {
+      "description": "一个接入点 / One endpoint.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "region",
+        "protocol",
+        "base_url"
+      ],
+      "properties": {
+        "region": {
+          "description": "站点或区域：cn 国内站 · global 国际站；其余用官方区域代号（如 ap-southeast-1）；不分区为 null / Site or region.",
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "protocol": {
+          "description": "接口协议，取值同模型的 api.types（chat = OpenAI Chat Completions 兼容，messages = Anthropic Messages 兼容，responses = OpenAI Responses 兼容 …）；官方未说明为 null / Protocol (same enum as api.types) or null.",
+          "enum": [
+            "chat",
+            "messages",
+            "responses",
+            "interactions",
+            "completions",
+            "generate",
+            "batch",
+            "realtime",
+            "embeddings",
+            "images",
+            "video",
+            "audio",
+            "3d",
+            "rerank",
+            "ocr",
+            "moderation",
+            "systemone",
+            null
+          ]
+        },
+        "base_url": {
+          "description": "https:// 或 wss:// 开头，照官方原样 / Base URL as documented.",
+          "type": "string",
+          "pattern": "^(https|wss)://"
+        }
+      }
+    },
+    "access": {
+      "description": "接入方式 / How to connect.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "endpoints",
+        "api_key_url",
+        "docs_url",
+        "usage_url",
+        "tools"
+      ],
+      "properties": {
+        "endpoints": {
+          "description": "套餐专用的接入点；不提供 API（只能在自家客户端里用）或未核实时 [] / Plan endpoints; [] when none or unknown.",
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/endpoint"
+          }
+        },
+        "api_key_url": {
+          "description": "获取套餐 API Key 的官方页面 / Official page to get the plan API key.",
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https://"
+        },
+        "docs_url": {
+          "description": "套餐的官方文档首页 / Official docs home of the plan.",
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https://"
+        },
+        "usage_url": {
+          "description": "查询用量或剩余额度的官方页面（可以是需登录的控制台页）/ Official usage or quota page.",
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https://"
+        },
+        "tools": {
+          "description": "官方给出接入说明的编程工具 / Coding tools with an official setup guide.",
+          "type": "array",
+          "items": {
+            "description": "一个工具 / One tool.",
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "url"
+            ],
+            "properties": {
+              "name": {
+                "description": "工具名，如 Claude Code、Codex、Cline / Tool name.",
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "url": {
+                "description": "该工具的官方接入说明页 / Official setup guide for this tool.",
+                "type": "string",
+                "pattern": "^https://"
+              }
+            }
+          }
+        }
+      }
+    },
+    "plan_model": {
+      "description": "套餐内可用的一个模型 / One model available in the plan.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "model",
+        "label",
+        "call_ids",
+        "tiers",
+        "capabilities",
+        "evidence",
+        "source"
+      ],
+      "properties": {
+        "model": {
+          "description": "modelinfo 模型 ID（规范 ID，不用别名）；对不上或是路由别名（Auto、ark-code-latest）时为 null / modelinfo model ID or null.",
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[a-z0-9][a-z0-9._-]*$"
+        },
+        "label": {
+          "description": "套餐文档或客户端里显示的名字，原样照录 / Name shown by the plan.",
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "call_ids": {
+          "description": "在该套餐端点调用时传的模型名，可有多个；未知为 [] / Model names to pass when calling the plan endpoint.",
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          }
+        },
+        "tiers": {
+          "description": "适用档位的 ID；[] = 全部档位；null = 适用档位未核实 / Tier IDs; [] = all tiers; null = unverified.",
+          "type": [
+            "array",
+            "null"
+          ],
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$"
+          }
+        },
+        "capabilities": {
+          "description": "套餐文档对该模型标注的能力；未标注为 [] / Capabilities stated by the plan docs.",
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "text",
+              "reasoning",
+              "vision",
+              "image_generation",
+              "video_generation",
+              "audio",
+              "3d",
+              "embedding"
+            ]
+          }
+        },
+        "evidence": {
+          "description": "这条记录的取得方式：official_doc 官方文档的模型表 · official_api 套餐端点的模型列表接口 · client 官方 CLI/客户端的模型菜单 · measured 团队实测调用成功 / How this entry was obtained.",
+          "enum": [
+            "official_doc",
+            "official_api",
+            "client",
+            "measured"
+          ]
+        },
+        "source": {
+          "description": "来源网址，必须出现在 sources 中；official_api 写接口的官方文档页；client 写客户端的官方下载或说明页；measured 为 null / Source URL listed in sources; null for measured.",
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https://"
+        }
+      }
+    },
+    "deduction": {
+      "description": "一条扣费单价：用该模型时每单位用量扣多少额度 / Quota deducted per unit of usage.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "model",
+        "label",
+        "per",
+        "tiers",
+        "role",
+        "condition",
+        "until",
+        "input",
+        "output",
+        "cache_read",
+        "cache_write",
+        "amount"
+      ],
+      "properties": {
+        "model": {
+          "description": "modelinfo 模型 ID；对不上为 null / modelinfo model ID or null.",
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[a-z0-9][a-z0-9._-]*$"
+        },
+        "label": {
+          "description": "官方扣费表里的模型名或计费项名 / Name in the official deduction table.",
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "per": {
+          "description": "用量单位：1M_tokens · 1M_characters · request（每次调用）· image · second · minute · hour · page / Usage unit.",
+          "enum": [
+            "1M_tokens",
+            "1M_characters",
+            "image",
+            "second",
+            "minute",
+            "hour",
+            "request",
+            "page"
+          ]
+        },
+        "tiers": {
+          "description": "适用档位的 ID；[] = 全部档位。官方按档位给不同扣费时用它，不写进 condition / Tier IDs this row applies to; [] = all tiers.",
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$"
+          }
+        },
+        "role": {
+          "description": "standard 标准扣费（官方换算取这一行）· promo 限时优惠扣费 · variant 其他条件下的扣费（只展示、不参与换算）/ Role of this row in conversion.",
+          "enum": [
+            "standard",
+            "promo",
+            "variant"
+          ]
+        },
+        "condition": {
+          "description": "其余适用条件的文字说明（区域、时段、输入长度档、分辨率、活动名）；无条件为 null，只给人看 / Free-text condition or null.",
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "\\S"
+        },
+        "until": {
+          "description": "promo 的截止日 YYYY-MM-DD（含当日，北京时间），官方未写为 null；其余角色必为 null / Last valid day of a promo row, else null.",
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "input": {
+          "description": "输入单价（未命中缓存）/ Input rate.",
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "output": {
+          "description": "输出单价 / Output rate.",
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "cache_read": {
+          "description": "缓存命中单价 / Cache-read rate.",
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "cache_write": {
+          "description": "缓存写入单价 / Cache-write rate.",
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "amount": {
+          "description": "不分输入输出时的单价（每次、每秒、每张 …）/ Flat rate when not split by input and output.",
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        }
+      }
+    },
+    "entry": {
+      "description": "一行实测：一个（模型, 计费状态, 适用时段）的 30 天套数与等价金额；由评测库导出，不手写。各行假设独占额度，不能相加 / One measured row per (model, billing state, period); exported from the evaluation ledger, never hand-edited.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "model",
+        "comparison",
+        "state",
+        "period",
+        "basis",
+        "starts",
+        "ends",
+        "gift",
+        "caveat",
+        "currency",
+        "sets_30d",
+        "amount_30d"
+      ],
+      "properties": {
+        "model": {
+          "description": "modelinfo 模型 ID（规范 ID，不是别名），必须存在于 models/ / Canonical modelinfo model ID.",
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._-]*$"
+        },
+        "comparison": {
+          "description": "与原厂基准怎么比：matched 型号一致，同题同版本 · proxy 借用另一版本的原厂成本 · sets_only 没有匹配的原厂基准，只报套数 · partial 题目不全，不外推 / How the row compares with the vendor API baseline.",
+          "enum": [
+            "matched",
+            "proxy",
+            "sets_only",
+            "partial"
+          ]
+        },
+        "state": {
+          "description": "计费状态，评测库原文（如「常规」「限时三折」「含赠」「无活动」），只给人看 / Billing state, verbatim from the ledger.",
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "period": {
+          "description": "适用的计费时段，评测库原文（如「全天」「高峰」「非峰」「夜间 22–08」，北京时间）；不是测量时刻，不能含带分钟的钟点 / Billing period (Beijing time); never a measurement time.",
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "basis": {
+          "description": "这一行的依据：policy 官方规则 · observed 账单观察 · conditional 有条件的推算 · comparison 无活动时的对照 · announced 已预告、尚未生效 · pending 待核 / Basis of the row.",
+          "enum": [
+            "policy",
+            "observed",
+            "conditional",
+            "comparison",
+            "announced",
+            "pending"
+          ]
+        },
+        "starts": {
+          "description": "该状态的开始，YYYY-MM-DD 或 YYYY-MM-DDTHH:MM（北京时间）；null 为未登记，不代表一直有效；basis 为 announced 时必填 / Start of the state or null.",
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}(T\\d{2}:\\d{2})?$"
+        },
+        "ends": {
+          "description": "该状态的截止，写法同 starts；只有日期时含当天，精确到分钟时不含该分钟；null 不代表永久 / End of the state or null.",
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}(T\\d{2}:\\d{2})?$"
+        },
+        "gift": {
+          "description": "是否计入限时加赠的额度（每月随订阅发放的固定赠分已并入基础额度，不算）/ Whether limited-time bonus quota is included.",
+          "type": "boolean"
+        },
+        "caveat": {
+          "description": "不据此排高低的原因类别（D43）：version_unverified 模型版本未核实 · env_diff 测量环境与原厂基准不同 · small_sample 有效样本有限；null 为没有 / Reason the row should not be ranked, category only; null for none.",
+          "enum": [
+            "version_unverified",
+            "env_diff",
+            "small_sample",
+            null
+          ]
+        },
+        "currency": {
+          "description": "金额的币种（按哪个币种的原厂 API 价折算）；同一轮各行相同 / Currency of the amount; same for all rows of a run.",
+          "type": "string",
+          "pattern": "^[A-Z]{3}$"
+        },
+        "sets_30d": {
+          "description": "30 天可跑的套数（一套 = 三道同题），大于 0，最多两位小数；basis 为 pending 时为 null / Task sets runnable in 30 days; null when pending.",
+          "type": [
+            "number",
+            "null"
+          ],
+          "exclusiveMinimum": 0
+        },
+        "amount_30d": {
+          "description": "30 天同题 API 等价金额 = 原厂一套的成本 × 套数，大于 0，最多两位小数；只有 comparison 为 matched 或 proxy 且 basis 不是 pending 时有，否则为 null / 30-day API-equivalent amount; only for matched or proxy rows that are not pending.",
+          "type": [
+            "number",
+            "null"
+          ],
+          "exclusiveMinimum": 0
+        }
+      }
+    },
+    "measurement": {
+      "description": "一个档位最近一轮的实测（实测层，来源规则的明确例外）。由评测库导出，不接受手改 / Latest measurement run of a tier; exported from the evaluation ledger, never hand-edited.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "tier",
+        "measured_at",
+        "suite",
+        "method",
+        "entries"
+      ],
+      "properties": {
+        "tier": {
+          "description": "被测档位的 ID，必须在本文件 tiers 中，本文件内不重复 / Measured tier ID.",
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "measured_at": {
+          "description": "测量日期 YYYY-MM-DD（北京时间）：该档位全部样本里最晚的一天，不含时分 / Latest measurement date of the tier.",
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "suite": {
+          "description": "题库版本（日期），不晚于 measured_at / Task suite version (date), not after measured_at.",
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "method": {
+          "description": "公开方法文档 docs/plan-quota.md 的版本 / Version of docs/plan-quota.md.",
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "entries": {
+          "description": "各行，至少一项，(model, state, period) 不重复；顺序同评测库 / Rows; (model, state, period) unique; ledger order.",
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/definitions/entry"
+          }
+        }
+      }
+    },
+    "estimate": {
+      "description": "一个没有实测的档位：以同产品一个已实测档位为锚，按 30 天有效额度之比把锚的行放大或缩小（推算层）。factor 与 entries 由 go run ./cmd/check --fix 生成 / A tier estimated from a measured anchor tier by quota ratio; factor and entries are generated by --fix.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "tier",
+        "anchor",
+        "basis",
+        "factor",
+        "note",
+        "entries"
+      ],
+      "properties": {
+        "tier": {
+          "description": "被推算的档位 ID；不能是已实测档位，本文件内不重复 / Estimated tier ID; must not be measured.",
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "anchor": {
+          "description": "锚档位 ID，必须是 measurements[].tier 之一 / Anchor tier ID, one of measurements[].tier.",
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "basis": {
+          "description": "推算依据：quota_ratio 30 天有效额度之比 / Estimation basis.",
+          "enum": [
+            "quota_ratio"
+          ]
+        },
+        "factor": {
+          "description": "有效额度(tier) ÷ 有效额度(anchor)，最多四位小数；由 --fix 计算 / Effective quota ratio, computed by --fix.",
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "note": {
+          "description": "备注 / Note.",
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "\\S"
+        },
+        "entries": {
+          "description": "由锚生成：镜像锚那一轮 basis 为 policy、observed、conditional 且 gift 为 false 的行，sets_30d 与 amount_30d 乘 factor，其余照抄 / Rows mirrored from the anchor run and scaled by factor.",
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/definitions/entry"
+          }
+        }
+      }
+    }
+  }
+}

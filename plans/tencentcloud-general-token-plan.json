@@ -1,0 +1,1874 @@
+{
+  "id": "tencentcloud-general-token-plan",
+  "object": "plan",
+  "name": "腾讯云 通用 Token Plan",
+  "owned_by": "tencent",
+  "provider": null,
+  "kind": "personal",
+  "market": "cn",
+  "use": "coding",
+  "url": "https://cloud.tencent.com/act/pro/tokenplan",
+  "access": {
+    "endpoints": [
+      {
+        "region": null,
+        "protocol": "chat",
+        "base_url": "https://tokenhub.tencentmaas.com/plan/v3"
+      },
+      {
+        "region": null,
+        "protocol": "responses",
+        "base_url": "https://tokenhub.tencentmaas.com/plan/v3"
+      },
+      {
+        "region": null,
+        "protocol": "messages",
+        "base_url": "https://tokenhub.tencentmaas.com/plan/anthropic"
+      }
+    ],
+    "api_key_url": "https://console.cloud.tencent.com/tokenhub/tokenplan/common",
+    "docs_url": "https://cloud.tencent.com/document/product/1823/130060",
+    "usage_url": "https://console.cloud.tencent.com/tokenhub/tokenplan/common",
+    "tools": [
+      {
+        "name": "CodeBuddy",
+        "url": "https://cloud.tencent.com/document/product/1823/130068"
+      },
+      {
+        "name": "OpenCode",
+        "url": "https://cloud.tencent.com/document/product/1823/130069"
+      },
+      {
+        "name": "Kilo Code",
+        "url": "https://cloud.tencent.com/document/product/1823/130075"
+      },
+      {
+        "name": "Cline",
+        "url": "https://cloud.tencent.com/document/product/1823/130072"
+      },
+      {
+        "name": "Cursor",
+        "url": "https://cloud.tencent.com/document/product/1823/130073"
+      },
+      {
+        "name": "Kilo CLI",
+        "url": "https://cloud.tencent.com/document/product/1823/130074"
+      },
+      {
+        "name": "Claude Code",
+        "url": "https://cloud.tencent.com/document/product/1823/130070"
+      },
+      {
+        "name": "Codex",
+        "url": "https://cloud.tencent.com/document/product/1823/130071"
+      },
+      {
+        "name": "TRAE",
+        "url": "https://cloud.tencent.com/document/product/1823/132296"
+      }
+    ]
+  },
+  "tiers": [
+    {
+      "id": "tencentcloud-general-token-plan-lite",
+      "name": "Lite",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 39,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        }
+      ],
+      "quota": {
+        "unit": "credit",
+        "label": "积分",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "month",
+            "amount": 780
+          }
+        ]
+      }
+    },
+    {
+      "id": "tencentcloud-general-token-plan-standard",
+      "name": "Standard",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 99,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        }
+      ],
+      "quota": {
+        "unit": "credit",
+        "label": "积分",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "month",
+            "amount": 1980
+          }
+        ]
+      }
+    },
+    {
+      "id": "tencentcloud-general-token-plan-pro",
+      "name": "Pro",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 299,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        }
+      ],
+      "quota": {
+        "unit": "credit",
+        "label": "积分",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "month",
+            "amount": 5980
+          }
+        ]
+      }
+    },
+    {
+      "id": "tencentcloud-general-token-plan-max",
+      "name": "Max",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 599,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        }
+      ],
+      "quota": {
+        "unit": "credit",
+        "label": "积分",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "month",
+            "amount": 11980
+          }
+        ]
+      }
+    }
+  ],
+  "models": [
+    {
+      "model": null,
+      "label": "Auto",
+      "call_ids": [
+        "tc-code-latest"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://cloud.tencent.com/document/product/1823/130060"
+    },
+    {
+      "model": null,
+      "label": "DeepSeek-V4.1-Flash-1214",
+      "call_ids": [
+        "deepseek-v4.1-flash-1214"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://cloud.tencent.com/document/product/1823/130060"
+    },
+    {
+      "model": null,
+      "label": "DeepSeek-V4.1-Flash-1017",
+      "call_ids": [
+        "deepseek-v4.1-flash-1017"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://cloud.tencent.com/document/product/1823/130060"
+    },
+    {
+      "model": null,
+      "label": "DeepSeek-V4-Pro 0813 正式版",
+      "call_ids": [
+        "deepseek-v4-pro-0813"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://cloud.tencent.com/document/product/1823/130060"
+    },
+    {
+      "model": null,
+      "label": "DeepSeek-V4.1-Flash-1017 原厂直供",
+      "call_ids": [
+        "deepseek/deepseek-flash"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://cloud.tencent.com/document/product/1823/130060"
+    },
+    {
+      "model": "hy4-flash",
+      "label": "Hy4 flash",
+      "call_ids": [
+        "hy4-flash"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://cloud.tencent.com/document/product/1823/130060"
+    },
+    {
+      "model": "hy4",
+      "label": "Hy4",
+      "call_ids": [
+        "hy4"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://cloud.tencent.com/document/product/1823/130060"
+    },
+    {
+      "model": "minimax-m4-highspeed",
+      "label": "MiniMax-M4-Highspeed",
+      "call_ids": [
+        "minimax-m4-highspeed"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://cloud.tencent.com/document/product/1823/130060"
+    },
+    {
+      "model": "minimax-m4",
+      "label": "MiniMax-M4",
+      "call_ids": [
+        "minimax-m4"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://cloud.tencent.com/document/product/1823/130060"
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "label": "MiniMax-M3.1-Flash",
+      "call_ids": [
+        "minimax-m3.1-flash"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://cloud.tencent.com/document/product/1823/130060"
+    },
+    {
+      "model": "minimax-m3",
+      "label": "MiniMax-M3",
+      "call_ids": [
+        "minimax-m3",
+        "minimax-m-3-0"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://cloud.tencent.com/document/product/1823/130060"
+    },
+    {
+      "model": "glm-5.4",
+      "label": "GLM-5.4",
+      "call_ids": [
+        "glm-5.4"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://cloud.tencent.com/document/product/1823/130060"
+    },
+    {
+      "model": "glm-5.3",
+      "label": "GLM-5.3",
+      "call_ids": [
+        "glm-5.3",
+        "glm-5-3"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://cloud.tencent.com/document/product/1823/130060"
+    },
+    {
+      "model": "glm-5.3-flash",
+      "label": "GLM-5.3-Flash",
+      "call_ids": [
+        "glm-5.3-flash"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://cloud.tencent.com/document/product/1823/130060"
+    },
+    {
+      "model": "glm-5.2",
+      "label": "GLM-5.2",
+      "call_ids": [
+        "glm-5.2",
+        "glm-5-2"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://cloud.tencent.com/document/product/1823/130060"
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "label": "Kimi K3.1 Pro",
+      "call_ids": [
+        "kimi-k3.1-pro"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://cloud.tencent.com/document/product/1823/130060"
+    },
+    {
+      "model": null,
+      "label": "Kimi K2.8 Preview",
+      "call_ids": [
+        "kimi-k2.8-preview"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://cloud.tencent.com/document/product/1823/130060"
+    },
+    {
+      "model": "kimi-k2.7-code",
+      "label": "Kimi K2.7 Code",
+      "call_ids": [
+        "kimi-k2.7-code"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://cloud.tencent.com/document/product/1823/130060"
+    },
+    {
+      "model": "kimi-k3",
+      "label": "Kimi K3",
+      "call_ids": [
+        "kimi-k3"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://cloud.tencent.com/document/product/1823/130060"
+    },
+    {
+      "model": "mimo-v2.6-flash",
+      "label": "MiMo-V2.6-Flash",
+      "call_ids": [
+        "mimo-v2.6-flash"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://cloud.tencent.com/document/product/1823/130060"
+    },
+    {
+      "model": "step-5",
+      "label": "Step 5",
+      "call_ids": [
+        "step-5"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://cloud.tencent.com/document/product/1823/130060"
+    },
+    {
+      "model": null,
+      "label": "DeepSeek-V4-Pro 正式版 原厂直供",
+      "call_ids": [
+        "deepseek-v4-pro-202606",
+        "deepseek/deepseek-v4-pro-0813",
+        "deepseek/deepseek-v4-pro"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://cloud.tencent.com/document/product/1823/130060"
+    },
+    {
+      "model": null,
+      "label": "DeepSeek-V4-Flash 正式版 原厂直供",
+      "call_ids": [
+        "deepseek-v4-flash-202605",
+        "deepseek/deepseek-v4-flash-0731",
+        "deepseek/deepseek-v4-flash"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://cloud.tencent.com/document/product/1823/133811"
+    },
+    {
+      "model": "deepseek-flash",
+      "label": "DeepSeek V4.1 Flash",
+      "call_ids": [],
+      "tiers": [
+        "tencentcloud-general-token-plan-lite"
+      ],
+      "capabilities": [],
+      "evidence": "measured",
+      "source": null
+    }
+  ],
+  "deductions": [
+    {
+      "model": null,
+      "label": "Auto",
+      "per": "1M_tokens",
+      "tiers": [
+        "tencentcloud-general-token-plan-lite"
+      ],
+      "role": "standard",
+      "condition": null,
+      "until": null,
+      "input": 22.285,
+      "output": 22.285,
+      "cache_read": 22.285,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": null,
+      "label": "Auto",
+      "per": "1M_tokens",
+      "tiers": [
+        "tencentcloud-general-token-plan-standard"
+      ],
+      "role": "standard",
+      "condition": null,
+      "until": null,
+      "input": 19.8,
+      "output": 19.8,
+      "cache_read": 19.8,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": null,
+      "label": "Auto",
+      "per": "1M_tokens",
+      "tiers": [
+        "tencentcloud-general-token-plan-pro"
+      ],
+      "role": "standard",
+      "condition": null,
+      "until": null,
+      "input": 18.687,
+      "output": 18.687,
+      "cache_read": 18.687,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": null,
+      "label": "Auto",
+      "per": "1M_tokens",
+      "tiers": [
+        "tencentcloud-general-token-plan-max"
+      ],
+      "role": "standard",
+      "condition": null,
+      "until": null,
+      "input": 18.43,
+      "output": 18.43,
+      "cache_read": 18.43,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": null,
+      "label": "DeepSeek-V4-Flash 正式版 原厂直供",
+      "per": "1M_tokens",
+      "tiers": [
+        "tencentcloud-general-token-plan-lite"
+      ],
+      "role": "standard",
+      "condition": null,
+      "until": null,
+      "input": 22.285,
+      "output": 22.285,
+      "cache_read": 22.285,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": null,
+      "label": "DeepSeek-V4-Flash 正式版 原厂直供",
+      "per": "1M_tokens",
+      "tiers": [
+        "tencentcloud-general-token-plan-standard"
+      ],
+      "role": "standard",
+      "condition": null,
+      "until": null,
+      "input": 19.8,
+      "output": 19.8,
+      "cache_read": 19.8,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": null,
+      "label": "DeepSeek-V4-Flash 正式版 原厂直供",
+      "per": "1M_tokens",
+      "tiers": [
+        "tencentcloud-general-token-plan-pro"
+      ],
+      "role": "standard",
+      "condition": null,
+      "until": null,
+      "input": 18.687,
+      "output": 18.687,
+      "cache_read": 18.687,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": null,
+      "label": "DeepSeek-V4-Flash 正式版 原厂直供",
+      "per": "1M_tokens",
+      "tiers": [
+        "tencentcloud-general-token-plan-max"
+      ],
+      "role": "standard",
+      "condition": null,
+      "until": null,
+      "input": 18.43,
+      "output": 18.43,
+      "cache_read": 18.43,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": null,
+      "label": "DeepSeek-V4-Pro 正式版 原厂直供",
+      "per": "1M_tokens",
+      "tiers": [
+        "tencentcloud-general-token-plan-lite"
+      ],
+      "role": "standard",
+      "condition": null,
+      "until": null,
+      "input": 22.285,
+      "output": 22.285,
+      "cache_read": 22.285,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": null,
+      "label": "DeepSeek-V4-Pro 正式版 原厂直供",
+      "per": "1M_tokens",
+      "tiers": [
+        "tencentcloud-general-token-plan-standard"
+      ],
+      "role": "standard",
+      "condition": null,
+      "until": null,
+      "input": 19.8,
+      "output": 19.8,
+      "cache_read": 19.8,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": null,
+      "label": "DeepSeek-V4-Pro 正式版 原厂直供",
+      "per": "1M_tokens",
+      "tiers": [
+        "tencentcloud-general-token-plan-pro"
+      ],
+      "role": "standard",
+      "condition": null,
+      "until": null,
+      "input": 18.687,
+      "output": 18.687,
+      "cache_read": 18.687,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": null,
+      "label": "DeepSeek-V4-Pro 正式版 原厂直供",
+      "per": "1M_tokens",
+      "tiers": [
+        "tencentcloud-general-token-plan-max"
+      ],
+      "role": "standard",
+      "condition": null,
+      "until": null,
+      "input": 18.43,
+      "output": 18.43,
+      "cache_read": 18.43,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": "glm-5.2",
+      "label": "GLM-5.2",
+      "per": "1M_tokens",
+      "tiers": [
+        "tencentcloud-general-token-plan-lite"
+      ],
+      "role": "standard",
+      "condition": null,
+      "until": null,
+      "input": 22.285,
+      "output": 22.285,
+      "cache_read": 22.285,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": "glm-5.2",
+      "label": "GLM-5.2",
+      "per": "1M_tokens",
+      "tiers": [
+        "tencentcloud-general-token-plan-standard"
+      ],
+      "role": "standard",
+      "condition": null,
+      "until": null,
+      "input": 19.8,
+      "output": 19.8,
+      "cache_read": 19.8,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": "glm-5.2",
+      "label": "GLM-5.2",
+      "per": "1M_tokens",
+      "tiers": [
+        "tencentcloud-general-token-plan-pro"
+      ],
+      "role": "standard",
+      "condition": null,
+      "until": null,
+      "input": 18.687,
+      "output": 18.687,
+      "cache_read": 18.687,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": "glm-5.2",
+      "label": "GLM-5.2",
+      "per": "1M_tokens",
+      "tiers": [
+        "tencentcloud-general-token-plan-max"
+      ],
+      "role": "standard",
+      "condition": null,
+      "until": null,
+      "input": 18.43,
+      "output": 18.43,
+      "cache_read": 18.43,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": "hy4-flash",
+      "label": "Hy4 flash",
+      "per": "1M_tokens",
+      "tiers": [],
+      "role": "standard",
+      "condition": null,
+      "until": null,
+      "input": 10,
+      "output": 40,
+      "cache_read": 0.4,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": "hy4",
+      "label": "Hy4",
+      "per": "1M_tokens",
+      "tiers": [],
+      "role": "standard",
+      "condition": null,
+      "until": null,
+      "input": 120,
+      "output": 360,
+      "cache_read": 6,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": null,
+      "label": "DeepSeek-V4.1-Flash-1214",
+      "per": "1M_tokens",
+      "tiers": [],
+      "role": "standard",
+      "condition": "高峰时段（工作日 09:00–12:00、14:00–18:00）",
+      "until": null,
+      "input": 40,
+      "output": 160,
+      "cache_read": 0.8,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": null,
+      "label": "DeepSeek-V4.1-Flash-1214",
+      "per": "1M_tokens",
+      "tiers": [],
+      "role": "variant",
+      "condition": "空闲时段",
+      "until": null,
+      "input": 20,
+      "output": 80,
+      "cache_read": 0.4,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": null,
+      "label": "DeepSeek-V4.1-Flash-1214",
+      "per": "1M_tokens",
+      "tiers": [],
+      "role": "promo",
+      "condition": "限时 3 折，高峰时段",
+      "until": "2026-12-31",
+      "input": 12,
+      "output": 48,
+      "cache_read": 0.24,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": null,
+      "label": "DeepSeek-V4.1-Flash-1214",
+      "per": "1M_tokens",
+      "tiers": [],
+      "role": "promo",
+      "condition": "限时 3 折，空闲时段",
+      "until": "2026-12-31",
+      "input": 6,
+      "output": 24,
+      "cache_read": 0.12,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": null,
+      "label": "DeepSeek-V4.1-Flash-1017",
+      "per": "1M_tokens",
+      "tiers": [],
+      "role": "standard",
+      "condition": "高峰时段（工作日 09:00–12:00、14:00–18:00）",
+      "until": null,
+      "input": 40,
+      "output": 160,
+      "cache_read": 0.8,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": null,
+      "label": "DeepSeek-V4.1-Flash-1017",
+      "per": "1M_tokens",
+      "tiers": [],
+      "role": "variant",
+      "condition": "空闲时段",
+      "until": null,
+      "input": 20,
+      "output": 80,
+      "cache_read": 0.4,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": null,
+      "label": "DeepSeek-V4-Pro 0813 正式版",
+      "per": "1M_tokens",
+      "tiers": [],
+      "role": "standard",
+      "condition": "高峰时段（工作日 09:00–12:00、14:00–18:00）",
+      "until": null,
+      "input": 180,
+      "output": 540,
+      "cache_read": 6,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": null,
+      "label": "DeepSeek-V4-Pro 0813 正式版",
+      "per": "1M_tokens",
+      "tiers": [],
+      "role": "variant",
+      "condition": "空闲时段",
+      "until": null,
+      "input": 90,
+      "output": 270,
+      "cache_read": 3,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": null,
+      "label": "DeepSeek-V4.1-Flash-1214 原厂直供",
+      "per": "1M_tokens",
+      "tiers": [],
+      "role": "standard",
+      "condition": "高峰时段（工作日 09:00–12:00、14:00–18:00）",
+      "until": null,
+      "input": 40,
+      "output": 160,
+      "cache_read": 0.8,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": null,
+      "label": "DeepSeek-V4.1-Flash-1214 原厂直供",
+      "per": "1M_tokens",
+      "tiers": [],
+      "role": "variant",
+      "condition": "空闲时段",
+      "until": null,
+      "input": 20,
+      "output": 80,
+      "cache_read": 0.4,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": "glm-5.4",
+      "label": "GLM-5.4",
+      "per": "1M_tokens",
+      "tiers": [],
+      "role": "standard",
+      "condition": null,
+      "until": null,
+      "input": 160,
+      "output": 560,
+      "cache_read": 40,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": "glm-5.3-flash",
+      "label": "GLM-5.3-Flash",
+      "per": "1M_tokens",
+      "tiers": [],
+      "role": "standard",
+      "condition": null,
+      "until": null,
+      "input": 16,
+      "output": 56,
+      "cache_read": 4.6,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": "glm-5.3",
+      "label": "GLM-5.3",
+      "per": "1M_tokens",
+      "tiers": [],
+      "role": "standard",
+      "condition": null,
+      "until": null,
+      "input": 160,
+      "output": 560,
+      "cache_read": 40,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "label": "Kimi K3.1 Pro",
+      "per": "1M_tokens",
+      "tiers": [],
+      "role": "standard",
+      "condition": "缓存写入按 5 分钟有效期",
+      "until": null,
+      "input": 260,
+      "output": 1360,
+      "cache_read": 26,
+      "cache_write": 260,
+      "amount": null
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "label": "Kimi K3.1 Pro",
+      "per": "1M_tokens",
+      "tiers": [],
+      "role": "variant",
+      "condition": "缓存写入按 1 小时有效期",
+      "until": null,
+      "input": 260,
+      "output": 1360,
+      "cache_read": 26,
+      "cache_write": 520,
+      "amount": null
+    },
+    {
+      "model": "kimi-k3",
+      "label": "Kimi K3",
+      "per": "1M_tokens",
+      "tiers": [],
+      "role": "standard",
+      "condition": "缓存写入按 5 分钟有效期",
+      "until": null,
+      "input": 400,
+      "output": 2000,
+      "cache_read": 40,
+      "cache_write": 400,
+      "amount": null
+    },
+    {
+      "model": "kimi-k3",
+      "label": "Kimi K3",
+      "per": "1M_tokens",
+      "tiers": [],
+      "role": "variant",
+      "condition": "缓存写入按 1 小时有效期",
+      "until": null,
+      "input": 400,
+      "output": 2000,
+      "cache_read": 40,
+      "cache_write": 800,
+      "amount": null
+    },
+    {
+      "model": null,
+      "label": "Kimi K2.8 Preview",
+      "per": "1M_tokens",
+      "tiers": [],
+      "role": "standard",
+      "condition": null,
+      "until": null,
+      "input": 130,
+      "output": 540,
+      "cache_read": 34,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": null,
+      "label": "Kimi K2.8 Preview",
+      "per": "1M_tokens",
+      "tiers": [],
+      "role": "promo",
+      "condition": "限时 8 折",
+      "until": "2026-12-31",
+      "input": 104,
+      "output": 432,
+      "cache_read": 27.2,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": "kimi-k2.7-code",
+      "label": "Kimi K2.7 Code",
+      "per": "1M_tokens",
+      "tiers": [],
+      "role": "standard",
+      "condition": null,
+      "until": null,
+      "input": 130,
+      "output": 540,
+      "cache_read": 26,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": "minimax-m4-highspeed",
+      "label": "MiniMax-M4-Highspeed",
+      "per": "1M_tokens",
+      "tiers": [],
+      "role": "standard",
+      "condition": null,
+      "until": null,
+      "input": 200,
+      "output": 800,
+      "cache_read": 12,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": "minimax-m4",
+      "label": "MiniMax-M4",
+      "per": "1M_tokens",
+      "tiers": [],
+      "role": "standard",
+      "condition": null,
+      "until": null,
+      "input": 100,
+      "output": 400,
+      "cache_read": 6,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "label": "MiniMax-M3.1-Flash",
+      "per": "1M_tokens",
+      "tiers": [],
+      "role": "standard",
+      "condition": null,
+      "until": null,
+      "input": 20,
+      "output": 80,
+      "cache_read": 2,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": "minimax-m3",
+      "label": "MiniMax-M3",
+      "per": "1M_tokens",
+      "tiers": [],
+      "role": "standard",
+      "condition": "输入 ≤ 512k tokens",
+      "until": null,
+      "input": 42,
+      "output": 168,
+      "cache_read": 8.4,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": "minimax-m3",
+      "label": "MiniMax-M3",
+      "per": "1M_tokens",
+      "tiers": [],
+      "role": "variant",
+      "condition": "输入 > 512k tokens",
+      "until": null,
+      "input": 84,
+      "output": 336,
+      "cache_read": 16.8,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": "mimo-v2.6-flash",
+      "label": "MiMo-V2.6-Flash",
+      "per": "1M_tokens",
+      "tiers": [],
+      "role": "standard",
+      "condition": null,
+      "until": null,
+      "input": 20,
+      "output": 40,
+      "cache_read": 0.4,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": "step-5",
+      "label": "Step 5",
+      "per": "1M_tokens",
+      "tiers": [],
+      "role": "standard",
+      "condition": null,
+      "until": null,
+      "input": 140,
+      "output": 400,
+      "cache_read": 14,
+      "cache_write": null,
+      "amount": null
+    }
+  ],
+  "rules": [
+    "额度按订阅月计，自购买成功当日起算；当月未用完的积分不结转到下个订阅月。",
+    "额度用尽后调用会报错，不会自动转为按量计费，需等下个订阅月刷新或升级档位。",
+    "积分按每 20 积分人民币 1 元购买；单次请求按未命中缓存输入、输出、缓存命中、缓存写入的 Token 数分别乘对应单价扣积分。",
+    "2026 年 8 月 31 日前上架的模型（Auto、DeepSeek-V4-Flash 正式版 原厂直供、DeepSeek-V4-Pro 正式版 原厂直供、GLM-5.2）按档位统一计价，输入、输出、缓存命中同价；其余模型分 Token 类型计价，四个档位相同。",
+    "除两款「正式版 原厂直供」外的 DeepSeek 模型执行峰谷计费：工作日 09:00–12:00、14:00–18:00 为高峰时段，其余时间与周末全天为空闲时段，按服务端收到请求的时间判定。",
+    "与 Hy Token Plan 共用同一个 API Key 和调用地址，按请求里的 Model ID 扣对应套餐的积分；两个套餐都支持的 Model ID 先扣较早到期的套餐。",
+    "仅限在 AI 工具中交互使用，禁止用于自动化脚本、自建应用后端等非交互式 API 调用，违规可能被暂停订阅或封禁 API Key。",
+    "每个主账号（含子账号）同时只能持有一个通用 Token Plan；只支持升配（补差价、到期日不变），不支持降配、退订与退款。",
+    "并发速率随档位提高（Max > Pro > Standard > Lite），由平台动态调整。",
+    "Kimi K2.7 Code 将于 2027 年 1 月 7 日下线。"
+  ],
+  "measurements": [
+    {
+      "tier": "tencentcloud-general-token-plan-lite",
+      "measured_at": "2026-12-17",
+      "suite": "2026-12-15",
+      "method": "2026-12-18",
+      "entries": [
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "限时三折",
+          "period": "高峰",
+          "basis": "policy",
+          "starts": "2026-12-15",
+          "ends": "2026-12-31T12:00",
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 179.76,
+          "amount_30d": 130.16
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "限时三折",
+          "period": "非峰",
+          "basis": "policy",
+          "starts": "2026-12-15",
+          "ends": "2026-12-31T12:00",
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 359.53,
+          "amount_30d": 130.16
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "高峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 53.93,
+          "amount_30d": 39.05
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "非峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 107.86,
+          "amount_30d": 39.05
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 1.98,
+          "amount_30d": 34.79
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "matched",
+          "state": "到期后实扣",
+          "period": "夜间",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 2.48,
+          "amount_30d": 43.49
+        },
+        {
+          "model": "minimax-m4",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 16.37,
+          "amount_30d": 40.34
+        },
+        {
+          "model": "minimax-m3.1-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 60.12,
+          "amount_30d": 39.84
+        },
+        {
+          "model": "minimax-m3.1-flash",
+          "comparison": "matched",
+          "state": "到期后实扣",
+          "period": "夜间",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 66.8,
+          "amount_30d": 44.26
+        },
+        {
+          "model": "kimi-k3.1-pro",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 4.1,
+          "amount_30d": 36.09
+        },
+        {
+          "model": "step-5",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 9.3,
+          "amount_30d": 39.49
+        },
+        {
+          "model": "step-5",
+          "comparison": "matched",
+          "state": "到期后实扣",
+          "period": "夜间",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 16.91,
+          "amount_30d": 71.8
+        }
+      ]
+    }
+  ],
+  "estimates": [
+    {
+      "tier": "tencentcloud-general-token-plan-standard",
+      "anchor": "tencentcloud-general-token-plan-lite",
+      "basis": "quota_ratio",
+      "factor": 2.5385,
+      "note": "线性推算，未考虑高档位的并发等限制",
+      "entries": [
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "限时三折",
+          "period": "高峰",
+          "basis": "policy",
+          "starts": "2026-12-15",
+          "ends": "2026-12-31T12:00",
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 456.32,
+          "amount_30d": 330.41
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "限时三折",
+          "period": "非峰",
+          "basis": "policy",
+          "starts": "2026-12-15",
+          "ends": "2026-12-31T12:00",
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 912.67,
+          "amount_30d": 330.41
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "高峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 136.9,
+          "amount_30d": 99.13
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "非峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 273.8,
+          "amount_30d": 99.13
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 5.03,
+          "amount_30d": 88.31
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "matched",
+          "state": "到期后实扣",
+          "period": "夜间",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 6.3,
+          "amount_30d": 110.4
+        },
+        {
+          "model": "minimax-m4",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 41.56,
+          "amount_30d": 102.4
+        },
+        {
+          "model": "minimax-m3.1-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 152.61,
+          "amount_30d": 101.13
+        },
+        {
+          "model": "minimax-m3.1-flash",
+          "comparison": "matched",
+          "state": "到期后实扣",
+          "period": "夜间",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 169.57,
+          "amount_30d": 112.35
+        },
+        {
+          "model": "kimi-k3.1-pro",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 10.41,
+          "amount_30d": 91.61
+        },
+        {
+          "model": "step-5",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 23.61,
+          "amount_30d": 100.25
+        },
+        {
+          "model": "step-5",
+          "comparison": "matched",
+          "state": "到期后实扣",
+          "period": "夜间",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 42.93,
+          "amount_30d": 182.26
+        }
+      ]
+    },
+    {
+      "tier": "tencentcloud-general-token-plan-pro",
+      "anchor": "tencentcloud-general-token-plan-lite",
+      "basis": "quota_ratio",
+      "factor": 7.6667,
+      "note": "线性推算，未考虑高档位的并发等限制",
+      "entries": [
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "限时三折",
+          "period": "高峰",
+          "basis": "policy",
+          "starts": "2026-12-15",
+          "ends": "2026-12-31T12:00",
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 1378.17,
+          "amount_30d": 997.9
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "限时三折",
+          "period": "非峰",
+          "basis": "policy",
+          "starts": "2026-12-15",
+          "ends": "2026-12-31T12:00",
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 2756.41,
+          "amount_30d": 997.9
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "高峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 413.47,
+          "amount_30d": 299.38
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "非峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 826.93,
+          "amount_30d": 299.38
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 15.18,
+          "amount_30d": 266.72
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "matched",
+          "state": "到期后实扣",
+          "period": "夜间",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 19.01,
+          "amount_30d": 333.42
+        },
+        {
+          "model": "minimax-m4",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 125.5,
+          "amount_30d": 309.27
+        },
+        {
+          "model": "minimax-m3.1-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 460.92,
+          "amount_30d": 305.44
+        },
+        {
+          "model": "minimax-m3.1-flash",
+          "comparison": "matched",
+          "state": "到期后实扣",
+          "period": "夜间",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 512.14,
+          "amount_30d": 339.33
+        },
+        {
+          "model": "kimi-k3.1-pro",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 31.43,
+          "amount_30d": 276.69
+        },
+        {
+          "model": "step-5",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 71.3,
+          "amount_30d": 302.76
+        },
+        {
+          "model": "step-5",
+          "comparison": "matched",
+          "state": "到期后实扣",
+          "period": "夜间",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 129.64,
+          "amount_30d": 550.47
+        }
+      ]
+    },
+    {
+      "tier": "tencentcloud-general-token-plan-max",
+      "anchor": "tencentcloud-general-token-plan-lite",
+      "basis": "quota_ratio",
+      "factor": 15.359,
+      "note": "线性推算，未考虑高档位的并发等限制",
+      "entries": [
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "限时三折",
+          "period": "高峰",
+          "basis": "policy",
+          "starts": "2026-12-15",
+          "ends": "2026-12-31T12:00",
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 2760.93,
+          "amount_30d": 1999.13
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "限时三折",
+          "period": "非峰",
+          "basis": "policy",
+          "starts": "2026-12-15",
+          "ends": "2026-12-31T12:00",
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 5522.02,
+          "amount_30d": 1999.13
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "高峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 828.31,
+          "amount_30d": 599.77
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "非峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 1656.62,
+          "amount_30d": 599.77
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 30.41,
+          "amount_30d": 534.34
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "matched",
+          "state": "到期后实扣",
+          "period": "夜间",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 38.09,
+          "amount_30d": 667.96
+        },
+        {
+          "model": "minimax-m4",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 251.43,
+          "amount_30d": 619.58
+        },
+        {
+          "model": "minimax-m3.1-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 923.38,
+          "amount_30d": 611.9
+        },
+        {
+          "model": "minimax-m3.1-flash",
+          "comparison": "matched",
+          "state": "到期后实扣",
+          "period": "夜间",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 1025.98,
+          "amount_30d": 679.79
+        },
+        {
+          "model": "kimi-k3.1-pro",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 62.97,
+          "amount_30d": 554.31
+        },
+        {
+          "model": "step-5",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 142.84,
+          "amount_30d": 606.53
+        },
+        {
+          "model": "step-5",
+          "comparison": "matched",
+          "state": "到期后实扣",
+          "period": "夜间",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 259.72,
+          "amount_30d": 1102.78
+        }
+      ]
+    }
+  ],
+  "verified_at": "2026-12-17",
+  "sources": [
+    {
+      "title": "腾讯云大模型Token Plan_畅享龙虾和编码自由",
+      "url": "https://cloud.tencent.com/act/pro/tokenplan",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Token Plan 个人版套餐概览 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/130060",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Token Plan 个人版积分用量抵扣规则 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/133811",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Token Plan 个人版限时优惠活动 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/140042",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Token Plan 个人版快速入门 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/130119",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Token Plan 个人版常见问题 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/130076",
+      "retrieved_at": "2026-12-17"
+    }
+  ]
+}

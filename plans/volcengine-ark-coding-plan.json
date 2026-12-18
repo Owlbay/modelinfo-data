@@ -1,0 +1,828 @@
+{
+  "id": "volcengine-ark-coding-plan",
+  "object": "plan",
+  "name": "火山方舟 Coding Plan",
+  "owned_by": "bytedance",
+  "provider": null,
+  "kind": "personal",
+  "market": "cn",
+  "use": "coding",
+  "url": "https://www.volcengine.com/activity/codingplan",
+  "access": {
+    "endpoints": [
+      {
+        "region": "cn",
+        "protocol": "messages",
+        "base_url": "https://ark.cn-beijing.volces.com/api/coding"
+      },
+      {
+        "region": "cn",
+        "protocol": "chat",
+        "base_url": "https://ark.cn-beijing.volces.com/api/coding/v3"
+      },
+      {
+        "region": "cn",
+        "protocol": "responses",
+        "base_url": "https://ark.cn-beijing.volces.com/api/coding/v3"
+      }
+    ],
+    "api_key_url": "https://ark.volcengine.com/region:cn-beijing/apikey",
+    "docs_url": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview",
+    "usage_url": "https://ark.volcengine.com/region:cn-beijing/openManagement?LLM=%7B%7D&advancedActiveKey=subscribe",
+    "tools": [
+      {
+        "name": "Claude Code",
+        "url": "https://docs.volcengine.com/docs/ark/coding-plan-personal-ai-claude-code"
+      },
+      {
+        "name": "Codex",
+        "url": "https://docs.volcengine.com/docs/ark/coding-plan-personal-ai-codex"
+      },
+      {
+        "name": "OpenCode",
+        "url": "https://docs.volcengine.com/docs/ark/coding-plan-personal-ai-opencode"
+      },
+      {
+        "name": "OpenClaw",
+        "url": "https://docs.volcengine.com/docs/ark/coding-plan-personal-ai-openclaw"
+      },
+      {
+        "name": "Hermes Agent",
+        "url": "https://docs.volcengine.com/docs/ark/coding-plan-personal-ai-hermes-agent"
+      },
+      {
+        "name": "TRAE",
+        "url": "https://docs.volcengine.com/docs/ark/coding-plan-personal-ai-trae"
+      },
+      {
+        "name": "WorkBuddy",
+        "url": "https://docs.volcengine.com/docs/ark/coding-plan-personal-ai-workbuddy"
+      },
+      {
+        "name": "ZCode",
+        "url": "https://docs.volcengine.com/docs/ark/coding-plan-personal-ai-zcode"
+      },
+      {
+        "name": "DeepSeek Harness",
+        "url": "https://docs.volcengine.com/docs/ark/coding-plan-personal-ai-deepseek-harness"
+      },
+      {
+        "name": "Pi",
+        "url": "https://docs.volcengine.com/docs/ark/coding-plan-personal-ai-pi"
+      },
+      {
+        "name": "OpenViking",
+        "url": "https://docs.volcengine.com/docs/ark/coding-plan-personal-ai-openviking"
+      },
+      {
+        "name": "Kimi Code",
+        "url": "https://docs.volcengine.com/docs/ark/coding-plan-personal-ai-kimi-code"
+      },
+      {
+        "name": "Grok",
+        "url": "https://docs.volcengine.com/docs/ark/coding-plan-personal-ai-grok"
+      },
+      {
+        "name": "Cline",
+        "url": "https://docs.volcengine.com/docs/ark/coding-plan-personal-ai-other-tools"
+      },
+      {
+        "name": "Cursor",
+        "url": "https://docs.volcengine.com/docs/ark/coding-plan-personal-ai-other-tools"
+      },
+      {
+        "name": "Roo Code",
+        "url": "https://docs.volcengine.com/docs/ark/coding-plan-personal-ai-other-tools"
+      },
+      {
+        "name": "Kilo Code",
+        "url": "https://docs.volcengine.com/docs/ark/coding-plan-personal-ai-other-tools"
+      }
+    ]
+  },
+  "tiers": [
+    {
+      "id": "volcengine-ark-coding-plan-lite",
+      "name": "Lite",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 40,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 120,
+          "period": "quarter",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 480,
+          "period": "year",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "auto_renew",
+          "currency": "CNY",
+          "amount": 116.4,
+          "period": "quarter",
+          "per_seat": false,
+          "condition": "连续包季",
+          "until": null
+        },
+        {
+          "kind": "auto_renew",
+          "currency": "CNY",
+          "amount": 456,
+          "period": "year",
+          "per_seat": false,
+          "condition": "连续包年",
+          "until": null
+        }
+      ],
+      "quota": {
+        "unit": "request",
+        "label": "次请求",
+        "approximate": true,
+        "windows": [
+          {
+            "window": "5h",
+            "amount": 1200
+          },
+          {
+            "window": "week",
+            "amount": 9000
+          },
+          {
+            "window": "month",
+            "amount": 18000
+          }
+        ]
+      }
+    },
+    {
+      "id": "volcengine-ark-coding-plan-pro",
+      "name": "Pro",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 200,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 600,
+          "period": "quarter",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 2400,
+          "period": "year",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "auto_renew",
+          "currency": "CNY",
+          "amount": 582,
+          "period": "quarter",
+          "per_seat": false,
+          "condition": "连续包季",
+          "until": null
+        },
+        {
+          "kind": "auto_renew",
+          "currency": "CNY",
+          "amount": 2280,
+          "period": "year",
+          "per_seat": false,
+          "condition": "连续包年",
+          "until": null
+        }
+      ],
+      "quota": {
+        "unit": "request",
+        "label": "次请求",
+        "approximate": true,
+        "windows": [
+          {
+            "window": "5h",
+            "amount": 6000
+          },
+          {
+            "window": "week",
+            "amount": 45000
+          },
+          {
+            "window": "month",
+            "amount": 90000
+          }
+        ]
+      }
+    }
+  ],
+  "models": [
+    {
+      "model": null,
+      "label": "Auto",
+      "call_ids": [
+        "ark-code-latest"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview"
+    },
+    {
+      "model": "doubao-seed-evolving",
+      "label": "doubao-seed-evolving",
+      "call_ids": [
+        "doubao-seed-evolving"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "text",
+        "vision"
+      ],
+      "evidence": "official_doc",
+      "source": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview"
+    },
+    {
+      "model": null,
+      "label": "doubao-seed-2.1-pro",
+      "call_ids": [
+        "doubao-seed-2.1-pro"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "text",
+        "vision"
+      ],
+      "evidence": "official_doc",
+      "source": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview"
+    },
+    {
+      "model": null,
+      "label": "doubao-seed-2.1-lite",
+      "call_ids": [
+        "doubao-seed-2.1-lite"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "text",
+        "vision",
+        "audio"
+      ],
+      "evidence": "official_doc",
+      "source": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview"
+    },
+    {
+      "model": null,
+      "label": "doubao-seed-2.0-mini",
+      "call_ids": [
+        "doubao-seed-2.0-mini"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "text",
+        "vision",
+        "audio"
+      ],
+      "evidence": "official_doc",
+      "source": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview"
+    },
+    {
+      "model": "glm-5.4",
+      "label": "glm-5.4",
+      "call_ids": [
+        "glm-5.4"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "text",
+        "vision"
+      ],
+      "evidence": "official_doc",
+      "source": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview"
+    },
+    {
+      "model": "glm-5.3-flash",
+      "label": "glm-5.3-flash",
+      "call_ids": [
+        "glm-5.3-flash"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "text",
+        "vision"
+      ],
+      "evidence": "official_doc",
+      "source": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview"
+    },
+    {
+      "model": "glm-5.3",
+      "label": "glm-5.3",
+      "call_ids": [
+        "glm-5.3"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "text"
+      ],
+      "evidence": "official_doc",
+      "source": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview"
+    },
+    {
+      "model": null,
+      "label": "deepseek-v4.1-flash-1214",
+      "call_ids": [
+        "deepseek-v4.1-flash-1214",
+        "deepseek-v4.1-flash"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "text",
+        "vision"
+      ],
+      "evidence": "official_doc",
+      "source": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview"
+    },
+    {
+      "model": null,
+      "label": "deepseek-v4.1-flash-economy",
+      "call_ids": [
+        "deepseek-v4.1-flash-economy"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "text",
+        "vision"
+      ],
+      "evidence": "official_doc",
+      "source": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview"
+    },
+    {
+      "model": "deepseek-flash",
+      "label": "deepseek-v4-flash",
+      "call_ids": [
+        "deepseek-v4-flash"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "text"
+      ],
+      "evidence": "official_doc",
+      "source": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview"
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "label": "deepseek-v4-pro",
+      "call_ids": [
+        "deepseek-v4-pro"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "text"
+      ],
+      "evidence": "official_doc",
+      "source": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview"
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "label": "kimi-k3.1-pro",
+      "call_ids": [
+        "kimi-k3.1-pro"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "text",
+        "vision"
+      ],
+      "evidence": "official_doc",
+      "source": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview"
+    },
+    {
+      "model": null,
+      "label": "kimi-k2.8-preview",
+      "call_ids": [
+        "kimi-k2.8-preview"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "text",
+        "vision"
+      ],
+      "evidence": "official_doc",
+      "source": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview"
+    },
+    {
+      "model": "doubao-embedding-vision",
+      "label": "doubao-embedding-vision",
+      "call_ids": [
+        "doubao-embedding-vision"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "embedding"
+      ],
+      "evidence": "official_doc",
+      "source": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview"
+    },
+    {
+      "model": "doubao-seed-2-1-pro",
+      "label": "豆包 Seed 2.1 Pro",
+      "call_ids": [],
+      "tiers": [
+        "volcengine-ark-coding-plan-lite"
+      ],
+      "capabilities": [],
+      "evidence": "measured",
+      "source": null
+    }
+  ],
+  "deductions": [],
+  "rules": [
+    "套餐有效期按自然月计算，自购买成功当日开始。",
+    "每 5 小时限额从首次请求时间起按 5 小时周期刷新；周限额每周一 00:00:00 重置；月限额在每个订阅月第 1 日 00:00:00 重置。",
+    "额度在周期内用完后等待下一周期恢复，不消耗其他资源包或账户余额。",
+    "官方给出的请求次数是基于 Doubao Seed 2.0 Lite 模型、Claude Code 未开启 Agent Team 模式的预估用量，实际可用次数随上下文长度和模型变化。",
+    "Pro 的用量为 Lite 的 5 倍。",
+    "同一订阅的额度在所有支持的工具之间共享。",
+    "额度只在 AI 编程或智能体工具中生效，不能用于直接 API 调用；在不支持的工具或场景中使用套餐的 Base URL 和 API Key 可能被判为滥用，导致订阅停用或封号。",
+    "可用模型以控制台展示为准，不同区域可选的模型可能不同。",
+    "Auto 模式（至 2027-03-31）以及 glm-5.4、deepseek-v4.1-flash、deepseek-v4.1-flash-1214、kimi-k3.1-pro（至 2027-01-31）的抵扣系数有限时折扣，deepseek-v4.1-flash-economy、kimi-k2.8-preview 有长期折扣；官方只说明「可用量与 Agent Plan 某折扣下相当」，没有公布具体抵扣值。",
+    "连续包季、连续包年订阅即开通自动续费；取消自动续费需在下一个扣费日至少 7 天前操作。"
+  ],
+  "measurements": [
+    {
+      "tier": "volcengine-ark-coding-plan-lite",
+      "measured_at": "2026-12-16",
+      "suite": "2026-12-15",
+      "method": "2026-12-18",
+      "entries": [
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "限时三折",
+          "period": "高峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": "2027-01-31",
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 77.22,
+          "amount_30d": 55.91
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "限时三折",
+          "period": "非峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": "2027-01-31",
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 77.22,
+          "amount_30d": 27.96
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "长期五折",
+          "period": "高峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 46.33,
+          "amount_30d": 33.55
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "长期五折",
+          "period": "非峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 46.33,
+          "amount_30d": 16.77
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "原价对照",
+          "period": "高峰",
+          "basis": "comparison",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 23.17,
+          "amount_30d": 16.77
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "原价对照",
+          "period": "非峰",
+          "basis": "comparison",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 23.17,
+          "amount_30d": 8.39
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "sets_only",
+          "state": "限时八折",
+          "period": "全天",
+          "basis": "policy",
+          "starts": "2026-11-25",
+          "ends": "2027-01-31",
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 20.06,
+          "amount_30d": null
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "sets_only",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 16.05,
+          "amount_30d": null
+        },
+        {
+          "model": "kimi-k3.1-pro",
+          "comparison": "matched",
+          "state": "限时五折",
+          "period": "全天",
+          "basis": "policy",
+          "starts": "2026-10-24",
+          "ends": "2027-01-31",
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 32.38,
+          "amount_30d": 284.75
+        },
+        {
+          "model": "kimi-k3.1-pro",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 16.19,
+          "amount_30d": 142.37
+        },
+        {
+          "model": "doubao-seed-2-1-pro",
+          "comparison": "proxy",
+          "state": "按实扣",
+          "period": "全天",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 29.38,
+          "amount_30d": 202.1
+        }
+      ]
+    }
+  ],
+  "estimates": [
+    {
+      "tier": "volcengine-ark-coding-plan-pro",
+      "anchor": "volcengine-ark-coding-plan-lite",
+      "basis": "quota_ratio",
+      "factor": 5,
+      "note": "线性推算，未考虑高档位的并发等限制",
+      "entries": [
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "限时三折",
+          "period": "高峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": "2027-01-31",
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 386.1,
+          "amount_30d": 279.55
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "限时三折",
+          "period": "非峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": "2027-01-31",
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 386.1,
+          "amount_30d": 139.8
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "长期五折",
+          "period": "高峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 231.65,
+          "amount_30d": 167.75
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "长期五折",
+          "period": "非峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 231.65,
+          "amount_30d": 83.85
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "sets_only",
+          "state": "限时八折",
+          "period": "全天",
+          "basis": "policy",
+          "starts": "2026-11-25",
+          "ends": "2027-01-31",
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 100.3,
+          "amount_30d": null
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "sets_only",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 80.25,
+          "amount_30d": null
+        },
+        {
+          "model": "kimi-k3.1-pro",
+          "comparison": "matched",
+          "state": "限时五折",
+          "period": "全天",
+          "basis": "policy",
+          "starts": "2026-10-24",
+          "ends": "2027-01-31",
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 161.9,
+          "amount_30d": 1423.75
+        },
+        {
+          "model": "kimi-k3.1-pro",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 80.95,
+          "amount_30d": 711.85
+        },
+        {
+          "model": "doubao-seed-2-1-pro",
+          "comparison": "proxy",
+          "state": "按实扣",
+          "period": "全天",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "CNY",
+          "sets_30d": 146.9,
+          "amount_30d": 1010.5
+        }
+      ]
+    }
+  ],
+  "verified_at": "2026-12-17",
+  "sources": [
+    {
+      "title": "方舟Coding-Plan",
+      "url": "https://www.volcengine.com/activity/codingplan",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "套餐概览 - 火山方舟 - 火山引擎",
+      "url": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "常见问题 - 火山方舟 - 火山引擎",
+      "url": "https://docs.volcengine.com/docs/ark/coding-plan-personal-faq",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "快速开始 - 火山方舟 - 火山引擎",
+      "url": "https://docs.volcengine.com/docs/ark/coding-plan-personal-get-started",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "其他工具 - 火山方舟 - 火山引擎",
+      "url": "https://docs.volcengine.com/docs/ark/coding-plan-personal-ai-other-tools",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Codex - 火山方舟 - 火山引擎",
+      "url": "https://docs.volcengine.com/docs/ark/coding-plan-personal-ai-codex",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Agent/Coding Plan 指定模型抵扣系数限时折扣活动 - 火山方舟 - 火山引擎",
+      "url": "https://docs.volcengine.com/docs/ark/coding-plan-personal-model-discount",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "模型下线公告 - 火山方舟 - 火山引擎",
+      "url": "https://docs.volcengine.com/docs/ark/coding-plan-personal-model-deprecation",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Coding Plan Lite & Pro 套餐 2.5 折普惠活动 - 火山方舟 - 火山引擎",
+      "url": "https://docs.volcengine.com/docs/ark/coding-plan-personal-universal-promotion",
+      "retrieved_at": "2026-12-17"
+    }
+  ]
+}

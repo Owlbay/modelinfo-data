@@ -4,6 +4,7 @@ import (
 	"fmt"
 	"math"
 	"reflect"
+	"slices"
 	"strings"
 
 	"github.com/Owlbay/modelinfo-data/jsonx"
@@ -16,12 +17,13 @@ const (
 	KindModel    Kind = "model"
 	KindVendor   Kind = "vendor"
 	KindProvider Kind = "provider"
+	KindPlan     Kind = "plan"
 )
 
-// Kinds 是全部实体种类，按校验顺序（被引用的在前）。
-var Kinds = []Kind{KindVendor, KindProvider, KindModel}
+// Kinds 是全部实体种类，按校验顺序（被引用的在前；套餐引用模型，排在模型之后）。
+var Kinds = []Kind{KindVendor, KindProvider, KindModel, KindPlan}
 
-// Dir 返回该种类数据文件所在的目录名：models、vendors、providers。
+// Dir 返回该种类数据文件所在的目录名：models、vendors、providers、plans。
 func (k Kind) Dir() string { return string(k) + "s" }
 
 // goType 返回该种类对应的 Go 结构体类型。
@@ -31,6 +33,8 @@ func (k Kind) goType() reflect.Type {
 		return reflect.TypeFor[Vendor]()
 	case KindProvider:
 		return reflect.TypeFor[ProviderInfo]()
+	case KindPlan:
+		return reflect.TypeFor[Plan]()
 	}
 	return reflect.TypeFor[Model]()
 }
@@ -209,6 +213,8 @@ func kindName(k jsonx.Kind) string {
 // Format 把一个文档改写为标准格式：按格式定义排好字段顺序（未知字段保留在末尾）、两空格缩进、
 // 数值与字符串按 JavaScript JSON.stringify 写法、末尾换行。只改写法与顺序，不校验取值；
 // JSON 语法错误时返回错误。对已是标准格式的文档返回与输入逐字节相同的内容。
+// 数组只做三处调整：模型 prices 的 USD 稳定移到第一位；套餐 prices 的 list 稳定移到前面；
+// 套餐 quota.windows 按窗口顺序（planWindows）排序。其余数组保持原顺序。
 func Format(k Kind, raw []byte) ([]byte, error) {
 	n, err := jsonx.Parse(raw)
 	if err != nil {
@@ -246,8 +252,13 @@ func reorder(n jsonx.Node, t reflect.Type) jsonx.Node {
 		for i, it := range n.Items {
 			out.Items[i] = reorder(it, t.Elem())
 		}
-		if t.Elem() == reflect.TypeOf(Price{}) {
+		switch t.Elem() {
+		case reflect.TypeOf(Price{}):
 			usdFirst(out.Items)
+		case reflect.TypeOf(PlanPrice{}):
+			listFirst(out.Items)
+		case reflect.TypeOf(PlanWindow{}):
+			sortWindows(out.Items)
 		}
 		return out
 	case t.Kind() == reflect.Map && n.Kind == jsonx.Object:
@@ -270,4 +281,40 @@ func usdFirst(items []jsonx.Node) {
 			return
 		}
 	}
+}
+
+// planWindows 是额度窗口 quota.windows[].window 的取值，也是标准顺序（从短到长，total 最后）。
+var planWindows = []string{"5h", "day", "week", "month", "quarter", "year", "total"}
+
+// listFirst 把 kind 为 list 的价格形态稳定移到前面，其余项相对顺序不变。
+func listFirst(items []jsonx.Node) {
+	isList := func(it jsonx.Node) bool {
+		v, ok := it.Get("kind")
+		return ok && v.Kind == jsonx.String && v.S == "list"
+	}
+	out := make([]jsonx.Node, 0, len(items))
+	for _, it := range items {
+		if isList(it) {
+			out = append(out, it)
+		}
+	}
+	for _, it := range items {
+		if !isList(it) {
+			out = append(out, it)
+		}
+	}
+	copy(items, out)
+}
+
+// sortWindows 按 planWindows 的顺序稳定排序额度窗口；不认识的窗口排在最后、保持原顺序（由校验报告）。
+func sortWindows(items []jsonx.Node) {
+	rank := func(it jsonx.Node) int {
+		if v, ok := it.Get("window"); ok && v.Kind == jsonx.String {
+			if i := slices.Index(planWindows, v.S); i >= 0 {
+				return i
+			}
+		}
+		return len(planWindows)
+	}
+	slices.SortStableFunc(items, func(a, b jsonx.Node) int { return rank(a) - rank(b) })
 }

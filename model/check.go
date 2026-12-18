@@ -111,3 +111,24 @@ func CheckProvider(raw []byte, reg *Registry) (ProviderInfo, jsonx.Node, error) 
 	}
 	return v, n, nil
 }
+
+// CheckPlan 完整检查一个套餐文档：JSON 语法（*SyntaxError）、结构（Shape）、取值规则（ValidatePlan）。
+// 通过时返回解析结果与保留键顺序的树；否则 error 为 *SyntaxError 或 Problems。
+// reg 为 nil 时跳过引用检查；文件名、标准格式与跨文件规则由 Load 检查。
+func CheckPlan(raw []byte, reg *Registry) (Plan, jsonx.Node, error) {
+	n, err := parse(raw)
+	if err != nil {
+		return Plan{}, n, err
+	}
+	if p := Shape(KindPlan, n); p != nil {
+		return Plan{}, n, p
+	}
+	pl, err := DecodePlan(raw)
+	if err != nil {
+		return Plan{}, n, Problems{"(根)：" + err.Error()}
+	}
+	if err := ValidatePlan(pl, reg); err != nil {
+		return pl, n, err
+	}
+	return pl, n, nil
+}

@@ -1,0 +1,851 @@
+{
+  "id": "minimax-m-plan-intl",
+  "object": "plan",
+  "name": "MiniMax M Plan（国际）",
+  "owned_by": "minimax",
+  "provider": null,
+  "kind": "personal",
+  "market": "global",
+  "use": "coding",
+  "url": "https://www.minimax.io/m-plan",
+  "access": {
+    "endpoints": [
+      {
+        "region": "global",
+        "protocol": "chat",
+        "base_url": "https://api.minimax.io/v1"
+      },
+      {
+        "region": "global",
+        "protocol": "messages",
+        "base_url": "https://api.minimax.io/anthropic"
+      }
+    ],
+    "api_key_url": "https://platform.minimax.io/console/plan",
+    "docs_url": "https://platform.minimax.io/docs/m-plan/intro",
+    "usage_url": "https://platform.minimax.io/console/usage",
+    "tools": [
+      {
+        "name": "MiniMax Code",
+        "url": "https://platform.minimax.io/docs/m-plan/minimax-code"
+      },
+      {
+        "name": "Claude Code",
+        "url": "https://platform.minimax.io/docs/m-plan/claude-code"
+      },
+      {
+        "name": "Codex",
+        "url": "https://platform.minimax.io/docs/m-plan/codex"
+      },
+      {
+        "name": "Cursor",
+        "url": "https://platform.minimax.io/docs/m-plan/cursor"
+      },
+      {
+        "name": "OpenCode",
+        "url": "https://platform.minimax.io/docs/m-plan/opencode"
+      },
+      {
+        "name": "Pi",
+        "url": "https://platform.minimax.io/docs/m-plan/pi"
+      },
+      {
+        "name": "Hermes Agent",
+        "url": "https://platform.minimax.io/docs/m-plan/hermes-agent"
+      },
+      {
+        "name": "OpenClaw",
+        "url": "https://platform.minimax.io/docs/m-plan/openclaw"
+      }
+    ]
+  },
+  "tiers": [
+    {
+      "id": "minimax-m-plan-intl-go",
+      "name": "Go",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "USD",
+          "amount": 22,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "list",
+          "currency": "USD",
+          "amount": 220,
+          "period": "year",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        }
+      ],
+      "quota": {
+        "unit": "relative",
+        "label": "Usage (vs. Go)",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "week",
+            "amount": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "minimax-m-plan-intl-explore",
+      "name": "Explore",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "USD",
+          "amount": 55,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "list",
+          "currency": "USD",
+          "amount": 550,
+          "period": "year",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        }
+      ],
+      "quota": {
+        "unit": "relative",
+        "label": "Usage (vs. Go)",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "week",
+            "amount": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "minimax-m-plan-intl-build",
+      "name": "Build",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "USD",
+          "amount": 132,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "list",
+          "currency": "USD",
+          "amount": 1320,
+          "period": "year",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        }
+      ],
+      "quota": {
+        "unit": "relative",
+        "label": "Usage (vs. Go)",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "week",
+            "amount": 7.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "minimax-m-plan-intl-scale",
+      "name": "Scale",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "USD",
+          "amount": 200,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "list",
+          "currency": "USD",
+          "amount": 2000,
+          "period": "year",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        }
+      ],
+      "quota": {
+        "unit": "relative",
+        "label": "Usage (vs. Go)",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "week",
+            "amount": 11.5
+          }
+        ]
+      }
+    }
+  ],
+  "models": [
+    {
+      "model": "minimax-m4",
+      "label": "M4",
+      "call_ids": [
+        "MiniMax-M4"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "text"
+      ],
+      "evidence": "official_doc",
+      "source": "https://platform.minimax.io/docs/m-plan/intro"
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "label": "M3.1 Flash",
+      "call_ids": [
+        "MiniMax-M3.1-Flash"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "text"
+      ],
+      "evidence": "official_doc",
+      "source": "https://platform.minimax.io/docs/m-plan/intro"
+    },
+    {
+      "model": "deepseek-flash",
+      "label": "DeepSeek V4.1 Flash",
+      "call_ids": [
+        "DeepSeek-Flash"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "text"
+      ],
+      "evidence": "official_doc",
+      "source": "https://platform.minimax.io/docs/m-plan/intro"
+    },
+    {
+      "model": "minimax-h3",
+      "label": "H3",
+      "call_ids": [
+        "MiniMax-H3"
+      ],
+      "tiers": [
+        "minimax-m-plan-intl-explore",
+        "minimax-m-plan-intl-build",
+        "minimax-m-plan-intl-scale"
+      ],
+      "capabilities": [
+        "video_generation"
+      ],
+      "evidence": "official_doc",
+      "source": "https://platform.minimax.io/docs/m-plan/intro"
+    },
+    {
+      "model": "minimax-h3-image",
+      "label": "H3 Image",
+      "call_ids": [
+        "MiniMax-H3-Image"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "image_generation"
+      ],
+      "evidence": "official_doc",
+      "source": "https://platform.minimax.io/docs/m-plan/intro"
+    },
+    {
+      "model": "minimax-h3-image-highspeed",
+      "label": "H3 Image Highspeed",
+      "call_ids": [
+        "MiniMax-H3-Image-Highspeed"
+      ],
+      "tiers": [
+        "minimax-m-plan-intl-explore",
+        "minimax-m-plan-intl-build",
+        "minimax-m-plan-intl-scale"
+      ],
+      "capabilities": [
+        "image_generation"
+      ],
+      "evidence": "official_doc",
+      "source": "https://platform.minimax.io/docs/m-plan/intro"
+    },
+    {
+      "model": null,
+      "label": "Speech",
+      "call_ids": [],
+      "tiers": [],
+      "capabilities": [
+        "audio"
+      ],
+      "evidence": "official_doc",
+      "source": "https://platform.minimax.io/docs/m-plan/intro"
+    }
+  ],
+  "deductions": [],
+  "rules": [
+    "MiniMax Code 与通过 M Plan API Key 接入的其他 AI 工具共用同一份 M Plan 额度。",
+    "Scale 的所有模型只受周额度限制；Go、Explore、Build 中 M4、DeepSeek V4.1 Flash、图片和视频模型只消耗周额度，其他模型同时消耗 5 小时额度与周额度。",
+    "5 小时窗口与周窗口都从第一次使用时开始计时，分别持续 5 小时与 7 天，到期恢复到档位上限，两个窗口各自独立刷新。",
+    "未用完的额度不累积到下一个窗口，也不结转到下一个计费周期。",
+    "各档位额度只公布相对 Go 的倍数，不公布绝对值。",
+    "M Plan API Key 调用已有按量计费价格的端点时，按该端点的按量计费价格扣减套餐额度。",
+    "额度用尽后先扣 Credits（可在设置中关闭），M Plan API Key 不扣账户余额；Credits 自购买之日起 1 年内有效。",
+    "年付按 10 个月的费用计价。",
+    "可随时升级到更高档位，当前订阅未使用的部分按剩余时间折算抵扣；暂不支持降级；年付只能升级为更高档位的年付。",
+    "在 MiniMax Code 中于非高峰时段（每日 7:00–17:00，太平洋标准时间）使用 MiniMax 语言模型，订阅额度少扣 50%，结束时间另行公告；不含 Credits 用量。",
+    "DeepSeek V4.1 Flash 在 DeepSeek 官方非高峰时段享五折，适用于 MiniMax Code 与 M Plan API Key 调用。"
+  ],
+  "measurements": [
+    {
+      "tier": "minimax-m-plan-intl-build",
+      "measured_at": "2026-12-16",
+      "suite": "2026-12-15",
+      "method": "2026-12-18",
+      "entries": [
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "高峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "USD",
+          "sets_30d": 2889.85,
+          "amount_30d": 313.86
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "非峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "USD",
+          "sets_30d": 5779.7,
+          "amount_30d": 313.86
+        },
+        {
+          "model": "minimax-m4",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "USD",
+          "sets_30d": 819.55,
+          "amount_30d": 326.56
+        },
+        {
+          "model": "minimax-m4",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "09–23",
+          "basis": "conditional",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "USD",
+          "sets_30d": 819.55,
+          "amount_30d": 326.56
+        },
+        {
+          "model": "minimax-m4",
+          "comparison": "matched",
+          "state": "限时五折",
+          "period": "23–09",
+          "basis": "conditional",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "USD",
+          "sets_30d": 1639.1,
+          "amount_30d": 653.13
+        },
+        {
+          "model": "minimax-m3.1-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "USD",
+          "sets_30d": 9750,
+          "amount_30d": 969.01
+        },
+        {
+          "model": "minimax-m3.1-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "09–23",
+          "basis": "conditional",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "USD",
+          "sets_30d": 9750,
+          "amount_30d": 969.01
+        },
+        {
+          "model": "minimax-m3.1-flash",
+          "comparison": "matched",
+          "state": "限时五折",
+          "period": "23–09",
+          "basis": "conditional",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "USD",
+          "sets_30d": 19500,
+          "amount_30d": 1938.02
+        }
+      ]
+    }
+  ],
+  "estimates": [
+    {
+      "tier": "minimax-m-plan-intl-go",
+      "anchor": "minimax-m-plan-intl-build",
+      "basis": "quota_ratio",
+      "factor": 0.1333,
+      "note": "线性推算，未考虑高档位的并发等限制",
+      "entries": [
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "高峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "USD",
+          "sets_30d": 385.22,
+          "amount_30d": 41.84
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "非峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "USD",
+          "sets_30d": 770.43,
+          "amount_30d": 41.84
+        },
+        {
+          "model": "minimax-m4",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "USD",
+          "sets_30d": 109.25,
+          "amount_30d": 43.53
+        },
+        {
+          "model": "minimax-m4",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "09–23",
+          "basis": "conditional",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "USD",
+          "sets_30d": 109.25,
+          "amount_30d": 43.53
+        },
+        {
+          "model": "minimax-m4",
+          "comparison": "matched",
+          "state": "限时五折",
+          "period": "23–09",
+          "basis": "conditional",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "USD",
+          "sets_30d": 218.49,
+          "amount_30d": 87.06
+        },
+        {
+          "model": "minimax-m3.1-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "USD",
+          "sets_30d": 1299.68,
+          "amount_30d": 129.17
+        },
+        {
+          "model": "minimax-m3.1-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "09–23",
+          "basis": "conditional",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "USD",
+          "sets_30d": 1299.68,
+          "amount_30d": 129.17
+        },
+        {
+          "model": "minimax-m3.1-flash",
+          "comparison": "matched",
+          "state": "限时五折",
+          "period": "23–09",
+          "basis": "conditional",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "USD",
+          "sets_30d": 2599.35,
+          "amount_30d": 258.34
+        }
+      ]
+    },
+    {
+      "tier": "minimax-m-plan-intl-explore",
+      "anchor": "minimax-m-plan-intl-build",
+      "basis": "quota_ratio",
+      "factor": 0.4,
+      "note": "线性推算，未考虑高档位的并发等限制",
+      "entries": [
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "高峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "USD",
+          "sets_30d": 1155.94,
+          "amount_30d": 125.54
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "非峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "USD",
+          "sets_30d": 2311.88,
+          "amount_30d": 125.54
+        },
+        {
+          "model": "minimax-m4",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "USD",
+          "sets_30d": 327.82,
+          "amount_30d": 130.62
+        },
+        {
+          "model": "minimax-m4",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "09–23",
+          "basis": "conditional",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "USD",
+          "sets_30d": 327.82,
+          "amount_30d": 130.62
+        },
+        {
+          "model": "minimax-m4",
+          "comparison": "matched",
+          "state": "限时五折",
+          "period": "23–09",
+          "basis": "conditional",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "USD",
+          "sets_30d": 655.64,
+          "amount_30d": 261.25
+        },
+        {
+          "model": "minimax-m3.1-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "USD",
+          "sets_30d": 3900,
+          "amount_30d": 387.6
+        },
+        {
+          "model": "minimax-m3.1-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "09–23",
+          "basis": "conditional",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "USD",
+          "sets_30d": 3900,
+          "amount_30d": 387.6
+        },
+        {
+          "model": "minimax-m3.1-flash",
+          "comparison": "matched",
+          "state": "限时五折",
+          "period": "23–09",
+          "basis": "conditional",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "USD",
+          "sets_30d": 7800,
+          "amount_30d": 775.21
+        }
+      ]
+    },
+    {
+      "tier": "minimax-m-plan-intl-scale",
+      "anchor": "minimax-m-plan-intl-build",
+      "basis": "quota_ratio",
+      "factor": 1.5333,
+      "note": "线性推算，未考虑高档位的并发等限制",
+      "entries": [
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "高峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "USD",
+          "sets_30d": 4431.01,
+          "amount_30d": 481.24
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "非峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "USD",
+          "sets_30d": 8862.01,
+          "amount_30d": 481.24
+        },
+        {
+          "model": "minimax-m4",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "USD",
+          "sets_30d": 1256.62,
+          "amount_30d": 500.71
+        },
+        {
+          "model": "minimax-m4",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "09–23",
+          "basis": "conditional",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "USD",
+          "sets_30d": 1256.62,
+          "amount_30d": 500.71
+        },
+        {
+          "model": "minimax-m4",
+          "comparison": "matched",
+          "state": "限时五折",
+          "period": "23–09",
+          "basis": "conditional",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "USD",
+          "sets_30d": 2513.23,
+          "amount_30d": 1001.44
+        },
+        {
+          "model": "minimax-m3.1-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "USD",
+          "sets_30d": 14949.68,
+          "amount_30d": 1485.78
+        },
+        {
+          "model": "minimax-m3.1-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "09–23",
+          "basis": "conditional",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "USD",
+          "sets_30d": 14949.68,
+          "amount_30d": 1485.78
+        },
+        {
+          "model": "minimax-m3.1-flash",
+          "comparison": "matched",
+          "state": "限时五折",
+          "period": "23–09",
+          "basis": "conditional",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "caveat": null,
+          "currency": "USD",
+          "sets_30d": 29899.35,
+          "amount_30d": 2971.57
+        }
+      ]
+    }
+  ],
+  "verified_at": "2026-12-17",
+  "sources": [
+    {
+      "title": "M Plan - MiniMax API Platform",
+      "url": "https://www.minimax.io/m-plan",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Introduction - MiniMax API Docs",
+      "url": "https://platform.minimax.io/docs/m-plan/intro",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "FAQ - MiniMax API Docs",
+      "url": "https://platform.minimax.io/docs/m-plan/faq",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Usage - MiniMax API Docs",
+      "url": "https://platform.minimax.io/docs/m-plan/usage-rules",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Manage - MiniMax API Docs",
+      "url": "https://platform.minimax.io/docs/m-plan/change-plan",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Other tools - MiniMax API Docs",
+      "url": "https://platform.minimax.io/docs/m-plan/other-tools",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Models - MiniMax API Docs",
+      "url": "https://platform.minimax.io/docs/guides/models-intro",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Off-Peak Usage: 50% Off - MiniMax API Docs",
+      "url": "https://platform.minimax.io/docs/m-plan/off-peak-offer",
+      "retrieved_at": "2026-12-17"
+    }
+  ]
+}

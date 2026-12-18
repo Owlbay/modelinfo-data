@@ -7,6 +7,7 @@
 - [模型 `models/<id>.json`](#模型-modelsidjson)
 - [模型厂商 `vendors/<id>.json`](#模型厂商-vendorsidjson)
 - [供应商 `providers/<id>.json`](#供应商-providersidjson)
+- [套餐 `plans/<id>.json`](#套餐-plansidjson)
 - [跨文件规则](#跨文件规则)
 - [标准格式](#标准格式)
 
@@ -146,12 +147,299 @@
 }
 ```
 
+## 套餐 `plans/<id>.json`
+
+一个文件一个**套餐产品**（Token Plan、Coding Plan、编程工具会员、加量包）。同一产品的各档位只在「多少钱、多少额度」上不同，所以模型表、扣费表、接入地址、规则、来源都放在产品级，档位只带价格与额度。字段顺序固定（即下表顺序），除标注外都必须出现，未知写 `null` 或 `[]`。
+
+套餐数据分两层：
+
+- **目录层**（`name`、`access`、`tiers`、`models`、`deductions`、`rules`、`sources` 等）：与模型数据同一套规则，每个数值都能在 `sources` 里的官方页面找到。外部贡献者改这一层。
+- **实测层与推算层**（`measurements[]`、`estimates[]`）：团队按 [docs/plan-quota.md](plan-quota.md) 的公开方法测得的汇总结果，是「每个数值都能在官方页面找到」的明确例外。实测由团队的评测库导出，不接受手改；推算由 `--fix` 从实测生成。贡献者不新增、不删除。
+
+### 文件与 ID
+
+- 产品 `id`：`[a-z0-9-]+`，与文件名一致，写法 `<出售方简称>-<产品简称>`，如 `volcengine-ark-coding-plan`。
+- 档位 `tiers[].id`：`<产品 id>-<档位简称>`，**全仓库唯一**，也不能等于任何产品 `id`。
+- **ID 一经合并不再改**（产品与档位都是）：前台地址、实测与推算的引用、外部链接都靠它。档位变成仅续订或停售时只改 `status`，ID 原样保留。
+- `-legacy` 后缀只用来区分同名的新旧档位，不表示状态：旧档位首次入库时就已不在售、而官方有同名的在售新档位时，旧档位用 `…-andante-legacy`；旧档位早已用 `…-andante` 入库、之后官方才推出同名新档位时，旧 ID 不动，新档位在简称后加区分（`…-andante-2027`）。
+- 官方把它当作独立套餐、有自己的套餐页或额度池的就是一个产品；个人版与团队版、国内版与国际版、主套餐与加量包是不同产品。
+- 出售方 `owned_by` 引用 `vendors/`，没有就先单独开 PR 加。
+
+### 产品
+
+| 字段 | 类型 | 含义 |
+|---|---|---|
+| `id` | string | 产品 ID，等于文件名 |
+| `object` | `"plan"` | 固定值 |
+| `name` | string | 产品显示名，按官方写法 |
+| `owned_by` | string | 出售方的厂商 ID，必须存在于 `vendors/` |
+| `provider` | string \| null | `providers/` 中专为该套餐端点建的供应商 ID；没有为 `null`，见下文[与 `providers/` 的关系](#与-providers-的关系) |
+| `kind` | string | `personal` 个人订阅 · `team` 团队与企业 · `addon` 加量包与资源包 · `tool_membership` 编程工具会员（额度只能在自家 IDE 或客户端里用）· `app_membership` 应用会员（办公、工作类应用，额度只能在自家应用里用，没有 API） |
+| `market` | string | `cn` 国内站（中国大陆，通常人民币计价）· `global` 国际站（通常美元计价）。同一品牌的国内站与国际站是两个产品 |
+| `use` | string | `coding` 编程（Coding Plan、Token Plan、编程工具会员，额度主要用于写代码）· `office` 办公（办公、工作类应用与智能体）。一个产品只属一类，按官方定位与主要用法填；与 `kind` 正交：`kind` 说怎么买、额度在哪用，`use` 说买来做什么；前台在站点之下再按它分「编程 / 办公」两区 |
+| `url` | string \| null | 官方套餐页（购买页或套餐概览文档） |
+| `access` | Access | 接入方式，见 [Access](#access) |
+| `tiers` | Tier[] | 档位，至少一项；按 `on_sale`、`renewal_only`、`discontinued` 分段，段内按标价从低到高 |
+| `models` | PlanModel[] \| null | 可用模型，见 [PlanModel](#planmodel)。整份未核实为 `null`；官方明确不含模型调用为 `[]` |
+| `deductions` | Deduction[] | 扣费单价，见 [Deduction](#deduction)；官方没有扣费表时 `[]` |
+| `rules` | string[] | 规则与例外，每条一句，由你对照官方页面自己写：重置时间、额度共享范围、哪些模型不受短窗口限制、叠加与有效期。不复制第三方整理的文字，不写数值以外的评价；官方只给计算规则（「按原厂价 8.5 折」）或估算值时写在这里，不算成数值。没有为 `[]` |
+| `measurements` | Measurement[] | 实测层，见 [Measurement](#measurement)；没有为 `[]` |
+| `estimates` | Estimate[] | 推算层，见 [Estimate](#estimate)；没有为 `[]` |
+| `verified_at` | string | 目录层最近一次**整份**对照官方页面核实的日期 `YYYY-MM-DD`。只改了一部分（如只按价格页更新了价格）时不动它，只更新所用页面的 `sources[].retrieved_at`。校验拒绝 `null`；超过 45 天会被 `go run ./cmd/check --stale` 提醒 |
+| `sources` | Source[] | 目录层的官方来源，至少一条；格式同模型的 [Source](#source) |
+
+### Tier
+
+| 字段 | 类型 | 含义 |
+|---|---|---|
+| `tiers[].id` | string | 档位 ID，规则见上 |
+| `tiers[].name` | string | 档位名，按官方写法；同一文件内不重复（旧档位与新档位同名时旧的写「Lite（旧版）」） |
+| `tiers[].status` | string | `on_sale` 在售 · `renewal_only` 仅老用户续订（新用户买不到，已订阅的可以续费；来源里要有写明这一点的官方页面）· `discontinued` 已停止新购且不能续订（不删除，保留停售前的官方值，来源里要有写明停售的官方页面或存档） |
+| `tiers[].prices` | PlanPrice[] | 全部官方价格形态；没有公开价时 `[]` |
+| `tiers[].quota` | Quota \| null | 额度；官方未公布、或只有文字描述时 `null` |
+
+### PlanPrice
+
+一种价格形态一项，官方页面上有几种就列几种。
+
+| 字段 | 类型 | 含义 |
+|---|---|---|
+| `kind` | string | `list` 标价（不带任何资格条件、单次购买该周期的价格）· `auto_renew` 连续包月或自动续费价 · `first_month` 首月价 · `first_purchase` 首购价 · `new_customer` 新客价 · `campaign` 限时活动价（含「活动续费」） |
+| `currency` | string | ISO 4217，三位大写；官方有几个币种就各列一项，不换汇 |
+| `amount` | number | **该付款周期一次支付的总额**：月付写月价，季付写季度总额，年付写全年总额，不折成每月。官方写明免费为 `0` |
+| `period` | string | `month` · `quarter` · `year` · `once`（一次性：加量包、资源包） |
+| `per_seat` | boolean | 是否按席位计价（团队版多为 `true`，`amount` 是每席价） |
+| `condition` | string \| null | 资格或适用条件，按官方说明概括；`list` 必为 `null` |
+| `until` | string \| null | 截止日 `YYYY-MM-DD`（含当日，北京时间）；长期有效或官方未写为 `null`；`list` 必为 `null`。过了截止日不算校验错误，由 `--stale` 提醒去官方页面确认后删除或改期 |
+
+规则：同一 `(kind, currency, period, per_seat, condition)` 只出现一次；`list` 排在最前（`--fix` 会自动调整）；同一 `(currency, period, per_seat)` 至多一个 `list`；`campaign` 的 `condition` 与 `until` 不能同时为 `null`（官方两者都没写时，`condition` 写「官方未写明条件与期限」）。没有「月费」字段：不要自己折算月价。
+
+### Quota
+
+| 字段 | 类型 | 含义 |
+|---|---|---|
+| `unit` | string | `credit` 平台自有积分（积分、Credits、AFP…）· `token` · `request` 请求或调用次数 · `currency` 按金额计的额度（币种同标价）· `relative` 官方只给相对另一档位的倍数 |
+| `label` | string | 官方对该单位的叫法，原样照录 |
+| `approximate` | boolean | 官方是否标注为约数（「约」「最多」） |
+| `windows` | `{window, amount}`[] | 各限制窗口的额度，至少一项，`window` 不重复，按下面的顺序排（`--fix` 会排好） |
+| `windows[].window` | string | `5h` 每 5 小时 · `day` · `week` · `month` 每月（或每个付款月）· `quarter` · `year` · `total` 整包有效期内的总量 |
+| `windows[].amount` | number | 额度，≥ 0；`relative` 时是倍数 |
+
+只收官方写出的数：官方只说「Pro 是 Lite 的 5 倍」时用 `relative`，不乘出绝对值；第三方估算的请求数不收。额度不由别的档位乘倍数得到。
+
+### Access
+
+| 字段 | 类型 | 含义 |
+|---|---|---|
+| `endpoints` | Endpoint[] | 套餐专用的接入点；不提供 API（只能在自家客户端里用）或未核实时 `[]` |
+| `endpoints[].region` | string \| null | `cn` 国内站 · `global` 国际站（须与产品 `market` 一致）；更细的用官方区域代号（`ap-southeast-1`）；不分区为 `null` |
+| `endpoints[].protocol` | string \| null | 接口协议，取值同模型的 `api.types`：`chat`（OpenAI Chat Completions 兼容）· `messages`（Anthropic Messages 兼容）· `responses` …；官方未说明为 `null` |
+| `endpoints[].base_url` | string | `https://` 或 `wss://`，照官方原样 |
+| `api_key_url` | string \| null | 获取套餐 API Key 的官方页面（可以是需登录的控制台页） |
+| `docs_url` | string \| null | 套餐的官方文档首页 |
+| `usage_url` | string \| null | 查询用量或剩余额度的官方页面 |
+| `tools` | `{name, url}`[] | 官方给出接入说明的编程工具：`name` 为工具名（Claude Code、Codex、Cline、OpenCode…），`url` 为该工具的**官方接入说明页**；没有为 `[]`。`tools[].name` 不重复 |
+
+控制台页面（需登录）只能作 `api_key_url`、`usage_url`，不能作价格或额度的来源。同一 `(region, protocol, base_url)` 只出现一次。
+
+#### 与 `providers/` 的关系
+
+套餐的接入信息以 `access` 为准，写全，不依赖 `provider`。`provider` 是指向 `providers/` 的可选链接，只在那个供应商**专为这个套餐的端点**存在时填（如 `alibaba-token-plan`）；出售方的普通按量付费供应商（`alibaba`、`zhipu`）不填，也不为每个套餐新建供应商。`provider` 非空时校验：该供应商存在、其 `owned_by` 与套餐相同、以它为 `providers[].id` 的模型的 `base_url` 都出现在引用它的套餐的 `access.endpoints` 里。`api_key_url`、`docs_url` 两边允许不同。国内站与国际站通常是两个产品，各自的 `access` 只写自己的端点。
+
+### PlanModel
+
+| 字段 | 类型 | 含义 |
+|---|---|---|
+| `model` | string \| null | modelinfo 模型 ID（规范 ID，不用别名），必须存在于 `models/`；对不上或是路由别名时 `null` |
+| `label` | string | 套餐文档或客户端里显示的名字，原样照录 |
+| `call_ids` | string[] | 在该套餐端点调用时传的模型名，可有多个；未知为 `[]` |
+| `tiers` | string[] \| null | 适用档位的 ID；`[]` = 全部档位；`null` = 适用档位未核实 |
+| `capabilities` | string[] | **套餐文档**对该模型标注的能力：`text` · `reasoning` · `vision` · `image_generation` · `video_generation` · `audio` · `3d` · `embedding`；未标注为 `[]`。描述的是「在这个套餐里能用来做什么」，不替代模型自身的 `modalities` |
+| `evidence` | string | 这条记录怎么取得的：`official_doc` · `official_api` · `client` · `measured`，见下文 |
+| `source` | string \| null | 来源网址，必须出现在本文件 `sources` 中；`measured` 时为 `null`，其余不可为 `null` |
+
+同一 `(label, call_ids, tiers)` 不重复。档位差异用 `tiers` 表达，不在每个档位下重复整张表。
+
+#### 可用模型怎么取
+
+录入时从上往下试，用到哪一种就在 `evidence` 里写哪一种；同一个模型多种办法都能确认时写最靠前的。
+
+| 顺序 | `evidence` | 办法 | 记录什么 | `source` | 多久复核 |
+|---|---|---|---|---|---|
+| 1 | `official_doc` | 官方套餐文档里的模型表（套餐概览、支持模型、扣费表） | `label` 照表里的名字；表里有调用名就填 `call_ids`；表里分档位就填 `tiers`；表里标了能力就填 `capabilities` | 那张表所在的官方页面 | 随 `verified_at`，至少每 45 天；官方发模型上下线公告时立即 |
+| 2 | `official_api` | 用套餐的 API Key 调套餐端点的模型列表接口（`GET {base_url}/models` 或官方文档写明的同类接口） | 返回的每个模型 ID 记入 `call_ids`，`label` 用同一个 ID；`tiers` 只填实际用来调用的档位，`capabilities` 为 `[]` | 写明该接口的官方文档页（没有文档页就不能用这种证据） | 每 45 天 |
+| 3 | `client` | 官方 CLI 或客户端的模型菜单里可见 | `label` 照菜单文字；`tiers` 只填当时登录的档位；菜单里显示「锁定」的不算可用 | 该客户端的官方下载页或模型说明页 | 每 45 天；客户端大版本更新后 |
+| 4 | `measured` | 团队实测调用成功（`measurements[]` 里有这一行） | `model` 必须非空；`tiers` 只填被测档位 | `null` | 随实测；由维护团队维护 |
+
+补充规则：
+
+- 第 2–4 种只能证明「这个档位、这一天能用」，不外推到 `tiers: []`。
+- 官方文档只给系列名（「GLM 系列」「全部 Qwen 模型」）时不展开成具体模型；整份写 `null`，把这句话写进 `rules`。
+- 下线：官方公告某模型在套餐内下线后，从 `models` 删除该项；公告了日期但尚未下线的保留，并在 `rules` 写明日期。
+
+**与 modelinfo 模型 ID 的映射**（按顺序判断；同样用于 `deductions[].model`）：
+
+1. `call_ids` 或 `label`（不区分大小写）等于某个模型的 `id` → 填该 `id`。
+2. 等于某个模型的 `aliases` 之一 → 填该模型的规范 `id`，不填别名。
+3. 是已有模型的带日期快照或渠道写法 → 先去模型厂商的官方页面确认它确实是那个模型的快照，在 `models/<id>.json` 的 `aliases` 补上快照 ID 并加来源（另开 PR），然后按第 2 条处理；确认不了就按第 5 条。带中文后缀的显示名不进 `aliases`，只留在 `label`。
+4. 是 modelinfo 还没收录、但符合收录范围的模型 → 先按 CONTRIBUTING 新增模型文件，再引用。
+5. 其余——路由别名（`Auto`、`ark-code-latest`、`kimi-for-coding`）、平台自定义的档名、出售方不公开底层版本的名字——`model: null`，保留 `label` 与 `call_ids`，**不丢弃**。
+
+`model: null` 的行不参与任何换算与比较，只在产品页按 `label` 显示，所以「先 `null` 后补」不会产生错误数据。`measurements[].entries[].model` 不允许 `null`。
+
+**各家已知的取法**（「待核」= 还没找到可用的官方模型表；核实后在这里更新）：
+
+| 出售方 | 产品 | 已知取法 | 备注 |
+|---|---|---|---|
+| 阿里云百炼 | Token Plan（个人、团队）、Coding Plan、加量包 | 1：套餐概览文档的模型表 | 表内含 `auto` 与带日期的 DeepSeek 快照，按映射规则 3、5 处理 |
+| 火山方舟 | Coding Plan、Agent Plan（个人、企业） | 1：各套餐概览文档；企业版另有 Claude Code 配置页列出模型 | `ark-code-latest` 为路由别名 |
+| 腾讯云 | 通用、Hy、Coding、轻享、专业 | 1：积分价格文档的模型列（带调用名） | `Auto` 对应 `tc-code-latest`；同一模型有多个调用名 |
+| 百度千帆 | Token Plan（个人、企业）、Token 制 | 1：个人与企业的模型和计费文档 | |
+| 讯飞星辰 | Astron Coding Plan、MaaS Token Plan | 1：套餐文档的计次或积分表 | 调用名为平台自编 ID |
+| 京东云 | Token Plan（个人、企业） | 1：支持模型与下线文档 | 多为带日期的快照名 |
+| 国家超算互联网 | Token Plan、Coding Plan | 1：套餐文档的模型与倍率表 | 倍率为估算值，不进 `deductions` |
+| 小米 | MiMo Token Plan、团队 | 1：Token Plan 价格文档 | |
+| 网易有道 | Token Plan | 1：模型与计价文档 | |
+| 优云智算 | Coding Plan | 1：Coding FAQ 的模型倍率表 | |
+| 团结引擎 | Codely Plan | 1：积分说明文档 | 多为平台档名与生成类计费项，`model` 多为 `null` |
+| 华为云 | MaaS Token Plan、码道 CodeArts | 1：套餐文档；码道为积分系数表 | 码道的模型表来自工具文档，适用档位未核实（`tiers: null`） |
+| 天翼云 | 编程 Token Plan、资源包 | 1：产品文档 | |
+| 七牛云 | 企业订阅 | 1：定价页的模型名单 | 个人版只核到系列，待核 |
+| 月之暗面 | Kimi Code | 1：文档的模型 ID 表；4：旧版实测 | `kimi-for-coding` 为路由别名 |
+| MiniMax | M Plan（国内） | 1：套餐页；4：实测 | 套餐页用短名，需映射 |
+| MiniMax | M Plan（国际） | 4：实测 | 官方模型表待核 |
+| 阶跃星辰 | Step Plan | 1：套餐概览文档 | |
+| 摩尔线程、TaoToken | 各自的 Coding Plan | 1：套餐页 | |
+| TRAE | 国内个人 | 1：内置模型文档（适用档位未核实）；3：桌面端模型菜单；4：实测 | 免费版菜单里部分模型显示锁定 |
+| Qoder | 国内个人 | 1：模型选择器文档（适用档位未核实） | |
+| Qoder | 国际个人 | 3：CLI 模型列表；4：实测 | 官方模型表待核 |
+| 腾讯 | CodeBuddy | 1：选模文档（是否等同 IDE 待核） | |
+| 腾讯 | WorkBuddy | 3：CLI；4：实测 | 官方模型表待核 |
+| 阿里巴巴 | 千问办公 | 3：桌面版手动选模；4：实测 | 官方模型表待核 |
+| 字节跳动 | 豆包工作 | 3：CLI 可选模型 | 官方模型表待核 |
+| 智谱 | GLM Coding Plan、团队 | 待核 | |
+| 联通云、商汤、移动云、无问芯穹 | — | 待核 | |
+
+第 2 种取法（模型列表接口）目前没有任何一家核实过：各家套餐端点是否提供、返回的是否就是套餐可用范围，录入时逐家确认并更新上表。
+
+### Deduction
+
+一条 = 用某个模型（或计费项）时，每单位用量从额度里扣多少。数值的单位是本产品的额度单位（`tiers[].quota.label`）。
+
+| 字段 | 类型 | 含义 |
+|---|---|---|
+| `model` | string \| null | modelinfo 模型 ID；对不上为 `null` |
+| `label` | string | 官方扣费表里的模型名或计费项名 |
+| `per` | string | 用量单位，取值同 `prices[].unit`：`1M_tokens` · `1M_characters` · `request`（每次调用）· `image` · `second` · `minute` · `hour` · `page` |
+| `tiers` | string[] | 适用档位的 ID；`[]` = 全部档位。官方按档位给不同扣费时用它，不写进 `condition` |
+| `role` | string | 这一行在换算里的角色：`standard` 标准扣费（官方换算取这一行）· `promo` 限时优惠扣费 · `variant` 其他条件下的扣费（别的区域、闲时、更高的长度或分辨率档…），只展示、不参与换算 |
+| `condition` | string \| null | 其余适用条件的文字说明：区域、时段、输入长度档、分辨率、活动名；无条件为 `null`。只给人看，程序不解析 |
+| `until` | string \| null | `promo` 的截止日 `YYYY-MM-DD`（含当日，北京时间），官方未写为 `null`；其余角色必为 `null` |
+| `input` | number \| null | 输入（未命中缓存）单价；`image` 时是每张输入图 |
+| `output` | number \| null | 输出单价 |
+| `cache_read` | number \| null | 缓存命中单价 |
+| `cache_write` | number \| null | 缓存写入单价；官方按有效期分档时每档一条，`condition` 写有效期 |
+| `amount` | number \| null | 不分输入输出时的单价（每次、每秒、每张…） |
+
+五个数值至少一个非 `null`；`per` 为 `1M_tokens` 时不用 `amount`；同一 `(label, per, tiers, role, condition)` 不重复。
+
+**哪一行是 `standard`**（与模型价格「只记标准价」同一口径）：
+
+- 不带限时条件的那一行（刊例价、原系数）；限时的是 `promo`。
+- 分时段：常规或高峰时段是 `standard`，闲时折扣是 `variant`。
+- 按输入长度或分辨率分档：最低一档是 `standard`，其余 `variant`。
+- 按区域：与产品 `market` 对应的区域是 `standard`（`cn` 取境内区域；有多个时取官方表里排第一的），其余 `variant`。
+- 同一 `(label, per)` 下，每个档位至多被一条 `standard` 覆盖（`tiers: []` 覆盖全部档位）；`promo`、`variant` 不限。官方没有可称为「标准」的行时可以一条 `standard` 都没有。
+
+**官方计价写法 → 字段**：
+
+| 官方写法 | `per` | 填哪几项 | 换算 |
+|---|---|---|---|
+| 积分 / 百万 Token | `1M_tokens` | `input` `output` `cache_read` | 无 |
+| Credits（或 AFP）/ 万 Token、/ 千 Token、/ Token | `1M_tokens` | 同上 | × 100、× 1000、× 1,000,000（只做精确换算） |
+| AFP / 万字符 | `1M_characters` | `amount` | × 100 |
+| 积分 / 次；一次模型调用计 N 次 | `request` | `amount` | 无 |
+| 积分 / 秒、/ 小时 | `second`、`hour` | `amount` | 不跨单位（按小时的不折成秒） |
+| 积分 / 张（分输入图与输出图） | `image` | `input` `output` 或 `amount` | 无 |
+| 「按原厂价 × 折扣」「综合倍率」「1 积分约合多少 Token」 | 不收 | — | 官方只给计算规则或估算值时不入库，写进 `rules` |
+
+### Measurement
+
+实测层，依据是 [docs/plan-quota.md](plan-quota.md) 的公开方法。一项 = 某个档位的一轮实测；每个档位只保留最近一轮（历史在 git）。
+
+**实测是导出件，不接受手改。** `measurements[]` 由维护团队用导出工具从团队的评测库生成，本仓库只是发布目标：要改一个数，回评测库改、复核后重新导出。外部 PR 修改这一段的不合并；`go run ./cmd/check --fix` 也不碰它。
+
+| 字段 | 类型 | 含义 |
+|---|---|---|
+| `tier` | string | 被测档位的 ID，必须在本文件 `tiers` 中；本文件内不重复 |
+| `measured_at` | string | 测量日期 `YYYY-MM-DD`（北京时间）：该档位全部样本里最晚的那一天，只到日；超过 45 天会被 `--stale` 列为待复测 |
+| `suite` | string | 题库版本（日期），不晚于 `measured_at` |
+| `method` | string | 方法版本，必须是 `docs/plan-quota.md` 版本记录里的一个 |
+| `entries` | Entry[] | 各行，至少一项，`(model, state, period)` 不重复；顺序同评测库，`--fix` 不重排。各行假设独占额度，不能相加 |
+
+Entry：一行是一个（模型, 计费状态, 适用时段）。
+
+| 字段 | 类型 | 含义 |
+|---|---|---|
+| `model` | string | modelinfo 模型 ID，必须存在于 `models/`（规范 ID，不允许 `null`，不能是别名） |
+| `comparison` | string | 与原厂基准怎么比：`matched` 型号一致，同题同版本 · `proxy` 借用另一版本的原厂成本，金额带这个假设 · `sets_only` 没有匹配的原厂基准，只报套数 · `partial` 题目不全，不外推 |
+| `state` | string | 计费状态，评测库原文（`常规`、`限时三折`、`含赠`、`无活动`…），只给人看，程序不解析 |
+| `period` | string | 适用的计费时段，评测库原文（`全天`、`高峰`、`非峰`、`夜间 22–08`…，北京时间）。是计费时段，不是测量时刻：不能出现带分钟的钟点（如 `14:05`） |
+| `basis` | string | 这一行的依据：`policy` 官方规则 · `observed` 账单观察 · `conditional` 有条件的推算 · `comparison` 无活动时的对照 · `announced` 已预告、尚未生效 · `pending` 待核 |
+| `starts` | string \| null | 该状态的开始，`YYYY-MM-DD` 或 `YYYY-MM-DDTHH:MM`（北京时间）；`null` 表示未登记，不代表一直有效；`basis` 为 `announced` 时必填 |
+| `ends` | string \| null | 该状态的截止，写法同上；只有日期时含当天，精确到分钟时不含该分钟；`null` 不代表永久 |
+| `gift` | boolean | 是否计入限时加赠的额度（每月随订阅固定发放的赠分已并入基础额度，不算） |
+| `caveat` | string \| null | 不据此排高低的原因，只写类别、不写细节：`version_unverified` 模型版本未核实 · `env_diff` 测量环境与原厂基准不同 · `small_sample` 有效样本有限；`null` 表示没有 |
+| `currency` | string | 金额的币种（按哪个币种的原厂 API 价折算）；同一轮各行相同 |
+| `sets_30d` | number \| null | 30 天可跑的套数（一套 = 三道同题），大于 0，最多两位小数 |
+| `amount_30d` | number \| null | 30 天同题 API 等价金额 = 原厂一套的成本 × 套数，大于 0，最多两位小数 |
+
+行内约束（校验逐行检查）：
+
+| `comparison` | `basis` | `sets_30d` | `amount_30d` |
+|---|---|---|---|
+| `matched`、`proxy` | 非 `pending` | 有 | 有 |
+| `matched`、`proxy` | `pending` | `null` | `null` |
+| `sets_only` | 非 `pending` | 有 | `null` |
+| `partial` | 只能是 `pending` | `null` | `null` |
+
+此外：`starts`、`ends` 都有时 `starts` 不晚于 `ends`（只有日期的 `starts` 从当天 00:00 算，只有日期的 `ends` 到当天结束）；`suite ≤ measured_at`。
+
+全部行都公开，包括对照、预告、待核与含赠的行；哪一行参与比较由应用后端按 `basis`、`gift`、起止日期决定，不靠删行。实测层不含月费倍率、Token 数量、请求数、任务指令、平均输入输出规模、逐请求或逐窗口读数、缓存命中率等用量质检、客户端与版本、测量起止的时分、备注。
+
+### Estimate
+
+推算层。一项 = 一个没有实测的档位，以同产品一个已实测档位为锚，按两档 30 天有效额度之比把锚的行放大或缩小。例：Pro（200,000 Credits）以 Lite（20,000 Credits）为锚，`factor = 10`；Lite 实测里某模型有一行「常规 · 全天，35.8 套，¥195.84」，Pro 的推算就有同样的一行「常规 · 全天，358 套，¥1,958.4」。它不引入新数值，校验逐项复算。
+
+| 字段 | 类型 | 含义 |
+|---|---|---|
+| `tier` | string | 被推算的档位 ID，在本文件 `tiers` 中；不得出现在 `measurements[].tier` 里；本文件内不重复 |
+| `anchor` | string | 锚档位 ID，必须是 `measurements[].tier` 之一 |
+| `basis` | string | 目前只有 `quota_ratio`（30 天有效额度之比） |
+| `factor` | number | `有效额度(tier) ÷ 有效额度(anchor)`，最多四位小数 |
+| `note` | string \| null | 备注 |
+| `entries` | Entry[] | 由锚生成，至少一项；与实测行同形（同一组字段、同一个顺序） |
+
+`entries` 整体由工具生成，规则只有三句：
+
+1. **镜像哪些行**：锚那一轮里 `basis` 为 `policy`、`observed`、`conditional` 且 `gift` 为 `false` 的行，按原顺序，一行对一行。对照、预告、待核与含赠的行不镜像（赠分随档位变，不随额度比例变；对照与预告不是当前口径）。这条规则不看日期。
+2. **哪些字段照抄**：`model`、`comparison`、`state`、`period`、`basis`、`starts`、`ends`、`gift`、`caveat`、`currency`。
+3. **哪些字段乘比值**：`sets_30d = round(锚行 sets_30d × factor, 2)`；`amount_30d` 在锚行非 `null` 时为 `round(锚行 amount_30d × factor, 2)`，否则 `null`。
+
+可以推算的条件（不满足就不建这一项）：两档在同一产品、都不是 `discontinued`、`quota.unit` 与 `quota.label` 相同、`windows` 的窗口种类相同、标价币种相同、两档都能算出 30 天有效额度，且锚那一轮至少有一行可镜像。
+
+**谁写、谁算**：建不建一项、`anchor`、`note` 由维护团队决定；`factor` 与整个 `entries` 永远由 `go run ./cmd/check --fix` 生成（`factor` 用 `model.PlanQuota30` 算），不手填（新建时写 `"factor": 0, "entries": []`，跑一次 `--fix`）。锚的实测重新导出、或你改了某档的 `quota` 后，运行 `--fix` 会重新生成受影响的推算，这个机械重算的改动可以随你的 PR 提交；忘了跑时校验会报「与复算不符」。`--fix` 不改 `tier`、`anchor`、`basis`、`note`，不新增、不删除推算项；推算条件不再成立（被推算的档位有了实测、单位变了、锚没有可镜像的行）时由校验报错，维护团队删除这一项。
+
 ## 跨文件规则
 
 - 文件名等于 `id`：`models/gpt-5.json` 的 `id` 必须是 `gpt-5`。
 - 引用必须存在：模型的 `owned_by` → `vendors/`，`providers[].id` → `providers/`，供应商的 `owned_by` → `vendors/`。新厂商、新供应商先建文件再加模型（可在同一个 PR 里）。
 - 模型 ID 与别名共用一个命名空间：别名不能等于其他模型的 ID，也不能同时挂在两个模型下（`-latest` 这类会漂移的别名只挂在当前指向的模型上）。
+- 套餐：产品的 `owned_by` → `vendors/`，`provider`（非空时）→ `providers/` 且其 `owned_by` 与套餐相同；`models[].model`、`deductions[].model`、`measurements[].entries[].model` 非空时必须是 `models/` 里的规范 ID（写成别名会报错并提示规范 ID）；档位 ID 全仓库唯一且不等于任何产品 ID；以套餐供应商为 `providers[].id` 的模型，其 `base_url` 必须出现在引用该供应商的套餐的 `access.endpoints` 里。没有 `plans/` 目录不是错误。
+- 随日期变化的事（活动价过期、实测或核实超过 45 天、引用的模型已下线）不是校验错误，由 `go run ./cmd/check --stale` 报告。
 
 ## 标准格式
 
 两空格缩进、LF 换行、文件末尾一个换行；字段按上表顺序；数值与字符串按 JavaScript `JSON.stringify` 的写法（`2` 而不是 `2.0`，`1e-7` 而不是 `0.0000001`，中文与 `<>&` 原样不转义）。手写时不必在意，提交前运行 `go run ./cmd/check --fix` 即可。
+
+套餐文件的键顺序同样以 Go 结构体声明顺序为准（即上文各表的顺序）。`--fix` 除重排键外，只把 `prices` 里的 `list` 移到最前、把 `quota.windows` 按窗口顺序排序，并重算已有 `estimates[]` 的 `factor`、整体重新生成它们的 `entries`；不碰 `measurements[]`；档位、模型、扣费、实测行的顺序保持原样，由校验报告。
