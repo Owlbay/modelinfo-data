@@ -16,6 +16,7 @@ import (
 var (
 	PlanKinds         = []string{"personal", "team", "addon", "tool_membership", "app_membership"}
 	PlanMarkets       = []string{"cn", "global"}
+	PlanUses          = []string{"coding", "office"}
 	PlanTierStatuses  = []string{"on_sale", "renewal_only", "discontinued"} // 也是 tiers 的分段顺序
 	PlanPriceKinds    = []string{"list", "auto_renew", "first_month", "first_purchase", "new_customer", "campaign"}
 	PlanPeriods       = []string{"month", "quarter", "year", "once"}
@@ -62,8 +63,9 @@ func ValidatePlan(p Plan, reg *Registry) error {
 		add("provider", "只能用小写字母、数字与 -")
 	}
 	oneOf(add, "kind", p.Kind, PlanKinds)
-	// 3b. 站点
+	// 3b. 站点与用途
 	oneOf(add, "market", p.Market, PlanMarkets)
+	oneOf(add, "use", p.Use, PlanUses)
 	if p.URL != nil && !isURL(*p.URL, "https://") {
 		add("url", "必须是 https 网址")
 	}

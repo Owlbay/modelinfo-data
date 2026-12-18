@@ -16,6 +16,7 @@ type Plan struct {
 	Provider     *string           `json:"provider"`
 	Kind         string            `json:"kind"`
 	Market       string            `json:"market"`
+	Use          string            `json:"use"`
 	URL          *string           `json:"url"`
 	Access       PlanAccess        `json:"access"`
 	Tiers        []PlanTier        `json:"tiers"`

@@ -19,6 +19,7 @@ const planDoc = `{
 "provider": null,
 "kind": "personal",
 "market": "cn",
+"use": "coding",
 "url": "https://cloud.tencent.com/act/pro/tokenplan",
 "access": {
   "endpoints": [{"region": "cn", "protocol": "messages", "base_url": "https://api.example.cn/anthropic"}],
@@ -163,6 +164,7 @@ func TestPlanShape(t *testing.T) {
 	raw := string(canonicalPlan(t))
 	cases := []struct{ name, from, to, want string }{
 		{"缺少字段", "  \"market\": \"cn\",\n", "", "(根)：缺少字段 market"},
+		{"缺少 use", "  \"use\": \"coding\",\n", "", "(根)：缺少字段 use"},
 		{"缺少扣费字段", "      \"role\": \"standard\",\n      \"condition\": \"刊例价\",\n", "      \"condition\": \"刊例价\",\n", "deductions[0]：缺少字段 role"},
 		{"未知字段", `"object": "plan",`, `"object": "plan", "seller": "x",`, "seller：未知字段"},
 		{"子对象未知字段", `"per_seat": false,`, `"per_seat": false, "monthly": 39,`, "tiers[0].prices[0].monthly：未知字段"},
@@ -261,7 +263,7 @@ func TestPlanFormatArrays(t *testing.T) {
 }
 
 func TestPlanFields(t *testing.T) {
-	want := "id,object,name,owned_by,provider,kind,market,url,access,tiers,models,deductions,rules,measurements,estimates,verified_at,sources"
+	want := "id,object,name,owned_by,provider,kind,market,use,url,access,tiers,models,deductions,rules,measurements,estimates,verified_at,sources"
 	if got := strings.Join(Fields(KindPlan), ","); got != want {
 		t.Fatalf("套餐字段顺序：%s", got)
 	}
@@ -371,6 +373,8 @@ func TestValidatePlanRules(t *testing.T) {
 		{"停售档位带推算", func(p *Plan) { p.Tiers[1].Status = "discontinued" }, "estimates[0].tier：档位 " + standard + " 已停售"},
 		// 3b. 站点
 		{"market 非法", func(p *Plan) { p.Market = "intl" }, "market：只能是 cn、global"},
+		{"use 缺失", func(p *Plan) { p.Use = "" }, "use：只能是 coding、office"},
+		{"use 非法", func(p *Plan) { p.Use = "gaming" }, "use：只能是 coding、office"},
 		{"端点区域与 market 不符", func(p *Plan) { p.Access.Endpoints[0].Region = ptr("global") }, "access.endpoints[0].region：global 与产品的 market（cn）不符"},
 		// 4. 价格
 		{"价格为负", func(p *Plan) { p.Tiers[0].Prices[0].Amount = -1 }, "tiers[0].prices[0].amount：不能为负"},
@@ -731,7 +735,7 @@ func TestLoadPlanCrossFile(t *testing.T) {
 			"models/minimax-m4-highspeed.json": modelDoc("minimax-m4-highspeed", "x", `"mm-fast"`)},
 			"deductions[0].model：mm-fast 是别名，改用规范 ID minimax-m4-highspeed"},
 		{"档位 ID 跨文件重复", map[string]string{"plans/" + name: raw, "plans/tencentcloud-general-token.json": other},
-			"plans/tencentcloud-general-token.json:30: tiers[0].id：档位 ID " + id + "-lite 全仓库唯一，已出现在 plans/" + name},
+			"plans/tencentcloud-general-token.json:31: tiers[0].id：档位 ID " + id + "-lite 全仓库唯一，已出现在 plans/" + name},
 		{"档位 ID 等于产品 ID", map[string]string{"plans/" + name: raw,
 			"plans/tencentcloud-general-token.json": strings.ReplaceAll(other, id+"-standard", id)},
 			"tiers[1].id：档位 ID " + id + " 与产品 plans/" + name + " 的 ID 相同"},

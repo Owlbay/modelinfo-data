@@ -176,6 +176,7 @@
 | `provider` | string \| null | `providers/` 中专为该套餐端点建的供应商 ID；没有为 `null`，见下文[与 `providers/` 的关系](#与-providers-的关系) |
 | `kind` | string | `personal` 个人订阅 · `team` 团队与企业 · `addon` 加量包与资源包 · `tool_membership` 编程工具会员（额度只能在自家 IDE 或客户端里用）· `app_membership` 应用会员（办公、工作类应用，额度只能在自家应用里用，没有 API） |
 | `market` | string | `cn` 国内站（中国大陆，通常人民币计价）· `global` 国际站（通常美元计价）。同一品牌的国内站与国际站是两个产品 |
+| `use` | string | `coding` 编程（Coding Plan、Token Plan、编程工具会员，额度主要用于写代码）· `office` 办公（办公、工作类应用与智能体）。一个产品只属一类，按官方定位与主要用法填；与 `kind` 正交：`kind` 说怎么买、额度在哪用，`use` 说买来做什么；前台在站点之下再按它分「编程 / 办公」两区 |
 | `url` | string \| null | 官方套餐页（购买页或套餐概览文档） |
 | `access` | Access | 接入方式，见 [Access](#access) |
 | `tiers` | Tier[] | 档位，至少一项；按 `on_sale`、`renewal_only`、`discontinued` 分段，段内按标价从低到高 |

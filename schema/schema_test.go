@@ -174,6 +174,7 @@ func TestSchemaEnums(t *testing.T) {
 		{model.KindPlan, []enumCase{
 			{"#/properties/kind", model.PlanKinds},
 			{"#/properties/market", model.PlanMarkets},
+			{"#/properties/use", model.PlanUses},
 			{"#/definitions/tier/properties/status", model.PlanTierStatuses},
 			{"#/definitions/price/properties/kind", model.PlanPriceKinds},
 			{"#/definitions/price/properties/period", model.PlanPeriods},
@@ -226,6 +227,7 @@ const planFixture = `{
 "provider": null,
 "kind": "personal",
 "market": "cn",
+"use": "coding",
 "url": "https://cloud.tencent.com/act/pro/tokenplan",
 "access": {
   "endpoints": [{"region": "cn", "protocol": "messages", "base_url": "https://api.example.cn/anthropic"}],
@@ -296,6 +298,8 @@ func TestBrokenPlansRejectedByBoth(t *testing.T) {
 		{"ID 大写", `"id": "tencentcloud-general-token-plan",`, `"id": "Tencentcloud-general-token-plan",`},
 		{"套餐类型", `"kind": "personal"`, `"kind": "solo"`},
 		{"站点", `"market": "cn"`, `"market": "eu"`},
+		{"用途缺失", `"use": "coding",`, ``},
+		{"用途非法", `"use": "coding"`, `"use": "gaming"`},
 		{"档位状态", `"status": "on_sale"`, `"status": "live"`},
 		{"价格形态", `"kind": "list"`, `"kind": "sale"`},
 		{"价格为负", `"amount": 39`, `"amount": -39`},

@@ -123,6 +123,7 @@ const planDoc = `{
 "provider": null,
 "kind": "personal",
 "market": "cn",
+"use": "coding",
 "url": "https://example.com/plan",
 "access": {"endpoints": [], "api_key_url": null, "docs_url": null, "usage_url": null, "tools": []},
 "tiers": [
@@ -261,7 +262,7 @@ func TestCheckPlanReportsAndFilters(t *testing.T) {
 // 模型清单里有一行 model 为 null、call_ids 能对上 qwen3.8-max 的 ID（可补映射）。
 const stalePlan = `{
 "id": "demo-plan", "object": "plan", "name": "Demo", "owned_by": "alibaba", "provider": null,
-"kind": "personal", "market": "cn", "url": "https://example.cn/plan",
+"kind": "personal", "market": "cn", "use": "coding", "url": "https://example.cn/plan",
 "access": {"endpoints": [], "api_key_url": null, "docs_url": null, "usage_url": null, "tools": []},
 "tiers": [{"id": "demo-plan-lite", "name": "Lite", "status": "on_sale",
   "prices": [
