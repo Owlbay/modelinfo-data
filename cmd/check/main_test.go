@@ -138,7 +138,7 @@ const planDoc = `{
 "rules": [],
 "measurements": [
   {"tier": "demo-plan-lite", "measured_at": "2026-12-17", "method": "2026-12-15",
-   "client": "Example CLI 1.0", "period": null, "verification": null, "note": null,
+   "note": null,
    "entries": [
      {"model": "qwen3.8-max", "condition": null, "currency": "CNY", "amount_30d": 39,
       "other_states": [], "scenarios": [],

@@ -54,7 +54,7 @@ const planDoc = `{
 "rules": ["每月 1 日重置积分"],
 "measurements": [
   {"tier": "tencentcloud-general-token-plan-lite", "measured_at": "2026-12-17", "method": "2026-12-15",
-   "client": "Example CLI 1.0", "period": null, "verification": null, "note": null,
+   "note": null,
    "entries": [
      {"model": "deepseek-flash", "condition": "峰谷同步", "currency": "CNY", "amount_30d": 39,
       "other_states": [{"condition": "仅原厂闲时", "amount_30d": 20}],

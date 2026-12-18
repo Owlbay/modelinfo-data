@@ -113,14 +113,11 @@ type PlanDeduction struct {
 
 // PlanMeasurement 是某个档位最近一轮的团队实测（实测层）。
 type PlanMeasurement struct {
-	Tier         string      `json:"tier"`
-	MeasuredAt   string      `json:"measured_at"`
-	Method       string      `json:"method"`
-	Client       *string     `json:"client"`
-	Period       *string     `json:"period"`
-	Verification *string     `json:"verification"`
-	Note         *string     `json:"note"`
-	Entries      []PlanEntry `json:"entries"`
+	Tier       string      `json:"tier"`
+	MeasuredAt string      `json:"measured_at"`
+	Method     string      `json:"method"`
+	Note       *string     `json:"note"`
+	Entries    []PlanEntry `json:"entries"`
 }
 
 // PlanEntry 是一轮实测中一个模型的结果。

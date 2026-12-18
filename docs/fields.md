@@ -371,9 +371,6 @@
 | `tier` | string | 被测档位的 ID，必须在本文件 `tiers` 中；本文件内不重复 |
 | `measured_at` | string | 测量日期 `YYYY-MM-DD`（北京时间，跨天取结束日）；超过 45 天会被 `--stale` 列为待复测 |
 | `method` | string | 方法版本，必须是 `docs/plan-quota.md` 版本记录里的一个 |
-| `client` | string \| null | 客户端与版本 |
-| `period` | string \| null | 测量时段 |
-| `verification` | string \| null | 核对结果，一句话 |
 | `note` | string \| null | 备注 |
 | `entries` | Entry[] | 各模型的结果，至少一项，`model` 不重复。各行共用额度，不能相加 |
 

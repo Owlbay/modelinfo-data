@@ -892,9 +892,6 @@
         "tier",
         "measured_at",
         "method",
-        "client",
-        "period",
-        "verification",
         "note",
         "entries"
       ],
@@ -913,30 +910,6 @@
           "description": "方法与任务版本，对应 docs/plan-quota.md 的版本标记 / Method version.",
           "type": "string",
           "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
-        },
-        "client": {
-          "description": "客户端与版本 / Client and version.",
-          "type": [
-            "string",
-            "null"
-          ],
-          "pattern": "\\S"
-        },
-        "period": {
-          "description": "测量时段 / Time of day measured.",
-          "type": [
-            "string",
-            "null"
-          ],
-          "pattern": "\\S"
-        },
-        "verification": {
-          "description": "核对结果（一句话）/ Verification summary.",
-          "type": [
-            "string",
-            "null"
-          ],
-          "pattern": "\\S"
         },
         "note": {
           "description": "备注 / Note.",
