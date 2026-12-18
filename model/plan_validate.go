@@ -27,6 +27,7 @@ var (
 	PlanRoles         = []string{"standard", "promo", "variant"}
 	PlanComparisons   = []string{"matched", "proxy", "sets_only", "partial"}                                // measurements[].entries[].comparison
 	PlanBases         = []string{"policy", "observed", "conditional", "comparison", "announced", "pending"} // measurements[].entries[].basis
+	PlanCaveats       = []string{"version_unverified", "env_diff", "small_sample"}                          // measurements[].entries[].caveat（可为 null）
 	PlanEstimateBases = []string{"quota_ratio"}                                                             // estimates[].basis
 )
 
@@ -509,6 +510,9 @@ func planMeasurements(add func(string, string, ...any), p Plan, tierIDs map[stri
 func planEntry(add func(string, string, ...any), path string, e PlanEntry) {
 	oneOf(add, path+".comparison", e.Comparison, PlanComparisons)
 	oneOf(add, path+".basis", e.Basis, PlanBases)
+	if e.Caveat != nil {
+		oneOf(add, path+".caveat", *e.Caveat, PlanCaveats)
+	}
 	if strings.TrimSpace(e.State) == "" {
 		add(path+".state", "不能为空")
 	}
@@ -687,6 +691,7 @@ func planEstimateRows(add func(string, string, ...any), at string, e PlanEstimat
 			{"starts", textOrNull(row.Starts), textOrNull(a.Starts)},
 			{"ends", textOrNull(row.Ends), textOrNull(a.Ends)},
 			{"gift", fmt.Sprint(row.Gift), fmt.Sprint(a.Gift)},
+			{"caveat", textOrNull(row.Caveat), textOrNull(a.Caveat)},
 			{"currency", row.Currency, a.Currency},
 		} {
 			if f.got != f.want {

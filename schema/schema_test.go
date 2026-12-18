@@ -257,16 +257,16 @@ const planFixture = `{
   {"tier": "tencentcloud-general-token-plan-lite", "measured_at": "2026-12-16", "suite": "2026-12-15", "method": "2026-12-18",
    "entries": [
      {"model": "deepseek-flash", "comparison": "matched", "state": "限时三折", "period": "高峰", "basis": "policy",
-      "starts": "2026-12-15", "ends": "2026-12-31T12:00", "gift": false, "currency": "CNY", "sets_30d": 179.76, "amount_30d": 130.16},
+      "starts": "2026-12-15", "ends": "2026-12-31T12:00", "gift": false, "caveat": null, "currency": "CNY", "sets_30d": 179.76, "amount_30d": 130.16},
      {"model": "deepseek-flash", "comparison": "partial", "state": "待核", "period": "全天", "basis": "pending",
-      "starts": null, "ends": null, "gift": false, "currency": "CNY", "sets_30d": null, "amount_30d": null}
+      "starts": null, "ends": null, "gift": false, "caveat": null, "currency": "CNY", "sets_30d": null, "amount_30d": null}
    ]}
 ],
 "estimates": [
   {"tier": "tencentcloud-general-token-plan-standard", "anchor": "tencentcloud-general-token-plan-lite", "basis": "quota_ratio",
    "factor": 2, "note": null, "entries": [
      {"model": "deepseek-flash", "comparison": "matched", "state": "限时三折", "period": "高峰", "basis": "policy",
-      "starts": "2026-12-15", "ends": "2026-12-31T12:00", "gift": false, "currency": "CNY", "sets_30d": 359.52, "amount_30d": 260.32}
+      "starts": "2026-12-15", "ends": "2026-12-31T12:00", "gift": false, "caveat": null, "currency": "CNY", "sets_30d": 359.52, "amount_30d": 260.32}
    ]}
 ],
 "verified_at": "2026-12-17",
@@ -331,7 +331,7 @@ func TestBrokenPlansRejectedByBoth(t *testing.T) {
 		{"推算 basis 取值", `"basis": "quota_ratio"`, `"basis": "ratio"`},
 		{"推算行旧写法", `"factor": 2, "note": null, "entries": [
      {"model": "deepseek-flash", "comparison": "matched", "state": "限时三折", "period": "高峰", "basis": "policy",
-      "starts": "2026-12-15", "ends": "2026-12-31T12:00", "gift": false, "currency": "CNY", "sets_30d": 359.52, "amount_30d": 260.32}`,
+      "starts": "2026-12-15", "ends": "2026-12-31T12:00", "gift": false, "caveat": null, "currency": "CNY", "sets_30d": 359.52, "amount_30d": 260.32}`,
 			`"factor": 2, "note": null, "entries": [{"model": "deepseek-flash", "currency": "CNY", "amount_30d": 260.32}`},
 		{"来源为空", `"sources": [
   {"title": "腾讯云：个人及Hy积分价", "url": "https://cloud.tencent.com/document/product/1823/133811", "retrieved_at": "2026-12-15"}

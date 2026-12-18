@@ -389,6 +389,7 @@ Entry：一行是一个（模型, 计费状态, 适用时段）。
 | `starts` | string \| null | 该状态的开始，`YYYY-MM-DD` 或 `YYYY-MM-DDTHH:MM`（北京时间）；`null` 表示未登记，不代表一直有效；`basis` 为 `announced` 时必填 |
 | `ends` | string \| null | 该状态的截止，写法同上；只有日期时含当天，精确到分钟时不含该分钟；`null` 不代表永久 |
 | `gift` | boolean | 是否计入限时加赠的额度（每月随订阅固定发放的赠分已并入基础额度，不算） |
+| `caveat` | string \| null | 不据此排高低的原因，只写类别、不写细节：`version_unverified` 模型版本未核实 · `env_diff` 测量环境与原厂基准不同 · `small_sample` 有效样本有限；`null` 表示没有 |
 | `currency` | string | 金额的币种（按哪个币种的原厂 API 价折算）；同一轮各行相同 |
 | `sets_30d` | number \| null | 30 天可跑的套数（一套 = 三道同题），大于 0，最多两位小数 |
 | `amount_30d` | number \| null | 30 天同题 API 等价金额 = 原厂一套的成本 × 套数，大于 0，最多两位小数 |
@@ -422,7 +423,7 @@ Entry：一行是一个（模型, 计费状态, 适用时段）。
 `entries` 整体由工具生成，规则只有三句：
 
 1. **镜像哪些行**：锚那一轮里 `basis` 为 `policy`、`observed`、`conditional` 且 `gift` 为 `false` 的行，按原顺序，一行对一行。对照、预告、待核与含赠的行不镜像（赠分随档位变，不随额度比例变；对照与预告不是当前口径）。这条规则不看日期。
-2. **哪些字段照抄**：`model`、`comparison`、`state`、`period`、`basis`、`starts`、`ends`、`gift`、`currency`。
+2. **哪些字段照抄**：`model`、`comparison`、`state`、`period`、`basis`、`starts`、`ends`、`gift`、`caveat`、`currency`。
 3. **哪些字段乘比值**：`sets_30d = round(锚行 sets_30d × factor, 2)`；`amount_30d` 在锚行非 `null` 时为 `round(锚行 amount_30d × factor, 2)`，否则 `null`。
 
 可以推算的条件（不满足就不建这一项）：两档在同一产品、都不是 `discontinued`、`quota.unit` 与 `quota.label` 相同、`windows` 的窗口种类相同、标价币种相同、两档都能算出 30 天有效额度，且锚那一轮至少有一行可镜像。

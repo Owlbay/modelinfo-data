@@ -133,6 +133,7 @@ type PlanEntry struct {
 	Starts     *string  `json:"starts"`     // YYYY-MM-DD 或 YYYY-MM-DDTHH:MM（北京时间）；null 为未登记
 	Ends       *string  `json:"ends"`       // 写法同上；只有日期时含当天，精确到分钟时不含该分钟
 	Gift       bool     `json:"gift"`       // 是否计入限时加赠的额度
+	Caveat     *string  `json:"caveat"`     // 不据此排高低的原因类别，见 PlanCaveats；null 为没有
 	Currency   string   `json:"currency"`
 	Sets30d    *float64 `json:"sets_30d"`   // 30 天套数；basis 为 pending 时为 null
 	Amount30d  *float64 `json:"amount_30d"` // 30 天同题 API 等价金额；只有 matched、proxy 且非 pending 时有

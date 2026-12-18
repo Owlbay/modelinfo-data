@@ -58,22 +58,22 @@ const planDoc = `{
   {"tier": "tencentcloud-general-token-plan-lite", "measured_at": "2026-12-17", "suite": "2026-12-15", "method": "2026-12-15",
    "entries": [
      {"model": "deepseek-flash", "comparison": "matched", "state": "限时三折", "period": "高峰", "basis": "policy",
-      "starts": "2026-12-15", "ends": "2026-12-31T12:00", "gift": false, "currency": "CNY", "sets_30d": 179.76, "amount_30d": 130.16},
+      "starts": "2026-12-15", "ends": "2026-12-31T12:00", "gift": false, "caveat": null, "currency": "CNY", "sets_30d": 179.76, "amount_30d": 130.16},
      {"model": "deepseek-flash", "comparison": "matched", "state": "常规", "period": "高峰", "basis": "policy",
-      "starts": null, "ends": null, "gift": false, "currency": "CNY", "sets_30d": 53.93, "amount_30d": 39.05},
+      "starts": null, "ends": null, "gift": false, "caveat": null, "currency": "CNY", "sets_30d": 53.93, "amount_30d": 39.05},
      {"model": "deepseek-flash", "comparison": "matched", "state": "含赠", "period": "全天", "basis": "policy",
-      "starts": "2026-12-15", "ends": "2026-12-31", "gift": true, "currency": "CNY", "sets_30d": 80.9, "amount_30d": 58.58},
+      "starts": "2026-12-15", "ends": "2026-12-31", "gift": true, "caveat": null, "currency": "CNY", "sets_30d": 80.9, "amount_30d": 58.58},
      {"model": "deepseek-flash", "comparison": "matched", "state": "无活动", "period": "全天", "basis": "comparison",
-      "starts": null, "ends": null, "gift": false, "currency": "CNY", "sets_30d": 53.93, "amount_30d": 39.05}
+      "starts": null, "ends": null, "gift": false, "caveat": null, "currency": "CNY", "sets_30d": 53.93, "amount_30d": 39.05}
    ]}
 ],
 "estimates": [
   {"tier": "tencentcloud-general-token-plan-standard", "anchor": "tencentcloud-general-token-plan-lite", "basis": "quota_ratio",
    "factor": 2, "note": null, "entries": [
      {"model": "deepseek-flash", "comparison": "matched", "state": "限时三折", "period": "高峰", "basis": "policy",
-      "starts": "2026-12-15", "ends": "2026-12-31T12:00", "gift": false, "currency": "CNY", "sets_30d": 359.52, "amount_30d": 260.32},
+      "starts": "2026-12-15", "ends": "2026-12-31T12:00", "gift": false, "caveat": null, "currency": "CNY", "sets_30d": 359.52, "amount_30d": 260.32},
      {"model": "deepseek-flash", "comparison": "matched", "state": "常规", "period": "高峰", "basis": "policy",
-      "starts": null, "ends": null, "gift": false, "currency": "CNY", "sets_30d": 107.86, "amount_30d": 78.1}
+      "starts": null, "ends": null, "gift": false, "caveat": null, "currency": "CNY", "sets_30d": 107.86, "amount_30d": 78.1}
    ]}
 ],
 "verified_at": "2026-12-17",
@@ -559,6 +559,10 @@ func TestValidatePlanRules(t *testing.T) {
 		{"推算镜像了对照行", func(p *Plan) {
 			p.Estimates[0].Entries = append(p.Estimates[0].Entries, scaleRow(p.Measurements[0].Entries[3], 2))
 		}, "estimates[0].entries[2].basis：推算不镜像 basis 为 comparison 的行"},
+		{"实测行 caveat 非法", func(p *Plan) { p.Measurements[0].Entries[0].Caveat = ptr("flaky") }, "measurements[0].entries[0].caveat：只能是 version_unverified、env_diff、small_sample"},
+		{"推算没有照抄 caveat", func(p *Plan) {
+			p.Measurements[0].Entries[0].Caveat = ptr("small_sample")
+		}, "estimates[0].entries[0].caveat：与锚行（" + lite + " 的 entries[0]）不同，应为 small_sample"},
 		{"推算档位重复", func(p *Plan) { p.Estimates = append(p.Estimates, p.Estimates[0]) }, "estimates[1].tier：档位 " + standard + " 重复"},
 		// 10. 来源
 		{"verified_at 为 null", func(p *Plan) { p.VerifiedAt = nil }, "verified_at：不能为 null"},

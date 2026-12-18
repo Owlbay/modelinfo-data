@@ -685,6 +685,7 @@
         "starts",
         "ends",
         "gift",
+        "caveat",
         "currency",
         "sets_30d",
         "amount_30d"
@@ -744,6 +745,15 @@
         "gift": {
           "description": "是否计入限时加赠的额度（每月随订阅发放的固定赠分已并入基础额度，不算）/ Whether limited-time bonus quota is included.",
           "type": "boolean"
+        },
+        "caveat": {
+          "description": "不据此排高低的原因类别（D43）：version_unverified 模型版本未核实 · env_diff 测量环境与原厂基准不同 · small_sample 有效样本有限；null 为没有 / Reason the row should not be ranked, category only; null for none.",
+          "enum": [
+            "version_unverified",
+            "env_diff",
+            "small_sample",
+            null
+          ]
         },
         "currency": {
           "description": "金额的币种（按哪个币种的原厂 API 价折算）；同一轮各行相同 / Currency of the amount; same for all rows of a run.",

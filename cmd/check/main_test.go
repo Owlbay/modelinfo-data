@@ -141,16 +141,16 @@ const planDoc = `{
   {"tier": "demo-plan-lite", "measured_at": "2026-12-17", "suite": "2026-12-15", "method": "2026-12-15",
    "entries": [
      {"model": "qwen3.8-max", "comparison": "matched", "state": "常规", "period": "全天", "basis": "policy",
-      "starts": null, "ends": null, "gift": false, "currency": "CNY", "sets_30d": 50, "amount_30d": 39},
+      "starts": null, "ends": null, "gift": false, "caveat": null, "currency": "CNY", "sets_30d": 50, "amount_30d": 39},
      {"model": "qwen3.8-max", "comparison": "matched", "state": "含赠", "period": "全天", "basis": "policy",
-      "starts": null, "ends": "2026-12-31", "gift": true, "currency": "CNY", "sets_30d": 60, "amount_30d": 46.8}
+      "starts": null, "ends": "2026-12-31", "gift": true, "caveat": null, "currency": "CNY", "sets_30d": 60, "amount_30d": 46.8}
    ]}
 ],
 "estimates": [
   {"tier": "demo-plan-standard", "anchor": "demo-plan-lite", "basis": "quota_ratio",
    "factor": 2, "note": null, "entries": [
      {"model": "qwen3.8-max", "comparison": "matched", "state": "常规", "period": "全天", "basis": "policy",
-      "starts": null, "ends": null, "gift": false, "currency": "CNY", "sets_30d": 100, "amount_30d": 78}
+      "starts": null, "ends": null, "gift": false, "caveat": null, "currency": "CNY", "sets_30d": 100, "amount_30d": 78}
    ]}
 ],
 "verified_at": "2026-12-17",

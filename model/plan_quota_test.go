@@ -139,7 +139,7 @@ func TestRecalcPlanEstimates(t *testing.T) {
 	}
 	policyRow := func(state string, sets, amount float64, gift bool) map[string]any {
 		return map[string]any{"model": "deepseek-flash", "comparison": "matched", "state": state, "period": "全天", "basis": "policy",
-			"starts": nil, "ends": nil, "gift": gift, "currency": "CNY", "sets_30d": sets, "amount_30d": amount}
+			"starts": nil, "ends": nil, "gift": gift, "caveat": nil, "currency": "CNY", "sets_30d": sets, "amount_30d": amount}
 	}
 
 	t.Run("已是复算值时无变化", func(t *testing.T) {
@@ -192,6 +192,22 @@ func TestRecalcPlanEstimates(t *testing.T) {
 		}
 		if _, _, err := CheckPlan(out, nil); err == nil || !strings.Contains(err.Error(), "没有可镜像的行") {
 			t.Errorf("应报锚没有可镜像的行：%v", err)
+		}
+	})
+	t.Run("锚行的 caveat 被推算照抄", func(t *testing.T) {
+		raw := editPlan(t, base, func(m map[string]any) {
+			at(m, "measurements", 0, "entries", 0).(map[string]any)["caveat"] = "env_diff"
+		})
+		out, changed := recalc(t, raw)
+		if !changed {
+			t.Error("应有变化")
+		}
+		p := decode(t, out)
+		if c := p.Estimates[0].Entries[0].Caveat; c == nil || *c != "env_diff" {
+			t.Errorf("推算第 0 行应照抄 caveat env_diff，得到 %v", c)
+		}
+		if c := p.Estimates[0].Entries[1].Caveat; c != nil {
+			t.Errorf("推算第 1 行 caveat 应为 null，得到 %v", *c)
 		}
 	})
 	t.Run("锚加一行 policy 后推算多一行，改成含赠后消失", func(t *testing.T) {
