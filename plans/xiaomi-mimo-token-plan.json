@@ -1,0 +1,794 @@
+{
+  "id": "xiaomi-mimo-token-plan",
+  "object": "plan",
+  "name": "小米 MiMo Token Plan",
+  "owned_by": "xiaomi",
+  "provider": null,
+  "kind": "personal",
+  "market": "cn",
+  "url": "https://mimo.mi.com/platform/token-plan",
+  "access": {
+    "endpoints": [
+      {
+        "region": "cn",
+        "protocol": "chat",
+        "base_url": "https://token-plan-cn.xiaomimimo.com/v1"
+      },
+      {
+        "region": "cn",
+        "protocol": "messages",
+        "base_url": "https://token-plan-cn.xiaomimimo.com/anthropic"
+      },
+      {
+        "region": "sgp",
+        "protocol": "chat",
+        "base_url": "https://token-plan-sgp.xiaomimimo.com/v1"
+      },
+      {
+        "region": "sgp",
+        "protocol": "messages",
+        "base_url": "https://token-plan-sgp.xiaomimimo.com/anthropic"
+      },
+      {
+        "region": "ams",
+        "protocol": "chat",
+        "base_url": "https://token-plan-ams.xiaomimimo.com/v1"
+      },
+      {
+        "region": "ams",
+        "protocol": "messages",
+        "base_url": "https://token-plan-ams.xiaomimimo.com/anthropic"
+      }
+    ],
+    "api_key_url": "https://mimo.mi.com/platform/console/plan-manage",
+    "docs_url": "https://mimo.mi.com/docs/zh-CN/tokenplan/Token%20Plan/subscription",
+    "usage_url": "https://mimo.mi.com/platform/console/plan-manage",
+    "tools": [
+      {
+        "name": "MiMo Code",
+        "url": "https://mimo.mi.com/docs/zh-CN/integration/mimo-code"
+      },
+      {
+        "name": "OpenCode",
+        "url": "https://mimo.mi.com/docs/zh-CN/integration/opencode"
+      },
+      {
+        "name": "OpenClaw",
+        "url": "https://mimo.mi.com/docs/zh-CN/integration/openclaw"
+      },
+      {
+        "name": "Claude Code",
+        "url": "https://mimo.mi.com/docs/zh-CN/integration/claudecode"
+      },
+      {
+        "name": "Codex",
+        "url": "https://mimo.mi.com/docs/zh-CN/integration/codex-configuration"
+      },
+      {
+        "name": "Hermes Agent",
+        "url": "https://mimo.mi.com/docs/zh-CN/integration/hermes-agent"
+      },
+      {
+        "name": "Kilo Code",
+        "url": "https://mimo.mi.com/docs/zh-CN/integration/kilocode"
+      },
+      {
+        "name": "Cline",
+        "url": "https://mimo.mi.com/docs/zh-CN/integration/cline"
+      },
+      {
+        "name": "DeepSeek Harness",
+        "url": "https://mimo.mi.com/docs/zh-CN/integration/deepseek-harness"
+      },
+      {
+        "name": "Qwen Code",
+        "url": "https://mimo.mi.com/docs/zh-CN/integration/qwencode"
+      },
+      {
+        "name": "CodeBuddy",
+        "url": "https://mimo.mi.com/docs/zh-CN/integration/codebuddy"
+      }
+    ]
+  },
+  "tiers": [
+    {
+      "id": "xiaomi-mimo-token-plan-lite",
+      "name": "Lite",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "USD",
+          "amount": 6,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 39,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "list",
+          "currency": "USD",
+          "amount": 63.36,
+          "period": "year",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 408,
+          "period": "year",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "first_purchase",
+          "currency": "CNY",
+          "amount": 34,
+          "period": "month",
+          "per_seat": false,
+          "condition": "个人版首次购买，每个账号限 1 次，不适用于包年",
+          "until": null
+        }
+      ],
+      "quota": {
+        "unit": "credit",
+        "label": "Credits",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "month",
+            "amount": 4100000000
+          }
+        ]
+      }
+    },
+    {
+      "id": "xiaomi-mimo-token-plan-standard",
+      "name": "Standard",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "USD",
+          "amount": 16,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 99,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "list",
+          "currency": "USD",
+          "amount": 168.96,
+          "period": "year",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 1044,
+          "period": "year",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "first_purchase",
+          "currency": "CNY",
+          "amount": 87,
+          "period": "month",
+          "per_seat": false,
+          "condition": "个人版首次购买，每个账号限 1 次，不适用于包年",
+          "until": null
+        }
+      ],
+      "quota": {
+        "unit": "credit",
+        "label": "Credits",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "month",
+            "amount": 11000000000
+          }
+        ]
+      }
+    },
+    {
+      "id": "xiaomi-mimo-token-plan-pro",
+      "name": "Pro",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "USD",
+          "amount": 50,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 329,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "list",
+          "currency": "USD",
+          "amount": 528,
+          "period": "year",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 3468,
+          "period": "year",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "first_purchase",
+          "currency": "CNY",
+          "amount": 289,
+          "period": "month",
+          "per_seat": false,
+          "condition": "个人版首次购买，每个账号限 1 次，不适用于包年",
+          "until": null
+        }
+      ],
+      "quota": {
+        "unit": "credit",
+        "label": "Credits",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "month",
+            "amount": 38000000000
+          }
+        ]
+      }
+    },
+    {
+      "id": "xiaomi-mimo-token-plan-max",
+      "name": "Max",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "USD",
+          "amount": 100,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 659,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "list",
+          "currency": "USD",
+          "amount": 1056,
+          "period": "year",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 6948,
+          "period": "year",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "first_purchase",
+          "currency": "CNY",
+          "amount": 579,
+          "period": "month",
+          "per_seat": false,
+          "condition": "个人版首次购买，每个账号限 1 次，不适用于包年",
+          "until": null
+        }
+      ],
+      "quota": {
+        "unit": "credit",
+        "label": "Credits",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "month",
+            "amount": 82000000000
+          }
+        ]
+      }
+    }
+  ],
+  "models": [
+    {
+      "model": "mimo-v2.6-pro",
+      "label": "mimo-v2.6-pro",
+      "call_ids": [
+        "mimo-v2.6-pro"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://mimo.mi.com/docs/zh-CN/tokenplan/Token%20Plan/subscription"
+    },
+    {
+      "model": "mimo-v2.6-flash",
+      "label": "mimo-v2.6-flash",
+      "call_ids": [
+        "mimo-v2.6-flash"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://mimo.mi.com/docs/zh-CN/tokenplan/Token%20Plan/subscription"
+    },
+    {
+      "model": "mimo-v2.6-pro-ultraspeed",
+      "label": "mimo-v2.6-pro-ultraspeed",
+      "call_ids": [
+        "mimo-v2.6-pro-ultraspeed"
+      ],
+      "tiers": [
+        "xiaomi-mimo-token-plan-pro",
+        "xiaomi-mimo-token-plan-max"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://mimo.mi.com/docs/zh-CN/tokenplan/Token%20Plan/subscription"
+    },
+    {
+      "model": "mimo-v2.5-asr",
+      "label": "mimo-v2.5-asr",
+      "call_ids": [
+        "mimo-v2.5-asr"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://mimo.mi.com/docs/zh-CN/tokenplan/Token%20Plan/subscription"
+    },
+    {
+      "model": "mimo-v2.5-tts",
+      "label": "mimo-v2.5-tts",
+      "call_ids": [
+        "mimo-v2.5-tts"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://mimo.mi.com/docs/zh-CN/tokenplan/Token%20Plan/subscription"
+    },
+    {
+      "model": "mimo-v2.5-tts-voiceclone",
+      "label": "mimo-v2.5-tts-voiceclone",
+      "call_ids": [
+        "mimo-v2.5-tts-voiceclone"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://mimo.mi.com/docs/zh-CN/tokenplan/Token%20Plan/subscription"
+    },
+    {
+      "model": "mimo-v2.5-tts-voicedesign",
+      "label": "mimo-v2.5-tts-voicedesign",
+      "call_ids": [
+        "mimo-v2.5-tts-voicedesign"
+      ],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://mimo.mi.com/docs/zh-CN/tokenplan/Token%20Plan/subscription"
+    }
+  ],
+  "deductions": [
+    {
+      "model": "mimo-v2.6-pro",
+      "label": "mimo-v2.6-pro",
+      "per": "1M_tokens",
+      "tiers": [],
+      "role": "standard",
+      "condition": null,
+      "until": null,
+      "input": 300000000,
+      "output": 600000000,
+      "cache_read": 2500000,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": "mimo-v2.6-flash",
+      "label": "mimo-v2.6-flash",
+      "per": "1M_tokens",
+      "tiers": [],
+      "role": "standard",
+      "condition": null,
+      "until": null,
+      "input": 100000000,
+      "output": 200000000,
+      "cache_read": 2000000,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": "mimo-v2.6-pro-ultraspeed",
+      "label": "mimo-v2.6-pro-ultraspeed",
+      "per": "1M_tokens",
+      "tiers": [],
+      "role": "standard",
+      "condition": null,
+      "until": null,
+      "input": 3000000000,
+      "output": 6000000000,
+      "cache_read": 25000000,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": "mimo-v2.5-asr",
+      "label": "mimo-v2.5-asr",
+      "per": "hour",
+      "tiers": [],
+      "role": "standard",
+      "condition": "按输入音频时长计，精确到秒",
+      "until": null,
+      "input": null,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null,
+      "amount": 30000000
+    }
+  ],
+  "rules": [
+    "语言模型按 Token 数扣 Credits，ASR 模型按输入音频时长扣 Credits（精确到秒、折算为小时）；TTS 系列模型限时免费，不消耗 Credits。",
+    "非高峰期（北京时间 0:00–8:00）按 0.8 倍消耗系数扣除额度。",
+    "只有每月总额度，无周限额、无 5 小时限额；额度耗尽后停止服务，不扣赠金或账户余额，可升级套餐或改用按量计费 API。",
+    "年度套餐的额度为全年总量（Lite 492 亿、Standard 1320 亿、Pro 4560 亿、Max 9840 亿 Credits），是月度套餐每月额度的 12 倍。",
+    "首购优惠：个人版首次购买享 88 折，每个账号限 1 次，不适用于包年；连续包年相比连续包月享 88 折。",
+    "mimo-v2.6-pro-ultraspeed 仅 Pro、Max 可用，官方标注为限时开放。",
+    "同时只能持有 1 个个人版套餐；可补差价跨档升级（差价 = 新套餐价格 −（原套餐剩余额度 ÷ 原套餐总额度）× 原套餐价格），不支持降级。",
+    "所有编程工具共用所订阅套餐的额度；套餐额度只能在编程工具中使用，不得用于自动化脚本、自定义应用后端等非编程场景。",
+    "订阅一经购买即生效，不支持退款。"
+  ],
+  "measurements": [
+    {
+      "tier": "xiaomi-mimo-token-plan-lite",
+      "measured_at": "2026-12-17",
+      "suite": "2026-12-15",
+      "method": "2026-12-18",
+      "entries": [
+        {
+          "model": "mimo-v2.6-flash",
+          "comparison": "matched",
+          "state": "夜间八折期",
+          "period": "08–24",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 133.18,
+          "amount_30d": 39.44
+        },
+        {
+          "model": "mimo-v2.6-flash",
+          "comparison": "matched",
+          "state": "夜间八折期",
+          "period": "00–08",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 166.47,
+          "amount_30d": 49.3
+        },
+        {
+          "model": "mimo-v2.6-flash",
+          "comparison": "matched",
+          "state": "无活动",
+          "period": "全天",
+          "basis": "comparison",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 133.18,
+          "amount_30d": 39.44
+        },
+        {
+          "model": "mimo-v2.6-pro",
+          "comparison": "matched",
+          "state": "夜间八折期",
+          "period": "08–24",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 42.95,
+          "amount_30d": 46.8
+        },
+        {
+          "model": "mimo-v2.6-pro",
+          "comparison": "matched",
+          "state": "夜间八折期",
+          "period": "00–08",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 53.69,
+          "amount_30d": 58.5
+        },
+        {
+          "model": "mimo-v2.6-pro",
+          "comparison": "matched",
+          "state": "无活动",
+          "period": "全天",
+          "basis": "comparison",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 42.95,
+          "amount_30d": 46.8
+        }
+      ]
+    }
+  ],
+  "estimates": [
+    {
+      "tier": "xiaomi-mimo-token-plan-standard",
+      "anchor": "xiaomi-mimo-token-plan-lite",
+      "basis": "quota_ratio",
+      "factor": 2.6829,
+      "note": "线性推算，未考虑高档位的并发等限制",
+      "entries": [
+        {
+          "model": "mimo-v2.6-flash",
+          "comparison": "matched",
+          "state": "夜间八折期",
+          "period": "08–24",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 357.31,
+          "amount_30d": 105.81
+        },
+        {
+          "model": "mimo-v2.6-flash",
+          "comparison": "matched",
+          "state": "夜间八折期",
+          "period": "00–08",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 446.62,
+          "amount_30d": 132.27
+        },
+        {
+          "model": "mimo-v2.6-pro",
+          "comparison": "matched",
+          "state": "夜间八折期",
+          "period": "08–24",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 115.23,
+          "amount_30d": 125.56
+        },
+        {
+          "model": "mimo-v2.6-pro",
+          "comparison": "matched",
+          "state": "夜间八折期",
+          "period": "00–08",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 144.04,
+          "amount_30d": 156.95
+        }
+      ]
+    },
+    {
+      "tier": "xiaomi-mimo-token-plan-pro",
+      "anchor": "xiaomi-mimo-token-plan-lite",
+      "basis": "quota_ratio",
+      "factor": 9.2683,
+      "note": "线性推算，未考虑高档位的并发等限制",
+      "entries": [
+        {
+          "model": "mimo-v2.6-flash",
+          "comparison": "matched",
+          "state": "夜间八折期",
+          "period": "08–24",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 1234.35,
+          "amount_30d": 365.54
+        },
+        {
+          "model": "mimo-v2.6-flash",
+          "comparison": "matched",
+          "state": "夜间八折期",
+          "period": "00–08",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 1542.89,
+          "amount_30d": 456.93
+        },
+        {
+          "model": "mimo-v2.6-pro",
+          "comparison": "matched",
+          "state": "夜间八折期",
+          "period": "08–24",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 398.07,
+          "amount_30d": 433.76
+        },
+        {
+          "model": "mimo-v2.6-pro",
+          "comparison": "matched",
+          "state": "夜间八折期",
+          "period": "00–08",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 497.62,
+          "amount_30d": 542.2
+        }
+      ]
+    },
+    {
+      "tier": "xiaomi-mimo-token-plan-max",
+      "anchor": "xiaomi-mimo-token-plan-lite",
+      "basis": "quota_ratio",
+      "factor": 20,
+      "note": "线性推算，未考虑高档位的并发等限制",
+      "entries": [
+        {
+          "model": "mimo-v2.6-flash",
+          "comparison": "matched",
+          "state": "夜间八折期",
+          "period": "08–24",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 2663.6,
+          "amount_30d": 788.8
+        },
+        {
+          "model": "mimo-v2.6-flash",
+          "comparison": "matched",
+          "state": "夜间八折期",
+          "period": "00–08",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 3329.4,
+          "amount_30d": 986
+        },
+        {
+          "model": "mimo-v2.6-pro",
+          "comparison": "matched",
+          "state": "夜间八折期",
+          "period": "08–24",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 859,
+          "amount_30d": 936
+        },
+        {
+          "model": "mimo-v2.6-pro",
+          "comparison": "matched",
+          "state": "夜间八折期",
+          "period": "00–08",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 1073.8,
+          "amount_30d": 1170
+        }
+      ]
+    }
+  ],
+  "verified_at": "2026-12-17",
+  "sources": [
+    {
+      "title": "Xiaomi MiMo 开放平台",
+      "url": "https://mimo.mi.com/platform/token-plan",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Token Plan | Xiaomi MiMo",
+      "url": "https://mimo.mi.com/docs/zh-CN/price/token-plan",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "个人版 | Xiaomi MiMo",
+      "url": "https://mimo.mi.com/docs/zh-CN/tokenplan/Token%20Plan/subscription",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "AI 工具总览 | Xiaomi MiMo",
+      "url": "https://mimo.mi.com/docs/zh-CN/integration/tools-overview",
+      "retrieved_at": "2026-12-17"
+    }
+  ]
+}

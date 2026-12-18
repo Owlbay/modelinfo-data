@@ -1,0 +1,1001 @@
+{
+  "id": "alibaba-bailian-token-plan",
+  "object": "plan",
+  "name": "阿里云百炼 Token Plan 个人版",
+  "owned_by": "alibaba",
+  "provider": null,
+  "kind": "personal",
+  "market": "cn",
+  "url": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
+  "access": {
+    "endpoints": [
+      {
+        "region": "cn",
+        "protocol": "chat",
+        "base_url": "https://token-plan.cn-beijing.maas.aliyuncs.com/compatible-mode/v1"
+      },
+      {
+        "region": "cn",
+        "protocol": "responses",
+        "base_url": "https://token-plan.cn-beijing.maas.aliyuncs.com/compatible-mode/v1"
+      },
+      {
+        "region": "cn",
+        "protocol": "messages",
+        "base_url": "https://token-plan.cn-beijing.maas.aliyuncs.com/apps/anthropic"
+      }
+    ],
+    "api_key_url": "https://bailian.console.aliyun.com/cn-beijing/subscription/token-plan/personal",
+    "docs_url": "https://help.aliyun.com/zh/model-studio/token-plan-overview",
+    "usage_url": "https://bailian.console.aliyun.com/cn-beijing/subscription/token-plan/personal/usage-detail",
+    "tools": [
+      {
+        "name": "Claude Code",
+        "url": "https://help.aliyun.com/zh/model-studio/claude-code"
+      },
+      {
+        "name": "Codex",
+        "url": "https://help.aliyun.com/zh/model-studio/codex"
+      },
+      {
+        "name": "Qwen Code",
+        "url": "https://help.aliyun.com/zh/model-studio/qwen-code"
+      },
+      {
+        "name": "OpenClaw",
+        "url": "https://help.aliyun.com/zh/model-studio/openclaw"
+      },
+      {
+        "name": "Hermes Agent",
+        "url": "https://help.aliyun.com/zh/model-studio/hermes-agent"
+      },
+      {
+        "name": "Qoder",
+        "url": "https://help.aliyun.com/zh/model-studio/qoder-agent"
+      },
+      {
+        "name": "Trae",
+        "url": "https://help.aliyun.com/zh/model-studio/trae-tool-guide"
+      },
+      {
+        "name": "DeepSeek Harness",
+        "url": "https://help.aliyun.com/zh/model-studio/deepseek-harness"
+      },
+      {
+        "name": "WorkBuddy",
+        "url": "https://help.aliyun.com/zh/model-studio/workbuddy"
+      }
+    ]
+  },
+  "tiers": [
+    {
+      "id": "alibaba-bailian-token-plan-lite",
+      "name": "Lite",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 39,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "new_customer",
+          "currency": "CNY",
+          "amount": 19.5,
+          "period": "month",
+          "per_seat": false,
+          "condition": "新用户限时价：同一用户下全部账号均未购买过 Token Plan 个人版",
+          "until": "2026-12-31"
+        }
+      ],
+      "quota": {
+        "unit": "credit",
+        "label": "Credits",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "month",
+            "amount": 20000
+          }
+        ]
+      }
+    },
+    {
+      "id": "alibaba-bailian-token-plan-essential",
+      "name": "Essential",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 79,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "new_customer",
+          "currency": "CNY",
+          "amount": 39.5,
+          "period": "month",
+          "per_seat": false,
+          "condition": "新用户限时价：同一用户下全部账号均未购买过 Token Plan 个人版",
+          "until": "2026-12-31"
+        }
+      ],
+      "quota": {
+        "unit": "credit",
+        "label": "Credits",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "month",
+            "amount": 45000
+          }
+        ]
+      }
+    },
+    {
+      "id": "alibaba-bailian-token-plan-standard",
+      "name": "Standard",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 139,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        }
+      ],
+      "quota": {
+        "unit": "credit",
+        "label": "Credits",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "month",
+            "amount": 80000
+          }
+        ]
+      }
+    },
+    {
+      "id": "alibaba-bailian-token-plan-pro",
+      "name": "Pro",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 312,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        }
+      ],
+      "quota": {
+        "unit": "credit",
+        "label": "Credits",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "month",
+            "amount": 200000
+          }
+        ]
+      }
+    }
+  ],
+  "models": [
+    {
+      "model": null,
+      "label": "auto",
+      "call_ids": [
+        "auto"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "text",
+        "reasoning"
+      ],
+      "evidence": "official_doc",
+      "source": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview"
+    },
+    {
+      "model": "qwen4-max",
+      "label": "qwen4-max",
+      "call_ids": [
+        "qwen4-max"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "text",
+        "reasoning",
+        "vision"
+      ],
+      "evidence": "official_doc",
+      "source": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview"
+    },
+    {
+      "model": "qwen3.8-max",
+      "label": "qwen3.8-max",
+      "call_ids": [
+        "qwen3.8-max"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "text",
+        "reasoning",
+        "vision"
+      ],
+      "evidence": "official_doc",
+      "source": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview"
+    },
+    {
+      "model": "qwen3.8-flash",
+      "label": "qwen3.8-flash",
+      "call_ids": [
+        "qwen3.8-flash"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "text",
+        "reasoning",
+        "vision"
+      ],
+      "evidence": "official_doc",
+      "source": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview"
+    },
+    {
+      "model": "qwen3.7-max",
+      "label": "qwen3.7-max",
+      "call_ids": [
+        "qwen3.7-max"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "text",
+        "reasoning"
+      ],
+      "evidence": "official_doc",
+      "source": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview"
+    },
+    {
+      "model": "qwen3.7-plus",
+      "label": "qwen3.7-plus",
+      "call_ids": [
+        "qwen3.7-plus"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "text",
+        "reasoning",
+        "vision"
+      ],
+      "evidence": "official_doc",
+      "source": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview"
+    },
+    {
+      "model": "qwen3.6-flash",
+      "label": "qwen3.6-flash",
+      "call_ids": [
+        "qwen3.6-flash"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "text",
+        "reasoning",
+        "vision"
+      ],
+      "evidence": "official_doc",
+      "source": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview"
+    },
+    {
+      "model": "qwen-image-3.0-pro",
+      "label": "qwen-image-3.0-pro",
+      "call_ids": [
+        "qwen-image-3.0-pro"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "image_generation"
+      ],
+      "evidence": "official_doc",
+      "source": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview"
+    },
+    {
+      "model": "qwen-audio-3.0-tts-plus",
+      "label": "qwen-audio-3.0-tts-plus",
+      "call_ids": [
+        "qwen-audio-3.0-tts-plus"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "audio"
+      ],
+      "evidence": "official_doc",
+      "source": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview"
+    },
+    {
+      "model": "qwen-audio-3.0-realtime-plus",
+      "label": "qwen-audio-3.0-realtime-plus",
+      "call_ids": [
+        "qwen-audio-3.0-realtime-plus"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "audio"
+      ],
+      "evidence": "official_doc",
+      "source": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview"
+    },
+    {
+      "model": "qwen-audio-3.0-asr-flash",
+      "label": "qwen-audio-3.0-asr-flash",
+      "call_ids": [
+        "qwen-audio-3.0-asr-flash"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "audio"
+      ],
+      "evidence": "official_doc",
+      "source": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview"
+    },
+    {
+      "model": "wan2.7-image",
+      "label": "wan2.7-image",
+      "call_ids": [
+        "wan2.7-image"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "image_generation"
+      ],
+      "evidence": "official_doc",
+      "source": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview"
+    },
+    {
+      "model": "wan2.7-image-pro",
+      "label": "wan2.7-image-pro",
+      "call_ids": [
+        "wan2.7-image-pro"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "image_generation"
+      ],
+      "evidence": "official_doc",
+      "source": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview"
+    },
+    {
+      "model": "wan3.0-video",
+      "label": "wan3.0-video",
+      "call_ids": [
+        "wan3.0-video"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "video_generation"
+      ],
+      "evidence": "official_doc",
+      "source": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview"
+    },
+    {
+      "model": null,
+      "label": "deepseek-v4.1-flash-1214",
+      "call_ids": [
+        "deepseek-v4.1-flash-1214"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "text",
+        "reasoning",
+        "vision"
+      ],
+      "evidence": "official_doc",
+      "source": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview"
+    },
+    {
+      "model": null,
+      "label": "deepseek-v4.1-flash-1017",
+      "call_ids": [
+        "deepseek-v4.1-flash-1017"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "text",
+        "reasoning",
+        "vision"
+      ],
+      "evidence": "official_doc",
+      "source": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview"
+    },
+    {
+      "model": null,
+      "label": "deepseek-v4.1-flash",
+      "call_ids": [
+        "deepseek-v4.1-flash"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "text",
+        "reasoning",
+        "vision"
+      ],
+      "evidence": "official_doc",
+      "source": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview"
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "label": "deepseek-v4-pro",
+      "call_ids": [
+        "deepseek-v4-pro"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "text",
+        "reasoning"
+      ],
+      "evidence": "official_doc",
+      "source": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview"
+    },
+    {
+      "model": null,
+      "label": "deepseek-v4-pro-0813",
+      "call_ids": [
+        "deepseek-v4-pro-0813"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "text",
+        "reasoning"
+      ],
+      "evidence": "official_doc",
+      "source": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview"
+    },
+    {
+      "model": null,
+      "label": "deepseek-v4-flash-0731",
+      "call_ids": [
+        "deepseek-v4-flash-0731"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "text",
+        "reasoning"
+      ],
+      "evidence": "official_doc",
+      "source": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview"
+    },
+    {
+      "model": "glm-5.4",
+      "label": "glm-5.4",
+      "call_ids": [
+        "glm-5.4"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "text",
+        "reasoning",
+        "vision"
+      ],
+      "evidence": "official_doc",
+      "source": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview"
+    },
+    {
+      "model": "glm-5.3",
+      "label": "glm-5.3",
+      "call_ids": [
+        "glm-5.3"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "text",
+        "reasoning"
+      ],
+      "evidence": "official_doc",
+      "source": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview"
+    },
+    {
+      "model": "glm-5.2",
+      "label": "glm-5.2",
+      "call_ids": [
+        "glm-5.2"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "text",
+        "reasoning"
+      ],
+      "evidence": "official_doc",
+      "source": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview"
+    },
+    {
+      "model": "happyhorse-1.1-i2v",
+      "label": "happyhorse-1.1-i2v",
+      "call_ids": [
+        "happyhorse-1.1-i2v"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "video_generation"
+      ],
+      "evidence": "official_doc",
+      "source": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview"
+    },
+    {
+      "model": "happyhorse-1.1-t2v",
+      "label": "happyhorse-1.1-t2v",
+      "call_ids": [
+        "happyhorse-1.1-t2v"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "video_generation"
+      ],
+      "evidence": "official_doc",
+      "source": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview"
+    },
+    {
+      "model": "happyhorse-1.1-r2v",
+      "label": "happyhorse-1.1-r2v",
+      "call_ids": [
+        "happyhorse-1.1-r2v"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "video_generation"
+      ],
+      "evidence": "official_doc",
+      "source": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview"
+    },
+    {
+      "model": "happywan",
+      "label": "happywan",
+      "call_ids": [
+        "happywan"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "video_generation"
+      ],
+      "evidence": "official_doc",
+      "source": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview"
+    },
+    {
+      "model": "decision-model",
+      "label": "decision-model",
+      "call_ids": [
+        "decision-model"
+      ],
+      "tiers": [],
+      "capabilities": [
+        "text",
+        "vision"
+      ],
+      "evidence": "official_doc",
+      "source": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview"
+    },
+    {
+      "model": "deepseek-flash",
+      "label": "DeepSeek V4.1 Flash",
+      "call_ids": [],
+      "tiers": [
+        "alibaba-bailian-token-plan-lite"
+      ],
+      "capabilities": [],
+      "evidence": "measured",
+      "source": null
+    }
+  ],
+  "deductions": [],
+  "rules": [
+    "个人版目前只支持华北2（北京）地域，须使用 sk-sp- 开头的 Token Plan 专属 API Key 与 Token Plan 专属 Base URL，误用其他 Key 或地址会产生按量计费。",
+    "额度按订阅月发放并自动重置，重置时间取决于订阅日期而不是每月 1 日，未用完的额度不结转。",
+    "套餐月额度用尽后自动抵扣用量包；用量包也用尽后消耗 Credits 的调用被阻断，不会转为按量计费。",
+    "用量包每个 100 元、含 20,000 Credits，需先订阅有效套餐，最多同时持有 5 个，有效期 1 个月，不计入套餐月额度。",
+    "官方未公布各模型的 Credits 单价表，单次消耗按模型单价与输入、缓存、输出 Token 计算。",
+    "限时夜间折扣：每晚 22:00 至次日 08:00 调用 qwen3.8-max、qwen3.8-flash 按 4 折抵扣 Credits，调用 deepseek-v4-pro-0813、deepseek-v4-flash-0731、deepseek-v4.1-flash-1214、deepseek-v4.1-flash-1017、deepseek-v4.1-flash 按 5 折抵扣。",
+    "qwen4-max-preview 已下线，原模型 ID 仍可调用，请求自动路由至 qwen4-max 并按 qwen4-max 标准价格抵扣。",
+    "auto 按请求内容自动匹配底层模型，不支持 tool_choice 与思考预算参数。",
+    "Standard 与 Pro 套餐附赠 Harness 权益，使用百炼通用 API Key 调用，独立计量，不占用套餐 Credits。",
+    "各档位的建议并发 Agent 数不同；高峰期可能排队，限流阈值随整体负载动态调整且不支持提升。",
+    "仅限在编程工具和智能体工具中交互式使用，不可用于自动化脚本、应用后端或非交互式批量调用；限单人使用。",
+    "支持包月、包季、包年订阅与自动续费，续费不增加当前订阅周期的额度；不支持退订与降配。",
+    "可随时升级，升级不重置订阅周期、已用 Credits 不清零，当期按剩余时间折算补发额度差并补缴差价，下一订阅月起按新档位额度发放。"
+  ],
+  "measurements": [
+    {
+      "tier": "alibaba-bailian-token-plan-lite",
+      "measured_at": "2026-12-17",
+      "suite": "2026-12-15",
+      "method": "2026-12-18",
+      "entries": [
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "夜间五折期",
+          "period": "高峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 285.2,
+          "amount_30d": 206.5
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "夜间五折期",
+          "period": "08–22 非峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 285.2,
+          "amount_30d": 103.25
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "夜间五折期",
+          "period": "夜间 22–08",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 570.4,
+          "amount_30d": 206.5
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "拟调整",
+          "period": "高峰",
+          "basis": "announced",
+          "starts": "2026-12-18",
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 285.2,
+          "amount_30d": 206.5
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "拟调整",
+          "period": "非峰",
+          "basis": "announced",
+          "starts": "2026-12-18",
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 570.4,
+          "amount_30d": 206.5
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "无活动",
+          "period": "高峰",
+          "basis": "comparison",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 285.2,
+          "amount_30d": 206.5
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "无活动",
+          "period": "非峰",
+          "basis": "comparison",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 285.2,
+          "amount_30d": 103.25
+        },
+        {
+          "model": "qwen4-max",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 35.8,
+          "amount_30d": 195.84
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "sets_only",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 22.97,
+          "amount_30d": null
+        }
+      ]
+    }
+  ],
+  "estimates": [
+    {
+      "tier": "alibaba-bailian-token-plan-essential",
+      "anchor": "alibaba-bailian-token-plan-lite",
+      "basis": "quota_ratio",
+      "factor": 2.25,
+      "note": "线性推算，未考虑高档位的并发等限制",
+      "entries": [
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "夜间五折期",
+          "period": "高峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 641.7,
+          "amount_30d": 464.63
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "夜间五折期",
+          "period": "08–22 非峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 641.7,
+          "amount_30d": 232.31
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "夜间五折期",
+          "period": "夜间 22–08",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 1283.4,
+          "amount_30d": 464.63
+        },
+        {
+          "model": "qwen4-max",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 80.55,
+          "amount_30d": 440.64
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "sets_only",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 51.68,
+          "amount_30d": null
+        }
+      ]
+    },
+    {
+      "tier": "alibaba-bailian-token-plan-standard",
+      "anchor": "alibaba-bailian-token-plan-lite",
+      "basis": "quota_ratio",
+      "factor": 4,
+      "note": "线性推算，未考虑高档位的并发等限制",
+      "entries": [
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "夜间五折期",
+          "period": "高峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 1140.8,
+          "amount_30d": 826
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "夜间五折期",
+          "period": "08–22 非峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 1140.8,
+          "amount_30d": 413
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "夜间五折期",
+          "period": "夜间 22–08",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 2281.6,
+          "amount_30d": 826
+        },
+        {
+          "model": "qwen4-max",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 143.2,
+          "amount_30d": 783.36
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "sets_only",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 91.88,
+          "amount_30d": null
+        }
+      ]
+    },
+    {
+      "tier": "alibaba-bailian-token-plan-pro",
+      "anchor": "alibaba-bailian-token-plan-lite",
+      "basis": "quota_ratio",
+      "factor": 10,
+      "note": "线性推算，未考虑高档位的并发等限制",
+      "entries": [
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "夜间五折期",
+          "period": "高峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 2852,
+          "amount_30d": 2065
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "夜间五折期",
+          "period": "08–22 非峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 2852,
+          "amount_30d": 1032.5
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "夜间五折期",
+          "period": "夜间 22–08",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 5704,
+          "amount_30d": 2065
+        },
+        {
+          "model": "qwen4-max",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 358,
+          "amount_30d": 1958.4
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "sets_only",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 229.7,
+          "amount_30d": null
+        }
+      ]
+    }
+  ],
+  "verified_at": "2026-12-17",
+  "sources": [
+    {
+      "title": "Token Plan 个人版订阅与权益-大模型服务平台百炼(Model Studio)-阿里云帮助中心",
+      "url": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Token Plan用量额度与Credits计费规则-大模型服务平台百炼(Model Studio)-阿里云帮助中心",
+      "url": "https://help.aliyun.com/zh/model-studio/token-plan-usage-quota",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Token Plan 概览-大模型服务平台百炼(Model Studio)-阿里云帮助中心",
+      "url": "https://help.aliyun.com/zh/model-studio/token-plan-overview",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Token Plan 常见问题-大模型服务平台百炼(Model Studio)-阿里云帮助中心",
+      "url": "https://help.aliyun.com/zh/model-studio/token-plan-faq",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "通用接入指南-大模型服务平台百炼(Model Studio)-阿里云帮助中心",
+      "url": "https://help.aliyun.com/zh/model-studio/more-tools",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Codex-大模型服务平台百炼(Model Studio)-阿里云帮助中心",
+      "url": "https://help.aliyun.com/zh/model-studio/codex",
+      "retrieved_at": "2026-12-17"
+    }
+  ]
+}

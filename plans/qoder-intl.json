@@ -1,0 +1,1207 @@
+{
+  "id": "qoder-intl",
+  "object": "plan",
+  "name": "Qoder 国际站个人版",
+  "owned_by": "alibaba",
+  "provider": null,
+  "kind": "tool_membership",
+  "market": "global",
+  "url": "https://docs.qoder.com/account/pricing",
+  "access": {
+    "endpoints": [],
+    "api_key_url": null,
+    "docs_url": "https://docs.qoder.com/",
+    "usage_url": null,
+    "tools": []
+  },
+  "tiers": [
+    {
+      "id": "qoder-intl-free",
+      "name": "Free",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "USD",
+          "amount": 0,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        }
+      ],
+      "quota": null
+    },
+    {
+      "id": "qoder-intl-lite",
+      "name": "Lite",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "USD",
+          "amount": 10,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "first_purchase",
+          "currency": "USD",
+          "amount": 4.9,
+          "period": "month",
+          "per_seat": false,
+          "condition": "首购首月价：从未在 Qoder 成功付款的账号在活动期间首次按月订阅，限量先到先得，结束时间待官方公告",
+          "until": null
+        }
+      ],
+      "quota": {
+        "unit": "credit",
+        "label": "Credits",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "month",
+            "amount": 1000
+          }
+        ]
+      }
+    },
+    {
+      "id": "qoder-intl-pro",
+      "name": "Pro",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "USD",
+          "amount": 20,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "first_purchase",
+          "currency": "USD",
+          "amount": 9.9,
+          "period": "month",
+          "per_seat": false,
+          "condition": "首购首月价：从未在 Qoder 成功付款的账号在活动期间首次按月订阅，限量先到先得，结束时间待官方公告",
+          "until": null
+        }
+      ],
+      "quota": {
+        "unit": "credit",
+        "label": "Credits",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "month",
+            "amount": 2000
+          }
+        ]
+      }
+    },
+    {
+      "id": "qoder-intl-proplus",
+      "name": "Pro+",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "USD",
+          "amount": 60,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        }
+      ],
+      "quota": {
+        "unit": "credit",
+        "label": "Credits",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "month",
+            "amount": 6000
+          }
+        ]
+      }
+    },
+    {
+      "id": "qoder-intl-ultra",
+      "name": "Ultra",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "USD",
+          "amount": 200,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        }
+      ],
+      "quota": {
+        "unit": "credit",
+        "label": "Credits",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "month",
+            "amount": 20000
+          }
+        ]
+      }
+    }
+  ],
+  "models": [
+    {
+      "model": null,
+      "label": "Auto",
+      "call_ids": [],
+      "tiers": [
+        "qoder-intl-pro",
+        "qoder-intl-proplus",
+        "qoder-intl-ultra"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://docs.qoder.com/qoder/model-selector"
+    },
+    {
+      "model": null,
+      "label": "Ultimate",
+      "call_ids": [],
+      "tiers": [
+        "qoder-intl-pro",
+        "qoder-intl-proplus",
+        "qoder-intl-ultra"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://docs.qoder.com/qoder/model-selector"
+    },
+    {
+      "model": null,
+      "label": "Fast",
+      "call_ids": [],
+      "tiers": [
+        "qoder-intl-pro",
+        "qoder-intl-proplus",
+        "qoder-intl-ultra"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://docs.qoder.com/qoder/model-selector"
+    },
+    {
+      "model": null,
+      "label": "Efficient",
+      "call_ids": [],
+      "tiers": [
+        "qoder-intl-pro",
+        "qoder-intl-proplus",
+        "qoder-intl-ultra"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://docs.qoder.com/qoder/model-selector"
+    },
+    {
+      "model": "qwen4-max",
+      "label": "Qwen4-Max",
+      "call_ids": [],
+      "tiers": [
+        "qoder-intl-pro",
+        "qoder-intl-proplus",
+        "qoder-intl-ultra"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://docs.qoder.com/qoder/model-selector"
+    },
+    {
+      "model": "qwen3.8-max",
+      "label": "Qwen3.8-Max",
+      "call_ids": [],
+      "tiers": [
+        "qoder-intl-pro",
+        "qoder-intl-proplus",
+        "qoder-intl-ultra"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://docs.qoder.com/qoder/model-selector"
+    },
+    {
+      "model": "qwen3.8-flash",
+      "label": "Qwen3.8-Flash",
+      "call_ids": [],
+      "tiers": [
+        "qoder-intl-pro",
+        "qoder-intl-proplus",
+        "qoder-intl-ultra"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://docs.qoder.com/qoder/model-selector"
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "label": "DeepSeek-V4-Pro",
+      "call_ids": [],
+      "tiers": [
+        "qoder-intl-pro",
+        "qoder-intl-proplus",
+        "qoder-intl-ultra"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://docs.qoder.com/qoder/model-selector"
+    },
+    {
+      "model": "deepseek-flash",
+      "label": "DeepSeek-Flash",
+      "call_ids": [],
+      "tiers": [
+        "qoder-intl-pro",
+        "qoder-intl-proplus",
+        "qoder-intl-ultra"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://docs.qoder.com/qoder/model-selector"
+    },
+    {
+      "model": "glm-5.3",
+      "label": "GLM-5.3",
+      "call_ids": [],
+      "tiers": [
+        "qoder-intl-pro",
+        "qoder-intl-proplus",
+        "qoder-intl-ultra"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://docs.qoder.com/qoder/model-selector"
+    },
+    {
+      "model": "glm-5.3-flash",
+      "label": "GLM-5.3-Flash",
+      "call_ids": [],
+      "tiers": [
+        "qoder-intl-pro",
+        "qoder-intl-proplus",
+        "qoder-intl-ultra"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://docs.qoder.com/qoder/model-selector"
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "label": "Kimi-K3.1-Pro",
+      "call_ids": [],
+      "tiers": [
+        "qoder-intl-pro",
+        "qoder-intl-proplus",
+        "qoder-intl-ultra"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://docs.qoder.com/qoder/model-selector"
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "label": "MiniMax-M3.1-Flash",
+      "call_ids": [],
+      "tiers": [
+        "qoder-intl-pro",
+        "qoder-intl-proplus",
+        "qoder-intl-ultra"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://docs.qoder.com/qoder/model-selector"
+    },
+    {
+      "model": null,
+      "label": "Auto",
+      "call_ids": [],
+      "tiers": [
+        "qoder-intl-lite"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://docs.qoder.com/release-notes/lite-launch-announcement"
+    },
+    {
+      "model": null,
+      "label": "Efficient",
+      "call_ids": [],
+      "tiers": [
+        "qoder-intl-lite"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://docs.qoder.com/release-notes/lite-launch-announcement"
+    },
+    {
+      "model": "qwen3.8-flash",
+      "label": "Qwen3.8-Flash",
+      "call_ids": [],
+      "tiers": [
+        "qoder-intl-lite"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://docs.qoder.com/release-notes/lite-launch-announcement"
+    },
+    {
+      "model": null,
+      "label": "DeepSeek-V4.1-Flash-1017",
+      "call_ids": [],
+      "tiers": [
+        "qoder-intl-lite"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://docs.qoder.com/release-notes/lite-launch-announcement"
+    },
+    {
+      "model": "glm-5.3-flash",
+      "label": "GLM-5.3-Flash",
+      "call_ids": [],
+      "tiers": [
+        "qoder-intl-lite"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://docs.qoder.com/release-notes/lite-launch-announcement"
+    },
+    {
+      "model": "qwen3.8-max",
+      "label": "Qwen3.8-Max",
+      "call_ids": [],
+      "tiers": [
+        "qoder-intl-lite"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://docs.qoder.com/release-notes/lite-launch-announcement"
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "label": "DeepSeek-V4-Pro",
+      "call_ids": [],
+      "tiers": [
+        "qoder-intl-lite"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://docs.qoder.com/release-notes/lite-launch-announcement"
+    },
+    {
+      "model": "glm-5.3",
+      "label": "GLM-5.3",
+      "call_ids": [],
+      "tiers": [
+        "qoder-intl-lite"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://docs.qoder.com/release-notes/lite-launch-announcement"
+    },
+    {
+      "model": "kimi-k3",
+      "label": "Kimi-K3",
+      "call_ids": [],
+      "tiers": [
+        "qoder-intl-lite"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://docs.qoder.com/release-notes/lite-launch-announcement"
+    },
+    {
+      "model": "glm-5.4",
+      "label": "GLM-5.4",
+      "call_ids": [],
+      "tiers": [
+        "qoder-intl-ultra"
+      ],
+      "capabilities": [],
+      "evidence": "measured",
+      "source": null
+    },
+    {
+      "model": "minimax-m4",
+      "label": "MiniMax M4",
+      "call_ids": [],
+      "tiers": [
+        "qoder-intl-ultra"
+      ],
+      "capabilities": [],
+      "evidence": "measured",
+      "source": null
+    },
+    {
+      "model": "step-5",
+      "label": "Step 5",
+      "call_ids": [],
+      "tiers": [
+        "qoder-intl-ultra"
+      ],
+      "capabilities": [],
+      "evidence": "measured",
+      "source": null
+    }
+  ],
+  "deductions": [],
+  "rules": [
+    "付费套餐按自然月订阅，同一份 Credits 在 Qoder、Qoder IDE、JetBrains 插件、Qoder CLI、QoderWake、Qoder Mobile 与网页版之间共用。",
+    "套餐 Credits 在当前计费周期结束时失效，不结转。",
+    "有多种来源的 Credits 时先扣最早到期的；到期时间相同时先扣套餐 Credits，再扣加购 Credits。",
+    "Credits 用尽后仍可使用免费基础模型，受每日与每月次数限制；Free 版只提供有限次数的基础模型。",
+    "Lite 只能使用 Auto、Efficient 与精选模型，Pro、Pro+、Ultra 可使用全部模型与 Ultimate 等高级档。",
+    "模型选择器显示的 Credits 消耗参考倍率是估算值，实际按所路由模型的原价与实际用量扣费，官方未公布扣费表。",
+    "Efficient 档对付费用户限时免费（0.0×，结束时间待公告），Service Account 调用不适用。",
+    "Kimi-K2.8-Preview 已于 2026-12-15 对普通账号下线。",
+    "付费订阅可购买 Credit Pack：每 1,500 Credits 20 美元，自购买起 1 个月有效，可叠加，不退款。",
+    "活动期间首次按月订阅 Pro+ 的账号首月额外获赠 6,000 Credits，赠送部分 30 天有效。",
+    "符合条件的新用户可领取一次 14 天 Pro 试用，含 300 Credits。",
+    "可随时升级，新订阅立即生效，原订阅按剩余 Credits 价值退款；不支持周期内立即降级，取消后在当期结束时回到 Free。"
+  ],
+  "measurements": [
+    {
+      "tier": "qoder-intl-ultra",
+      "measured_at": "2026-12-16",
+      "suite": "2026-12-15",
+      "method": "2026-12-18",
+      "entries": [
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "基础",
+          "period": "高峰",
+          "basis": "conditional",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 2292.44,
+          "amount_30d": 248.98
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "基础",
+          "period": "非峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 4584.87,
+          "amount_30d": 248.98
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "含赠",
+          "period": "高峰",
+          "basis": "conditional",
+          "starts": null,
+          "ends": null,
+          "gift": true,
+          "currency": "USD",
+          "sets_30d": 2636.3,
+          "amount_30d": 286.33
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "含赠",
+          "period": "非峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": true,
+          "currency": "USD",
+          "sets_30d": 5272.61,
+          "amount_30d": 286.33
+        },
+        {
+          "model": "qwen4-max",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 512.75,
+          "amount_30d": 397.08
+        },
+        {
+          "model": "qwen4-max",
+          "comparison": "matched",
+          "state": "含赠",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": true,
+          "currency": "USD",
+          "sets_30d": 589.66,
+          "amount_30d": 456.64
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "sets_only",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 166.39,
+          "amount_30d": null
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "sets_only",
+          "state": "含赠",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": true,
+          "currency": "USD",
+          "sets_30d": 191.35,
+          "amount_30d": null
+        },
+        {
+          "model": "minimax-m4",
+          "comparison": "matched",
+          "state": "实扣八折",
+          "period": "全天",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 724.83,
+          "amount_30d": 288.82
+        },
+        {
+          "model": "minimax-m4",
+          "comparison": "matched",
+          "state": "实扣八折含赠",
+          "period": "全天",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": true,
+          "currency": "USD",
+          "sets_30d": 833.55,
+          "amount_30d": 332.14
+        },
+        {
+          "model": "minimax-m4",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 579.86,
+          "amount_30d": 231.05
+        },
+        {
+          "model": "minimax-m4",
+          "comparison": "matched",
+          "state": "含赠",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": true,
+          "currency": "USD",
+          "sets_30d": 666.84,
+          "amount_30d": 265.71
+        },
+        {
+          "model": "minimax-m3.1-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 2814.51,
+          "amount_30d": 279.72
+        },
+        {
+          "model": "minimax-m3.1-flash",
+          "comparison": "matched",
+          "state": "含赠",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": true,
+          "currency": "USD",
+          "sets_30d": 3236.69,
+          "amount_30d": 321.68
+        },
+        {
+          "model": "kimi-k3.1-pro",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 206.32,
+          "amount_30d": 276.53
+        },
+        {
+          "model": "kimi-k3.1-pro",
+          "comparison": "matched",
+          "state": "含赠",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": true,
+          "currency": "USD",
+          "sets_30d": 237.27,
+          "amount_30d": 318.01
+        },
+        {
+          "model": "step-5",
+          "comparison": "matched",
+          "state": "限时六折",
+          "period": "全天",
+          "basis": "policy",
+          "starts": "2026-12-01",
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 529.04,
+          "amount_30d": 319.16
+        },
+        {
+          "model": "step-5",
+          "comparison": "matched",
+          "state": "限时六折含赠",
+          "period": "全天",
+          "basis": "policy",
+          "starts": "2026-12-01",
+          "ends": null,
+          "gift": true,
+          "currency": "USD",
+          "sets_30d": 608.4,
+          "amount_30d": 367.03
+        },
+        {
+          "model": "step-5",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 317.43,
+          "amount_30d": 191.5
+        },
+        {
+          "model": "step-5",
+          "comparison": "matched",
+          "state": "含赠",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": true,
+          "currency": "USD",
+          "sets_30d": 365.04,
+          "amount_30d": 220.22
+        }
+      ]
+    }
+  ],
+  "estimates": [
+    {
+      "tier": "qoder-intl-lite",
+      "anchor": "qoder-intl-ultra",
+      "basis": "quota_ratio",
+      "factor": 0.05,
+      "note": "线性推算，未考虑高档位的并发等限制",
+      "entries": [
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "基础",
+          "period": "高峰",
+          "basis": "conditional",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 114.62,
+          "amount_30d": 12.45
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "基础",
+          "period": "非峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 229.24,
+          "amount_30d": 12.45
+        },
+        {
+          "model": "qwen4-max",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 25.64,
+          "amount_30d": 19.85
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "sets_only",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 8.32,
+          "amount_30d": null
+        },
+        {
+          "model": "minimax-m4",
+          "comparison": "matched",
+          "state": "实扣八折",
+          "period": "全天",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 36.24,
+          "amount_30d": 14.44
+        },
+        {
+          "model": "minimax-m4",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 28.99,
+          "amount_30d": 11.55
+        },
+        {
+          "model": "minimax-m3.1-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 140.73,
+          "amount_30d": 13.99
+        },
+        {
+          "model": "kimi-k3.1-pro",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 10.32,
+          "amount_30d": 13.83
+        },
+        {
+          "model": "step-5",
+          "comparison": "matched",
+          "state": "限时六折",
+          "period": "全天",
+          "basis": "policy",
+          "starts": "2026-12-01",
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 26.45,
+          "amount_30d": 15.96
+        },
+        {
+          "model": "step-5",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 15.87,
+          "amount_30d": 9.58
+        }
+      ]
+    },
+    {
+      "tier": "qoder-intl-pro",
+      "anchor": "qoder-intl-ultra",
+      "basis": "quota_ratio",
+      "factor": 0.1,
+      "note": "线性推算，未考虑高档位的并发等限制",
+      "entries": [
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "基础",
+          "period": "高峰",
+          "basis": "conditional",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 229.24,
+          "amount_30d": 24.9
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "基础",
+          "period": "非峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 458.49,
+          "amount_30d": 24.9
+        },
+        {
+          "model": "qwen4-max",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 51.28,
+          "amount_30d": 39.71
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "sets_only",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 16.64,
+          "amount_30d": null
+        },
+        {
+          "model": "minimax-m4",
+          "comparison": "matched",
+          "state": "实扣八折",
+          "period": "全天",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 72.48,
+          "amount_30d": 28.88
+        },
+        {
+          "model": "minimax-m4",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 57.99,
+          "amount_30d": 23.11
+        },
+        {
+          "model": "minimax-m3.1-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 281.45,
+          "amount_30d": 27.97
+        },
+        {
+          "model": "kimi-k3.1-pro",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 20.63,
+          "amount_30d": 27.65
+        },
+        {
+          "model": "step-5",
+          "comparison": "matched",
+          "state": "限时六折",
+          "period": "全天",
+          "basis": "policy",
+          "starts": "2026-12-01",
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 52.9,
+          "amount_30d": 31.92
+        },
+        {
+          "model": "step-5",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 31.74,
+          "amount_30d": 19.15
+        }
+      ]
+    },
+    {
+      "tier": "qoder-intl-proplus",
+      "anchor": "qoder-intl-ultra",
+      "basis": "quota_ratio",
+      "factor": 0.3,
+      "note": "线性推算，未考虑高档位的并发等限制",
+      "entries": [
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "基础",
+          "period": "高峰",
+          "basis": "conditional",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 687.73,
+          "amount_30d": 74.69
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "基础",
+          "period": "非峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 1375.46,
+          "amount_30d": 74.69
+        },
+        {
+          "model": "qwen4-max",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 153.82,
+          "amount_30d": 119.12
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "sets_only",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 49.92,
+          "amount_30d": null
+        },
+        {
+          "model": "minimax-m4",
+          "comparison": "matched",
+          "state": "实扣八折",
+          "period": "全天",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 217.45,
+          "amount_30d": 86.65
+        },
+        {
+          "model": "minimax-m4",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 173.96,
+          "amount_30d": 69.32
+        },
+        {
+          "model": "minimax-m3.1-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 844.35,
+          "amount_30d": 83.92
+        },
+        {
+          "model": "kimi-k3.1-pro",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 61.9,
+          "amount_30d": 82.96
+        },
+        {
+          "model": "step-5",
+          "comparison": "matched",
+          "state": "限时六折",
+          "period": "全天",
+          "basis": "policy",
+          "starts": "2026-12-01",
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 158.71,
+          "amount_30d": 95.75
+        },
+        {
+          "model": "step-5",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "全天",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "USD",
+          "sets_30d": 95.23,
+          "amount_30d": 57.45
+        }
+      ]
+    }
+  ],
+  "verified_at": "2026-12-17",
+  "sources": [
+    {
+      "title": "Pricing - Qoder",
+      "url": "https://docs.qoder.com/account/pricing",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Credits - Qoder",
+      "url": "https://docs.qoder.com/Credits",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Model Selector - Qoder",
+      "url": "https://docs.qoder.com/qoder/model-selector",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Introducing Qoder Lite: Start creating with Qoder for $10 a month - Qoder",
+      "url": "https://docs.qoder.com/release-notes/lite-launch-announcement",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Limited-time offer: USD 4.9 for your first monthly Lite subscription, USD 9.9 for Pro, and double Credits for Pro+ - Qoder",
+      "url": "https://docs.qoder.com/events/december-first-purchase",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Kimi-K2.8-Preview Retirement Notice - Qoder",
+      "url": "https://docs.qoder.com/release-notes/kimi-k2-8-preview-retirement",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Efficient Model Tier: Free for Paid Users for a Limited Time - Qoder",
+      "url": "https://docs.qoder.com/events/efficientunlimited",
+      "retrieved_at": "2026-12-17"
+    }
+  ]
+}

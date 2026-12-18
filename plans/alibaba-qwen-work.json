@@ -1,0 +1,729 @@
+{
+  "id": "alibaba-qwen-work",
+  "object": "plan",
+  "name": "千问办公 个人版",
+  "owned_by": "alibaba",
+  "provider": null,
+  "kind": "app_membership",
+  "market": "cn",
+  "url": "https://qwenwork.cn/pricing?audience=individual&billing=monthly",
+  "access": {
+    "endpoints": [],
+    "api_key_url": null,
+    "docs_url": "https://docs.qwenwork.cn/",
+    "usage_url": null,
+    "tools": []
+  },
+  "tiers": [
+    {
+      "id": "alibaba-qwen-work-free",
+      "name": "个人免费版",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 0,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        }
+      ],
+      "quota": null
+    },
+    {
+      "id": "alibaba-qwen-work-basic",
+      "name": "个人基础版",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 28,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 235,
+          "period": "year",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "auto_renew",
+          "currency": "CNY",
+          "amount": 22,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "new_customer",
+          "currency": "CNY",
+          "amount": 0,
+          "period": "month",
+          "per_seat": false,
+          "condition": "限量：新用户下载桌面版并使用",
+          "until": null
+        }
+      ],
+      "quota": {
+        "unit": "credit",
+        "label": "积分",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "month",
+            "amount": 500
+          }
+        ]
+      }
+    },
+    {
+      "id": "alibaba-qwen-work-standard",
+      "name": "个人标准版",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 98,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 823,
+          "period": "year",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "auto_renew",
+          "currency": "CNY",
+          "amount": 78,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "first_purchase",
+          "currency": "CNY",
+          "amount": 29.9,
+          "period": "month",
+          "per_seat": false,
+          "condition": "首购首月价：限从未购买、兑换或直充过千问办公订阅的用户，月付与连续包月均适用，年付不参与",
+          "until": null
+        }
+      ],
+      "quota": {
+        "unit": "credit",
+        "label": "积分",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "month",
+            "amount": 2000
+          }
+        ]
+      }
+    },
+    {
+      "id": "alibaba-qwen-work-advanced",
+      "name": "个人高级版",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 198,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 1663,
+          "period": "year",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "auto_renew",
+          "currency": "CNY",
+          "amount": 158,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "first_purchase",
+          "currency": "CNY",
+          "amount": 69.9,
+          "period": "month",
+          "per_seat": false,
+          "condition": "首购首月价：限从未购买、兑换或直充过千问办公订阅的用户，月付与连续包月均适用，年付不参与",
+          "until": null
+        }
+      ],
+      "quota": {
+        "unit": "credit",
+        "label": "积分",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "month",
+            "amount": 4000
+          }
+        ]
+      }
+    }
+  ],
+  "models": [
+    {
+      "model": null,
+      "label": "高级",
+      "call_ids": [],
+      "tiers": [
+        "alibaba-qwen-work-basic",
+        "alibaba-qwen-work-standard",
+        "alibaba-qwen-work-advanced"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://qwenwork.cn/pricing?audience=individual&billing=monthly"
+    },
+    {
+      "model": null,
+      "label": "标准",
+      "call_ids": [],
+      "tiers": [
+        "alibaba-qwen-work-basic",
+        "alibaba-qwen-work-standard",
+        "alibaba-qwen-work-advanced"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://qwenwork.cn/pricing?audience=individual&billing=monthly"
+    },
+    {
+      "model": "qwen3.8-max",
+      "label": "Qwen3.8-Max",
+      "call_ids": [],
+      "tiers": [
+        "alibaba-qwen-work-basic",
+        "alibaba-qwen-work-standard",
+        "alibaba-qwen-work-advanced"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://qwenwork.cn/pricing?audience=individual&billing=monthly"
+    },
+    {
+      "model": "deepseek-flash",
+      "label": "DeepSeek V4.1 Flash",
+      "call_ids": [],
+      "tiers": [
+        "alibaba-qwen-work-basic"
+      ],
+      "capabilities": [],
+      "evidence": "measured",
+      "source": null
+    },
+    {
+      "model": "qwen4-max",
+      "label": "Qwen4 Max",
+      "call_ids": [],
+      "tiers": [
+        "alibaba-qwen-work-basic"
+      ],
+      "capabilities": [],
+      "evidence": "measured",
+      "source": null
+    },
+    {
+      "model": "glm-5.4",
+      "label": "GLM-5.4",
+      "call_ids": [],
+      "tiers": [
+        "alibaba-qwen-work-basic"
+      ],
+      "capabilities": [],
+      "evidence": "measured",
+      "source": null
+    },
+    {
+      "model": "minimax-m4",
+      "label": "MiniMax M4",
+      "call_ids": [],
+      "tiers": [
+        "alibaba-qwen-work-basic"
+      ],
+      "capabilities": [],
+      "evidence": "measured",
+      "source": null
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "label": "MiniMax M3.1 Flash",
+      "call_ids": [],
+      "tiers": [
+        "alibaba-qwen-work-basic"
+      ],
+      "capabilities": [],
+      "evidence": "measured",
+      "source": null
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "label": "Kimi K3.1 Pro",
+      "call_ids": [],
+      "tiers": [
+        "alibaba-qwen-work-basic"
+      ],
+      "capabilities": [],
+      "evidence": "measured",
+      "source": null
+    },
+    {
+      "model": "step-5",
+      "label": "Step 5",
+      "call_ids": [],
+      "tiers": [
+        "alibaba-qwen-work-basic"
+      ],
+      "capabilities": [],
+      "evidence": "measured",
+      "source": null
+    }
+  ],
+  "deductions": [],
+  "rules": [
+    "通过千问办公的桌面端、网页端与移动端使用。",
+    "模型选择器提供「高级」「标准」两种模式与 Qwen3.8-Max，官方未公开两种模式对应的底层模型；不同模型的积分消耗不同，官方未公布扣费表。",
+    "付费套餐每月发放通用月度积分；个人免费版没有每月基础积分。",
+    "限时权益：符合条件的个人账号每月 1 日获赠 100 积分、当月有效；首次进入个人版赠送 300 积分、有效期 3 个月。这两项不计入上面的额度。",
+    "活动期间有效的个人付费订阅可不限量使用标准模式（个人基础版忙时排队），图片、音视频等大算力任务仍按实际用量扣积分。",
+    "个人付费用户可购买积分包，单价 0.05 元/积分（200 积分 10 元起，自定义最多 600,000 积分）；个人免费版不支持。",
+    "连续包月为自动续费、可随时取消，标准版与高级版连续包月首月可享首购价，次月起按连续包月价续费；基础版连续包月价为每月 22 元。",
+    "可随时升级且立即生效，不支持降级；月付或年付可转为连续包月，连续包月不能转回月付或年付。",
+    "实际价格与资格以结算确认页为准。"
+  ],
+  "measurements": [
+    {
+      "tier": "alibaba-qwen-work-basic",
+      "measured_at": "2026-12-16",
+      "suite": "2026-12-15",
+      "method": "2026-12-18",
+      "entries": [
+        {
+          "model": "deepseek-flash",
+          "comparison": "proxy",
+          "state": "待核",
+          "period": "高峰",
+          "basis": "pending",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": null,
+          "amount_30d": null
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "proxy",
+          "state": "待核",
+          "period": "夜间 22–08",
+          "basis": "pending",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": null,
+          "amount_30d": null
+        },
+        {
+          "model": "qwen4-max",
+          "comparison": "matched",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 3.64,
+          "amount_30d": 19.92
+        },
+        {
+          "model": "qwen4-max",
+          "comparison": "matched",
+          "state": "含赠",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": true,
+          "currency": "CNY",
+          "sets_30d": 4.37,
+          "amount_30d": 23.9
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "sets_only",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 2,
+          "amount_30d": null
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "sets_only",
+          "state": "含赠",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": true,
+          "currency": "CNY",
+          "sets_30d": 2.4,
+          "amount_30d": null
+        },
+        {
+          "model": "minimax-m4",
+          "comparison": "matched",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 7.59,
+          "amount_30d": 18.71
+        },
+        {
+          "model": "minimax-m4",
+          "comparison": "matched",
+          "state": "含赠",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": true,
+          "currency": "CNY",
+          "sets_30d": 9.11,
+          "amount_30d": 22.45
+        },
+        {
+          "model": "minimax-m3.1-flash",
+          "comparison": "matched",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 28.28,
+          "amount_30d": 18.74
+        },
+        {
+          "model": "minimax-m3.1-flash",
+          "comparison": "matched",
+          "state": "含赠",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": true,
+          "currency": "CNY",
+          "sets_30d": 33.94,
+          "amount_30d": 22.49
+        },
+        {
+          "model": "kimi-k3.1-pro",
+          "comparison": "matched",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 1.64,
+          "amount_30d": 14.42
+        },
+        {
+          "model": "kimi-k3.1-pro",
+          "comparison": "matched",
+          "state": "含赠",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": true,
+          "currency": "CNY",
+          "sets_30d": 1.97,
+          "amount_30d": 17.3
+        },
+        {
+          "model": "step-5",
+          "comparison": "matched",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 4.33,
+          "amount_30d": 18.38
+        },
+        {
+          "model": "step-5",
+          "comparison": "matched",
+          "state": "含赠",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": true,
+          "currency": "CNY",
+          "sets_30d": 5.2,
+          "amount_30d": 22.06
+        }
+      ]
+    }
+  ],
+  "estimates": [
+    {
+      "tier": "alibaba-qwen-work-standard",
+      "anchor": "alibaba-qwen-work-basic",
+      "basis": "quota_ratio",
+      "factor": 4,
+      "note": "线性推算，未考虑高档位的并发等限制",
+      "entries": [
+        {
+          "model": "qwen4-max",
+          "comparison": "matched",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 14.56,
+          "amount_30d": 79.68
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "sets_only",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 8,
+          "amount_30d": null
+        },
+        {
+          "model": "minimax-m4",
+          "comparison": "matched",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 30.36,
+          "amount_30d": 74.84
+        },
+        {
+          "model": "minimax-m3.1-flash",
+          "comparison": "matched",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 113.12,
+          "amount_30d": 74.96
+        },
+        {
+          "model": "kimi-k3.1-pro",
+          "comparison": "matched",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 6.56,
+          "amount_30d": 57.68
+        },
+        {
+          "model": "step-5",
+          "comparison": "matched",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 17.32,
+          "amount_30d": 73.52
+        }
+      ]
+    },
+    {
+      "tier": "alibaba-qwen-work-advanced",
+      "anchor": "alibaba-qwen-work-basic",
+      "basis": "quota_ratio",
+      "factor": 8,
+      "note": "线性推算，未考虑高档位的并发等限制",
+      "entries": [
+        {
+          "model": "qwen4-max",
+          "comparison": "matched",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 29.12,
+          "amount_30d": 159.36
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "sets_only",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 16,
+          "amount_30d": null
+        },
+        {
+          "model": "minimax-m4",
+          "comparison": "matched",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 60.72,
+          "amount_30d": 149.68
+        },
+        {
+          "model": "minimax-m3.1-flash",
+          "comparison": "matched",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 226.24,
+          "amount_30d": 149.92
+        },
+        {
+          "model": "kimi-k3.1-pro",
+          "comparison": "matched",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 13.12,
+          "amount_30d": 115.36
+        },
+        {
+          "model": "step-5",
+          "comparison": "matched",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 34.64,
+          "amount_30d": 147.04
+        }
+      ]
+    }
+  ],
+  "verified_at": "2026-12-17",
+  "sources": [
+    {
+      "title": "千问办公价格与企业服务｜个人版、企业版套餐及收费说明",
+      "url": "https://qwenwork.cn/pricing?audience=individual&billing=monthly",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "千问办公价格与企业服务｜个人版、企业版套餐及收费说明",
+      "url": "https://qwenwork.cn/pricing?audience=individual&billing=recurring",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "千问办公价格与企业服务｜个人版、企业版套餐及收费说明",
+      "url": "https://qwenwork.cn/pricing?audience=individual&billing=yearly",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "个人版权益｜千问办公帮助中心",
+      "url": "https://qwenwork.cn/docs/benefits/personal",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "桌面端模型选择｜千问办公帮助中心",
+      "url": "https://qwenwork.cn/docs/desktop/model-selection",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "套餐升降级策略｜千问办公帮助中心",
+      "url": "https://qwenwork.cn/docs/benefits/plan-upgrade-downgrade",
+      "retrieved_at": "2026-12-17"
+    }
+  ]
+}

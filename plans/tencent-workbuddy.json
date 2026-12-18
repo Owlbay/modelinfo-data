@@ -1,0 +1,950 @@
+{
+  "id": "tencent-workbuddy",
+  "object": "plan",
+  "name": "腾讯 WorkBuddy",
+  "owned_by": "tencent",
+  "provider": null,
+  "kind": "tool_membership",
+  "market": "cn",
+  "url": "https://www.codebuddy.cn/docs/workbuddy/Pricing",
+  "access": {
+    "endpoints": [],
+    "api_key_url": null,
+    "docs_url": "https://www.codebuddy.cn/docs/workbuddy/Overview",
+    "usage_url": null,
+    "tools": []
+  },
+  "tiers": [
+    {
+      "id": "tencent-workbuddy-trial",
+      "name": "体验版",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 0,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        }
+      ],
+      "quota": {
+        "unit": "credit",
+        "label": "积分",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "month",
+            "amount": 500
+          }
+        ]
+      }
+    },
+    {
+      "id": "tencent-workbuddy-standard",
+      "name": "标准版",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 99,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "auto_renew",
+          "currency": "CNY",
+          "amount": 70,
+          "period": "month",
+          "per_seat": false,
+          "condition": "连续包月",
+          "until": null
+        },
+        {
+          "kind": "auto_renew",
+          "currency": "CNY",
+          "amount": 672,
+          "period": "year",
+          "per_seat": false,
+          "condition": "连续包年",
+          "until": null
+        },
+        {
+          "kind": "campaign",
+          "currency": "CNY",
+          "amount": 58,
+          "period": "month",
+          "per_seat": false,
+          "condition": "2026 年 7 月 1 日前已开启月付自动续费的老会员半年保价，到期后按 70 元/月自动续费",
+          "until": "2026-12-31"
+        }
+      ],
+      "quota": {
+        "unit": "credit",
+        "label": "积分",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "month",
+            "amount": 2000
+          }
+        ]
+      }
+    },
+    {
+      "id": "tencent-workbuddy-advanced",
+      "name": "高级版",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 199,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "auto_renew",
+          "currency": "CNY",
+          "amount": 140,
+          "period": "month",
+          "per_seat": false,
+          "condition": "连续包月",
+          "until": null
+        },
+        {
+          "kind": "auto_renew",
+          "currency": "CNY",
+          "amount": 1344,
+          "period": "year",
+          "per_seat": false,
+          "condition": "连续包年",
+          "until": null
+        }
+      ],
+      "quota": {
+        "unit": "credit",
+        "label": "积分",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "month",
+            "amount": 4000
+          }
+        ]
+      }
+    },
+    {
+      "id": "tencent-workbuddy-flagship",
+      "name": "旗舰版",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 999,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "auto_renew",
+          "currency": "CNY",
+          "amount": 700,
+          "period": "month",
+          "per_seat": false,
+          "condition": "连续包月",
+          "until": null
+        },
+        {
+          "kind": "auto_renew",
+          "currency": "CNY",
+          "amount": 6720,
+          "period": "year",
+          "per_seat": false,
+          "condition": "连续包年",
+          "until": null
+        }
+      ],
+      "quota": {
+        "unit": "credit",
+        "label": "积分",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "month",
+            "amount": 20000
+          }
+        ]
+      }
+    }
+  ],
+  "models": [
+    {
+      "model": "hy4",
+      "label": "Hy4",
+      "call_ids": [],
+      "tiers": [
+        "tencent-workbuddy-standard",
+        "tencent-workbuddy-advanced",
+        "tencent-workbuddy-flagship"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Model"
+    },
+    {
+      "model": "hy4-flash",
+      "label": "Hy4 flash",
+      "call_ids": [],
+      "tiers": [
+        "tencent-workbuddy-standard",
+        "tencent-workbuddy-advanced",
+        "tencent-workbuddy-flagship"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Model"
+    },
+    {
+      "model": "glm-5.4",
+      "label": "GLM-5.4",
+      "call_ids": [],
+      "tiers": [
+        "tencent-workbuddy-standard",
+        "tencent-workbuddy-advanced",
+        "tencent-workbuddy-flagship"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Model"
+    },
+    {
+      "model": "glm-5.3",
+      "label": "GLM-5.3",
+      "call_ids": [],
+      "tiers": [
+        "tencent-workbuddy-standard",
+        "tencent-workbuddy-advanced",
+        "tencent-workbuddy-flagship"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Model"
+    },
+    {
+      "model": "glm-5.3-flash",
+      "label": "GLM-5.3-Flash",
+      "call_ids": [],
+      "tiers": [
+        "tencent-workbuddy-standard",
+        "tencent-workbuddy-advanced",
+        "tencent-workbuddy-flagship"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Model"
+    },
+    {
+      "model": "glm-5.2",
+      "label": "GLM-5.2",
+      "call_ids": [],
+      "tiers": [
+        "tencent-workbuddy-standard",
+        "tencent-workbuddy-advanced",
+        "tencent-workbuddy-flagship"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Model"
+    },
+    {
+      "model": null,
+      "label": "Space-Bunny",
+      "call_ids": [],
+      "tiers": [
+        "tencent-workbuddy-standard",
+        "tencent-workbuddy-advanced",
+        "tencent-workbuddy-flagship"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Model"
+    },
+    {
+      "model": "minimax-m4",
+      "label": "MiniMax-M4",
+      "call_ids": [],
+      "tiers": [
+        "tencent-workbuddy-standard",
+        "tencent-workbuddy-advanced",
+        "tencent-workbuddy-flagship"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Model"
+    },
+    {
+      "model": "minimax-m3.1-flash",
+      "label": "MiniMax-M3.1-Flash",
+      "call_ids": [],
+      "tiers": [
+        "tencent-workbuddy-standard",
+        "tencent-workbuddy-advanced",
+        "tencent-workbuddy-flagship"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Model"
+    },
+    {
+      "model": "kimi-k3.1-pro",
+      "label": "Kimi-K3.1-Pro",
+      "call_ids": [],
+      "tiers": [
+        "tencent-workbuddy-standard",
+        "tencent-workbuddy-advanced",
+        "tencent-workbuddy-flagship"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Model"
+    },
+    {
+      "model": "kimi-k3",
+      "label": "Kimi-K3",
+      "call_ids": [],
+      "tiers": [
+        "tencent-workbuddy-standard",
+        "tencent-workbuddy-advanced",
+        "tencent-workbuddy-flagship"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Model"
+    },
+    {
+      "model": null,
+      "label": "Kimi-K2.8-Preview",
+      "call_ids": [],
+      "tiers": [
+        "tencent-workbuddy-standard",
+        "tencent-workbuddy-advanced",
+        "tencent-workbuddy-flagship"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Model"
+    },
+    {
+      "model": null,
+      "label": "Deepseek-V4.1-Flash",
+      "call_ids": [],
+      "tiers": [
+        "tencent-workbuddy-standard",
+        "tencent-workbuddy-advanced",
+        "tencent-workbuddy-flagship"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Model"
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "label": "Deepseek-V4-Pro",
+      "call_ids": [],
+      "tiers": [
+        "tencent-workbuddy-standard",
+        "tencent-workbuddy-advanced",
+        "tencent-workbuddy-flagship"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Model"
+    },
+    {
+      "model": "step-5",
+      "label": "Step-5",
+      "call_ids": [],
+      "tiers": [
+        "tencent-workbuddy-standard",
+        "tencent-workbuddy-advanced",
+        "tencent-workbuddy-flagship"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Model"
+    },
+    {
+      "model": null,
+      "label": "Xiaomi MiMo-V2.6-Pro",
+      "call_ids": [],
+      "tiers": [
+        "tencent-workbuddy-standard",
+        "tencent-workbuddy-advanced",
+        "tencent-workbuddy-flagship"
+      ],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Model"
+    },
+    {
+      "model": "deepseek-flash",
+      "label": "DeepSeek V4.1 Flash",
+      "call_ids": [],
+      "tiers": [
+        "tencent-workbuddy-standard"
+      ],
+      "capabilities": [],
+      "evidence": "measured",
+      "source": null
+    }
+  ],
+  "deductions": [],
+  "rules": [
+    "WorkBuddy 与 WorkBuddy Code 同一账号共享积分，无需分别订阅；额度只能在自家客户端内使用，不提供套餐 API。",
+    "所有对话请求都消耗积分，消耗量随所用模型的 Token 单价和任务复杂度变化；官方未公布各模型的积分单价。",
+    "体验版只能用 Auto 模型调度（当前限免期间可选全部模型）；标准版及以上可选全部内置模型，CLI 访问也只对付费版开放。",
+    "付费版另有限时加赠积分（标准版每月加赠 2,000、高级版 5,000、旗舰版 30,000），加赠部分自到账日起 1 个月内有效，不计入基础额度。",
+    "积分按月发放，当月有效、不结转；扣减时先用最先到期的积分，同时到期的先扣基础积分再扣赠送积分。",
+    "月会员有效期为购买当日至次月当日，年会员为购买当日起一年，到期未续费降为体验版额度。",
+    "连续包月与连续包年在到期日前一天自动续费，可随时取消；取消后再购买按当时的定价。",
+    "只支持升级不支持降级；升级时先按新套餐全额收费，再按原套餐剩余基础积分折算的剩余价值原路退回，加赠积分不参与折算。",
+    "付费会员可另购加量包：1,000 积分 50 元，有效期 1 个月，购买后不退款。"
+  ],
+  "measurements": [
+    {
+      "tier": "tencent-workbuddy-standard",
+      "measured_at": "2026-12-17",
+      "suite": "2026-12-15",
+      "method": "2026-12-18",
+      "entries": [
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "基础",
+          "period": "高峰",
+          "basis": "conditional",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 64.6,
+          "amount_30d": 46.77
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "基础",
+          "period": "夜间 22–08",
+          "basis": "conditional",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 129.2,
+          "amount_30d": 46.77
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "含赠",
+          "period": "高峰",
+          "basis": "conditional",
+          "starts": null,
+          "ends": null,
+          "gift": true,
+          "currency": "CNY",
+          "sets_30d": 129.2,
+          "amount_30d": 93.55
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "含赠",
+          "period": "夜间 22–08",
+          "basis": "conditional",
+          "starts": null,
+          "ends": null,
+          "gift": true,
+          "currency": "CNY",
+          "sets_30d": 258.4,
+          "amount_30d": 93.55
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "sets_only",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 7.5,
+          "amount_30d": null
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "sets_only",
+          "state": "含赠",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": true,
+          "currency": "CNY",
+          "sets_30d": 14.99,
+          "amount_30d": null
+        },
+        {
+          "model": "minimax-m4",
+          "comparison": "matched",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 20.18,
+          "amount_30d": 49.73
+        },
+        {
+          "model": "minimax-m4",
+          "comparison": "matched",
+          "state": "含赠",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": true,
+          "currency": "CNY",
+          "sets_30d": 40.37,
+          "amount_30d": 99.46
+        },
+        {
+          "model": "minimax-m3.1-flash",
+          "comparison": "matched",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 72.7,
+          "amount_30d": 48.17
+        },
+        {
+          "model": "minimax-m3.1-flash",
+          "comparison": "matched",
+          "state": "含赠",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": true,
+          "currency": "CNY",
+          "sets_30d": 145.4,
+          "amount_30d": 96.34
+        },
+        {
+          "model": "kimi-k3.1-pro",
+          "comparison": "matched",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 6.17,
+          "amount_30d": 54.27
+        },
+        {
+          "model": "kimi-k3.1-pro",
+          "comparison": "matched",
+          "state": "含赠",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": true,
+          "currency": "CNY",
+          "sets_30d": 12.34,
+          "amount_30d": 108.54
+        },
+        {
+          "model": "step-5",
+          "comparison": "matched",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 17.21,
+          "amount_30d": 73.08
+        },
+        {
+          "model": "step-5",
+          "comparison": "matched",
+          "state": "含赠",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": true,
+          "currency": "CNY",
+          "sets_30d": 34.43,
+          "amount_30d": 146.17
+        }
+      ]
+    }
+  ],
+  "estimates": [
+    {
+      "tier": "tencent-workbuddy-trial",
+      "anchor": "tencent-workbuddy-standard",
+      "basis": "quota_ratio",
+      "factor": 0.25,
+      "note": "线性推算；体验版平时只能用 Auto 调度、不能指定模型，按模型的推算额度仅供参考",
+      "entries": [
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "基础",
+          "period": "高峰",
+          "basis": "conditional",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 16.15,
+          "amount_30d": 11.69
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "基础",
+          "period": "夜间 22–08",
+          "basis": "conditional",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 32.3,
+          "amount_30d": 11.69
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "sets_only",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 1.88,
+          "amount_30d": null
+        },
+        {
+          "model": "minimax-m4",
+          "comparison": "matched",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 5.05,
+          "amount_30d": 12.43
+        },
+        {
+          "model": "minimax-m3.1-flash",
+          "comparison": "matched",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 18.18,
+          "amount_30d": 12.04
+        },
+        {
+          "model": "kimi-k3.1-pro",
+          "comparison": "matched",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 1.54,
+          "amount_30d": 13.57
+        },
+        {
+          "model": "step-5",
+          "comparison": "matched",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 4.3,
+          "amount_30d": 18.27
+        }
+      ]
+    },
+    {
+      "tier": "tencent-workbuddy-advanced",
+      "anchor": "tencent-workbuddy-standard",
+      "basis": "quota_ratio",
+      "factor": 2,
+      "note": "线性推算，未考虑高档位的并发等限制",
+      "entries": [
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "基础",
+          "period": "高峰",
+          "basis": "conditional",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 129.2,
+          "amount_30d": 93.54
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "基础",
+          "period": "夜间 22–08",
+          "basis": "conditional",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 258.4,
+          "amount_30d": 93.54
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "sets_only",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 15,
+          "amount_30d": null
+        },
+        {
+          "model": "minimax-m4",
+          "comparison": "matched",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 40.36,
+          "amount_30d": 99.46
+        },
+        {
+          "model": "minimax-m3.1-flash",
+          "comparison": "matched",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 145.4,
+          "amount_30d": 96.34
+        },
+        {
+          "model": "kimi-k3.1-pro",
+          "comparison": "matched",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 12.34,
+          "amount_30d": 108.54
+        },
+        {
+          "model": "step-5",
+          "comparison": "matched",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 34.42,
+          "amount_30d": 146.16
+        }
+      ]
+    },
+    {
+      "tier": "tencent-workbuddy-flagship",
+      "anchor": "tencent-workbuddy-standard",
+      "basis": "quota_ratio",
+      "factor": 10,
+      "note": "线性推算，未考虑高档位的并发等限制",
+      "entries": [
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "基础",
+          "period": "高峰",
+          "basis": "conditional",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 646,
+          "amount_30d": 467.7
+        },
+        {
+          "model": "deepseek-flash",
+          "comparison": "matched",
+          "state": "基础",
+          "period": "夜间 22–08",
+          "basis": "conditional",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 1292,
+          "amount_30d": 467.7
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "sets_only",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 75,
+          "amount_30d": null
+        },
+        {
+          "model": "minimax-m4",
+          "comparison": "matched",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 201.8,
+          "amount_30d": 497.3
+        },
+        {
+          "model": "minimax-m3.1-flash",
+          "comparison": "matched",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 727,
+          "amount_30d": 481.7
+        },
+        {
+          "model": "kimi-k3.1-pro",
+          "comparison": "matched",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 61.7,
+          "amount_30d": 542.7
+        },
+        {
+          "model": "step-5",
+          "comparison": "matched",
+          "state": "按实扣",
+          "period": "全天估算",
+          "basis": "observed",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 172.1,
+          "amount_30d": 730.8
+        }
+      ]
+    }
+  ],
+  "verified_at": "2026-12-17",
+  "sources": [
+    {
+      "title": "定价详情 | WorkBuddy - AI Agent 办公新范式",
+      "url": "https://www.codebuddy.cn/docs/workbuddy/Pricing",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "积分 | WorkBuddy - AI Agent 办公新范式",
+      "url": "https://www.codebuddy.cn/docs/workbuddy/Credits",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "模型配置 | WorkBuddy - AI Agent 办公新范式",
+      "url": "https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Model",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "套餐管理 | WorkBuddy - AI Agent 办公新范式",
+      "url": "https://www.codebuddy.cn/docs/workbuddy/Plan",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "查看套餐与用量 | WorkBuddy - AI Agent 办公新范式",
+      "url": "https://www.codebuddy.cn/docs/workbuddy/Usage",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "WorkBuddy 简介 | WorkBuddy - AI Agent 办公新范式",
+      "url": "https://www.codebuddy.cn/docs/workbuddy/Overview",
+      "retrieved_at": "2026-12-17"
+    }
+  ]
+}

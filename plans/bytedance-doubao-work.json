@@ -1,0 +1,225 @@
+{
+  "id": "bytedance-doubao-work",
+  "object": "plan",
+  "name": "字节跳动 豆包工作",
+  "owned_by": "bytedance",
+  "provider": null,
+  "kind": "app_membership",
+  "market": "cn",
+  "url": "https://www.doubao.com/work/pricing",
+  "access": {
+    "endpoints": [],
+    "api_key_url": null,
+    "docs_url": "https://www.doubao.com/work/docs/zh-cn/articles/672868468340-personal-subscription",
+    "usage_url": null,
+    "tools": []
+  },
+  "tiers": [
+    {
+      "id": "bytedance-doubao-work-free",
+      "name": "免费",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 0,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        }
+      ],
+      "quota": null
+    },
+    {
+      "id": "bytedance-doubao-work-standard",
+      "name": "标准",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 80,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 828,
+          "period": "year",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "auto_renew",
+          "currency": "CNY",
+          "amount": 68,
+          "period": "month",
+          "per_seat": false,
+          "condition": "连续包月",
+          "until": null
+        },
+        {
+          "kind": "auto_renew",
+          "currency": "CNY",
+          "amount": 688,
+          "period": "year",
+          "per_seat": false,
+          "condition": "连续包年",
+          "until": null
+        }
+      ],
+      "quota": {
+        "unit": "credit",
+        "label": "额度",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "month",
+            "amount": 9000
+          }
+        ]
+      }
+    },
+    {
+      "id": "bytedance-doubao-work-plus",
+      "name": "加强",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 240,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 2488,
+          "period": "year",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "auto_renew",
+          "currency": "CNY",
+          "amount": 200,
+          "period": "month",
+          "per_seat": false,
+          "condition": "连续包月",
+          "until": null
+        },
+        {
+          "kind": "auto_renew",
+          "currency": "CNY",
+          "amount": 2048,
+          "period": "year",
+          "per_seat": false,
+          "condition": "连续包年",
+          "until": null
+        }
+      ],
+      "quota": {
+        "unit": "credit",
+        "label": "额度",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "month",
+            "amount": 24000
+          }
+        ]
+      }
+    },
+    {
+      "id": "bytedance-doubao-work-advanced",
+      "name": "高级",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 599,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 6088,
+          "period": "year",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        },
+        {
+          "kind": "auto_renew",
+          "currency": "CNY",
+          "amount": 500,
+          "period": "month",
+          "per_seat": false,
+          "condition": "连续包月",
+          "until": null
+        },
+        {
+          "kind": "auto_renew",
+          "currency": "CNY",
+          "amount": 5088,
+          "period": "year",
+          "per_seat": false,
+          "condition": "连续包年",
+          "until": null
+        }
+      ],
+      "quota": {
+        "unit": "credit",
+        "label": "额度",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "month",
+            "amount": 60000
+          }
+        ]
+      }
+    }
+  ],
+  "models": null,
+  "deductions": [],
+  "rules": [
+    "付费套餐按每次任务的实际用量扣减额度，扣多少取决于所用模型或工具、输入与产出的数量和复杂度、云端运行环境。",
+    "免费套餐只有体验额度，有次数或时长限制，用完后等待额度恢复；高峰期部分功能可能受限。",
+    "付费套餐包含免费套餐的全部权益，另有高峰期优先使用，工作任务升级到 2.1 Pro 模型，可配置更多定时任务。",
+    "付费套餐额度可用于 Seedance 2.5 系列模型生成视频，单次最长 30 秒；视频生成与其他高级功能共用额度。免费套餐的视频生成只有每日体验次数，不计入付费额度。",
+    "同时有企业 AI 额度与个人额度时，依次扣企业 AI 付费额度、免费额度、个人 AI 付费额度。",
+    "连续订阅之间升级立即生效、首月补差价；降级在当前周期结束后生效，差价不退。单月或单年的固定周期订阅可以叠加购买。",
+    "连续包月、连续包年可取消自动续费，取消后变为固定周期，到期不再续费。",
+    "官方没有公布可用模型清单。"
+  ],
+  "measurements": [],
+  "estimates": [],
+  "verified_at": "2026-12-17",
+  "sources": [
+    {
+      "title": "豆包工作定价 - 各版本价格与功能对比",
+      "url": "https://www.doubao.com/work/pricing",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "自助购买豆包个人订阅 - 豆包工作帮助中心",
+      "url": "https://www.doubao.com/work/docs/zh-cn/articles/672868468340-personal-subscription",
+      "retrieved_at": "2026-12-17"
+    }
+  ]
+}

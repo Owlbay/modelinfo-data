@@ -1,0 +1,693 @@
+{
+  "id": "zhipu-glm-coding-plan",
+  "object": "plan",
+  "name": "智谱 GLM Coding Plan",
+  "owned_by": "zhipu",
+  "provider": null,
+  "kind": "personal",
+  "market": "cn",
+  "url": "https://open.bigmodel.cn/glm-coding",
+  "access": {
+    "endpoints": [
+      {
+        "region": "cn",
+        "protocol": "messages",
+        "base_url": "https://open.bigmodel.cn/api/anthropic"
+      },
+      {
+        "region": "cn",
+        "protocol": "chat",
+        "base_url": "https://open.bigmodel.cn/api/coding/paas/v4"
+      },
+      {
+        "region": "cn",
+        "protocol": "responses",
+        "base_url": "https://open.bigmodel.cn/api/v1"
+      }
+    ],
+    "api_key_url": "https://bigmodel.cn/apikey/coding-plan-per",
+    "docs_url": "https://docs.bigmodel.cn/cn/coding-plan/overview",
+    "usage_url": "https://bigmodel.cn/coding-plan/personal/usage",
+    "tools": [
+      {
+        "name": "ZCode",
+        "url": "https://docs.bigmodel.cn/cn/coding-plan/tool/zcode"
+      },
+      {
+        "name": "Claude Code",
+        "url": "https://docs.bigmodel.cn/cn/coding-plan/tool/claude"
+      },
+      {
+        "name": "Claude for IDE",
+        "url": "https://docs.bigmodel.cn/cn/coding-plan/tool/claude-for-ide"
+      },
+      {
+        "name": "Codex",
+        "url": "https://docs.bigmodel.cn/cn/coding-plan/tool/codex"
+      },
+      {
+        "name": "OpenCode",
+        "url": "https://docs.bigmodel.cn/cn/coding-plan/tool/opencode"
+      },
+      {
+        "name": "Pi Coding Agent",
+        "url": "https://docs.bigmodel.cn/cn/coding-plan/tool/pi"
+      },
+      {
+        "name": "TRAE",
+        "url": "https://docs.bigmodel.cn/cn/coding-plan/tool/trae"
+      },
+      {
+        "name": "CodeBuddy",
+        "url": "https://docs.bigmodel.cn/cn/coding-plan/tool/codebuddy"
+      },
+      {
+        "name": "Lingma",
+        "url": "https://docs.bigmodel.cn/cn/coding-plan/tool/lingma"
+      },
+      {
+        "name": "Qoder",
+        "url": "https://docs.bigmodel.cn/cn/coding-plan/tool/qoder"
+      },
+      {
+        "name": "Kilo",
+        "url": "https://docs.bigmodel.cn/cn/coding-plan/tool/kilo"
+      },
+      {
+        "name": "Cline",
+        "url": "https://docs.bigmodel.cn/cn/coding-plan/tool/cline"
+      },
+      {
+        "name": "Droid",
+        "url": "https://docs.bigmodel.cn/cn/coding-plan/tool/droid"
+      },
+      {
+        "name": "Roo",
+        "url": "https://docs.bigmodel.cn/cn/coding-plan/tool/roo"
+      },
+      {
+        "name": "Crush",
+        "url": "https://docs.bigmodel.cn/cn/coding-plan/tool/crush"
+      },
+      {
+        "name": "Goose",
+        "url": "https://docs.bigmodel.cn/cn/coding-plan/tool/goose"
+      },
+      {
+        "name": "Cursor",
+        "url": "https://docs.bigmodel.cn/cn/coding-plan/tool/cursor"
+      },
+      {
+        "name": "AutoClaw",
+        "url": "https://docs.bigmodel.cn/cn/coding-plan/tool/autoclaw"
+      },
+      {
+        "name": "智谱清言",
+        "url": "https://docs.bigmodel.cn/cn/coding-plan/tool/chatglm"
+      },
+      {
+        "name": "WorkBuddy",
+        "url": "https://docs.bigmodel.cn/cn/coding-plan/tool/workbuddy"
+      },
+      {
+        "name": "OpenClaw",
+        "url": "https://docs.bigmodel.cn/cn/coding-plan/tool/openclaw"
+      },
+      {
+        "name": "Cherry Studio",
+        "url": "https://docs.bigmodel.cn/cn/coding-plan/tool/cherry-studio"
+      },
+      {
+        "name": "MonkeyCode",
+        "url": "https://docs.bigmodel.cn/cn/guide/develop/monkeycode"
+      }
+    ]
+  },
+  "tiers": [
+    {
+      "id": "zhipu-glm-coding-plan-lite",
+      "name": "Lite",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 118,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        }
+      ],
+      "quota": {
+        "unit": "credit",
+        "label": "积分",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "5h",
+            "amount": 2000
+          },
+          {
+            "window": "week",
+            "amount": 10000
+          }
+        ]
+      }
+    },
+    {
+      "id": "zhipu-glm-coding-plan-pro",
+      "name": "Pro",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 538,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        }
+      ],
+      "quota": {
+        "unit": "credit",
+        "label": "积分",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "5h",
+            "amount": 12000
+          },
+          {
+            "window": "week",
+            "amount": 60000
+          }
+        ]
+      }
+    },
+    {
+      "id": "zhipu-glm-coding-plan-max",
+      "name": "Max",
+      "status": "on_sale",
+      "prices": [
+        {
+          "kind": "list",
+          "currency": "CNY",
+          "amount": 1078,
+          "period": "month",
+          "per_seat": false,
+          "condition": null,
+          "until": null
+        }
+      ],
+      "quota": {
+        "unit": "credit",
+        "label": "积分",
+        "approximate": false,
+        "windows": [
+          {
+            "window": "5h",
+            "amount": 28000
+          },
+          {
+            "window": "week",
+            "amount": 140000
+          }
+        ]
+      }
+    }
+  ],
+  "models": [
+    {
+      "model": "glm-5.4",
+      "label": "GLM-5.4",
+      "call_ids": [],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://docs.bigmodel.cn/cn/coding-plan/overview"
+    },
+    {
+      "model": "glm-5.3",
+      "label": "GLM-5.3",
+      "call_ids": [],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://docs.bigmodel.cn/cn/coding-plan/overview"
+    },
+    {
+      "model": "glm-5.3-flash",
+      "label": "GLM-5.3-Flash",
+      "call_ids": [],
+      "tiers": [],
+      "capabilities": [],
+      "evidence": "official_doc",
+      "source": "https://docs.bigmodel.cn/cn/coding-plan/overview"
+    }
+  ],
+  "deductions": [
+    {
+      "model": "glm-5.4",
+      "label": "GLM-5.4",
+      "per": "1M_tokens",
+      "tiers": [],
+      "role": "standard",
+      "condition": null,
+      "until": null,
+      "input": 460,
+      "output": 1600,
+      "cache_read": 110,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": "glm-5.3",
+      "label": "GLM-5.3",
+      "per": "1M_tokens",
+      "tiers": [],
+      "role": "standard",
+      "condition": null,
+      "until": null,
+      "input": 690,
+      "output": 2400,
+      "cache_read": 170,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": "glm-5.3-flash",
+      "label": "GLM-5.3-Flash（含视觉理解 MCP）",
+      "per": "1M_tokens",
+      "tiers": [],
+      "role": "standard",
+      "condition": null,
+      "until": null,
+      "input": 230,
+      "output": 800,
+      "cache_read": 56,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": "glm-5.3-flash",
+      "label": "GLM-5.3-Flash（含视觉理解 MCP）",
+      "per": "1M_tokens",
+      "tiers": [],
+      "role": "promo",
+      "condition": "限时活动：调用 GLM-5.3-Flash 的消耗按原抵扣系数的 50% 结算",
+      "until": "2026-12-24",
+      "input": 115,
+      "output": 400,
+      "cache_read": 28,
+      "cache_write": null,
+      "amount": null
+    },
+    {
+      "model": null,
+      "label": "联网搜索",
+      "per": "request",
+      "tiers": [],
+      "role": "standard",
+      "condition": null,
+      "until": null,
+      "input": null,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null,
+      "amount": 1.2
+    },
+    {
+      "model": null,
+      "label": "网页读取",
+      "per": "request",
+      "tiers": [],
+      "role": "standard",
+      "condition": null,
+      "until": null,
+      "input": null,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null,
+      "amount": 1.2
+    },
+    {
+      "model": null,
+      "label": "开源仓库",
+      "per": "request",
+      "tiers": [],
+      "role": "standard",
+      "condition": null,
+      "until": null,
+      "input": null,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null,
+      "amount": 1.2
+    }
+  ],
+  "rules": [
+    "额度同时受每 5 小时和每周积分上限约束：5 小时积分在请求消耗 5 小时后刷新，周积分自下单起每 7 天刷新。",
+    "升级套餐后积分额度按新档位立即刷新；续费不重置积分刷新周期。",
+    "官方抵扣系数按每万 Token 计，扣费表按每百万 Token 换算；MCP 工具按调用次数乘 Output 抵扣系数扣积分。",
+    "非高峰时段模型调用按基础积分消耗的 50% 抵扣；高峰时段为每周一至周五 14:00–18:00（北京时间），周末全天按非高峰时段计。",
+    "模型与视觉理解、联网搜索、网页读取、开源仓库 MCP 共用套餐额度，所有档位都可使用这些 MCP。",
+    "额度只能在官方指定的工具与产品环境中使用，不能用于自建应用、网站等直接 API 调用；额度用完后不扣其他资源包或账户余额。",
+    "套餐 API Key 与模型标准 API 的 API Key 分开管理、互不通用。",
+    "OpenClaw 等通用 Agent 工具采用次级调度，高负载时可能排队或限流。",
+    "并发限制随档位提高（Max > Pro > Lite），低峰期动态提升。",
+    "订阅在每个计费周期结束时自动续费；取消需在下一个扣费日至少 3 天前操作；购买后不支持退款。",
+    "再次购买或升级不叠加时长，原套餐未用时间折算为剩余价值抵扣。",
+    "连续包季 8 折、连续包年 7 折，套餐页只显示折合每月的价格，没有显示一次支付的总额。",
+    "额度用完后可在用量统计页购买加油包补充额度。"
+  ],
+  "measurements": [
+    {
+      "tier": "zhipu-glm-coding-plan-lite",
+      "measured_at": "2026-12-17",
+      "suite": "2026-12-15",
+      "method": "2026-12-18",
+      "entries": [
+        {
+          "model": "glm-5.4",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "高峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 44.97,
+          "amount_30d": 789.43
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "非峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 89.94,
+          "amount_30d": 1578.86
+        },
+        {
+          "model": "glm-5.3",
+          "comparison": "partial",
+          "state": "样本不足",
+          "period": "高峰",
+          "basis": "pending",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": null,
+          "amount_30d": null
+        },
+        {
+          "model": "glm-5.3",
+          "comparison": "partial",
+          "state": "样本不足",
+          "period": "非峰",
+          "basis": "pending",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": null,
+          "amount_30d": null
+        },
+        {
+          "model": "glm-5.3-flash",
+          "comparison": "matched",
+          "state": "限时五折",
+          "period": "高峰",
+          "basis": "policy",
+          "starts": "2026-11-24",
+          "ends": "2026-12-24",
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 343.66,
+          "amount_30d": 339.43
+        },
+        {
+          "model": "glm-5.3-flash",
+          "comparison": "matched",
+          "state": "限时五折",
+          "period": "非峰",
+          "basis": "policy",
+          "starts": "2026-11-24",
+          "ends": "2026-12-24",
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 687.32,
+          "amount_30d": 678.87
+        },
+        {
+          "model": "glm-5.3-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "高峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 171.83,
+          "amount_30d": 169.72
+        },
+        {
+          "model": "glm-5.3-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "非峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 343.66,
+          "amount_30d": 339.43
+        }
+      ]
+    }
+  ],
+  "estimates": [
+    {
+      "tier": "zhipu-glm-coding-plan-pro",
+      "anchor": "zhipu-glm-coding-plan-lite",
+      "basis": "quota_ratio",
+      "factor": 6,
+      "note": "线性推算，未考虑高档位的并发等限制",
+      "entries": [
+        {
+          "model": "glm-5.4",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "高峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 269.82,
+          "amount_30d": 4736.58
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "非峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 539.64,
+          "amount_30d": 9473.16
+        },
+        {
+          "model": "glm-5.3-flash",
+          "comparison": "matched",
+          "state": "限时五折",
+          "period": "高峰",
+          "basis": "policy",
+          "starts": "2026-11-24",
+          "ends": "2026-12-24",
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 2061.96,
+          "amount_30d": 2036.58
+        },
+        {
+          "model": "glm-5.3-flash",
+          "comparison": "matched",
+          "state": "限时五折",
+          "period": "非峰",
+          "basis": "policy",
+          "starts": "2026-11-24",
+          "ends": "2026-12-24",
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 4123.92,
+          "amount_30d": 4073.22
+        },
+        {
+          "model": "glm-5.3-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "高峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 1030.98,
+          "amount_30d": 1018.32
+        },
+        {
+          "model": "glm-5.3-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "非峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 2061.96,
+          "amount_30d": 2036.58
+        }
+      ]
+    },
+    {
+      "tier": "zhipu-glm-coding-plan-max",
+      "anchor": "zhipu-glm-coding-plan-lite",
+      "basis": "quota_ratio",
+      "factor": 14,
+      "note": "线性推算，未考虑高档位的并发等限制",
+      "entries": [
+        {
+          "model": "glm-5.4",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "高峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 629.58,
+          "amount_30d": 11052.02
+        },
+        {
+          "model": "glm-5.4",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "非峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 1259.16,
+          "amount_30d": 22104.04
+        },
+        {
+          "model": "glm-5.3-flash",
+          "comparison": "matched",
+          "state": "限时五折",
+          "period": "高峰",
+          "basis": "policy",
+          "starts": "2026-11-24",
+          "ends": "2026-12-24",
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 4811.24,
+          "amount_30d": 4752.02
+        },
+        {
+          "model": "glm-5.3-flash",
+          "comparison": "matched",
+          "state": "限时五折",
+          "period": "非峰",
+          "basis": "policy",
+          "starts": "2026-11-24",
+          "ends": "2026-12-24",
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 9622.48,
+          "amount_30d": 9504.18
+        },
+        {
+          "model": "glm-5.3-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "高峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 2405.62,
+          "amount_30d": 2376.08
+        },
+        {
+          "model": "glm-5.3-flash",
+          "comparison": "matched",
+          "state": "常规",
+          "period": "非峰",
+          "basis": "policy",
+          "starts": null,
+          "ends": null,
+          "gift": false,
+          "currency": "CNY",
+          "sets_30d": 4811.24,
+          "amount_30d": 4752.02
+        }
+      ]
+    }
+  ],
+  "verified_at": "2026-12-17",
+  "sources": [
+    {
+      "title": "智谱丨BigModel 平台",
+      "url": "https://open.bigmodel.cn/glm-coding",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "套餐概览 - 智谱AI开放文档",
+      "url": "https://docs.bigmodel.cn/cn/coding-plan/overview",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "快速开始 - 智谱AI开放文档",
+      "url": "https://docs.bigmodel.cn/cn/coding-plan/quick-start",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "接入工具 - 智谱AI开放文档",
+      "url": "https://docs.bigmodel.cn/cn/coding-plan/tool/others",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "使用须知 - 智谱AI开放文档",
+      "url": "https://docs.bigmodel.cn/cn/coding-plan/usage-notes",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "常见问题 - 智谱AI开放文档",
+      "url": "https://docs.bigmodel.cn/cn/coding-plan/faq",
+      "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "老用户权益说明 - 智谱AI开放文档",
+      "url": "https://docs.bigmodel.cn/cn/coding-plan/notice/usage-revision",
+      "retrieved_at": "2026-12-17"
+    }
+  ]
+}
