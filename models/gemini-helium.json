@@ -1,0 +1,158 @@
+{
+  "id": "gemini-helium",
+  "object": "model",
+  "created": 1797552000,
+  "owned_by": "google",
+  "name": "Gemini Helium",
+  "api": {
+    "types": [
+      "generate",
+      "batch",
+      "interactions"
+    ],
+    "sdk": [
+      "@google/genai"
+    ]
+  },
+  "limits": {
+    "context": 1048576,
+    "input": null,
+    "output": 65536
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "document"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "minimal",
+      "low",
+      "medium",
+      "high",
+      "xhigh"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 1.5,
+      "output": 7.5,
+      "cache_read": 0.075,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching",
+    "batch"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-18",
+    "knowledge_cutoff": "2026-03",
+    "description": "Bringing best-in-class intelligence with speed and efficiency for high volume workflows",
+    "docs": "https://aistudio.google.com/docs/models/gemini-helium",
+    "verified_at": "2026-12-19"
+  },
+  "providers": [
+    {
+      "id": "google",
+      "model": "gemini-helium",
+      "base_url": "https://generativelanguage.googleapis.com",
+      "endpoints": {
+        "interactions": "POST /v1beta/interactions",
+        "generate": "POST /v1beta/models/gemini-helium:generateContent",
+        "batch": "POST /v1beta/models/gemini-helium:batchGenerateContent"
+      },
+      "reasoning_param": "generation_config.thinking_level",
+      "reasoning_params": {
+        "interactions": "generation_config.thinking_level",
+        "generate": "generationConfig.thinkingConfig.thinkingLevel"
+      }
+    },
+    {
+      "id": "vertex-ai",
+      "model": "gemini-helium",
+      "base_url": "https://aiplatform.googleapis.com",
+      "endpoints": {
+        "generate": "POST /v1/projects/{PROJECT_ID}/locations/global/publishers/google/models/gemini-helium:generateContent"
+      },
+      "reasoning_param": "generationConfig.thinkingConfig.thinkingLevel"
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "以速度和效率为高吞吐量工作流带来同类最佳的智能"
+    }
+  },
+  "sources": [
+    {
+      "title": "Gemini Helium: model code, modalities, 1,048,576 unified window, 65,536 default output, capabilities, thinking levels",
+      "url": "https://aistudio.google.com/docs/models/gemini-helium",
+      "retrieved_at": "2026-12-19"
+    },
+    {
+      "title": "Gemini Helium Standard pricing (paid tier input, output, implicit cache read)",
+      "url": "https://aistudio.google.com/docs/pricing#gemini-helium",
+      "retrieved_at": "2026-12-19"
+    },
+    {
+      "title": "Gemini API release notes: December 18, 2026 gemini-helium GA on Interactions API and generateContent",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "retrieved_at": "2026-12-19"
+    },
+    {
+      "title": "What's new in Gemini Helium: POST /v1beta/interactions, @google/genai, generation_config.thinking_level, 65,536 per-request output for streaming and non-streaming",
+      "url": "https://aistudio.google.com/docs/whats-new-gemini-helium",
+      "retrieved_at": "2026-12-19"
+    },
+    {
+      "title": "Thinking (gemini-helium default high; minimal, low, medium, high, xhigh)",
+      "url": "https://aistudio.google.com/docs/thinking",
+      "retrieved_at": "2026-12-19"
+    },
+    {
+      "title": "Batch API (POST https://generativelanguage.googleapis.com/v1beta/models/gemini-helium:batchGenerateContent)",
+      "url": "https://aistudio.google.com/docs/batch-api",
+      "retrieved_at": "2026-12-19"
+    },
+    {
+      "title": "Generating content (POST /v1beta/models/{model}:generateContent; generationConfig.thinkingConfig.thinkingLevel)",
+      "url": "https://aistudio.google.com/api-reference/generate-content",
+      "retrieved_at": "2026-12-19"
+    },
+    {
+      "title": "Introducing Gemini Helium (December 18, 2026 announcement; description)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "retrieved_at": "2026-12-19"
+    },
+    {
+      "title": "Gemini Helium - Model Card (Published 18 December 2026; knowledge cutoff March 2026) — Google DeepMind",
+      "url": "https://deepmind.google/models/model-cards/gemini-helium/",
+      "retrieved_at": "2026-12-19"
+    },
+    {
+      "title": "Gemini Helium (Model ID gemini-helium; GA; Release date December 18, 2026; global, us) | Gemini platform",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+      "retrieved_at": "2026-12-19"
+    },
+    {
+      "title": "Developer's guide to Gemini Helium (https://aiplatform.googleapis.com/v1/projects/PROJECT_ID/locations/global/publishers/google/models/gemini-helium:generateContent; thinkingConfig.thinkingLevel) | Gemini platform",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/guides/gemini-helium",
+      "retrieved_at": "2026-12-19"
+    }
+  ]
+}
