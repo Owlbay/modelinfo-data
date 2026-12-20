@@ -376,6 +376,7 @@
 | `suite` | string | 题库版本（日期），不晚于 `measured_at` |
 | `method` | string | 方法版本，必须是 `docs/plan-quota.md` 版本记录里的一个 |
 | `entries` | Entry[] | 各行，至少一项，`(model, state, period)` 不重复；顺序同评测库，`--fix` 不重排。各行假设独占额度，不能相加 |
+| `usage` | Usage[] | **可省略**。这一轮折算金额所用的原厂基准跑完一套（三题）的 Token 用量，见下文 Usage |
 
 Entry：一行是一个（模型, 计费状态, 适用时段）。
 
@@ -392,20 +393,34 @@ Entry：一行是一个（模型, 计费状态, 适用时段）。
 | `caveat` | string \| null | 不据此排高低的原因，只写类别、不写细节：`version_unverified` 模型版本未核实 · `env_diff` 测量环境与原厂基准不同 · `small_sample` 有效样本有限；`null` 表示没有 |
 | `currency` | string | 金额的币种（按哪个币种的原厂 API 价折算）；同一轮各行相同 |
 | `sets_30d` | number \| null | 30 天可跑的套数（一套 = 三道同题），大于 0，最多两位小数 |
-| `amount_30d` | number \| null | 30 天同题 API 等价金额 = 原厂一套的成本 × 套数，大于 0，最多两位小数 |
+| `amount_30d` | number \| null | **可省略**。遗留字段：按测量当时的原厂成本算的 30 天金额，大于 0，最多两位小数。使用方不应读取，下一版删除；API 等价金额由使用方按 `usage` 与模型的登记价现算（见 [docs/plan-quota.md](plan-quota.md)） |
 
 行内约束（校验逐行检查）：
 
 | `comparison` | `basis` | `sets_30d` | `amount_30d` |
 |---|---|---|---|
-| `matched`、`proxy` | 非 `pending` | 有 | 有 |
-| `matched`、`proxy` | `pending` | `null` | `null` |
-| `sets_only` | 非 `pending` | 有 | `null` |
-| `partial` | 只能是 `pending` | `null` | `null` |
+| `matched`、`proxy` | 非 `pending` | 有 | 有、`null` 或省略 |
+| `matched`、`proxy` | `pending` | `null` | `null` 或省略 |
+| `sets_only` | 非 `pending` | 有 | `null` 或省略 |
+| `partial` | 只能是 `pending` | `null` | `null` 或省略 |
 
 此外：`starts`、`ends` 都有时 `starts` 不晚于 `ends`（只有日期的 `starts` 从当天 00:00 算，只有日期的 `ends` 到当天结束）；`suite ≤ measured_at`。
 
-全部行都公开，包括对照、预告、待核与含赠的行；哪一行参与比较由应用后端按 `basis`、`gift`、起止日期决定，不靠删行。实测层不含月费倍率、Token 数量、请求数、任务指令、平均输入输出规模、逐请求或逐窗口读数、缓存命中率等用量质检、客户端与版本、测量起止的时分、备注。
+Usage：一项是一个模型的原厂基准跑完一套（三题）的用量。它只取决于（题库版本, 基准模型），与档位、计费状态、时段无关。
+
+| 字段 | 类型 | 含义 |
+|---|---|---|
+| `model` | string | 规范模型 ID，等于这一轮某些行的 `entries[].model` |
+| `input` | integer | 一套未命中缓存的输入 Token，正整数；缓存写入不单列，计入这一项 |
+| `cache_read` | integer | 一套的缓存读 Token，非负整数 |
+| `output` | integer | 一套的输出 Token，正整数 |
+
+- 哪些模型有：这一轮至少有一行 `comparison` 为 `matched` 或 `proxy` 且 `basis` 不是 `pending` 的模型，各恰好一项，顺序为该模型在 `entries` 里首次出现的顺序；只有 `sets_only`、`partial` 或 `pending` 行的模型没有。
+- `proxy` 行：用量是被借用版本的基准用量，记在该行自己的 `model` 下。
+- 校验：`model` 不重复；三项为上述整数；`usage` 出现时，它的模型集合必须等于上一条的模型集合；同一（`suite`, `model`）在全部套餐文件里的三项相同（跨文件）。
+- 推算（`estimates[]`）不带 `usage`：推算行的用量取锚档位那一轮的 `usage`。
+
+全部行都公开，包括对照、预告、待核与含赠的行；哪一行参与比较由应用后端按 `basis`、`gift`、起止日期决定，不靠删行。除基准的每套三项 Token 用量（`usage`）外，实测层不含月费倍率、套餐侧的 Token 数量、请求数、任务指令、逐请求或逐窗口读数、缓存命中率等用量质检、客户端与版本、测量起止的时分、备注。
 
 ### Estimate
 
@@ -424,7 +439,7 @@ Entry：一行是一个（模型, 计费状态, 适用时段）。
 
 1. **镜像哪些行**：锚那一轮里 `basis` 为 `policy`、`observed`、`conditional` 且 `gift` 为 `false` 的行，按原顺序，一行对一行。对照、预告、待核与含赠的行不镜像（赠分随档位变，不随额度比例变；对照与预告不是当前口径）。这条规则不看日期。
 2. **哪些字段照抄**：`model`、`comparison`、`state`、`period`、`basis`、`starts`、`ends`、`gift`、`caveat`、`currency`。
-3. **哪些字段乘比值**：`sets_30d = round(锚行 sets_30d × factor, 2)`；`amount_30d` 在锚行非 `null` 时为 `round(锚行 amount_30d × factor, 2)`，否则 `null`。
+3. **哪些字段乘比值**：`sets_30d = round(锚行 sets_30d × factor, 2)`；`amount_30d` 在锚行有值时为 `round(锚行 amount_30d × factor, 2)`，锚行为 `null` 时为 `null`，锚行省略时也省略。
 
 可以推算的条件（不满足就不建这一项）：两档在同一产品、都不是 `discontinued`、`quota.unit` 与 `quota.label` 相同、`windows` 的窗口种类相同、标价币种相同、两档都能算出 30 天有效额度，且锚那一轮至少有一行可镜像。
 
@@ -435,7 +450,7 @@ Entry：一行是一个（模型, 计费状态, 适用时段）。
 - 文件名等于 `id`：`models/gpt-5.json` 的 `id` 必须是 `gpt-5`。
 - 引用必须存在：模型的 `owned_by` → `vendors/`，`providers[].id` → `providers/`，供应商的 `owned_by` → `vendors/`。新厂商、新供应商先建文件再加模型（可在同一个 PR 里）。
 - 模型 ID 与别名共用一个命名空间：别名不能等于其他模型的 ID，也不能同时挂在两个模型下（`-latest` 这类会漂移的别名只挂在当前指向的模型上）。
-- 套餐：产品的 `owned_by` → `vendors/`，`provider`（非空时）→ `providers/` 且其 `owned_by` 与套餐相同；`models[].model`、`deductions[].model`、`measurements[].entries[].model` 非空时必须是 `models/` 里的规范 ID（写成别名会报错并提示规范 ID）；档位 ID 全仓库唯一且不等于任何产品 ID；以套餐供应商为 `providers[].id` 的模型，其 `base_url` 必须出现在引用该供应商的套餐的 `access.endpoints` 里。没有 `plans/` 目录不是错误。
+- 套餐：产品的 `owned_by` → `vendors/`，`provider`（非空时）→ `providers/` 且其 `owned_by` 与套餐相同；`models[].model`、`deductions[].model`、`measurements[].entries[].model` 非空时必须是 `models/` 里的规范 ID（写成别名会报错并提示规范 ID）；档位 ID 全仓库唯一且不等于任何产品 ID；以套餐供应商为 `providers[].id` 的模型，其 `base_url` 必须出现在引用该供应商的套餐的 `access.endpoints` 里；同一（`suite`, `model`）的 `measurements[].usage` 在全部套餐文件里三项相同。没有 `plans/` 目录不是错误。
 - 随日期变化的事（活动价过期、实测或核实超过 45 天、引用的模型已下线）不是校验错误，由 `go run ./cmd/check --stale` 报告。
 
 ## 标准格式

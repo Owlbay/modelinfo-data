@@ -311,7 +311,8 @@ func checkSiteHosts(ds *Dataset) Issues {
 
 // checkPlans 检查套餐的跨文件规则（spec §7 第 13、14 条），只看通过单文件校验的套餐：
 // 档位 ID 全仓库唯一且不等于任何产品 ID；以套餐供应商（至少有一个套餐的 provider 是它）为 providers[].id 的模型，
-// 其 base_url 出现在引用该供应商的套餐的 access.endpoints 中。
+// 其 base_url 出现在引用该供应商的套餐的 access.endpoints 中；同一（suite, model）的基准用量在全部实测里相同
+// （plan-project-price spec §2.1 校验 3）。
 func checkPlans(ds *Dataset) Issues {
 	var out Issues
 	issue := func(f File, at, msg string, args ...any) {
@@ -360,6 +361,29 @@ func checkPlans(ds *Dataset) Issues {
 			}
 			issue(mf.File, fmt.Sprintf("providers[%d].base_url", i), "%s 是套餐供应商，base_url %s 必须出现在引用它的套餐（%s）的 access.endpoints 中",
 				pv.ID, pv.BaseURL, strings.Join(plansOf[pv.ID], "、"))
+		}
+	}
+
+	// 基准用量只取决于（题库版本, 基准模型）：按文件名、实测顺序，以第一次出现的为准，之后不同的逐处报告
+	type usageAt struct {
+		file, at string
+		u        PlanUsage
+	}
+	firstUsage := map[[2]string]usageAt{}
+	for _, pf := range ds.Plans {
+		for i, m := range pf.Plan.Measurements {
+			for k, u := range m.Usage {
+				key := [2]string{m.Suite, u.Model}
+				at := fmt.Sprintf("measurements[%d].usage[%d]", i, k)
+				first, ok := firstUsage[key]
+				switch {
+				case !ok:
+					firstUsage[key] = usageAt{pf.Path, at, u}
+				case first.u != u:
+					issue(pf.File, at, "题库 %s 下模型 %s 的用量（input %d、cache_read %d、output %d）与 %s 的 %s（input %d、cache_read %d、output %d）不同：同一题库、同一模型的基准用量相同",
+						m.Suite, u.Model, u.Input, u.CacheRead, u.Output, first.file, first.at, first.u.Input, first.u.CacheRead, first.u.Output)
+				}
+			}
 		}
 	}
 	return out
