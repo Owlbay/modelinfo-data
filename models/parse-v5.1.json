@@ -1,0 +1,83 @@
+{
+  "id": "parse-v5.1",
+  "object": "model",
+  "created": 1797379200,
+  "owned_by": "cohere",
+  "name": "Parse v5.1",
+  "api": {
+    "types": [
+      "ocr"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 8192,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "page",
+      "input": 0.001,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-16",
+    "knowledge_cutoff": null,
+    "description": "Parse is a vision language model that converts unstructured data from enterprise documents to structured outputs that can be used for AI knowledge applications.",
+    "docs": "https://docs.cohere.com/docs/parse",
+    "verified_at": "2026-12-21"
+  },
+  "providers": [
+    {
+      "id": "cohere",
+      "model": "parse-v5.1",
+      "base_url": "https://api.cohere.com",
+      "endpoints": {
+        "ocr": "POST /v2/parse"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Parse 是一款视觉语言模型，可将企业文档中的非结构化数据转换为结构化输出，供 AI 知识类应用使用。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Announcing Cohere Parse 5.1 | Cohere Release Notes (December 16, 2026)",
+      "url": "https://docs.cohere.com/changelog/parse-v5-1",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Parse (Details and Application) | Cohere Docs",
+      "url": "https://docs.cohere.com/docs/parse",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "An Overview of Cohere's Models | Cohere Docs",
+      "url": "https://docs.cohere.com/docs/models",
+      "retrieved_at": "2026-12-21"
+    }
+  ]
+}
