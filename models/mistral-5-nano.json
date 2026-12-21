@@ -1,0 +1,97 @@
+{
+  "id": "mistral-5-nano",
+  "object": "model",
+  "created": 1797465600,
+  "owned_by": "mistral",
+  "name": "Mistral 5 Nano",
+  "api": {
+    "types": [
+      "chat",
+      "batch"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 1048576,
+    "input": 1048576,
+    "output": 262144
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.105,
+      "output": 0.3,
+      "cache_read": 0.0125,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "batch"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": "2026-12-17",
+    "knowledge_cutoff": null,
+    "description": "Mistral 5 Nano is an open-weight 95B (6.7B active) Mixture-of-Experts model jointly pretrained with NVIDIA through the Nemotron Coalition and post-trained by Mistral. Built for high-volume, latency- and cost-sensitive workloads, it delivers strong reasoning and agentic performance with a 1M-token context window.",
+    "docs": "https://docs.mistral.ai/models/mistral-5-nano",
+    "verified_at": "2026-12-21"
+  },
+  "providers": [
+    {
+      "id": "mistral",
+      "model": "mistral-5-nano",
+      "base_url": "https://api.mistral.ai",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "batch": "POST /v1/batch/jobs"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "mistral-5-0-nano"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Mistral 5 Nano 是一款开放权重的 95B（激活 6.7B）混合专家模型，由 NVIDIA 通过 Nemotron Coalition 与 Mistral 联合预训练，并由 Mistral 完成后训练。它面向高吞吐、对延迟和成本敏感的工作负载，具备出色的推理与智能体能力，上下文窗口为 1M Token。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Mistral 5 Nano public preview release note (2026-12-17)",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Mistral 5 Nano | Mistral Docs",
+      "url": "https://docs.mistral.ai/models/mistral-5-nano",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "API pricing | Mistral Docs",
+      "url": "https://docs.mistral.ai/inference/pricing",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Mistral 5 Nano and Flash | Mistral (December 17, 2026)",
+      "url": "https://mistral.ai/news/mistral-5",
+      "retrieved_at": "2026-12-21"
+    }
+  ]
+}
