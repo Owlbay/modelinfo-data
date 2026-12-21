@@ -1,0 +1,88 @@
+{
+  "id": "hy-asr-3.0",
+  "object": "model",
+  "created": null,
+  "owned_by": "tencent",
+  "name": "Hy ASR 3.0",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "input": 0.00022,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Hy ASR 3.0：中英+20种方言大模型引擎。该模型同时支持中文普通话、英语及粤语、东北话、河南话、陕西话、成都话等。融合高精度语音识别与深度语义理解能力，在通用识别、上下文感知、多场景鲁棒性以及方言覆盖等维度有极大提升。",
+    "docs": "https://cloud.tencent.com/document/product/1823/141837",
+    "verified_at": "2026-12-15"
+  },
+  "providers": [
+    {
+      "id": "tencent",
+      "model": "hy-asr-3.0",
+      "base_url": "https://tokenhub.tencentmaas.com",
+      "endpoints": {
+        "audio": "POST /v1/tenlai/asrproxy/hy/sentence_recognition"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Hy ASR 3.0: Chinese, English and 20-dialect large-model engine. The model supports Mandarin Chinese, English, and dialects such as Cantonese, Northeastern, Henan, Shaanxi and Chengdu dialects. It combines high-accuracy speech recognition with deep semantic understanding, with major improvements in general recognition, context awareness, robustness across scenarios and dialect coverage."
+    }
+  },
+  "sources": [
+    {
+      "title": "模型列表 | 腾讯云 TokenHub（语音识别：Hy ASR 3.0，调用参数 hy-asr-3.0；Hy-ASR-3.0-Preview 仍单独列出）",
+      "url": "https://cloud.tencent.com/document/product/1823/130051",
+      "retrieved_at": "2026-12-15"
+    },
+    {
+      "title": "模型定价 | 腾讯云 TokenHub（Hy ASR 3.0：10 元/百万 tokens，22 tokens/秒，0.00022 元/秒）",
+      "url": "https://cloud.tencent.com/document/product/1823/130055",
+      "retrieved_at": "2026-12-15"
+    },
+    {
+      "title": "Hy ASR 3.0同步语音识别 | 腾讯云 TokenHub（POST https://tokenhub.tencentmaas.com/v1/tenlai/asrproxy/hy/sentence_recognition，model 固定为 hy-asr-3.0，最长 60 秒、≤3MB）",
+      "url": "https://cloud.tencent.com/document/product/1823/141837",
+      "retrieved_at": "2026-12-15"
+    },
+    {
+      "title": "混元 ASR（正式版）| 腾讯云语音识别（实时语音识别引擎 engine_model_type=Hy-ASR，对应混元 Hy ASR 3.0；文档更新 2026-12-14）",
+      "url": "https://cloud.tencent.com/document/product/1093/135476",
+      "retrieved_at": "2026-12-15"
+    }
+  ]
+}
