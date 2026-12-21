@@ -1,0 +1,96 @@
+{
+  "id": "stt-rt-v6",
+  "object": "model",
+  "created": 1793664000,
+  "owned_by": "soniox",
+  "name": "Soniox stt-rt-v6",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "@soniox/node",
+      "@soniox/vercel-ai-sdk-provider"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 2,
+      "output": 4,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-03",
+    "knowledge_cutoff": null,
+    "description": "Soniox real-time speech-to-text model for live audio across 60+ languages; the latest STT v6 generation adds agent text input and agent voice echo cancellation for voice agents.",
+    "docs": "https://soniox.com/docs/stt/models",
+    "verified_at": "2026-12-15"
+  },
+  "providers": [
+    {
+      "id": "soniox",
+      "model": "stt-rt-v6",
+      "base_url": "https://stt-rt.soniox.com",
+      "endpoints": {
+        "realtime": "GET /transcribe-websocket"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Soniox 面向实时音频的实时语音转文字模型，支持 60 多种语言；最新的 STT v6 一代为语音 Agent 新增 agent text input 与 agent voice echo cancellation。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models（Current models：stt-rt-v6、stt-async-v6 Active；stt-rt-v5、stt-async-v5 Deprecated，Will be removed Feb 1, 2027；Changelog November 3, 2026：New models stt-rt-v6, stt-async-v6）| Soniox Docs",
+      "url": "https://soniox.com/docs/stt/models",
+      "retrieved_at": "2026-12-15"
+    },
+    {
+      "title": "Pricing（Speech-to-Text API：Real-time input audio $2.00 / 1M tokens, output text $4.00 / 1M tokens）| Soniox",
+      "url": "https://soniox.com/pricing",
+      "retrieved_at": "2026-12-15"
+    },
+    {
+      "title": "WebSocket API | Soniox Docs",
+      "url": "https://soniox.com/docs/api-reference/stt/websocket-api",
+      "retrieved_at": "2026-10-11"
+    },
+    {
+      "title": "SDK support — @soniox/node (api.sdk only)",
+      "url": "https://soniox.com/docs/sdk/node-SDK",
+      "retrieved_at": "2026-10-13"
+    },
+    {
+      "title": "SDK support — @soniox/vercel-ai-sdk-provider (api.sdk only)",
+      "url": "https://soniox.com/docs/integrations/vercel-ai-sdk",
+      "retrieved_at": "2026-10-13"
+    }
+  ]
+}
