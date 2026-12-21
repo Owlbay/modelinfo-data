@@ -1,0 +1,72 @@
+{
+  "id": "nemotron-3.5-rerank-1b",
+  "object": "model",
+  "created": null,
+  "owned_by": "nvidia",
+  "name": "Nemotron 3.5 Rerank 1B",
+  "api": {
+    "types": [
+      "rerank"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 10240,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "preview",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Multimodal reranking model with BF16 and NVFP4 variants; the NVIDIA API Catalog hosts the BF16 variant as a Preview API.",
+    "docs": "https://build.nvidia.com/nvidia/nemotron-3_5-rerank-1b/modelcard",
+    "verified_at": "2026-12-21"
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/nemotron-3.5-rerank-1b",
+      "base_url": "https://ai.api.nvidia.com",
+      "endpoints": {
+        "rerank": "POST /v1/retrieval/nvidia/nemotron-3.5-rerank-1b/reranking"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/nemotron-3.5-rerank-1b"
+  ],
+  "translations": {
+    "zh": {
+      "description": "多模态重排模型，提供 BF16 和 NVFP4 两个版本；NVIDIA API Catalog 以 Preview API 形式托管 BF16 版本。"
+    }
+  },
+  "sources": [
+    {
+      "title": "nemotron-3_5-rerank-1b Model Card | NVIDIA",
+      "url": "https://build.nvidia.com/nvidia/nemotron-3_5-rerank-1b/modelcard",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "nemotron-3.5-rerank-1b | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/nemotron-3_5-rerank-1b",
+      "retrieved_at": "2026-12-21"
+    }
+  ]
+}
