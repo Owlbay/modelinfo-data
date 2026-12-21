@@ -1,0 +1,97 @@
+{
+  "id": "mistral-5-flash",
+  "object": "model",
+  "created": 1797465600,
+  "owned_by": "mistral",
+  "name": "Mistral 5 Flash",
+  "api": {
+    "types": [
+      "chat",
+      "batch"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 1048576,
+    "input": 1048576,
+    "output": 256000
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.21,
+      "output": 0.6,
+      "cache_read": 0.025,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "batch"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": "2026-12-17",
+    "knowledge_cutoff": null,
+    "description": "Open-weight Mixture-of-Experts model in Public Preview, jointly pretrained with NVIDIA and post-trained by Mistral; 422B total parameters (24.1B active). 1M-token context window and up to 256K output tokens.",
+    "docs": "https://docs.mistral.ai/models/mistral-5-flash",
+    "verified_at": "2026-12-21"
+  },
+  "providers": [
+    {
+      "id": "mistral",
+      "model": "mistral-5-flash",
+      "base_url": "https://api.mistral.ai",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "batch": "POST /v1/batch/jobs"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "mistral-5-0-flash"
+  ],
+  "translations": {
+    "zh": {
+      "description": "公开预览的开放权重混合专家模型，由 Mistral 与 NVIDIA 联合预训练、Mistral 后训练；总参数 422B（激活 24.1B）。上下文 1M tokens，最大输出 256K tokens。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Mistral 5 Flash public preview release note (2026-12-17)",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Mistral 5 Flash | Mistral Docs",
+      "url": "https://docs.mistral.ai/models/mistral-5-flash",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "API pricing | Mistral Docs",
+      "url": "https://docs.mistral.ai/inference/pricing",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Mistral 5 Nano and Flash | Mistral (December 17, 2026)",
+      "url": "https://mistral.ai/news/mistral-5",
+      "retrieved_at": "2026-12-21"
+    }
+  ]
+}
