@@ -1,0 +1,154 @@
+{
+  "id": "minimax-internal-model",
+  "object": "model",
+  "created": 1796947200,
+  "owned_by": "minimax",
+  "name": "MiniMax-Internal-Model",
+  "api": {
+    "types": [
+      "messages",
+      "responses"
+    ],
+    "sdk": [
+      "@ai-sdk/anthropic",
+      "@ai-sdk/minimax",
+      "@ai-sdk/openai",
+      "@anthropic-ai/sdk",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 1000000,
+    "input": null,
+    "output": 262144
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 5,
+      "output": 20,
+      "cache_read": 0.3,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "preview",
+    "release_date": "2026-12-11",
+    "knowledge_cutoff": null,
+    "description": "保留了部分领域最前沿能力的内部模型",
+    "docs": "https://platform.minimaxi.com/docs/guides/models-intro",
+    "verified_at": "2026-12-21"
+  },
+  "providers": [
+    {
+      "id": "minimax",
+      "model": "MiniMax-Internal-Model",
+      "base_url": "https://api.minimax.io",
+      "endpoints": {
+        "messages": "POST /anthropic/v1/messages",
+        "responses": "POST /v1/responses"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "messages": "output_config.effort",
+        "responses": "reasoning.effort"
+      }
+    },
+    {
+      "id": "minimax",
+      "model": "MiniMax-Internal-Model",
+      "base_url": "https://api.minimax.cn",
+      "endpoints": {
+        "messages": "POST /anthropic/v1/messages",
+        "responses": "POST /v1/responses"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "messages": "output_config.effort",
+        "responses": "reasoning.effort"
+      }
+    }
+  ],
+  "aliases": [
+    "MiniMax-Internal-Model"
+  ],
+  "translations": {
+    "en": {
+      "description": "Internal model that retains frontier capabilities in some domains."
+    }
+  },
+  "sources": [
+    {
+      "title": "模型概览 | MiniMax 开放平台文档",
+      "url": "https://platform.minimaxi.com/docs/guides/models-intro",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "模型对比 | MiniMax 开放平台文档",
+      "url": "https://platform.minimaxi.com/docs/guides/text-models-matrix",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "按量计费 | MiniMax 开放平台文档",
+      "url": "https://platform.minimaxi.com/docs/guides/pricing-paygo",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "探索前沿智能：MiniMax 内部模型（MIM）开启小范围内测 | MiniMax News",
+      "url": "https://www.minimax.cn/news/mim",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Anthropic API 兼容 | MiniMax API 文档",
+      "url": "https://platform.minimaxi.com/docs/api-reference/text-anthropic-api",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "SDK support — @anthropic-ai/sdk (api.sdk only)",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "SDK support — @ai-sdk/anthropic (api.sdk only)",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/anthropic",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "SDK support — @ai-sdk/minimax (api.sdk only)",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/minimax",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "SDK support — openai (api.sdk only)",
+      "url": "https://github.com/openai/openai-node",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "SDK support — @ai-sdk/openai (api.sdk only)",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/openai",
+      "retrieved_at": "2026-12-21"
+    }
+  ]
+}
