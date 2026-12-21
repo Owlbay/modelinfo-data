@@ -1,0 +1,94 @@
+{
+  "id": "eleven_lipsync_v1",
+  "object": "model",
+  "created": 1797465600,
+  "owned_by": "elevenlabs",
+  "name": "Eleven Lipsync",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video",
+      "audio"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "input": null,
+      "output": 3.3,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-17",
+    "knowledge_cutoff": null,
+    "description": "ElevenLabs' lip sync model that matches on-screen speakers' lip movements to the video's original audio or a replacement track. $3.30 per minute up to 1080p; 4K starts at $4.95 per minute.",
+    "docs": "https://elevenlabs.io/docs/overview/capabilities/lipsync",
+    "verified_at": "2026-12-21"
+  },
+  "providers": [
+    {
+      "id": "elevenlabs",
+      "model": "eleven_lipsync_v1",
+      "base_url": "https://api.elevenlabs.io",
+      "endpoints": {
+        "video": "POST /v1/lipsync"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "ElevenLabs 的唇形同步模型，让画面中说话人的口型匹配视频原音频或替换音轨。1080p 及以下每分钟 $3.30，4K 每分钟 $4.95 起。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Introducing Eleven Lipsync, our first lip sync model | ElevenLabs (Dec 17, 2026)",
+      "url": "https://elevenlabs.io/blog/eleven-lipsync",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Eleven Lipsync | ElevenLabs Documentation",
+      "url": "https://elevenlabs.io/docs/overview/capabilities/lipsync",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Models | ElevenLabs Documentation",
+      "url": "https://elevenlabs.io/docs/overview/models",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Lipsync quickstart | ElevenLabs Documentation",
+      "url": "https://elevenlabs.io/docs/eleven-api/guides/cookbooks/lipsync",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "ElevenAPI Pricing | ElevenLabs",
+      "url": "https://elevenlabs.io/pricing/api",
+      "retrieved_at": "2026-12-21"
+    }
+  ]
+}
