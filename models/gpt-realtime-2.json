@@ -43,17 +43,91 @@
       "cache_write": null
     }
   ],
+  "price_details": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "amount": 4,
+      "charge": "input",
+      "modality": "text",
+      "billing_granularity": "token"
+    },
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "amount": 24,
+      "charge": "output",
+      "modality": "text",
+      "billing_granularity": "token"
+    },
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "amount": 0.4,
+      "charge": "cache_read",
+      "modality": "text",
+      "billing_granularity": "token"
+    },
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "amount": 32,
+      "charge": "input",
+      "modality": "audio",
+      "billing_granularity": "token"
+    },
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "amount": 64,
+      "charge": "output",
+      "modality": "audio",
+      "billing_granularity": "token"
+    },
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "amount": 0.4,
+      "charge": "cache_read",
+      "modality": "audio",
+      "billing_granularity": "token"
+    },
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "amount": 5,
+      "charge": "input",
+      "modality": "image",
+      "billing_granularity": "token"
+    },
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "amount": 0.5,
+      "charge": "cache_read",
+      "modality": "image",
+      "billing_granularity": "token"
+    }
+  ],
   "features": [
     "tools",
     "caching"
   ],
   "info": {
-    "status": "active",
+    "status": "deprecated",
     "release_date": "2026-05-07",
     "knowledge_cutoff": "2024-09-30",
     "description": "Speech-to-speech realtime voice model with configurable reasoning effort and reliable tool use.",
     "docs": "https://developers.openai.com/api/docs/models/gpt-realtime-2",
-    "verified_at": "2026-11-04"
+    "verified_at": "2026-12-21",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-12-01",
+      "shutdown_date": "2027-06-01",
+      "replacement": [
+        "gpt-realtime-2.1"
+      ],
+      "source": "https://developers.openai.com/api/docs/deprecations"
+    }
   },
   "providers": [
     {
@@ -85,12 +159,17 @@
     {
       "title": "GPT-Realtime-2 Model | OpenAI API",
       "url": "https://developers.openai.com/api/docs/models/gpt-realtime-2",
-      "retrieved_at": "2026-10-20"
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Deprecations | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/deprecations",
+      "retrieved_at": "2026-12-21"
     },
     {
       "title": "Pricing | OpenAI API",
       "url": "https://developers.openai.com/api/docs/pricing",
-      "retrieved_at": "2026-10-20"
+      "retrieved_at": "2026-12-21"
     },
     {
       "title": "Models | OpenAI API",

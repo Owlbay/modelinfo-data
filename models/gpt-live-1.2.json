@@ -40,6 +40,37 @@
       "cache_write": null
     }
   ],
+  "price_details": [
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "amount": 0.05,
+      "charge": "session",
+      "modality": "audio",
+      "condition": "active",
+      "billing_granularity": "second",
+      "note": "Backend model and tool usage is billed separately."
+    },
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "amount": 0.07,
+      "charge": "session",
+      "modality": "video",
+      "condition": "active_with_video",
+      "billing_granularity": "second",
+      "note": "The $0.07 per minute video rate includes $0.05 for audio and $0.02 for video. The extra $0.02 applies only while the caller shares video. Backend model and tool usage is billed separately."
+    },
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "amount": 0.02,
+      "charge": "session",
+      "condition": "standby",
+      "billing_granularity": "second",
+      "note": "Backend model and tool usage is billed separately."
+    }
+  ],
   "features": [
     "tools",
     "streaming"
@@ -73,6 +104,11 @@
     {
       "title": "GPT-Live-1.2 Model | OpenAI API",
       "url": "https://developers.openai.com/api/docs/models/gpt-live-1.2",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Pricing | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/pricing",
       "retrieved_at": "2026-12-21"
     },
     {
