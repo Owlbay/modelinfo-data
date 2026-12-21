@@ -4,7 +4,8 @@ package model
 // 产品级与档位级的字段属于目录层（官方来源）；measurements[] 是团队实测、estimates[] 是按额度比例的推算，
 // 两者是对「每个数值都能在官方页面找到」的明确例外。字段含义见仓库的 docs/fields.md。
 //
-// 与其他种类相同：结构体字段的声明顺序就是键的标准顺序；套餐的全部字段都必须出现（未知写 null 或空数组）。
+// 与其他种类相同：结构体字段的声明顺序就是键的标准顺序；带 omitempty 的字段可以省略，其余字段都必须出现
+// （未知写 null 或空数组）。
 // 需要区分 null 与空数组的字段用指向切片的指针（null = 未核实，[] = 没有或全部）。
 
 // Plan 是一个套餐产品的完整数据。
@@ -120,6 +121,17 @@ type PlanMeasurement struct {
 	Suite      string      `json:"suite"`       // 题库版本（日期），不晚于 measured_at
 	Method     string      `json:"method"`      // 公开方法文档 docs/plan-quota.md 的版本
 	Entries    []PlanEntry `json:"entries"`
+	Usage      []PlanUsage `json:"usage,omitempty"` // 基准一套的 Token 用量；可省略（缺失时不校验与行的对应）
+}
+
+// PlanUsage 是一轮实测里一个模型的原厂基准跑完一套（三题）的 Token 用量，只取决于（题库版本, 基准模型）。
+// 每个有 comparison 为 matched 或 proxy 且 basis 不是 pending 的行的模型恰好一项，顺序为该模型在 entries 里
+// 首次出现的顺序；proxy 行记被借用版本的基准用量。缓存写入不单列，计入 input。
+type PlanUsage struct {
+	Model     string `json:"model"`      // 规范模型 ID，等于某些行的 entries[].model
+	Input     int64  `json:"input"`      // 未命中缓存的输入 Token，正整数
+	CacheRead int64  `json:"cache_read"` // 缓存读 Token，非负整数
+	Output    int64  `json:"output"`     // 输出 Token，正整数
 }
 
 // PlanEntry 是一轮实测中的一行：一个（模型, 计费状态, 适用时段）的 30 天套数与等价金额。
@@ -135,8 +147,8 @@ type PlanEntry struct {
 	Gift       bool     `json:"gift"`       // 是否计入限时加赠的额度
 	Caveat     *string  `json:"caveat"`     // 不据此排高低的原因类别，见 PlanCaveats；null 为没有
 	Currency   string   `json:"currency"`
-	Sets30d    *float64 `json:"sets_30d"`   // 30 天套数；basis 为 pending 时为 null
-	Amount30d  *float64 `json:"amount_30d"` // 30 天同题 API 等价金额；只有 matched、proxy 且非 pending 时有
+	Sets30d    *float64 `json:"sets_30d"`             // 30 天套数；basis 为 pending 时为 null
+	Amount30d  *float64 `json:"amount_30d,omitempty"` // 遗留字段：按测量时原厂成本的 30 天金额；可省略或为 null，有值时只能是 matched、proxy 且非 pending 的行
 }
 
 // PlanEstimate 是一个没有实测的档位，以同产品一个已实测档位为锚、按 30 天有效额度之比推算（推算层）。
@@ -150,7 +162,7 @@ type PlanEstimate struct {
 	Entries []PlanEstimateEntry `json:"entries"`
 }
 
-// PlanEstimateEntry 是推算的一行，与实测行同形：镜像锚那一轮的一行，sets_30d 与 amount_30d 乘 factor。
+// PlanEstimateEntry 是推算的一行，与实测行同形：镜像锚那一轮的一行，sets_30d 乘 factor；锚行有 amount_30d 时它也乘 factor。
 type PlanEstimateEntry = PlanEntry
 
 // DecodePlan 严格解析一个套餐文档：未知字段、JSON 之后的多余内容都报错（重复键由 CheckPlan 的语法检查报告）。

@@ -260,7 +260,8 @@ const planFixture = `{
       "starts": "2026-12-15", "ends": "2026-12-31T12:00", "gift": false, "caveat": null, "currency": "CNY", "sets_30d": 179.76, "amount_30d": 130.16},
      {"model": "deepseek-flash", "comparison": "partial", "state": "待核", "period": "全天", "basis": "pending",
       "starts": null, "ends": null, "gift": false, "caveat": null, "currency": "CNY", "sets_30d": null, "amount_30d": null}
-   ]}
+   ],
+   "usage": [{"model": "deepseek-flash", "input": 230780, "cache_read": 3674134, "output": 25140}]}
 ],
 "estimates": [
   {"tier": "tencentcloud-general-token-plan-standard", "anchor": "tencentcloud-general-token-plan-lite", "basis": "quota_ratio",
@@ -285,6 +286,32 @@ func TestPlanFixtureAccepted(t *testing.T) {
 	}
 	if _, _, err := model.CheckPlan([]byte(planFixture), nil); err != nil {
 		t.Errorf("Go 校验：%v", err)
+	}
+}
+
+// usage 与 amount_30d 都可省略：两者同时接受。
+func TestPlanOptionalFieldsAccepted(t *testing.T) {
+	s := load(t, model.KindPlan)
+	for _, c := range []struct{ name, from, to string }{
+		{"实测省略 usage", `],
+   "usage": [{"model": "deepseek-flash", "input": 230780, "cache_read": 3674134, "output": 25140}]}`, `]}`},
+		{"实测行省略 amount_30d", `"sets_30d": null, "amount_30d": null}`, `"sets_30d": null}`},
+		{"usage 的 cache_read 为 0", `"cache_read": 3674134`, `"cache_read": 0`},
+	} {
+		doc := strings.Replace(planFixture, c.from, c.to, 1)
+		if doc == planFixture {
+			t.Fatalf("%s：替换没有生效", c.name)
+		}
+		n, err := jsonx.Parse([]byte(doc))
+		if err != nil {
+			t.Fatalf("%s：%v", c.name, err)
+		}
+		for _, e := range s.Validate(n) {
+			t.Errorf("%s：schema：%s", c.name, e)
+		}
+		if _, _, err := model.CheckPlan([]byte(doc), nil); err != nil {
+			t.Errorf("%s：Go 校验：%v", c.name, err)
+		}
 	}
 }
 
@@ -328,6 +355,14 @@ func TestBrokenPlansRejectedByBoth(t *testing.T) {
 		{"套数为 0", `"sets_30d": 179.76`, `"sets_30d": 0`},
 		{"金额为负", `"amount_30d": 130.16`, `"amount_30d": -130.16`},
 		{"state 为空", `"state": "限时三折"`, `"state": ""`},
+		{"usage 为 null", `"usage": [`, `"usage": null, "x": [`},
+		{"usage input 为小数", `"input": 230780`, `"input": 230780.5`},
+		{"usage input 为 0", `"input": 230780`, `"input": 0`},
+		{"usage cache_read 为负", `"cache_read": 3674134`, `"cache_read": -1`},
+		{"usage output 为字符串", `"output": 25140`, `"output": "25140"`},
+		{"usage 缺 output", `, "output": 25140`, ``},
+		{"usage 未知字段", `"output": 25140`, `"output": 25140, "cache_write": 0`},
+		{"usage 模型 ID 大写", `"usage": [{"model": "deepseek-flash"`, `"usage": [{"model": "DeepSeek-Flash"`},
 		{"推算 basis 取值", `"basis": "quota_ratio"`, `"basis": "ratio"`},
 		{"推算行旧写法", `"factor": 2, "note": null, "entries": [
      {"model": "deepseek-flash", "comparison": "matched", "state": "限时三折", "period": "高峰", "basis": "policy",

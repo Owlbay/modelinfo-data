@@ -276,6 +276,52 @@ func TestRecalcPlanEstimates(t *testing.T) {
 		if r := decode(t, out).Estimates[0].Entries[1]; r.Amount30d != nil || r.Comparison != "sets_only" || *r.Sets30d != 107.86 {
 			t.Errorf("推算行应为 sets_only、金额 null、107.86 套：%+v", r)
 		}
+		// 写成 null 而不是省略：与锚行同形
+		var m map[string]any
+		if err := json.Unmarshal(out, &m); err != nil {
+			t.Fatal(err)
+		}
+		if v, ok := at(m, "estimates", 0, "entries", 1).(map[string]any)["amount_30d"]; !ok || v != nil {
+			t.Errorf("推算行应写 \"amount_30d\": null，得到 %v（有键：%v）", v, ok)
+		}
+		if _, _, err := CheckPlan(out, nil); err != nil {
+			t.Errorf("重算后应通过校验：%v", err)
+		}
+	})
+	t.Run("锚行没有金额时推算行没有金额", func(t *testing.T) {
+		// 锚的各行都省略 amount_30d、带 usage；推算项写成新建的样子
+		raw := editPlan(t, base, func(m map[string]any) {
+			ms := at(m, "measurements", 0).(map[string]any)
+			for _, row := range ms["entries"].([]any) {
+				delete(row.(map[string]any), "amount_30d")
+			}
+			ms["usage"] = []any{map[string]any{"model": "deepseek-flash", "input": 230780, "cache_read": 3674134, "output": 25140}}
+			e := at(m, "estimates", 0).(map[string]any)
+			e["factor"], e["entries"] = 0.0, []any{}
+		})
+		out, changed := recalc(t, raw)
+		if !changed {
+			t.Error("应有变化")
+		}
+		var m map[string]any
+		if err := json.Unmarshal(out, &m); err != nil {
+			t.Fatal(err)
+		}
+		rows := at(m, "estimates", 0, "entries").([]any)
+		if len(rows) != 2 {
+			t.Fatalf("推算应有 2 行：%v", rows)
+		}
+		for j, row := range rows {
+			if v, ok := row.(map[string]any)["amount_30d"]; ok {
+				t.Errorf("推算第 %d 行不应有 amount_30d，得到 %v", j, v)
+			}
+		}
+		if r := decode(t, out).Estimates[0].Entries; *r[0].Sets30d != 359.52 || *r[1].Sets30d != 107.86 {
+			t.Errorf("套数应照常乘 factor：%v %v", *r[0].Sets30d, *r[1].Sets30d)
+		}
+		if !reflect.DeepEqual(decode(t, out).Measurements, decode(t, raw).Measurements) {
+			t.Error("不应改动 measurements（含 usage）")
+		}
 		if _, _, err := CheckPlan(out, nil); err != nil {
 			t.Errorf("重算后应通过校验：%v", err)
 		}
