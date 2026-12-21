@@ -1,0 +1,89 @@
+{
+  "id": "hy-world2-scene",
+  "object": "model",
+  "created": null,
+  "owned_by": "tencent",
+  "name": "Hy-World-2.1-scene",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 80,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "混元世界模型3D 场景生成，输入一段文字或一张图片，模型即可合成高保真、可漫游的 3DGS/Mesh 场景。生成的世界支持自由行走与物理碰撞，可无缝对接创作引擎。",
+    "docs": "https://cloud.tencent.com/document/product/1823/136578",
+    "verified_at": "2026-12-21"
+  },
+  "providers": [
+    {
+      "id": "tencent",
+      "model": "hy-world2-scene",
+      "base_url": "https://tokenhub.tencentmaas.com",
+      "endpoints": {
+        "3d": "POST /v1/wand/hunyuan-video/world2-scene"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Hunyuan world model for 3D scene generation. Given a piece of text or an image, the model synthesizes a high-fidelity, walkable 3DGS/Mesh scene. The generated world supports free walking and physical collisions and connects seamlessly to creation engines."
+    }
+  },
+  "sources": [
+    {
+      "title": "大模型服务平台 TokenHub 模型列表",
+      "url": "https://cloud.tencent.com/document/product/1823/130051",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "大模型服务平台 TokenHub 模型价格",
+      "url": "https://cloud.tencent.com/document/product/1823/130055",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "大模型服务平台 TokenHub Hy 世界模型调用指南",
+      "url": "https://cloud.tencent.com/document/product/1823/136578",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "大模型服务平台 TokenHub 世界模型调用概览",
+      "url": "https://cloud.tencent.com/document/product/1823/136579",
+      "retrieved_at": "2026-12-21"
+    }
+  ]
+}
