@@ -1,0 +1,93 @@
+{
+  "id": "doubao-seedance-2-6",
+  "object": "model",
+  "created": null,
+  "owned_by": "bytedance",
+  "name": "Doubao-Seedance-2.6",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": null,
+      "output": 70,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "用文字、图片、视频或音频做参考，生成或编辑最长 30 秒视频",
+    "docs": "https://ark.volcengine.com/region:cn-beijing/docs/seedance-2-5-and-2-6",
+    "verified_at": "2026-12-21"
+  },
+  "providers": [
+    {
+      "id": "bytedance",
+      "model": "doubao-seedance-2-6-261215",
+      "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+      "endpoints": {
+        "video": "POST /contents/generations/tasks"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "doubao-seedance-2-6-261215"
+  ],
+  "translations": {
+    "en": {
+      "description": "Uses text, images, video or audio as references to generate or edit videos up to 30 seconds long"
+    }
+  },
+  "sources": [
+    {
+      "title": "模型发布公告 | 火山方舟（202612 新发布 doubao-seedance-2-6-261215）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/model-release-announcement",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "模型列表 | 火山方舟",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/model-list",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "模型价格 | 火山方舟（Doubao-Seedance-2.6 分档单价）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/model-pricing",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Doubao-Seedance-2.6 与 2.5 系列教程 | 火山方舟",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/seedance-2-5-and-2-6",
+      "retrieved_at": "2026-12-21"
+    }
+  ]
+}
