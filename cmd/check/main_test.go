@@ -317,7 +317,7 @@ func TestStaleReports(t *testing.T) {
 		"verified_at：目录层已 46 天未整份核对（2026-12-17）",
 		"tiers[0].prices[1].until：活动价已于 2026-12-31 到期，去官方页面确认后删除或改期",
 		"models[0].model：Q 现在可以对上模型 qwen3.8-max",
-		"\n待处理 3 项：目录层待核对 1、待复测 0、活动到期 1、模型下线 0、可补映射 1、可补推算 0。\n",
+		"\n待处理 3 项：目录层待核对 1、待复测 0、活动到期 1、模型下线 0、可补映射 1、可补推算 0、模型停用 0。\n",
 	} {
 		if !strings.Contains(out, w) {
 			t.Errorf("输出缺少 %q\n%s", w, out)
@@ -329,7 +329,7 @@ func TestStaleReports(t *testing.T) {
 
 	// 恰好 45 天、until 当天：只剩可补映射
 	_, out, _ = runCheck(t, nil, "--dir", dir, "--stale", "--today", "2026-12-31")
-	if !strings.Contains(out, "待处理 1 项：目录层待核对 0、待复测 0、活动到期 0、模型下线 0、可补映射 1、可补推算 0。") {
+	if !strings.Contains(out, "待处理 1 项：目录层待核对 0、待复测 0、活动到期 0、模型下线 0、可补映射 1、可补推算 0、模型停用 0。") {
 		t.Errorf("输出：\n%s", out)
 	}
 	// --days 生效
@@ -342,6 +342,28 @@ func TestStaleReports(t *testing.T) {
 	_, out, _ = runCheck(t, nil, "--dir", dir, "--stale", "--today", "2027-02-01", filepath.Join(dir, "models", "qwen3.8-max.json"))
 	if out != "没有待处理的过期项。\n" {
 		t.Errorf("只看模型文件时应没有待处理项：\n%s", out)
+	}
+
+	// 过期 shutdown_date：普通校验通过，--stale 报告，退出码仍为 0
+	edit(t, filepath.Join(dir, "models", "qwen3.8-max.json"), `"verified_at": "2026-11-12"
+  }`, `"verified_at": "2026-11-12",
+    "lifecycle": {
+      "shutdown_date": "2026-12-01"
+    }
+  }`)
+	code, out, errs = runCheck(t, nil, "--dir", dir)
+	if code != 0 {
+		t.Fatalf("过期 shutdown_date 不应使普通校验失败（退出码 %d）：\n%s%s", code, out, errs)
+	}
+	code, out, errs = runCheck(t, nil, "--dir", dir, "--stale", "--today", "2026-12-21")
+	if code != 0 || errs != "" {
+		t.Fatalf("--stale 退出码 %d\n%s%s", code, out, errs)
+	}
+	if !strings.Contains(out, "models/qwen3.8-max.json:") || !strings.Contains(out, "info.lifecycle.shutdown_date：停用日期 2026-12-01 已过") {
+		t.Errorf("--stale 应报告过期停用日期：\n%s", out)
+	}
+	if !strings.Contains(out, "模型停用 1") {
+		t.Errorf("计数应含模型停用：\n%s", out)
 	}
 	_, out, _ = runCheck(t, nil, "--dir", dir, "--stale", "--today", "2027-02-01", filepath.Join(dir, "plans", "demo-plan.json"))
 	if !strings.Contains(out, "待处理 3 项") {

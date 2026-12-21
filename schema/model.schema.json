@@ -75,6 +75,11 @@
       "type": "array",
       "items": { "$ref": "#/definitions/price" }
     },
+    "price_details": {
+      "description": "（可省略）结构化详细价格：分模态、分会话状态、长上下文阶梯、Batch/Priority/Flex、分辨率与质量分档、混合单位等。prices 为 [] 时仍可使用 / Optional structured price rows.",
+      "type": "array",
+      "items": { "$ref": "#/definitions/priceDetail" }
+    },
     "features": {
       "description": "支持的功能；没有时写 [] / Supported features.",
       "type": "array",
@@ -110,6 +115,10 @@
         "verified_at": {
           "description": "最近一次对照官方页面核实的日期；未核实为 null / Last verified against official pages.",
           "$ref": "#/definitions/nullableDate"
+        },
+        "lifecycle": {
+          "description": "（可省略）弃用与下线计划。status 为 active 时也可以填写 shutdown_date（已宣布但尚未停用） / Optional deprecation and shutdown schedule.",
+          "$ref": "#/definitions/lifecycle"
         }
       }
     },
@@ -123,6 +132,11 @@
       "type": "array",
       "uniqueItems": true,
       "items": { "type": "string", "pattern": "\\S" }
+    },
+    "snapshot_lifecycle": {
+      "description": "（可省略）各快照或别名 ID 的弃用与下线计划；不改动 aliases / Optional per-snapshot lifecycle; aliases is unchanged.",
+      "type": "array",
+      "items": { "$ref": "#/definitions/snapshotLifecycle" }
     },
     "translations": {
       "description": "简介的译文（可省略）；info.description 为 null 时不能有 / Translations of info.description (optional).",
@@ -202,7 +216,7 @@
         "currency": { "description": "ISO 4217 币种代码，如 USD、CNY / Currency code.", "type": "string", "pattern": "^[A-Z]{3}$" },
         "unit": {
           "description": "计价单位 / Pricing unit.",
-          "enum": ["1M_tokens", "1M_characters", "image", "second", "minute", "hour", "request", "page"]
+          "enum": ["1M_tokens", "1M_characters", "1M_bytes", "image", "second", "minute", "hour", "request", "page"]
         },
         "input": { "description": "输入单价 / Input price.", "$ref": "#/definitions/amount" },
         "output": { "description": "输出单价 / Output price.", "$ref": "#/definitions/amount" },
@@ -247,6 +261,100 @@
         "title": { "description": "页面标题 / Page title.", "type": "string" },
         "url": { "description": "官方页面的 https 网址 / Official https URL.", "type": "string", "pattern": "^https://" },
         "retrieved_at": { "description": "查阅日期 YYYY-MM-DD / Date retrieved.", "$ref": "#/definitions/date" }
+      }
+    },
+    "lifecycle": {
+      "description": "弃用与下线计划；各字段均可省略 / Deprecation and shutdown schedule.",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "deprecation_notice_date": {
+          "description": "官方发出弃用或下线通知的日期 YYYY-MM-DD / Date the vendor announced deprecation.",
+          "$ref": "#/definitions/date"
+        },
+        "shutdown_date": {
+          "description": "计划或实际停用日期 YYYY-MM-DD / Planned or actual shutdown date.",
+          "$ref": "#/definitions/date"
+        },
+        "replacement": {
+          "description": "官方推荐的替代模型 ID 或说明 / Official replacement model IDs or notes.",
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "type": "string", "pattern": "\\S" }
+        },
+        "source": {
+          "description": "官方公告或弃用页 URL / Official announcement or deprecation page.",
+          "type": "string",
+          "pattern": "^https?://"
+        }
+      }
+    },
+    "snapshotLifecycle": {
+      "description": "一个快照或别名 ID 的生命周期 / Lifecycle of one snapshot or alias ID.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id"],
+      "properties": {
+        "id": {
+          "description": "快照或别名 ID / Snapshot or alias ID.",
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "deprecation_notice_date": { "$ref": "#/definitions/date" },
+        "shutdown_date": { "$ref": "#/definitions/date" },
+        "replacement": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "type": "string", "pattern": "\\S" }
+        },
+        "source": { "type": "string", "pattern": "^https?://" }
+      }
+    },
+    "priceDetail": {
+      "description": "一条结构化详细价格 / One structured price row.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["currency", "unit", "amount", "charge"],
+      "properties": {
+        "currency": { "description": "ISO 4217 币种代码 / Currency code.", "type": "string", "pattern": "^[A-Z]{3}$" },
+        "unit": {
+          "description": "计价单位 / Pricing unit.",
+          "enum": ["1M_tokens", "1M_characters", "1M_bytes", "image", "second", "minute", "hour", "request", "page"]
+        },
+        "amount": { "description": "单价；未公布为 null，免费为 0 / Amount per unit; null if unpublished.", "$ref": "#/definitions/amount" },
+        "charge": {
+          "description": "计费项目 / Charge type.",
+          "enum": ["input", "output", "cache_read", "cache_write", "session", "request"]
+        },
+        "modality": {
+          "description": "（可省略）模态 / Optional modality.",
+          "enum": ["text", "audio", "image", "video", "file"]
+        },
+        "condition": {
+          "description": "（可省略）简短 snake_case 适用条件，如 active、long_context、batch / Optional snake_case condition tag.",
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(_[a-z0-9]+)*$"
+        },
+        "dimensions": {
+          "description": "（可省略）分档维度，如 resolution、quality、min_input_tokens、region、ttl、duration / Optional dimension map.",
+          "type": "object",
+          "additionalProperties": true
+        },
+        "service_tier": {
+          "description": "（可省略）服务档 / Optional service tier.",
+          "enum": ["standard", "batch", "priority", "flex", "fast", "ultrafast", "realtime", "scale"]
+        },
+        "billing_granularity": {
+          "description": "（可省略）计费粒度 / Optional billing granularity.",
+          "enum": ["token", "character", "byte", "second", "minute", "request", "image", "page"]
+        },
+        "list": {
+          "description": "（可省略）标准价为 true 或省略，促销价或首发价为 false / true or omitted for list price.",
+          "type": "boolean"
+        },
+        "valid_from": { "description": "（可省略）生效日期 YYYY-MM-DD / Optional start date.", "$ref": "#/definitions/date" },
+        "valid_until": { "description": "（可省略）截止日期 YYYY-MM-DD / Optional end date.", "$ref": "#/definitions/date" },
+        "note": { "description": "（可省略）备注 / Optional note.", "type": "string" }
       }
     }
   }

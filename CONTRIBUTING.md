@@ -20,7 +20,7 @@
 1. **每个数值都能在 `sources` 列出的官方页面找到。** 来源必须是模型厂商或供应商的官方页面，第三方聚合站不算。
    - **例外（套餐）**：`plans/` 里的 `measurements[]`（团队实测）由维护团队从内部评测库导出，依据是公开的方法文档 [docs/plan-quota.md](docs/plan-quota.md)，数值在官方页面上找不到；它是导出件，不接受手改，实测有误请开 issue。`estimates[]`（按额度比例推算）由维护团队建项、`go run ./cmd/check --fix` 生成；你改了档位 `quota` 后 `--fix` 重算出的 `factor` 与各行可以随 PR 提交，但不新增、不删除推算项。套餐的其余部分（目录层）完全遵守本条。
 2. **未知写 `null` 或 `[]`，不推算、不填 0。** 不从模型名、相近模型、SDK 用法推断数值；官方只给计算规则时写 `null`。
-3. **价格只列官方币种，不换算汇率。** 有 USD 时 USD 在前，其余主币种在前；分时段、阶梯价只记标准价（取最低一档）。
+3. **价格只列官方币种，不换算汇率。** 有 USD 时 USD 在前，其余主币种在前；分时段、阶梯价只记标准价（取最低一档）。结构化分档、分模态、会话状态、Batch/Priority/Flex 等细节写入可省略的 `price_details`（见 [docs/fields.md](docs/fields.md#pricedetail)）；本格式合并、发版并且应用升级之前，不要在数据文件中使用新字段。
 4. **一个 PR 一类改动。** 例如「新增 3 个 Mistral 模型」或「按 OpenAI 价格页更新 5 个模型价格」，不要把新增、调价、改格式混在一起。
 
 ## 常见改动
@@ -49,6 +49,7 @@
 
 - **已宣布下线但仍可调用**：`info.status` 改为 `deprecated`，把写明下线计划的官方公告或弃用页加入 `sources`。
 - **已下线**：`info.status` 改为 `retired`，把写明下线的官方页面加入 `sources`。**不要删除文件**，其余字段保留下线前的官方值。
+- **生命周期日期**（格式 PR 合并、发版并且应用升级之后才填写）：可省略的 `info.lifecycle` 记录 `deprecation_notice_date`、`shutdown_date`、`replacement`、`source`；各快照另写可省略的 `snapshot_lifecycle`，不改 `aliases`。允许 `status: "active"` 且已填写 `shutdown_date`（已宣布但尚未停用）。`shutdown_date` 早于今天且状态仍为 `active` 或 `deprecated` 时，普通校验不报错，由 `go run ./cmd/check --stale` 提示。字段含义与示例见 [docs/fields.md](docs/fields.md#lifecycle)。
 - 官方页面已撤下时，可用该网址在 [web.archive.org](https://web.archive.org) 的存档快照作来源，`title` 注明「存档」与原网址。
 
 ### 新增厂商或供应商
@@ -131,7 +132,7 @@ PR 上的 CI 会把同样的错误标注到对应文件的对应行。
 go run ./cmd/check --stale
 ```
 
-它**不是校验**：有待处理项时退出码仍为 0，CI 的 `check` 也不带它；只是列出该回去看官方页面的条目（行格式与普通校验相同：`文件:行: 字段：原因`）。六类：
+它**不是校验**：有待处理项时退出码仍为 0，CI 的 `check` 也不带它；只是列出该回去看官方页面的条目（行格式与普通校验相同：`文件:行: 字段：原因`）。七类：
 
 | 类别 | 条件 | 怎么处理 |
 |---|---|---|
@@ -141,6 +142,7 @@ go run ./cmd/check --stale
 | 模型下线 | 套餐的模型清单、扣费或实测行引用的模型在 `models/` 里已是 `deprecated` 或 `retired` | 去套餐官方页确认是否仍可用，按「模型增减」处理；实测行由维护团队处理后重新导出 |
 | 可补映射 | `model: null` 的行，其 `label` 或 `call_ids` 现在对上了某个模型的 ID 或别名 | 把 `model` 填成提示的规范 ID |
 | 可补推算 | 非停售档位既无实测也无推算，而同产品有满足推算条件、且至少有一行可镜像的实测档位 | 维护团队决定是否加推算项 |
+| 模型停用 | `info.lifecycle.shutdown_date` 早于今天，且 `info.status` 仍为 `active` 或 `deprecated` | 打开官方弃用页，确认后把状态改为 `deprecated` 或 `retired` |
 
 可以加文件名只看某几个文件；`--days N` 改阈值，`--today YYYY-MM-DD` 用于复现。
 
@@ -180,4 +182,4 @@ go run ./cmd/check --stale
 1. 改 `model/model.go`（套餐是 `model/plan.go`；字段顺序即标准顺序）与 `model/validate.go`；
 2. 同步 `schema/*.schema.json` 与 `docs/fields.md`；`go test ./schema` 会检查 schema 的字段、必填项与枚举是否与 Go 一致，并用 schema 校验全部数据；
 3. 公开接口 `/v1/models` 的字段只增不改。
-4. 给已有种类**加字段**时不能直接要求必填：线上应用用固定版本的 `model` 包严格解码，数据合并后几秒就同步。顺序是：先以**可省略**字段（Go 里带 `omitempty`）发格式 PR 与新版本，现有数据不动；应用升级依赖并发布；之后才合并使用新字段的数据。要改成必填时，等全部文件都有了它，再按同样的顺序走一遍。删字段或改字段含义反过来：先让数据不再使用它，再发版删除。
+4. 给已有种类**加字段**时不能直接要求必填：线上应用用固定版本的 `model` 包严格解码，数据合并后几秒就同步。顺序是：先以**可省略**字段（Go 里带 `omitempty`）发格式 PR 与新版本，现有数据不动；应用升级依赖并发布；之后才合并使用新字段的数据。要改成必填时，等全部文件都有了它，再按同样的顺序走一遍。删字段或改字段含义反过来：先让数据不再使用它，再发版删除。本次新增的 `info.lifecycle`、`snapshot_lifecycle`、`price_details` 以及 `prices[].unit` 的 `1M_bytes` 都按这个顺序：本 PR 只改格式、校验、schema 与文档，不改任何现有 `models/*.json`。

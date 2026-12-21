@@ -19,21 +19,27 @@ var (
 	APITypes   = []string{"chat", "messages", "responses", "interactions", "completions", "generate", "batch", "realtime", "embeddings", "images", "video", "audio", "3d", "rerank", "ocr", "moderation", "systemone"}
 	ModalityIn = []string{"text", "image", "audio", "video", "document", "embedding", "score", "3d"}
 	Features   = []string{"tools", "structured_output", "streaming", "caching", "batch"}
-	Units      = []string{"1M_tokens", "1M_characters", "image", "second", "minute", "hour", "request", "page"}
+	Units      = []string{"1M_tokens", "1M_characters", "1M_bytes", "image", "second", "minute", "hour", "request", "page"}
 	Statuses   = []string{"preview", "active", "deprecated", "retired"}
 	// Langs 是译文可用的语言（原文多为英文，少数为中文）。
 	Langs = []string{"zh", "en"}
+	// PriceCharges、PriceModalities、PriceServiceTiers、PriceBillingGranularities 是 price_details 的受控枚举。
+	PriceCharges              = []string{"input", "output", "cache_read", "cache_write", "session", "request"}
+	PriceModalities           = []string{"text", "audio", "image", "video", "file"}
+	PriceServiceTiers         = []string{"standard", "batch", "priority", "flex", "fast", "ultrafast", "realtime", "scale"}
+	PriceBillingGranularities = []string{"token", "character", "byte", "second", "minute", "request", "image", "page"}
 )
 
 var (
-	reID       = regexp.MustCompile(`^[a-z0-9][a-z0-9._-]*$`)
-	reOwner    = regexp.MustCompile(`^[a-z0-9-]+$`)
-	reSDK      = regexp.MustCompile(`^(?:@[a-z0-9._-]+/)?[a-z0-9._-]+(?:/[a-z0-9._-]+)*$`)
-	reDate     = regexp.MustCompile(`^\d{4}-\d{2}-\d{2}$`)
-	reCurrency = regexp.MustCompile(`^[A-Z]{3}$`)
-	reBaseURL  = regexp.MustCompile(`^(https|wss)://`)
-	reEndpoint = regexp.MustCompile(`^(GET|POST|WS) /`)
-	reChat     = regexp.MustCompile(`/chat/completions\b`)
+	reID        = regexp.MustCompile(`^[a-z0-9][a-z0-9._-]*$`)
+	reOwner     = regexp.MustCompile(`^[a-z0-9-]+$`)
+	reSDK       = regexp.MustCompile(`^(?:@[a-z0-9._-]+/)?[a-z0-9._-]+(?:/[a-z0-9._-]+)*$`)
+	reDate      = regexp.MustCompile(`^\d{4}-\d{2}-\d{2}$`)
+	reCurrency  = regexp.MustCompile(`^[A-Z]{3}$`)
+	reBaseURL   = regexp.MustCompile(`^(https|wss)://`)
+	reEndpoint  = regexp.MustCompile(`^(GET|POST|WS) /`)
+	reChat      = regexp.MustCompile(`/chat/completions\b`)
+	reCondition = regexp.MustCompile(`^[a-z][a-z0-9]*(_[a-z0-9]+)*$`)
 )
 
 // Decode 严格解析一个模型文档：未知字段、重复键、多余内容都报错。同时返回保留键顺序的树。
@@ -144,6 +150,7 @@ func Validate(m Model, reg *Registry) error {
 	if m.Info.Docs != nil && !isURL(*m.Info.Docs, "http://", "https://") {
 		add("info.docs", "必须是网址")
 	}
+	lifecycle(add, "info.lifecycle", m.Info.Lifecycle)
 	switch {
 	case m.Created != nil && (m.Info.ReleaseDate == nil || *m.Info.ReleaseDate != time.Unix(*m.Created, 0).UTC().Format(time.DateOnly)):
 		add("info.release_date", "必须与 created 一致")
@@ -156,6 +163,7 @@ func Validate(m Model, reg *Registry) error {
 		add("prices", "不能为 null，没有时写空数组")
 	}
 	prices(add, "prices", m.Prices)
+	priceDetails(add, "price_details", m.PriceDetails)
 
 	if m.Providers == nil {
 		add("providers", "不能为 null，没有时写空数组")
@@ -185,6 +193,7 @@ func Validate(m Model, reg *Registry) error {
 			add("id", "%s 已是模型 %s 的别名", m.ID, strings.Join(others, "、"))
 		}
 	}
+	snapshotLifecycles(add, "snapshot_lifecycle", m.SnapshotLifecycle)
 	if m.Info.Description == nil && len(m.Translations) > 0 {
 		add("translations", "info.description 为 null 时不能有译文")
 	}
@@ -373,6 +382,28 @@ func date(add func(string, string, ...any), path string, v *string) {
 	if v != nil && !reDate.MatchString(*v) {
 		add(path, "日期格式为 YYYY-MM-DD")
 	}
+}
+
+// calendarDate 检查新字段的日期：格式为 YYYY-MM-DD，且是真实存在的日历日。
+func calendarDate(add func(string, string, ...any), path string, v *string) {
+	if v == nil {
+		return
+	}
+	if !reDate.MatchString(*v) {
+		add(path, "日期格式为 YYYY-MM-DD")
+		return
+	}
+	if _, err := time.Parse("2006-01-02", *v); err != nil {
+		add(path, "不是有效日期")
+	}
+}
+
+func dateOK(v *string) bool {
+	if v == nil || !reDate.MatchString(*v) {
+		return false
+	}
+	_, err := time.Parse("2006-01-02", *v)
+	return err == nil
 }
 
 func isURL(s string, schemes ...string) bool {

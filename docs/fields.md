@@ -13,7 +13,7 @@
 
 ## 模型 `models/<id>.json`
 
-前 13 个字段（含末尾的 `aliases`）原样进入公开接口 [`/v1/models`](https://modelinfo.dev/v1/models)（前四个与 OpenAI Models API 一致）；`providers`、`translations`、`sources` 是维护字段，不进入 `/v1/models`。
+公开接口 [`/v1/models`](https://modelinfo.dev/v1/models) 输出模型字段（前四个与 OpenAI Models API 一致）；`providers`、`translations`、`sources` 是维护字段，不进入 `/v1/models`。`price_details`、`info.lifecycle`、`snapshot_lifecycle` 为可省略字段：现有文件不必补写；应用升级并发布之后，才在数据 PR 中开始使用。
 
 | 字段 | 类型 | 含义与规则 |
 |---|---|---|
@@ -32,6 +32,7 @@
 | `reasoning.supported` | boolean \| null | 官方明确说明支持 / 不支持时才写 `true` / `false`，否则 `null` |
 | `reasoning.efforts` | string[] | API 可传的推理强度取值（按官方写法）；只有开关或 Token 预算时 `[]` |
 | `prices` | Price[] | 官方标价，见 [Price](#price)；没有公开价时 `[]` |
+| `price_details` | PriceDetail[] | **可省略**。结构化详细价格，见 [PriceDetail](#pricedetail)；没有时省略，不写空数组亦可。`prices` 为 `[]` 时仍可使用 |
 | `features` | string[] | 文档明确支持的功能，取值见下表；没有时 `[]` |
 | `info.status` | string | `preview` 预览 · `active` 可用 · `deprecated` 已宣布下线但仍可调用 · `retired` 已下线 |
 | `info.release_date` | string \| null | 发布日期 `YYYY-MM-DD`，只用官方明确写出的日期；只有月份时写 `null` |
@@ -39,8 +40,10 @@
 | `info.description` | string \| null | 一句话简介，照录官方原文（多为英文），不翻译 |
 | `info.docs` | string \| null | 官方文档页网址 |
 | `info.verified_at` | string \| null | 最近一次对照官方页面核实的日期 `YYYY-MM-DD` |
+| `info.lifecycle` | Lifecycle | **可省略**。弃用与下线计划，见 [Lifecycle](#lifecycle)。`status` 为 `active` 时也可以填写 `shutdown_date`（已宣布但尚未停用） |
 | `providers` | Provider[] | 能调用该模型的官方接入点，见 [Provider](#provider)；没有时 `[]` |
 | `aliases` | string[] | 旧 ID、带日期的快照 ID、`-latest` 等其他叫法；没有时 `[]` |
+| `snapshot_lifecycle` | SnapshotLifecycle[] | **可省略**。各快照或别名的生命周期，见 [SnapshotLifecycle](#snapshotlifecycle)；不改动 `aliases` |
 | `translations` | object | **可省略**。简介的译文：`{"zh": {"description": "…"}}`，语言只能是 `zh`、`en`；原文是哪种语言就不写该语言；`info.description` 为 `null` 时不能有 |
 | `sources` | Source[] | 官方来源，至少一条，见 [Source](#source) |
 
@@ -51,7 +54,11 @@
 | `api.types`、`providers[].endpoints` 的键 | `chat`（OpenAI Chat Completions 兼容）· `messages`（Anthropic Messages 兼容）· `responses`（OpenAI Responses 兼容）· `interactions`（Google Interactions）· `completions` · `generate` · `batch` · `realtime` · `embeddings` · `images` · `video` · `audio` · `3d` · `rerank` · `ocr` · `moderation` · `systemone`（System One 接口，不生成文本：决策模型传 `state` + 类型化 `questions`，返回各选项概率；抽取模型传 `state` + 类型化 `fields`，返回类型化取值与置信度） |
 | `modalities.*` | `text` · `image` · `audio` · `video` · `document` · `embedding` · `score` · `3d` |
 | `features` | `tools` · `structured_output` · `streaming` · `caching` · `batch` |
-| `prices[].unit` | `1M_tokens` · `1M_characters` · `image` · `second` · `minute` · `hour` · `request` · `page` |
+| `prices[].unit`、`price_details[].unit` | `1M_tokens` · `1M_characters` · `1M_bytes` · `image` · `second` · `minute` · `hour` · `request` · `page` |
+| `price_details[].charge` | `input` · `output` · `cache_read` · `cache_write` · `session` · `request` |
+| `price_details[].modality` | `text` · `audio` · `image` · `video` · `file` |
+| `price_details[].service_tier` | `standard` · `batch` · `priority` · `flex` · `fast` · `ultrafast` · `realtime` · `scale` |
+| `price_details[].billing_granularity` | `token` · `character` · `byte` · `second` · `minute` · `request` · `image` · `page` |
 
 ### Price
 
@@ -68,7 +75,84 @@
 
 - 只记标准价：按输入长度、分辨率、时长分档时取**最低一档**；促销价、夜间折扣、套餐价不用。
 - 单位只做精确换算（每千 Token × 1000 得每百万），不跨单位推算（不把按秒折算成按次）。
-- 多种单位混合计费、无法用一个单位表达时，写 `[]` 并在 PR 中说明。
+- 多种单位混合计费、无法用一个单位表达时，`prices` 写 `[]`，细节写入 `price_details`（应用升级并开始收录该字段之后）。
+
+### PriceDetail
+
+`price_details` 用结构化行表达 `prices` 无法单独说清的计价：`gpt-live` 一类会话状态分价、多模态分 token、长上下文阶梯、Batch / Priority / Flex 档、视频或图像的分辨率与质量分档、混合单位等。字段顺序固定。`currency`、`unit`、`amount`、`charge` 必须出现；`amount` 未公布为 `null`，不能为负。完全相同的两行不能重复。
+
+| 字段 | 类型 | 含义 |
+|---|---|---|
+| `currency` | string | ISO 4217 币种代码，三位大写。`prices` 为 `[]` 时仍可填写 |
+| `unit` | string | 计价单位，取值同 `prices[].unit`（含 `1M_bytes`） |
+| `amount` | number \| null | 单价，≥ 0；未公布为 `null` |
+| `charge` | string | `input` · `output` · `cache_read` · `cache_write` · `session` · `request` |
+| `modality` | string | **可省略**。`text` · `audio` · `image` · `video` · `file` |
+| `condition` | string | **可省略**。简短 snake_case 标签，如 `active`、`active_with_video`、`standby`、`long_context`、`batch`、`priority`、`flex`、`fast`、`ultrafast`、`realtime`、`with_watermark`、`no_watermark`、`cache_30m`、`cache_12h`、`global`、`regional` |
+| `dimensions` | object | **可省略**。分档维度，值为标量或嵌套值，如 `resolution`、`quality`、`min_input_tokens`、`max_input_tokens`、`region`、`ttl`、`duration` |
+| `service_tier` | string | **可省略**。`standard` · `batch` · `priority` · `flex` · `fast` · `ultrafast` · `realtime` · `scale` |
+| `billing_granularity` | string | **可省略**。`token` · `character` · `byte` · `second` · `minute` · `request` · `image` · `page` |
+| `list` | boolean | **可省略**。标准价为 `true` 或省略；促销价或首发价为 `false` |
+| `valid_from` | string | **可省略**。生效日期 `YYYY-MM-DD` |
+| `valid_until` | string | **可省略**。截止日期 `YYYY-MM-DD`；与 `valid_from` 同时存在时前者不得晚于后者 |
+| `note` | string | **可省略**。备注 |
+
+示例：
+
+```json
+"price_details": [
+  {
+    "currency": "USD",
+    "unit": "1M_tokens",
+    "amount": 2.5,
+    "charge": "input",
+    "modality": "text",
+    "condition": "long_context",
+    "dimensions": { "min_input_tokens": 128000 },
+    "service_tier": "standard",
+    "billing_granularity": "token"
+  },
+  {
+    "currency": "USD",
+    "unit": "minute",
+    "amount": 0.06,
+    "charge": "session",
+    "condition": "active_with_video"
+  }
+]
+```
+
+### Lifecycle
+
+`info.lifecycle` 记录官方弃用与下线计划。整个对象可省略；写出时各字段也可省略。日期为 `YYYY-MM-DD`。`deprecation_notice_date` 与 `shutdown_date` 同时存在时，前者不得晚于后者。`source` 须为 `http://` 或 `https://` 网址。允许 `status: "active"` 且已填写 `shutdown_date`（已宣布、尚未停用）。`shutdown_date` 早于今天且 `status` 仍为 `active` 或 `deprecated` 时，普通 `go run ./cmd/check` **不报错**，由 `--stale` 提示。
+
+| 字段 | 类型 | 含义 |
+|---|---|---|
+| `deprecation_notice_date` | string | **可省略**。官方发出弃用或下线通知的日期 |
+| `shutdown_date` | string | **可省略**。计划或实际停用日期 |
+| `replacement` | string[] | **可省略**。官方推荐的替代模型 ID 或说明，不重复 |
+| `source` | string | **可省略**。官方公告或弃用页 URL |
+
+```json
+"lifecycle": {
+  "deprecation_notice_date": "2026-11-01",
+  "shutdown_date": "2027-02-01",
+  "replacement": ["example-next"],
+  "source": "https://example.com/deprecation"
+}
+```
+
+### SnapshotLifecycle
+
+`snapshot_lifecycle` 为各快照或别名 ID 单独记录生命周期，不改动 `aliases`。`id` 必填且不重复；其余字段与 [Lifecycle](#lifecycle) 相同，日期与 `source` 规则相同。
+
+| 字段 | 类型 | 含义 |
+|---|---|---|
+| `id` | string | 快照或别名 ID，必填 |
+| `deprecation_notice_date` | string | **可省略**。同 `info.lifecycle` |
+| `shutdown_date` | string | **可省略**。同 `info.lifecycle` |
+| `replacement` | string[] | **可省略**。同 `info.lifecycle` |
+| `source` | string | **可省略**。同 `info.lifecycle` |
 
 ### Provider
 
@@ -330,7 +414,7 @@
 |---|---|---|
 | `model` | string \| null | modelinfo 模型 ID；对不上为 `null` |
 | `label` | string | 官方扣费表里的模型名或计费项名 |
-| `per` | string | 用量单位，取值同 `prices[].unit`：`1M_tokens` · `1M_characters` · `request`（每次调用）· `image` · `second` · `minute` · `hour` · `page` |
+| `per` | string | 用量单位，取值同 `prices[].unit`：`1M_tokens` · `1M_characters` · `1M_bytes` · `request`（每次调用）· `image` · `second` · `minute` · `hour` · `page` |
 | `tiers` | string[] | 适用档位的 ID；`[]` = 全部档位。官方按档位给不同扣费时用它，不写进 `condition` |
 | `role` | string | 这一行在换算里的角色：`standard` 标准扣费（官方换算取这一行）· `promo` 限时优惠扣费 · `variant` 其他条件下的扣费（别的区域、闲时、更高的长度或分辨率档…），只展示、不参与换算 |
 | `condition` | string \| null | 其余适用条件的文字说明：区域、时段、输入长度档、分辨率、活动名；无条件为 `null`。只给人看，程序不解析 |
@@ -452,7 +536,7 @@ Usage：一项是一个模型的原厂基准跑完一套（三题）的用量。
 - 引用必须存在：模型的 `owned_by` → `vendors/`，`providers[].id` → `providers/`，供应商的 `owned_by` → `vendors/`。新厂商、新供应商先建文件再加模型（可在同一个 PR 里）。
 - 模型 ID 与别名共用一个命名空间：别名不能等于其他模型的 ID，也不能同时挂在两个模型下（`-latest` 这类会漂移的别名只挂在当前指向的模型上）。
 - 套餐：产品的 `owned_by` → `vendors/`，`provider`（非空时）→ `providers/` 且其 `owned_by` 与套餐相同；`models[].model`、`deductions[].model`、`measurements[].entries[].model` 非空时必须是 `models/` 里的规范 ID（写成别名会报错并提示规范 ID）；档位 ID 全仓库唯一且不等于任何产品 ID；以套餐供应商为 `providers[].id` 的模型，其 `base_url` 必须出现在引用该供应商的套餐的 `access.endpoints` 里；同一（`suite`, `model`）的 `measurements[].usage` 在全部套餐文件里三项相同。没有 `plans/` 目录不是错误。
-- 随日期变化的事（活动价过期、实测或核实超过 45 天、引用的模型已下线）不是校验错误，由 `go run ./cmd/check --stale` 报告。
+- 随日期变化的事（活动价过期、实测或核实超过 45 天、引用的模型已下线、模型 `shutdown_date` 已过但状态仍为 `active` 或 `deprecated`）不是校验错误，由 `go run ./cmd/check --stale` 报告。
 
 ## 标准格式
 
