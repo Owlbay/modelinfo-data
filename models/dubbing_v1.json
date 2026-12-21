@@ -1,0 +1,85 @@
+{
+  "id": "dubbing_v1",
+  "object": "model",
+  "created": null,
+  "owned_by": "elevenlabs",
+  "name": "Dubbing v1",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio",
+      "video"
+    ],
+    "output": [
+      "audio",
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "input": 0.33,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Legacy model. Dubs video with automatic speaker detection. Dubbing v1 automatic is $0.33 per minute with a watermark and $0.50 without; the lowest standard tier is recorded.",
+    "docs": "https://elevenlabs.io/docs/overview/capabilities/dubbing",
+    "verified_at": "2026-12-21"
+  },
+  "providers": [
+    {
+      "id": "elevenlabs",
+      "model": "dubbing_v1",
+      "base_url": "https://api.elevenlabs.io",
+      "endpoints": {
+        "audio": "POST /v1/dubbing/project"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "旧版配音模型，支持自动说话人检测的视频配音。Dubbing v1 自动配音带水印为每分钟 $0.33，不带水印为每分钟 $0.50；此处记录最低标准档。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Dubbing | ElevenLabs Documentation",
+      "url": "https://elevenlabs.io/docs/overview/capabilities/dubbing",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Dubbing quickstart | ElevenLabs Documentation",
+      "url": "https://elevenlabs.io/docs/eleven-api/guides/cookbooks/dubbing",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "ElevenAPI Pricing | ElevenLabs",
+      "url": "https://elevenlabs.io/pricing/api",
+      "retrieved_at": "2026-12-21"
+    }
+  ]
+}
