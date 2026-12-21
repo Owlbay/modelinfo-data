@@ -1,0 +1,78 @@
+{
+  "id": "gpt-rosalind-discovery",
+  "object": "model",
+  "created": null,
+  "owned_by": "openai",
+  "name": "GPT-Rosalind Discovery",
+  "api": {
+    "types": [
+      "responses"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 5,
+      "output": 25,
+      "cache_read": 0.5,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Rosalind Discovery supports everyday scientific work, including reviewing literature, analyzing biological data, writing scientific code, interpreting protocols, and planning experiments. Discovery approval does not include GPT-5.5 Rosalind Research or GPT-6 Rosalind Research.",
+    "docs": "https://help.openai.com/en/articles/20001193-gpt-rosalind-for-life-sciences-research",
+    "verified_at": "2026-12-21"
+  },
+  "providers": [
+    {
+      "id": "openai",
+      "model": "gpt-rosalind-discovery",
+      "base_url": "https://api.openai.com",
+      "endpoints": {
+        "responses": "POST /v1/responses"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Rosalind Discovery 支持日常科研工作，包括查阅文献、分析生物数据、编写科研代码、解读实验方案和规划实验。Discovery 权限不包含 GPT-5.5 Rosalind Research 或 GPT-6 Rosalind Research。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Pricing | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/pricing#life-sciences-models",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "GPT-Rosalind for life sciences research | OpenAI Help Center",
+      "url": "https://help.openai.com/en/articles/20001193-gpt-rosalind-for-life-sciences-research",
+      "retrieved_at": "2026-12-21"
+    }
+  ]
+}

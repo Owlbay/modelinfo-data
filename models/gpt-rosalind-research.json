@@ -1,0 +1,88 @@
+{
+  "id": "gpt-rosalind-research",
+  "object": "model",
+  "created": 1788825600,
+  "owned_by": "openai",
+  "name": "GPT-Rosalind Research",
+  "api": {
+    "types": [
+      "responses"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 5,
+      "output": 25,
+      "cache_read": 0.5,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-09-08",
+    "knowledge_cutoff": null,
+    "description": "Life sciences reasoning for approved organizations. GPT-Rosalind is generally available through the trusted-access program for approved internal life sciences research. Standard pricing is $5 per 1M input tokens, $0.50 per 1M cached input tokens, and $25 per 1M output tokens.",
+    "docs": "https://help.openai.com/en/articles/20001193-gpt-rosalind-for-life-sciences-research",
+    "verified_at": "2026-12-21"
+  },
+  "providers": [
+    {
+      "id": "openai",
+      "model": "gpt-rosalind-research",
+      "base_url": "https://api.openai.com",
+      "endpoints": {
+        "responses": "POST /v1/responses"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "面向获批组织的生命科学推理模型。GPT-Rosalind 通过 trusted-access 计划向获批的内部生命科学研究正式开放。标准价为每百万 Token 输入 $5、缓存输入 $0.50、输出 $25。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Changelog | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Pricing | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/pricing#life-sciences-models",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "GPT-Rosalind for life sciences research | OpenAI Help Center",
+      "url": "https://help.openai.com/en/articles/20001193-gpt-rosalind-for-life-sciences-research",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Models | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/models/all",
+      "retrieved_at": "2026-12-21"
+    }
+  ]
+}
