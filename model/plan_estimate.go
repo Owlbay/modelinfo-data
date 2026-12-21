@@ -11,8 +11,7 @@ import (
 // RecalcPlanEstimates 按 spec §3.7 重算套餐文档里已有 estimates[] 的 factor（四位小数），并整体重新生成各项的
 // entries：镜像锚那一轮 basis 为 policy、observed、conditional 且 gift 为 false 的行（按原顺序），
 // 照抄 model、comparison、state、period、basis、starts、ends、gift、caveat、currency，sets_30d 乘 factor 后
-// 舍入到两位小数。amount_30d 是可省略的遗留字段：锚行有值时同样乘 factor；锚行为 null 时推算行写 null，
-// 锚行省略时推算行也省略。返回改写后的文档与是否有变化。只依赖传入的这一个文件。
+// 舍入到两位小数。返回改写后的文档与是否有变化。只依赖传入的这一个文件。
 //
 // 不新增、不删除推算项，不改 tier、anchor、basis、note，也不碰 measurements[]。某一项不能重算时原样保留，
 // 由 ValidatePlan 报错：basis 不是 quota_ratio、推算条件不成立（canEstimate）、被推算的档位已有实测、
@@ -45,7 +44,6 @@ func RecalcPlanEstimates(raw []byte) ([]byte, bool, error) {
 	}
 	ests, _ := root.Get("estimates")
 	items := slices.Clone(ests.Items)
-	mss, _ := root.Get("measurements")
 	for i, u := range updates {
 		b, err := json.Marshal(u.entries)
 		if err != nil {
@@ -54,13 +52,6 @@ func RecalcPlanEstimates(raw []byte) ([]byte, bool, error) {
 		rows, err := jsonx.Parse(b)
 		if err != nil {
 			return nil, false, err
-		}
-		// json.Marshal 省略了为 nil 的 amount_30d；锚行写的是 null 时推算行也写 null
-		anchorRows, _ := mss.Items[u.anchor].Get("entries")
-		for j, k := range u.mirror {
-			if v, ok := anchorRows.Items[k].Get("amount_30d"); ok && v.Kind == jsonx.Null {
-				rows.Items[j] = rows.Items[j].Set("amount_30d", v)
-			}
 		}
 		items[i] = items[i].Set("factor", jsonx.Node{Kind: jsonx.Number, N: u.factor}).Set("entries", rows)
 	}
@@ -76,8 +67,6 @@ func RecalcPlanEstimates(raw []byte) ([]byte, bool, error) {
 type estimateValues struct {
 	factor  float64             // 四位小数
 	entries []PlanEstimateEntry // 由锚生成的各行
-	anchor  int                 // 锚那一轮在 measurements 里的下标
-	mirror  []int               // entries 各行对应的锚行下标
 }
 
 // recalcEstimate 按 §3.7 复算一项推算；不能复算时 ok 为 false。
@@ -85,11 +74,10 @@ func recalcEstimate(p Plan, e PlanEstimate) (estimateValues, bool) {
 	if !slices.Contains(PlanEstimateBases, e.Basis) || measurementOf(p, e.Tier) != nil {
 		return estimateValues{}, false
 	}
-	idx := slices.IndexFunc(p.Measurements, func(m PlanMeasurement) bool { return m.Tier == e.Anchor })
-	if idx < 0 {
+	m := measurementOf(p, e.Anchor)
+	if m == nil {
 		return estimateValues{}, false
 	}
-	m := &p.Measurements[idx]
 	mirror := mirrorRows(m)
 	if len(mirror) == 0 {
 		return estimateValues{}, false
@@ -98,7 +86,7 @@ func recalcEstimate(p Plan, e PlanEstimate) (estimateValues, bool) {
 	if err != nil {
 		return estimateValues{}, false
 	}
-	v := estimateValues{factor: roundTo(ratio, 4), entries: []PlanEstimateEntry{}, anchor: idx, mirror: mirror}
+	v := estimateValues{factor: roundTo(ratio, 4), entries: []PlanEstimateEntry{}}
 	for _, j := range mirror {
 		v.entries = append(v.entries, scaleRow(m.Entries[j], v.factor))
 	}
@@ -122,18 +110,14 @@ func mirrorable(e PlanEntry) bool {
 	return !e.Gift && slices.Contains(planMirrorBases, e.Basis)
 }
 
-// scaleRow 按 §3.7 第 2、3 句由锚行生成推算的一行：其余字段照抄，sets_30d 与 amount_30d 乘 factor 后
-// 舍入到两位小数（锚行没有值时仍没有值）。
+// scaleRow 按 §3.7 第 2、3 句由锚行生成推算的一行：其余字段照抄，sets_30d 乘 factor 后舍入到两位小数
+// （为 null 时仍为 null）。
 func scaleRow(a PlanEntry, factor float64) PlanEstimateEntry {
-	scale := func(v *float64) *float64 {
-		if v == nil {
-			return nil
-		}
-		r := roundTo(*v*factor, 2)
-		return &r
-	}
 	row := a
-	row.Sets30d, row.Amount30d = scale(a.Sets30d), scale(a.Amount30d)
+	if a.Sets30d != nil {
+		r := roundTo(*a.Sets30d*factor, 2)
+		row.Sets30d = &r
+	}
 	return row
 }
 

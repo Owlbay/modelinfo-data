@@ -501,8 +501,8 @@ func planMeasurements(add func(string, string, ...any), p Plan, tierIDs map[stri
 }
 
 // planUsage 检查一轮实测的基准用量 usage（plan-project-price spec §2.1 校验 1、2）：模型不重复，
-// input、output 为正整数、cache_read 为非负整数（是否为整数由 Shape 检查）；usage 出现时，它的模型集合等于
-// 这一轮 comparison 为 matched 或 proxy 且 basis 不是 pending 的行的模型集合。usage 省略时不检查第 2 条。
+// input、output 为正整数、cache_read 为非负整数（是否为整数由 Shape 检查）；它的模型集合等于
+// 这一轮 comparison 为 matched 或 proxy 且 basis 不是 pending 的行的模型集合。
 // 跨文件的一致性（同一 suite、model 的用量相同）由 Load 检查。
 func planUsage(add func(string, string, ...any), at string, m PlanMeasurement) {
 	seen := map[string]bool{}
@@ -521,9 +521,6 @@ func planUsage(add func(string, string, ...any), at string, m PlanMeasurement) {
 		if u.Output <= 0 {
 			add(up+".output", "必须是正整数")
 		}
-	}
-	if m.Usage == nil {
-		return
 	}
 	want := map[string]bool{} // 需要用量的模型
 	var order []string        // 按在 entries 里首次出现的顺序
@@ -555,14 +552,13 @@ func hasAmount(e PlanEntry) bool {
 }
 
 // planEntry 检查一行实测自身的取值（第 9 条；与同一轮其他行有关的规则由 planMeasurements 检查）。
-// 行内约束即 spec §3.6 的约束表；amount_30d 是遗留字段（plan-project-price spec §2.2），可省略或为 null，
-// 有值时仍只能出现在「有」的那一种行上：
+// 行内约束即 spec §3.6 的约束表（金额一列已按 plan-project-price spec §2.2 删除）：
 //
-//	comparison          basis          sets_30d  amount_30d
-//	matched、proxy      非 pending     有        有、null 或省略
-//	matched、proxy      pending        null      null 或省略
-//	sets_only           非 pending     有        null 或省略
-//	partial             只能是 pending  null      null 或省略
+//	comparison          basis          sets_30d
+//	matched、proxy      非 pending     有
+//	matched、proxy      pending        null
+//	sets_only           非 pending     有
+//	partial             只能是 pending  null
 func planEntry(add func(string, string, ...any), path string, e PlanEntry) {
 	oneOf(add, path+".comparison", e.Comparison, PlanComparisons)
 	oneOf(add, path+".basis", e.Basis, PlanBases)
@@ -588,17 +584,12 @@ func planEntry(add func(string, string, ...any), path string, e PlanEntry) {
 	if !reCurrency.MatchString(e.Currency) {
 		add(path+".currency", "三位大写币种代码")
 	}
-	for _, f := range []struct {
-		name string
-		v    *float64
-	}{{"sets_30d", e.Sets30d}, {"amount_30d", e.Amount30d}} {
-		switch {
-		case f.v == nil:
-		case *f.v <= 0:
-			add(path+"."+f.name, "必须大于 0")
-		case !hasDecimals(*f.v, 2):
-			add(path+"."+f.name, "最多两位小数")
-		}
+	switch {
+	case e.Sets30d == nil:
+	case *e.Sets30d <= 0:
+		add(path+".sets_30d", "必须大于 0")
+	case !hasDecimals(*e.Sets30d, 2):
+		add(path+".sets_30d", "最多两位小数")
 	}
 
 	pending := e.Basis == "pending"
@@ -607,9 +598,6 @@ func planEntry(add func(string, string, ...any), path string, e PlanEntry) {
 		add(path+".sets_30d", "basis 为 pending（待核）时为 null")
 	case !pending && e.Sets30d == nil:
 		add(path+".sets_30d", "不能为 null（只有 basis 为 pending 时为 null）")
-	}
-	if !hasAmount(e) && e.Amount30d != nil {
-		add(path+".amount_30d", "只有 comparison 为 matched 或 proxy 且 basis 不是 pending 时有金额，这一行应为 null 或省略")
 	}
 	switch {
 	case e.Comparison == "partial" && !pending:
@@ -708,8 +696,7 @@ func planEstimates(add func(string, string, ...any), p Plan, tierIDs, measured m
 }
 
 // planEstimateRows 比较推算的各行与按 §3.7 三句规则由锚生成的结果（第 9a 条）：行数、顺序、照抄的字段，
-// factorOK 时再比较乘出来的 sets_30d 与 amount_30d（锚行没有 amount_30d 时这一行也不能有值；
-// 锚行有值时这一行必须等于复算值）。mirror 是锚那一轮要镜像的行的下标。
+// factorOK 时再比较乘出来的 sets_30d。mirror 是锚那一轮要镜像的行的下标。
 func planEstimateRows(add func(string, string, ...any), at string, e PlanEstimate, anchor *PlanMeasurement, mirror []int, factorOK bool) {
 	// 先报镜像了不该镜像的行：此时行数与顺序必然对不上，逐行比较只会产生一串连带的问题。
 	extra := false
@@ -754,17 +741,12 @@ func planEstimateRows(add func(string, string, ...any), at string, e PlanEstimat
 		if !factorOK {
 			continue
 		}
-		want := scaleRow(a, e.Factor)
-		for _, f := range []struct {
-			name             string
-			got, want, basis *float64
-		}{{"sets_30d", row.Sets30d, want.Sets30d, a.Sets30d}, {"amount_30d", row.Amount30d, want.Amount30d, a.Amount30d}} {
-			switch {
-			case f.want == nil && f.got != nil:
-				add(rp+"."+f.name, "锚行的 %s 为 null 或省略，这一行也应没有值%s", f.name, recalcHint)
-			case f.want != nil && (f.got == nil || math.Abs(*f.got-*f.want) > 1e-9):
-				add(rp+"."+f.name, "与复算值 %s 不符（锚行 %s × factor %s）%s", fmtNum(*f.want), fmtNum(*f.basis), fmtNum(e.Factor), recalcHint)
-			}
+		got, want := row.Sets30d, scaleRow(a, e.Factor).Sets30d
+		switch {
+		case want == nil && got != nil:
+			add(rp+".sets_30d", "锚行的 sets_30d 为 null，这一行也应为 null%s", recalcHint)
+		case want != nil && (got == nil || math.Abs(*got-*want) > 1e-9):
+			add(rp+".sets_30d", "与复算值 %s 不符（锚行 %s × factor %s）%s", fmtNum(*want), fmtNum(*a.Sets30d), fmtNum(e.Factor), recalcHint)
 		}
 	}
 }

@@ -257,9 +257,9 @@ const planFixture = `{
   {"tier": "tencentcloud-general-token-plan-lite", "measured_at": "2026-12-16", "suite": "2026-12-15", "method": "2026-12-18",
    "entries": [
      {"model": "deepseek-flash", "comparison": "matched", "state": "限时三折", "period": "高峰", "basis": "policy",
-      "starts": "2026-12-15", "ends": "2026-12-31T12:00", "gift": false, "caveat": null, "currency": "CNY", "sets_30d": 179.76, "amount_30d": 130.16},
+      "starts": "2026-12-15", "ends": "2026-12-31T12:00", "gift": false, "caveat": null, "currency": "CNY", "sets_30d": 179.76},
      {"model": "deepseek-flash", "comparison": "partial", "state": "待核", "period": "全天", "basis": "pending",
-      "starts": null, "ends": null, "gift": false, "caveat": null, "currency": "CNY", "sets_30d": null, "amount_30d": null}
+      "starts": null, "ends": null, "gift": false, "caveat": null, "currency": "CNY", "sets_30d": null}
    ],
    "usage": [{"model": "deepseek-flash", "input": 230780, "cache_read": 3674134, "output": 25140}]}
 ],
@@ -267,7 +267,7 @@ const planFixture = `{
   {"tier": "tencentcloud-general-token-plan-standard", "anchor": "tencentcloud-general-token-plan-lite", "basis": "quota_ratio",
    "factor": 2, "note": null, "entries": [
      {"model": "deepseek-flash", "comparison": "matched", "state": "限时三折", "period": "高峰", "basis": "policy",
-      "starts": "2026-12-15", "ends": "2026-12-31T12:00", "gift": false, "caveat": null, "currency": "CNY", "sets_30d": 359.52, "amount_30d": 260.32}
+      "starts": "2026-12-15", "ends": "2026-12-31T12:00", "gift": false, "caveat": null, "currency": "CNY", "sets_30d": 359.52}
    ]}
 ],
 "verified_at": "2026-12-17",
@@ -289,13 +289,10 @@ func TestPlanFixtureAccepted(t *testing.T) {
 	}
 }
 
-// usage 与 amount_30d 都可省略：两者同时接受。
-func TestPlanOptionalFieldsAccepted(t *testing.T) {
+// 样例的合法变体：schema 与 Go 校验都接受。
+func TestPlanVariantsAccepted(t *testing.T) {
 	s := load(t, model.KindPlan)
 	for _, c := range []struct{ name, from, to string }{
-		{"实测省略 usage", `],
-   "usage": [{"model": "deepseek-flash", "input": 230780, "cache_read": 3674134, "output": 25140}]}`, `]}`},
-		{"实测行省略 amount_30d", `"sets_30d": null, "amount_30d": null}`, `"sets_30d": null}`},
 		{"usage 的 cache_read 为 0", `"cache_read": 3674134`, `"cache_read": 0`},
 	} {
 		doc := strings.Replace(planFixture, c.from, c.to, 1)
@@ -353,8 +350,9 @@ func TestBrokenPlansRejectedByBoth(t *testing.T) {
 		{"ends 带秒", `"ends": "2026-12-31T12:00"`, `"ends": "2026-12-31T12:00:00"`},
 		{"gift 类型", `"gift": false`, `"gift": "no"`},
 		{"套数为 0", `"sets_30d": 179.76`, `"sets_30d": 0`},
-		{"金额为负", `"amount_30d": 130.16`, `"amount_30d": -130.16`},
 		{"state 为空", `"state": "限时三折"`, `"state": ""`},
+		{"实测缺 usage", `],
+   "usage": [{"model": "deepseek-flash", "input": 230780, "cache_read": 3674134, "output": 25140}]}`, `]}`},
 		{"usage 为 null", `"usage": [`, `"usage": null, "x": [`},
 		{"usage input 为小数", `"input": 230780`, `"input": 230780.5`},
 		{"usage input 为 0", `"input": 230780`, `"input": 0`},
@@ -366,8 +364,8 @@ func TestBrokenPlansRejectedByBoth(t *testing.T) {
 		{"推算 basis 取值", `"basis": "quota_ratio"`, `"basis": "ratio"`},
 		{"推算行旧写法", `"factor": 2, "note": null, "entries": [
      {"model": "deepseek-flash", "comparison": "matched", "state": "限时三折", "period": "高峰", "basis": "policy",
-      "starts": "2026-12-15", "ends": "2026-12-31T12:00", "gift": false, "caveat": null, "currency": "CNY", "sets_30d": 359.52, "amount_30d": 260.32}`,
-			`"factor": 2, "note": null, "entries": [{"model": "deepseek-flash", "currency": "CNY", "amount_30d": 260.32}`},
+      "starts": "2026-12-15", "ends": "2026-12-31T12:00", "gift": false, "caveat": null, "currency": "CNY", "sets_30d": 359.52}`,
+			`"factor": 2, "note": null, "entries": [{"model": "deepseek-flash", "currency": "CNY", "sets_30d": 359.52}`},
 		{"来源为空", `"sources": [
   {"title": "腾讯云：个人及Hy积分价", "url": "https://cloud.tencent.com/document/product/1823/133811", "retrieved_at": "2026-12-15"}
 ]`, `"sources": []`},
