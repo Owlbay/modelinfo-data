@@ -1,0 +1,84 @@
+{
+  "id": "hy-image-v3.5",
+  "object": "model",
+  "created": null,
+  "owned_by": "tencent",
+  "name": "Hy-Image-3.5",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "image",
+      "input": null,
+      "output": 0.15,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Tencent Hunyuan image generation and editing model on TokenHub: text-to-image, reference-based image-to-image, local editing, image sets and transparent images, up to 2K. Standard image 0.15 CNY (1K) or 0.20 CNY (2K); transparent image 0.225 CNY (1K) or 0.30 CNY (2K).",
+    "docs": "https://cloud.tencent.com/document/product/1823/135745",
+    "verified_at": "2026-12-21"
+  },
+  "providers": [
+    {
+      "id": "tencent",
+      "model": "hy-image-v3.5",
+      "base_url": "https://tokenhub.tencentmaas.com",
+      "endpoints": {
+        "images": "POST /v1/wand/hunyuan-image/generation"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "TokenHub 上的腾讯混元图像生成与编辑模型，支持文生图、参考生图、局部编辑、组图和透明图，最高 2K。标准图 1K 每张 0.15 元、2K 每张 0.20 元；透明图 1K 每张 0.225 元、2K 每张 0.30 元。"
+    }
+  },
+  "sources": [
+    {
+      "title": "模型列表 | 腾讯云 TokenHub（Hy-Image-3.5，hy-image-v3.5）",
+      "url": "https://cloud.tencent.com/document/product/1823/130051",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "模型定价 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/130055",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Hy 生图调用指南 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/135745",
+      "retrieved_at": "2026-12-21"
+    }
+  ]
+}
