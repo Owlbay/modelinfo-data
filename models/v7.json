@@ -1,0 +1,92 @@
+{
+  "id": "v7",
+  "object": "model",
+  "created": 1797292800,
+  "owned_by": "pixverse",
+  "name": "PixVerse V7",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-15",
+    "knowledge_cutoff": null,
+    "description": "Multimodal video generation up to 60 seconds and 2K, with optional audio.",
+    "docs": "https://docs.platform.pixverse.ai/model-capability-map-2394982m0",
+    "verified_at": "2026-12-16"
+  },
+  "providers": [
+    {
+      "id": "pixverse",
+      "model": "v7",
+      "base_url": "https://app-api.pixverse.ai/openapi/v2",
+      "endpoints": {
+        "video": "POST /video/text/generate"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "多模态视频生成模型，最长 60 秒、最高 2K，可选音频。"
+    }
+  },
+  "sources": [
+    {
+      "title": "PixVerse Unveils V7（Product Update, December 15, 2026）| PixVerse",
+      "url": "https://pixverse.ai/en/blog/pixverse-unveils-v7",
+      "retrieved_at": "2026-12-16"
+    },
+    {
+      "title": "Model Capability Map（V7：Multimodal video generation up to 60 seconds and 2K, with optional audio）| PixVerse Platform Docs",
+      "url": "https://docs.platform.pixverse.ai/model-capability-map-2394982m0",
+      "retrieved_at": "2026-12-16"
+    },
+    {
+      "title": "Text-to-Video（model: v7；POST /openapi/v2/video/text/generate）| PixVerse Platform Docs",
+      "url": "https://docs.platform.pixverse.ai/text-to-video-13016634e0",
+      "retrieved_at": "2026-12-16"
+    },
+    {
+      "title": "Image-to-Video and Video Templates（model: v7；POST /openapi/v2/video/img/generate）| PixVerse Platform Docs",
+      "url": "https://docs.platform.pixverse.ai/image-to-video-and-video-templates-13016633e0",
+      "retrieved_at": "2026-12-16"
+    },
+    {
+      "title": "Reference-to-Video (Fusion)（model: v7；V7 audio-only requests supported）| PixVerse Platform Docs",
+      "url": "https://docs.platform.pixverse.ai/reference-to-video-fusion-43051214e0",
+      "retrieved_at": "2026-12-16"
+    },
+    {
+      "title": "PixVerse API Pricing（V7：8/16/32/60 credits per second at 480p/720p/1080p/2K，225 credits = USD 1；USD 为近似参考值，prices 留空，沿用仓库其他 PixVerse 条目写法）",
+      "url": "https://docs.platform.pixverse.ai/pixverse-api-pricing-2394995m0",
+      "retrieved_at": "2026-12-16"
+    }
+  ]
+}
