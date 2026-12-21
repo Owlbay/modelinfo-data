@@ -1,0 +1,95 @@
+{
+  "id": "kling-4.0-flash",
+  "object": "model",
+  "created": 1793750400,
+  "owned_by": "kuaishou",
+  "name": "Kling 4.0 Flash",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.094,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-04",
+    "knowledge_cutoff": null,
+    "description": "Kling 4.0 Flash video model with native video generation from 3 to 20 seconds at 720p, supporting text-to-video, image-to-video, and Omni reference-to-video.",
+    "docs": "https://kling.ai/document-api/api/video/4-0-flash/text-to-video",
+    "verified_at": "2026-12-21"
+  },
+  "providers": [
+    {
+      "id": "kling",
+      "model": "kling-4.0-flash",
+      "base_url": "https://api-singapore.klingai.com",
+      "endpoints": {
+        "video": "POST /text-to-video/kling-4.0-flash"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Kling 4.0 Flash 视频模型，支持 720p 下 3 至 20 秒的原生视频生成，支持文生视频、图生视频和 Omni 参考生视频。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Kling AI API Updates (2026-11-04)",
+      "url": "https://kling.ai/document-api/updates/api.md",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Kling API Pricing - Video",
+      "url": "https://kling.ai/document-api/pricing/base/video.md",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Kling 4.0 Flash Text to Video API",
+      "url": "https://kling.ai/document-api/api/video/4-0-flash/text-to-video.md",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Kling 4.0 Flash Image to Video API",
+      "url": "https://kling.ai/document-api/api/video/4-0-flash/image-to-video.md",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Kling 4.0 Flash Omni Video Generation API",
+      "url": "https://kling.ai/document-api/api/video/4-0-flash/video-omni.md",
+      "retrieved_at": "2026-12-21"
+    }
+  ]
+}
