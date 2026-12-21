@@ -1,0 +1,88 @@
+{
+  "id": "muse-realtime-voice-1.0",
+  "object": "model",
+  "created": 1797465600,
+  "owned_by": "meta",
+  "name": "Muse Realtime Voice 1.0",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "input": 0.02,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-17",
+    "knowledge_cutoff": null,
+    "description": "Meta's speech-to-speech model for live spoken conversation over a WebSocket, with client-side or server-side delegation to an agent. Billed by connected session time at $0.02 per minute; delegated model usage is billed separately.",
+    "docs": "https://dev.meta.ai/docs/muse-realtime-voice",
+    "verified_at": "2026-12-21"
+  },
+  "providers": [
+    {
+      "id": "meta",
+      "model": "muse-realtime-voice-1.0",
+      "base_url": "wss://api.meta.ai",
+      "endpoints": {
+        "realtime": "WS /v1/voice/realtime"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Meta 的语音到语音模型，通过 WebSocket 进行实时语音对话，可将任务委托给客户端或服务端的智能体。按连接的会话时长每分钟 $0.02 计费，委托模型的用量另行计费。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Speech to speech with Muse Realtime Voice | Meta Model API",
+      "url": "https://dev.meta.ai/docs/muse-realtime-voice",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Models | Meta Model API",
+      "url": "https://dev.meta.ai/docs/models",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Pricing and rate limits | Meta Model API",
+      "url": "https://dev.meta.ai/docs/pricing-rate-limits",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Muse Realtime Voice: Give a voice to your agent | Meta for Developers (Dec 17, 2026)",
+      "url": "https://developer.meta.com/ai/resources/blog/introducing-muse-realtime-voice",
+      "retrieved_at": "2026-12-21"
+    }
+  ]
+}
