@@ -1,0 +1,100 @@
+{
+  "id": "qwen3-livetranslate-flash",
+  "object": "model",
+  "created": 1764720000,
+  "owned_by": "alibaba",
+  "name": "Qwen3-LiveTranslate-Flash",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "dashscope-sdk-official"
+    ]
+  },
+  "limits": {
+    "context": 53248,
+    "input": 49152,
+    "output": 4096
+  },
+  "modalities": {
+    "input": [
+      "audio",
+      "video"
+    ],
+    "output": [
+      "text",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2025-12-03",
+    "knowledge_cutoff": null,
+    "description": "千问3-LiveTranslate-Flash 是音视频翻译模型，支持 18 种语言（包括中文、英文、俄文、法文等）互译，可结合视觉上下文提升翻译准确性，并输出文本与语音。按输入和输出 Token 计费，且不同模态单价不同：华北2（北京）输入音频 10 元、输入图片 4 元、输出文本 10 元、输出音频 40 元/百万 Token；无法用单一输入价和输出价表达，因此价格留空。",
+    "docs": "https://help.aliyun.com/zh/model-studio/qwen3-livetranslate-flash",
+    "verified_at": "2026-12-21"
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "qwen3-livetranslate-flash",
+      "base_url": "https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com",
+      "endpoints": {
+        "chat": "POST /compatible-mode/v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "qwen3-livetranslate-flash-2025-12-01"
+  ],
+  "translations": {
+    "en": {
+      "description": "Qwen3-LiveTranslate-Flash is an audio and video translation model that translates among 18 languages (including Chinese, English, Russian and French), can use visual context to improve translation accuracy, and outputs text and speech. Billed by input and output tokens with different rates per modality: in China (Beijing), input audio 10 CNY, input image 4 CNY, output text 10 CNY and output audio 40 CNY per 1M tokens; this cannot be expressed with a single input and output price, so prices are left empty."
+    }
+  },
+  "sources": [
+    {
+      "title": "音视频文件翻译模型 qwen3-livetranslate-flash 使用方法与限制",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen3-livetranslate-flash",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "模型发布动态 | 阿里云百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "模型价格 | 阿里云百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Model pricing | Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "SDK support — openai (api.sdk only)",
+      "url": "https://github.com/openai/openai-node",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "SDK support — @ai-sdk/openai (api.sdk only)",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/openai",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "SDK support — dashscope-sdk-official (api.sdk only)",
+      "url": "https://github.com/dashscope/dashscope-sdk-nodejs",
+      "retrieved_at": "2026-12-21"
+    }
+  ]
+}
