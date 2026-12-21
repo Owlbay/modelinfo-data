@@ -1,0 +1,91 @@
+{
+  "id": "muse-video-2.0",
+  "object": "model",
+  "created": 1797292800,
+  "owned_by": "meta",
+  "name": "Muse Video 2.0",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": 0.08,
+      "output": 0.08,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-15",
+    "knowledge_cutoff": null,
+    "description": "Muse Video 2 generates video with audio from a text prompt and reference images, video and audio.",
+    "docs": "https://dev.meta.ai/docs/muse-video",
+    "verified_at": "2026-12-21"
+  },
+  "providers": [
+    {
+      "id": "meta",
+      "model": "muse-video-2.0",
+      "base_url": "https://api.meta.ai/v1",
+      "endpoints": {
+        "video": "POST /videos"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Muse Video 2 可根据文本提示及参考图片、视频和音频生成带音频的视频。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Video generation with Muse Video 2 | Meta Model API",
+      "url": "https://dev.meta.ai/docs/muse-video",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Models | Meta Model API",
+      "url": "https://dev.meta.ai/docs/models",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Pricing and rate limits | Meta Model API",
+      "url": "https://dev.meta.ai/docs/pricing-rate-limits",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Start creating with Muse Image 2 and Muse Video 2 | Meta for Developers (Dec 15, 2026)",
+      "url": "https://dev.meta.ai/resources/blog/build-with-muse-image-2-and-muse-video-2",
+      "retrieved_at": "2026-12-21"
+    }
+  ]
+}

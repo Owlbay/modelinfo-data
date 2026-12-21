@@ -1,0 +1,89 @@
+{
+  "id": "muse-image-2.0",
+  "object": "model",
+  "created": 1797292800,
+  "owned_by": "meta",
+  "name": "Muse Image 2.0",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.01,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-15",
+    "knowledge_cutoff": null,
+    "description": "Muse Image 2 is Meta's most capable image generation model.",
+    "docs": "https://dev.meta.ai/docs/muse-image",
+    "verified_at": "2026-12-21"
+  },
+  "providers": [
+    {
+      "id": "meta",
+      "model": "muse-image-2.0",
+      "base_url": "https://api.meta.ai/v1",
+      "endpoints": {
+        "images": "POST /images/generations"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Muse Image 2 是 Meta 能力最强的图像生成模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Image generation with Muse Image | Meta Model API",
+      "url": "https://dev.meta.ai/docs/muse-image",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Models | Meta Model API",
+      "url": "https://dev.meta.ai/docs/models",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Pricing and rate limits | Meta Model API",
+      "url": "https://dev.meta.ai/docs/pricing-rate-limits",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Start creating with Muse Image 2 and Muse Video 2 | Meta for Developers (Dec 15, 2026)",
+      "url": "https://dev.meta.ai/resources/blog/build-with-muse-image-2-and-muse-video-2",
+      "retrieved_at": "2026-12-21"
+    }
+  ]
+}

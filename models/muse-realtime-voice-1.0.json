@@ -1,0 +1,90 @@
+{
+  "id": "muse-realtime-voice-1.0",
+  "object": "model",
+  "created": 1797465600,
+  "owned_by": "meta",
+  "name": "Muse Realtime Voice 1.0",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio",
+      "text"
+    ],
+    "output": [
+      "audio",
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "input": 0.02,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-17",
+    "knowledge_cutoff": null,
+    "description": "Muse Realtime Voice is Meta's speech-to-speech model on Meta Model API, built for natural conversation in agentic settings.",
+    "docs": "https://dev.meta.ai/docs/muse-realtime-voice",
+    "verified_at": "2026-12-21"
+  },
+  "providers": [
+    {
+      "id": "meta",
+      "model": "muse-realtime-voice-1.0",
+      "base_url": "wss://api.meta.ai",
+      "endpoints": {
+        "realtime": "WS /v1/voice/realtime"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Muse Realtime Voice 是 Meta Model API 上的语音到语音模型，专为智能体场景中的自然对话打造。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Speech to speech with Muse Realtime Voice | Meta Model API",
+      "url": "https://dev.meta.ai/docs/muse-realtime-voice",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Models | Meta Model API",
+      "url": "https://dev.meta.ai/docs/models",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Pricing and rate limits | Meta Model API",
+      "url": "https://dev.meta.ai/docs/pricing-rate-limits",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Muse Realtime Voice: Give a voice to your agent | Meta for Developers (Dec 17, 2026)",
+      "url": "https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice",
+      "retrieved_at": "2026-12-21"
+    }
+  ]
+}
