@@ -10,7 +10,7 @@
 - 数据公开两样：每行的 30 天套数 `N`（`sets_30d`）与每轮的基准一套 Token 用量（`usage`）。API 等价金额不在数据里，由使用方按 `models/<id>.json` 的 `prices[]` 现算（§2），随模型改价变化。
 - 只公开方法与汇总结果。基准侧（原厂直连）每套三项 Token 用量以 `usage` 公开；题目、指令、脚本、测量环境、逐请求记录、套餐侧用量与质检都不公开，本文只写原则与公式。
 
-> English summary: this document defines how the measured values in `plans/*.json` (`measurements[]`, `estimates[]`) are produced and published, and is the authoritative, versioned source for the parameters consumers use to derive API-equivalent amounts, million-token figures, official conversions, multipliers, anomaly flags, confidence levels and the headline value used for comparison. The data publishes two things: the number of fixed three-task suites a plan can run in 30 days (`N`, `sets_30d`) and, per measurement round, the tokens one suite used on the model's own API (`usage`: uncached input including cache writes, cache reads, output). Consumers compute the 30-day API-equivalent amount as `N × Σ(usage_k × standard price_k) ÷ 10⁶` from the model's registered standard price in `models/<id>.json`, so amounts follow price changes; vendor off-peak discounts, tiered prices and separately priced explicit caching are not modelled, while the plan's own time-of-day rules are reflected in `N`. Million tokens = `N × (sum of the three usage items) ÷ 10⁶`. There is a single usage mix for official conversions. `amount_30d` is a legacy field (computed at the vendor cost at measurement time) that consumers should not read; it is removed in the next format version. `measurements[].method` refers to a version listed in the changelog at the end.
+> English summary: this document defines how the measured values in `plans/*.json` (`measurements[]`, `estimates[]`) are produced and published, and is the authoritative, versioned source for the parameters consumers use to derive API-equivalent amounts, million-token figures, official conversions, multipliers, anomaly flags, confidence levels and the headline value used for comparison. The data publishes two things: the number of fixed three-task suites a plan can run in 30 days (`N`, `sets_30d`) and, per measurement round, the tokens one suite used on the model's own API (`usage`: uncached input including cache writes, cache reads, output). Consumers compute the 30-day API-equivalent amount as `N × Σ(usage_k × standard price_k) ÷ 10⁶` from the model's registered standard price in `models/<id>.json`, so amounts follow price changes; vendor off-peak discounts, tiered prices and separately priced explicit caching are not modelled, while the plan's own time-of-day rules are reflected in `N`. Million tokens = `N × (sum of the three usage items) ÷ 10⁶`. There is a single usage mix for official conversions. `measurements[].method` refers to a version listed in the changelog at the end.
 
 ## 1. 比什么
 
@@ -179,7 +179,6 @@ usage.output     = 输出（含推理输出）
 | `caveat` | 不据此排高低的原因类别：`version_unverified` 模型版本未核实 · `env_diff` 测量环境与原厂基准不同 · `small_sample` 有效样本有限；`null` 表示没有 |
 | `currency` | 套餐计价币种，也是折算金额所用登记价的币种（§2）；同一轮各行相同 |
 | `sets_30d` | `N`：30 天可跑的套数（§2），两位小数 |
-| `amount_30d` | 遗留字段：按测量时引用的原厂成本算好的金额，与按登记标准价现算的金额不是同一口径。使用方不应读取，下一版格式删除 |
 
 `comparison` 的四个取值（「金额」指使用方按 §2 现算的金额）：
 
@@ -209,7 +208,7 @@ usage.output     = 输出（含推理输出）
 
 1. **镜像哪些行**：锚那一轮里 `basis` 为 `policy`、`observed`、`conditional` 且 `gift = false` 的行，按原顺序一行对一行。对照、预告、待核与含赠的行不镜像：赠送额度随档位变、不随额度比例变，对照与预告不是当前口径。这条规则不看日期。
 2. **照抄的字段**：`model`、`comparison`、`state`、`period`、`basis`、`starts`、`ends`、`gift`、`currency`。
-3. **乘比值的字段**：`sets_30d` = 锚行 `sets_30d` × `factor`，保留两位小数。遗留字段 `amount_30d` 在锚行有值时同样乘 `factor`，否则为 `null`。
+3. **乘比值的字段**：`sets_30d` = 锚行 `sets_30d` × `factor`，保留两位小数。
 
 推算不带 `usage`：推算行的金额与百万 Token 用锚那一轮的 `usage` 按 §2 现算。
 
@@ -298,6 +297,6 @@ Token 额度：    eff30 ÷ 10⁶ × B        eff30 ÷ 10⁶
 
 | 版本 | 改了什么 | 影响：测量方法 / 金额口径 / 派生参数 |
 |---|---|---|
-| 2026-12-20 | 金额口径改为使用方按登记标准价现算：30 天同题 API 等价金额 = `N × Σ(usage_k × 登记标准价_k) ÷ 10⁶`，数据公开每轮的基准一套三项 Token 用量 `usage`（缓存写入计入未命中输入；`proxy` 行用被借用版本的用量、本模型的登记价），`amount_30d` 成为遗留字段；金额只用标准价，不计原厂分时折扣、阶梯价与显式缓存另计价，删去「原厂单独半价」一条；新增百万 Token 的定义（实测、推算与三种官方换算）；用量结构只留一种；金额额度换算也要求登记价；主值比较使用方算出的金额，缺登记价的行不出金额；公开范围加入基准侧三项用量 | 金额口径、派生参数 |
+| 2026-12-20 | 金额口径改为使用方按登记标准价现算：30 天同题 API 等价金额 = `N × Σ(usage_k × 登记标准价_k) ÷ 10⁶`，数据公开每轮的基准一套三项 Token 用量 `usage`（缓存写入计入未命中输入；`proxy` 行用被借用版本的用量、本模型的登记价），原先入库的 30 天金额字段（按测量时引用的原厂成本算好）成为遗留字段（补注：数据格式 v0.6.0 起从格式与全部数据文件删除）；金额只用标准价，不计原厂分时折扣、阶梯价与显式缓存另计价，删去「原厂单独半价」一条；新增百万 Token 的定义（实测、推算与三种官方换算）；用量结构只留一种；金额额度换算也要求登记价；主值比较使用方算出的金额，缺登记价的行不出金额；公开范围加入基准侧三项用量 | 金额口径、派生参数 |
 | 2026-12-18 | 按内部评测库的方法重写：测量口径改为「原厂一套成本 × 30 天套数」（`B₀ × N`，一套为三道同题）；数据改为按计费状态与适用时段分行，每行带 `comparison`、`basis`、起止、`gift`，每轮带题目版本 `suite`；质检与发布门槛按三题一套重写；新增「主值规则」参数。其余派生参数的数值不变；同日补充：整数百分比时估算 `p` 的算法与取整上下界、实测行 `caveat` | 测量方法、派生参数 |
 | 2026-12-17 | 首版：算法、测量方法原则、发布门槛与标记、字段对应、可信度层级、方法参数（用量结构 `agent` 与无缓存对话两种、未公布缓存扣费的处理、原厂无缓存命中价的处理、标准与限时扣费行、异常阈值与连带范围、年付折月、45 天） | 测量方法、派生参数 |

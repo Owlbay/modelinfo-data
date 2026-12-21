@@ -673,7 +673,7 @@
       }
     },
     "entry": {
-      "description": "一行实测：一个（模型, 计费状态, 适用时段）的 30 天套数与等价金额；由评测库导出，不手写。各行假设独占额度，不能相加 / One measured row per (model, billing state, period); exported from the evaluation ledger, never hand-edited.",
+      "description": "一行实测：一个（模型, 计费状态, 适用时段）的 30 天套数；由评测库导出，不手写。各行假设独占额度，不能相加 / One measured row per (model, billing state, period); exported from the evaluation ledger, never hand-edited.",
       "type": "object",
       "additionalProperties": false,
       "required": [
@@ -766,14 +766,6 @@
             "null"
           ],
           "exclusiveMinimum": 0
-        },
-        "amount_30d": {
-          "description": "遗留字段，可省略：按测量时原厂成本算的 30 天金额，使用方不应读取，下一版删除；API 等价金额由使用方按 usage 与模型登记价现算。有值时大于 0、最多两位小数，且只能出现在 comparison 为 matched 或 proxy、basis 不是 pending 的行 / Legacy, optional: 30-day amount at the vendor cost of the measurement time; consumers should not read it, it will be removed. When present, only on matched or proxy rows that are not pending.",
-          "type": [
-            "number",
-            "null"
-          ],
-          "exclusiveMinimum": 0
         }
       }
     },
@@ -786,7 +778,8 @@
         "measured_at",
         "suite",
         "method",
-        "entries"
+        "entries",
+        "usage"
       ],
       "properties": {
         "tier": {
@@ -818,7 +811,7 @@
           }
         },
         "usage": {
-          "description": "可省略。这一轮折算金额所用的原厂基准跑完一套（三题）的 Token 用量：每个有 comparison 为 matched 或 proxy 且 basis 不是 pending 的行的模型恰好一项，顺序为该模型在 entries 里首次出现的顺序；同一（suite, model）在全部文件里相同 / Optional. Vendor-baseline token usage of one task set, one item per model that has a matched or proxy row that is not pending.",
+          "description": "这一轮折算金额所用的原厂基准跑完一套（三题）的 Token 用量：每个有 comparison 为 matched 或 proxy 且 basis 不是 pending 的行的模型恰好一项，顺序为该模型在 entries 里首次出现的顺序，没有这样的行时为 []；同一（suite, model）在全部文件里相同 / Vendor-baseline token usage of one task set, one item per model that has a matched or proxy row that is not pending; [] when there is none.",
           "type": "array",
           "items": {
             "$ref": "#/definitions/usage"
@@ -902,7 +895,7 @@
           "pattern": "\\S"
         },
         "entries": {
-          "description": "由锚生成：镜像锚那一轮 basis 为 policy、observed、conditional 且 gift 为 false 的行，sets_30d 乘 factor（锚行有 amount_30d 时它也乘 factor），其余照抄 / Rows mirrored from the anchor run and scaled by factor.",
+          "description": "由锚生成：镜像锚那一轮 basis 为 policy、observed、conditional 且 gift 为 false 的行，sets_30d 乘 factor，其余照抄 / Rows mirrored from the anchor run and scaled by factor.",
           "type": "array",
           "minItems": 1,
           "items": {

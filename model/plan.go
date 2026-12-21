@@ -121,7 +121,7 @@ type PlanMeasurement struct {
 	Suite      string      `json:"suite"`       // 题库版本（日期），不晚于 measured_at
 	Method     string      `json:"method"`      // 公开方法文档 docs/plan-quota.md 的版本
 	Entries    []PlanEntry `json:"entries"`
-	Usage      []PlanUsage `json:"usage,omitempty"` // 基准一套的 Token 用量；可省略（缺失时不校验与行的对应）
+	Usage      []PlanUsage `json:"usage"` // 基准一套的 Token 用量
 }
 
 // PlanUsage 是一轮实测里一个模型的原厂基准跑完一套（三题）的 Token 用量，只取决于（题库版本, 基准模型）。
@@ -134,7 +134,7 @@ type PlanUsage struct {
 	Output    int64  `json:"output"`     // 输出 Token，正整数
 }
 
-// PlanEntry 是一轮实测中的一行：一个（模型, 计费状态, 适用时段）的 30 天套数与等价金额。
+// PlanEntry 是一轮实测中的一行：一个（模型, 计费状态, 适用时段）的 30 天套数。
 // 各行假设独占额度，不能相加；哪一行参与比较由消费方按 basis、gift、起止日期决定。
 type PlanEntry struct {
 	Model      string   `json:"model"`
@@ -147,8 +147,7 @@ type PlanEntry struct {
 	Gift       bool     `json:"gift"`       // 是否计入限时加赠的额度
 	Caveat     *string  `json:"caveat"`     // 不据此排高低的原因类别，见 PlanCaveats；null 为没有
 	Currency   string   `json:"currency"`
-	Sets30d    *float64 `json:"sets_30d"`             // 30 天套数；basis 为 pending 时为 null
-	Amount30d  *float64 `json:"amount_30d,omitempty"` // 遗留字段：按测量时原厂成本的 30 天金额；可省略或为 null，有值时只能是 matched、proxy 且非 pending 的行
+	Sets30d    *float64 `json:"sets_30d"` // 30 天套数；basis 为 pending 时为 null
 }
 
 // PlanEstimate 是一个没有实测的档位，以同产品一个已实测档位为锚、按 30 天有效额度之比推算（推算层）。
@@ -162,7 +161,7 @@ type PlanEstimate struct {
 	Entries []PlanEstimateEntry `json:"entries"`
 }
 
-// PlanEstimateEntry 是推算的一行，与实测行同形：镜像锚那一轮的一行，sets_30d 乘 factor；锚行有 amount_30d 时它也乘 factor。
+// PlanEstimateEntry 是推算的一行，与实测行同形：镜像锚那一轮的一行，sets_30d 乘 factor。
 type PlanEstimateEntry = PlanEntry
 
 // DecodePlan 严格解析一个套餐文档：未知字段、JSON 之后的多余内容都报错（重复键由 CheckPlan 的语法检查报告）。

@@ -58,22 +58,25 @@ const planDoc = `{
   {"tier": "tencentcloud-general-token-plan-lite", "measured_at": "2026-12-17", "suite": "2026-12-15", "method": "2026-12-15",
    "entries": [
      {"model": "deepseek-flash", "comparison": "matched", "state": "限时三折", "period": "高峰", "basis": "policy",
-      "starts": "2026-12-15", "ends": "2026-12-31T12:00", "gift": false, "caveat": null, "currency": "CNY", "sets_30d": 179.76, "amount_30d": 130.16},
+      "starts": "2026-12-15", "ends": "2026-12-31T12:00", "gift": false, "caveat": null, "currency": "CNY", "sets_30d": 179.76},
      {"model": "deepseek-flash", "comparison": "matched", "state": "常规", "period": "高峰", "basis": "policy",
-      "starts": null, "ends": null, "gift": false, "caveat": null, "currency": "CNY", "sets_30d": 53.93, "amount_30d": 39.05},
+      "starts": null, "ends": null, "gift": false, "caveat": null, "currency": "CNY", "sets_30d": 53.93},
      {"model": "deepseek-flash", "comparison": "matched", "state": "含赠", "period": "全天", "basis": "policy",
-      "starts": "2026-12-15", "ends": "2026-12-31", "gift": true, "caveat": null, "currency": "CNY", "sets_30d": 80.9, "amount_30d": 58.58},
+      "starts": "2026-12-15", "ends": "2026-12-31", "gift": true, "caveat": null, "currency": "CNY", "sets_30d": 80.9},
      {"model": "deepseek-flash", "comparison": "matched", "state": "无活动", "period": "全天", "basis": "comparison",
-      "starts": null, "ends": null, "gift": false, "caveat": null, "currency": "CNY", "sets_30d": 53.93, "amount_30d": 39.05}
+      "starts": null, "ends": null, "gift": false, "caveat": null, "currency": "CNY", "sets_30d": 53.93}
+   ],
+   "usage": [
+     {"model": "deepseek-flash", "input": 230780, "cache_read": 3674134, "output": 25140}
    ]}
 ],
 "estimates": [
   {"tier": "tencentcloud-general-token-plan-standard", "anchor": "tencentcloud-general-token-plan-lite", "basis": "quota_ratio",
    "factor": 2, "note": null, "entries": [
      {"model": "deepseek-flash", "comparison": "matched", "state": "限时三折", "period": "高峰", "basis": "policy",
-      "starts": "2026-12-15", "ends": "2026-12-31T12:00", "gift": false, "caveat": null, "currency": "CNY", "sets_30d": 359.52, "amount_30d": 260.32},
+      "starts": "2026-12-15", "ends": "2026-12-31T12:00", "gift": false, "caveat": null, "currency": "CNY", "sets_30d": 359.52},
      {"model": "deepseek-flash", "comparison": "matched", "state": "常规", "period": "高峰", "basis": "policy",
-      "starts": null, "ends": null, "gift": false, "caveat": null, "currency": "CNY", "sets_30d": 107.86, "amount_30d": 78.1}
+      "starts": null, "ends": null, "gift": false, "caveat": null, "currency": "CNY", "sets_30d": 107.86}
    ]}
 ],
 "verified_at": "2026-12-17",
@@ -117,13 +120,16 @@ func TestPlanFixtureValid(t *testing.T) {
 		t.Errorf("实测解码不对：%+v", m)
 	}
 	if e := p.Measurements[0].Entries[0]; e.State != "限时三折" || e.Ends == nil || *e.Ends != "2026-12-31T12:00" ||
-		e.Sets30d == nil || *e.Sets30d != 179.76 || e.Amount30d == nil || *e.Amount30d != 130.16 {
+		e.Sets30d == nil || *e.Sets30d != 179.76 {
 		t.Errorf("实测行解码不对：%+v", e)
 	}
 	if e := p.Measurements[0].Entries[1]; e.Starts != nil || e.Ends != nil || e.Gift {
 		t.Errorf("starts、ends 应为 null，gift 应为 false：%+v", e)
 	}
-	if es := p.Estimates[0]; es.Factor != 2 || len(es.Entries) != 2 || *es.Entries[1].Amount30d != 78.1 {
+	if m := p.Measurements[0]; len(m.Usage) != 1 || m.Usage[0] != baseUsage()[0] {
+		t.Errorf("usage 解码不对：%+v", m.Usage)
+	}
+	if es := p.Estimates[0]; es.Factor != 2 || len(es.Entries) != 2 || *es.Entries[1].Sets30d != 107.86 {
 		t.Errorf("推算解码不对：%+v", es)
 	}
 
@@ -188,17 +194,16 @@ func TestPlanShape(t *testing.T) {
 			t.Errorf("%s：应报 %q，得到 %v", c.name, c.want, err)
 		}
 	}
-	// 基准用量 usage：可省略；出现时形状按 PlanUsage 检查
-	withUsage := string(planWithUsage(t))
-	if _, _, err := CheckPlan([]byte(withUsage), nil); err != nil {
-		t.Fatalf("带 usage 的样例应通过：%v", err)
-	}
+	// 基准用量 usage：必填，形状按 PlanUsage 检查
+	withUsage := raw
 	for _, c := range []struct{ name, from, to, want string }{
 		{"usage input 为小数", `"input": 230780`, `"input": 230780.5`, "measurements[0].usage[0].input：应为整数"},
 		{"usage cache_read 为字符串", `"cache_read": 3674134`, `"cache_read": "3674134"`, "measurements[0].usage[0].cache_read：应为整数"},
 		{"usage 为 null", `"usage": [`, `"usage": null, "x": [`, "measurements[0].usage：应为数组"},
 		{"usage 未知字段", `"output": 25140`, `"output": 25140, "cache_write": 0`, "measurements[0].usage[0].cache_write：未知字段"},
 		{"usage 缺字段", "          \"cache_read\": 3674134,\n", "", "measurements[0].usage[0]：缺少字段 cache_read"},
+		{"实测缺 usage", "      ],\n      \"usage\": [\n        {\n          \"model\": \"deepseek-flash\",\n          \"input\": 230780,\n" +
+			"          \"cache_read\": 3674134,\n          \"output\": 25140\n        }\n      ]\n", "      ]\n", "measurements[0]：缺少字段 usage"},
 	} {
 		doc := strings.Replace(withUsage, c.from, c.to, 1)
 		if doc == withUsage {
@@ -378,23 +383,10 @@ func baseUsage() []PlanUsage {
 	return []PlanUsage{{Model: "deepseek-flash", Input: 230780, CacheRead: 3674134, Output: 25140}}
 }
 
-// planWithUsage 返回给样例实测加上 baseUsage 的标准格式文档。
-func planWithUsage(t *testing.T) []byte {
-	t.Helper()
-	return editPlan(t, canonicalPlan(t), func(m map[string]any) {
-		at(m, "measurements", 0).(map[string]any)["usage"] = []any{
-			map[string]any{"model": "deepseek-flash", "input": 230780, "cache_read": 3674134, "output": 25140},
-		}
-	})
-}
-
 // proxyRow 把样例实测的第 3 行（对照行，不被推算镜像）改成模型 minimax-m4-highspeed 的 comparison 行。
 func proxyRow(p *Plan, comparison string) {
 	e := &p.Measurements[0].Entries[3]
 	e.Model, e.Comparison = "minimax-m4-highspeed", comparison
-	if comparison == "sets_only" {
-		e.Amount30d = nil
-	}
 }
 
 // TestValidatePlanRules：spec §7 第 2–10 条，每条规则至少一个被拒绝的例子。
@@ -536,61 +528,35 @@ func TestValidatePlanRules(t *testing.T) {
 		{"announced 行没有 starts", func(p *Plan) { p.Measurements[0].Entries[3].Basis = "announced" }, "measurements[0].entries[3].starts：basis 为 announced 时不能为 null"},
 		{"同一轮两种币种", func(p *Plan) { p.Measurements[0].Entries[3].Currency = "USD" }, "measurements[0].entries[3].currency：同一轮各行的币种相同，entries[0] 为 CNY"},
 		{"币种不是三位大写", func(p *Plan) { p.Measurements[0].Entries[0].Currency = "cny" }, "measurements[0].entries[0].currency：三位大写币种代码"},
-		{"pending 行带套数", func(p *Plan) {
-			e := &p.Measurements[0].Entries[3]
-			e.Basis, e.Amount30d = "pending", nil
-		}, "measurements[0].entries[3].sets_30d：basis 为 pending（待核）时为 null"},
-		{"pending 行带金额", func(p *Plan) {
-			e := &p.Measurements[0].Entries[3]
-			e.Basis, e.Sets30d = "pending", nil
-		}, "measurements[0].entries[3].amount_30d：只有 comparison 为 matched 或 proxy 且 basis 不是 pending 时有金额"},
+		{"pending 行带套数", func(p *Plan) { p.Measurements[0].Entries[3].Basis = "pending" }, "measurements[0].entries[3].sets_30d：basis 为 pending（待核）时为 null"},
 		{"非 pending 行缺套数", func(p *Plan) { p.Measurements[0].Entries[3].Sets30d = nil }, "measurements[0].entries[3].sets_30d：不能为 null（只有 basis 为 pending 时为 null）"},
-		{"sets_only 行带金额", func(p *Plan) { p.Measurements[0].Entries[3].Comparison = "sets_only" }, "measurements[0].entries[3].amount_30d：只有 comparison 为 matched 或 proxy 且 basis 不是 pending 时有金额，这一行应为 null"},
-		{"sets_only 行带金额且 usage 齐全", func(p *Plan) {
-			p.Measurements[0].Usage = baseUsage()
-			p.Measurements[0].Entries[3].Comparison = "sets_only"
-		}, "measurements[0].entries[3].amount_30d：只有 comparison 为 matched 或 proxy 且 basis 不是 pending 时有金额，这一行应为 null 或省略"},
-		{"partial 行不是 pending", func(p *Plan) {
-			e := &p.Measurements[0].Entries[3]
-			e.Comparison, e.Amount30d = "partial", nil
-		}, "measurements[0].entries[3].basis：comparison 为 partial（题目不全）时只能是 pending"},
+		{"partial 行不是 pending", func(p *Plan) { p.Measurements[0].Entries[3].Comparison = "partial" }, "measurements[0].entries[3].basis：comparison 为 partial（题目不全）时只能是 pending"},
 		{"sets_only 行是 pending", func(p *Plan) {
 			e := &p.Measurements[0].Entries[3]
-			e.Comparison, e.Basis, e.Sets30d, e.Amount30d = "sets_only", "pending", nil, nil
+			e.Comparison, e.Basis, e.Sets30d = "sets_only", "pending", nil
 		}, "measurements[0].entries[3].basis：comparison 为 sets_only 时不能是 pending"},
 		{"套数三位小数", func(p *Plan) { p.Measurements[0].Entries[3].Sets30d = ptr(53.931) }, "measurements[0].entries[3].sets_30d：最多两位小数"},
-		{"金额三位小数", func(p *Plan) { p.Measurements[0].Entries[3].Amount30d = ptr(39.055) }, "measurements[0].entries[3].amount_30d：最多两位小数"},
 		{"套数为 0", func(p *Plan) { p.Measurements[0].Entries[3].Sets30d = ptr(0.0) }, "measurements[0].entries[3].sets_30d：必须大于 0"},
-		{"金额为负", func(p *Plan) { p.Measurements[0].Entries[3].Amount30d = ptr(-1.0) }, "measurements[0].entries[3].amount_30d：必须大于 0"},
+		{"套数为负", func(p *Plan) { p.Measurements[0].Entries[3].Sets30d = ptr(-1.0) }, "measurements[0].entries[3].sets_30d：必须大于 0"},
 		// 9b. 基准用量 usage（plan-project-price spec §2.1 校验 1、2）
 		{"usage 模型重复", func(p *Plan) {
 			p.Measurements[0].Usage = append(baseUsage(), baseUsage()...)
 		}, "measurements[0].usage[1].model：deepseek-flash 重复"},
-		{"usage input 为 0", func(p *Plan) {
-			p.Measurements[0].Usage = baseUsage()
-			p.Measurements[0].Usage[0].Input = 0
-		}, "measurements[0].usage[0].input：必须是正整数"},
-		{"usage output 为负", func(p *Plan) {
-			p.Measurements[0].Usage = baseUsage()
-			p.Measurements[0].Usage[0].Output = -25140
-		}, "measurements[0].usage[0].output：必须是正整数"},
-		{"usage cache_read 为负", func(p *Plan) {
-			p.Measurements[0].Usage = baseUsage()
-			p.Measurements[0].Usage[0].CacheRead = -1
-		}, "measurements[0].usage[0].cache_read：必须是非负整数"},
+		{"usage input 为 0", func(p *Plan) { p.Measurements[0].Usage[0].Input = 0 }, "measurements[0].usage[0].input：必须是正整数"},
+		{"usage output 为负", func(p *Plan) { p.Measurements[0].Usage[0].Output = -25140 }, "measurements[0].usage[0].output：必须是正整数"},
+		{"usage cache_read 为负", func(p *Plan) { p.Measurements[0].Usage[0].CacheRead = -1 }, "measurements[0].usage[0].cache_read：必须是非负整数"},
 		{"usage 为空数组但有 matched 行", func(p *Plan) { p.Measurements[0].Usage = []PlanUsage{} },
 			"measurements[0].usage：缺少模型 deepseek-flash 的用量"},
-		{"usage 缺 proxy 行的模型", func(p *Plan) {
-			proxyRow(p, "proxy")
-			p.Measurements[0].Usage = baseUsage()
-		}, "measurements[0].usage：缺少模型 minimax-m4-highspeed 的用量"},
+		{"usage 为 nil 但有 matched 行", func(p *Plan) { p.Measurements[0].Usage = nil },
+			"measurements[0].usage：缺少模型 deepseek-flash 的用量"},
+		{"usage 缺 proxy 行的模型", func(p *Plan) { proxyRow(p, "proxy") }, "measurements[0].usage：缺少模型 minimax-m4-highspeed 的用量"},
 		{"usage 含 sets_only 行的模型", func(p *Plan) {
 			proxyRow(p, "sets_only")
 			p.Measurements[0].Usage = append(baseUsage(), PlanUsage{Model: "minimax-m4-highspeed", Input: 1, CacheRead: 0, Output: 1})
 		}, "measurements[0].usage[1].model：这一轮没有模型 minimax-m4-highspeed 的 comparison 为 matched 或 proxy 且 basis 不是 pending 的行"},
 		{"usage 含只有 pending 行的模型", func(p *Plan) {
 			e := &p.Measurements[0].Entries[3]
-			e.Model, e.Basis, e.Sets30d, e.Amount30d = "minimax-m4-highspeed", "pending", nil, nil
+			e.Model, e.Basis, e.Sets30d = "minimax-m4-highspeed", "pending", nil
 			p.Measurements[0].Usage = append(baseUsage(), PlanUsage{Model: "minimax-m4-highspeed", Input: 1, CacheRead: 0, Output: 1})
 		}, "measurements[0].usage[1].model：这一轮没有模型 minimax-m4-highspeed"},
 		{"usage 含这一轮没有的模型", func(p *Plan) {
@@ -616,7 +582,7 @@ func TestValidatePlanRules(t *testing.T) {
 		{"推算条件不成立：锚只剩预告与待核行", func(p *Plan) {
 			es := p.Measurements[0].Entries
 			es[0].Basis = "announced"
-			es[1].Basis, es[1].Sets30d, es[1].Amount30d = "pending", nil, nil
+			es[1].Basis, es[1].Sets30d = "pending", nil
 		}, "estimates[0].anchor：锚 " + lite + " 那一轮没有可镜像的行"},
 		{"推算的 factor 与复算不符", func(p *Plan) { p.Estimates[0].Factor = 3 }, "estimates[0].factor：与复算值 2 不符，运行 go run ./cmd/check --fix 重算"},
 		{"推算的 factor 超过四位小数", func(p *Plan) { p.Estimates[0].Factor = 2.00001 }, "estimates[0].factor：最多四位小数"},
@@ -637,14 +603,7 @@ func TestValidatePlanRules(t *testing.T) {
 			es[0], es[1] = es[1], es[0]
 		}, "estimates[0].entries[0].state：与锚行（" + lite + " 的 entries[0]）不同，应为 限时三折"},
 		{"推算套数与复算不符", func(p *Plan) { p.Estimates[0].Entries[0].Sets30d = ptr(360.0) }, "estimates[0].entries[0].sets_30d：与复算值 359.52 不符（锚行 179.76 × factor 2），运行 go run ./cmd/check --fix 重算"},
-		{"推算金额与复算不符", func(p *Plan) { p.Estimates[0].Entries[1].Amount30d = ptr(80.0) }, "estimates[0].entries[1].amount_30d：与复算值 78.1 不符（锚行 39.05 × factor 2），运行 go run ./cmd/check --fix 重算"},
-		{"推算金额应为 null", func(p *Plan) {
-			a := &p.Measurements[0].Entries[1]
-			a.Comparison, a.Amount30d = "sets_only", nil
-			p.Estimates[0].Entries[1].Comparison = "sets_only"
-		}, "estimates[0].entries[1].amount_30d：锚行的 amount_30d 为 null 或省略，这一行也应没有值"},
-		{"锚行有金额而推算行省略", func(p *Plan) { p.Estimates[0].Entries[1].Amount30d = nil },
-			"estimates[0].entries[1].amount_30d：与复算值 78.1 不符（锚行 39.05 × factor 2）"},
+		{"推算行缺套数", func(p *Plan) { p.Estimates[0].Entries[1].Sets30d = nil }, "estimates[0].entries[1].sets_30d：与复算值 107.86 不符（锚行 53.93 × factor 2）"},
 		{"推算镜像了含赠行", func(p *Plan) {
 			p.Estimates[0].Entries = append(p.Estimates[0].Entries, scaleRow(p.Measurements[0].Entries[2], 2))
 		}, "estimates[0].entries[2].gift：推算不镜像含赠的行"},
@@ -722,61 +681,34 @@ func TestValidatePlanAccepts(t *testing.T) {
 			e := &p.Measurements[0].Entries[3]
 			e.Basis, e.Starts = "announced", ptr("2027-01-01")
 		}},
-		{"pending 行套数与金额都为 null", func(p *Plan) {
+		{"pending 行套数为 null", func(p *Plan) {
 			e := &p.Measurements[0].Entries[3]
-			e.Basis, e.Sets30d, e.Amount30d = "pending", nil, nil
+			e.Basis, e.Sets30d = "pending", nil
 		}},
-		{"proxy 行有套数与金额", func(p *Plan) { p.Measurements[0].Entries[3].Comparison = "proxy" }},
-		{"sets_only 行只有套数", func(p *Plan) {
-			e := &p.Measurements[0].Entries[3]
-			e.Comparison, e.Amount30d = "sets_only", nil
-		}},
+		{"proxy 行有套数", func(p *Plan) { p.Measurements[0].Entries[3].Comparison = "proxy" }},
+		{"sets_only 行有套数", func(p *Plan) { p.Measurements[0].Entries[3].Comparison = "sets_only" }},
 		{"partial 行是 pending", func(p *Plan) {
 			e := &p.Measurements[0].Entries[3]
-			e.Comparison, e.Basis, e.Sets30d, e.Amount30d = "partial", "pending", nil, nil
+			e.Comparison, e.Basis, e.Sets30d = "partial", "pending", nil
 		}},
 		{"observed 行的 ends 已过", func(p *Plan) {
 			e := &p.Measurements[0].Entries[2]
 			e.Basis, e.Starts, e.Ends = "observed", nil, ptr("2020-01-01")
 		}},
 		{"仅续订档位带实测与推算", func(p *Plan) { p.Tiers[0].Status, p.Tiers[1].Status = "renewal_only", "renewal_only" }},
-		// amount_30d 可省略（plan-project-price spec §2.2）
-		{"matched 行不带 amount_30d", func(p *Plan) { p.Measurements[0].Entries[3].Amount30d = nil }},
-		{"proxy 行不带 amount_30d", func(p *Plan) {
-			e := &p.Measurements[0].Entries[3]
-			e.Comparison, e.Amount30d = "proxy", nil
-		}},
-		{"实测与推算各行都不带 amount_30d", func(p *Plan) {
-			for i := range p.Measurements[0].Entries {
-				p.Measurements[0].Entries[i].Amount30d = nil
-			}
-			for i := range p.Estimates[0].Entries {
-				p.Estimates[0].Entries[i].Amount30d = nil
-			}
-			p.Measurements[0].Usage = baseUsage()
-		}},
 		// 9b. 基准用量 usage
-		{"带合法 usage", func(p *Plan) { p.Measurements[0].Usage = baseUsage() }},
-		{"usage 的 cache_read 为 0", func(p *Plan) {
-			p.Measurements[0].Usage = baseUsage()
-			p.Measurements[0].Usage[0].CacheRead = 0
-		}},
+		{"usage 的 cache_read 为 0", func(p *Plan) { p.Measurements[0].Usage[0].CacheRead = 0 }},
 		{"proxy 行的用量记在行自己的模型下", func(p *Plan) {
 			proxyRow(p, "proxy")
 			p.Measurements[0].Usage = append(baseUsage(), PlanUsage{Model: "minimax-m4-highspeed", Input: 120000, CacheRead: 0, Output: 9000})
 		}},
-		{"usage 不含 sets_only 行的模型", func(p *Plan) {
-			proxyRow(p, "sets_only")
-			p.Measurements[0].Usage = baseUsage()
-		}},
-		{"只有 sets_only 与 pending 行时 usage 为空数组", func(p *Plan) {
+		{"usage 不含 sets_only 行的模型", func(p *Plan) { proxyRow(p, "sets_only") }},
+		{"只有 sets_only 行时 usage 为空数组", func(p *Plan) {
 			for i := range p.Measurements[0].Entries {
-				e := &p.Measurements[0].Entries[i]
-				e.Comparison, e.Amount30d = "sets_only", nil
+				p.Measurements[0].Entries[i].Comparison = "sets_only"
 			}
 			for i := range p.Estimates[0].Entries {
-				e := &p.Estimates[0].Entries[i]
-				e.Comparison, e.Amount30d = "sets_only", nil
+				p.Estimates[0].Entries[i].Comparison = "sets_only"
 			}
 			p.Measurements[0].Usage = []PlanUsage{}
 		}},
@@ -790,13 +722,11 @@ func TestValidatePlanAccepts(t *testing.T) {
 			m := &p.Measurements[0]
 			m.Entries = append(m.Entries,
 				PlanEntry{Model: "deepseek-flash", Comparison: "matched", State: "调价后", Period: "全天", Basis: "announced",
-					Starts: ptr("2027-01-01"), Currency: "CNY", Sets30d: ptr(40.0), Amount30d: ptr(30.0)},
+					Starts: ptr("2027-01-01"), Currency: "CNY", Sets30d: ptr(40.0)},
 				PlanEntry{Model: "deepseek-flash", Comparison: "partial", State: "待核", Period: "全天", Basis: "pending", Currency: "CNY"})
 		}},
-		{"锚行 amount_30d 为 null 时推算行也为 null", func(p *Plan) {
-			a, es := &p.Measurements[0].Entries[1], &p.Estimates[0].Entries[1]
-			a.Comparison, a.Amount30d = "sets_only", nil
-			es.Comparison, es.Amount30d = "sets_only", nil
+		{"锚行是 sets_only 时推算行照抄", func(p *Plan) {
+			p.Measurements[0].Entries[1].Comparison, p.Estimates[0].Entries[1].Comparison = "sets_only", "sets_only"
 		}},
 		{"promo 扣费 until 已过", func(p *Plan) {
 			d := p.Deductions[0]
@@ -851,7 +781,7 @@ func TestLoadPlanCrossFile(t *testing.T) {
 	// 另一个产品：ID 是本产品 ID 的前缀，于是可以写出与本产品相同的档位 ID
 	other := strings.Replace(raw, `"id": "`+id+`",`, `"id": "tencentcloud-general-token",`, 1)
 	// 基准用量：本产品带 usage；另一个产品 tencentcloud-other-plan（档位 ID 不冲突）按需改题库版本与用量
-	withUsage := string(planWithUsage(t))
+	withUsage := raw
 	otherUsage := func(suite, input string) string {
 		doc := strings.ReplaceAll(withUsage, id, "tencentcloud-other-plan")
 		doc = strings.Replace(doc, `"suite": "2026-12-15"`, `"suite": "`+suite+`"`, 1)
@@ -894,7 +824,7 @@ func TestLoadPlanCrossFile(t *testing.T) {
 			"plans/tencentcloud-other-plan.json": otherUsage("2026-12-15", "230780")}, ""},
 		{"两个文件同题同模型用量不同", map[string]string{"plans/" + name: withUsage,
 			"plans/tencentcloud-other-plan.json": otherUsage("2026-12-15", "230781")},
-			"plans/tencentcloud-other-plan.json:231: measurements[0].usage[0]：题库 2026-12-15 下模型 deepseek-flash 的用量（input 230781、cache_read 3674134、output 25140）" +
+			"plans/tencentcloud-other-plan.json:227: measurements[0].usage[0]：题库 2026-12-15 下模型 deepseek-flash 的用量（input 230781、cache_read 3674134、output 25140）" +
 				"与 plans/" + name + " 的 measurements[0].usage[0]（input 230780、cache_read 3674134、output 25140）不同"},
 		{"题库版本不同时用量可以不同", map[string]string{"plans/" + name: withUsage,
 			"plans/tencentcloud-other-plan.json": otherUsage("2026-12-01", "230781")}, ""},

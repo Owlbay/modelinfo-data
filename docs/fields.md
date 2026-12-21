@@ -376,7 +376,7 @@
 | `suite` | string | 题库版本（日期），不晚于 `measured_at` |
 | `method` | string | 方法版本，必须是 `docs/plan-quota.md` 版本记录里的一个 |
 | `entries` | Entry[] | 各行，至少一项，`(model, state, period)` 不重复；顺序同评测库，`--fix` 不重排。各行假设独占额度，不能相加 |
-| `usage` | Usage[] | **可省略**。这一轮折算金额所用的原厂基准跑完一套（三题）的 Token 用量，见下文 Usage |
+| `usage` | Usage[] | 这一轮折算金额所用的原厂基准跑完一套（三题）的 Token 用量，见下文 Usage；没有需要用量的模型时为 `[]` |
 
 Entry：一行是一个（模型, 计费状态, 适用时段）。
 
@@ -393,16 +393,17 @@ Entry：一行是一个（模型, 计费状态, 适用时段）。
 | `caveat` | string \| null | 不据此排高低的原因，只写类别、不写细节：`version_unverified` 模型版本未核实 · `env_diff` 测量环境与原厂基准不同 · `small_sample` 有效样本有限；`null` 表示没有 |
 | `currency` | string | 金额的币种（按哪个币种的原厂 API 价折算）；同一轮各行相同 |
 | `sets_30d` | number \| null | 30 天可跑的套数（一套 = 三道同题），大于 0，最多两位小数 |
-| `amount_30d` | number \| null | **可省略**。遗留字段：按测量当时的原厂成本算的 30 天金额，大于 0，最多两位小数。使用方不应读取，下一版删除；API 等价金额由使用方按 `usage` 与模型的登记价现算（见 [docs/plan-quota.md](plan-quota.md)） |
+
+API 等价金额不在数据里，由使用方按 `usage` 与模型的登记价现算（见 [docs/plan-quota.md](plan-quota.md)）。
 
 行内约束（校验逐行检查）：
 
-| `comparison` | `basis` | `sets_30d` | `amount_30d` |
-|---|---|---|---|
-| `matched`、`proxy` | 非 `pending` | 有 | 有、`null` 或省略 |
-| `matched`、`proxy` | `pending` | `null` | `null` 或省略 |
-| `sets_only` | 非 `pending` | 有 | `null` 或省略 |
-| `partial` | 只能是 `pending` | `null` | `null` 或省略 |
+| `comparison` | `basis` | `sets_30d` |
+|---|---|---|
+| `matched`、`proxy` | 非 `pending` | 有 |
+| `matched`、`proxy` | `pending` | `null` |
+| `sets_only` | 非 `pending` | 有 |
+| `partial` | 只能是 `pending` | `null` |
 
 此外：`starts`、`ends` 都有时 `starts` 不晚于 `ends`（只有日期的 `starts` 从当天 00:00 算，只有日期的 `ends` 到当天结束）；`suite ≤ measured_at`。
 
@@ -417,14 +418,14 @@ Usage：一项是一个模型的原厂基准跑完一套（三题）的用量。
 
 - 哪些模型有：这一轮至少有一行 `comparison` 为 `matched` 或 `proxy` 且 `basis` 不是 `pending` 的模型，各恰好一项，顺序为该模型在 `entries` 里首次出现的顺序；只有 `sets_only`、`partial` 或 `pending` 行的模型没有。
 - `proxy` 行：用量是被借用版本的基准用量，记在该行自己的 `model` 下。
-- 校验：`model` 不重复；三项为上述整数；`usage` 出现时，它的模型集合必须等于上一条的模型集合；同一（`suite`, `model`）在全部套餐文件里的三项相同（跨文件）。
+- 校验：`model` 不重复；三项为上述整数；模型集合必须等于第一条的模型集合；同一（`suite`, `model`）在全部套餐文件里的三项相同（跨文件）。
 - 推算（`estimates[]`）不带 `usage`：推算行的用量取锚档位那一轮的 `usage`。
 
 全部行都公开，包括对照、预告、待核与含赠的行；哪一行参与比较由应用后端按 `basis`、`gift`、起止日期决定，不靠删行。除基准的每套三项 Token 用量（`usage`）外，实测层不含月费倍率、套餐侧的 Token 数量、请求数、任务指令、逐请求或逐窗口读数、缓存命中率等用量质检、客户端与版本、测量起止的时分、备注。
 
 ### Estimate
 
-推算层。一项 = 一个没有实测的档位，以同产品一个已实测档位为锚，按两档 30 天有效额度之比把锚的行放大或缩小。例：Pro（200,000 Credits）以 Lite（20,000 Credits）为锚，`factor = 10`；Lite 实测里某模型有一行「常规 · 全天，35.8 套，¥195.84」，Pro 的推算就有同样的一行「常规 · 全天，358 套，¥1,958.4」。它不引入新数值，校验逐项复算。
+推算层。一项 = 一个没有实测的档位，以同产品一个已实测档位为锚，按两档 30 天有效额度之比把锚的行放大或缩小。例：Pro（200,000 Credits）以 Lite（20,000 Credits）为锚，`factor = 10`；Lite 实测里某模型有一行「常规 · 全天，35.8 套」，Pro 的推算就有同样的一行「常规 · 全天，358 套」。它不引入新数值，校验逐项复算。
 
 | 字段 | 类型 | 含义 |
 |---|---|---|
@@ -439,7 +440,7 @@ Usage：一项是一个模型的原厂基准跑完一套（三题）的用量。
 
 1. **镜像哪些行**：锚那一轮里 `basis` 为 `policy`、`observed`、`conditional` 且 `gift` 为 `false` 的行，按原顺序，一行对一行。对照、预告、待核与含赠的行不镜像（赠分随档位变，不随额度比例变；对照与预告不是当前口径）。这条规则不看日期。
 2. **哪些字段照抄**：`model`、`comparison`、`state`、`period`、`basis`、`starts`、`ends`、`gift`、`caveat`、`currency`。
-3. **哪些字段乘比值**：`sets_30d = round(锚行 sets_30d × factor, 2)`；`amount_30d` 在锚行有值时为 `round(锚行 amount_30d × factor, 2)`，锚行为 `null` 时为 `null`，锚行省略时也省略。
+3. **哪些字段乘比值**：`sets_30d = round(锚行 sets_30d × factor, 2)`。
 
 可以推算的条件（不满足就不建这一项）：两档在同一产品、都不是 `discontinued`、`quota.unit` 与 `quota.label` 相同、`windows` 的窗口种类相同、标价币种相同、两档都能算出 30 天有效额度，且锚那一轮至少有一行可镜像。
 

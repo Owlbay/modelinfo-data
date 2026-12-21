@@ -105,7 +105,7 @@ func TestRecalcPlanEstimates(t *testing.T) {
 		}
 		return out, changed
 	}
-	// mirrored 检查推算各行恰是锚那一轮第 idx 行乘 factor：其余字段相同，套数与金额各乘 factor 后两位小数
+	// mirrored 检查推算各行恰是锚那一轮第 idx 行乘 factor：其余字段相同，套数乘 factor 后两位小数
 	mirrored := func(t *testing.T, p Plan, factor float64, idx ...int) {
 		t.Helper()
 		e := p.Estimates[0]
@@ -117,13 +117,12 @@ func TestRecalcPlanEstimates(t *testing.T) {
 		}
 		for j, k := range idx {
 			a, row := p.Measurements[0].Entries[k], e.Entries[j]
-			if *row.Sets30d != roundTo(*a.Sets30d*factor, 2) || *row.Amount30d != roundTo(*a.Amount30d*factor, 2) {
-				t.Errorf("entries[%d] 的套数与金额应为锚行 entries[%d] 的 %v 倍：%v %v（锚 %v %v）",
-					j, k, factor, *row.Sets30d, *row.Amount30d, *a.Sets30d, *a.Amount30d)
+			if *row.Sets30d != roundTo(*a.Sets30d*factor, 2) {
+				t.Errorf("entries[%d] 的套数应为锚行 entries[%d] 的 %v 倍：%v（锚 %v）", j, k, factor, *row.Sets30d, *a.Sets30d)
 			}
-			row.Sets30d, row.Amount30d = a.Sets30d, a.Amount30d
+			row.Sets30d = a.Sets30d
 			if !reflect.DeepEqual(row, a) {
-				t.Errorf("entries[%d] 除套数与金额外应与锚行 entries[%d] 相同：\n%+v\n%+v", j, k, row, a)
+				t.Errorf("entries[%d] 除套数外应与锚行 entries[%d] 相同：\n%+v\n%+v", j, k, row, a)
 			}
 		}
 	}
@@ -137,9 +136,9 @@ func TestRecalcPlanEstimates(t *testing.T) {
 		delete(m, "estimates")
 		return m
 	}
-	policyRow := func(state string, sets, amount float64, gift bool) map[string]any {
+	policyRow := func(state string, sets float64, gift bool) map[string]any {
 		return map[string]any{"model": "deepseek-flash", "comparison": "matched", "state": state, "period": "全天", "basis": "policy",
-			"starts": nil, "ends": nil, "gift": gift, "caveat": nil, "currency": "CNY", "sets_30d": sets, "amount_30d": amount}
+			"starts": nil, "ends": nil, "gift": gift, "caveat": nil, "currency": "CNY", "sets_30d": sets}
 	}
 
 	t.Run("已是复算值时无变化", func(t *testing.T) {
@@ -167,7 +166,7 @@ func TestRecalcPlanEstimates(t *testing.T) {
 
 		// 给锚加一行 conditional：重算后 3 行
 		raw = editPlan(t, out, func(m map[string]any) {
-			row := policyRow("夜间加赠前", 60, 44.4, false)
+			row := policyRow("夜间加赠前", 60, false)
 			row["basis"] = "conditional"
 			ms := at(m, "measurements", 0).(map[string]any)
 			ms["entries"] = append(ms["entries"].([]any), row)
@@ -213,7 +212,7 @@ func TestRecalcPlanEstimates(t *testing.T) {
 	t.Run("锚加一行 policy 后推算多一行，改成含赠后消失", func(t *testing.T) {
 		raw := editPlan(t, base, func(m map[string]any) {
 			ms := at(m, "measurements", 0).(map[string]any)
-			ms["entries"] = append(ms["entries"].([]any), policyRow("首月", 70, 51.8, false))
+			ms["entries"] = append(ms["entries"].([]any), policyRow("首月", 70, false))
 		})
 		out, _ := recalc(t, raw)
 		mirrored(t, decode(t, out), 2, 0, 1, 4)
@@ -252,7 +251,7 @@ func TestRecalcPlanEstimates(t *testing.T) {
 	t.Run("锚行数值与照抄字段变化后各行跟随", func(t *testing.T) {
 		raw := editPlan(t, base, func(m map[string]any) {
 			row := at(m, "measurements", 0, "entries", 1).(map[string]any)
-			row["amount_30d"], row["sets_30d"], row["state"] = 41.37, 55.55, "常规（调价后）"
+			row["sets_30d"], row["state"] = 55.55, "常规（调价后）"
 		})
 		out, changed := recalc(t, raw)
 		p := decode(t, out)
@@ -260,67 +259,20 @@ func TestRecalcPlanEstimates(t *testing.T) {
 			t.Error("应有变化")
 		}
 		mirrored(t, p, 2, 0, 1)
-		if r := p.Estimates[0].Entries[1]; *r.Amount30d != 82.74 || *r.Sets30d != 111.1 || r.State != "常规（调价后）" {
-			t.Errorf("第二行应为 111.1 套、82.74、常规（调价后）：%+v", r)
+		if r := p.Estimates[0].Entries[1]; *r.Sets30d != 111.1 || r.State != "常规（调价后）" {
+			t.Errorf("第二行应为 111.1 套、常规（调价后）：%+v", r)
 		}
 		if _, _, err := CheckPlan(out, nil); err != nil {
 			t.Errorf("重算后应通过校验：%v", err)
 		}
 	})
-	t.Run("锚行 amount_30d 为 null 时推算行也为 null", func(t *testing.T) {
+	t.Run("锚行是 sets_only 时推算行照抄", func(t *testing.T) {
 		raw := editPlan(t, base, func(m map[string]any) {
-			row := at(m, "measurements", 0, "entries", 1).(map[string]any)
-			row["comparison"], row["amount_30d"] = "sets_only", nil
+			at(m, "measurements", 0, "entries", 1).(map[string]any)["comparison"] = "sets_only"
 		})
 		out, _ := recalc(t, raw)
-		if r := decode(t, out).Estimates[0].Entries[1]; r.Amount30d != nil || r.Comparison != "sets_only" || *r.Sets30d != 107.86 {
-			t.Errorf("推算行应为 sets_only、金额 null、107.86 套：%+v", r)
-		}
-		// 写成 null 而不是省略：与锚行同形
-		var m map[string]any
-		if err := json.Unmarshal(out, &m); err != nil {
-			t.Fatal(err)
-		}
-		if v, ok := at(m, "estimates", 0, "entries", 1).(map[string]any)["amount_30d"]; !ok || v != nil {
-			t.Errorf("推算行应写 \"amount_30d\": null，得到 %v（有键：%v）", v, ok)
-		}
-		if _, _, err := CheckPlan(out, nil); err != nil {
-			t.Errorf("重算后应通过校验：%v", err)
-		}
-	})
-	t.Run("锚行没有金额时推算行没有金额", func(t *testing.T) {
-		// 锚的各行都省略 amount_30d、带 usage；推算项写成新建的样子
-		raw := editPlan(t, base, func(m map[string]any) {
-			ms := at(m, "measurements", 0).(map[string]any)
-			for _, row := range ms["entries"].([]any) {
-				delete(row.(map[string]any), "amount_30d")
-			}
-			ms["usage"] = []any{map[string]any{"model": "deepseek-flash", "input": 230780, "cache_read": 3674134, "output": 25140}}
-			e := at(m, "estimates", 0).(map[string]any)
-			e["factor"], e["entries"] = 0.0, []any{}
-		})
-		out, changed := recalc(t, raw)
-		if !changed {
-			t.Error("应有变化")
-		}
-		var m map[string]any
-		if err := json.Unmarshal(out, &m); err != nil {
-			t.Fatal(err)
-		}
-		rows := at(m, "estimates", 0, "entries").([]any)
-		if len(rows) != 2 {
-			t.Fatalf("推算应有 2 行：%v", rows)
-		}
-		for j, row := range rows {
-			if v, ok := row.(map[string]any)["amount_30d"]; ok {
-				t.Errorf("推算第 %d 行不应有 amount_30d，得到 %v", j, v)
-			}
-		}
-		if r := decode(t, out).Estimates[0].Entries; *r[0].Sets30d != 359.52 || *r[1].Sets30d != 107.86 {
-			t.Errorf("套数应照常乘 factor：%v %v", *r[0].Sets30d, *r[1].Sets30d)
-		}
-		if !reflect.DeepEqual(decode(t, out).Measurements, decode(t, raw).Measurements) {
-			t.Error("不应改动 measurements（含 usage）")
+		if r := decode(t, out).Estimates[0].Entries[1]; r.Comparison != "sets_only" || *r.Sets30d != 107.86 {
+			t.Errorf("推算行应为 sets_only、107.86 套：%+v", r)
 		}
 		if _, _, err := CheckPlan(out, nil); err != nil {
 			t.Errorf("重算后应通过校验：%v", err)
@@ -333,9 +285,9 @@ func TestRecalcPlanEstimates(t *testing.T) {
 		out, _ := recalc(t, raw)
 		p := decode(t, out)
 		mirrored(t, p, 1.2821, 0, 1) // 1000 ÷ 780 = 1.28205…
-		// 53.93 × 1.2821 = 69.1437…；39.05 × 1.2821 = 50.0660…
-		if r := p.Estimates[0].Entries[1]; *r.Sets30d != 69.14 || *r.Amount30d != 50.07 {
-			t.Errorf("第二行应为 69.14 套、50.07：%v %v", *r.Sets30d, *r.Amount30d)
+		// 53.93 × 1.2821 = 69.1437…
+		if r := p.Estimates[0].Entries[1]; *r.Sets30d != 69.14 {
+			t.Errorf("第二行应为 69.14 套：%v", *r.Sets30d)
 		}
 		if _, _, err := CheckPlan(out, nil); err != nil {
 			t.Errorf("重算后应通过校验：%v", err)

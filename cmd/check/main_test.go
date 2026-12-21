@@ -141,16 +141,19 @@ const planDoc = `{
   {"tier": "demo-plan-lite", "measured_at": "2026-12-17", "suite": "2026-12-15", "method": "2026-12-15",
    "entries": [
      {"model": "qwen3.8-max", "comparison": "matched", "state": "常规", "period": "全天", "basis": "policy",
-      "starts": null, "ends": null, "gift": false, "caveat": null, "currency": "CNY", "sets_30d": 50, "amount_30d": 39},
+      "starts": null, "ends": null, "gift": false, "caveat": null, "currency": "CNY", "sets_30d": 50},
      {"model": "qwen3.8-max", "comparison": "matched", "state": "含赠", "period": "全天", "basis": "policy",
-      "starts": null, "ends": "2026-12-31", "gift": true, "caveat": null, "currency": "CNY", "sets_30d": 60, "amount_30d": 46.8}
+      "starts": null, "ends": "2026-12-31", "gift": true, "caveat": null, "currency": "CNY", "sets_30d": 60}
+   ],
+   "usage": [
+     {"model": "qwen3.8-max", "input": 230780, "cache_read": 3674134, "output": 25140}
    ]}
 ],
 "estimates": [
   {"tier": "demo-plan-standard", "anchor": "demo-plan-lite", "basis": "quota_ratio",
    "factor": 2, "note": null, "entries": [
      {"model": "qwen3.8-max", "comparison": "matched", "state": "常规", "period": "全天", "basis": "policy",
-      "starts": null, "ends": null, "gift": false, "caveat": null, "currency": "CNY", "sets_30d": 100, "amount_30d": 78}
+      "starts": null, "ends": null, "gift": false, "caveat": null, "currency": "CNY", "sets_30d": 100}
    ]}
 ],
 "verified_at": "2026-12-17",
@@ -225,8 +228,8 @@ func TestCheckPlanRecalc(t *testing.T) {
 		t.Fatalf("--fix 后应通过（退出码 %d）：\n%s%s", code, out, errs)
 	}
 	raw, _ := os.ReadFile(p)
-	if !strings.Contains(string(raw), `"factor": 1,`) || strings.Contains(string(raw), `"sets_30d": 100`) || strings.Contains(string(raw), `"amount_30d": 78`) {
-		t.Fatalf("factor 应减半为 1，推算行随之变为 50 套、39：\n%s", raw)
+	if !strings.Contains(string(raw), `"factor": 1,`) || strings.Contains(string(raw), `"sets_30d": 100`) {
+		t.Fatalf("factor 应减半为 1，推算行随之变为 50 套：\n%s", raw)
 	}
 	_, out, _ = runCheck(t, nil, "--fix", "--dir", dir)
 	if !strings.Contains(out, "已改写 0 个文件") {
