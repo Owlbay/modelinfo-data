@@ -1,0 +1,110 @@
+{
+  "id": "fun-music-v1",
+  "object": "model",
+  "created": 1778025600,
+  "owned_by": "alibaba",
+  "name": "Fun-Music-v1",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "dashscope-sdk-official"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.000275,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "input": null,
+      "output": 0.002,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2026-05-06",
+    "knowledge_cutoff": null,
+    "description": "百聆音乐生成大模型（Fun音乐大模型）支持输入开放性歌曲的创作要求或歌词，生成整首男/女声演唱的中文或英文歌曲。",
+    "docs": "https://help.aliyun.com/zh/model-studio/fun-music",
+    "verified_at": "2026-12-22"
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "fun-music-v1",
+      "base_url": "https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com",
+      "endpoints": {
+        "audio": "POST /api/v1/services/audio/music/generation"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "The FunMusic music generation model accepts open-ended song requirements or lyrics and generates a complete Chinese or English song sung by a male or female voice."
+    }
+  },
+  "sources": [
+    {
+      "title": "Fun-Music 音乐生成模型",
+      "url": "https://help.aliyun.com/zh/model-studio/fun-music",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "模型发布动态 | 阿里云百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "模型价格 | 阿里云百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Model pricing | Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "模型下线机制说明 | 阿里云百炼（fun-music-v1 计划于 2027 年 3 月 1 日下线）",
+      "url": "https://help.aliyun.com/zh/model-studio/model-depreciation",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "SDK support — dashscope-sdk-official (api.sdk only)",
+      "url": "https://github.com/dashscope/dashscope-sdk-nodejs",
+      "retrieved_at": "2026-12-21"
+    }
+  ]
+}
