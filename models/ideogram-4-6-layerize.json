@@ -1,0 +1,107 @@
+{
+  "id": "ideogram-4-6-layerize",
+  "object": "model",
+  "created": 1797897600,
+  "owned_by": "ideogram",
+  "name": "Ideogram 4.6 Layerize",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image",
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.04,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "price_details": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "amount": 0.04,
+      "charge": "request",
+      "modality": "image",
+      "service_tier": "standard",
+      "billing_granularity": "image",
+      "note": "Base charge per image. Each foreground layer adds USD 0.03, billed for at most 30 foreground layers, up to USD 0.94. Same rates at 1K and 2K."
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-22",
+    "knowledge_cutoff": null,
+    "description": "Split a flat design into a background and transparent image layers.",
+    "docs": "https://developer.ideogram.ai/api-reference/images/layerize/ideogram-4-6",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "ideogram",
+      "model": "ideogram-4-6",
+      "base_url": "https://api.ideogram.ai",
+      "endpoints": {
+        "images": "POST /v2/design/layerize/ideogram-4-6"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "将平面设计拆分为背景和透明图像图层。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Layerize a design with Ideogram 4.6 Layerize | Ideogram API Docs",
+      "url": "https://developer.ideogram.ai/api-reference/images/layerize/ideogram-4-6",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Ideogram 4.6 Layerize | Scale creative production（USD 0.04 per image plus USD 0.03 per foreground layer, up to USD 0.94; same rates at 1K and 2K; billing stops after 30 foreground layers）",
+      "url": "https://ideogram.ai/models/ideogram-4.6-layerize/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Choose a Model | Ideogram API Docs",
+      "url": "https://developer.ideogram.ai/v2/ideogram-api/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Pricing | Ideogram（prices as of December 22, 2026; 4.6 Layerize is not listed on this tab）",
+      "url": "https://ideogram.ai/pricing/?pricing_tab=api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Ideogram on X: Introducing Ideogram 4.6 Layerize … Now in the Ideogram App, API, and launch partners（December 22, 2026）",
+      "url": "https://x.com/ideogram_ai/status/2135427900052475940",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}
