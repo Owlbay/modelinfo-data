@@ -1,0 +1,89 @@
+{
+  "id": "sonic-3.5",
+  "object": "model",
+  "created": 1777852800,
+  "owned_by": "cartesia",
+  "name": "Sonic 3.5",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "@ai-sdk/cartesia",
+      "@cartesia/cartesia-js"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-05-04",
+    "knowledge_cutoff": null,
+    "description": "Sonic 3.5 text-to-speech model has sub-90ms latency and native support for 42 languages.",
+    "docs": "https://docs.cartesia.ai/build-with-cartesia/tts-models/sonic-3-5",
+    "verified_at": "2026-12-21"
+  },
+  "providers": [
+    {
+      "id": "cartesia",
+      "model": "sonic-3.5",
+      "base_url": "https://api.cartesia.ai",
+      "endpoints": {
+        "audio": "POST /tts/bytes"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "sonic-3.5-2026-05-04"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Sonic 3.5 文字转语音模型，延迟低于 90 毫秒，原生支持 42 种语言。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Sonic 3.5 | Cartesia Documentation",
+      "url": "https://docs.cartesia.ai/build-with-cartesia/tts-models/sonic-3-5",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Older Models | Cartesia Documentation",
+      "url": "https://docs.cartesia.ai/build-with-cartesia/tts-models/older-models",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Pricing | Cartesia Documentation",
+      "url": "https://docs.cartesia.ai/pricing",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "SDK support — @ai-sdk/cartesia (api.sdk only)",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/cartesia",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "SDK support — @cartesia/cartesia-js (api.sdk only)",
+      "url": "https://github.com/cartesia-ai/cartesia-js",
+      "retrieved_at": "2026-12-21"
+    }
+  ]
+}
