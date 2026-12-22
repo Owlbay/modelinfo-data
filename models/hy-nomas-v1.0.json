@@ -27,15 +27,24 @@
     "supported": null,
     "efforts": []
   },
-  "prices": [],
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": null,
+      "output": 10,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
   "features": [],
   "info": {
     "status": "active",
     "release_date": null,
     "knowledge_cutoff": null,
-    "description": "腾讯混元开源的交互式视频世界模型，支持多轮文本指令与相机控制交替驱动，逐段生成并持续演化视频世界。凭借世界记忆能力，支持长时视频生成，并可借助世界模型底座提升场景一致性；最高支持 1080P 输出，最长可连续生成 60 秒视频。按 Token 计费：首次创建世界 2 元/次，之后按生成时长计费，480P、720P、1080P 分别为 0.35、0.55、1.4 元/秒；按次与按秒两种单位混合计费，无法用一个单位表达，因此价格留空。",
+    "description": "腾讯混元开源的交互式视频世界模型，支持多轮文本指令与相机控制交替驱动，逐段生成并持续演化视频世界。凭借世界记忆能力，支持长时视频生成，并可借助世界模型底座提升场景一致性；最高支持 1080P 输出，最长可连续生成 60 秒视频。",
     "docs": "https://cloud.tencent.com/document/product/1823/141361",
-    "verified_at": "2026-12-21"
+    "verified_at": "2026-12-22"
   },
   "providers": [
     {
@@ -60,19 +69,19 @@
   "aliases": [],
   "translations": {
     "en": {
-      "description": "Tencent Hunyuan's open-source interactive video world model, driven alternately by multiple rounds of text instructions and camera control, generating and continuously evolving a video world segment by segment. With world memory it supports long video generation and improves scene consistency through its world-model foundation; it supports up to 1080P output and up to 60 seconds of continuous generation. Billed by tokens: 2 CNY per request for the first world creation, then by generated duration at 0.35, 0.55 and 1.4 CNY per second for 480P, 720P and 1080P; per-request and per-second billing are mixed and cannot be expressed in one unit, so prices are left empty."
+      "description": "Tencent Hunyuan's open-source interactive video world model, driven alternately by multiple rounds of text instructions and camera control, generating and continuously evolving a video world segment by segment. With world memory it supports long video generation and improves scene consistency through its world-model foundation; it supports up to 1080P output and up to 60 seconds of continuous generation."
     }
   },
   "sources": [
     {
       "title": "大模型服务平台 TokenHub 模型列表",
       "url": "https://cloud.tencent.com/document/product/1823/130051",
-      "retrieved_at": "2026-12-21"
+      "retrieved_at": "2026-12-22"
     },
     {
       "title": "大模型服务平台 TokenHub 模型价格",
       "url": "https://cloud.tencent.com/document/product/1823/130055",
-      "retrieved_at": "2026-12-21"
+      "retrieved_at": "2026-12-22"
     },
     {
       "title": "大模型服务平台 TokenHub Hy Nomas 调用指南",
