@@ -1,0 +1,118 @@
+{
+  "id": "doubao-seed-tts-3-0",
+  "object": "model",
+  "created": null,
+  "owned_by": "bytedance",
+  "name": "Doubao-Seed-TTS-3.0",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_characters",
+      "input": 150,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "语音合成大模型3.0 支持 100 多种语言和方言",
+    "docs": "https://docs.volcengine.com/docs/doubao-voice/seed-tts-3-0-intro",
+    "verified_at": "2026-12-22"
+  },
+  "providers": [
+    {
+      "id": "bytedance",
+      "model": "doubao-seed-tts-3.0",
+      "base_url": "https://voice.cn-beijing.volces.com",
+      "endpoints": {
+        "audio": "POST /api/v3/text-to-speech/{voice_id}/streaming"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "byteplus",
+      "model": "dola-seed-tts-3.0",
+      "base_url": "https://voice.ap-southeast-1.bytepluses.com",
+      "endpoints": {
+        "audio": "POST /api/v3/text-to-speech/{voice_id}/streaming"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "USD",
+          "unit": "1M_characters",
+          "input": 20,
+          "output": null,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [
+    "Seed TTS 3.0",
+    "dola-seed-tts-3.0",
+    "doubao-seed-tts-3.0"
+  ],
+  "translations": {
+    "en": {
+      "description": "Speech synthesis model 3.0 supports more than 100 languages and dialects"
+    }
+  },
+  "sources": [
+    {
+      "title": "火山引擎豆包语音合成大模型3.0 概述",
+      "url": "https://docs.volcengine.com/docs/doubao-voice/seed-tts-3-0-intro",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "火山引擎单向流式语音合成（HTTP）API",
+      "url": "https://docs.volcengine.com/docs/doubao-voice/seed-tts-3-0-http-streaming",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "火山引擎豆包语音模型价格（1.5元/万字符按调用后付费标准价）",
+      "url": "https://docs.volcengine.com/docs/zh/doubao-voice/billing-instructions.md",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "BytePlus Seed TTS 3.0 HTTP Streaming API（model_id dola-seed-tts-3.0）",
+      "url": "https://docs.byteplus.com/docs/en/byteplusvoice/seed-tts-3-0-http-streaming.md",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "BytePlus Text-to-Speech (TTS) 3.0 Pricing（$20 USD / million characters）",
+      "url": "https://docs.byteplus.com/en/docs/byteplusvoice/TTS_Billing",
+      "retrieved_at": "2026-12-21"
+    }
+  ]
+}
