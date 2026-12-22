@@ -1,0 +1,72 @@
+{
+  "id": "nemotron-3.5-parse",
+  "object": "model",
+  "created": 1792454400,
+  "owned_by": "nvidia",
+  "name": "Nemotron 3.5 Parse",
+  "api": {
+    "types": [
+      "ocr"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image",
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-20",
+    "knowledge_cutoff": null,
+    "description": "Nemotron 3.5 Parse is a document image parser that produces structured, machine-readable text with semantic layout classes, bounding boxes, and reading order.",
+    "docs": "https://build.nvidia.com/nvidia/nemotron-3.5-parse/modelcard",
+    "verified_at": "2026-12-21"
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/nemotron-3.5-parse",
+      "base_url": "https://ai.api.nvidia.com",
+      "endpoints": {
+        "ocr": "POST /v1/retrieval/nvidia/nemotron-3.5-parse/parse"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/nemotron-3.5-parse"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Nemotron 3.5 Parse 是文档图像解析模型，输出带语义版面类别、边界框和阅读顺序的结构化机器可读文本。"
+    }
+  },
+  "sources": [
+    {
+      "title": "nemotron-3.5-parse Model Card | NVIDIA",
+      "url": "https://build.nvidia.com/nvidia/nemotron-3.5-parse/modelcard",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "nemotron-3.5-parse | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/nemotron-3.5-parse",
+      "retrieved_at": "2026-12-21"
+    }
+  ]
+}
