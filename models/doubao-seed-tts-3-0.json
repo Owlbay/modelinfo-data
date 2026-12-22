@@ -1,7 +1,7 @@
 {
   "id": "doubao-seed-tts-3-0",
   "object": "model",
-  "created": 1796083200,
+  "created": null,
   "owned_by": "bytedance",
   "name": "Doubao-Seed-TTS-3.0",
   "api": {
@@ -24,7 +24,7 @@
     ]
   },
   "reasoning": {
-    "supported": false,
+    "supported": null,
     "efforts": []
   },
   "prices": [
@@ -37,14 +37,16 @@
       "cache_write": null
     }
   ],
-  "features": [],
+  "features": [
+    "streaming"
+  ],
   "info": {
     "status": "active",
-    "release_date": "2026-12-01",
+    "release_date": null,
     "knowledge_cutoff": null,
-    "description": "ByteDance Seed TTS 3.0 text-to-speech model supporting 100+ languages and 17 Chinese dialects, 80+ in-text emotion control tags, voice cloning and voice design; billed per input character (10,000-character limit per plain-text request; each Chinese character counts as 2 characters).",
+    "description": "语音合成大模型3.0 支持 100 多种语言和方言",
     "docs": "https://docs.volcengine.com/docs/doubao-voice/seed-tts-3-0-intro",
-    "verified_at": "2026-12-21"
+    "verified_at": "2026-12-22"
   },
   "providers": [
     {
@@ -82,20 +84,20 @@
     "doubao-seed-tts-3.0"
   ],
   "translations": {
-    "zh": {
-      "description": "字节跳动 Seed TTS 3.0 文本转语音模型，支持 100+ 语种与 17 种中文方言、80+ 文本内嵌情感控制标签、声音复刻与音色设计；按输入字符计费（单次纯文本上限 10,000 字符，中文每字计 2 字符）。"
+    "en": {
+      "description": "Speech synthesis model 3.0 supports more than 100 languages and dialects"
     }
   },
   "sources": [
     {
       "title": "火山引擎豆包语音合成大模型3.0 概述",
       "url": "https://docs.volcengine.com/docs/doubao-voice/seed-tts-3-0-intro",
-      "retrieved_at": "2026-12-21"
+      "retrieved_at": "2026-12-22"
     },
     {
       "title": "火山引擎单向流式语音合成（HTTP）API",
       "url": "https://docs.volcengine.com/docs/doubao-voice/seed-tts-3-0-http-streaming",
-      "retrieved_at": "2026-12-21"
+      "retrieved_at": "2026-12-22"
     },
     {
       "title": "火山引擎豆包语音模型价格（1.5元/万字符按调用后付费标准价）",
@@ -110,11 +112,6 @@
     {
       "title": "BytePlus Text-to-Speech (TTS) 3.0 Pricing（$20 USD / million characters）",
       "url": "https://docs.byteplus.com/en/docs/byteplusvoice/TTS_Billing",
-      "retrieved_at": "2026-12-21"
-    },
-    {
-      "title": "BytePlus Official Launch Announcement on X (2026-12-01)",
-      "url": "https://x.com/BytePlusGlobal/status/2127736393896227082",
       "retrieved_at": "2026-12-21"
     }
   ]
