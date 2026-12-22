@@ -55,11 +55,11 @@ type PriceDetail struct {
 	Unit               string         `json:"unit"`
 	Amount             *float64       `json:"amount"`
 	Charge             string         `json:"charge"`
-	Modality           string         `json:"modality,omitempty"`
-	Condition          string         `json:"condition,omitempty"`
+	Modality           *string        `json:"modality,omitempty"`
+	Condition          *string        `json:"condition,omitempty"`
 	Dimensions         map[string]any `json:"dimensions,omitempty"`
-	ServiceTier        string         `json:"service_tier,omitempty"`
-	BillingGranularity string         `json:"billing_granularity,omitempty"`
+	ServiceTier        *string        `json:"service_tier,omitempty"`
+	BillingGranularity *string        `json:"billing_granularity,omitempty"`
 	List               *bool          `json:"list,omitempty"`
 	ValidFrom          *string        `json:"valid_from,omitempty"`
 	ValidUntil         *string        `json:"valid_until,omitempty"`

@@ -12,6 +12,9 @@ func lifecycle(add func(string, string, ...any), path string, lc *Lifecycle) {
 	if lc == nil {
 		return
 	}
+	if lc.DeprecationNoticeDate == nil && lc.ShutdownDate == nil && len(lc.Replacement) == 0 && lc.Source == nil {
+		add(path, "不能是空对象，没有时省略整个字段")
+	}
 	lifecycleFields(add, path, lc.DeprecationNoticeDate, lc.ShutdownDate, lc.Replacement, lc.Source)
 }
 
@@ -41,13 +44,18 @@ func lifecycleFields(add func(string, string, ...any), path string, notice, shut
 			add(fmt.Sprintf("%s.replacement[%d]", path, i), "不能为空")
 		}
 	}
-	if source != nil && !isURL(*source, "http://", "https://") {
-		add(path+".source", "必须是 http 或 https 网址")
+	if source != nil {
+		if !isURL(*source, "http://", "https://") {
+			add(path+".source", "必须是 http 或 https 网址")
+		} else if h := thirdParty(*source); h != "" {
+			add(path+".source", "%s 是第三方聚合站，来源必须是厂商官方页面", h)
+		}
 	}
 }
 
 func priceDetails(add func(string, string, ...any), path string, ds []PriceDetail) {
 	seen := map[string]int{}
+	amounts := map[string]int{}
 	for i, d := range ds {
 		at := fmt.Sprintf("%s[%d]", path, i)
 		priceDetail(add, at, d)
@@ -61,6 +69,18 @@ func priceDetails(add func(string, string, ...any), path string, ds []PriceDetai
 			continue
 		}
 		seen[k] = i
+		// 除金额与备注外条件都相同的两行，读者无法判断该用哪个价
+		same := d
+		same.Amount, same.Note = nil, nil
+		key, err = json.Marshal(same)
+		if err != nil {
+			continue
+		}
+		if j, ok := amounts[string(key)]; ok {
+			add(at, "与 %s[%d] 的计价条件相同，只能保留一行", path, j)
+			continue
+		}
+		amounts[string(key)] = i
 	}
 }
 
@@ -77,10 +97,10 @@ func priceDetail(add func(string, string, ...any), path string, d PriceDetail) {
 	if !slices.Contains(PriceCharges, d.Charge) {
 		add(path+".charge", "只能是 %s", strings.Join(PriceCharges, "、"))
 	}
-	if d.Modality != "" && !slices.Contains(PriceModalities, d.Modality) {
+	if d.Modality != nil && !slices.Contains(PriceModalities, *d.Modality) {
 		add(path+".modality", "只能是 %s", strings.Join(PriceModalities, "、"))
 	}
-	if d.Condition != "" && !reCondition.MatchString(d.Condition) {
+	if d.Condition != nil && !reCondition.MatchString(*d.Condition) {
 		add(path+".condition", "须为简短的 snake_case 标签")
 	}
 	for _, k := range sortedKeys(d.Dimensions) {
@@ -88,10 +108,10 @@ func priceDetail(add func(string, string, ...any), path string, d PriceDetail) {
 			add(path+".dimensions", "键不能为空")
 		}
 	}
-	if d.ServiceTier != "" && !slices.Contains(PriceServiceTiers, d.ServiceTier) {
+	if d.ServiceTier != nil && !slices.Contains(PriceServiceTiers, *d.ServiceTier) {
 		add(path+".service_tier", "只能是 %s", strings.Join(PriceServiceTiers, "、"))
 	}
-	if d.BillingGranularity != "" && !slices.Contains(PriceBillingGranularities, d.BillingGranularity) {
+	if d.BillingGranularity != nil && !slices.Contains(PriceBillingGranularities, *d.BillingGranularity) {
 		add(path+".billing_granularity", "只能是 %s", strings.Join(PriceBillingGranularities, "、"))
 	}
 	calendarDate(add, path+".valid_from", d.ValidFrom)
