@@ -1,0 +1,102 @@
+{
+  "id": "subq-savant-1.5",
+  "object": "model",
+  "created": 1797811200,
+  "owned_by": "subquadratic",
+  "name": "SubQ Savant 1.5",
+  "api": {
+    "types": [
+      "chat",
+      "responses"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 4000000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "document"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "high",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.1,
+      "output": 0.5,
+      "cache_read": 0.01,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": "2026-12-21",
+    "knowledge_cutoff": null,
+    "description": "A new checkpoint with stronger coding and the same 4M-token context window at the same low cost.",
+    "docs": "https://docs.subq.ai/using-the-api/models/",
+    "verified_at": "2026-12-22"
+  },
+  "providers": [
+    {
+      "id": "subquadratic",
+      "model": "subq-savant-1.5",
+      "base_url": "https://api.subq.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "responses": "reasoning.effort"
+      }
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "新的检查点版本，代码能力更强，以同样的低价提供相同的 4M Token 上下文窗口。"
+    }
+  },
+  "sources": [
+    {
+      "title": "SubQ Savant 1.5: Improved Coding and Long-Horizon Agentic Tasks | Subquadratic",
+      "url": "https://subq.ai/subq-savant-1-5",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "Models | Subquadratic Docs",
+      "url": "https://docs.subq.ai/using-the-api/models/",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "Pricing (standard prices $0.10/$0.50/$0.01 per 1M tokens; 50% off promo through Dec 27) | Subquadratic",
+      "url": "https://subq.ai/pricing",
+      "retrieved_at": "2026-12-22"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "assemblyai-tts-1",
+  "object": "model",
+  "created": 1793145600,
+  "owned_by": "assemblyai",
+  "name": "AssemblyAI-TTS-1",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 15,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-28",
+    "knowledge_cutoff": null,
+    "description": "AssemblyAI-TTS-1 turns text into natural speech and streams the audio back as it is synthesized, so playback starts long before the sentence ends.",
+    "docs": "https://www.assemblyai.com/docs/tts/getting-started/select-the-model",
+    "verified_at": "2026-12-21"
+  },
+  "providers": [
+    {
+      "id": "assemblyai",
+      "model": "assemblyai-tts-1",
+      "base_url": "https://tts.us.assemblyai.com",
+      "endpoints": {
+        "audio": "POST /v1/speech"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "assemblyai",
+      "model": "assemblyai-tts-1",
+      "base_url": "wss://tts.us.assemblyai.com",
+      "endpoints": {
+        "realtime": "WS /v1/ws"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "AssemblyAI-TTS-1 将文本转换为自然语音，并在合成过程中流式返回音频，因此远在句子结束前即可开始播放。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Changelog: AssemblyAI-TTS-1 Text-to-Speech Is Generally Available (October 28, 2026)",
+      "url": "https://www.assemblyai.com/changelog",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Models | AssemblyAI Docs",
+      "url": "https://www.assemblyai.com/docs/getting-started/models",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Select the model | AssemblyAI Docs",
+      "url": "https://www.assemblyai.com/docs/tts/getting-started/select-the-model",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Endpoints and data zones | AssemblyAI Docs",
+      "url": "https://www.assemblyai.com/docs/tts/endpoints-and-data-zones",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "Pricing | AssemblyAI",
+      "url": "https://www.assemblyai.com/pricing",
+      "retrieved_at": "2026-12-21"
+    }
+  ]
+}

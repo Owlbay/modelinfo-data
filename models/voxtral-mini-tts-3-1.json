@@ -1,0 +1,89 @@
+{
+  "id": "voxtral-mini-tts-3-1",
+  "object": "model",
+  "created": 1797811200,
+  "owned_by": "mistral",
+  "name": "Voxtral Mini TTS 3.1",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "@ai-sdk/mistral",
+      "@mistralai/mistralai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 13,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": "2026-12-21",
+    "knowledge_cutoff": null,
+    "description": "Expressive text-to-speech model supporting 39 languages and 50+ dialects, 43 preset voices, instant and professional voice cloning, voice localization, language forcing, emotion, pace and pause tags, phoneme hints, and offline or realtime streaming.",
+    "docs": "https://docs.mistral.ai/models/voxtral-mini-tts-3-1",
+    "verified_at": "2026-12-22"
+  },
+  "providers": [
+    {
+      "id": "mistral",
+      "model": "voxtral-mini-tts-3-1",
+      "base_url": "https://api.mistral.ai",
+      "endpoints": {
+        "audio": "POST /v1/audio/speech"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "表现力强的文字转语音模型，支持 39 种语言和 50 多种方言、43 种预设声音、即时与专业声音克隆、声音本地化、语言强制、情感、语速与停顿标签、音素提示，以及离线或实时流式输出。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Voxtral Mini TTS 3.1 | Mistral Docs",
+      "url": "https://docs.mistral.ai/models/voxtral-mini-tts-3-1",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "Voxtral 3.1 audio model family in Public Preview | Mistral Docs",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "API pricing | Mistral Docs",
+      "url": "https://docs.mistral.ai/inference/pricing",
+      "retrieved_at": "2026-12-22"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "voxtral-small-transcribe-3-1",
+  "object": "model",
+  "created": 1797811200,
+  "owned_by": "mistral",
+  "name": "Voxtral Small Transcribe 3.1",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "@ai-sdk/mistral"
+    ]
+  },
+  "limits": {
+    "context": 65536,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "input": 0.004,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "preview",
+    "release_date": "2026-12-21",
+    "knowledge_cutoff": null,
+    "description": "Highest-accuracy speech transcription model. Supports multilingual transcription, diarization, speaker references, multi-language forcing, context biasing, and long audio across 54 languages.",
+    "docs": "https://docs.mistral.ai/models/voxtral-small-transcribe-3-1",
+    "verified_at": "2026-12-22"
+  },
+  "providers": [
+    {
+      "id": "mistral",
+      "model": "voxtral-small-transcribe-3-1",
+      "base_url": "https://api.mistral.ai",
+      "endpoints": {
+        "audio": "POST /v1/audio/transcriptions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "精度最高的语音转写模型。支持多语言转写、说话人分离、说话人参考、多语言强制、上下文偏置，以及覆盖 54 种语言的长音频。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Voxtral Small Transcribe 3.1 | Mistral Docs",
+      "url": "https://docs.mistral.ai/models/voxtral-small-transcribe-3-1",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "Voxtral 3.1 audio model family in Public Preview | Mistral Docs",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "API pricing | Mistral Docs",
+      "url": "https://docs.mistral.ai/inference/pricing",
+      "retrieved_at": "2026-12-22"
+    }
+  ]
+}

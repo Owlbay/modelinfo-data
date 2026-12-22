@@ -1,0 +1,78 @@
+{
+  "id": "gpt-rosalind-discovery",
+  "object": "model",
+  "created": null,
+  "owned_by": "openai",
+  "name": "GPT-Rosalind Discovery",
+  "api": {
+    "types": [
+      "responses"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 5,
+      "output": 25,
+      "cache_read": 0.5,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Discovery supports everyday scientific work, including reviewing literature, analyzing biological data, writing scientific code, interpreting protocols, and planning experiments.",
+    "docs": "https://help.openai.com/en/articles/20001193-gpt-rosalind-for-life-sciences-research",
+    "verified_at": "2026-12-22"
+  },
+  "providers": [
+    {
+      "id": "openai",
+      "model": "gpt-rosalind-discovery",
+      "base_url": "https://api.openai.com",
+      "endpoints": {
+        "responses": "POST /v1/responses"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Discovery 支持日常科研工作，包括文献综述、生物数据分析、科研代码编写、实验方案解读和实验设计。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Pricing | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/pricing#life-sciences-models",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "GPT-Rosalind for life sciences research | OpenAI Help Center",
+      "url": "https://help.openai.com/en/articles/20001193-gpt-rosalind-for-life-sciences-research",
+      "retrieved_at": "2026-12-22"
+    }
+  ]
+}

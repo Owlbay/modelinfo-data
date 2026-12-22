@@ -13,7 +13,7 @@
 
 ## 模型 `models/<id>.json`
 
-公开接口 [`/v1/models`](https://modelinfo.dev/v1/models) 输出模型字段（前四个与 OpenAI Models API 一致）；`providers`、`translations`、`sources` 是维护字段，不进入 `/v1/models`。`price_details`、`info.lifecycle`、`snapshot_lifecycle` 为可省略字段：现有文件不必补写；应用升级并发布之后，才在数据 PR 中开始使用。
+公开接口 [`/v1/models`](https://modelinfo.dev/v1/models) 按应用的字段白名单输出（前四个与 OpenAI Models API 一致）；`providers`、`translations`、`sources` 是维护字段，不进入 `/v1/models`。`price_details`、`info.lifecycle`、`snapshot_lifecycle` 为可省略字段：现有文件不必补写；应用升级并发布之后，才在数据 PR 中开始使用。`info.lifecycle` 随 `info` 输出；`price_details` 与 `snapshot_lifecycle` 要等应用把它们加入白名单后才出现在接口里。
 
 | 字段 | 类型 | 含义与规则 |
 |---|---|---|
@@ -79,7 +79,7 @@
 
 ### PriceDetail
 
-`price_details` 用结构化行表达 `prices` 无法单独说清的计价：`gpt-live` 一类会话状态分价、多模态分 token、长上下文阶梯、Batch / Priority / Flex 档、视频或图像的分辨率与质量分档、混合单位等。字段顺序固定。`currency`、`unit`、`amount`、`charge` 必须出现；`amount` 未公布为 `null`，不能为负。完全相同的两行不能重复。
+`price_details` 用结构化行表达 `prices` 无法单独说清的计价：`gpt-live` 一类会话状态分价、多模态分 token、长上下文阶梯、Batch / Priority / Flex 档、视频或图像的分辨率与质量分档、混合单位等。字段顺序固定。`currency`、`unit`、`amount`、`charge` 必须出现；`amount` 未公布为 `null`，不能为负。除 `amount` 与 `note` 外其余字段都相同的两行不能并存。
 
 | 字段 | 类型 | 含义 |
 |---|---|---|
@@ -124,7 +124,7 @@
 
 ### Lifecycle
 
-`info.lifecycle` 记录官方弃用与下线计划。整个对象可省略；写出时各字段也可省略。日期为 `YYYY-MM-DD`。`deprecation_notice_date` 与 `shutdown_date` 同时存在时，前者不得晚于后者。`source` 须为 `http://` 或 `https://` 网址。允许 `status: "active"` 且已填写 `shutdown_date`（已宣布、尚未停用）。`shutdown_date` 早于今天且 `status` 仍为 `active` 或 `deprecated` 时，普通 `go run ./cmd/check` **不报错**，由 `--stale` 提示。
+`info.lifecycle` 记录官方弃用与下线计划。整个对象可省略；写出时各字段也可省略。日期为 `YYYY-MM-DD`。`deprecation_notice_date` 与 `shutdown_date` 同时存在时，前者不得晚于后者。`source` 须为 `http://` 或 `https://` 网址，且不能是第三方聚合站。整个对象不能为空，没有内容时省略。允许 `status: "active"` 且已填写 `shutdown_date`（已宣布、尚未停用）。`shutdown_date` 早于今天且 `status` 仍为 `active` 或 `deprecated` 时，普通 `go run ./cmd/check` **不报错**，由 `--stale` 提示。
 
 | 字段 | 类型 | 含义 |
 |---|---|---|
@@ -144,7 +144,7 @@
 
 ### SnapshotLifecycle
 
-`snapshot_lifecycle` 为各快照或别名 ID 单独记录生命周期，不改动 `aliases`。`id` 必填且不重复；其余字段与 [Lifecycle](#lifecycle) 相同，日期与 `source` 规则相同。
+`snapshot_lifecycle` 为各快照或别名 ID 单独记录生命周期，不改动 `aliases`。`id` 必填且不重复；其余字段与 [Lifecycle](#lifecycle) 相同，日期与 `source` 规则相同。快照没有自己的状态字段，停用日期过后不需要改动，因此 `--stale` 不检查快照。
 
 | 字段 | 类型 | 含义 |
 |---|---|---|

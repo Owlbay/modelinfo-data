@@ -1,0 +1,269 @@
+{
+  "id": "claude-opus-5-6",
+  "object": "model",
+  "created": 1797811200,
+  "owned_by": "anthropic",
+  "name": "Claude Opus 5.6",
+  "api": {
+    "types": [
+      "messages",
+      "batch",
+      "chat",
+      "responses"
+    ],
+    "sdk": [
+      "@ai-sdk/anthropic",
+      "@anthropic-ai/sdk"
+    ]
+  },
+  "limits": {
+    "context": 1000000,
+    "input": 1000000,
+    "output": 128000
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "document"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 4,
+      "output": 20,
+      "cache_read": 0.2,
+      "cache_write": 5
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching",
+    "batch"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-21",
+    "knowledge_cutoff": "2026-10",
+    "description": "For long-running agentic coding and knowledge work",
+    "docs": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+    "verified_at": "2026-12-22"
+  },
+  "providers": [
+    {
+      "id": "anthropic",
+      "model": "claude-opus-5-6",
+      "base_url": "https://api.anthropic.com",
+      "endpoints": {
+        "messages": "POST /v1/messages",
+        "batch": "POST /v1/messages/batches"
+      },
+      "reasoning_param": "output_config.effort"
+    },
+    {
+      "id": "amazon-bedrock",
+      "model": "global.anthropic.claude-opus-5-6",
+      "base_url": "https://bedrock-runtime.{region}.amazonaws.com",
+      "endpoints": {
+        "messages": "POST /anthropic/v1/messages"
+      },
+      "reasoning_param": "output_config.effort"
+    },
+    {
+      "id": "vertex-ai",
+      "model": "claude-opus-5-6",
+      "base_url": "https://aiplatform.googleapis.com",
+      "endpoints": {
+        "messages": "POST /v1/projects/MY_PROJECT_ID/locations/global/publishers/anthropic/models/claude-opus-5-6:rawPredict"
+      },
+      "reasoning_param": "output_config.effort"
+    },
+    {
+      "id": "microsoft-foundry",
+      "model": "claude-opus-5-6",
+      "base_url": "https://{resource}.services.ai.azure.com",
+      "endpoints": {
+        "messages": "POST /anthropic/v1/messages"
+      },
+      "reasoning_param": "output_config.effort"
+    },
+    {
+      "id": "databricks",
+      "model": "system.ai.claude-opus-5-6",
+      "base_url": "https://<workspace-url>",
+      "endpoints": {
+        "chat": "POST /ai-gateway/mlflow/v1/chat/completions",
+        "messages": "POST /ai-gateway/anthropic/v1/messages",
+        "responses": "POST /ai-gateway/mlflow/v1/responses"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "messages": "output_config.effort"
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "features": [
+        "tools"
+      ],
+      "prices": []
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "适用于长时间运行的智能体编程和知识工作。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Claude Opus 5.6 | Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 | Anthropic",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 | Claude by Anthropic",
+      "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "Claude Platform release notes | Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "Models overview | Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/about-claude/models/overview",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "Pricing | Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "Model deprecations | Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "Effort | Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/effort",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "Structured outputs | Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "PDF support | Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/pdf-support",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "Prompt caching | Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "Batch processing | Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/batch-processing",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "Messages | Claude API Reference",
+      "url": "https://platform.claude.com/docs/en/api/messages",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "Batches | Claude API Reference",
+      "url": "https://platform.claude.com/docs/en/api/messages/batches",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "Claude on Amazon Bedrock (bedrock-runtime) | Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/claude-on-amazon-bedrock-legacy",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "Claude Opus 5.6 - Amazon Bedrock | AWS Documentation",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-5-6.html",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "Claude Models on Google Cloud (Google managed) | Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/google-managed",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "Claude in Microsoft Foundry | Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/claude-in-microsoft-foundry",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "models.dev — SDK npm mapping (api.sdk only)",
+      "url": "https://models.dev/api.json",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "SDK support — @anthropic-ai/sdk (api.sdk only)",
+      "url": "https://github.com/anthropics/anthropic-sdk-typescript",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "SDK support — @ai-sdk/anthropic (api.sdk only)",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/anthropic",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "Foundation Model APIs supported models | Databricks on AWS (system.ai.claude-opus-5-6 / system.ai.claude-sonnet-5-6 via Unity Gateway)",
+      "url": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "Query reasoning models | Databricks on AWS",
+      "url": "https://docs.databricks.com/aws/en/machine-learning/model-serving/query-reason-models",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "Query with the Anthropic Messages API | Databricks on AWS",
+      "url": "https://docs.databricks.com/aws/en/machine-learning/model-serving/query-anthropic-messages",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "Query model services with unified APIs | Databricks on AWS",
+      "url": "https://docs.databricks.com/aws/en/ai-gateway/query-model-services",
+      "retrieved_at": "2026-12-22"
+    }
+  ]
+}

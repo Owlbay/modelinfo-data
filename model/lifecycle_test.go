@@ -261,6 +261,14 @@ func TestPriceDetailValidation(t *testing.T) {
 		{"valid_from 晚于 valid_until", `"charge": "input"`, `"charge": "input",
       "valid_from": "2027-02-01",
       "valid_until": "2027-01-01"`, "不能晚于 valid_until"},
+		{"modality 空串", `"charge": "input"`, `"charge": "input",
+      "modality": ""`, "modality"},
+		{"condition 空串", `"charge": "input"`, `"charge": "input",
+      "condition": ""`, "snake_case"},
+		{"service_tier 空串", `"charge": "input"`, `"charge": "input",
+      "service_tier": ""`, "service_tier"},
+		{"billing_granularity 空串", `"charge": "input"`, `"charge": "input",
+      "billing_granularity": ""`, "billing_granularity"},
 		{"缺少 charge", `,
       "charge": "input"`, ``, "缺少字段 charge"},
 		{"未知字段", `"charge": "input"`, `"charge": "input",
@@ -293,6 +301,41 @@ func TestPriceDetailValidation(t *testing.T) {
 	}
 	if _, _, err := CheckModel([]byte(dup), nil); err == nil || !strings.Contains(err.Error(), "完全重复") {
 		t.Errorf("重复明细：得到 %v", err)
+	}
+}
+
+func TestEmptyAndThirdPartyLifecycleRejected(t *testing.T) {
+	m, _, err := CheckModel(sample(t), nil)
+	if err != nil {
+		t.Fatal(err)
+	}
+	m.Info.Lifecycle = &Lifecycle{}
+	if err := Validate(m, nil); err == nil || !strings.Contains(err.Error(), "空对象") {
+		t.Errorf("空 lifecycle：得到 %v", err)
+	}
+	u := "https://openrouter.ai/models/x"
+	m.Info.Lifecycle = &Lifecycle{Source: &u}
+	m.SnapshotLifecycle = []SnapshotLifecycle{{ID: "x-2026-01-01", Source: &u}}
+	err = Validate(m, nil)
+	for _, want := range []string{"info.lifecycle.source", "snapshot_lifecycle[0].source"} {
+		if err == nil || !strings.Contains(err.Error(), want) {
+			t.Errorf("聚合站来源应报 %s，得到 %v", want, err)
+		}
+	}
+}
+
+func TestPriceDetailSameConditionRejected(t *testing.T) {
+	m, _, err := CheckModel(sample(t), nil)
+	if err != nil {
+		t.Fatal(err)
+	}
+	a, b := 1.0, 2.0
+	row := PriceDetail{Currency: "USD", Unit: "minute", Amount: &a, Charge: "session"}
+	other := row
+	other.Amount = &b
+	m.PriceDetails = []PriceDetail{row, other}
+	if err := Validate(m, nil); err == nil || !strings.Contains(err.Error(), "计价条件相同") {
+		t.Errorf("同条件两个价：得到 %v", err)
 	}
 }
 

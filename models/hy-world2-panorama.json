@@ -1,0 +1,89 @@
+{
+  "id": "hy-world2-panorama",
+  "object": "model",
+  "created": null,
+  "owned_by": "tencent",
+  "name": "Hy-World-2.1-panorama",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "image",
+      "input": null,
+      "output": 5,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "混元世界模型 360 度全景图生成。输入一段文字或一张图片，模型即可合成高保真的 360 °全景图。",
+    "docs": "https://cloud.tencent.com/document/product/1823/136578",
+    "verified_at": "2026-12-21"
+  },
+  "providers": [
+    {
+      "id": "tencent",
+      "model": "hy-world2-panorama",
+      "base_url": "https://tokenhub.tencentmaas.com",
+      "endpoints": {
+        "images": "POST /v1/wand/hunyuan-image/world2-panorama"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Hunyuan world model for 360-degree panorama generation. Given a piece of text or an image, the model synthesizes a high-fidelity 360° panorama."
+    }
+  },
+  "sources": [
+    {
+      "title": "大模型服务平台 TokenHub 模型列表",
+      "url": "https://cloud.tencent.com/document/product/1823/130051",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "大模型服务平台 TokenHub 模型价格",
+      "url": "https://cloud.tencent.com/document/product/1823/130055",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "大模型服务平台 TokenHub Hy 世界模型调用指南",
+      "url": "https://cloud.tencent.com/document/product/1823/136578",
+      "retrieved_at": "2026-12-21"
+    },
+    {
+      "title": "大模型服务平台 TokenHub 世界模型调用概览",
+      "url": "https://cloud.tencent.com/document/product/1823/136579",
+      "retrieved_at": "2026-12-21"
+    }
+  ]
+}
