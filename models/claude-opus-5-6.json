@@ -7,7 +7,9 @@
   "api": {
     "types": [
       "messages",
-      "batch"
+      "batch",
+      "chat",
+      "responses"
     ],
     "sdk": [
       "@ai-sdk/anthropic",
@@ -101,6 +103,34 @@
         "messages": "POST /anthropic/v1/messages"
       },
       "reasoning_param": "output_config.effort"
+    },
+    {
+      "id": "databricks",
+      "model": "system.ai.claude-opus-5-6",
+      "base_url": "https://<workspace-url>",
+      "endpoints": {
+        "chat": "POST /ai-gateway/mlflow/v1/chat/completions",
+        "messages": "POST /ai-gateway/anthropic/v1/messages",
+        "responses": "POST /ai-gateway/mlflow/v1/responses"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "messages": "output_config.effort"
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "features": [
+        "tools"
+      ],
+      "prices": []
     }
   ],
   "aliases": [],
@@ -213,6 +243,21 @@
     {
       "title": "SDK support — @ai-sdk/anthropic (api.sdk only)",
       "url": "https://ai-sdk.dev/providers/ai-sdk-providers/anthropic",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "Foundation Model APIs supported models | Databricks on AWS (system.ai.claude-opus-5-6 / system.ai.claude-sonnet-5-6 via Unity Gateway)",
+      "url": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "Query reasoning models | Databricks on AWS",
+      "url": "https://docs.databricks.com/aws/en/machine-learning/model-serving/query-reason-models",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "Query external model providers | Databricks on AWS",
+      "url": "https://docs.databricks.com/aws/en/ai-gateway/query-model-provider-services",
       "retrieved_at": "2026-12-22"
     }
   ]
