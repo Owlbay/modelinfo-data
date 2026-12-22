@@ -8,7 +8,9 @@
     "types": [
       "generate",
       "batch",
-      "interactions"
+      "interactions",
+      "chat",
+      "responses"
     ],
     "sdk": [
       "@google/genai"
@@ -64,7 +66,7 @@
     "knowledge_cutoff": "2026-03",
     "description": "Bringing best-in-class intelligence with speed and efficiency for high volume workflows",
     "docs": "https://aistudio.google.com/docs/models/gemini-helium",
-    "verified_at": "2026-12-19"
+    "verified_at": "2026-12-22"
   },
   "providers": [
     {
@@ -90,6 +92,43 @@
         "generate": "POST /v1/projects/{PROJECT_ID}/locations/global/publishers/google/models/gemini-helium:generateContent"
       },
       "reasoning_param": "generationConfig.thinkingConfig.thinkingLevel"
+    },
+    {
+      "id": "databricks",
+      "model": "system.ai.gemini-helium",
+      "base_url": "https://<workspace-url>",
+      "endpoints": {
+        "chat": "POST /ai-gateway/mlflow/v1/chat/completions",
+        "responses": "POST /ai-gateway/mlflow/v1/responses",
+        "generate": "POST /ai-gateway/gemini/v1beta/models/{model}:generateContent"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_efforts": [
+        "minimal",
+        "low",
+        "medium",
+        "high"
+      ],
+      "limits": {
+        "context": 1000000,
+        "input": null,
+        "output": null
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "features": [
+        "caching"
+      ],
+      "prices": []
     }
   ],
   "aliases": [],
@@ -153,6 +192,26 @@
       "title": "Developer's guide to Gemini Helium (https://aiplatform.googleapis.com/v1/projects/PROJECT_ID/locations/global/publishers/google/models/gemini-helium:generateContent; thinkingConfig.thinkingLevel) | Gemini platform",
       "url": "https://docs.cloud.google.com/gemini/platform/models/guides/gemini-helium",
       "retrieved_at": "2026-12-19"
+    },
+    {
+      "title": "Foundation Model APIs supported models | Databricks on AWS (system.ai.gemini-helium via Unity Gateway)",
+      "url": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "Query reasoning models | Databricks on AWS",
+      "url": "https://docs.databricks.com/aws/en/machine-learning/model-serving/query-reason-models",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "Query external model providers | Databricks on AWS",
+      "url": "https://docs.databricks.com/aws/en/ai-gateway/query-model-provider-services",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "Query foundation and embedding models | Databricks on AWS",
+      "url": "https://docs.databricks.com/aws/en/ai-gateway/query-model-services",
+      "retrieved_at": "2026-12-22"
     }
   ]
 }
