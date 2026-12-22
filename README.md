@@ -43,6 +43,7 @@ go run ./cmd/check --fix   # 改写为标准格式并校验全部数据（需要
   "created": 1785715200,
   "owned_by": "alibaba",
   "name": "Qwen3.8-Max",
+  "category": "multimodal",
   "api": { "types": ["chat", "messages", "responses"], "sdk": ["openai"] },
   "limits": { "context": 1000000, "input": 991808, "output": 131072 },
   "modalities": { "input": ["text", "image", "video"], "output": ["text"] },
