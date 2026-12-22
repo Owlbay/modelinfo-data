@@ -1,0 +1,73 @@
+{
+  "id": "jina-decision-v1",
+  "object": "model",
+  "created": 1797292800,
+  "owned_by": "jina",
+  "name": "Jina Decision v1",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 32768,
+    "input": 32768,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.02,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "preview",
+    "release_date": "2026-12-15",
+    "knowledge_cutoff": null,
+    "description": "Typed decisions in one pass with a probability for every option",
+    "docs": "https://jina.ai/models/jina-decision-v1",
+    "verified_at": "2026-12-21"
+  },
+  "providers": [
+    {
+      "id": "jina",
+      "model": "jina-decision-v1",
+      "base_url": "https://api.jina.ai",
+      "endpoints": {
+        "systemone": "POST /v1/decisions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "一次前向计算给出类型化决策，并为每个选项返回概率。"
+    }
+  },
+  "sources": [
+    {
+      "title": "jina-decision-v1 | Jina AI",
+      "url": "https://jina.ai/models/jina-decision-v1/",
+      "retrieved_at": "2026-12-21"
+    }
+  ]
+}
