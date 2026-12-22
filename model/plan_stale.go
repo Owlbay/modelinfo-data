@@ -24,10 +24,11 @@ const (
 	StaleModelOff  StaleKind = "模型下线"   // 引用的模型 info.status 为 deprecated 或 retired
 	StaleMapping   StaleKind = "可补映射"   // model: null 的行现在能对上唯一的模型
 	StaleEstimate  StaleKind = "可补推算"   // 档位无实测无推算，却满足推算条件
+	StaleShutdown  StaleKind = "模型停用"   // shutdown_date 已早于今天，但 status 仍为 active 或 deprecated
 )
 
-// StaleKinds 是六类的固定顺序（报告末行的计数按此顺序）。
-var StaleKinds = []StaleKind{StaleVerify, StaleRemeasure, StaleExpired, StaleModelOff, StaleMapping, StaleEstimate}
+// StaleKinds 是各类的固定顺序（报告末行的计数按此顺序）。
+var StaleKinds = []StaleKind{StaleVerify, StaleRemeasure, StaleExpired, StaleModelOff, StaleMapping, StaleEstimate, StaleShutdown}
 
 // StaleItem 是一条待处理的过期项，定位方式与 Issue 相同。
 type StaleItem struct {

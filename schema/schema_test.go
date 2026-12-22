@@ -44,6 +44,59 @@ func TestRepoDataPassesSchema(t *testing.T) {
 	}
 }
 
+// 可省略的新字段写入后，schema 与 Go 校验都应接受；旧文件零改动仍通过。
+func TestOptionalNewFieldsAcceptedByBoth(t *testing.T) {
+	raw, err := os.ReadFile(filepath.Join("..", "models", "qwen3.8-max.json"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	doc := strings.Replace(string(raw), `"verified_at": "2026-11-12"
+  }`, `"verified_at": "2026-11-12",
+    "lifecycle": {
+      "shutdown_date": "2027-06-01",
+      "source": "https://example.com/deprecation"
+    }
+  }`, 1)
+	doc = strings.Replace(doc, `"features": [`, `"price_details": [
+    {
+      "currency": "USD",
+      "unit": "1M_bytes",
+      "amount": 1.5,
+      "charge": "input",
+      "modality": "file",
+      "condition": "batch",
+      "dimensions": {"region": "global"},
+      "service_tier": "batch",
+      "billing_granularity": "byte"
+    }
+  ],
+  "features": [`, 1)
+	doc = strings.Replace(doc, `"aliases": [
+    "qwen3.8-max-0902",
+    "qwen3.8-max-2026-09-02"
+  ],`, `"aliases": [
+    "qwen3.8-max-0902",
+    "qwen3.8-max-2026-09-02"
+  ],
+  "snapshot_lifecycle": [
+    {"id": "qwen3.8-max-0902", "shutdown_date": "2027-01-01"}
+  ],`, 1)
+	formatted, err := model.Format(model.KindModel, []byte(doc))
+	if err != nil {
+		t.Fatal(err)
+	}
+	n, err := jsonx.Parse(formatted)
+	if err != nil {
+		t.Fatal(err)
+	}
+	for _, e := range load(t, model.KindModel).Validate(n) {
+		t.Errorf("schema：%s", e)
+	}
+	if _, _, err := model.CheckModel(formatted, nil); err != nil {
+		t.Errorf("Go 校验：%v", err)
+	}
+}
+
 // 改坏的文档应同时被 schema 与 Go 校验拒绝。
 func TestBrokenDocsRejectedByBoth(t *testing.T) {
 	raw, err := os.ReadFile(filepath.Join("..", "models", "qwen3.8-max.json"))
@@ -168,6 +221,11 @@ func TestSchemaEnums(t *testing.T) {
 			{"#/definitions/modality", model.ModalityIn},
 			{"#/definitions/feature", model.Features},
 			{"#/definitions/price/properties/unit", model.Units},
+			{"#/definitions/priceDetail/properties/unit", model.Units},
+			{"#/definitions/priceDetail/properties/charge", model.PriceCharges},
+			{"#/definitions/priceDetail/properties/modality", model.PriceModalities},
+			{"#/definitions/priceDetail/properties/service_tier", model.PriceServiceTiers},
+			{"#/definitions/priceDetail/properties/billing_granularity", model.PriceBillingGranularities},
 			{"#/properties/info/properties/status", model.Statuses},
 			{"#/properties/translations/propertyNames", model.Langs},
 		}},

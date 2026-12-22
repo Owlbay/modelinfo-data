@@ -31,6 +31,41 @@ type Modalities struct {
 	Output []string `json:"output"`
 }
 
+// Lifecycle 是模型的弃用与下线计划。各字段均可省略；未知或官方未宣布时省略整个对象。
+type Lifecycle struct {
+	DeprecationNoticeDate *string  `json:"deprecation_notice_date,omitempty"` // 官方发出弃用/下线通知的日期 YYYY-MM-DD
+	ShutdownDate          *string  `json:"shutdown_date,omitempty"`           // 计划或实际停用日期 YYYY-MM-DD
+	Replacement           []string `json:"replacement,omitempty"`             // 官方推荐的替代模型 ID 或说明
+	Source                *string  `json:"source,omitempty"`                  // 官方公告或弃用页 URL
+}
+
+// SnapshotLifecycle 是某个快照或别名 ID 的弃用与下线计划。id 必填，其余字段可省略。
+type SnapshotLifecycle struct {
+	ID                    string   `json:"id"`
+	DeprecationNoticeDate *string  `json:"deprecation_notice_date,omitempty"`
+	ShutdownDate          *string  `json:"shutdown_date,omitempty"`
+	Replacement           []string `json:"replacement,omitempty"`
+	Source                *string  `json:"source,omitempty"`
+}
+
+// PriceDetail 是一条结构化的详细价格，用于 prices 无法表达的分档、分模态、分会话状态等计价。
+// currency、unit、amount、charge 必须出现（amount 未知时写 null）；其余字段可省略。
+type PriceDetail struct {
+	Currency           string         `json:"currency"`
+	Unit               string         `json:"unit"`
+	Amount             *float64       `json:"amount"`
+	Charge             string         `json:"charge"`
+	Modality           *string        `json:"modality,omitempty"`
+	Condition          *string        `json:"condition,omitempty"`
+	Dimensions         map[string]any `json:"dimensions,omitempty"`
+	ServiceTier        *string        `json:"service_tier,omitempty"`
+	BillingGranularity *string        `json:"billing_granularity,omitempty"`
+	List               *bool          `json:"list,omitempty"`
+	ValidFrom          *string        `json:"valid_from,omitempty"`
+	ValidUntil         *string        `json:"valid_until,omitempty"`
+	Note               *string        `json:"note,omitempty"`
+}
+
 // Provider 是能调用该模型的一个供应商接入点。
 type Provider struct {
 	ID               string             `json:"id"`
@@ -70,20 +105,23 @@ type Model struct {
 		Supported *bool    `json:"supported"`
 		Efforts   []string `json:"efforts"`
 	} `json:"reasoning"`
-	Prices   []Price  `json:"prices"`
-	Features []string `json:"features"`
-	Info     struct {
-		Status          string  `json:"status"`
-		ReleaseDate     *string `json:"release_date"`
-		KnowledgeCutoff *string `json:"knowledge_cutoff"`
-		Description     *string `json:"description"`
-		Docs            *string `json:"docs"`
-		VerifiedAt      *string `json:"verified_at"`
+	Prices       []Price       `json:"prices"`
+	PriceDetails []PriceDetail `json:"price_details,omitempty"`
+	Features     []string      `json:"features"`
+	Info         struct {
+		Status          string     `json:"status"`
+		ReleaseDate     *string    `json:"release_date"`
+		KnowledgeCutoff *string    `json:"knowledge_cutoff"`
+		Description     *string    `json:"description"`
+		Docs            *string    `json:"docs"`
+		VerifiedAt      *string    `json:"verified_at"`
+		Lifecycle       *Lifecycle `json:"lifecycle,omitempty"`
 	} `json:"info"`
-	Providers    []Provider             `json:"providers"`
-	Aliases      []string               `json:"aliases"`
-	Translations map[string]Translation `json:"translations,omitempty"`
-	Sources      []Source               `json:"sources"`
+	Providers         []Provider             `json:"providers"`
+	Aliases           []string               `json:"aliases"`
+	SnapshotLifecycle []SnapshotLifecycle    `json:"snapshot_lifecycle,omitempty"`
+	Translations      map[string]Translation `json:"translations,omitempty"`
+	Sources           []Source               `json:"sources"`
 }
 
 // Translation 是简介的译文。
