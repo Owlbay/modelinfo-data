@@ -11,7 +11,7 @@
     "sdk": []
   },
   "limits": {
-    "context": 256000,
+    "context": 262144,
     "input": null,
     "output": null
   },
@@ -35,9 +35,9 @@
     "status": "active",
     "release_date": "2026-10-12",
     "knowledge_cutoff": null,
-    "description": "Open-weight multimodal model with 1.55B parameters. The docs list a 256K context and support for single-image, multi-image, and video understanding. Thinking is switched with enable_thinking; no effort values are listed. OpenBMB is not in the abbreviation table, so 256K is not converted. The page does not publish a calendar date, a maximum output, a standard API price, or a first-party request URL.",
+    "description": "Open-weight multimodal model with 1.55B parameters. The docs list a 256K context and support for single-image, multi-image, and video understanding. Thinking is switched with enable_thinking; no effort values are listed. The page does not publish a calendar date, a maximum output, a standard API price, or a first-party request URL.",
     "docs": "https://openbmb.cn/docs/en/guides/minicpm-v/minicpm-v-4.7",
-    "verified_at": "2026-11-04"
+    "verified_at": "2026-12-22"
   },
   "providers": [
     {
@@ -55,7 +55,7 @@
   ],
   "translations": {
     "zh": {
-      "description": "开放权重多模态模型，参数 1.55B。文档列出 256K 上下文，并支持单图、多图和视频理解。思考由 enable_thinking 开关控制，没有列出强度取值。OpenBMB 不在缩写换算表中，因此不换算 256K。页面没有给出日历日期、最大输出、API 标准价或第一方请求 URL。"
+      "description": "开放权重多模态模型，参数 1.55B。文档列出 256K 上下文，并支持单图、多图和视频理解。思考由 enable_thinking 开关控制，没有列出强度取值。页面没有给出日历日期、最大输出、API 标准价或第一方请求 URL。"
     }
   },
   "sources": [
@@ -73,6 +73,11 @@
       "title": "MiniCPM-V API Guide | OpenBMB GitHub",
       "url": "https://github.com/OpenBMB/MiniCPM-V/blob/main/docs/api.md",
       "retrieved_at": "2026-11-04"
+    },
+    {
+      "title": "openbmb/MiniCPM-V-4.7-1B config.json",
+      "url": "https://huggingface.co/openbmb/MiniCPM-V-4.7-1B/raw/main/config.json",
+      "retrieved_at": "2026-12-22"
     }
   ]
 }
