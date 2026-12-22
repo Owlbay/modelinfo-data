@@ -144,7 +144,7 @@ func TestFormat(t *testing.T) {
 }
 
 func TestFields(t *testing.T) {
-	want := "id,object,created,owned_by,name,api,limits,modalities,reasoning,prices,price_details,features,info,providers,aliases,snapshot_lifecycle,translations,sources"
+	want := "id,object,created,owned_by,name,category,api,limits,modalities,reasoning,prices,price_details,features,info,providers,aliases,snapshot_lifecycle,translations,sources"
 	if got := strings.Join(Fields(KindModel), ","); got != want {
 		t.Fatalf("模型字段顺序：%s", got)
 	}

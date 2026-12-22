@@ -31,7 +31,7 @@
 
 1. 确认厂商已在 `vendors/`、供应商已在 `providers/` 中；没有就先新建（见[下文](#新增厂商或供应商)）。
 2. 复制同一厂商的一个相近模型文件为 `models/<id>.json`，**文件名与 `id` 一致**。`id` 用厂商的稳定模型 ID；带日期的快照 ID、`-latest` 等放进 `aliases`，不另建文件。
-3. 逐个字段对照官方页面填写；查不到的写 `null` 或 `[]`，不要保留复制来的旧值。
+3. 逐个字段对照官方页面填写；查不到的写 `null` 或 `[]`，不要保留复制来的旧值。`category` 按 [docs/fields.md](docs/fields.md#category) 的「专用优先」顺序选一个；`features` 只标官方文档明确写出的能力（见 [Features](docs/fields.md#features)），依据页面列进 `sources`。`category` 拿不准时省略整个字段，不写 `null`；它与 `web_search` 起的 8 个新标签在应用升级到数据格式 v0.8.0 并发布之前不要使用。
 4. `sources` 列出你用到的每个官方页面，`retrieved_at` 与 `info.verified_at` 写今天的日期。
 5. 运行 `go run ./cmd/check --fix`。
 
@@ -54,7 +54,7 @@
 
 ### 新增厂商或供应商
 
-- 厂商：`vendors/<id>.json`，`{id, name, url, icon?}`，`url` 为官网。
+- 厂商：`vendors/<id>.json`，`{id, name, url, icon?, country?}`，`url` 为官网。`country` 是运营总部所在国家/地区的 ISO 3166-1 alpha-2 代码（如 `US`、`CN`），注册地、机房不算；依据网址写在 PR 中，查不到官方依据就省略（应用升级到数据格式 v0.8.0 并发布之前不要使用）。见 [docs/fields.md](docs/fields.md#模型厂商-vendorsidjson)。
 - 供应商：`providers/<id>.json`，`{id, name, url, owned_by}`，`owned_by` 为所属厂商 ID（没有写 `null`）。可选 `api_key_url`（获取 API Key 的官方页面）、`docs_url`（官方 API 文档首页）；国内站/国际站入口不同时用 `sites` 按 `base_url` 主机区分，见 [docs/fields.md](docs/fields.md#site)。这些地址同样只用官方页面，并在 PR 中列出。
 - ID 只用小写字母、数字与 `-`，与文件名一致。
 
@@ -182,4 +182,4 @@ go run ./cmd/check --stale
 1. 改 `model/model.go`（套餐是 `model/plan.go`；字段顺序即标准顺序）与 `model/validate.go`；
 2. 同步 `schema/*.schema.json` 与 `docs/fields.md`；`go test ./schema` 会检查 schema 的字段、必填项与枚举是否与 Go 一致，并用 schema 校验全部数据；
 3. 公开接口 `/v1/models` 的字段只增不改。
-4. 给已有种类**加字段**时不能直接要求必填：线上应用用固定版本的 `model` 包严格解码，数据合并后几秒就同步。顺序是：先以**可省略**字段（Go 里带 `omitempty`）发格式 PR 与新版本，现有数据不动；应用升级依赖并发布；之后才合并使用新字段的数据。要改成必填时，等全部文件都有了它，再按同样的顺序走一遍。删字段或改字段含义反过来：先让数据不再使用它，再发版删除。本次新增的 `info.lifecycle`、`snapshot_lifecycle`、`price_details` 以及 `prices[].unit` 的 `1M_bytes` 都按这个顺序：本 PR 只改格式、校验、schema 与文档，不改任何现有 `models/*.json`。
+4. 给已有种类**加字段**时不能直接要求必填：线上应用用固定版本的 `model` 包严格解码，数据合并后几秒就同步。顺序是：先以**可省略**字段（Go 里带 `omitempty`）发格式 PR 与新版本，现有数据不动；应用升级依赖并发布；之后才合并使用新字段的数据。要改成必填时，等全部文件都有了它，再按同样的顺序走一遍。删字段或改字段含义反过来：先让数据不再使用它，再发版删除。给已有枚举**加取值**也按这个顺序。已按此加入的有 `info.lifecycle`、`snapshot_lifecycle`、`price_details`、`prices[].unit` 的 `1M_bytes`、模型的 `category`、厂商的 `country` 与 `features` 的 8 个新取值；格式 PR 只改格式、校验、schema 与文档，不改任何现有数据文件。

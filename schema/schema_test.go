@@ -98,6 +98,54 @@ func TestOptionalNewFieldsAcceptedByBoth(t *testing.T) {
 	}
 }
 
+// 分类、新功能标签与厂商国家写入后，schema 与 Go 校验都应接受；写错时都应拒绝。
+func TestTaxonomyFieldsBoth(t *testing.T) {
+	raw, err := os.ReadFile(filepath.Join("..", "models", "qwen3.8-max.json"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	check := func(category, feature string) (schemaErrs []string, goErr error) {
+		doc := regexp.MustCompile(`(?m)^  "category": "[^"]*",\n`).ReplaceAllString(string(raw), "")
+		doc = strings.Replace(doc, `"name": "Qwen3.8-Max",`, `"name": "Qwen3.8-Max", "category": `+category+`,`, 1)
+		doc = regexp.MustCompile(`"features": \[[^\]]*\]`).ReplaceAllString(doc, `"features": [`+feature+`]`)
+		formatted, err := model.Format(model.KindModel, []byte(doc))
+		if err != nil {
+			t.Fatal(err)
+		}
+		n, err := jsonx.Parse(formatted)
+		if err != nil {
+			t.Fatal(err)
+		}
+		_, _, goErr = model.CheckModel(formatted, nil)
+		return load(t, model.KindModel).Validate(n), goErr
+	}
+	if errs, err := check(`"multimodal"`, `"web_search"`); len(errs) > 0 || err != nil {
+		t.Errorf("应接受：schema %v，Go %v", errs, err)
+	}
+	for _, c := range [][2]string{{`"chat"`, `"web_search"`}, {`""`, `"web_search"`}, {`"multimodal"`, `"search"`}} {
+		if errs, err := check(c[0], c[1]); len(errs) == 0 || err == nil {
+			t.Errorf("%v 应拒绝：schema %v，Go %v", c, errs, err)
+		}
+	}
+
+	s := load(t, model.KindVendor)
+	for _, c := range []struct {
+		country string
+		ok      bool
+	}{{`"CN"`, true}, {`"cn"`, false}, {`"CHN"`, false}, {`""`, false}} {
+		doc := []byte(`{"id": "x", "name": "X", "url": "https://x.ai", "country": ` + c.country + `}`)
+		n, err := jsonx.Parse(doc)
+		if err != nil {
+			t.Fatal(err)
+		}
+		errs := s.Validate(n)
+		_, goErr := model.DecodeVendor(doc)
+		if (len(errs) == 0) != c.ok || (goErr == nil) != c.ok {
+			t.Errorf("country %s：schema %v，Go %v", c.country, errs, goErr)
+		}
+	}
+}
+
 // 改坏的文档应同时被 schema 与 Go 校验拒绝。
 func TestBrokenDocsRejectedByBoth(t *testing.T) {
 	raw, err := os.ReadFile(filepath.Join("..", "models", "qwen3.8-max.json"))
@@ -221,6 +269,7 @@ func TestSchemaEnums(t *testing.T) {
 			{"#/definitions/apiType", model.APITypes},
 			{"#/definitions/modality", model.ModalityIn},
 			{"#/definitions/feature", model.Features},
+			{"#/definitions/category", model.Categories},
 			{"#/definitions/price/properties/unit", model.Units},
 			{"#/definitions/priceDetail/properties/unit", model.Units},
 			{"#/definitions/priceDetail/properties/charge", model.PriceCharges},
