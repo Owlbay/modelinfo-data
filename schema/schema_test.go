@@ -4,6 +4,7 @@ import (
 	"os"
 	"path/filepath"
 	"reflect"
+	"regexp"
 	"slices"
 	"strings"
 	"testing"
@@ -50,13 +51,13 @@ func TestOptionalNewFieldsAcceptedByBoth(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	doc := strings.Replace(string(raw), `"verified_at": "2026-11-12"
-  }`, `"verified_at": "2026-11-12",
+	// 核验日期随数据更新，不写死
+	doc := regexp.MustCompile(`"verified_at": "[^"]*"\n  }`).ReplaceAllString(string(raw), `"verified_at": "2026-11-12",
     "lifecycle": {
       "shutdown_date": "2027-06-01",
       "source": "https://example.com/deprecation"
     }
-  }`, 1)
+  }`)
 	doc = strings.Replace(doc, `"features": [`, `"price_details": [
     {
       "currency": "USD",

@@ -4,6 +4,7 @@ import (
 	"bytes"
 	"os"
 	"path/filepath"
+	"regexp"
 	"strings"
 	"testing"
 )
@@ -154,24 +155,7 @@ func TestActiveWithShutdownDateOK(t *testing.T) {
 
 func TestPriceDetailsWhenPricesEmpty(t *testing.T) {
 	raw := string(sample(t))
-	doc := strings.Replace(raw, `"prices": [
-    {
-      "currency": "USD",
-      "unit": "1M_tokens",
-      "input": 2,
-      "output": 6,
-      "cache_read": 0.17,
-      "cache_write": 2.5
-    },
-    {
-      "currency": "CNY",
-      "unit": "1M_tokens",
-      "input": 12,
-      "output": 36,
-      "cache_read": null,
-      "cache_write": null
-    }
-  ],`, `"prices": [],
+	doc := regexp.MustCompile(`(?s)"prices": \[.*?\n  \],`).ReplaceAllString(raw, `"prices": [],
   "price_details": [
     {
       "currency": "USD",
@@ -180,7 +164,7 @@ func TestPriceDetailsWhenPricesEmpty(t *testing.T) {
       "charge": "session",
       "condition": "active"
     }
-  ],`, 1)
+  ],`)
 	if doc == raw {
 		t.Fatal("替换 prices 没有生效")
 	}
