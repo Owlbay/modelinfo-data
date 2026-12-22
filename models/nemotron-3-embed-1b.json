@@ -34,12 +34,20 @@
   "prices": [],
   "features": [],
   "info": {
-    "status": "active",
+    "status": "retired",
     "release_date": "2026-07-16",
     "knowledge_cutoff": null,
     "description": "1B embedding model for semantic search, retrieval and RAG applications.",
     "docs": "https://build.nvidia.com/nvidia/nemotron-3-embed-1b/modelcard",
-    "verified_at": "2026-10-11"
+    "verified_at": "2026-12-22",
+    "lifecycle": {
+      "shutdown_date": "2026-11-23",
+      "replacement": [
+        "nemotron-3.5-embed-1b",
+        "nemotron-3.5-embed-8b"
+      ],
+      "source": "https://build.nvidia.com/nvidia/nemotron-3-embed-1b"
+    }
   },
   "providers": [
     {
@@ -90,6 +98,11 @@
       "title": "SDK support — @ai-sdk/openai (api.sdk only)",
       "url": "https://ai-sdk.dev/providers/ai-sdk-providers/openai",
       "retrieved_at": "2026-10-13"
+    },
+    {
+      "title": "nemotron-3-embed-1b Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/nemotron-3-embed-1b",
+      "retrieved_at": "2026-12-22"
     }
   ]
 }
