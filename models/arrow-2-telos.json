@@ -1,0 +1,151 @@
+{
+  "id": "arrow-2-telos",
+  "object": "model",
+  "created": 1788739200,
+  "owned_by": "quiverai",
+  "name": "Arrow 2 Telos",
+  "api": {
+    "types": [
+      "responses",
+      "images"
+    ],
+    "sdk": [
+      "@ai-sdk/open-responses",
+      "@quiverai/sdk",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 1050000,
+    "input": null,
+    "output": 65536
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 6,
+      "output": 30,
+      "cache_read": 0.6,
+      "cache_write": 7.5
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2026-09-07",
+    "knowledge_cutoff": null,
+    "description": "Our most capable model that combines Arrow intelligence with frontier model capabilities.",
+    "docs": "https://docs.quiver.ai/developers/models/arrow-2-telos",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2027-01-07",
+      "replacement": [
+        "arrow-2.5-telos"
+      ],
+      "source": "https://docs.quiver.ai/developers/guides/arrow-2-5-migration"
+    }
+  },
+  "providers": [
+    {
+      "id": "quiverai",
+      "model": "arrow-2-telos",
+      "base_url": "https://api.quiver.ai",
+      "endpoints": {
+        "images": "POST /v1/svgs/generations",
+        "responses": "POST /v1/responses"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "images": "reasoning_effort",
+        "responses": "reasoning.effort"
+      }
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "结合 Arrow 智能与前沿模型能力的最强模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models - QuiverAI Docs",
+      "url": "https://docs.quiver.ai/developers/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing - QuiverAI Docs",
+      "url": "https://docs.quiver.ai/developers/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Arrow 2 Telos - QuiverAI Docs",
+      "url": "https://docs.quiver.ai/developers/models/arrow-2-telos",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Arrow 2 Telos – QuiverAI",
+      "url": "https://quiver.ai/models/arrow-2-telos/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models – QuiverAI",
+      "url": "https://quiver.ai/models/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Arrow 2 and Arrow 2 Telos – QuiverAI",
+      "url": "https://quiver.ai/blog/introducing-arrow-2-0/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Migrate to Arrow 2.5 - QuiverAI Docs",
+      "url": "https://docs.quiver.ai/developers/guides/arrow-2-5-migration",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introduction - QuiverAI Docs",
+      "url": "https://docs.quiver.ai/api-reference/introduction",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text to SVG - QuiverAI Docs",
+      "url": "https://docs.quiver.ai/api-reference/create-svgs/generate-svg",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create OpenResponse - QuiverAI Docs",
+      "url": "https://docs.quiver.ai/api-reference/openresponses/create-open-response",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Migrate to the Responses API - QuiverAI Docs",
+      "url": "https://docs.quiver.ai/developers/guides/migrate-to-responses",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}
