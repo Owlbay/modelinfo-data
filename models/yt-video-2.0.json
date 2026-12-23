@@ -1,0 +1,104 @@
+{
+  "id": "yt-video-2.0",
+  "object": "model",
+  "created": null,
+  "owned_by": "tencent",
+  "name": "YT-Video-2.0",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 2,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "支持文本和图片输入生成动态连贯性高的高清视频，可实现场景切换，简化制作流程、降低成本，应用于高要求的广告、影视片段与产品展示视频场景。",
+    "docs": "https://cloud.tencent.com/document/product/1823/135716",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-08-26",
+      "shutdown_date": "2026-09-30",
+      "source": "https://cloud.tencent.com/announce/detail/2442"
+    }
+  },
+  "providers": [
+    {
+      "id": "tencent",
+      "model": "yt-video-2.0",
+      "base_url": "https://tokenhub.tencentmaas.com",
+      "endpoints": {
+        "video": "POST /v1/api/video/submit"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Supports text and image input to generate high-definition video with highly coherent motion, enables scene transitions, simplifies production and lowers cost, and applies to demanding advertising, film clip and product showcase video scenarios."
+    }
+  },
+  "sources": [
+    {
+      "title": "YT 调用指南 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/135716",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型列表 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/130051",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "提交图生视频通用能力任务 | 腾讯混元生视频",
+      "url": "https://cloud.tencent.com/document/api/1616/124465",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型价格 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/130055",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "【大模型服务平台 TokenHub】关于腾讯云 HY & YT 系列部分视频生成模型下线及计费调整的通知",
+      "url": "https://cloud.tencent.com/announce/detail/2442",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "大模型服务平台 TokenHub 产品公告",
+      "url": "https://cloud.tencent.com/document/product/1823/130758",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

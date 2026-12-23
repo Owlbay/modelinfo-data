@@ -1,0 +1,95 @@
+{
+  "id": "ruby",
+  "object": "model",
+  "created": 1787184000,
+  "owned_by": "runway",
+  "name": "Ruby",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": [
+      "@runwayml/sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.2,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-08-20",
+    "knowledge_cutoff": null,
+    "description": "Convert SDR video to true HDR, delivered as HEVC, ProRes, or an EXR sequence.",
+    "docs": "https://docs.dev.runwayml.com/guides/models/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "runway",
+      "model": "ruby",
+      "base_url": "https://api.dev.runwayml.com/v1",
+      "endpoints": {
+        "video": "POST /video_to_hdr"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "将 SDR 视频转换为真正的 HDR，以 HEVC、ProRes 或 EXR 序列交付。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Available AI Models | Runway Dev",
+      "url": "https://docs.dev.runwayml.com/guides/models/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Runway Dev",
+      "url": "https://docs.dev.runwayml.com/guides/pricing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Runway Dev",
+      "url": "https://docs.dev.runwayml.com/changelog/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Reference | Runway Dev",
+      "url": "https://docs.dev.runwayml.com/api/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "RunwayML OpenAPI specification",
+      "url": "https://docs.dev.runwayml.com/openapi.json",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

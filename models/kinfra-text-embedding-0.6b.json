@@ -1,0 +1,105 @@
+{
+  "id": "kinfra-text-embedding-0.6b",
+  "object": "model",
+  "created": 1783296000,
+  "owned_by": "tencent",
+  "name": "Kinfra-Text-Embedding-0.6b",
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 32768,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.07,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 0.5,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-07-06",
+    "knowledge_cutoff": null,
+    "description": "轻量文本向量模型，适合大规模文本召回、延迟敏感、成本敏感场景。",
+    "docs": "https://cloud.tencent.com/document/product/1823/133515",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tencent",
+      "model": "kinfra-text-embedding-0.6b",
+      "base_url": "https://tokenhub.tencentmaas.com/v1",
+      "endpoints": {
+        "embeddings": "POST /embeddings"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "A lightweight text embedding model, suitable for large-scale text recall, latency-sensitive and cost-sensitive scenarios."
+    }
+  },
+  "sources": [
+    {
+      "title": "向量模型 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/133515",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型列表 | 腾讯云 TokenHub（向量模型：Kinfra-Text-Embedding-0.6b，输出维度 1024，上下文窗口 32k）",
+      "url": "https://cloud.tencent.com/document/product/1823/130051",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型价格 | 腾讯云 TokenHub（Kinfra-Text-Embedding-0.6b：文本输入 0.5 元/百万 tokens）",
+      "url": "https://cloud.tencent.com/document/product/1823/130055",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Model pricing | Tencent Cloud TokenHub（原网址 https://www.tencentcloud.com/document/product/1300/78937，页面更新于 2026-12-21）",
+      "url": "https://web.archive.org/web/20261222014936/https://www.tencentcloud.com/document/product/1300/78937",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "产品动态 | 腾讯云 TokenHub（2026-07-06 新增文本及多模态 embedding 模型）",
+      "url": "https://cloud.tencent.com/document/product/1823/130675",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

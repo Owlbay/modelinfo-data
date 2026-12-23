@@ -1,0 +1,105 @@
+{
+  "id": "zaya1-8b",
+  "object": "model",
+  "created": 1778025600,
+  "owned_by": "zyphra",
+  "name": "ZAYA1-8B",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0,
+      "output": 0,
+      "cache_read": 0,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-05-06",
+    "knowledge_cutoff": null,
+    "description": "ZAYA1-8B is an open-source small MoE model by Zyphra that pushes the frontier of intelligence density through its novel architecture and unique test-time compute inference. ZAYA1-8B excels at challenging mathematical and coding tasks that require deep reasoning expertise.\nAt under 1 billion active parameters, ZAYA1-8B performs strongly on reasoning, mathematics and coding benchmarks, matching or exceeding the performance of models many times its size such as Mistral-Small-4-119B, and remaining competitive with substantially larger first-generation frontier reasoning models such as DeepSeek-R1-0528, Gemini-2.5-Pro and Claude 4.5 Sonnet. With our novel Markovian-RSA test-time compute methodology, we achieve significant additional performance gains — exceeding GPT-5-High on HMMT'25 (89.6 vs 88.3) and closing in on frontier open-weight models such as DeepSeek-V3.2 on mathematics benchmarks.",
+    "docs": "https://www.zyphra.com/models/zaya1-8b",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "zyphra",
+      "model": "zyphra/ZAYA1-8B",
+      "base_url": "https://api.zyphracloud.com/api/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "zyphra/ZAYA1-8B"
+  ],
+  "translations": {
+    "zh": {
+      "description": "ZAYA1-8B 是 Zyphra 推出的开源小型 MoE 模型，凭借新颖的架构和独特的测试时计算推理，推进了智能密度的前沿。ZAYA1-8B 擅长需要深度推理能力的高难度数学和编程任务。\nZAYA1-8B 的激活参数不到 10 亿，在推理、数学和编程基准上表现强劲，达到或超过 Mistral-Small-4-119B 等体量数倍于它的模型，并与规模大得多的第一代前沿推理模型（如 DeepSeek-R1-0528、Gemini-2.5-Pro 和 Claude 4.5 Sonnet）保持竞争力。借助我们新颖的 Markovian-RSA 测试时计算方法，我们取得了显著的额外性能提升——在 HMMT'25 上超过 GPT-5-High（89.6 对 88.3），并在数学基准上逼近 DeepSeek-V3.2 等前沿开放权重模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "ZAYA1-8B | Zyphra",
+      "url": "https://www.zyphra.com/models/zaya1-8b",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ZAYA1-8B: Frontier intelligence density, trained on AMD | Zyphra",
+      "url": "https://www.zyphra.com/our-work/zaya1-8b",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Open Intelligence | Zyphra (pricing)",
+      "url": "https://www.zyphra.com/open-intelligence",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Zyphra Platform models list",
+      "url": "https://api.zyphracloud.com/api/v1/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Zyphra Platform OpenAPI",
+      "url": "https://api.zyphracloud.com/api/openapi.json",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Zyphra/ZAYA1-8B | Hugging Face",
+      "url": "https://huggingface.co/Zyphra/ZAYA1-8B",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "id": "hy-3d-texture",
+  "object": "model",
+  "created": 1765324800,
+  "owned_by": "tencent",
+  "name": "Hy3D Texture",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image",
+      "3d"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 3.6,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2025-12-10",
+    "knowledge_cutoff": null,
+    "description": "纹理生成接口，输入单几何模型和参考图后，可生成对应的纹理贴图。",
+    "docs": "https://cloud.tencent.com/document/product/1823/137183",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-12-11",
+      "shutdown_date": "2027-01-04",
+      "replacement": [
+        "hy-3d-texture-3.6"
+      ],
+      "source": "https://cloud.tencent.com/announce/detail/2617"
+    }
+  },
+  "providers": [
+    {
+      "id": "tencent",
+      "model": "hy-3d-texture",
+      "base_url": "https://tokenhub.tencentmaas.com",
+      "endpoints": {
+        "3d": "POST /v1/api/3d/submit"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Texture generation interface. Given a geometry-only model and a reference image as input, it generates the corresponding texture maps."
+    }
+  },
+  "sources": [
+    {
+      "title": "大模型服务平台 TokenHub Hy3D Texture 调用指南",
+      "url": "https://cloud.tencent.com/document/product/1823/137183",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "大模型服务平台 TokenHub 模型列表",
+      "url": "https://cloud.tencent.com/document/product/1823/130051",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "大模型服务平台 TokenHub 模型价格",
+      "url": "https://cloud.tencent.com/document/product/1823/130055",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "腾讯混元生3D 产品动态",
+      "url": "https://cloud.tencent.com/document/product/1804/120694",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "【大模型服务平台 TokenHub】关于 Hy3D 旧版接口下线的通知",
+      "url": "https://cloud.tencent.com/announce/detail/2617",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

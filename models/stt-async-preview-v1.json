@@ -1,0 +1,98 @@
+{
+  "id": "stt-async-preview-v1",
+  "object": "model",
+  "created": null,
+  "owned_by": "soniox",
+  "name": "Soniox stt-async-preview-v1",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 1.5,
+      "output": 3.5,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Asynchronous file-based transcription",
+    "docs": "https://web.archive.org/web/20250912091120/https://soniox.com/docs/stt/models",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2025-10-21",
+      "shutdown_date": "2025-10-31",
+      "replacement": [
+        "stt-async-v3"
+      ],
+      "source": "https://docs.soniox.com/stt/models"
+    }
+  },
+  "providers": [
+    {
+      "id": "soniox",
+      "model": "stt-async-preview-v1",
+      "base_url": "https://api.soniox.com",
+      "endpoints": {
+        "audio": "POST /v1/transcriptions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "stt-async-preview"
+  ],
+  "translations": {
+    "zh": {
+      "description": "基于文件的异步转写"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Models | Soniox Docs（2025-09-12，Current models / Aliases / Deprecations，原网址 https://soniox.com/docs/stt/models）",
+      "url": "https://web.archive.org/web/20250912091120/https://soniox.com/docs/stt/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models（Changelog：August 5 / August 15 / October 21 / October 31, 2025）| Soniox Docs",
+      "url": "https://docs.soniox.com/stt/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Async transcription | Soniox Docs",
+      "url": "https://docs.soniox.com/stt/async/async-transcription.mdx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Pricing | Soniox（2025-09-12，原网址 https://soniox.com/pricing）",
+      "url": "https://web.archive.org/web/20250912094334/https://soniox.com/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

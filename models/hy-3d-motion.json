@@ -1,0 +1,84 @@
+{
+  "id": "hy-3d-motion",
+  "object": "model",
+  "created": null,
+  "owned_by": "tencent",
+  "name": "Hy3D Motion",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "3d"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 1.2,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "文生动作接口，输入文本后，可根据文本描述生成对应的 3D 人物动作数据，输出带动画数据的 FBX 文件。",
+    "docs": "https://cloud.tencent.com/document/product/1823/137780",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tencent",
+      "model": "hy-3d-motion",
+      "base_url": "https://tokenhub.tencentmaas.com",
+      "endpoints": {
+        "3d": "POST /v1/api/3d/submit"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Text-to-motion API: after text is input, it generates the corresponding 3D character motion data from the text description and outputs an FBX file with animation data."
+    }
+  },
+  "sources": [
+    {
+      "title": "Hy3D Motion 调用指南 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/137780",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型列表 | 腾讯云 TokenHub（3D 生成：Hy3D Motion，调用参数 hy-3d-motion）",
+      "url": "https://cloud.tencent.com/document/product/1823/130051",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型价格 | 腾讯云 TokenHub（Hy3D Motion：10 积分/次；1 积分对应 0.12 元）",
+      "url": "https://cloud.tencent.com/document/product/1823/130055",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "think-fast",
+  "object": "model",
+  "created": 1793232000,
+  "owned_by": "deepgram",
+  "name": "Think-Fast",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "none",
+      "minimal",
+      "low",
+      "medium",
+      "high"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": "2026-10-29",
+    "knowledge_cutoff": null,
+    "description": "Think-Fast is an instruction-following model built for voice conversations. It follows a system prompt and calls your function tools, so it can be the only LLM in a cascaded voice agent. It's both fast and capable, and it writes replies meant to be spoken by a TTS provider.\nIt doesn't reason by default. Leave reasoning_effort unset or set it to none: other values add reasoning tokens and latency before the reply starts. Put the steps you want it to follow directly in the system prompt. See Prompting Deepgram LLMs.",
+    "docs": "https://developers.deepgram.com/docs/llm/models#think-fast",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "deepgram",
+      "model": "think-fast",
+      "base_url": "https://agent.deepgram.com",
+      "endpoints": {
+        "chat": "POST /v1/think"
+      },
+      "reasoning_param": "reasoning_effort"
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Think-Fast 是为语音对话打造的指令遵循模型。它遵循系统提示词并调用你的函数工具，因此可以作为级联式语音智能体中唯一的 LLM。它既快速又能干，写出的回复适合由 TTS 供应商朗读。\n它默认不进行推理。请不要设置 reasoning_effort，或将其设为 none：其他取值会在回复开始前增加推理 Token 和延迟。把希望它遵循的步骤直接写进系统提示词。参见「Prompting Deepgram LLMs」。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models overview | Deepgram Docs",
+      "url": "https://developers.deepgram.com/docs/llm/models#think-fast",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deepgram LLMs overview | Deepgram Docs",
+      "url": "https://developers.deepgram.com/docs/llm",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Request and response format | Deepgram Docs",
+      "url": "https://developers.deepgram.com/docs/llm/request-response-format",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Voice agents that keep the thread | Deepgram",
+      "url": "https://deepgram.com/blog/voice-agents-that-keep-the-thread",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

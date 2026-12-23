@@ -1,0 +1,128 @@
+{
+  "id": "glm-4",
+  "object": "model",
+  "created": 1705363200,
+  "owned_by": "zhipu",
+  "name": "GLM-4",
+  "api": {
+    "types": [
+      "chat",
+      "batch"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "@ai-sdk/zai",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": 4095
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 100,
+      "output": 100,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming",
+    "batch"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-01-16",
+    "knowledge_cutoff": null,
+    "description": "GLM-4的整体性能相比上一代大幅提升。它可以支持更长的上下文，具备更强的多模态能力。同时，它的推理速度更快，支持更高的并发，大大降低推理成本。除此之外，GLM-4大幅提升了智能体能力，GLM-4 All Tools 实现自主根据用户意图，自动理解、规划复杂指令，自由调用网页浏览器、Code Interpreter代码解释器和多模态文生图大模型以完成复杂任务。",
+    "docs": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=112",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2025-06-30",
+      "source": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=6"
+    }
+  },
+  "providers": [
+    {
+      "id": "zhipu",
+      "model": "glm-4",
+      "base_url": "https://open.bigmodel.cn/api/paas/v4",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "batch": "POST /batches"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "GLM-4's overall performance is greatly improved over the previous generation. It supports longer context and has stronger multimodal capabilities. At the same time, its inference is faster and supports higher concurrency, greatly reducing inference costs. In addition, GLM-4 greatly improves agent capabilities: GLM-4 All Tools can autonomously, based on user intent, understand and plan complex instructions and freely call the web browser, the Code Interpreter and the multimodal text-to-image model to complete complex tasks."
+    }
+  },
+  "sources": [
+    {
+      "title": "GLM-4 接口文档（英文版） | 智谱旧版文档（文档站数据接口）",
+      "url": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=112",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "首届智谱 AI 技术开放日成功举办 | 智谱",
+      "url": "https://www.zhipuai.cn/zh/news/8",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "介绍（GLM-4 推出日期） | 智谱旧版文档（文档站数据接口）",
+      "url": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Overview（Models Scheduled for Deprecation 表） | 智谱旧版文档（文档站数据接口）",
+      "url": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=6",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "产品定价 | 智谱AI开放平台（2025-06-02 存档，原网址 https://open.bigmodel.cn/pricing）",
+      "url": "https://web.archive.org/web/20250602234601/https://open.bigmodel.cn/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "产品定价页的内容脚本（2025-06-02 存档，含价格、上下文与预计下线时间，原网址 https://open.bigmodel.cn/js/app.86a8b001.js）",
+      "url": "https://web.archive.org/web/20250602234601js_/https://open.bigmodel.cn/js/app.86a8b001.js",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Batch API | 智谱旧版文档（文档站数据接口）",
+      "url": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=45",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Batch（创建任务接口） | 智谱旧版文档（文档站数据接口）",
+      "url": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=120",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI模型迁移（搬家计划） | 智谱旧版文档（文档站数据接口）",
+      "url": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=68",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "gemini-live-2.5-flash-native-audio",
+  "object": "model",
+  "created": 1765497600,
+  "owned_by": "google",
+  "name": "Gemini 2.5 Flash with Gemini Live API Native Audio",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "@google/genai"
+    ]
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": 65536
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "output": [
+      "text",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.5,
+      "output": 2,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools"
+  ],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2025-12-12",
+    "knowledge_cutoff": null,
+    "description": "Gemini 2.5 Flash with Gemini Live API native audio features our cutting-edge native audio functionality for Gemini Live API. In addition to the standard Gemini Live API features, this model includes:\n- Enhanced audio quality: Experience dramatically improved audio quality that feels like speaking with a person.\n- Enhanced voice quality and adaptability: Gemini Live API native audio provides richer, more natural voice interactions with 30 HD voices in 24 languages.\n- Introducing Proactive Audio: (Preview) When Proactive Audio is enabled, the model only responds when it's relevant. The model generates text transcripts and audio responses proactively only for queries directed to the device, and does not respond to non-device directed queries.\n- Introducing Affective Dialog: Models using Gemini Live API native audio can understand and respond appropriately to users' emotional expressions for more nuanced conversations.\n- Improved barge-in: Interrupt Gemini more naturally and reliably, even in loud and noisy environments.\n- Robust function calling: We've improved the triggering rate, allowing Gemini to successfully execute the functions you define to support your use cases.\n- Accurate transcription: The accuracy of audio-to-text transcription has been significantly enhanced. For even better results, you can provide language hints to guide the model toward the correct language. For more information, see Enable audio transcription for the session.\n- Seamless multilingual support: Speak to Gemini in multiple languages, and it will effortlessly switch between them without any pre-configuration. Language is no longer a barrier.",
+    "docs": "https://docs.cloud.google.com/gemini/platform/models/gemini/2-5-flash-live-api",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2027-03-31",
+      "replacement": [
+        "gemini-3.8-live"
+      ],
+      "source": "https://docs.cloud.google.com/gemini/platform/models/model-versions"
+    }
+  },
+  "providers": [
+    {
+      "id": "vertex-ai",
+      "model": "gemini-live-2.5-flash-native-audio",
+      "base_url": "wss://{LOCATION}-aiplatform.googleapis.com",
+      "endpoints": {
+        "realtime": "WS /ws/google.cloud.aiplatform.v1.LlmBidiService/BidiGenerateContent"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "gemini-live-2.5-flash-preview-native-audio-09-2025"
+  ],
+  "translations": {
+    "zh": {
+      "description": "搭载 Gemini Live API 原生音频的 Gemini 2.5 Flash 为 Gemini Live API 提供我们最前沿的原生音频功能。除标准 Gemini Live API 功能外，该模型还包括：\n- 增强的音频质量：体验大幅提升的音频质量，感觉就像在与真人交谈。\n- 增强的语音质量与适应性：Gemini Live API 原生音频以 24 种语言的 30 种高清语音，提供更丰富、更自然的语音交互。\n- 推出主动音频（Proactive Audio）：（预览）启用主动音频后，模型只在相关时才回应。模型仅对指向设备的询问主动生成文本转写和音频回复，不回应并非指向设备的询问。\n- 推出情感对话（Affective Dialog）：使用 Gemini Live API 原生音频的模型能够理解用户的情绪表达并作出恰当回应，让对话更细腻。\n- 改进的插话打断：即使在嘈杂喧闹的环境中，也能更自然、更可靠地打断 Gemini。\n- 稳健的函数调用：我们提高了触发率，使 Gemini 能够成功执行你为支持自身用例而定义的函数。\n- 准确的转写：音频转文本的准确率显著提升。为获得更好的结果，你可以提供语言提示，引导模型使用正确的语言。更多信息请参阅为会话启用音频转写。\n- 无缝的多语言支持：用多种语言与 Gemini 交谈，它会在这些语言之间轻松切换，无需任何预先配置。语言不再是障碍。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Gemini 2.5 Flash with Gemini Live API Native Audio（128K 上下文，64K 输出；Release date December 12, 2025；Retirement date March 31, 2027）| Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/2-5-flash-live-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model versions and lifecycle | Gemini platform | Google Cloud Documentation（March 31, 2027；替代 gemini-3.8-live）",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/model-versions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Gemini platform pricing | Google Cloud（Gemini 2.5 Flash Live API：文本输入 $0.50 / 文本输出 $2.00；音频 $3.00 / $12.00）",
+      "url": "https://cloud.google.com/model-garden/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Start and manage live sessions（wss://{LOCATION}-aiplatform.googleapis.com/ws/google.cloud.aiplatform.v1.LlmBidiService/BidiGenerateContent）| Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/live-api/start-manage-session",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Vertex AI release notes（December 12, 2025 GA；September 23, 2025 预览 ID gemini-live-2.5-flash-preview-native-audio-09-2025）",
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Get started with the Gemini platform（API_ENDPOINT https://aiplatform.googleapis.com；npm install @google/genai）| Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/start",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

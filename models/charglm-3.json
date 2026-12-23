@@ -1,0 +1,95 @@
+{
+  "id": "charglm-3",
+  "object": "model",
+  "created": null,
+  "owned_by": "zhipu",
+  "name": "CharGLM-3",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "@ai-sdk/zai",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 4096,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 15,
+      "output": 15,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "支持基于人设的角色扮演、超长多轮的记忆、千人千面的角色对话，广泛应用于情感陪伴、游戏智能NPC、网红/明星/影视剧IP分身、数字人/虚拟主播、文字冒险游戏等拟人对话或游戏场景。",
+    "docs": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=133",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "zhipu",
+      "model": "charglm-3",
+      "base_url": "https://open.bigmodel.cn/api/paas/v4",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Supports persona-based role-playing, memory over ultra-long multi-turn conversations, and character dialogue personalized for every user. It is widely used in human-like conversation or gaming scenarios such as emotional companionship, intelligent game NPCs, avatars of influencers, celebrities and film/TV IPs, digital humans/virtual streamers, and text adventure games."
+    }
+  },
+  "sources": [
+    {
+      "title": "CharGLM-3 接口文档 | 智谱旧版文档（文档站数据接口）",
+      "url": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=133",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "产品定价 | 智谱AI开放平台（2024-08-24 存档，原网址 https://open.bigmodel.cn/pricing）",
+      "url": "https://web.archive.org/web/20240824071207/https://open.bigmodel.cn/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "智谱AI开放平台网站内容脚本（2024-08-24 存档，含 CharGLM-3 价格与 4K 上下文，原网址 https://open.bigmodel.cn/js/app.d4288431.js）",
+      "url": "https://web.archive.org/web/20240824071207js_/https://open.bigmodel.cn/js/app.d4288431.js",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型概览 | 智谱AI开放文档（现已不列 CharGLM-3）",
+      "url": "https://docs.bigmodel.cn/cn/guide/start/model-overview",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

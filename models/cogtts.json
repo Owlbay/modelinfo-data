@@ -1,0 +1,83 @@
+{
+  "id": "cogtts",
+  "object": "model",
+  "created": null,
+  "owned_by": "zhipu",
+  "name": "CogTTS",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_characters",
+      "input": 400,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "CogTTS 语音合成模型 以新一代智谱语音大模型为核心，突破传统语音合成框架，通过上下文智能预判文本情绪与语调，显著提升语音自然度与表现力，让合成语音具备真实情感与生命力。",
+    "docs": "https://web.archive.org/web/20251014231311/https://docs.bigmodel.cn/cn/guide/models/sound-and-video/cogtts",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "zhipu",
+      "model": "cogtts",
+      "base_url": "https://open.bigmodel.cn/api/paas/v4",
+      "endpoints": {
+        "audio": "POST /audio/speech"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "The CogTTS speech synthesis model is built around the new-generation Zhipu speech foundation model. Breaking through the traditional speech synthesis framework, it intelligently predicts the emotion and intonation of text from context, significantly improving the naturalness and expressiveness of speech so that synthesized speech carries genuine emotion and vitality."
+    }
+  },
+  "sources": [
+    {
+      "title": "CogTTS | 智谱AI开放文档（2025-10-14 存档，原网址 https://docs.bigmodel.cn/cn/guide/models/sound-and-video/cogtts）",
+      "url": "https://web.archive.org/web/20251014231311/https://docs.bigmodel.cn/cn/guide/models/sound-and-video/cogtts",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型概览 | 智谱AI开放文档（现已不列 CogTTS）",
+      "url": "https://docs.bigmodel.cn/cn/guide/start/model-overview",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

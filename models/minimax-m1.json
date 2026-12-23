@@ -1,0 +1,113 @@
+{
+  "id": "minimax-m1",
+  "object": "model",
+  "created": 1750032000,
+  "owned_by": "minimax",
+  "name": "MiniMax-M1",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 1000000,
+    "input": 1000000,
+    "output": 80000
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.4,
+      "output": 2.2,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 0.8,
+      "output": 8,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming",
+    "batch"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-06-16",
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://www.minimax.io/news/minimaxm1",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "minimax",
+      "model": "MiniMax-M1",
+      "base_url": "https://api.minimax.io",
+      "endpoints": {
+        "chat": "POST /v1/text/chatcompletion_v2"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "MiniMax-M1"
+  ],
+  "translations": {},
+  "sources": [
+    {
+      "title": "MiniMax-M1, the World's First Open-Source, Large-Scale, Hybrid-Attention Reasoning Model - MiniMax News | MiniMax",
+      "url": "https://www.minimax.io/news/minimaxm1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档 Text Generation - MiniMax API Docs（2025-11-01，原网址 https://platform.minimax.io/docs/api-reference/text-post）",
+      "url": "https://web.archive.org/web/20251101195214/https://platform.minimax.io/docs/api-reference/text-post",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档 Models - MiniMax API Docs（2025-10-25，原网址 https://platform.minimax.io/docs/guides/models-intro）",
+      "url": "https://web.archive.org/web/20251025070328/https://platform.minimax.io/docs/guides/models-intro",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档 Pricing - MiniMax API Docs（2025-10-25，原网址 https://platform.minimax.io/docs/guides/pricing）",
+      "url": "https://web.archive.org/web/20251025070556/https://platform.minimax.io/docs/guides/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "MiniMax-M1，全球首个开源大规模混合架构的推理模型 - MiniMax News | MiniMax",
+      "url": "https://www.minimax.cn/news/minimaxm1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型发布 | MiniMax 开放平台文档",
+      "url": "https://platform.minimax.cn/docs/release-notes/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model List | MiniMax API Docs",
+      "url": "https://platform.minimax.io/docs/faq/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

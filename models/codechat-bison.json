@@ -1,0 +1,105 @@
+{
+  "id": "codechat-bison",
+  "object": "model",
+  "created": 1687996800,
+  "owned_by": "google",
+  "name": "Codey for Code Chat",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": [
+      "@google-cloud/aiplatform",
+      "google-cloud-aiplatform"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": 6144,
+    "output": 2048
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 0.25,
+      "output": 0.5,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2023-06-29",
+    "knowledge_cutoff": null,
+    "description": "Codey for Code Chat (codechat-bison) is the name of the model that supports code chat. It's a foundation model that supports multi-turn conversations that are specialized for code. The model allows developers to chat with a chatbot for help with code-related questions. The code chat API is used to interface with the Codey for Code Chat model.\n\nCodey for Code Chat is ideal for code tasks that are completed with back-and-forth interactions so you can engage in a continuous conversation. For code tasks that require a single interaction, use the API for code completion or the API for code generation.",
+    "docs": "https://web.archive.org/web/20240928151354/https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/code-chat",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2025-04-09",
+      "source": "https://web.archive.org/web/20250120234238/https://cloud.google.com/vertex-ai/generative-ai/docs/legacy/legacy-models"
+    }
+  },
+  "providers": [
+    {
+      "id": "vertex-ai",
+      "model": "codechat-bison",
+      "base_url": "https://us-central1-aiplatform.googleapis.com",
+      "endpoints": {
+        "generate": "POST /v1/projects/{PROJECT_ID}/locations/us-central1/publishers/google/models/codechat-bison:predict"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "codechat-bison@002",
+    "codechat-bison@001"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Codey for Code Chat（codechat-bison）是支持代码聊天的模型名称。它是一个基础模型，支持专门面向代码的多轮对话。该模型让开发者可以与聊天机器人对话，就代码相关问题获得帮助。代码聊天 API 用于与 Codey for Code Chat 模型交互。\n\nCodey for Code Chat 非常适合需要来回交互才能完成的代码任务，让你可以进行连续对话。对于只需单次交互的代码任务，请使用代码补全 API 或代码生成 API。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Code chat | Generative AI on Vertex AI（原网址 https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/code-chat）",
+      "url": "https://web.archive.org/web/20240928151354/https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/code-chat",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Vertex AI release notes",
+      "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Pricing | Generative AI on Vertex AI（原网址 https://cloud.google.com/vertex-ai/generative-ai/pricing）",
+      "url": "https://web.archive.org/web/20240601112854/https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Model versions and lifecycle | Vertex AI（原网址 https://cloud.google.com/vertex-ai/docs/generative-ai/learn/model-versioning）",
+      "url": "https://web.archive.org/web/20230909141408/https://cloud.google.com/vertex-ai/docs/generative-ai/learn/model-versioning",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Legacy model information | Generative AI on Vertex AI（原网址 https://cloud.google.com/vertex-ai/generative-ai/docs/legacy/legacy-models）",
+      "url": "https://web.archive.org/web/20250120234238/https://cloud.google.com/vertex-ai/generative-ai/docs/legacy/legacy-models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

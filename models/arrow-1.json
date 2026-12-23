@@ -1,0 +1,109 @@
+{
+  "id": "arrow-1",
+  "object": "model",
+  "created": 1771977600,
+  "owned_by": "quiverai",
+  "name": "Arrow 1.0",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": [
+      "@quiverai/sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.3,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-02-25",
+    "knowledge_cutoff": null,
+    "description": "Arrow 1.0 is a multimodal model that generates SVGs from images and text, and lets you perform edits and refinements with natural language.",
+    "docs": "https://quiver.ai/blog/announcing-our-seed-round/",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-09-19",
+      "shutdown_date": "2026-10-16",
+      "replacement": [
+        "arrow-2"
+      ],
+      "source": "https://quiver.ai/changelog/"
+    }
+  },
+  "providers": [
+    {
+      "id": "quiverai",
+      "model": "arrow-1",
+      "base_url": "https://api.quiver.ai",
+      "endpoints": {
+        "images": "POST /v1/svgs/generations"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "arrow-1.0",
+    "arrow-preview"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Arrow 1.0 是一个多模态模型，可根据图像和文本生成 SVG，并支持用自然语言进行编辑和细化。"
+    }
+  },
+  "sources": [
+    {
+      "title": "QuiverAI raises $8.3M to build the future of vector design and visual code generation（February 25, 2026，The Arrow 1.0 model, now in public beta）– QuiverAI",
+      "url": "https://quiver.ai/blog/announcing-our-seed-round/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog（Sep 19, 2026：Arrow 1.x retires October 16）– QuiverAI",
+      "url": "https://quiver.ai/changelog/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Pricing - QuiverAI Docs（2026-09-21，Fixed-price SVG models，原网址 https://docs.quiver.ai/developers/pricing）",
+      "url": "https://web.archive.org/web/20260921213453/https://docs.quiver.ai/developers/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Introduction - QuiverAI Docs（2026-07-12，原网址 https://docs.quiver.ai/api-reference/introduction）",
+      "url": "https://web.archive.org/web/20260712053453/https://docs.quiver.ai/api-reference/introduction",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Text to SVG - QuiverAI Docs（2026-03-11，model 示例为 arrow-preview，原网址 https://docs.quiver.ai/api-reference/create-svgs/text-to-svg）",
+      "url": "https://web.archive.org/web/20260311015142/https://docs.quiver.ai/api-reference/create-svgs/text-to-svg",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "s2s-translate",
+  "object": "model",
+  "created": 1782259200,
+  "owned_by": "gradium",
+  "name": "s2s-translate",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "gradium"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-06-24",
+    "knowledge_cutoff": null,
+    "description": "s2s-translate turns spoken audio in one language into spoken audio in another, end-to-end. It builds on stt-translate by pairing it with a Gradium TTS model in a single service: source speech is translated directly to target-language text by stt-translate, and that text is spoken by the TTS model. You stream audio in over a WebSocket and receive both the synthesized output audio and the translated transcript back as they are produced, so there is no need to wire STT and TTS together yourself or manage two connections.\n\nYou choose the output voice with a required voice_id in the target language. That voice can be any voice from our catalogue, or a clone of your own, so the translated speech keeps the speaker identity you want.",
+    "docs": "https://gradium.ai/blog/launching-gradium-translate",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "gradium",
+      "model": "s2s-translate",
+      "base_url": "wss://api.gradium.ai",
+      "endpoints": {
+        "audio": "WS /api/speech/s2s"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "s2s-translate 将一种语言的语音音频端到端地转换为另一种语言的语音音频。它以 stt-translate 为基础，在单一服务中将其与 Gradium TTS 模型配对：源语音由 stt-translate 直接翻译为目标语言文本，再由 TTS 模型读出该文本。您通过 WebSocket 流式传入音频，并在生成的同时收到合成的输出音频和翻译后的转写文本，因此无需自行连接 STT 与 TTS，也无需管理两个连接。\n\n您通过必填的 voice_id 选择目标语言的输出声音。该声音可以是我们声音目录中的任意声音，也可以是您自己声音的克隆，因此翻译后的语音能保留您想要的说话人身份。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Launching Gradium Translate: the best accuracy-latency tradeoff against gemini-3.5-live-translate and gpt-realtime-translate | Gradium（June 24, 2026）",
+      "url": "https://gradium.ai/blog/launching-gradium-translate",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech-to-Speech Overview | Gradium API",
+      "url": "https://docs.gradium.ai/guides/speech-to-speech-overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech-to-Speech (WebSocket) | Gradium API",
+      "url": "https://docs.gradium.ai/guides/speech-to-speech",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Credits | Gradium API",
+      "url": "https://docs.gradium.ai/guides/credits",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Gradium",
+      "url": "https://gradium.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

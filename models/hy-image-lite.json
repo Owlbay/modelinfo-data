@@ -1,0 +1,111 @@
+{
+  "id": "hy-image-lite",
+  "object": "model",
+  "created": null,
+  "owned_by": "tencent",
+  "name": "HY-Image-Lite",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "image",
+      "input": null,
+      "output": 0.099,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "混元生图极速版（即 HY-Image-Lite），基于混元大模型，采用超高压缩编解码器，实现图像生成快速响应与高品质输出。支持电商商品图美化、设计工具素材生成、游戏场景迭代等场景。",
+    "docs": "https://web.archive.org/web/20260424092004/https://cloud.tencent.com/document/product/1823/130080",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-08-07",
+      "shutdown_date": "2026-09-15",
+      "replacement": [
+        "hy-image-v3"
+      ],
+      "source": "https://cloud.tencent.com/announce/detail/2417"
+    }
+  },
+  "providers": [
+    {
+      "id": "tencent",
+      "model": "hy-image-lite",
+      "base_url": "https://tokenhub.tencentmaas.com",
+      "endpoints": {
+        "images": "POST /v1/api/image/lite"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Hunyuan Image Generation Turbo Edition (i.e. HY-Image-Lite) is based on the Hunyuan large model and uses an ultra-high-compression codec to deliver fast-response image generation with high-quality output. It supports scenarios such as e-commerce product image enhancement, design tool asset generation and game scene iteration."
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：图像生成 | 腾讯云 TokenHub（原网址 https://cloud.tencent.com/document/product/1823/130080）",
+      "url": "https://web.archive.org/web/20260424092004/https://cloud.tencent.com/document/product/1823/130080",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型列表 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/130051",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型价格 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/130055",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：模型价格 | 腾讯云 TokenHub（原网址 https://cloud.tencent.com/document/product/1823/130055）",
+      "url": "https://web.archive.org/web/20260721074157/https://cloud.tencent.com/document/product/1823/130055",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "旧版本视觉模型下线迁移指引 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/135600",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "【大模型服务平台 TokenHub】关于腾讯云 Kling & Vidu & HY系列部分视觉模型下线及计费调整的通知",
+      "url": "https://cloud.tencent.com/announce/detail/2417",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "大模型服务平台 TokenHub 产品公告",
+      "url": "https://cloud.tencent.com/document/product/1823/130758",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

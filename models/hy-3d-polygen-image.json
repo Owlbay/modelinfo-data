@@ -1,0 +1,83 @@
+{
+  "id": "hy-3d-polygen-image",
+  "object": "model",
+  "created": null,
+  "owned_by": "tencent",
+  "name": "Hy3D Polygen Image",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 6,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "基于输入图片，通过大模型生成低面片、布线更规整的3D 模型。",
+    "docs": "https://cloud.tencent.com/document/product/1823/138193",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tencent",
+      "model": "hy-3d-polygen-image",
+      "base_url": "https://tokenhub.tencentmaas.com",
+      "endpoints": {
+        "3d": "POST /v1/api/3d/submit"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Based on an input image, generates a low-poly 3D model with more regular edge flow through a large model."
+    }
+  },
+  "sources": [
+    {
+      "title": "大模型服务平台 TokenHub Hy3D Polygen Image 调用指南",
+      "url": "https://cloud.tencent.com/document/product/1823/138193",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "大模型服务平台 TokenHub 模型列表",
+      "url": "https://cloud.tencent.com/document/product/1823/130051",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "大模型服务平台 TokenHub 模型价格",
+      "url": "https://cloud.tencent.com/document/product/1823/130055",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "hy-3d-retopology",
+  "object": "model",
+  "created": 1765324800,
+  "owned_by": "tencent",
+  "name": "Hy3D Retopology",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "3d"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 6,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2025-12-10",
+    "knowledge_cutoff": null,
+    "description": "智能拓扑接口，采用 Polygon 1.5模型，输入3D 高模后，可生成布线规整，较低面数的3D 模型。",
+    "docs": "https://cloud.tencent.com/document/product/1823/137778",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-12-11",
+      "shutdown_date": "2027-01-04",
+      "replacement": [
+        "hy-3d-polygen-mesh-3.0"
+      ],
+      "source": "https://cloud.tencent.com/announce/detail/2617"
+    }
+  },
+  "providers": [
+    {
+      "id": "tencent",
+      "model": "hy-3d-retopology",
+      "base_url": "https://tokenhub.tencentmaas.com",
+      "endpoints": {
+        "3d": "POST /v1/api/3d/submit"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Smart retopology interface that uses the Polygon 1.5 model. Given a high-poly 3D model as input, it generates a 3D model with regular edge flow and a lower face count."
+    }
+  },
+  "sources": [
+    {
+      "title": "大模型服务平台 TokenHub Hy3D Retopology 调用指南",
+      "url": "https://cloud.tencent.com/document/product/1823/137778",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "大模型服务平台 TokenHub 模型列表",
+      "url": "https://cloud.tencent.com/document/product/1823/130051",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "大模型服务平台 TokenHub 模型价格",
+      "url": "https://cloud.tencent.com/document/product/1823/130055",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "腾讯混元生3D 产品动态",
+      "url": "https://cloud.tencent.com/document/product/1804/120694",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "【大模型服务平台 TokenHub】关于 Hy3D 旧版接口下线的通知",
+      "url": "https://cloud.tencent.com/announce/detail/2617",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "isaac-0.2-2b-preview",
+  "object": "model",
+  "created": 1765324800,
+  "owned_by": "perceptron",
+  "name": "Isaac 0.2 2B Preview",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "perceptron"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools",
+    "structured_output"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-12-10",
+    "knowledge_cutoff": null,
+    "description": "Today we’re releasing two new models in the Isaac family: hybrid-reasoning 2B-parameter and a 1B-parameter vision-language model.\n\nBoth introduce major upgrades —optional reasoning traces, perceptive tool calling (including our new Focus system), better OCR, better desktop use, and improved structured output — while remaining fast, compact, and deployable.",
+    "docs": "https://www.perceptron.inc/blog/introducing-isaac-0-2",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-09-25",
+      "replacement": [
+        "perceptron-mk1.5"
+      ],
+      "source": "https://docs.perceptron.inc/perceptron-mk1/changelog"
+    }
+  },
+  "providers": [
+    {
+      "id": "perceptron",
+      "model": "isaac-0.2-2b-preview",
+      "base_url": "https://api.perceptron.inc/v1",
+      "endpoints": {},
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "今天，我们发布 Isaac 家族的两款新模型：混合推理的 20 亿参数视觉语言模型和 10 亿参数视觉语言模型。\n\n两者都带来重大升级——可选的推理轨迹、感知工具调用（包括我们新的 Focus 系统）、更好的 OCR、更好的桌面使用能力以及改进的结构化输出——同时保持快速、紧凑且易于部署。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Introducing Isaac 0.2 | Perceptron（December 10, 2025）",
+      "url": "https://www.perceptron.inc/blog/introducing-isaac-0-2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "PerceptronAI/Isaac-0.2-2B-Preview · Hugging Face",
+      "url": "https://huggingface.co/PerceptronAI/Isaac-0.2-2B-Preview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Release notes | Perceptron Docs（2026-09-25 — Isaac 0.1 and 0.2 retired）",
+      "url": "https://docs.perceptron.inc/perceptron-mk1/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK FAQs | Perceptron Docs",
+      "url": "https://docs.perceptron.inc/perceptron-mk1/guides/python-sdk/faqs",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

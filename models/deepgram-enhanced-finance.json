@@ -1,0 +1,99 @@
+{
+  "id": "deepgram-enhanced-finance",
+  "object": "model",
+  "created": 1660694400,
+  "owned_by": "deepgram",
+  "name": "Enhanced Finance",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "@ai-sdk/deepgram",
+      "@deepgram/sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": "2022-08-17",
+    "knowledge_cutoff": null,
+    "description": "Optimized for multiple speakers with varying audio quality, such as might be found on a typical earnings call. Vocabulary is heavily finance oriented.",
+    "docs": "https://developers.deepgram.com/docs/models-languages-overview#enhanced",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "deepgram",
+      "model": "enhanced-finance",
+      "base_url": "https://api.deepgram.com",
+      "endpoints": {
+        "audio": "POST /v1/listen"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "deepgram",
+      "model": "enhanced-finance",
+      "base_url": "wss://api.deepgram.com",
+      "endpoints": {
+        "realtime": "WS /v1/listen"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "针对多位说话人、音频质量参差不齐的场景优化，例如典型的财报电话会议。词汇高度偏向金融领域。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models & languages overview | Deepgram Docs",
+      "url": "https://developers.deepgram.com/docs/models-languages-overview#enhanced",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model options | Deepgram Docs",
+      "url": "https://developers.deepgram.com/docs/model#enhanced",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pre-recorded audio | Deepgram Docs",
+      "url": "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Live audio | Deepgram Docs",
+      "url": "https://developers.deepgram.com/reference/speech-to-text/listen-streaming",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Enhanced Model Expanded to Finance Use-Case | Deepgram Changelog",
+      "url": "https://developers.deepgram.com/changelog/2022/8/17",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

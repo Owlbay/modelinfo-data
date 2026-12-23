@@ -1,0 +1,98 @@
+{
+  "id": "lyria-002",
+  "object": "model",
+  "created": 1747699200,
+  "owned_by": "google",
+  "name": "Lyria 2",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 0.06,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2025-05-20",
+    "knowledge_cutoff": null,
+    "description": "Lyria is a music generation model from Google. This page documents the capabilities and features of lyria-002.",
+    "docs": "https://docs.cloud.google.com/gemini/platform/models/lyria/lyria-002",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "vertex-ai",
+      "model": "lyria-002",
+      "base_url": "https://{LOCATION}-aiplatform.googleapis.com",
+      "endpoints": {
+        "audio": "POST /v1/projects/{PROJECT_ID}/locations/{LOCATION}/publishers/google/models/lyria-002:predict"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Lyria 是 Google 的音乐生成模型。本页介绍 lyria-002 的能力与功能。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Lyria 2 | Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/lyria/lyria-002",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Vertex AI release notes（May 20, 2025：Lyria 2 … is now generally available）",
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Gemini platform pricing | Google Cloud（Lyria 2 Music generation $0.06 / 1 count）",
+      "url": "https://cloud.google.com/model-garden/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Generate music（Lyria 2 REST：POST …/models/lyria-002:predict）| Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/music/generate-music",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Lyria API reference（lyria-002:predict）| Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/reference/models/lyria-music-generation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Vertex AI Pricing（Lyria 2 $0.06 per 30 seconds，即一段默认音频；原网址 https://cloud.google.com/vertex-ai/generative-ai/pricing）",
+      "url": "https://web.archive.org/web/20251128221433/https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

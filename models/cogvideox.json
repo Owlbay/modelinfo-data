@@ -1,0 +1,125 @@
+{
+  "id": "cogvideox",
+  "object": "model",
+  "created": null,
+  "owned_by": "zhipu",
+  "name": "CogVideoX",
+  "api": {
+    "types": [
+      "video",
+      "batch"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 0.5,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "batch"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "CogVideoX is a powerful video generation model developed by ZhipuAI, capable of creating professional-level videos from text or images.",
+    "docs": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=31",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2025-06-30",
+      "replacement": [
+        "cogvideox-2"
+      ],
+      "source": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=5"
+    }
+  },
+  "providers": [
+    {
+      "id": "zhipu",
+      "model": "cogvideox",
+      "base_url": "https://open.bigmodel.cn/api/paas/v4",
+      "endpoints": {
+        "video": "POST /videos/generations",
+        "batch": "POST /batches"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "CogVideoX 是由智谱AI开发的强大视频生成模型，能够根据文本或图片创作专业级视频。"
+    }
+  },
+  "sources": [
+    {
+      "title": "CogVideoX（英文版使用指南） | 智谱旧版文档（文档站数据接口）",
+      "url": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=31",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "概述（模型概览，「即将弃用模型」表） | 智谱旧版文档（文档站数据接口）",
+      "url": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=5",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Overview（Models Scheduled for Deprecation 表） | 智谱旧版文档（文档站数据接口）",
+      "url": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=6",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "产品定价 | 智谱AI开放平台（2025-06-02 存档，原网址 https://open.bigmodel.cn/pricing）",
+      "url": "https://web.archive.org/web/20250602234601/https://open.bigmodel.cn/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "产品定价页的内容脚本（2025-06-02 存档，含价格、上下文与预计下线时间，原网址 https://open.bigmodel.cn/js/app.86a8b001.js）",
+      "url": "https://web.archive.org/web/20250602234601js_/https://open.bigmodel.cn/js/app.86a8b001.js",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "智谱AI开放平台网站内容脚本（2024-08-24 存档，含 cogvideox 接口参数与调用示例，原网址 https://open.bigmodel.cn/js/app.d4288431.js）",
+      "url": "https://web.archive.org/web/20240824071207js_/https://open.bigmodel.cn/js/app.d4288431.js",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "CogVideoX 接口文档（视频生成接口地址） | 智谱旧版文档（文档站数据接口）",
+      "url": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=135",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Batch API Overview | 智谱旧版文档（文档站数据接口）",
+      "url": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=49",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Batch（创建任务接口） | 智谱旧版文档（文档站数据接口）",
+      "url": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=120",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

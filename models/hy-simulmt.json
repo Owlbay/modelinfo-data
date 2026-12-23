@@ -1,0 +1,86 @@
+{
+  "id": "hy-simulmt",
+  "object": "model",
+  "created": null,
+  "owned_by": "tencent",
+  "name": "Hy SimulMT",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "input": 0.0066,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "腾讯混元推出的实时同声传译大模型，支持中文与英文之间的双向语音到语音翻译。说话人的音频可以持续输入，模型边听边译，同步给出译文文字与语音。",
+    "docs": "https://cloud.tencent.com/document/product/1823/141840",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tencent",
+      "model": "hy-simulmt",
+      "base_url": "wss://tokenhub.tencentmaas.com",
+      "endpoints": {
+        "realtime": "WS /v1/tenlai/ws/simulmtproxy/hy/simul_translate"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "A real-time simultaneous interpretation large model from Tencent Hunyuan that supports two-way speech-to-speech translation between Chinese and English. The speaker's audio can be fed in continuously; the model translates while listening and gives the translated text and speech in sync."
+    }
+  },
+  "sources": [
+    {
+      "title": "Hy 语音同传 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/141840",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型列表 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/130051",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型价格 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/130055",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

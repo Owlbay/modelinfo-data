@@ -1,0 +1,83 @@
+{
+  "id": "hy-3d-uv-3.0",
+  "object": "model",
+  "created": null,
+  "owned_by": "tencent",
+  "name": "Hy3D UV 3.0",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "3d"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 2.4,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "支持对3D 模型进行 UV 重新展开与布局优化，并支持原有贴图的重新映射及骨骼、动画数据的保留，适用于3D 资产优化及后续制作场景。",
+    "docs": "https://cloud.tencent.com/document/product/1823/141892",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tencent",
+      "model": "hy-3d-uv-3.0",
+      "base_url": "https://tokenhub.tencentmaas.com",
+      "endpoints": {
+        "3d": "POST /v1/api/3d/submit"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Supports UV re-unwrapping and layout optimization for 3D models, as well as remapping of existing textures and preservation of skeleton and animation data; suited to 3D asset optimization and downstream production scenarios."
+    }
+  },
+  "sources": [
+    {
+      "title": "大模型服务平台 TokenHub Hy3D UV 3.0 调用指南",
+      "url": "https://cloud.tencent.com/document/product/1823/141892",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "大模型服务平台 TokenHub 模型列表",
+      "url": "https://cloud.tencent.com/document/product/1823/130051",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "大模型服务平台 TokenHub 模型价格",
+      "url": "https://cloud.tencent.com/document/product/1823/130055",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

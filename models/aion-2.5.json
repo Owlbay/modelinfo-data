@@ -1,0 +1,97 @@
+{
+  "id": "aion-2.5",
+  "object": "model",
+  "created": 1773100800,
+  "owned_by": "aionlabs",
+  "name": "Aion 2.5",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": 32768
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 1,
+      "output": 3,
+      "cache_read": 0.35,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-03-10",
+    "knowledge_cutoff": null,
+    "description": "A step up from Aion 2.0 with more natural, human-like writing and faster response times. Optimized for immersive roleplaying and storytelling, with strong handling of tension, conflict, and mature themes.",
+    "docs": "https://web.archive.org/web/20260713092619id_/https://www.aionlabs.ai/docs/models/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "aionlabs",
+      "model": "aion-labs/aion-2.5",
+      "base_url": "https://api.aionlabs.ai",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "aion-labs/aion-2.5"
+  ],
+  "translations": {
+    "zh": {
+      "description": "在 Aion 2.0 的基础上更进一步，文笔更自然、更像人类，响应速度更快。针对沉浸式角色扮演和故事创作进行了优化，善于处理张力、冲突和成熟主题。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Models | Aion Labs Docs（2026-07-13，原网址 https://www.aionlabs.ai/docs/models/）",
+      "url": "https://web.archive.org/web/20260713092619id_/https://www.aionlabs.ai/docs/models/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：API Reference | Aion Labs Docs（2026-06-09，原网址 https://www.aionlabs.ai/docs/api-reference/）",
+      "url": "https://web.archive.org/web/20260609152223/https://www.aionlabs.ai/docs/api-reference/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Reference | Aion Labs Docs",
+      "url": "https://api.aionlabs.ai/docs/api-reference/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models endpoint | Aion Labs API",
+      "url": "https://api.aionlabs.ai/v1/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

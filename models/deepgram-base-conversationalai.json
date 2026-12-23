@@ -1,0 +1,72 @@
+{
+  "id": "deepgram-base-conversationalai",
+  "object": "model",
+  "created": null,
+  "owned_by": "deepgram",
+  "name": "Base Conversational AI",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "@ai-sdk/deepgram",
+      "@deepgram/sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Optimized for use cases in which a human is talking to an automated bot, such as IVR, a voice assistant, or an automated kiosk.",
+    "docs": "https://developers.deepgram.com/docs/models-languages-overview#base",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "deepgram",
+      "model": "base-conversationalai",
+      "base_url": "https://api.deepgram.com",
+      "endpoints": {
+        "audio": "POST /v1/listen"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "针对人与自动化机器人对话的场景优化，例如 IVR、语音助手或自助终端。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models & languages overview | Deepgram Docs",
+      "url": "https://developers.deepgram.com/docs/models-languages-overview#base",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model options | Deepgram Docs",
+      "url": "https://developers.deepgram.com/docs/model#base",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

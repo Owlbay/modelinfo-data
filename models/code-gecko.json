@@ -1,0 +1,106 @@
+{
+  "id": "code-gecko",
+  "object": "model",
+  "created": null,
+  "owned_by": "google",
+  "name": "Codey for Code Completion",
+  "api": {
+    "types": [
+      "completions"
+    ],
+    "sdk": [
+      "@google-cloud/aiplatform",
+      "google-cloud-aiplatform"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": 2048,
+    "output": 64
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 0.25,
+      "output": 0.5,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Codey for Code Completion (code-gecko) is the name of the model that supports code completion. It's a foundation model that generates code based on code being written. Codey for Code Completion completes code that was recently typed by a user. Codey for Code Completion is supported by the code generation API. Codey APIs are in the PaLM API family.",
+    "docs": "https://web.archive.org/web/20241007123005/https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/code-completion",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2025-04-21",
+      "replacement": [
+        "gemini-2.5-flash-lite"
+      ],
+      "source": "https://docs.cloud.google.com/gemini/platform/models/model-versions"
+    }
+  },
+  "providers": [
+    {
+      "id": "vertex-ai",
+      "model": "code-gecko",
+      "base_url": "https://us-central1-aiplatform.googleapis.com",
+      "endpoints": {
+        "completions": "POST /v1/projects/{PROJECT_ID}/locations/us-central1/publishers/google/models/code-gecko:predict"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "code-gecko@002",
+    "code-gecko@001"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Codey for Code Completion（code-gecko）是支持代码补全的模型名称。它是一个基础模型，根据正在编写的代码生成代码。Codey for Code Completion 会补全用户刚刚输入的代码。Codey for Code Completion 由代码生成 API 提供支持。Codey API 属于 PaLM API 系列。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Code completion | Generative AI on Vertex AI（原网址 https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/code-completion）",
+      "url": "https://web.archive.org/web/20241007123005/https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/code-completion",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model versions and lifecycle | Gemini platform",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/model-versions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Available models | Generative AI on Vertex AI（原网址 https://cloud.google.com/vertex-ai/docs/generative-ai/learn/models）",
+      "url": "https://web.archive.org/web/20231204175215/https://cloud.google.com/vertex-ai/docs/generative-ai/learn/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Vertex AI release notes",
+      "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Pricing | Generative AI on Vertex AI（原网址 https://cloud.google.com/vertex-ai/generative-ai/pricing）",
+      "url": "https://web.archive.org/web/20250115042548/https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

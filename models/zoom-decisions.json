@@ -1,0 +1,96 @@
+{
+  "id": "zoom-decisions",
+  "object": "model",
+  "created": 1792368000,
+  "owned_by": "zoom",
+  "name": "Zoom Decisions",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.042,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-19",
+    "knowledge_cutoff": null,
+    "description": "Default model, optimized for latency and cost.",
+    "docs": "https://developers.zoom.us/docs/ai-services/decisions/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "zoom",
+      "model": "zoom-decisions",
+      "base_url": "https://api.zoom.us/v2",
+      "endpoints": {
+        "systemone": "POST /aiservices/decisions/decide"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "zoom-decisions-standard"
+  ],
+  "translations": {
+    "zh": {
+      "description": "默认模型，针对延迟和成本进行了优化。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Decisions API（Models：zoom-decisions、zoom-decisions-pro、zoom-guardrails）| Zoom Developer Docs",
+      "url": "https://developers.zoom.us/docs/ai-services/decisions/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Fast mode（POST /aiservices/decisions/decide）| Zoom Developer Docs",
+      "url": "https://developers.zoom.us/docs/ai-services/decisions/fast-mode/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Pricing（Decisions $0.042、Decisions Pro $0.10、Guardrails $0.042 per 1M tokens）| Zoom AI Services",
+      "url": "https://www.zoom.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Zoom Decisions APIs: From Accurate Speech to Reliable Action（Published on October 19, 2026）| Zoom",
+      "url": "https://www.zoom.com/en/ai-research/introducing-zoom-decisions-apis-accurate-speech-reliable-action/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "New Decisions APIs（Oct 19, 2026）| Zoom Developer Changelog",
+      "url": "https://developers.zoom.us/changelog/ai-services/october-19-2026/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

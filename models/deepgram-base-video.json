@@ -1,0 +1,72 @@
+{
+  "id": "deepgram-base-video",
+  "object": "model",
+  "created": null,
+  "owned_by": "deepgram",
+  "name": "Base Video",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "@ai-sdk/deepgram",
+      "@deepgram/sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Optimized for audio sourced from videos.",
+    "docs": "https://developers.deepgram.com/docs/models-languages-overview#base",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "deepgram",
+      "model": "base-video",
+      "base_url": "https://api.deepgram.com",
+      "endpoints": {
+        "audio": "POST /v1/listen"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "针对来自视频的音频优化。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models & languages overview | Deepgram Docs",
+      "url": "https://developers.deepgram.com/docs/models-languages-overview#base",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model options | Deepgram Docs",
+      "url": "https://developers.deepgram.com/docs/model#base",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

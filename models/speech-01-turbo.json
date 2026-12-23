@@ -1,0 +1,96 @@
+{
+  "id": "speech-01-turbo",
+  "object": "model",
+  "created": null,
+  "owned_by": "minimax",
+  "name": "speech-01-turbo",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "minimax-speech-ts"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 60,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "1M_characters",
+      "input": 200,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://platform.minimax.io/docs/api-reference/speech-t2a-http",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "minimax",
+      "model": "speech-01-turbo",
+      "base_url": "https://api.minimax.io",
+      "endpoints": {
+        "audio": "POST /v1/t2a_v2"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {},
+  "sources": [
+    {
+      "title": "Synchronous Text to Speech | MiniMax API Docs",
+      "url": "https://platform.minimax.io/docs/api-reference/speech-t2a-http",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model List | MiniMax API Docs",
+      "url": "https://platform.minimax.io/docs/faq/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing Overview | MiniMax API Docs",
+      "url": "https://platform.minimax.io/docs/pricing/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "定价概览 | MiniMax 开放平台文档",
+      "url": "https://platform.minimax.cn/docs/pricing/overview",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "chirp",
+  "object": "model",
+  "created": 1684454400,
+  "owned_by": "google",
+  "name": "Chirp",
+  "api": {
+    "types": [
+      "audio",
+      "batch"
+    ],
+    "sdk": [
+      "google-cloud-speech",
+      "@google-cloud/speech"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "input": 0.016,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "batch"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2023-05-19",
+    "knowledge_cutoff": null,
+    "description": "Chirp is the next generation of Google's speech-to-text models. Representing the culmination of years of research, the first version of Chirp is now available for Speech-to-Text. We intend to improve and expand Chirp to more languages and domains. For details, see our paper, Google USM.\nWe trained Chirp models with a different architecture than our current speech models. A single model unifies data from multiple languages. However, users still specify the language in which the model should recognize speech. Chirp does not support some of the Google Speech features that other models have. See below for a complete list.",
+    "docs": "https://web.archive.org/web/20240604132939/https://cloud.google.com/speech-to-text/v2/docs/chirp-model",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Chirp 是 Google 的下一代语音转文字模型。作为多年研究的结晶，Chirp 的第一个版本现已可在 Speech-to-Text 中使用。我们计划改进 Chirp，并将其扩展到更多语言和领域。有关详情，请参阅我们的论文 Google USM。\n我们训练 Chirp 模型时采用了与现有语音模型不同的架构。单个模型统一了来自多种语言的数据。不过，用户仍需指定模型应识别的语音所用的语言。Chirp 不支持其他模型具备的某些 Google Speech 功能。完整列表见下文。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Chirp（仅 Speech-to-Text API V2；Recognize、BatchRecognize，不支持 StreamingRecognize；原网址 https://cloud.google.com/speech-to-text/v2/docs/chirp-model）",
+      "url": "https://web.archive.org/web/20240604132939/https://cloud.google.com/speech-to-text/v2/docs/chirp-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech-to-Text supported languages | Cloud Speech-to-Text",
+      "url": "https://docs.cloud.google.com/speech-to-text/docs/speech-to-text-supported-languages",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Bringing the power of large models to Google Cloud’s Speech API（May 19, 2023；Preview 上线）",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/bringing-power-large-models-google-clouds-speech-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Cloud Speech-to-Text V2 API and Chirp are now Generally Available（August 9, 2023）",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/google-cloud-speech-to-text-v2-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech-to-Text pricing（V2 API Standard recognition，0–500,000 分钟档 $0.016 / 分钟）| Google Cloud",
+      "url": "https://cloud.google.com/speech-to-text/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Cloud Speech-to-Text client libraries（npm install @google-cloud/speech；pip install --upgrade google-cloud-speech）",
+      "url": "https://docs.cloud.google.com/speech-to-text/docs/libraries",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "charglm-4",
+  "object": "model",
+  "created": null,
+  "owned_by": "zhipu",
+  "name": "CharGLM-4",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai",
+      "zai-sdk"
+    ]
+  },
+  "limits": {
+    "context": 8192,
+    "input": null,
+    "output": 4095
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 1,
+      "output": 1,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "CharGLM-4 是智谱推出的角色扮演专用模型，支持基于人设的角色扮演、超长多轮的记忆、千人千面的角色对话。该模型广泛应用于情感陪伴、游戏智能 NPC、网红/明星/影视剧 IP 分身、数字人/虚拟主播、文字冒险游戏等拟人对话或游戏场景。",
+    "docs": "https://docs.bigmodel.cn/cn/guide/models/humanoid/charglm-4",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "zhipu",
+      "model": "charglm-4",
+      "base_url": "https://open.bigmodel.cn/api/paas/v4",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "CharGLM-4 is a dedicated role-playing model launched by Zhipu. It supports persona-based role-playing, ultra-long multi-turn memory and highly individualized character dialogue. The model is widely used in humanlike conversation or gaming scenarios such as emotional companionship, intelligent game NPCs, avatars of internet celebrities, stars and film or TV IP characters, digital humans and virtual streamers, and text adventure games."
+    }
+  },
+  "sources": [
+    {
+      "title": "CharGLM-4 | 智谱 AI 开放文档",
+      "url": "https://docs.bigmodel.cn/cn/guide/models/humanoid/charglm-4",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "CharGLM-4 接口文档（旧版文档数据接口，max_tokens 最大 4095）| 智谱 AI 开放平台",
+      "url": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=265",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI API 兼容 | 智谱 AI 开放文档",
+      "url": "https://docs.bigmodel.cn/cn/guide/develop/openai/introduction",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

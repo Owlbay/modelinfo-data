@@ -1,0 +1,86 @@
+{
+  "id": "tenlai-simulmt",
+  "object": "model",
+  "created": null,
+  "owned_by": "tencent",
+  "name": "Tenlai-SimulMT",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "input": 0.0066,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "天籁同声传译大模型支持中英双语互译，低延迟同步输出译文字幕与语音，并可保留说话人的音色、语气与情感。模型支持自动识别源语言，仅需指定目标语言，支持克隆说话人音色或使用内置音色，对句级定稿译文进行内容安全审核。",
+    "docs": "https://cloud.tencent.com/document/product/1823/141839",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tencent",
+      "model": "tenlai-simulmt",
+      "base_url": "wss://tokenhub.tencentmaas.com",
+      "endpoints": {
+        "realtime": "WS /v1/tenlai/ws/realtimeproxy/simul_translate"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "The Tenlai simultaneous interpretation large model supports two-way translation between Chinese and English, outputs translated subtitles and speech in sync with low latency, and can preserve the speaker's timbre, tone and emotion. The model automatically identifies the source language, so only the target language needs to be specified; it supports cloning the speaker's timbre or using built-in voices, and performs content safety review on finalized sentence-level translations."
+    }
+  },
+  "sources": [
+    {
+      "title": "Tenlai 语音同传 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/141839",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型列表 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/130051",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型价格 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/130055",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

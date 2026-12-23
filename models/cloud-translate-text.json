@@ -1,0 +1,98 @@
+{
+  "id": "cloud-translate-text",
+  "object": "model",
+  "created": null,
+  "owned_by": "google",
+  "name": "Translation LLM",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": [
+      "@google-cloud/aiplatform",
+      "google-cloud-aiplatform"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 10,
+      "output": 10,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Google's latest LLM-style translation offering. Delivers high-quality translation at reasonable latencies.",
+    "docs": "https://docs.cloud.google.com/gemini/platform/models/translate/translate-text",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "vertex-ai",
+      "model": "cloud-translate-text",
+      "base_url": "https://{LOCATION}-aiplatform.googleapis.com",
+      "endpoints": {
+        "generate": "POST /v1/projects/{PROJECT_ID}/locations/{LOCATION}/publishers/google/models/cloud-translate-text:predict"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "general/translation-llm"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Google 最新的 LLM 式翻译产品。以合理的延迟提供高质量翻译。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Translate text（Translation LLM；…/publishers/google/models/cloud-translate-text:predict）| Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/translate/translate-text",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Gemini platform pricing | Google Cloud（Translation (Text)：LLM Text translation，输入、输出各 $10.00 / 1M 字符）",
+      "url": "https://cloud.google.com/model-garden/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Cloud Translation pricing（Translation LLM：输入、输出各 $10 / 百万字符）| Google Cloud",
+      "url": "https://cloud.google.com/translate/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Client libraries（npm install @google-cloud/aiplatform）| Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/machine-learning/start/client-libraries",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Install the Gemini platform SDK for Python（pip install --upgrade google-cloud-aiplatform）| Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/machine-learning/start/install-sdk",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "nano",
+  "object": "model",
+  "created": null,
+  "owned_by": "assemblyai",
+  "name": "Nano",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "hour",
+      "input": 0.12,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "This tier is our newest offering that provides high-quality Speech-to-Text at an accessible price point. The Nano tier works well for content generation, topic detection, and more, and is ideal for those that require cost efficiency or want to test out Speech-to-Text models in a low-cost way.",
+    "docs": "https://www.assemblyai.com/blog/introducing-nano",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "universal-2"
+      ],
+      "source": "https://www.assemblyai.com/llms/models.md"
+    }
+  },
+  "providers": [
+    {
+      "id": "assemblyai",
+      "model": "nano",
+      "base_url": "https://api.assemblyai.com",
+      "endpoints": {
+        "audio": "POST /v2/transcript"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "该档位是我们的最新产品，以亲民的价格提供高质量的语音转文字。Nano 档位适用于内容生成、主题检测等场景，非常适合需要成本效益或想以低成本方式试用语音转文字模型的用户。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Best and Nano Tiers: More Speech-to-Text and Pricing Options | AssemblyAI",
+      "url": "https://www.assemblyai.com/blog/introducing-nano",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "AssemblyAI Models — Authoritative Reference (legacy identifiers)",
+      "url": "https://www.assemblyai.com/llms/models.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | AssemblyAI",
+      "url": "https://www.assemblyai.com/changelog",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

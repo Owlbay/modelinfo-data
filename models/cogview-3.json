@@ -1,0 +1,116 @@
+{
+  "id": "cogview-3",
+  "object": "model",
+  "created": null,
+  "owned_by": "zhipu",
+  "name": "CogView-3",
+  "api": {
+    "types": [
+      "images",
+      "batch"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "image",
+      "input": null,
+      "output": 0.1,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "batch"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://www.zhipuai.cn/zh/news/142",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2025-03-30",
+      "source": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=6"
+    }
+  },
+  "providers": [
+    {
+      "id": "zhipu",
+      "model": "cogview-3",
+      "base_url": "https://open.bigmodel.cn/api/paas/v4",
+      "endpoints": {
+        "images": "POST /images/generations",
+        "batch": "POST /batches"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {},
+  "sources": [
+    {
+      "title": "用大模型 API 就上 bigmodel.cn！| 智谱",
+      "url": "https://www.zhipuai.cn/zh/news/142",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Overview（Models Scheduled for Deprecation 表） | 智谱旧版文档（文档站数据接口）",
+      "url": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=6",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "产品定价 | 智谱AI开放平台（2025-06-02 存档，原网址 https://open.bigmodel.cn/pricing）",
+      "url": "https://web.archive.org/web/20250602234601/https://open.bigmodel.cn/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "产品定价页的内容脚本（2025-06-02 存档，含价格、上下文与预计下线时间，原网址 https://open.bigmodel.cn/js/app.86a8b001.js）",
+      "url": "https://web.archive.org/web/20250602234601js_/https://open.bigmodel.cn/js/app.86a8b001.js",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "智谱AI开放平台网站内容脚本（2024-08-24 存档，含 cogview-3 文生图接口参数与调用示例，原网址 https://open.bigmodel.cn/js/app.d4288431.js）",
+      "url": "https://web.archive.org/web/20240824071207js_/https://open.bigmodel.cn/js/app.d4288431.js",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "CogView-4 接口文档（图像生成接口地址） | 智谱旧版文档（文档站数据接口）",
+      "url": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=136",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Batch API Overview | 智谱旧版文档（文档站数据接口）",
+      "url": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=49",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Batch（创建任务接口） | 智谱旧版文档（文档站数据接口）",
+      "url": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=120",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

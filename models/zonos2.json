@@ -1,0 +1,81 @@
+{
+  "id": "zonos2",
+  "object": "model",
+  "created": 1781222400,
+  "owned_by": "zyphra",
+  "name": "ZONOS2",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-06-12",
+    "knowledge_cutoff": null,
+    "description": "Zyphra has released ZONOS2, an Apache 2.0-licensed real-time text-to-speech model high in expressiveness, with strong voice cloning, and a first-of-its-kind MoE architecture among open-source TTS systems.",
+    "docs": "https://www.zyphra.com/our-work/zonos2",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "zyphra",
+      "model": "zyphra/ZONOS2",
+      "base_url": "https://api.zyphracloud.com/api/v1",
+      "endpoints": {
+        "audio": "POST /audio/speech"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "zyphra/ZONOS2"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Zyphra 发布了 ZONOS2，这是一款以 Apache 2.0 许可的实时文本转语音模型，表现力强，声音克隆能力出色，并采用了开源 TTS 系统中首创的 MoE 架构。"
+    }
+  },
+  "sources": [
+    {
+      "title": "ZONOS2: Real-time TTS with High-Fidelity Voice Cloning | Zyphra",
+      "url": "https://www.zyphra.com/our-work/zonos2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Zyphra Platform OpenAPI",
+      "url": "https://api.zyphracloud.com/api/openapi.json",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ZONOS3-Mini | Zyphra (OpenAI SDK usage of /audio/speech)",
+      "url": "https://www.zyphra.com/models/zonos3-mini",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

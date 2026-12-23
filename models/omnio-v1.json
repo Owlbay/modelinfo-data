@@ -1,0 +1,142 @@
+{
+  "id": "omnio-v1",
+  "object": "model",
+  "created": 1797292800,
+  "owned_by": "soniox",
+  "name": "Omnio v1",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "@soniox/client",
+      "@soniox/node",
+      "@soniox/react",
+      "soniox"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio",
+      "text"
+    ],
+    "output": [
+      "audio",
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "hour",
+      "input": 2.4,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-15",
+    "knowledge_cutoff": null,
+    "description": "omnio-v1 is the first release of Soniox Omnio.",
+    "docs": "https://docs.soniox.com/omnio/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "soniox",
+      "model": "omnio-v1",
+      "base_url": "wss://interactions-rt.soniox.com",
+      "endpoints": {
+        "realtime": "WS /v1/interactions-websocket"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "soniox",
+      "model": "omnio-v1",
+      "base_url": "https://api.soniox.com",
+      "endpoints": {
+        "realtime": "POST /v1/interactions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "omnio-v1 是 Soniox Omnio 的首个版本。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models（Omnio：omnio-v1 Active）| Soniox Docs",
+      "url": "https://docs.soniox.com/omnio/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Soniox Omnio, a real-time interaction model（December 15, 2026）| Soniox",
+      "url": "https://soniox.com/blog/introducing-soniox-omnio",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing（Omnio v1：$2.40 per connected hour）| Soniox",
+      "url": "https://soniox.com/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Soniox Omnio overview | Soniox Docs",
+      "url": "https://docs.soniox.com/omnio.mdx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Interactions WebSocket API | Soniox Docs",
+      "url": "https://docs.soniox.com/api-reference/interactions/websocket-api.mdx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create interaction（POST /v1/interactions）| Soniox Docs",
+      "url": "https://docs.soniox.com/api-reference/interactions/create_interaction.mdx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Tools（Omnio）| Soniox Docs",
+      "url": "https://docs.soniox.com/omnio/tools.mdx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SDK support — soniox (api.sdk only)",
+      "url": "https://docs.soniox.com/sdk/python-SDK/omnio/backend-conversations.mdx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SDK support — @soniox/node (api.sdk only)",
+      "url": "https://docs.soniox.com/sdk/node-SDK/omnio/backend-conversations.mdx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SDK support — @soniox/client (api.sdk only)",
+      "url": "https://docs.soniox.com/sdk/web-SDK/omnio/conversations.mdx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SDK support — @soniox/react (api.sdk only)",
+      "url": "https://docs.soniox.com/sdk/react-SDK/omnio/conversations.mdx",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

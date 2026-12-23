@@ -1,0 +1,95 @@
+{
+  "id": "glm-zero-preview",
+  "object": "model",
+  "created": null,
+  "owned_by": "zhipu",
+  "name": "GLM-Zero-Preview",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "@ai-sdk/zai",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 16384,
+    "input": null,
+    "output": 16384
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 10,
+      "output": 10,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "GLM-Zero-Preview具备强大的复杂推理能力，在逻辑推理、数学、编程等领域表现优异。最大上下文长度为16K。",
+    "docs": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=281",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "zhipu",
+      "model": "glm-zero-preview",
+      "base_url": "https://open.bigmodel.cn/api/paas/v4",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "GLM-Zero-Preview has strong complex reasoning capabilities and performs excellently in areas such as logical reasoning, mathematics and programming. The maximum context length is 16K."
+    }
+  },
+  "sources": [
+    {
+      "title": "GLM-Zero-Preview 接口文档 | 智谱旧版文档（文档站数据接口）",
+      "url": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=281",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "产品定价 | 智谱AI开放平台（2025-06-02 存档，原网址 https://open.bigmodel.cn/pricing）",
+      "url": "https://web.archive.org/web/20250602234601/https://open.bigmodel.cn/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "产品定价页的内容脚本（2025-06-02 存档，含价格、上下文与预计下线时间，原网址 https://open.bigmodel.cn/js/app.86a8b001.js）",
+      "url": "https://web.archive.org/web/20250602234601js_/https://open.bigmodel.cn/js/app.86a8b001.js",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型概览 | 智谱AI开放文档（现已不列 GLM-Zero-Preview）",
+      "url": "https://docs.bigmodel.cn/cn/guide/start/model-overview",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

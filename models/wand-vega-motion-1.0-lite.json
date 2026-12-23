@@ -1,0 +1,83 @@
+{
+  "id": "wand-vega-motion-1.0-lite",
+  "object": "model",
+  "created": null,
+  "owned_by": "tencent",
+  "name": "WAND-Vega-Motion-1.0-Lite",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "document",
+      "3d"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": null,
+      "output": 10,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "WAND-Vega-Motion-1.0-Lite 是一款视频生成模型，可将文本提示词和参考素材转成 MP4 动效视频，适合知识科普、产品介绍和课件讲解。",
+    "docs": "https://cloud.tencent.com/document/product/1823/142059",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tencent",
+      "model": "wand-vega-motion-1.0-lite",
+      "base_url": "https://tokenhub.tencentmaas.com",
+      "endpoints": {
+        "video": "POST /v1/wand/vega-motion"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "WAND-Vega-Motion-1.0-Lite is a video generation model that turns text prompts and reference materials into MP4 motion-graphics videos, suited to popularizing knowledge, product introductions and courseware presentations."
+    }
+  },
+  "sources": [
+    {
+      "title": "WAND 动效视频调用指南 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/142059",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "视频生成模型调用概览 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/135738",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

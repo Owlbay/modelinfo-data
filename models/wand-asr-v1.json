@@ -1,0 +1,89 @@
+{
+  "id": "wand-asr-v1",
+  "object": "model",
+  "created": null,
+  "owned_by": "tencent",
+  "name": "WAND-ASR-v1",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "input": 0.0005,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "语音识别（ASR），支持音视频文件转写为文本",
+    "docs": "https://cloud.tencent.com/document/product/1823/135793",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tencent",
+      "model": "wand-asr-v1",
+      "base_url": "https://tokenhub.tencentmaas.com",
+      "endpoints": {
+        "audio": "POST /v1/wand/asrproxy/sync_transcribe"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Speech recognition (ASR); supports transcribing audio and video files into text"
+    }
+  },
+  "sources": [
+    {
+      "title": "WAND 同步语音识别 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/135793",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "WAND 异步语音识别 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/135794",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型列表 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/130051",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型价格 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/130055",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

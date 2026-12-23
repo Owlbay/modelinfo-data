@@ -1,0 +1,99 @@
+{
+  "id": "deepgram-enhanced-meeting",
+  "object": "model",
+  "created": 1658188800,
+  "owned_by": "deepgram",
+  "name": "Enhanced Meeting",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "@ai-sdk/deepgram",
+      "@deepgram/sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": "2022-07-19",
+    "knowledge_cutoff": null,
+    "description": "Optimized for conference room settings, which include multiple speakers with a single microphone.",
+    "docs": "https://developers.deepgram.com/docs/models-languages-overview#enhanced",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "deepgram",
+      "model": "enhanced-meeting",
+      "base_url": "https://api.deepgram.com",
+      "endpoints": {
+        "audio": "POST /v1/listen"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "deepgram",
+      "model": "enhanced-meeting",
+      "base_url": "wss://api.deepgram.com",
+      "endpoints": {
+        "realtime": "WS /v1/listen"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "针对会议室环境优化，即多位说话人共用一个麦克风。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models & languages overview | Deepgram Docs",
+      "url": "https://developers.deepgram.com/docs/models-languages-overview#enhanced",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model options | Deepgram Docs",
+      "url": "https://developers.deepgram.com/docs/model#enhanced",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pre-recorded audio | Deepgram Docs",
+      "url": "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Live audio | Deepgram Docs",
+      "url": "https://developers.deepgram.com/reference/speech-to-text/listen-streaming",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Enhanced Model Expanded to Meeting Use-Case | Deepgram Changelog",
+      "url": "https://developers.deepgram.com/changelog/2022/7/19",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

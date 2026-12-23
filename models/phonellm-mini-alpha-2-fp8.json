@@ -1,0 +1,102 @@
+{
+  "id": "phonellm-mini-alpha-2-fp8",
+  "object": "model",
+  "created": 1792022400,
+  "owned_by": "deepgram",
+  "name": "phoneLLM mini",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "none",
+      "minimal",
+      "low",
+      "medium",
+      "high"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": "2026-10-15",
+    "knowledge_cutoff": null,
+    "description": "phoneLLM mini is an open-weights text model from Pipecat, trained for voice agent pipelines. Choose it when speed and size are the top priority. It's a 30B-parameter mixture-of-experts model with 3.5B active parameters, based on NVIDIA Nemotron 3 Nano.\nTool calling: supported. The model was trained on synthetic voice agent sessions, including Pipecat Flows sessions.\nReasoning: off. Set reasoning_effort to none or omit it; other values put reasoning text in the reply, ending in </think>, which a voice app would read aloud. In the Voice Agent, the same setting is agent.think.provider.reasoning_mode.\nTemperature: Pipecat recommends 0.0.\nFor model details and benchmarks, see Pipecat's phoneLLM Alpha 2 announcement.",
+    "docs": "https://developers.deepgram.com/docs/llm/models#phonellm-mini",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "deepgram",
+      "model": "phonellm-mini-alpha-2-fp8",
+      "base_url": "https://agent.deepgram.com",
+      "endpoints": {
+        "chat": "POST /v1/think"
+      },
+      "reasoning_param": "reasoning_effort"
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "phoneLLM mini 是 Pipecat 推出的开放权重文本模型，针对语音智能体流水线训练。当速度和体积是首要考虑时，请选择它。它是一个 300 亿参数的混合专家模型，激活参数为 35 亿，基于 NVIDIA Nemotron 3 Nano。\n工具调用：支持。该模型使用合成的语音智能体会话训练，其中包括 Pipecat Flows 会话。\n推理：关闭。将 reasoning_effort 设为 none 或省略；其他取值会把推理文本放进回复中，并以 </think> 结尾，语音应用会将其朗读出来。在 Voice Agent 中，对应的设置是 agent.think.provider.reasoning_mode。\n温度：Pipecat 推荐 0.0。\n模型详情与基准测试请参见 Pipecat 的 phoneLLM Alpha 2 公告。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models overview | Deepgram Docs",
+      "url": "https://developers.deepgram.com/docs/llm/models#phonellm-mini",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deepgram LLMs overview | Deepgram Docs",
+      "url": "https://developers.deepgram.com/docs/llm",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Request and response format | Deepgram Docs",
+      "url": "https://developers.deepgram.com/docs/llm/request-response-format",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing PhoneLLM Alpha 2 | Pipecat Labs",
+      "url": "https://www.pipecat.ai/labs/phonellm-alpha-2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Voice agents that keep the thread | Deepgram",
+      "url": "https://deepgram.com/blog/voice-agents-that-keep-the-thread",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

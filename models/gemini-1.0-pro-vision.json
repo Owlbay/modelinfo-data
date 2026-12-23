@@ -1,0 +1,127 @@
+{
+  "id": "gemini-1.0-pro-vision",
+  "object": "model",
+  "created": 1702425600,
+  "owned_by": "google",
+  "name": "Gemini 1.0 Pro Vision",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": [
+      "google-generativeai",
+      "google-cloud-aiplatform",
+      "@google-cloud/vertexai"
+    ]
+  },
+  "limits": {
+    "context": 16384,
+    "input": 12288,
+    "output": 4096
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2023-12-13",
+    "knowledge_cutoff": null,
+    "description": "Gemini 1.0 Pro Vision is a performance-optimized multimodal model that can perform visual-related tasks. For example, 1.0 Pro Vision can generate image descriptions, identify objects present in images, provide information about places or objects present in images, and more.\n1.0 Pro Vision is capable of handling zero-, one-, and few-shot tasks.",
+    "docs": "https://web.archive.org/web/20240531054813/https://ai.google.dev/gemini-api/docs/models/gemini",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2025-04-21",
+      "replacement": [
+        "gemini-2.5-flash"
+      ],
+      "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions"
+    }
+  },
+  "providers": [
+    {
+      "id": "google",
+      "model": "gemini-1.0-pro-vision",
+      "base_url": "https://generativelanguage.googleapis.com",
+      "endpoints": {
+        "generate": "POST /v1beta/models/{model}:generateContent"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "vertex-ai",
+      "model": "gemini-1.0-pro-vision",
+      "base_url": "https://{REGION}-aiplatform.googleapis.com",
+      "endpoints": {
+        "generate": "POST /v1/projects/{PROJECT_ID}/locations/{REGION}/publishers/google/models/gemini-1.0-pro-vision:streamGenerateContent"
+      },
+      "reasoning_param": null,
+      "limits": {
+        "context": 16384,
+        "input": null,
+        "output": 2048
+      }
+    }
+  ],
+  "aliases": [
+    "gemini-pro-vision",
+    "gemini-1.0-pro-vision-001",
+    "gemini-1.0-pro-vision-latest"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Gemini 1.0 Pro Vision 是一款性能经过优化的多模态模型，可执行与视觉相关的任务。例如，1.0 Pro Vision 可以生成图片说明、识别图片中的物体、提供图片中地点或物体的相关信息等。\n1.0 Pro Vision 能够处理零样本、单样本和少样本任务。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Gemini models | Gemini API（原网址 https://ai.google.dev/gemini-api/docs/models/gemini）",
+      "url": "https://web.archive.org/web/20240531054813/https://ai.google.dev/gemini-api/docs/models/gemini",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Google models | Generative AI on Vertex AI（原网址 https://cloud.google.com/vertex-ai/generative-ai/docs/learn/models）",
+      "url": "https://web.archive.org/web/20240601084808/https://cloud.google.com/vertex-ai/generative-ai/docs/learn/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Vertex AI API for Gemini（原网址 https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/gemini）",
+      "url": "https://web.archive.org/web/20240602104728/https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/gemini",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Gemini API Release notes",
+      "url": "https://aistudio.google.com/docs/changelog.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Vertex AI release notes",
+      "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model versions and lifecycle — Google Cloud 文档",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Learn about supported models | Firebase AI Logic（gemini-1.0-pro-vision、gemini-1.0-pro-vision-001 已停用）",
+      "url": "https://firebase.google.com/docs/ai-logic/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

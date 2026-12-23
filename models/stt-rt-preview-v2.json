@@ -1,0 +1,103 @@
+{
+  "id": "stt-rt-preview-v2",
+  "object": "model",
+  "created": 1754352000,
+  "owned_by": "soniox",
+  "name": "Soniox stt-rt-preview-v2",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 2,
+      "output": 4,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-08-05",
+    "knowledge_cutoff": null,
+    "description": "Higher transcription accuracy, better translation quality, and more reliable language switching. Supports all translation pairs",
+    "docs": "https://web.archive.org/web/20250912091120/https://soniox.com/docs/stt/models",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2025-10-21",
+      "shutdown_date": "2025-10-31",
+      "replacement": [
+        "stt-rt-v3"
+      ],
+      "source": "https://docs.soniox.com/stt/models"
+    }
+  },
+  "providers": [
+    {
+      "id": "soniox",
+      "model": "stt-rt-preview-v2",
+      "base_url": "wss://stt-rt.soniox.com",
+      "endpoints": {
+        "realtime": "WS /transcribe-websocket"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "stt-rt-preview"
+  ],
+  "translations": {
+    "zh": {
+      "description": "转写准确率更高，翻译质量更好，语言切换更可靠。支持所有翻译语言对"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Models | Soniox Docs（2025-09-12，Current models / Aliases / Deprecations，原网址 https://soniox.com/docs/stt/models）",
+      "url": "https://web.archive.org/web/20250912091120/https://soniox.com/docs/stt/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models（Changelog：August 5 / August 15 / October 21 / October 31, 2025）| Soniox Docs",
+      "url": "https://docs.soniox.com/stt/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "WebSocket API（Speech-to-Text）| Soniox Docs",
+      "url": "https://docs.soniox.com/api-reference/stt/websocket-api.mdx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：WebSocket API | Soniox Docs（2025-09-12，原网址 https://soniox.com/docs/stt/api-reference/websocket-api）",
+      "url": "https://web.archive.org/web/20250912103822/https://soniox.com/docs/stt/api-reference/websocket-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Pricing | Soniox（2025-09-12，原网址 https://soniox.com/pricing）",
+      "url": "https://web.archive.org/web/20250912094334/https://soniox.com/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}
