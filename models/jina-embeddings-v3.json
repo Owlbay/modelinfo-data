@@ -50,7 +50,7 @@
     "status": "deprecated",
     "release_date": "2024-09-18",
     "knowledge_cutoff": null,
-    "description": "Multilingual text embedding model (570M parameters) with task-specific LoRA adapters; the model page marks it as deprecated.",
+    "description": "jina-embeddings-v3 is a 570M-parameter multilingual text embedding model supporting 89 languages and an 8,192-token context window. Its defining innovation is the use of task-specific LoRA adapters: the same 570M backbone produces optimized embeddings for retrieval, classification, clustering, and text-matching by swapping lightweight adapter weights (each under 60M parameters). It achieved state-of-the-art MTEB performance at release, outperforming OpenAI and Cohere proprietary embeddings on English tasks.",
     "docs": "https://jina.ai/models/jina-embeddings-v3",
     "verified_at": "2026-11-07"
   },
@@ -68,14 +68,14 @@
   "aliases": [],
   "translations": {
     "zh": {
-      "description": "多语言文本向量模型（570M 参数），带有任务专用 LoRA 适配器；模型页面标注为已弃用。"
+      "description": "jina-embeddings-v3 是一款 570M 参数的多语言文本嵌入模型，支持 89 种语言和 8,192 token 上下文窗口。其决定性创新是使用任务专用 LoRA 适配器：同一个 570M 骨干网络通过切换轻量级适配器权重（每个不足 60M 参数），为检索、分类、聚类和文本匹配生成优化的嵌入。发布时它达到了最先进的 MTEB 性能，在英语任务上超过 OpenAI 和 Cohere 的专有嵌入模型。"
     }
   },
   "sources": [
     {
       "title": "jina-embeddings-v3 | Jina AI（This model is deprecated by newer models：jina-embeddings-v5-text-small）",
       "url": "https://jina.ai/models/jina-embeddings-v3",
-      "retrieved_at": "2026-11-07"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Jina AI API docs",
@@ -86,26 +86,6 @@
       "title": "Models | Jina AI API",
       "url": "https://api.jina.ai/v1/models",
       "retrieved_at": "2026-10-11"
-    },
-    {
-      "title": "SDK support — openai (api.sdk only)",
-      "url": "https://github.com/openai/openai-node",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai-compatible (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/openai-compatible-providers",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/openai",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — jina-ai-provider (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/community-providers/jina-ai",
-      "retrieved_at": "2026-10-13"
     },
     {
       "title": "Jina AI Search Foundation Models",

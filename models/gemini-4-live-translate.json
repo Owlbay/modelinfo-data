@@ -49,7 +49,7 @@
     "status": "active",
     "release_date": "2026-12-02",
     "knowledge_cutoff": "2025-01",
-    "description": "Real-time speech-to-speech translation model on the Live API, supporting more than 70 languages.",
+    "description": "Gemini 4 Live Translate (gemini-4-live-translate) is a real-time speech-to-speech translation model on the Gemini Live API. It translates spoken conversations across more than 70 languages (4,900+ language pairs) and cuts initial wait time roughly in half compared to Gemini 3.5 Live Translate, starting in under two seconds.\nBy default, the model uses instant voice replication to mirror each speaker's tone, pacing, and pitch. You can instead select a preset voice from the extended voice library (over 2,000 preset voices) in speechConfig for a fixed output voice across long sessions. Voices created via the Voices API (POST /v1beta/voices) are not supported. Improved speaker echo handling also helps the model ignore its own translated audio on speakers and wearables.",
     "docs": "https://aistudio.google.com/docs/models/gemini-4-live-translate",
     "verified_at": "2026-12-04"
   },
@@ -67,14 +67,14 @@
   "aliases": [],
   "translations": {
     "zh": {
-      "description": "Live API 上的实时语音到语音翻译模型，支持 70 多种语言。"
+      "description": "Gemini 4 Live Translate（gemini-4-live-translate）是 Gemini Live API 上的实时语音到语音翻译模型。它可在 70 多种语言（4,900 多个语言对）之间翻译口语对话，与 Gemini 3.5 Live Translate 相比，初始等待时间缩短约一半，不到两秒即可开始输出。\n默认情况下，该模型使用即时声音复刻来还原每位说话者的语气、节奏和音高。你也可以在 speechConfig 中从扩展声音库（2,000 多种预设声音）中选择一种预设声音，让长会话中的输出声音保持固定。不支持通过 Voices API（POST /v1beta/voices）创建的声音。改进的扬声器回声处理还有助于模型在扬声器和可穿戴设备上忽略自己翻译出的音频。"
     }
   },
   "sources": [
     {
       "title": "Gemini 4 Live Translate | Gemini API",
       "url": "https://aistudio.google.com/docs/models/gemini-4-live-translate",
-      "retrieved_at": "2026-12-04"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Models | Gemini API",
@@ -115,16 +115,6 @@
       "title": "Gemini 4 Audio model card | Google DeepMind",
       "url": "https://deepmind.google/models/model-cards/gemini-4-audio/",
       "retrieved_at": "2026-12-04"
-    },
-    {
-      "title": "SDK support — @google/genai (api.sdk only)",
-      "url": "https://github.com/googleapis/js-genai",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/google (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/google",
-      "retrieved_at": "2026-10-13"
     },
     {
       "title": "Live translation with Gemini Live API",

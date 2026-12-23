@@ -41,8 +41,8 @@
     "status": "active",
     "release_date": "2026-05-20",
     "knowledge_cutoff": null,
-    "description": "Instruct model fine-tuned for Southeast Asian languages, distilled from Qwen3.5-397B-A17B, with a vision encoder.",
-    "docs": "https://docs.sea-lion.ai/guides/inferencing/api",
+    "description": "The Qwen-SEA-LION-v4.5-27B-IT sub-collection — comprising the standard high-fidelity model and its speed-optimized companion, the 27B-IT-SpecDecoder — is built upon the Qwen3.6-27B dense architecture, a 27-billion parameter model featuring a hybrid Linear and Full Attention design. To ensure deep domain adaptation, both models underwent extensive distillation from Qwen/Qwen3.5-397B-A17B on the updated aisingapore/SEA-Instruct-2602 dataset. This instills native multilingual and multicultural fluency across English and key SEA languages (Burmese, Indonesian, Filipino, Malay, Tamil, Thai, and Vietnamese), with the SpecDecoder variant specifically engineered to maximize throughput and minimize inference latency in production environments.",
+    "docs": "https://docs.sea-lion.ai/models/sea-lion-v4.5/qwen-sea-lion-v4.5",
     "verified_at": "2026-11-05"
   },
   "providers": [
@@ -61,19 +61,19 @@
   ],
   "translations": {
     "zh": {
-      "description": "针对东南亚语言微调的指令模型，由 Qwen3.5-397B-A17B 蒸馏而来，带有视觉编码器。"
+      "description": "Qwen-SEA-LION-v4.5-27B-IT 子集——包含标准高保真模型及其速度优化版本 27B-IT-SpecDecoder——基于 Qwen3.6-27B 稠密架构构建，这是一个 270 亿参数的模型，采用线性注意力与全注意力混合设计。为确保深度领域适配，两个模型都在更新后的 aisingapore/SEA-Instruct-2602 数据集上从 Qwen/Qwen3.5-397B-A17B 进行了大量蒸馏。这为英语和主要东南亚语言（缅甸语、印尼语、菲律宾语、马来语、泰米尔语、泰语和越南语）注入了原生的多语言和多文化流利度，其中 SpecDecoder 变体专门设计用于在生产环境中最大化吞吐量并最小化推理延迟。"
     }
   },
   "sources": [
     {
+      "title": "Qwen-SEA-LION-v4.5 | SEA-LION Docs",
+      "url": "https://docs.sea-lion.ai/models/sea-lion-v4.5/qwen-sea-lion-v4.5",
+      "retrieved_at": "2026-12-23"
+    },
+    {
       "title": "Inferencing API | SEA-LION Docs",
       "url": "https://docs.sea-lion.ai/guides/inferencing/api",
       "retrieved_at": "2026-10-11"
-    },
-    {
-      "title": "Qwen-SEA-LION-v4.5 | SEA-LION Docs",
-      "url": "https://docs.sea-lion.ai/models/sea-lion-v4.5/qwen-sea-lion-v4.5",
-      "retrieved_at": "2026-11-05"
     },
     {
       "title": "Hugging Face aisingapore/Qwen-SEA-LION-v4.5-27B-IT config.json (official org)",
@@ -84,21 +84,6 @@
       "title": "Introducing the SEA-LION v4.5 Suite | SEA-LION",
       "url": "https://sea-lion.ai/blog/introducing-the-sea-lion-v4-5-suite-agentic-power-and-speed/",
       "retrieved_at": "2026-10-11"
-    },
-    {
-      "title": "SDK support — openai (api.sdk only)",
-      "url": "https://github.com/openai/openai-node",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai-compatible (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/openai-compatible-providers",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/openai",
-      "retrieved_at": "2026-10-13"
     }
   ]
 }

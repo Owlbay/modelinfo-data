@@ -61,8 +61,8 @@
     "status": "active",
     "release_date": "2026-12-16",
     "knowledge_cutoff": null,
-    "description": "Real-time conversational model for voice and video sessions with configurable background reasoning.",
-    "docs": "https://aistudio.google.com/docs/models/gemini-live-1.md",
+    "description": "Gemini Live 1 (gemini-live-1) is Google's production real-time conversational audio and video model. It runs on both the Live Interactions API (WebRTC and WebSocket) and the existing Live API (BidiGenerateContent WebSocket).\nFast default mode (omit thinking_level or set minimal): Low-latency conversational voice turns across more than 70 languages and over 2,000 expressive preset voices.\nConfigurable reasoning (thinking_level set to low, medium, or high): Runs background reasoning for complex multi-step tasks and tool calling while speaking smooth progress narration.\nProduction reliability: Improved multi-step tool completion and voice consistency in long sessions compared with Gemini 4 Live.\nTwo transports: Connect directly from browsers and mobile apps over WebRTC on the Live Interactions API, or keep existing WebSocket and third-party partner integrations on BidiGenerateContent.",
+    "docs": "https://aistudio.google.com/docs/models/gemini-live-1",
     "verified_at": "2026-12-22"
   },
   "providers": [
@@ -97,18 +97,18 @@
   "aliases": [],
   "translations": {
     "zh": {
-      "description": "用于语音和视频会话的实时对话模型，支持配置后台推理强度。"
+      "description": "Gemini Live 1（gemini-live-1）是 Google 的生产级实时对话音频和视频模型。它既可在 Live Interactions API（WebRTC 和 WebSocket）上运行，也可在现有的 Live API（BidiGenerateContent WebSocket）上运行。\n快速默认模式（省略 thinking_level 或设为 minimal）：支持 70 多种语言和 2,000 多种富有表现力的预设声音，实现低延迟对话语音轮次。\n可配置推理（thinking_level 设为 low、medium 或 high）：为复杂的多步骤任务和工具调用运行后台推理，同时流畅地口头播报进展。\n生产级可靠性：与 Gemini 4 Live 相比，长会话中的多步骤工具完成情况和声音一致性有所改进。\n两种传输方式：通过 Live Interactions API 上的 WebRTC 从浏览器和移动应用直接连接，或在 BidiGenerateContent 上保留现有的 WebSocket 和第三方合作伙伴集成。"
     }
   },
   "sources": [
     {
-      "title": "Gemini API release notes: December 16, 2026 launch of Gemini Live 1",
-      "url": "https://aistudio.google.com/docs/changelog",
-      "retrieved_at": "2026-12-17"
+      "title": "Gemini Live 1: 131,072 input and 65,536 output tokens, paid text rates and implicit caching",
+      "url": "https://aistudio.google.com/docs/models/gemini-live-1",
+      "retrieved_at": "2026-12-23"
     },
     {
-      "title": "Gemini Live 1: 131,072 input and 65,536 output tokens, paid text rates and implicit caching",
-      "url": "https://aistudio.google.com/docs/models/gemini-live-1.md",
+      "title": "Gemini API release notes: December 16, 2026 launch of Gemini Live 1",
+      "url": "https://aistudio.google.com/docs/changelog",
       "retrieved_at": "2026-12-17"
     },
     {
@@ -139,11 +139,6 @@
     {
       "title": "Gemini Live 1 - Model Card",
       "url": "https://deepmind.google/models/model-cards/gemini-live-1/",
-      "retrieved_at": "2026-12-22"
-    },
-    {
-      "title": "Gemini Live 1",
-      "url": "https://aistudio.google.com/docs/models/gemini-live-1",
       "retrieved_at": "2026-12-22"
     }
   ]

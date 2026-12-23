@@ -46,7 +46,7 @@
     "status": "preview",
     "release_date": "2026-10-19",
     "knowledge_cutoff": null,
-    "description": "Clairic is Cloudflare's preview extraction model, a System One model that returns typed values instead of generated text: given a state and a schema of typed fields (text spans, numbers, dates, durations, lists, estimates, forecasts), it answers each field in one pass with p_null and a confidence score. It reads text plus up to 32 images or PDF pages; output tokens are not billed.",
+    "description": "Clairic is a System One-style model that can extract, compute, estimate, and forecast values from inputs. It is strongly typed and outputs confidence scores and probabilities against its outputs. This model is in preview from the Cloudflare Workers AI team.",
     "docs": "https://developers.cloudflare.com/workers-ai/models/clairic/",
     "verified_at": "2026-12-12"
   },
@@ -64,14 +64,14 @@
   "aliases": [],
   "translations": {
     "zh": {
-      "description": "Clairic 是 Cloudflare 的预览版抽取模型，属于 System One 模型，返回类型化取值而不是生成文本：输入状态与类型化字段 schema（文本片段、数字、日期、时长、列表、估计、预测），单次读取后为每个字段给出取值、p_null 与置信度。可读取文本及最多 32 张图片或 PDF 页，输出 Token 不计费。"
+      "description": "Clairic 是一款 System One 风格的模型，可从输入中提取、计算、估计和预测数值。它是强类型的，并对其输出给出置信度分数和概率。该模型处于 Cloudflare Workers AI 团队的预览阶段。"
     }
   },
   "sources": [
     {
       "title": "clairic | Workers AI models（@cf/cloudflare/clairic：Context Window 65,536 tokens，$0.24 per M input tokens，output 不计费，images/documents 最多 32）| Cloudflare Docs",
       "url": "https://developers.cloudflare.com/workers-ai/models/clairic/",
-      "retrieved_at": "2026-12-12"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Pricing（@cf/cloudflare/clairic $0.240、@cf/cloudflare/clairic-flash $0.100 per M input tokens）| Workers AI",

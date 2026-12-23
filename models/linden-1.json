@@ -49,8 +49,8 @@
     "status": "active",
     "release_date": "2026-09-17",
     "knowledge_cutoff": null,
-    "description": "Speechmatics model powering Agent STT, returning speaker-attributed turn-based segments for voice agents.",
-    "docs": "https://docs.speechmatics.com/speech-to-text/models",
+    "description": "Linden 1 is the model powering Agent STT. It returns transcription as speaker-attributed segments, with turn messages, rather than a running word stream, so the output is ready to pass to an LLM.",
+    "docs": "https://docs.speechmatics.com/speech-to-text/models#linden-1",
     "verified_at": "2026-12-23"
   },
   "providers": [
@@ -67,14 +67,14 @@
   "aliases": [],
   "translations": {
     "zh": {
-      "description": "驱动 Agent STT 的 Speechmatics 模型，为语音智能体返回带说话人归属的按轮次分段结果。"
+      "description": "Linden 1 是驱动 Agent STT 的模型。它以带说话人归属的片段和话轮消息返回转写结果，而非连续的单词流，因此输出可直接传给 LLM。"
     }
   },
   "sources": [
     {
       "title": "Models | Speechmatics Docs",
-      "url": "https://docs.speechmatics.com/speech-to-text/models",
-      "retrieved_at": "2026-12-22"
+      "url": "https://docs.speechmatics.com/speech-to-text/models#linden-1",
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Pricing | Speechmatics",
@@ -90,11 +90,6 @@
       "title": "Introducing Agent STT: built for the words that cost you the call | Speechmatics",
       "url": "https://www.speechmatics.com/company/articles-and-news/meet-agent-stt-powered-by-linden-1-fast-accurate-speech-recognition",
       "retrieved_at": "2026-10-11"
-    },
-    {
-      "title": "SDK support — @speechmatics/real-time-client (api.sdk only)",
-      "url": "https://github.com/speechmatics/speechmatics-js-sdk",
-      "retrieved_at": "2026-10-13"
     },
     {
       "title": "Agent STT API Reference",

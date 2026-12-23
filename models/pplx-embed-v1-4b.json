@@ -48,8 +48,8 @@
     "status": "active",
     "release_date": "2026-02-26",
     "knowledge_cutoff": null,
-    "description": "Perplexity standard text embedding model, 2560 dimensions, for independent texts and queries.",
-    "docs": "https://docs.perplexity.ai/docs/embeddings/quickstart",
+    "description": "pplx-embed-v1-0.6b and pplx-embed-v1-4b use POST /v1/embeddings to embed independent texts.",
+    "docs": "https://docs.perplexity.ai/docs/embeddings/contextualized-embeddings#v1-models",
     "verified_at": "2026-10-11"
   },
   "providers": [
@@ -66,10 +66,15 @@
   "aliases": [],
   "translations": {
     "zh": {
-      "description": "Perplexity 标准文本向量模型，2560 维，用于独立的文本和查询。"
+      "description": "pplx-embed-v1-0.6b 和 pplx-embed-v1-4b 使用 POST /v1/embeddings 嵌入相互独立的文本。"
     }
   },
   "sources": [
+    {
+      "title": "Embeddings — v1 Models — Perplexity Docs",
+      "url": "https://docs.perplexity.ai/docs/embeddings/contextualized-embeddings#v1-models",
+      "retrieved_at": "2026-12-23"
+    },
     {
       "title": "Embeddings API | Perplexity Docs",
       "url": "https://docs.perplexity.ai/docs/embeddings/quickstart",
@@ -94,26 +99,6 @@
       "title": "Introducing pplx-embed | Perplexity API Platform Forum",
       "url": "https://community.perplexity.ai/t/introducing-pplx-embed-state-of-the-art-embedding-models-for-web-scale-retrieval/4732",
       "retrieved_at": "2026-10-11"
-    },
-    {
-      "title": "SDK support — @ai-sdk/perplexity (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/perplexity",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — openai (api.sdk only)",
-      "url": "https://github.com/openai/openai-node",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai-compatible (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/openai-compatible-providers",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/openai",
-      "retrieved_at": "2026-10-13"
     }
   ]
 }

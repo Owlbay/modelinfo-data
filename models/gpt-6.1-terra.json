@@ -66,7 +66,7 @@
     "status": "active",
     "release_date": "2026-10-26",
     "knowledge_cutoff": "2026-06-01",
-    "description": "A fast, efficient model for visual reasoning, precise computer use, and clear, natural writing. reasoning.effort accepts none, low, medium (default), high, xhigh, or max. Tool calling requires the Responses API. The recorded price is the standard short-context rate: $1 per 1M input tokens, $0.05 per 1M cached input tokens, $1.25 per 1M cache-write tokens for 30-minute retention, and $5 per 1M output tokens. Standard 12-hour cache writes are $2.50 per 1M tokens. When input exceeds 272K tokens, the full request uses the long-context standard rates: $2 input, $7.50 output, $0.10 cached input, $2.50 for a 30-minute cache write, and $5 for a 12-hour cache write. Batch and Flex are 50% lower, regional processing adds 10%, and fast mode is 2× standard; those rates are not recorded.",
+    "description": "A fast, efficient model for visual reasoning, precise computer use, and clear, natural writing.\nUse GPT-6.1 Terra to match product photos to catalog entries, interpret technical drawings, act on application screens, or draft and revise text.",
     "docs": "https://developers.openai.com/api/docs/models/gpt-6.1-terra",
     "verified_at": "2026-11-06"
   },
@@ -125,14 +125,14 @@
   "aliases": [],
   "translations": {
     "zh": {
-      "description": "面向视觉推理、精确计算机操作和自然写作的快速模型。reasoning.effort 可取 none、low、medium（默认）、high、xhigh 或 max。工具调用需要 Responses API。记录的是标准短上下文价格：输入每百万 tokens 1 美元，缓存输入 0.05 美元，30 分钟缓存写入 1.25 美元，输出 5 美元。标准 12 小时缓存写入为每百万 tokens 2.50 美元。输入超过 272K tokens 时，整次请求按长上下文标准价计费：输入 2 美元、输出 7.50 美元、缓存输入 0.10 美元、30 分钟缓存写入 2.50 美元、12 小时缓存写入 5 美元。Batch 与 Flex 低 50%，区域处理加 10%，快速模式为标准价的 2 倍；这些价格不记录。"
+      "description": "一款快速、高效的模型，适用于视觉推理、精准的计算机操作，以及清晰自然的写作。\n使用 GPT-6.1 Terra 将产品照片与目录条目匹配、解读技术图纸、在应用界面上执行操作，或起草和修改文本。"
     }
   },
   "sources": [
     {
       "title": "GPT-6.1 Terra | OpenAI API",
       "url": "https://developers.openai.com/api/docs/models/gpt-6.1-terra",
-      "retrieved_at": "2026-12-22"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Pricing | OpenAI API",
@@ -148,26 +148,6 @@
       "title": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra | OpenAI Deployment Safety Hub",
       "url": "https://deploymentsafety.openai.com/gpt-6-1-terra",
       "retrieved_at": "2026-10-27"
-    },
-    {
-      "title": "models.dev — OpenAI provider npm @ai-sdk/openai; gpt-6.1-terra (api.sdk only)",
-      "url": "https://github.com/anomalyco/models.dev/blob/dev/providers/openai/models/gpt-6.1-terra.toml",
-      "retrieved_at": "2026-11-04"
-    },
-    {
-      "title": "SDK support — openai (api.sdk only)",
-      "url": "https://github.com/openai/openai-node",
-      "retrieved_at": "2026-11-04"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/openai",
-      "retrieved_at": "2026-11-04"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai-compatible (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/openai-compatible-providers",
-      "retrieved_at": "2026-11-04"
     },
     {
       "title": "Foundry Models sold by Azure - Microsoft Foundry | Microsoft Learn",

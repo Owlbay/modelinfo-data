@@ -46,7 +46,7 @@
     "status": "active",
     "release_date": "2026-10-21",
     "knowledge_cutoff": null,
-    "description": "Rerank 5 Pro ranks documents against a query. The docs state a context length of 32,768 tokens for the query and documents combined. The launch post prices the API at $0.05 per 1M tokens. No cached-token price, separate input cap, or output cap is published.",
+    "description": "Our highest-quality reranker. A multilingual model that allows for re-ranking English and non-english documents and semi-structured data (JSON). This is better suited for complex, reasoning-heavy queries and long or domain-specific documents than its fast variant. Supports Context Focus and calibrated relevance scores.",
     "docs": "https://docs.cohere.com/docs/rerank",
     "verified_at": "2026-11-04"
   },
@@ -64,34 +64,19 @@
   "aliases": [],
   "translations": {
     "zh": {
-      "description": "Rerank 5 Pro 按查询对文档排序。文档写明查询与文档合计的上下文长度为 32,768 tokens。发布说明中的 API 价格为每百万 tokens 0.05 美元。页面没有给出缓存价、单独的输入上限或输出上限。"
+      "description": "我们质量最高的重排序器。一款可对英语和非英语文档及半结构化数据（JSON）进行重排序的多语言模型。与 fast 版本相比，它更适合复杂的、重推理的查询以及长文档或特定领域文档。支持 Context Focus 和校准的相关性分数。"
     }
   },
   "sources": [
     {
+      "title": "Rerank | Cohere Docs",
+      "url": "https://docs.cohere.com/docs/rerank",
+      "retrieved_at": "2026-12-23"
+    },
+    {
       "title": "Rerank 5 | Cohere",
       "url": "https://cohere.com/blog/rerank-5",
       "retrieved_at": "2026-10-27"
-    },
-    {
-      "title": "Rerank | Cohere Docs",
-      "url": "https://docs.cohere.com/docs/rerank",
-      "retrieved_at": "2026-10-27"
-    },
-    {
-      "title": "SDK support — cohere-ai (api.sdk only; RerankRelevantSpans names rerank-v5.0-pro)",
-      "url": "https://github.com/cohere-ai/cohere-typescript",
-      "retrieved_at": "2026-11-04"
-    },
-    {
-      "title": "SDK support — @ai-sdk/cohere (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/cohere",
-      "retrieved_at": "2026-11-04"
-    },
-    {
-      "title": "cohere-ai/cohere-developer-experience — Announcing Cohere's Rerank 5 Models (rerank-v5.0-pro / rerank-v5.0-fast via the Rerank API) | Cohere Docs source (official GitHub)",
-      "url": "https://github.com/cohere-ai/cohere-developer-experience/blob/main/fern/pages/changelog/2026-10-21-rerank-v5.mdx",
-      "retrieved_at": "2026-11-04"
     },
     {
       "title": "Announcing Cohere's Rerank 5 Models | Cohere Docs",

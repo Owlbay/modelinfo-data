@@ -37,7 +37,7 @@
     "status": "active",
     "release_date": "2026-11-24",
     "knowledge_cutoff": null,
-    "description": "Healthcare model configuration of GPT-6.2 Astra for the Responses API, pairing the model with a harness tailored to clinical questions; when the model uses web search, it searches a dedicated index of medical sources. Available to API organizations; processing PHI requires a BAA with OpenAI. The pricing page lists only promotional pricing ($8 input / $0.40 cached input / $10 30m cache write / $40 output per 1M tokens for short context), available at least through December 31, 2026; no standard price is published, so prices are left empty.",
+    "description": "Healthcare model configurations tailor OpenAI’s models for healthcare use cases. They combine healthcare-specific instructions with trusted clinical search to support clinical research and evidence synthesis.\nWhen web search is enabled, healthcare model configurations can search a dedicated healthcare index. Developers can use these configurations to build applications that answer clinical questions, compare findings across studies, and summarize medical evidence with citations.",
     "docs": "https://help.openai.com/en/articles/20001656-healthcare-model-configurations-in-the-openai-api",
     "verified_at": "2026-12-01"
   },
@@ -55,10 +55,15 @@
   "aliases": [],
   "translations": {
     "zh": {
-      "description": "GPT-6.2 Astra 的医疗模型配置，供 Responses API 使用，将模型与面向临床问题的 harness 搭配；模型使用网页搜索时会检索专用的医学来源索引。对 API 组织开放；处理受保护健康信息（PHI）需与 OpenAI 签署 BAA。价格页只列出促销价（短上下文每百万 Token 输入 $8、缓存输入 $0.40、30 分钟缓存写入 $10、输出 $40），至少持续到 2026 年 12 月 31 日；未公布标准价，因此价格留空。"
+      "description": "医疗保健模型配置（Healthcare model configurations）针对医疗保健使用场景定制 OpenAI 的模型。它们将医疗保健专用指令与可信的临床搜索相结合，以支持临床研究和证据综合。\n启用网页搜索后，医疗保健模型配置可以搜索专用的医疗保健索引。开发者可以使用这些配置构建应用，用于回答临床问题、比较不同研究的发现，并附引用总结医学证据。"
     }
   },
   "sources": [
+    {
+      "title": "Healthcare model configurations in the OpenAI API（对 API 组织开放、Responses API 调用、需开启 web search、PHI 需 BAA）| OpenAI Help Center",
+      "url": "https://help.openai.com/en/articles/20001656-healthcare-model-configurations-in-the-openai-api",
+      "retrieved_at": "2026-12-23"
+    },
     {
       "title": "Changelog（Nov 24, 2026：Healthcare model configurations for the Responses API · gpt-6.2-astra-healthcare · v1/responses）| OpenAI API",
       "url": "https://developers.openai.com/api/docs/changelog",
@@ -68,11 +73,6 @@
       "title": "Pricing（Specialized models · Healthcare model configurations：gpt-6.2-astra-healthcare 仅列促销价，至少持续到 2026-12-31）| OpenAI API",
       "url": "https://developers.openai.com/api/docs/pricing#healthcare-model-configurations",
       "retrieved_at": "2026-12-22"
-    },
-    {
-      "title": "Healthcare model configurations in the OpenAI API（对 API 组织开放、Responses API 调用、需开启 web search、PHI 需 BAA）| OpenAI Help Center",
-      "url": "https://help.openai.com/en/articles/20001656-healthcare-model-configurations-in-the-openai-api",
-      "retrieved_at": "2026-12-01"
     },
     {
       "title": "More ways to move care forward with ChatGPT for Healthcare（2026-11-16 公告，未给出 API 模型 ID）| OpenAI",

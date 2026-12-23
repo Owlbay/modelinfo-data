@@ -45,7 +45,7 @@
     "status": "deprecated",
     "release_date": "2024-02-17",
     "knowledge_cutoff": null,
-    "description": "Improved ColBERT with 8K-token length for embedding and reranking tasks",
+    "description": "jina-colbert-v1-en is a 137M-parameter English late-interaction retrieval model that produces token-level embeddings (128-dimensional per token) instead of a single document vector. This enables cross-encoder quality with bi-encoder efficiency: documents are indexed once, and relevance scoring happens at query time via max-pooling and summation across token pairs. It supports 8,192-token documents and was the first Jina model to bring ColBERT-style retrieval to production.",
     "docs": "https://jina.ai/models/jina-colbert-v1-en/",
     "verified_at": "2026-11-27"
   },
@@ -62,6 +62,11 @@
     }
   ],
   "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "jina-colbert-v1-en 是一款 137M 参数的英语后期交互检索模型，生成 token 级嵌入（每个 token 128 维），而不是单个文档向量。这以双编码器的效率实现了交叉编码器的质量：文档只需索引一次，相关性打分在查询时通过对 token 对做最大池化和求和完成。它支持 8,192 token 的文档，是首个将 ColBERT 式检索带入生产的 Jina 模型。"
+    }
+  },
   "sources": [
     {
       "title": "jina-colbert-v1-en | Jina AI（This model is deprecated by newer models：jina-colbert-v2）",

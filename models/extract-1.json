@@ -50,7 +50,7 @@
     "status": "active",
     "release_date": null,
     "knowledge_cutoff": null,
-    "description": "Task-specific small model that extracts entities defined by a JSON schema, returning each match with a confidence score and surrounding context, through the OpenAI-compatible chat completions API; extract always points to the latest version. Output is free; image input is $0.15 per million tokens.",
+    "description": "The model runs Named Entity Recognition over the text. Unlike standard NER, you define the entity types in plain English - each property name becomes an entity type and its description is the search criteria - and each match comes back with a confidence score and surrounding context.",
     "docs": "https://docs.scaledown.ai/api-reference/extract",
     "verified_at": "2026-10-28"
   },
@@ -70,14 +70,14 @@
   ],
   "translations": {
     "zh": {
-      "description": "按 JSON Schema 定义的字段抽取实体的专用小模型，每个结果附置信度与上下文，通过兼容 OpenAI 的 Chat Completions 接口调用；extract 始终指向最新版本。输出不收费；图片输入为每百万 tokens 0.15 美元。"
+      "description": "该模型对文本执行命名实体识别。与标准 NER 不同，您用通俗英语定义实体类型——每个属性名成为一个实体类型，其 description 即搜索条件——每个匹配项都会附带置信度分数和周围上下文返回。"
     }
   },
   "sources": [
     {
       "title": "Extract（model extract-1 / extract，response_format JSON Schema，支持 JPEG、PNG、TIFF、PDF 文件输入）| ScaleDown Docs",
       "url": "https://docs.scaledown.ai/api-reference/extract",
-      "retrieved_at": "2026-10-28"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Extract overview | ScaleDown Docs",

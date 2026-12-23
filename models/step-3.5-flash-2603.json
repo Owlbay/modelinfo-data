@@ -66,7 +66,7 @@
     "status": "active",
     "release_date": null,
     "knowledge_cutoff": null,
-    "description": "Step 3.5 Flash tuned for high-frequency agent workloads, with a low-reasoning mode.",
+    "description": "Agent-optimized version: tuned from step-3.5-flash for high-frequency agent scenarios. Better token efficiency and faster inference, with an optional low-reasoning mode that significantly reduces token consumption. Improved compatibility with coding workflows and agent frameworks. Supports the reasoning_effort field (low / high).",
     "docs": "https://platform.stepfun.ai/docs/en/guides/models/step-3.5-flash",
     "verified_at": "2026-10-11"
   },
@@ -85,10 +85,15 @@
   "aliases": [],
   "translations": {
     "zh": {
-      "description": "针对高频智能体工作负载调优的 Step 3.5 Flash，带有低推理模式。"
+      "description": "Agent 优化版本：基于 step-3.5-flash 针对高频 Agent 场景调优。token 效率更高、推理更快，并提供可选的低推理模式，可显著降低 token 消耗。改进了与编程工作流和智能体框架的兼容性。支持 reasoning_effort 字段（low / high）。"
     }
   },
   "sources": [
+    {
+      "title": "Step 3.5 Flash | StepFun Documentation",
+      "url": "https://platform.stepfun.ai/docs/en/guides/models/step-3.5-flash",
+      "retrieved_at": "2026-12-23"
+    },
     {
       "title": "Step Platform pricing | StepFun Documentation",
       "url": "https://platform.stepfun.ai/docs/en/guides/pricing/details",
@@ -105,44 +110,9 @@
       "retrieved_at": "2026-10-10"
     },
     {
-      "title": "Step 3.5 Flash | StepFun Documentation",
-      "url": "https://platform.stepfun.ai/docs/en/guides/models/step-3.5-flash",
-      "retrieved_at": "2026-10-10"
-    },
-    {
       "title": "Messages API | StepFun Documentation",
       "url": "https://platform.stepfun.ai/docs/en/api-reference/chat/messages-create",
       "retrieved_at": "2026-10-11"
-    },
-    {
-      "title": "models.dev — SDK npm mapping (api.sdk only)",
-      "url": "https://models.dev/api.json",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — openai (api.sdk only)",
-      "url": "https://github.com/openai/openai-node",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai-compatible (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/openai-compatible-providers",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/openai",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @anthropic-ai/sdk (api.sdk only)",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/anthropic (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/anthropic",
-      "retrieved_at": "2026-10-13"
     },
     {
       "title": "JSON Mode 与 JSON Schema 结构化输出",

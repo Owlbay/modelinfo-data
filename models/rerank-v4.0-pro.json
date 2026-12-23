@@ -46,8 +46,8 @@
     "status": "active",
     "release_date": "2025-12-11",
     "knowledge_cutoff": null,
-    "description": "Multilingual reranker for English and non-English documents and JSON with best quality for complex use cases.",
-    "docs": "https://docs.cohere.com/docs/rerank-overview",
+    "description": "A multilingual model that allows for re-ranking English and non-english documents and semi-structured data (JSON). This is better suited for state-of-the-art quality and complex use-cases than its fast variant.",
+    "docs": "https://docs.cohere.com/docs/rerank",
     "verified_at": "2026-12-22"
   },
   "providers": [
@@ -73,10 +73,15 @@
   "aliases": [],
   "translations": {
     "zh": {
-      "description": "面向英文及非英文文档和 JSON 的多语言重排模型，在复杂场景下质量最佳。"
+      "description": "可对英语和非英语文档及半结构化数据（JSON）进行重排序的多语言模型。与 fast 版本相比，它更适合追求最先进质量和复杂用例。"
     }
   },
   "sources": [
+    {
+      "title": "Cohere Rerank — Cohere Docs",
+      "url": "https://docs.cohere.com/docs/rerank",
+      "retrieved_at": "2026-12-23"
+    },
     {
       "title": "Rerank v4.0 Pro | Cohere Docs",
       "url": "https://docs.cohere.com/docs/rerank-overview",
@@ -101,21 +106,6 @@
       "title": "Cohere Pricing",
       "url": "https://cohere.com/pricing",
       "retrieved_at": "2026-10-11"
-    },
-    {
-      "title": "SDK support — cohere-ai (api.sdk only)",
-      "url": "https://github.com/cohere-ai/cohere-typescript",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/cohere (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/cohere",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "Azure/azureml-examples — rerank-cohere-client.ipynb (official Microsoft GitHub; base_url https://<endpoint>.services.ai.azure.com/providers/cohere/, route /v2/rerank, model Cohere-rerank-v4.0-fast / Cohere-rerank-v4.0-pro)",
-      "url": "https://github.com/Azure/azureml-examples/blob/main/sdk/python/foundation-models/cohere/rerank-cohere-client.ipynb",
-      "retrieved_at": "2026-11-04"
     },
     {
       "title": "Foundry Models sold by Azure (Cohere-rerank-v4.0-pro) | Microsoft Learn",

@@ -50,7 +50,7 @@
     "status": "active",
     "release_date": "2026-11-11",
     "knowledge_cutoff": null,
-    "description": "Gemini Decision 1 is a specialized multimodal model built for the Decisions API.",
+    "description": "Gemini Decision 1 is a specialized multimodal model built for the Decisions API. It evaluates typed questions over text, images, video, audio, and PDFs in a single prefill pass and returns calibrated outcome probabilities with zero output tokens.\nUse Gemini Decision 1 for request routing, policy checks across many rules at once, candidate scoring against a rubric, tool selection, and low-latency classification over live media streams. A single request can evaluate up to 1,000 independent questions over shared input up to 262,144 tokens:\nYes/no: Returns a calibrated probability from 0.01 to 0.99 and a confidence score.\nSingle-select: Evaluates 2 to 255 options and returns the top option, per-option probabilities, and confidence.\nRubric rating: Evaluates 2 to 255 ordered rubric levels and returns the probability-weighted expected score, per-level probabilities, and confidence.",
     "docs": "https://aistudio.google.com/docs/models/gemini-decision-1",
     "verified_at": "2026-12-04"
   },
@@ -68,14 +68,14 @@
   "aliases": [],
   "translations": {
     "zh": {
-      "description": "Gemini Decision 1 是为 Decisions API 打造的专用多模态模型。"
+      "description": "Gemini Decision 1 是一款专为 Decisions API 构建的专用多模态模型。它在单次预填充过程中对文本、图像、视频、音频和 PDF 评估类型化问题，并以零输出 token 返回经过校准的结果概率。\n将 Gemini Decision 1 用于请求路由、一次性对多条规则进行策略检查、按评分标准给候选项打分、工具选择，以及对实时媒体流进行低延迟分类。单个请求可针对最多 262,144 token 的共享输入评估最多 1,000 个独立问题：\n是/否：返回 0.01 到 0.99 的校准概率和置信度分数。\n单选：评估 2 到 255 个选项，返回排名第一的选项、各选项概率和置信度。\n量表评分：评估 2 到 255 个有序量表等级，返回按概率加权的期望分数、各等级概率和置信度。"
     }
   },
   "sources": [
     {
       "title": "Gemini Decision 1: model code gemini-decision-1, input token limit 262,144, output 0, text/image/video/audio/PDF input, thinking not supported",
-      "url": "https://aistudio.google.com/docs/models/gemini-decision-1.md",
-      "retrieved_at": "2026-12-04"
+      "url": "https://aistudio.google.com/docs/models/gemini-decision-1",
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Decisions API guide: Gemini Developer API (v1beta) with Gemini Decision 1 only; 262,144-token context window; google-genai / @google/genai",

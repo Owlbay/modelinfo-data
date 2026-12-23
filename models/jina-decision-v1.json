@@ -43,7 +43,7 @@
     "status": "preview",
     "release_date": "2026-12-15",
     "knowledge_cutoff": null,
-    "description": "Typed decisions in one pass with a probability for every option",
+    "description": "jina-decision-v1 is a 25.2B-parameter Mixture-of-Experts decision model with 3.8B active parameters per token, built on Gemma 4 26B-A4B. Given a text or JSON state, a question, and caller-supplied options, it returns a typed decision in one forward pass: a choice among 2 to 255 options, a yes-or-no probability (noul), or a score on an ordered scale of 2 to 10 levels. It emits a probability for every option and no generated text, so the output needs no parsing and supports thresholds for acting or escalating.",
     "docs": "https://jina.ai/models/jina-decision-v1",
     "verified_at": "2026-12-22"
   },
@@ -61,14 +61,14 @@
   "aliases": [],
   "translations": {
     "zh": {
-      "description": "一次前向计算给出类型化决策，并为每个选项返回概率。"
+      "description": "jina-decision-v1 是一款 25.2B 参数的专家混合（Mixture-of-Experts）决策模型，每个 token 激活 3.8B 参数，基于 Gemma 4 26B-A4B 构建。给定文本或 JSON 状态、一个问题和调用方提供的选项，它在一次前向传播中返回类型化的决策：在 2 到 255 个选项中做出选择、是或否的概率（noul），或 2 到 10 级有序量表上的分数。它为每个选项给出概率且不生成文本，因此输出无需解析，并支持设置执行或升级处理的阈值。"
     }
   },
   "sources": [
     {
       "title": "jina-decision-v1 | Jina AI",
-      "url": "https://jina.ai/models/jina-decision-v1/",
-      "retrieved_at": "2026-12-22"
+      "url": "https://jina.ai/models/jina-decision-v1",
+      "retrieved_at": "2026-12-23"
     }
   ]
 }

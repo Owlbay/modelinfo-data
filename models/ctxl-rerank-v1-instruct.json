@@ -36,7 +36,7 @@
     "status": "active",
     "release_date": "2025-03-11",
     "knowledge_cutoff": null,
-    "description": "First instruction-following reranker from Contextual AI; ranks by relevance first and by custom instructions second.",
+    "description": "Rank a list of documents according to their relevance to a query primarily and your custom instructions secondarily. We evaluated the model on instructions for recency, document type, source, and metadata, and it can generalize to other instructions as well. The reranker supports multilinguality.",
     "docs": "https://docs.contextual.ai/api-reference/rerank/rerank",
     "verified_at": "2026-10-11"
   },
@@ -54,24 +54,19 @@
   "aliases": [],
   "translations": {
     "zh": {
-      "description": "Contextual AI 首个遵循指令的重排模型；先按相关性排序，再按自定义指令排序。"
+      "description": "主要根据文档与查询的相关性、其次根据您的自定义指令，对文档列表进行排序。我们在关于时效性、文档类型、来源和元数据的指令上评估过该模型，它也能推广到其他指令。该重排序器支持多语言。"
     }
   },
   "sources": [
     {
       "title": "Rerank | Contextual AI Docs",
       "url": "https://docs.contextual.ai/api-reference/rerank/rerank",
-      "retrieved_at": "2026-10-11"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "2025 Release Updates | Contextual AI Docs",
       "url": "https://docs.contextual.ai/release-notes/2025",
       "retrieved_at": "2026-10-11"
-    },
-    {
-      "title": "SDK support — contextual-client (api.sdk only)",
-      "url": "https://github.com/ContextualAI/contextual-client-node",
-      "retrieved_at": "2026-10-13"
     }
   ]
 }

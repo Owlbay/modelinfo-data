@@ -36,7 +36,7 @@
     "status": "active",
     "release_date": "2026-07-27",
     "knowledge_cutoff": null,
-    "description": "Listwise reranker that reads the whole candidate set at once and follows natural-language instructions; default reranker in Mixedbread Search.",
+    "description": "It delivers gpt-5.6-sol-level ranking quality with substantially improved latency over mxbai-rerank-v3-listwise. It is excellent at complex tasks like recency-aware ranking, source-priority resolution, and multi-step composite instructions, compared with leading LLMs and pointwise rerankers.",
     "docs": "https://www.mixedbread.com/blog/mxbai-rerank-v3-1-listwise",
     "verified_at": "2026-10-11"
   },
@@ -56,14 +56,14 @@
   ],
   "translations": {
     "zh": {
-      "description": "列表式重排模型，一次读取整个候选集并遵循自然语言指令；是 Mixedbread Search 的默认重排模型。"
+      "description": "与 mxbai-rerank-v3-listwise 相比，它在提供 gpt-5.6-sol 级别排序质量的同时大幅降低了延迟。与领先的 LLM 和逐点重排序器相比，它擅长时效性感知排序、来源优先级判定和多步组合指令等复杂任务。"
     }
   },
   "sources": [
     {
       "title": "mxbai-rerank-v3.1-listwise | Mixedbread Blog",
       "url": "https://www.mixedbread.com/blog/mxbai-rerank-v3-1-listwise",
-      "retrieved_at": "2026-10-11"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Reranking | Mixedbread Docs",
@@ -74,11 +74,6 @@
       "title": "Changelog | Mixedbread Docs",
       "url": "https://www.mixedbread.com/docs/changelog",
       "retrieved_at": "2026-10-11"
-    },
-    {
-      "title": "SDK support — @mixedbread/sdk (api.sdk only)",
-      "url": "https://github.com/mixedbread-ai/mixedbread-ts",
-      "retrieved_at": "2026-10-13"
     }
   ]
 }

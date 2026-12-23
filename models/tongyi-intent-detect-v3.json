@@ -57,8 +57,8 @@
     "status": "active",
     "release_date": "2024-12-12",
     "knowledge_cutoff": null,
-    "description": "Intent detection and slot filling model returning API intents and slot parameters as JSON.",
-    "docs": "https://help.aliyun.com/zh/model-studio/tongyi-intent-detect-v3",
+    "description": "Intent Detection and Slot Filling model for dialogue systems, enabling joint prediction of API-based intents and slot parameters in a single output, returning standardized JSON results with multiple API commands and filled slots.",
+    "docs": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/tongyi-intent-detect-v3",
     "verified_at": "2026-12-16"
   },
   "providers": [
@@ -75,10 +75,15 @@
   "aliases": [],
   "translations": {
     "zh": {
-      "description": "意图识别与槽位填充模型，以 JSON 返回 API 意图和槽位参数。"
+      "description": "意图识别和槽位填充是对话系统中的基础任务。本模型实现了一个基于 API的意图（intent）和槽位参数（slots）联合预测。在一次模型输出中，同时完成多个指令API的返回和槽位参数的填充。返回的结果为标准json格式。"
     }
   },
   "sources": [
+    {
+      "title": "tongyi-intent-detect-v3 | Alibaba Cloud Model Studio",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/tongyi-intent-detect-v3",
+      "retrieved_at": "2026-12-23"
+    },
     {
       "title": "tongyi-intent-detect-v3 | 大模型服务平台百炼",
       "url": "https://help.aliyun.com/zh/model-studio/tongyi-intent-detect-v3",
@@ -103,36 +108,6 @@
       "title": "OpenAI compatible Chat | Alibaba Cloud",
       "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-api-via-openai-chat-completions",
       "retrieved_at": "2026-10-11"
-    },
-    {
-      "title": "SDK support — @ai-sdk/alibaba (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/alibaba",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — openai (api.sdk only)",
-      "url": "https://github.com/openai/openai-node",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai-compatible (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/openai-compatible-providers",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/openai",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — dashscope-sdk-official (api.sdk only)",
-      "url": "https://github.com/dashscope/dashscope-sdk-nodejs",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "tongyi-intent-detect-v3 | Alibaba Cloud Model Studio",
-      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/tongyi-intent-detect-v3",
-      "retrieved_at": "2026-10-30"
     },
     {
       "title": "Alibaba Cloud Model Studio model prices",

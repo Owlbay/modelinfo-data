@@ -59,7 +59,7 @@
     "status": "preview",
     "release_date": "2026-10-20",
     "knowledge_cutoff": null,
-    "description": "Public-preview realtime transcription model for a single WebSocket session, with configurable latency from 80 ms to 2,400 ms, end-of-turn detection, context biasing, and speaker diarization. Input is audio and output is text. The model card does not list a context length.",
+    "description": "A realtime transcription model built for agentic use-cases, delivering high-quality transcriptions at sub-500ms latency across 40+ languages.",
     "docs": "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-3-0",
     "verified_at": "2026-12-22"
   },
@@ -81,14 +81,14 @@
   ],
   "translations": {
     "zh": {
-      "description": "公开预览的实时转写模型，在单条 WebSocket 会话中提供 80 ms 到 2,400 ms 的可配置延迟、话轮检测、上下文偏置和说话人分离。输入为音频，输出为文本。模型卡未列出上下文长度。"
+      "description": "面向智能体用例打造的实时转写模型，在 40 多种语言上以低于 500 ms 的延迟提供高质量转写。"
     }
   },
   "sources": [
     {
       "title": "Voxtral Mini Transcribe Realtime 3 | Mistral Docs",
       "url": "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-3-0",
-      "retrieved_at": "2026-10-22"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Realtime transcription | Mistral Docs",
@@ -104,16 +104,6 @@
       "title": "Migrate from Voxtral 2 | Mistral Docs",
       "url": "https://docs.mistral.ai/studio/audio/migrate-from-voxtral-2",
       "retrieved_at": "2026-10-22"
-    },
-    {
-      "title": "SDK support — @ai-sdk/mistral (api.sdk only; vercel/ai packages/mistral model options list the Voxtral 3 IDs)",
-      "url": "https://github.com/vercel/ai/blob/main/packages/mistral/src/mistral-transcription-model-options.ts",
-      "retrieved_at": "2026-11-04"
-    },
-    {
-      "title": "SDK support — @mistralai/mistralai (api.sdk only; README voice agents example uses voxtral-mini-transcribe-realtime-3 and voxtral-mini-tts-3)",
-      "url": "https://github.com/mistralai/client-ts/blob/main/README.md",
-      "retrieved_at": "2026-11-04"
     },
     {
       "title": "Diarize speakers",

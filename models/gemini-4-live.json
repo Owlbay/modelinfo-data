@@ -60,7 +60,7 @@
     "status": "active",
     "release_date": "2026-12-02",
     "knowledge_cutoff": "2025-01",
-    "description": "Unified real-time audio model on the Live API, fast by default with optional background reasoning via thinking levels on the same endpoint.",
+    "description": "Gemini 4 Live (gemini-4-live) is a unified real-time audio model on the Gemini Live API. It runs fast voice conversations by default and adds deeper reasoning on the same endpoint when you set thinking_level.\nFast default mode (omit thinking_level or set MINIMAL): Cuts Time to First Audio by over 3x compared to Gemini 3.8 Live. Supports both asynchronous (NON_BLOCKING) and synchronous (BLOCKING) function calls, as well as function response scheduling.\nDeeper thinking mode (thinking_level set to LOW, MEDIUM, or HIGH): Runs background reasoning for multi-step tasks while speaking updates. Requires NON_BLOCKING function declarations and server_content.interaction_status tracking. Does not support BLOCKING calls or function response scheduling.\nGemini 4 Live also adds the extended voice library (over 2,000 preset voices), custom voice replication for Tier 3 projects, Proactive Video, mid-session instruction and tool updates (send_context_update), and upgraded telephony Voice Activity Detection (VAD). Designed voices are not supported.",
     "docs": "https://aistudio.google.com/docs/models/gemini-4-live",
     "verified_at": "2026-12-04"
   },
@@ -78,14 +78,14 @@
   "aliases": [],
   "translations": {
     "zh": {
-      "description": "Live API 上的统一实时音频模型，默认快速响应，可通过思考等级在同一端点启用后台推理。"
+      "description": "Gemini 4 Live（gemini-4-live）是 Gemini Live API 上的统一实时音频模型。它默认进行快速语音对话，当你设置 thinking_level 时，会在同一端点上增加更深入的推理。\n快速默认模式（省略 thinking_level 或设为 MINIMAL）：与 Gemini 3.8 Live 相比，首段音频输出时间缩短超过 3 倍。支持异步（NON_BLOCKING）和同步（BLOCKING）函数调用，以及函数响应调度。\n深度思考模式（thinking_level 设为 LOW、MEDIUM 或 HIGH）：在口头播报进展的同时，为多步骤任务运行后台推理。需要 NON_BLOCKING 函数声明和 server_content.interaction_status 跟踪。不支持 BLOCKING 调用或函数响应调度。\nGemini 4 Live 还新增了扩展声音库（2,000 多种预设声音）、面向 Tier 3 项目的自定义声音复刻、Proactive Video、会话中途的指令和工具更新（send_context_update），以及升级后的电话语音活动检测（VAD）。不支持设计声音（Designed voices）。"
     }
   },
   "sources": [
     {
       "title": "Gemini 4 Live | Gemini API",
       "url": "https://aistudio.google.com/docs/models/gemini-4-live",
-      "retrieved_at": "2026-12-22"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Models | Gemini API",
@@ -126,16 +126,6 @@
       "title": "Gemini 4 Audio model card | Google DeepMind",
       "url": "https://deepmind.google/models/model-cards/gemini-4-audio/",
       "retrieved_at": "2026-12-04"
-    },
-    {
-      "title": "SDK support — @google/genai (api.sdk only)",
-      "url": "https://github.com/googleapis/js-genai",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/google (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/google",
-      "retrieved_at": "2026-10-13"
     }
   ]
 }

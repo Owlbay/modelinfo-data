@@ -41,7 +41,7 @@
     "status": "active",
     "release_date": "2025-01-16",
     "knowledge_cutoff": null,
-    "description": "Topical and dialogue moderation model for task-oriented dialogue agents and custom policy-based moderation of user prompts.",
+    "description": "Llama 3.1 NemoGuard 8B TopicControl can be used for topical and dialogue moderation of user prompts in human-assistant interactions being designed for task-oriented dialogue agents and custom policy-based moderation. Given a system instruction (also called topical instruction, i.e. specifying which topics are allowed and disallowed) and a conversation history ending with the last user prompt, the model returns a binary response that flags if the user message respects the system instruction, (i.e. message is on-topic or a distractor/off-topic). The base large language model (LLM) is the multilingual Llama-3.1-8B-Instruct model from Meta. Llama 3.1 NemoGuard 8B TopicControl is LoRa-tuned on a topic-following dataset generated synthetically with Mixtral-8x7B-Instruct-v0.1. This model is ready for commercial use.",
     "docs": "https://docs.api.nvidia.com/nim/reference/nvidia-llama-3_1-nemoguard-8b-topic-control",
     "verified_at": "2026-10-11"
   },
@@ -62,34 +62,19 @@
   ],
   "translations": {
     "zh": {
-      "description": "话题与对话审核模型，用于任务型对话智能体，以及基于自定义策略对用户提示词进行审核。"
+      "description": "Llama 3.1 NemoGuard 8B TopicControl 可用于对面向任务型对话智能体的人机助手交互中的用户提示进行主题与对话审核，以及基于自定义策略的审核。给定一条系统指令（也称主题指令，即指明哪些主题允许、哪些不允许）和以最后一条用户提示结尾的对话历史，模型返回一个二元回复，标示用户消息是否遵从系统指令（即消息是切题还是干扰/离题）。基础大语言模型（LLM）是 Meta 的多语言 Llama-3.1-8B-Instruct 模型。Llama 3.1 NemoGuard 8B TopicControl 在使用 Mixtral-8x7B-Instruct-v0.1 合成生成的话题跟随数据集上进行了 LoRa 调优。该模型已可用于商业用途。"
     }
   },
   "sources": [
     {
       "title": "nvidia / llama-3.1-nemoguard-8b-topic-control | NVIDIA NIM API Reference",
       "url": "https://docs.api.nvidia.com/nim/reference/nvidia-llama-3_1-nemoguard-8b-topic-control",
-      "retrieved_at": "2026-10-11"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "NVIDIA llama-3.1-nemoguard-8b-topic-control inference API",
       "url": "https://docs.api.nvidia.com/nim/reference/nvidia-llama-3_1-nemoguard-8b-topic-control-infer",
       "retrieved_at": "2026-10-11"
-    },
-    {
-      "title": "SDK support — openai (api.sdk only)",
-      "url": "https://github.com/openai/openai-node",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai-compatible (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/openai-compatible-providers",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/openai",
-      "retrieved_at": "2026-10-13"
     },
     {
       "title": "NVIDIA Releases NIM Microservices to Safeguard Applications for Agentic AI | NVIDIA Blog",

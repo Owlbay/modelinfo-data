@@ -41,7 +41,7 @@
     "status": "retired",
     "release_date": "2025-01-16",
     "knowledge_cutoff": null,
-    "description": "Content safety model that moderates human-LLM interaction content and classifies user prompts and LLM responses as safe or unsafe.",
+    "description": "Llama 3.1 NemoGuard 8B ContentSafety is a content safety model that moderates human-LLM interaction content and classifies user prompts and LLM responses as safe or unsafe. If the content is unsafe, the model additionally returns a response with a list of categories that the content violates. The base large language model (LLM) is the multilingual Llama-3.1-8B-Instruct model from Meta. NVIDIA’s optimized release is LoRa-tuned on approved datasets and better conforms NVIDIA’s content safety risk taxonomy and other safety risks in human-LLM interactions.",
     "docs": "https://docs.api.nvidia.com/nim/reference/nvidia-llama-3_1-nemoguard-8b-content-safety",
     "verified_at": "2026-12-22",
     "lifecycle": {
@@ -66,34 +66,19 @@
   ],
   "translations": {
     "zh": {
-      "description": "内容安全模型，审核人类与 LLM 交互的内容，并将用户提示词和 LLM 回复分类为安全或不安全。"
+      "description": "Llama 3.1 NemoGuard 8B ContentSafety 是一款内容安全模型，审核人与 LLM 的交互内容，并将用户提示和 LLM 回复分类为安全或不安全。如果内容不安全，模型还会返回一个回复，列出该内容违反的类别。基础大语言模型（LLM）是 Meta 的多语言 Llama-3.1-8B-Instruct 模型。NVIDIA 的优化版本在经批准的数据集上进行了 LoRa 调优，更好地符合 NVIDIA 的内容安全风险分类体系以及人与 LLM 交互中的其他安全风险。"
     }
   },
   "sources": [
     {
       "title": "nvidia / llama-3.1-nemoguard-8b-content-safety | NVIDIA NIM API Reference",
       "url": "https://docs.api.nvidia.com/nim/reference/nvidia-llama-3_1-nemoguard-8b-content-safety",
-      "retrieved_at": "2026-10-11"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "NVIDIA llama-3.1-nemoguard-8b-content-safety inference API",
       "url": "https://docs.api.nvidia.com/nim/reference/nvidia-llama-3_1-nemoguard-8b-content-safety-infer",
       "retrieved_at": "2026-11-04"
-    },
-    {
-      "title": "SDK support — openai (api.sdk only)",
-      "url": "https://github.com/openai/openai-node",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai-compatible (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/openai-compatible-providers",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/openai",
-      "retrieved_at": "2026-10-13"
     },
     {
       "title": "NVIDIA Releases NIM Microservices to Safeguard Applications for Agentic AI | NVIDIA Blog",

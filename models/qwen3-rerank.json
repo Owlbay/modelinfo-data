@@ -53,7 +53,7 @@
     "status": "active",
     "release_date": "2026-01-27",
     "knowledge_cutoff": null,
-    "description": "Text ranking model that orders candidate documents by relevance to a query, supporting over 100 languages.",
+    "description": "A text reranking model trained on the Qwen LLM base, which performs relevance ranking between the input query and candidate docs, supports 100+ languages and long-text input, and is suitable for scenarios such as text retrieval and RAG, with performance on par with the open-source Qwen3-Rerank series models",
     "docs": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen3-rerank",
     "verified_at": "2026-12-23"
   },
@@ -71,14 +71,14 @@
   "aliases": [],
   "translations": {
     "zh": {
-      "description": "文本排序模型，按与查询的相关性对候选文档排序，支持 100 多种语言。"
+      "description": "基于Qwen LLM底座训练的文本排序模型，对输入的Query和候选Docs进行相关性排序，支持100+语种和长文本输入，适用于文本检索、RAG等场景，效果对齐开源Qwen3-Rerank系列模型"
     }
   },
   "sources": [
     {
       "title": "qwen3-rerank | Alibaba Cloud Model Studio",
       "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen3-rerank",
-      "retrieved_at": "2026-10-10"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Embedding and rerank models | Alibaba Cloud Model Studio",
@@ -99,11 +99,6 @@
       "title": "Alibaba Cloud Model Studio API Reference — text-rerank-api",
       "url": "https://www.alibabacloud.com/help/en/model-studio/text-rerank-api",
       "retrieved_at": "2026-12-23"
-    },
-    {
-      "title": "SDK support — dashscope-sdk-official (api.sdk only)",
-      "url": "https://github.com/dashscope/dashscope-sdk-nodejs",
-      "retrieved_at": "2026-10-13"
     },
     {
       "title": "模型调用价格",

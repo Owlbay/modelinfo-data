@@ -45,8 +45,8 @@
     "status": "deprecated",
     "release_date": null,
     "knowledge_cutoff": null,
-    "description": "Deprecated Fish Audio speech-to-text model for short recordings, retiring December 31, 2026. It serves speech-to-text requests whose model header is missing or not an exact match; after retirement those requests move to transcribe-2-pro.",
-    "docs": "https://docs.fish.audio/developer-guide/models-pricing/models/legacy",
+    "description": "Transcribe 1 is transcribe-1-pro for recordings, transcribe-stream-1 for live audio, and transcribe-1. All three are still served. transcribe-1 is deprecated and will be retired on December 31, 2026.",
+    "docs": "https://docs.fish.audio/developer-guide/models-pricing/models/legacy#transcribe-1",
     "verified_at": "2026-12-12"
   },
   "providers": [
@@ -63,14 +63,14 @@
   "aliases": [],
   "translations": {
     "zh": {
-      "description": "Fish Audio 已弃用的短录音转写模型，将于 2026-12-31 下线。缺少 model 请求头或名称不完全匹配的转写请求都由它处理，下线后改由 transcribe-2-pro 处理。"
+      "description": "Transcribe 1 包括用于录音的 transcribe-1-pro、用于实时音频的 transcribe-stream-1，以及 transcribe-1。三者目前仍在提供服务。transcribe-1 已弃用，将于 2026 年 12 月 31 日停用。"
     }
   },
   "sources": [
     {
       "title": "Legacy Models（transcribe-1, deprecated, retiring December 31, 2026）| Fish Audio Docs",
-      "url": "https://docs.fish.audio/developer-guide/models-pricing/models/legacy.md",
-      "retrieved_at": "2026-12-12"
+      "url": "https://docs.fish.audio/developer-guide/models-pricing/models/legacy#transcribe-1",
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Pricing & Rate Limits（transcribe-1 $0.36 / audio hour）| Fish Audio Docs",

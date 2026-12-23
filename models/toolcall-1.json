@@ -49,7 +49,7 @@
     "status": "active",
     "release_date": null,
     "knowledge_cutoff": null,
-    "description": "A constrained model that reads your conversation and tool definitions and returns the tool call to make - never prose, never a hallucinated function.",
+    "description": "The model returns exactly one tool call - the function to invoke and its arguments, as a JSON string that validates against that tool’s schema. It never returns text: content is always null.",
     "docs": "https://docs.scaledown.ai/api-reference/toolcall",
     "verified_at": "2026-12-16"
   },
@@ -85,14 +85,14 @@
   ],
   "translations": {
     "zh": {
-      "description": "一个受约束的模型，读取对话与工具定义并返回要执行的工具调用——从不输出文本，也从不臆造函数。"
+      "description": "该模型恰好返回一个工具调用——要调用的函数及其参数，以符合该工具模式的 JSON 字符串给出。它从不返回文本：content 始终为 null。"
     }
   },
   "sources": [
     {
       "title": "Toolcall API — model aliases, fast input limit, endpoint and token rates",
       "url": "https://docs.scaledown.ai/api-reference/toolcall",
-      "retrieved_at": "2026-12-16"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Toolcall overview（$0.05 per 1M input tokens、$0 per 1M output tokens；上下文最多 1M tokens，支持文本、图片与文件输入）| ScaleDown Docs",

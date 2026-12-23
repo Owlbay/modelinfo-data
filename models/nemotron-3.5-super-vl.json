@@ -47,8 +47,8 @@
     "status": "active",
     "release_date": "2026-10-15",
     "knowledge_cutoff": null,
-    "description": "Open 120B-parameter vision-language model with 12B active parameters, under the OpenMDW-1.1 license. It accepts text, images, and video and returns text; the announcement also describes webpage and PDF understanding, with documents supplied as page images. The weights card says context is up to 1M tokens, and one TensorRT-LLM example sets max_seq_len to 1048576. The NVIDIA NIM catalog lists 262K for the hosted endpoint. Those figures conflict, so the context limit is unset. Reasoning is switched with chat_template_kwargs.enable_thinking; medium effort sets medium_effort to true. No official API token price is published.",
-    "docs": "https://blogs.nvidia.com/blog/nemotron-3-5-super-vl/",
+    "description": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4 is the quantized release of NVIDIA Nemotron 3.5 Super VL, a vision-language model for reasoning, coding, tool use, document understanding, and video understanding. It uses NVFP4 quantization to reduce memory requirements, with quantization-aware distillation from the BF16 model.\nThe model combines interleaved Mamba-2, Mixture-of-Experts (MoE), and attention layers with a C-RADIO vision encoder and a vision-language connector. It has 120B total parameters and 12B active parameters and supports context lengths up to 1M tokens. Multi-Token Prediction (MTP) enables native speculative decoding.",
+    "docs": "https://build.nvidia.com/nvidia/nemotron-3.5-super-vl-120b-a12b/modelcard",
     "verified_at": "2026-11-05"
   },
   "providers": [
@@ -67,10 +67,15 @@
   ],
   "translations": {
     "zh": {
-      "description": "开放的 120B 视觉语言模型，激活参数 12B，许可证为 OpenMDW-1.1。输入为文本、图像和视频，输出为文本；公告还写到网页与 PDF 理解，文档以页面图像提供。权重卡写上下文最高 1M tokens，一份 TensorRT-LLM 示例把 max_seq_len 设为 1048576。NVIDIA NIM 目录把托管端点标为 262K。两处数字冲突，因此上下文上限留空。推理用 chat_template_kwargs.enable_thinking 开关；中等强度另设 medium_effort 为 true。官方未公布 API token 标准价。"
+      "description": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4 是 NVIDIA Nemotron 3.5 Super VL 的量化版本，这是一款用于推理、编码、工具使用、文档理解和视频理解的视觉语言模型。它使用 NVFP4 量化以降低内存需求，并从 BF16 模型进行量化感知蒸馏。\n该模型将交错的 Mamba-2、专家混合（MoE）和注意力层与 C-RADIO 视觉编码器及视觉-语言连接器结合。它拥有 120B 总参数和 12B 激活参数，支持最长 1M token 的上下文。多 token 预测（MTP）实现了原生推测解码。"
     }
   },
   "sources": [
+    {
+      "title": "nemotron-3.5-super-vl-120b-a12b model card | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/nemotron-3.5-super-vl-120b-a12b/modelcard",
+      "retrieved_at": "2026-12-23"
+    },
     {
       "title": "NVIDIA Expands Nemotron Family With Nemotron 3.5 Super VL",
       "url": "https://blogs.nvidia.com/blog/nemotron-3-5-super-vl/",
@@ -82,11 +87,6 @@
       "retrieved_at": "2026-10-16"
     },
     {
-      "title": "nemotron-3.5-super-vl-120b-a12b model card | NVIDIA NIM",
-      "url": "https://build.nvidia.com/nvidia/nemotron-3.5-super-vl-120b-a12b/modelcard",
-      "retrieved_at": "2026-10-16"
-    },
-    {
       "title": "nemotron-3.5-super-vl-120b-a12b | NVIDIA NIM",
       "url": "https://build.nvidia.com/nvidia/nemotron-3.5-super-vl-120b-a12b",
       "retrieved_at": "2026-10-16"
@@ -95,11 +95,6 @@
       "title": "Create chat completion (nvidia/nemotron-3.5-super-vl-120b-a12b) | NVIDIA NIM API Reference",
       "url": "https://docs.api.nvidia.com/nim/reference/nvidia-nemotron-3_5-super-vl-120b-a12b-infer",
       "retrieved_at": "2026-12-22"
-    },
-    {
-      "title": "models.dev — SDK npm mapping (api.sdk only)",
-      "url": "https://models.dev/api.json",
-      "retrieved_at": "2026-11-05"
     }
   ]
 }

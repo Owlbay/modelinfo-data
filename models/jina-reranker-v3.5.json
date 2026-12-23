@@ -43,7 +43,7 @@
     "status": "active",
     "release_date": "2026-07-27",
     "knowledge_cutoff": null,
-    "description": "Listwise multilingual reranker (0.6B parameters), drop-in upgrade to jina-reranker-v3.",
+    "description": "jina-reranker-v3.5 is a 0.6B-parameter listwise reranker that matches 4B-parameter models at roughly 7× fewer parameters. It introduces a hybrid attention schedule (three sliding-window layers + two global layers) paired with a three-stage self-distillation recipe that transfers quality from a full-attention teacher to a sparse-attention student. It is a drop-in replacement for jina-reranker-v3, maintaining the same API schema while improving efficiency and domain coverage.",
     "docs": "https://jina.ai/models/jina-reranker-v3.5",
     "verified_at": "2026-10-11"
   },
@@ -61,14 +61,14 @@
   "aliases": [],
   "translations": {
     "zh": {
-      "description": "列表式多语言重排模型（0.6B 参数），可直接替换升级 jina-reranker-v3。"
+      "description": "jina-reranker-v3.5 是一款 0.6B 参数的列表式重排序器，以少约 7 倍的参数匹敌 4B 参数模型。它引入了混合注意力编排（三个滑动窗口层 + 两个全局层），配合三阶段自蒸馏配方，将质量从全注意力教师模型迁移到稀疏注意力学生模型。它是 jina-reranker-v3 的直接替换方案，保持相同的 API 结构，同时提升了效率和领域覆盖。"
     }
   },
   "sources": [
     {
       "title": "jina-reranker-v3.5 | Jina AI",
       "url": "https://jina.ai/models/jina-reranker-v3.5",
-      "retrieved_at": "2026-10-11"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Jina AI API docs",

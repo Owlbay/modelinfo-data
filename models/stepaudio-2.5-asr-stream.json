@@ -54,7 +54,7 @@
     "status": "active",
     "release_date": "2026-04-24",
     "knowledge_cutoff": null,
-    "description": "Streaming variant of StepAudio 2.5 ASR over a bidirectional WebSocket with server-side VAD and per-word timing.",
+    "description": "StepAudio 2.5 ASR is a 4B-parameter speech recognition model. It introduces Multi-Token Prediction (MTP) technology to predict multiple tokens per step in parallel, maintaining SOTA transcription accuracy while dramatically reducing serial wait cycles: a 5-minute audio clip can be fully transcribed in 1 second.\nStepAudio 2.5 ASR offers two access methods overseas: one-shot HTTP + SSE (model stepaudio-2.5-asr) and real-time bidirectional WebSocket streaming (model stepaudio-2.5-asr-stream).",
     "docs": "https://platform.stepfun.ai/docs/en/guides/models/stepaudio-2.5-asr",
     "verified_at": "2026-12-22"
   },
@@ -72,19 +72,19 @@
   "aliases": [],
   "translations": {
     "zh": {
-      "description": "StepAudio 2.5 ASR 的流式变体，通过双向 WebSocket 提供，带服务端 VAD 和逐词时间信息。"
+      "description": "StepAudio 2.5 ASR 是一款 4B 参数的语音识别模型。它引入 Multi-Token Prediction（MTP）技术，单步并行预测多个 token，在保持 SOTA 转写精度的同时大幅减少串行等待周期：5 分钟音频可在 1 秒内完成转写。\nStepAudio 2.5 ASR 在海外提供两种接入方式：一次性 HTTP + SSE（模型 stepaudio-2.5-asr）和实时双向 WebSocket 流式（模型 stepaudio-2.5-asr-stream）。"
     }
   },
   "sources": [
     {
+      "title": "StepAudio 2.5 ASR | StepFun Documentation",
+      "url": "https://platform.stepfun.ai/docs/en/guides/models/stepaudio-2.5-asr",
+      "retrieved_at": "2026-12-23"
+    },
+    {
       "title": "Pricing and Rate Limits | StepFun Documentation",
       "url": "https://platform.stepfun.ai/docs/en/guides/pricing/details",
       "retrieved_at": "2026-12-22"
-    },
-    {
-      "title": "StepAudio 2.5 ASR | StepFun Documentation",
-      "url": "https://platform.stepfun.ai/docs/en/guides/models/stepaudio-2.5-asr",
-      "retrieved_at": "2026-10-11"
     },
     {
       "title": "Streaming Speech Recognition | StepFun API reference",

@@ -41,7 +41,7 @@
     "status": "active",
     "release_date": "2025-10-28",
     "knowledge_cutoff": null,
-    "description": "Multilingual content safety model that moderates human-LLM interaction content and classifies user prompts and LLM responses as safe or unsafe.",
+    "description": "llama-3.1-nemotron-safety-guard-8b-v3 is a multilingual content safety model that moderates human-LLM interaction content and classifies user prompts and LLM responses as safe or unsafe. If the content is unsafe, the model additionally returns a response with a list of categories that the content violates. It supports 23 safety categories and 9 languages including English, Spanish, Mandarin, German, French, Hindi, Japanese, Arabic, and Thai. The base large language model (LLM) is the multilingual Llama-3.1-8B-Instruct model from Meta. NVIDIA’s optimized release is LoRa-tuned on approved datasets and better conforms to NVIDIA’s content safety risk taxonomy and other safety risks in human-LLM interactions. The model is trained using the nemotron-safety-guard-dataset-v3 which is synthetically curated using the CultureGuard pipeline.",
     "docs": "https://docs.api.nvidia.com/nim/reference/nvidia-llama-3_1-nemotron-safety-guard-8b-v3",
     "verified_at": "2026-11-04"
   },
@@ -62,39 +62,19 @@
   ],
   "translations": {
     "zh": {
-      "description": "多语言内容安全模型，审核人类与 LLM 交互的内容，并将用户提示词和 LLM 回复分类为安全或不安全。"
+      "description": "llama-3.1-nemotron-safety-guard-8b-v3 是一款多语言内容安全模型，审核人与 LLM 的交互内容，并将用户提示和 LLM 回复分类为安全或不安全。如果内容不安全，模型还会返回一个回复，列出该内容违反的类别。它支持 23 个安全类别和 9 种语言，包括英语、西班牙语、普通话、德语、法语、印地语、日语、阿拉伯语和泰语。基础大语言模型（LLM）是 Meta 的多语言 Llama-3.1-8B-Instruct 模型。NVIDIA 的优化版本在经批准的数据集上进行了 LoRa 调优，更好地符合 NVIDIA 的内容安全风险分类体系以及人与 LLM 交互中的其他安全风险。该模型使用 nemotron-safety-guard-dataset-v3 训练，该数据集通过 CultureGuard 流水线合成整理。"
     }
   },
   "sources": [
     {
       "title": "nvidia / llama-3.1-nemotron-safety-guard-8b-v3 | NVIDIA NIM API Reference",
       "url": "https://docs.api.nvidia.com/nim/reference/nvidia-llama-3_1-nemotron-safety-guard-8b-v3",
-      "retrieved_at": "2026-10-11"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "NVIDIA llama-3.1-nemotron-safety-guard-8b-v3 inference API",
       "url": "https://docs.api.nvidia.com/nim/reference/nvidia-llama-3_1-nemotron-safety-guard-8b-v3-infer",
       "retrieved_at": "2026-11-04"
-    },
-    {
-      "title": "models.dev — SDK npm mapping (api.sdk only)",
-      "url": "https://models.dev/api.json",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — openai (api.sdk only)",
-      "url": "https://github.com/openai/openai-node",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai-compatible (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/openai-compatible-providers",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/openai",
-      "retrieved_at": "2026-10-13"
     }
   ]
 }

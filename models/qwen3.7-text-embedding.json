@@ -59,8 +59,8 @@
     "status": "active",
     "release_date": "2026-07-31",
     "knowledge_cutoff": null,
-    "description": "Multilingual text embedding on Qwen3.7 with output dimensions from 256 to 2560.",
-    "docs": "https://www.alibabacloud.com/help/en/model-studio/embedding-rerank-model",
+    "description": "Qwen3-7-Text-Embedding is a multilingual text vector model based on Qwen3.7, offering significant improvements in text retrieval, clustering, and classification over text-embedding-v4. It achieves 20% better performance in MTEB multilingual, Chinese-English, and code retrieval tasks and supports customizable vector dimensions (256-2560).",
+    "docs": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen3-7-text-embedding",
     "verified_at": "2026-12-22"
   },
   "providers": [
@@ -77,10 +77,15 @@
   "aliases": [],
   "translations": {
     "zh": {
-      "description": "基于 Qwen3.7 的多语言文本向量模型，输出维度为 256 至 2560。"
+      "description": "是通义实验室基于Qwen3.7训练的多语言文本统一向量模型，相较text-embedding-v4版本在文本检索、聚类、分类性能大幅提升；在MTEB多语言、中英、Code检索等评测任务上效果提升20%；支持256~2560维用户自定义向量维度。"
     }
   },
   "sources": [
+    {
+      "title": "qwen3.7-text-embedding — Alibaba Cloud Model Studio",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen3-7-text-embedding",
+      "retrieved_at": "2026-12-23"
+    },
     {
       "title": "Embedding and rerank models | Alibaba Cloud Model Studio",
       "url": "https://www.alibabacloud.com/help/en/model-studio/embedding-rerank-model",
@@ -100,31 +105,6 @@
       "title": "Alibaba Cloud Model Studio API Reference — text-embedding-synchronous-api",
       "url": "https://www.alibabacloud.com/help/en/model-studio/text-embedding-synchronous-api",
       "retrieved_at": "2026-10-11"
-    },
-    {
-      "title": "SDK support — @ai-sdk/alibaba (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/alibaba",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — openai (api.sdk only)",
-      "url": "https://github.com/openai/openai-node",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai-compatible (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/openai-compatible-providers",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/openai",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — dashscope-sdk-official (api.sdk only)",
-      "url": "https://github.com/dashscope/dashscope-sdk-nodejs",
-      "retrieved_at": "2026-10-13"
     },
     {
       "title": "批量推理支持的模型 | 阿里云百炼",

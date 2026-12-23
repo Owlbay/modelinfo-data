@@ -35,7 +35,7 @@
     "status": "active",
     "release_date": "2026-10-20",
     "knowledge_cutoff": null,
-    "description": "Nemotron 3.5 Parse is a document image parser that produces structured, machine-readable text with semantic layout classes, bounding boxes, and reading order.",
+    "description": "Nemotron 3.5 Parse is a document image parser that produces structured, machine-readable text with semantic layout classes, bounding boxes, and reading order. It combines a C-RADIOv4-SO400M vision encoder with a 10-layer mBART decoder that consumes the visual sequence as a causal prefix. The release uses dynamic rectangular NaViT preprocessing, content-normalized coordinates, grouped-query self-attention (16 query heads and 8 key/value heads), a 72,505-token multilingual tokenizer, and chart-aware output through the <class_Chart> token. It is intended for document understanding, information retrieval, data extraction, and multimodal data-curation workflows.",
     "docs": "https://build.nvidia.com/nvidia/nemotron-3.5-parse/modelcard",
     "verified_at": "2026-12-21"
   },
@@ -55,14 +55,14 @@
   ],
   "translations": {
     "zh": {
-      "description": "Nemotron 3.5 Parse 是文档图像解析模型，输出带语义版面类别、边界框和阅读顺序的结构化机器可读文本。"
+      "description": "Nemotron 3.5 Parse 是一款文档图像解析器，生成带有语义版面类别、边界框和阅读顺序的结构化机器可读文本。它将 C-RADIOv4-SO400M 视觉编码器与一个 10 层 mBART 解码器结合，后者将视觉序列作为因果前缀进行处理。该版本使用动态矩形 NaViT 预处理、内容归一化坐标、分组查询自注意力（16 个查询头和 8 个键/值头）、72,505 token 的多语言分词器，以及通过 <class_Chart> token 实现的图表感知输出。它面向文档理解、信息检索、数据提取和多模态数据整理工作流。"
     }
   },
   "sources": [
     {
       "title": "nemotron-3.5-parse Model Card | NVIDIA",
       "url": "https://build.nvidia.com/nvidia/nemotron-3.5-parse/modelcard",
-      "retrieved_at": "2026-12-21"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "nemotron-3.5-parse | NVIDIA NIM",

@@ -49,8 +49,8 @@
     "status": "active",
     "release_date": "2025-10-02",
     "knowledge_cutoff": null,
-    "description": "IBM Granite 4 H Small foundation model on watsonx.ai.",
-    "docs": "https://www.ibm.com/docs/en/watsonx/saas?topic=solutions-supported-foundation-models",
+    "description": "Granite 4.0 introduces a hybrid Mamba-2/transformer architecture, with a Mixture-of-Experts (MoE) strategy in select models, delivering more than 70% lower memory requirements and 2x faster inference speeds compared to similar models, particularly in multi-session and long-context scenarios. The models deliver strong performance across benchmarks, with Granite 4.0 Small achieving industry-leading results in key agentic tasks like instruction following and function calling. These efficiencies make the models well-suited for a wide range of use cases like retrieval-augmented generation (RAG), multi-agent workflows, and edge deployments.",
+    "docs": "https://www.ibm.com/granite/docs/models/granite4-0",
     "verified_at": "2026-10-11"
   },
   "providers": [
@@ -69,10 +69,15 @@
   ],
   "translations": {
     "zh": {
-      "description": "watsonx.ai 上的 IBM Granite 4 H Small 基础模型。"
+      "description": "Granite 4.0 引入了 Mamba-2/transformer 混合架构，并在部分模型中采用混合专家（MoE）策略，与同类模型相比，内存需求降低 70% 以上，推理速度提升 2 倍，在多会话和长上下文场景中尤为明显。这些模型在各项基准上表现强劲，其中 Granite 4.0 Small 在指令遵循和函数调用等关键智能体任务上取得业界领先结果。这些效率优势使模型非常适合检索增强生成（RAG）、多智能体工作流和边缘部署等广泛用例。"
     }
   },
   "sources": [
+    {
+      "title": "Granite 4.0 — IBM Granite",
+      "url": "https://www.ibm.com/granite/docs/models/granite4-0",
+      "retrieved_at": "2026-12-23"
+    },
     {
       "title": "Supported foundation models | IBM watsonx.ai docs",
       "url": "https://www.ibm.com/docs/en/watsonx/saas?topic=solutions-supported-foundation-models",
@@ -92,11 +97,6 @@
       "title": "IBM Granite 4.0 announcement - IBM",
       "url": "https://www.ibm.com/new/announcements/ibm-granite-4-0-hyper-efficient-high-performance-hybrid-models",
       "retrieved_at": "2026-10-11"
-    },
-    {
-      "title": "SDK support — @ibm-cloud/watsonx-ai (api.sdk only)",
-      "url": "https://github.com/IBM/watsonx-ai-node-sdk",
-      "retrieved_at": "2026-10-13"
     },
     {
       "title": "Choosing a foundation model in watsonx.ai",
