@@ -1,0 +1,102 @@
+{
+  "id": "moss-tts-1.5-flash",
+  "object": "model",
+  "created": null,
+  "owned_by": "mosi",
+  "name": "MOSS-TTS-1.5-Flash",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 32768,
+    "input": null,
+    "output": 7500
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_characters",
+      "input": 200,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "MOSS-TTS-1.5-Flash 面向低延迟流式语音生成，在提供高保真的音色克隆能力和语音控制能力的同时，支持通过 stream=true 持续返回音频分片。",
+    "docs": "https://platform.moss.cn/docs/models/moss-tts-1.5-flash",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "mosi",
+      "model": "moss-tts-1.5-flash",
+      "base_url": "https://api.mosi.cn",
+      "endpoints": {
+        "audio": "POST /v1/audio/speech"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "moss-tts-1.5-flash-2026-06-26"
+  ],
+  "translations": {
+    "en": {
+      "description": "MOSS-TTS-1.5-Flash is designed for low-latency streaming speech generation. It provides high-fidelity voice cloning and speech control while continuously returning audio chunks with stream=true."
+    }
+  },
+  "sources": [
+    {
+      "title": "MOSS-TTS-1.5-Flash - MOSS API",
+      "url": "https://platform.moss.cn/docs/models/moss-tts-1.5-flash",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "单人语音生成 - MOSS API",
+      "url": "https://platform.moss.cn/docs/reference/speech",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "价格 - MOSS API",
+      "url": "https://platform.moss.cn/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API 概览 - MOSS API",
+      "url": "https://platform.moss.cn/docs/reference",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型 - MOSS API",
+      "url": "https://platform.moss.cn/docs/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "MOSS-TTS-1.5-Flash - MOSS API（英文版）",
+      "url": "https://platform.moss.cn/en/docs/models/moss-tts-1.5-flash",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

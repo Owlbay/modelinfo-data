@@ -1,0 +1,66 @@
+{
+  "id": "deepdub-chorus",
+  "object": "model",
+  "created": null,
+  "owned_by": "deepdub",
+  "name": "Chorus",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "chorus transcribes 22 languages. Pass a code in language_hints to lock one, or leave it out to detect the language per utterance.",
+    "docs": "https://docs.deepdub.ai/api-reference/stt/realtime",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "deepdub",
+      "model": "chorus",
+      "base_url": "wss://wsgw.deepdub.ai",
+      "endpoints": {
+        "realtime": "WS /transcribe-websocket"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "chorus 可转写 22 种语言。在 language_hints 中传入一个语言代码可锁定该语言，不传则按每句话自动检测语言。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Real-time speech-to-text - Deepdub Documentation",
+      "url": "https://docs.deepdub.ai/api-reference/stt/realtime",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

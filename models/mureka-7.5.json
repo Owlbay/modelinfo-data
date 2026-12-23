@@ -1,0 +1,138 @@
+{
+  "id": "mureka-7.5",
+  "object": "model",
+  "created": 1758758400,
+  "owned_by": "skywork",
+  "name": "Mureka V7.5",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 0.03,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 0.25,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-09-25",
+    "knowledge_cutoff": null,
+    "description": "Greatly elevates melody and arrangement quality, delivering more realistic vocals and instrumental sounds. Supports streaming playback — listen as the music is generated, boosting efficiency.",
+    "docs": "https://platform.mureka.ai/docs/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "mureka",
+      "model": "mureka-7.5",
+      "base_url": "https://api.mureka.ai",
+      "endpoints": {
+        "audio": "POST /v1/song/generate"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "mureka",
+      "model": "mureka-7.5",
+      "base_url": "https://api.mureka.cn",
+      "endpoints": {
+        "audio": "POST /v1/song/generate"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "CNY",
+          "unit": "request",
+          "input": null,
+          "output": 0.25,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "大幅提升旋律与编曲质量，带来更逼真的人声与乐器音色。支持流式播放，可在音乐生成的同时收听，提高效率。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Introduction | Mureka API Platform（Model Specifications）",
+      "url": "https://platform.mureka.ai/docs/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Mureka API Platform",
+      "url": "https://platform.mureka.ai/docs/en/changelog.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档 Lyrics to song | Mureka API Platform（原网址 https://platform.mureka.ai/docs/api/operations/post-v1-song-generate.html，2025-12-26，model 枚举含 mureka-7.5、mureka-7.6、mureka-o2）",
+      "url": "https://web.archive.org/web/20251226182309/https://platform.mureka.ai/docs/api/operations/post-v1-song-generate.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档 Mureka API 定价页数据（原网址 https://platform.mureka.ai/static/js/pricing-Bm9M5oHm.js，2026-01-29，含 V7.5 的美元与人民币单价）",
+      "url": "https://web.archive.org/web/20260129035812/https://platform.mureka.ai/static/js/pricing-Bm9M5oHm.js",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Lyrics to song | Mureka API Platform（API 参考，现行 model 枚举已不含该模型）",
+      "url": "https://platform.mureka.ai/docs/api/operations/post-v1-song-generate.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Quickstart | Mureka API Platform",
+      "url": "https://platform.mureka.ai/docs/en/quickstart.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "快速入门 | Mureka API Platform（国内站）",
+      "url": "https://platform.mureka.cn/docs/cn/quickstart.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "更新日志 | Mureka API Platform（国内站）",
+      "url": "https://platform.mureka.cn/docs/cn/changelog.html",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

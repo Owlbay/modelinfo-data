@@ -1,0 +1,112 @@
+{
+  "id": "ultravox-v0.6-gemma3-27b",
+  "object": "model",
+  "created": null,
+  "owned_by": "ultravox",
+  "name": "Ultravox v0.6 Gemma3 27B",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "ultravox-client",
+      "ultravox-react-native"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "text",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "input": 0.05,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Ultravox is a multimodal model that can consume both speech and text as input (e.g., a text system prompt and voice user message). The input to the model is given as a text prompt with a special <|audio|> pseudo-token, and the model processor will replace this magic token with embeddings derived from the input audio. Using the merged embeddings as input, the model will then generate output text as usual.\nIn v0.6 series, ultravox models are trained on expanded Hindi speech data, resulting in significantly improved speech understanding performance on Hindi and modest degradation on other languages. Additionally, the v0.6 models are also trained on noise datasets for improved noise robustness and the ability to output a special string ((noise)) if the input audio is too noisy or doesn't contain clear speech.\nIn a future revision of Ultravox, we plan to expand the token vocabulary to support generation of semantic and acoustic audio tokens, which can then be fed to a vocoder to produce voice output. No preference tuning has been applied to this revision of the model.",
+    "docs": "https://docs.ultravox.ai/changelog/news",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "ultravox",
+      "model": "ultravox-v0.6-gemma3-27b",
+      "base_url": "https://api.ultravox.ai",
+      "endpoints": {
+        "realtime": "POST /api/calls"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "fixie-ai/ultravox-gemma3-27b-preview"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Ultravox 是一个多模态模型，可同时接受语音和文本作为输入（例如文本系统提示词和语音用户消息）。模型的输入是带有特殊 <|audio|> 伪 token 的文本提示词，模型处理器会用从输入音频得到的嵌入替换这个特殊 token。模型随后以合并后的嵌入作为输入，照常生成输出文本。\n在 v0.6 系列中，ultravox 模型使用扩充的印地语语音数据训练，对印地语的语音理解性能显著提升，对其他语言则略有下降。此外，v0.6 模型还使用噪声数据集训练，以提高噪声鲁棒性，并能在输入音频噪声过大或不含清晰语音时输出特殊字符串 ((noise))。\n在 Ultravox 的未来版本中，我们计划扩展 token 词表，以支持生成语义和声学音频 token，再将其送入声码器生成语音输出。模型的这一版本未进行任何偏好调优。"
+    }
+  },
+  "sources": [
+    {
+      "title": "News & Updates - Ultravox Docs",
+      "url": "https://docs.ultravox.ai/changelog/news",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Migrating from Qwen3 32B Model - Ultravox Docs",
+      "url": "https://docs.ultravox.ai/changelog/migration/qwen3",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create Call - Ultravox Docs",
+      "url": "https://docs.ultravox.ai/api-reference/calls/calls-post",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Protocol & Data Messages - Ultravox Docs",
+      "url": "https://docs.ultravox.ai/apps/datamessages",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SDKs - Ultravox Docs",
+      "url": "https://docs.ultravox.ai/apps/sdks",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing Plans | Ultravox.ai — Real-time, speech native voice AI",
+      "url": "https://www.ultravox.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "fixie-ai/ultravox-v0_6-gemma-3-27b 模型卡 | Hugging Face",
+      "url": "https://huggingface.co/fixie-ai/ultravox-v0_6-gemma-3-27b",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

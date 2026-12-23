@@ -1,0 +1,113 @@
+{
+  "id": "murf-falcon",
+  "object": "model",
+  "created": 1762387200,
+  "owned_by": "murf",
+  "name": "Falcon (Beta)",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "murf"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 10,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-11-06",
+    "knowledge_cutoff": null,
+    "description": "Falcon is an ultra-fast, scalable, and reliable speech synthesis model built for real-time conversational AI. Designed for production environments, Falcon delivers natural, human-like speech with ~130ms time-to-first-audio and scales effortlessly to thousands of concurrent sessions.",
+    "docs": "https://web.archive.org/web/20260209164424/https://murf.ai/api/docs/text-to-speech-models/falcon",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "murf-falcon-2.1"
+      ],
+      "source": "https://murf.ai/api/docs/changelog/2026/10/19"
+    }
+  },
+  "providers": [
+    {
+      "id": "murf",
+      "model": "FALCON",
+      "base_url": "https://global.api.murf.ai",
+      "endpoints": {
+        "audio": "POST /v1/speech/stream"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "murf",
+      "model": "FALCON",
+      "base_url": "wss://global.api.murf.ai",
+      "endpoints": {
+        "realtime": "WS /v1/speech/stream-input"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Falcon 是一款超快速、可扩展且可靠的语音合成模型，专为实时对话式 AI 打造。Falcon 面向生产环境设计，以约 130 毫秒的首段音频延迟提供自然、拟人的语音，并可轻松扩展至数千个并发会话。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Falcon (Beta) | Murf API Documentation（原网址 https://murf.ai/api/docs/text-to-speech-models/falcon）",
+      "url": "https://web.archive.org/web/20260209164424/https://murf.ai/api/docs/text-to-speech-models/falcon",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "November 6, 2025：New TTS Streaming Model Launch, Falcon (Beta) | Murf API Changelog",
+      "url": "https://murf.ai/api/docs/changelog/2025/11/6",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "October 19, 2026：Falcon 2.1 Model Launch | Murf API Changelog",
+      "url": "https://murf.ai/api/docs/changelog/2026/10/19",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Stream Speech | Murf API Reference（原网址 https://murf.ai/api/docs/api-reference/text-to-speech/stream）",
+      "url": "https://web.archive.org/web/20260317063243/https://murf.ai/api/docs/api-reference/text-to-speech/stream",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：WebSocket | Murf API Reference（原网址 https://murf.ai/api/docs/api-reference/text-to-speech/stream-input）",
+      "url": "https://web.archive.org/web/20260214095744/https://murf.ai/api/docs/api-reference/text-to-speech/stream-input",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "id": "rime-arcanav3",
+  "object": "model",
+  "created": 1770163200,
+  "owned_by": "rime",
+  "name": "Arcana v3",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 40,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-02-04",
+    "knowledge_cutoff": null,
+    "description": "Today, we’re excited to announce our new flagship model, Arcana v3!\nFinally authentic TTS built for scale!",
+    "docs": "https://www.rime.ai/resources/arcana-v3",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-07-29",
+      "shutdown_date": "2026-08-15",
+      "replacement": [
+        "rime-coda"
+      ],
+      "source": "https://docs.rime.ai/docs/migrate-arcana-to-coda"
+    }
+  },
+  "providers": [
+    {
+      "id": "rime",
+      "model": "arcanav3",
+      "base_url": "https://users.rime.ai",
+      "endpoints": {
+        "audio": "POST /v1/rime-tts"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "rime",
+      "model": "arcanav3",
+      "base_url": "wss://users-ws.rime.ai",
+      "endpoints": {
+        "realtime": "WS /ws3"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "arcana"
+  ],
+  "translations": {
+    "zh": {
+      "description": "今天，我们很高兴地宣布推出全新旗舰模型 Arcana v3！\n终于有了为规模化而生的真实自然 TTS！"
+    }
+  },
+  "sources": [
+    {
+      "title": "Launching Arcana v3: Authentic TTS built for scale | Rime",
+      "url": "https://www.rime.ai/resources/arcana-v3",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Remove Arcana model IDs - Rime Docs",
+      "url": "https://docs.rime.ai/docs/migrate-arcana-to-coda",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog - Rime Docs",
+      "url": "https://docs.rime.ai/docs/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Arcana Streaming HTTP - Rime Docs（存档 2026-06-06）",
+      "url": "https://web.archive.org/web/20260606140123/https://docs.rime.ai/api-reference/arcana/http.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Arcana Websockets JSON - Rime Docs（存档 2026-06-06）",
+      "url": "https://web.archive.org/web/20260606134656/https://docs.rime.ai/api-reference/arcana/websockets-json.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models - Rime Docs（存档 2026-06-06：production models 为 coda、arcanav3、arcanav2、mistv3、mistv2）",
+      "url": "https://web.archive.org/web/20260606141108/https://docs.rime.ai/docs/models.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Rime（存档 2026-06-12：Arcana $0.04、Mist $0.03 / 1k characters）",
+      "url": "https://web.archive.org/web/20260612051822/https://rime.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

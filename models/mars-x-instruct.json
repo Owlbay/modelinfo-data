@@ -1,0 +1,89 @@
+{
+  "id": "mars-x-instruct",
+  "object": "model",
+  "created": null,
+  "owned_by": "camb-ai",
+  "name": "MARS-X-Instruct",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "@camb-ai/sdk",
+      "camb-sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "(Recommended for most expressive outputs) Latest instruction-guided speech model for style, tone, and delivery control\nSupports `user_instructions` for natural-language delivery guidance, inline expressive tags, `inference_options`, and all standard streaming output formats. Replaces legacy `mars-instruct`.",
+    "docs": "https://docs.camb.ai/models#mars-x-instruct-24khz",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "camb-ai",
+      "model": "mars-x-instruct",
+      "base_url": "https://client.camb.ai/apis",
+      "endpoints": {
+        "audio": "POST /tts-stream"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "（推荐用于最具表现力的输出）最新的指令引导语音模型，可控制风格、语气和表达方式\n支持用 `user_instructions` 以自然语言指导表达方式，支持内联表现力标签、`inference_options` 以及所有标准流式输出格式。取代旧版 `mars-instruct`。"
+    }
+  },
+  "sources": [
+    {
+      "title": "MARS TTS Models - CAMB.AI",
+      "url": "https://docs.camb.ai/models#mars-x-instruct-24khz",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Stream Text-to-Speech Audio - CAMB.AI",
+      "url": "https://docs.camb.ai/api-reference/endpoint/create-tts-stream",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "TypeScript SDK - CAMB.AI",
+      "url": "https://docs.camb.ai/sdk-guides/typescript-sdk",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK - CAMB.AI",
+      "url": "https://docs.camb.ai/sdk-guides/python-sdk",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | CAMB.AI（按积分套餐计费，无固定单价）",
+      "url": "https://www.camb.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

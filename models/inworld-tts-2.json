@@ -1,0 +1,140 @@
+{
+  "id": "inworld-tts-2",
+  "object": "model",
+  "created": 1777939200,
+  "owned_by": "inworld",
+  "name": "Realtime TTS-2",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "@inworld/tts",
+      "inworld-tts",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 20,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "batch"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-05-05",
+    "knowledge_cutoff": null,
+    "description": "Realtime TTS-2 from Inworld AI is a new generation of voice model built for realtime conversation. It hears the full audio of the exchange, picks up the user's tone, pacing and emotional state, then takes voice direction in plain English the way developers prompt an LLM. It holds one voice identity across about 500 languages and dialects. Generally available since 31 Aug 2026 via the Inworld API and Inworld speech to speech.",
+    "docs": "https://inworld.ai/blog/realtime-tts-2",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "inworld",
+      "model": "inworld-tts-2",
+      "base_url": "https://api.inworld.ai",
+      "endpoints": {
+        "audio": "POST /tts/v1/voice"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "inworld",
+      "model": "inworld-tts-2",
+      "base_url": "wss://api.inworld.ai",
+      "endpoints": {
+        "realtime": "WS /tts/v1/voice:streamBidirectional"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Inworld AI 的 Realtime TTS-2 是为实时对话打造的新一代语音模型。它能听到对话的完整音频，捕捉用户的语气、节奏和情绪状态，然后像开发者给 LLM 写提示词那样，接受用平实英语给出的语音指导。它在约 500 种语言和方言中保持同一个声音身份。自 2026 年 8 月 31 日起通过 Inworld API 和 Inworld speech to speech 正式可用。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Realtime TTS-2: A new frontier voice model that feels as human as it sounds | Inworld AI",
+      "url": "https://inworld.ai/blog/realtime-tts-2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "TTS models | Inworld AI Docs",
+      "url": "https://docs.inworld.ai/tts/tts-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "TTS release notes | Inworld AI Docs",
+      "url": "https://docs.inworld.ai/release-notes/tts.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Inworld AI（On-Demand 标准价）",
+      "url": "https://inworld.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Synthesize speech API reference | Inworld AI Docs",
+      "url": "https://docs.inworld.ai/api-reference/ttsAPI/texttospeech/synthesize-speech.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Synthesize speech (streaming) | Inworld AI Docs",
+      "url": "https://docs.inworld.ai/tts/synthesize-speech-streaming.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Synthesize speech (WebSocket) API reference | Inworld AI Docs",
+      "url": "https://docs.inworld.ai/api-reference/ttsAPI/texttospeech/synthesize-speech-websocket.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Synthesize speech (batch)（Models：inworld-tts-2 only）| Inworld AI Docs",
+      "url": "https://docs.inworld.ai/tts/synthesize-speech-batch.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI compatibility（TTS）| Inworld AI Docs",
+      "url": "https://docs.inworld.ai/tts/openai-compatibility.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK | Inworld AI Docs",
+      "url": "https://docs.inworld.ai/tts/python-sdk.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Node.js SDK | Inworld AI Docs",
+      "url": "https://docs.inworld.ai/tts/node-sdk.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

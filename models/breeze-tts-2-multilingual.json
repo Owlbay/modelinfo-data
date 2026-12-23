@@ -1,0 +1,120 @@
+{
+  "id": "breeze-tts-2-multilingual",
+  "object": "model",
+  "created": null,
+  "owned_by": "breezeblue",
+  "name": "Breeze TTS 2 Multilingual",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "@breeze.blue/sdk",
+      "breeze-blue"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 30,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Breeze TTS 2 Multilingual (`breeze-tts-2-multilingual`) supports all 51 codes accepted by the Voice contract. Use this model ID for multilingual generation.",
+    "docs": "https://docs.breezeblue.ai/concepts/multilingual",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "breezeblue",
+      "model": "breeze-tts-2-multilingual",
+      "base_url": "https://api.breeze.blue",
+      "endpoints": {
+        "audio": "POST /v1/text-to-speech/{voice_id}"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "breezeblue",
+      "model": "breeze-tts-2-multilingual",
+      "base_url": "wss://api.breeze.blue",
+      "endpoints": {
+        "realtime": "WS /v1/text-to-speech/{voice_id}/stream-input"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "breeze-tts-2-preview"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Breeze TTS 2 Multilingual（`breeze-tts-2-multilingual`）支持 Voice 契约接受的全部 51 个代码。进行多语言生成时请使用此模型 ID。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Multilingual audio | Breeze Blue",
+      "url": "https://docs.breezeblue.ai/concepts/multilingual",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text to speech | Breeze Blue",
+      "url": "https://docs.breezeblue.ai/guides/text-to-speech",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Convert text to speech | Breeze Blue",
+      "url": "https://docs.breezeblue.ai/api-reference/text-to-speech/convert-text-to-speech",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Realtime text to speech | Breeze Blue",
+      "url": "https://docs.breezeblue.ai/guides/realtime-text-to-speech",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SDK quickstart | Breeze Blue",
+      "url": "https://docs.breezeblue.ai/quickstart",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Breeze Blue（官方标价 $30 / 1M characters；中日韩字符按 2 个计）",
+      "url": "https://breezeblue.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech timing | Breeze Blue",
+      "url": "https://docs.breezeblue.ai/guides/speech-timing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

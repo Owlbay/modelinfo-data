@@ -1,0 +1,74 @@
+{
+  "id": "simba-dialogue-1.0",
+  "object": "model",
+  "created": null,
+  "owned_by": "speechify",
+  "name": "Simba Dialogue 1.0",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Multi-speaker model that renders a speaker-attributed script as one conversation with natural turn-taking.",
+    "docs": "https://docs.speechify.ai/build/guides/concepts/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "speechify",
+      "model": "simba-dialogue-1.0",
+      "base_url": "https://api.speechify.ai",
+      "endpoints": {
+        "audio": "POST /v1/audio/dialogue"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "多说话人模型，可将标注了说话人的脚本呈现为一段轮流发言自然的对话。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models（dialogue_models：simba-dialogue-1.0，POST /v1/audio/dialogue） | SpeechifyAI API Docs",
+      "url": "https://docs.speechify.ai/build/guides/concepts/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "List models（dialogue_models are only for POST /v1/audio/dialogue）| SpeechifyAI API Docs",
+      "url": "https://docs.speechify.ai/build/api-reference/v1/audio/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Simba 3.5, one model id for 48 languages（POST /v1/audio/dialogue stays on simba-dialogue-1.0） | SpeechifyAI Changelog",
+      "url": "https://docs.speechify.ai/build/changelog/2026/10/18",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

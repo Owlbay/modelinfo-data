@@ -1,0 +1,112 @@
+{
+  "id": "clarity-1",
+  "object": "model",
+  "created": 1790640000,
+  "owned_by": "kugelaudio",
+  "name": "Clarity 1",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "kugelaudio"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "EUR",
+      "unit": "minute",
+      "input": 0.0015,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-09-29",
+    "knowledge_cutoff": null,
+    "description": "Put Clarity 1 before speech recognition to reduce background noise in calls and recordings. Use a reference recording when you need to focus on one speaker in a shared room.",
+    "docs": "https://elbic.com/models/clarity/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "kugelaudio",
+      "model": "clarity-1",
+      "base_url": "https://api.elbic.com",
+      "endpoints": {
+        "audio": "POST /v1/audio/enhance"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "kugelaudio",
+      "model": "clarity-1",
+      "base_url": "wss://api.elbic.com",
+      "endpoints": {
+        "realtime": "WS /v1/audio/enhance/stream"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "把 Clarity 1 放在语音识别之前，可降低通话和录音中的背景噪声。需要在多人共处的房间里聚焦某一位说话人时，请使用参考录音。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Clarity | Speech enhancement | elbic by KugelAudio",
+      "url": "https://elbic.com/models/clarity/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | elbic Docs",
+      "url": "https://docs.elbic.com/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | elbic Docs",
+      "url": "https://docs.elbic.com/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | elbic by KugelAudio",
+      "url": "https://elbic.com/pricing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech enhancement | elbic Docs",
+      "url": "https://docs.elbic.com/features/speech-enhancement",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech Enhancement API | elbic Docs",
+      "url": "https://docs.elbic.com/api-reference/endpoints/speech-enhancement",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

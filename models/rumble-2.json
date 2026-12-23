@@ -1,0 +1,129 @@
+{
+  "id": "rumble-2",
+  "object": "model",
+  "created": 1794268800,
+  "owned_by": "reson8",
+  "name": "Rumble-2",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "@reson8-labs/agents-plugin-reson8",
+      "livekit-plugins-reson8",
+      "pipecat-reson8"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "EUR",
+      "unit": "hour",
+      "input": 0.16,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-10",
+    "knowledge_cutoff": null,
+    "description": "Our most accurate speech-to-text model and the one we recommend for most use cases, available on every endpoint. It supports diarization, timestamps and word-level detail, custom models and phrases, filler mode, and number formatting.\n\nLanguages: Afrikaans, Albanian, Arabic, Azerbaijani, Basque, Belarusian, Bengali, Bosnian, Bulgarian, Cantonese, Catalan, Cebuano, Chinese, Croatian, Czech, Danish, Dutch, English, Estonian, Filipino, Finnish, French, Frisian, Galician, German, Greek, Hindi, Hungarian, Icelandic, Indonesian, Italian, Japanese, Javanese, Korean, Latvian, Lithuanian, Macedonian, Malay, Maltese, Marathi, Norwegian Bokmål, Persian, Polish, Portuguese, Romanian, Russian, Serbian, Slovak, Slovenian, Spanish, Swedish, Tamil, Thai, Turkish, Ukrainian, and Vietnamese. See Languages for the language codes.",
+    "docs": "https://docs.reson8.dev/speech-to-text/models/#rumble-2",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "reson8",
+      "model": "rumble-2",
+      "base_url": "https://api.reson8.dev",
+      "endpoints": {
+        "audio": "POST /v1/speech-to-text/prerecorded"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "reson8",
+      "model": "rumble-2",
+      "base_url": "wss://api.reson8.dev",
+      "endpoints": {
+        "realtime": "WS /v1/speech-to-text/realtime"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "EUR",
+          "unit": "hour",
+          "input": 0.24,
+          "output": null,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "我们最准确的语音转文本模型，也是我们为大多数用例推荐的模型，在每个端点上均可用。它支持说话人分离、时间戳和词级细节、自定义模型和短语、填充词模式以及数字格式化。\n\n语言：南非荷兰语、阿尔巴尼亚语、阿拉伯语、阿塞拜疆语、巴斯克语、白俄罗斯语、孟加拉语、波斯尼亚语、保加利亚语、粤语、加泰罗尼亚语、宿务语、中文、克罗地亚语、捷克语、丹麦语、荷兰语、英语、爱沙尼亚语、菲律宾语、芬兰语、法语、弗里西亚语、加利西亚语、德语、希腊语、印地语、匈牙利语、冰岛语、印度尼西亚语、意大利语、日语、爪哇语、韩语、拉脱维亚语、立陶宛语、马其顿语、马来语、马耳他语、马拉地语、书面挪威语、波斯语、波兰语、葡萄牙语、罗马尼亚语、俄语、塞尔维亚语、斯洛伐克语、斯洛文尼亚语、西班牙语、瑞典语、泰米尔语、泰语、土耳其语、乌克兰语和越南语。语言代码请参阅 Languages。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models | Reson8 Documentation",
+      "url": "https://docs.reson8.dev/speech-to-text/models/#rumble-2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Meet Rumble-2 | Reson8",
+      "url": "https://www.reson8.dev/blog/rumble-2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Prerecorded API | Reson8 Documentation",
+      "url": "https://docs.reson8.dev/api/speech-to-text/prerecorded/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Realtime API | Reson8 Documentation",
+      "url": "https://docs.reson8.dev/api/speech-to-text/realtime/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Reson8（标准价取 Launch 档按量单价）",
+      "url": "https://www.reson8.dev/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LiveKit Agents | Reson8 Documentation",
+      "url": "https://docs.reson8.dev/integrations/livekit/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pipecat | Reson8 Documentation",
+      "url": "https://docs.reson8.dev/integrations/pipecat/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

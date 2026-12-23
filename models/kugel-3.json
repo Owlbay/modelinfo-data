@@ -1,0 +1,119 @@
+{
+  "id": "kugel-3",
+  "object": "model",
+  "created": null,
+  "owned_by": "kugelaudio",
+  "name": "Kugel 3",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "kugelaudio",
+      "elevenlabs",
+      "@elevenlabs/elevenlabs-js"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "EUR",
+      "unit": "minute",
+      "input": null,
+      "output": 0.07,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "If your live application already uses Kugel 3, set the model to kugel-3 explicitly. The streaming test below measured 91 ms median to first audio, including network round trip and excluding connection setup.",
+    "docs": "https://elbic.com/models/kugel-3/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "kugelaudio",
+      "model": "kugel-3",
+      "base_url": "https://api.elbic.com",
+      "endpoints": {
+        "audio": "POST /v1/tts/generate"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "kugelaudio",
+      "model": "kugel-3",
+      "base_url": "wss://api.elbic.com",
+      "endpoints": {
+        "realtime": "WS /ws/tts"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "如果你的线上应用已在使用 Kugel 3，请把模型明确设为 kugel-3。下方的流式测试测得首段音频延迟中位数为 91 毫秒，包含网络往返，不含建立连接的时间。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Kugel 3 | Text to speech | elbic by KugelAudio",
+      "url": "https://elbic.com/models/kugel-3/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | elbic Docs",
+      "url": "https://docs.elbic.com/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | elbic by KugelAudio",
+      "url": "https://elbic.com/pricing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Generate Speech API | elbic Docs",
+      "url": "https://docs.elbic.com/api-reference/tts/generate",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Stream Speech | elbic Docs",
+      "url": "https://docs.elbic.com/api-reference/tts/stream",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Quickstart | elbic Docs",
+      "url": "https://docs.elbic.com/sdks/quickstart",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ElevenLabs API Compatibility | elbic Docs",
+      "url": "https://docs.elbic.com/integrations/elevenlabs-proxy",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

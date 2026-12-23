@@ -1,0 +1,80 @@
+{
+  "id": "yating-asr-jp-std",
+  "object": "model",
+  "created": null,
+  "owned_by": "yating",
+  "name": "Yating asr-jp-std",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "TWD",
+      "unit": "hour",
+      "input": 96,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "日本語",
+    "docs": "https://developer.yating.tw/doc/asr-ASR%20%E5%8D%B3%E6%99%82%E8%AA%9E%E9%9F%B3%E8%BD%89%E6%96%87%E5%AD%97",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "yating",
+      "model": "asr-jp-std",
+      "base_url": "wss://asr.api.yating.tw",
+      "endpoints": {
+        "realtime": "WS /ws/v1/"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Japanese"
+    }
+  },
+  "sources": [
+    {
+      "title": "ASR 即時語音轉文字（語言模型代碼）| Yating Dev Console",
+      "url": "https://developer.yating.tw/doc/asr-ASR%20%E5%8D%B3%E6%99%82%E8%AA%9E%E9%9F%B3%E8%BD%89%E6%96%87%E5%AD%97",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "價格（語音轉文字-即時 TWD 96 每小時音訊；不含 5% 稅）| Yating Dev Console",
+      "url": "https://developer.yating.tw/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

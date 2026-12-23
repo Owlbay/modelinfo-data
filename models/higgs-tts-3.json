@@ -1,0 +1,118 @@
+{
+  "id": "higgs-tts-3",
+  "object": "model",
+  "created": 1780531200,
+  "owned_by": "boson",
+  "name": "Higgs TTS 3",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 14,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-06-04",
+    "knowledge_cutoff": null,
+    "description": "Higgs TTS 3 is built for voice chat: it speaks, not just reads. It turns model responses into expressive conversational speech across 100+ languages, with zero-shot voice cloning and inline control over emotion, style, prosody, pauses, and sound effects.",
+    "docs": "https://docs.boson.ai/models/higgs-tts/overview",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "boson",
+      "model": "higgs-tts-3",
+      "base_url": "https://api.boson.ai",
+      "endpoints": {
+        "audio": "POST /v1/audio/speech"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "boson",
+      "model": "higgs-tts-3",
+      "base_url": "wss://api.boson.ai",
+      "endpoints": {
+        "realtime": "WS /v1/audio/speech/live"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Higgs TTS 3 为语音聊天而打造：它是在说话，而不只是朗读。它将模型回复转化为富有表现力的对话式语音，覆盖 100 多种语言，支持零样本声音克隆，并可内联控制情感、风格、韵律、停顿和音效。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Overview - Boson",
+      "url": "https://docs.boson.ai/models/higgs-tts/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Higgs TTS 3: beyond reading, toward real speech for voice AI – Boson AI",
+      "url": "https://www.boson.ai/blog/higgs-tts-3",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create a speech - Boson",
+      "url": "https://docs.boson.ai/api-reference/audio/create-a-speech",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech WebSocket - Boson",
+      "url": "https://docs.boson.ai/api-reference/tts/speech-live",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Streaming - Boson",
+      "url": "https://docs.boson.ai/models/higgs-tts/streaming",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Migrate from OpenAI - Boson",
+      "url": "https://docs.boson.ai/models/higgs-tts/openai-compatible",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing - Boson",
+      "url": "https://docs.boson.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

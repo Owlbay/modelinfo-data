@@ -1,0 +1,82 @@
+{
+  "id": "hamsa-tts-en",
+  "object": "model",
+  "created": null,
+  "owned_by": "hamsa",
+  "name": "hamsa-tts-en",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://docs.tryhamsa.com/api-reference/endpoint/rt-generate-tts-stream-v3",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "hamsa",
+      "model": "hamsa-tts-en",
+      "base_url": "https://api.tryhamsa.com",
+      "endpoints": {
+        "audio": "POST /v3/realtime/tts-stream"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "hamsa",
+      "model": "hamsa-tts-en",
+      "base_url": "wss://api.tryhamsa.com",
+      "endpoints": {
+        "realtime": "WS /v1/realtime/ws"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {},
+  "sources": [
+    {
+      "title": "Stream Speech with Style (v3) | Hamsa Docs",
+      "url": "https://docs.tryhamsa.com/api-reference/endpoint/rt-generate-tts-stream-v3",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text-to-Speech (WebSocket) | Hamsa Docs",
+      "url": "https://docs.tryhamsa.com/websocket/websocket-tts",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text to Speech | Hamsa Docs",
+      "url": "https://docs.tryhamsa.com/text-to-speech/introduction",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

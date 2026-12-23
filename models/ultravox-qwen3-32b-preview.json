@@ -1,0 +1,117 @@
+{
+  "id": "ultravox-qwen3-32b-preview",
+  "object": "model",
+  "created": null,
+  "owned_by": "ultravox",
+  "name": "Ultravox Qwen3 32B Preview",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "ultravox-client",
+      "ultravox-react-native"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "text",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "input": 0.05,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://docs.ultravox.ai/changelog/migration/qwen3",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2025-12-03",
+      "shutdown_date": "2025-12-22",
+      "replacement": [
+        "ultravox-v0.7"
+      ],
+      "source": "https://docs.ultravox.ai/changelog/deprecation"
+    }
+  },
+  "providers": [
+    {
+      "id": "ultravox",
+      "model": "fixie-ai/ultravox-qwen3-32b-preview",
+      "base_url": "https://api.ultravox.ai",
+      "endpoints": {
+        "realtime": "POST /api/calls"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "fixie-ai/ultravox-qwen3-32b-preview"
+  ],
+  "translations": {},
+  "sources": [
+    {
+      "title": "Migrating from Qwen3 32B Model - Ultravox Docs",
+      "url": "https://docs.ultravox.ai/changelog/migration/qwen3",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "News & Updates - Ultravox Docs",
+      "url": "https://docs.ultravox.ai/changelog/news",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deprecation Guide - Ultravox Docs",
+      "url": "https://docs.ultravox.ai/changelog/deprecation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create Call - Ultravox Docs",
+      "url": "https://docs.ultravox.ai/api-reference/calls/calls-post",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Protocol & Data Messages - Ultravox Docs",
+      "url": "https://docs.ultravox.ai/apps/datamessages",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SDKs - Ultravox Docs",
+      "url": "https://docs.ultravox.ai/apps/sdks",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing Plans | Ultravox.ai — Real-time, speech native voice AI",
+      "url": "https://www.ultravox.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

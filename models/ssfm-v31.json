@@ -1,0 +1,109 @@
+{
+  "id": "ssfm-v31",
+  "object": "model",
+  "created": 1793145600,
+  "owned_by": "typecast",
+  "name": "SSFM 3.1",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "@neosapience/typecast-js",
+      "typecast-python"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-28",
+    "knowledge_cutoff": null,
+    "description": "Improved fidelity to input text and speech generation stability\nThis model improves speech generation stability and fidelity to the input text, while retaining the same features and supported languages as the previous model.",
+    "docs": "https://typecast.ai/docs/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "typecast",
+      "model": "ssfm-v31",
+      "base_url": "https://api.typecast.ai",
+      "endpoints": {
+        "audio": "POST /v1/text-to-speech"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "提升了对输入文本的忠实度和语音生成稳定性\n该模型提升了语音生成的稳定性以及对输入文本的忠实度，同时保留与上一代模型相同的功能和支持语言。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models | Typecast",
+      "url": "https://typecast.ai/docs/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Typecast",
+      "url": "https://typecast.ai/docs/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text To Speech | Typecast",
+      "url": "https://typecast.ai/docs/api-reference/text-to-speech/text-to-speech",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Streaming Text To Speech | Typecast",
+      "url": "https://typecast.ai/docs/api-reference/text-to-speech/streaming-text-to-speech",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text To Speech with Timestamps | Typecast",
+      "url": "https://typecast.ai/docs/api-reference/text-to-speech/text-to-speech-with-timestamps",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create Instant Clone | Typecast",
+      "url": "https://typecast.ai/docs/api-reference/custom-voices/create-instant-clone",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK | Typecast",
+      "url": "https://typecast.ai/docs/sdk/python",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "JavaScript/TypeScript SDK | Typecast",
+      "url": "https://typecast.ai/docs/sdk/javascript",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text-to-Speech API Pricing & Plans | Typecast API",
+      "url": "https://typecast.ai/pricing/api/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

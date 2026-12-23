@@ -1,0 +1,89 @@
+{
+  "id": "mars-8.1-pro",
+  "object": "model",
+  "created": null,
+  "owned_by": "camb-ai",
+  "name": "MARS 8.1 Pro",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "@camb-ai/sdk",
+      "camb-sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "High-fidelity Pro model with widest language and accent coverage\nImproves significantly over legacy `mars-pro` for pronunciation, overall prosody, accent control, and accent coverage, and supports inline CMU phonemes and non-verbal tags. Replaces legacy `mars-pro`. For best results on MARS 8.1 models, use a reference voice in the same language and accent as your target locale.",
+    "docs": "https://docs.camb.ai/models#mars-8-1-pro-48khz",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "camb-ai",
+      "model": "mars-8.1-pro",
+      "base_url": "https://client.camb.ai/apis",
+      "endpoints": {
+        "audio": "POST /tts-stream"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "高保真 Pro 模型，语言和口音覆盖最广\n在发音、整体韵律、口音控制和口音覆盖方面较旧版 `mars-pro` 有显著提升，并支持内联 CMU 音素和非语言标签。取代旧版 `mars-pro`。为使 MARS 8.1 模型达到最佳效果，请使用与目标区域设置的语言和口音相同的参考音色。"
+    }
+  },
+  "sources": [
+    {
+      "title": "MARS TTS Models - CAMB.AI",
+      "url": "https://docs.camb.ai/models#mars-8-1-pro-48khz",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Stream Text-to-Speech Audio - CAMB.AI",
+      "url": "https://docs.camb.ai/api-reference/endpoint/create-tts-stream",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "TypeScript SDK - CAMB.AI",
+      "url": "https://docs.camb.ai/sdk-guides/typescript-sdk",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK - CAMB.AI",
+      "url": "https://docs.camb.ai/sdk-guides/python-sdk",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | CAMB.AI（按积分套餐计费，无固定单价）",
+      "url": "https://www.camb.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "homer-1.0",
+  "object": "model",
+  "created": 1797206400,
+  "owned_by": "speechify",
+  "name": "Homer 1.0",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "hour",
+      "input": 0.45,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-14",
+    "knowledge_cutoff": null,
+    "description": "Stream a person's speech to Homer 1.0 over one WebSocket and get text formatted for the field it goes into.",
+    "docs": "https://speechify.ai/dictation-api",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "speechify",
+      "model": "homer-1.0",
+      "base_url": "wss://api.speechify.ai",
+      "endpoints": {
+        "realtime": "WS /v1/audio/dictation/ws"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "通过一个 WebSocket 将人的语音流式传输给 Homer 1.0，即可获得为目标输入框排好格式的文本。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Dictation API（Homer 1.0）| SpeechifyAI",
+      "url": "https://speechify.ai/dictation-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models（homer-1.0） | SpeechifyAI API Docs",
+      "url": "https://docs.speechify.ai/build/guides/concepts/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Dictation — Messages and limits（wss://api.speechify.ai/v1/audio/dictation/ws，model homer-1.0）| SpeechifyAI API Docs",
+      "url": "https://docs.speechify.ai/build/guides/dictation/messages",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing（Homer 1.0：Free / Starter $0.45、Pro $0.36、Scale $0.27 per hour；取入门档价）| SpeechifyAI",
+      "url": "https://speechify.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Dictation: speech in, finished text out（2026-12-14） | SpeechifyAI Changelog",
+      "url": "https://docs.speechify.ai/build/changelog/2026/12/14",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "velma-2-music-detection-batch",
+  "object": "model",
+  "created": null,
+  "owned_by": "modulate",
+  "name": "Music & Speech Detection Batch",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "hour",
+      "input": 0.01,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Classify music and speech in an audio file. Returns frame-level probabilities, a primary label, and percentage breakdowns of content type.",
+    "docs": "https://docs.modulate.ai/api-reference/music-detection/batch",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "modulate",
+      "model": "velma-2-music-detection-batch",
+      "base_url": "https://platform.modulate.ai",
+      "endpoints": {
+        "audio": "POST /api/velma-2-music-detection-batch"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "对音频文件中的音乐和语音进行分类。返回帧级概率、主要标签，以及各内容类型的百分比构成。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Music Detection Batch - Modulate",
+      "url": "https://docs.modulate.ai/api-reference/music-detection/batch",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech to Text API Pricing & Voice AI Rates | Modulate",
+      "url": "https://www.modulate.ai/api-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FAQ - Modulate",
+      "url": "https://docs.modulate.ai/faq",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

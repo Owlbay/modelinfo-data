@@ -1,0 +1,97 @@
+{
+  "id": "moss-tts-2.0-pro-preview",
+  "object": "model",
+  "created": null,
+  "owned_by": "mosi",
+  "name": "MOSS-TTS-2.0-Pro-Preview",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_characters",
+      "input": 20,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "MOSS-TTS-2.0-Pro-Preview 支持流式语音生成，自然度与表现力出众，可基于文本自主适配最佳韵律与表达；音色克隆高相似且稳定，多语种发音准确。",
+    "docs": "https://platform.moss.cn/docs/models/moss-tts-2.0-pro-preview",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "mosi",
+      "model": "moss-tts-2.0-pro-preview",
+      "base_url": "https://api.mosi.cn",
+      "endpoints": {
+        "audio": "POST /v1/audio/speech"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "moss-tts-2.0-pro-preview-2026-12-15"
+  ],
+  "translations": {
+    "en": {
+      "description": "MOSS-TTS-2.0-Pro-Preview supports streaming speech generation with outstanding naturalness and expressiveness, and can autonomously adapt the best prosody and delivery based on the text; voice cloning is highly similar and stable, and multilingual pronunciation is accurate."
+    }
+  },
+  "sources": [
+    {
+      "title": "MOSS-TTS-2.0-Pro-Preview - MOSS API",
+      "url": "https://platform.moss.cn/docs/models/moss-tts-2.0-pro-preview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "单人语音生成 - MOSS API",
+      "url": "https://platform.moss.cn/docs/reference/speech",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "价格 - MOSS API",
+      "url": "https://platform.moss.cn/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API 概览 - MOSS API",
+      "url": "https://platform.moss.cn/docs/reference",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型 - MOSS API",
+      "url": "https://platform.moss.cn/docs/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

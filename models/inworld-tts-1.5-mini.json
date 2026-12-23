@@ -1,0 +1,130 @@
+{
+  "id": "inworld-tts-1.5-mini",
+  "object": "model",
+  "created": 1768953600,
+  "owned_by": "inworld",
+  "name": "Inworld TTS-1.5 Mini",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "@inworld/tts",
+      "inworld-tts"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 15,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2026-01-21",
+    "knowledge_cutoff": null,
+    "description": "We’re releasing Inworld TTS-1.5, the fastest, highest-quality realtime voice AI models available. With time-to-first-audio P90 latency of <250ms for 1.5 Max and <130ms for 1.5 Mini (4x faster than prior generations) and top rankings on independent leaderboards, this release sets a new standard for developers building voice-enabled applications at scale. TTS-1.5 improves on the Inworld models already #1 on leaderboards with 30% greater expressiveness, 40% reduction in word error rates, and enhanced multilingual support. Whether you're powering conversational AI agents, live translation, or interactive media experiences, TTS 1.5 gives you the world’s best text-to-speech without compromise.\nInworld TTS-1.5 Max is recommended for most applications, while TTS-1.5 Mini is optimized for hyper-latency sensitive applications.",
+    "docs": "https://inworld.ai/blog/introducing-inworld-tts-1-5",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "inworld-tts-2",
+        "inworld-tts-2-flash"
+      ],
+      "source": "https://docs.inworld.ai/tts/tts-models"
+    }
+  },
+  "providers": [
+    {
+      "id": "inworld",
+      "model": "inworld-tts-1.5-mini",
+      "base_url": "https://api.inworld.ai",
+      "endpoints": {
+        "audio": "POST /tts/v1/voice"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "inworld",
+      "model": "inworld-tts-1.5-mini",
+      "base_url": "wss://api.inworld.ai",
+      "endpoints": {
+        "realtime": "WS /tts/v1/voice:streamBidirectional"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "我们发布 Inworld TTS-1.5，这是目前速度最快、质量最高的实时语音 AI 模型。1.5 Max 的首段音频 P90 延迟低于 250 毫秒，1.5 Mini 低于 130 毫秒（比前几代快 4 倍），并在独立排行榜上名列前茅，此次发布为大规模构建语音应用的开发者树立了新标准。TTS-1.5 在已位居排行榜第一的 Inworld 模型基础上改进，表现力提升 30%，词错误率降低 40%，并增强了多语言支持。无论您是在支持对话式 AI 智能体、实时翻译还是互动媒体体验，TTS 1.5 都能为您带来毫不妥协的全球最佳文本转语音。\nInworld TTS-1.5 Max 推荐用于大多数应用，而 TTS-1.5 Mini 针对对延迟极度敏感的应用进行了优化。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Inworld TTS-1.5 (January 2026) | Inworld AI",
+      "url": "https://inworld.ai/blog/introducing-inworld-tts-1-5",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "TTS models | Inworld AI Docs",
+      "url": "https://docs.inworld.ai/tts/tts-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "TTS release notes | Inworld AI Docs",
+      "url": "https://docs.inworld.ai/release-notes/tts.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Inworld AI（存档 2026-07-29：https://inworld.ai/pricing，最后一次列出 TTS 1.5 价格的可查存档，On-Demand 标准价）",
+      "url": "https://web.archive.org/web/20260729060257/https://inworld.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Developer Quickstart | Inworld AI Docs（存档 2026-04-15：https://docs.inworld.ai/quickstart-tts）",
+      "url": "https://web.archive.org/web/20260415163550/https://docs.inworld.ai/quickstart-tts",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Synthesize speech (WebSocket) API reference | Inworld AI Docs",
+      "url": "https://docs.inworld.ai/api-reference/ttsAPI/texttospeech/synthesize-speech-websocket.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Node.js SDK | Inworld AI Docs（存档 2026-04-15：https://docs.inworld.ai/tts/node-sdk）",
+      "url": "https://web.archive.org/web/20260415155919/https://docs.inworld.ai/tts/node-sdk",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK | Inworld AI Docs（存档 2026-05-16：https://docs.inworld.ai/tts/python-sdk）",
+      "url": "https://web.archive.org/web/20260516172418/https://docs.inworld.ai/tts/python-sdk",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

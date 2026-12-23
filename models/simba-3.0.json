@@ -1,0 +1,122 @@
+{
+  "id": "simba-3.0",
+  "object": "model",
+  "created": 1778284800,
+  "owned_by": "speechify",
+  "name": "Simba 3.0",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "@speechify/ai-sdk-provider"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 10,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-05-09",
+    "knowledge_cutoff": null,
+    "description": "An older model that remains available, in English, German, Spanish, French, Italian, and Brazilian Portuguese. It is the API default when a request names no model, so a new integration names Simba 3.5.",
+    "docs": "https://speechify.ai/models#simba-3-0",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "speechify",
+      "model": "simba-3.0",
+      "base_url": "https://api.speechify.ai",
+      "endpoints": {
+        "audio": "POST /v1/audio/speech"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "speechify",
+      "model": "simba-3.0",
+      "base_url": "wss://api.speechify.ai",
+      "endpoints": {
+        "realtime": "WS /v1/audio/stream/ws"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "一款较早的模型，仍然可用，支持英语、德语、西班牙语、法语、意大利语和巴西葡萄牙语。当请求未指定模型时，它是 API 的默认模型，因此新的集成应指定 Simba 3.5。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Speech Synthesis Models — Simba 3.0 | SpeechifyAI",
+      "url": "https://speechify.ai/models#simba-3-0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models（simba-3.0） | SpeechifyAI API Docs",
+      "url": "https://docs.speechify.ai/build/guides/concepts/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing（Simba 3.0 and 3.2：Starter $10、Pro $8、Scale $6 per 1M characters；取入门档 Starter 价）| SpeechifyAI",
+      "url": "https://speechify.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create speech（POST /v1/audio/speech，model 取值 simba-3.0 / 3.2 / 3.5）| SpeechifyAI API Docs",
+      "url": "https://docs.speechify.ai/build/api-reference/v1/audio/speech",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Streaming | SpeechifyAI API Docs",
+      "url": "https://docs.speechify.ai/build/guides/text-to-speech/streaming",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Stream speech from text input（wss://api.speechify.ai/v1/audio/stream/ws）| SpeechifyAI API Docs",
+      "url": "https://docs.speechify.ai/build/api-reference/v1/audio/stream/ws",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "New simba-3.0 streaming model（2026-05-09） | SpeechifyAI Changelog",
+      "url": "https://docs.speechify.ai/build/changelog/2026/5/9",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Vercel AI SDK — @speechify/ai-sdk-provider（api.sdk only）| SpeechifyAI API Docs",
+      "url": "https://docs.speechify.ai/build/guides/integrations/vercel-ai-sdk",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

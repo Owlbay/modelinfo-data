@@ -1,0 +1,86 @@
+{
+  "id": "silma-tts-v2-msa",
+  "object": "model",
+  "created": null,
+  "owned_by": "silma",
+  "name": "SILMA TTS v2 (Modern Standard Arabic)",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "SILMA TTS Models are state-of-the-art Multilingual Text-to-Speech models and APIs offering natural-sounding synthesis for English, Modern Standard Arabic (Fus'ha) and Saudi Najdi dialect, purposely designed for your voice agent platform.",
+    "docs": "https://silma.ai/products",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "silma",
+      "model": "silma-tts-v2-msa",
+      "base_url": "https://api.silma.ai/tts/v2",
+      "endpoints": {
+        "audio": "POST /stream"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "silma",
+      "model": "silma-tts-v2-msa",
+      "base_url": "wss://api.silma.ai/tts/v2",
+      "endpoints": {
+        "realtime": "WS /ws/stream"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "SILMA TTS 模型是最先进的多语言文本转语音模型与 API，为英语、现代标准阿拉伯语（Fus'ha）和沙特纳吉迪方言提供自然流畅的合成，专为您的语音智能体平台而设计。"
+    }
+  },
+  "sources": [
+    {
+      "title": "SILMA AI Voice Products",
+      "url": "https://silma.ai/products",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SILMA TTS v2 API | SILMA TTS API | Developer Portal",
+      "url": "https://dev.silma.ai/apis/silma-tts-api-2/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SILMA TTS - AI Voice Studio（模型显示名称）",
+      "url": "https://app.silma.ai/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "velma-2-pii-phi-redaction-streaming",
+  "object": "model",
+  "created": 1778544000,
+  "owned_by": "modulate",
+  "name": "PII/PHI Redaction Streaming",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "hour",
+      "input": 0.08,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-05-12",
+    "knowledge_cutoff": null,
+    "description": "Real-time PII/PHI redaction over WebSocket — receive a redacted transcript and a redacted MP3 clip per utterance.\nReal-time PII/PHI redaction over WebSocket. Streams audio to the server and receives, per utterance, a redacted transcript and a redacted MP3 clip with the PII/PHI ranges silenced.",
+    "docs": "https://docs.modulate.ai/api-reference/redaction/streaming",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "modulate",
+      "model": "velma-2-pii-phi-redaction-streaming",
+      "base_url": "wss://platform.modulate.ai",
+      "endpoints": {
+        "realtime": "WS /api/velma-2-pii-phi-redaction-streaming"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "通过 WebSocket 进行实时 PII/PHI 脱敏——每条话语都会收到一份脱敏后的转写文本和一段脱敏后的 MP3 片段。\n通过 WebSocket 进行实时 PII/PHI 脱敏。将音频流式传输到服务器，并按每条话语接收脱敏后的转写文本，以及 PII/PHI 区段已静音的脱敏 MP3 片段。"
+    }
+  },
+  "sources": [
+    {
+      "title": "PII/PHI Redaction Streaming - Modulate",
+      "url": "https://docs.modulate.ai/api-reference/redaction/streaming",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech to Text API Pricing & Voice AI Rates | Modulate",
+      "url": "https://www.modulate.ai/api-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "PII & PHI Redaction for Audio in Real Time | Modulate",
+      "url": "https://www.modulate.ai/blog/velma-pii-phi-redaction-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FAQ - Modulate",
+      "url": "https://docs.modulate.ai/faq",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "velma-2-synthetic-voice-detection-batch",
+  "object": "model",
+  "created": 1774915200,
+  "owned_by": "modulate",
+  "name": "Synthetic Voice Detection Batch",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "hour",
+      "input": 0.25,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-03-31",
+    "knowledge_cutoff": null,
+    "description": "Detect synthetic (AI-generated) voice in a pre-recorded audio file. Returns a per-frame verdict with a confidence score.",
+    "docs": "https://docs.modulate.ai/api-reference/svd/batch",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "modulate",
+      "model": "velma-2-synthetic-voice-detection-batch",
+      "base_url": "https://platform.modulate.ai",
+      "endpoints": {
+        "audio": "POST /api/velma-2-synthetic-voice-detection-batch"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "检测预先录制的音频文件中的合成（AI 生成）语音。返回逐帧判定结果及置信度分数。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Synthetic Voice Detection Batch - Modulate",
+      "url": "https://docs.modulate.ai/api-reference/svd/batch",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech to Text API Pricing & Voice AI Rates | Modulate",
+      "url": "https://www.modulate.ai/api-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Modulate Launches Velma Deepfake Detect for Fraud | Modulate",
+      "url": "https://www.modulate.ai/press-releases/modulate-launches-velma-deepfake-detect-a-paradigm-shift-in-the-economics-of-fraud-prevention",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FAQ - Modulate",
+      "url": "https://docs.modulate.ai/faq",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

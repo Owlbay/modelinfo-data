@@ -1,0 +1,97 @@
+{
+  "id": "resonant-1",
+  "object": "model",
+  "created": 1775606400,
+  "owned_by": "reson8",
+  "name": "Resonant-1",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2026-04-08",
+    "knowledge_cutoff": null,
+    "description": "The model requests use when `model` is omitted, available on every endpoint: diarization, timestamps and word-level detail, custom models and phrases, and filler mode.\n\nResonant-1 is deprecated. It keeps working, but new integrations should use Rumble-2, which supports every language Resonant-1 does. When migrating, note that turn-end thresholds need retuning.\n\nLanguages: Dutch, English, French, Frisian, German, Italian, Polish, Portuguese, Spanish, and Swedish. See Languages for the language codes.",
+    "docs": "https://docs.reson8.dev/speech-to-text/models/#resonant-1",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "rumble-2"
+      ],
+      "source": "https://docs.reson8.dev/speech-to-text/models/#resonant-1"
+    }
+  },
+  "providers": [
+    {
+      "id": "reson8",
+      "model": "resonant-1",
+      "base_url": "https://api.reson8.dev",
+      "endpoints": {
+        "audio": "POST /v1/speech-to-text/prerecorded"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "reson8",
+      "model": "resonant-1",
+      "base_url": "wss://api.reson8.dev",
+      "endpoints": {
+        "realtime": "WS /v1/speech-to-text/realtime"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "省略 `model` 时请求所使用的模型，在每个端点上均可用：说话人分离、时间戳和词级细节、自定义模型和短语，以及填充词模式。\n\nResonant-1 已弃用。它仍可继续使用，但新的集成应使用 Rumble-2，后者支持 Resonant-1 支持的所有语言。迁移时请注意，轮次结束阈值需要重新调整。\n\n语言：荷兰语、英语、法语、弗里西亚语、德语、意大利语、波兰语、葡萄牙语、西班牙语和瑞典语。语言代码请参阅 Languages。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models | Reson8 Documentation",
+      "url": "https://docs.reson8.dev/speech-to-text/models/#resonant-1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Resonant-1 and Resonant-1-flash | Reson8",
+      "url": "https://www.reson8.dev/blog/benchmarks",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Prerecorded API | Reson8 Documentation",
+      "url": "https://docs.reson8.dev/api/speech-to-text/prerecorded/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Realtime API | Reson8 Documentation",
+      "url": "https://docs.reson8.dev/api/speech-to-text/realtime/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

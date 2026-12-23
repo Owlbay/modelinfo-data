@@ -1,0 +1,92 @@
+{
+  "id": "velma-2-stt-streaming-multilingual-vfast",
+  "object": "model",
+  "created": null,
+  "owned_by": "modulate",
+  "name": "Multilingual Fast Transcription Streaming",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "hour",
+      "input": 0.06,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "deprecated",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Low-latency multilingual speech-to-text over WebSocket. Covers 25 languages with automatic language identification, with optional speaker labels, word timestamps, and per-utterance language codes.\nLow-latency multilingual speech-to-text over WebSocket. The spoken language is identified automatically, so the client declares no language and uses no per-language endpoint. Interim partial transcripts stream while audio arrives, and a final utterance is emitted for each segment of speech.\nThis endpoint produces no emotion, accent, or PII/PHI data. Use STT Streaming if you need those.",
+    "docs": "https://docs.modulate.ai/api-reference/stt/streaming-multilingual-vfast",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2027-05-24",
+      "replacement": [
+        "velma-2-stt-streaming"
+      ],
+      "source": "https://docs.modulate.ai/guides/migrate-from-fast-stt"
+    }
+  },
+  "providers": [
+    {
+      "id": "modulate",
+      "model": "velma-2-stt-streaming-multilingual-vfast",
+      "base_url": "wss://platform.modulate.ai",
+      "endpoints": {
+        "realtime": "WS /api/velma-2-stt-streaming-multilingual-vfast"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "通过 WebSocket 进行低延迟多语言语音转文字。覆盖 25 种语言并自动识别语种，可选说话人标签、词级时间戳和每条话语的语言代码。\n通过 WebSocket 进行低延迟多语言语音转文字。所说语言会自动识别，因此客户端无需声明语言，也不使用按语言区分的端点。音频到达期间会流式输出中间的部分转写结果，并为每段语音输出一条最终话语。\n此端点不产生情绪、口音或 PII/PHI 数据。如需这些数据，请使用 STT Streaming。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Multilingual Fast Transcription Streaming - Modulate",
+      "url": "https://docs.modulate.ai/api-reference/stt/streaming-multilingual-vfast",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Migrate from the Fast transcription endpoints - Modulate",
+      "url": "https://docs.modulate.ai/guides/migrate-from-fast-stt",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FAQ - Modulate",
+      "url": "https://docs.modulate.ai/faq",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

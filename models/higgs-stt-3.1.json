@@ -1,0 +1,90 @@
+{
+  "id": "higgs-stt-3.1",
+  "object": "model",
+  "created": null,
+  "owned_by": "boson",
+  "name": "Higgs STT 3.1",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "input": 0.0025,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Speech-to-text model for transcribing user audio.",
+    "docs": "https://docs.boson.ai/models/higgs-realtime/guides/connections-and-sessions",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "boson",
+      "model": "higgs-stt-3.1",
+      "base_url": "wss://api.boson.ai",
+      "endpoints": {
+        "realtime": "WS /v1/realtime"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "用于转写用户音频的语音转文本模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Connections and sessions - Boson",
+      "url": "https://docs.boson.ai/models/higgs-realtime/guides/connections-and-sessions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Overview - Boson",
+      "url": "https://docs.boson.ai/models/higgs-realtime/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Migrate an existing integration - Boson",
+      "url": "https://docs.boson.ai/models/higgs-realtime/migrate-an-existing-integration",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing - Boson",
+      "url": "https://docs.boson.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

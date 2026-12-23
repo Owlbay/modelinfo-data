@@ -1,0 +1,105 @@
+{
+  "id": "higgs-avatar",
+  "object": "model",
+  "created": 1782345600,
+  "owned_by": "boson",
+  "name": "Higgs Avatar",
+  "api": {
+    "types": [
+      "video",
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "output": [
+      "video",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "input": 0,
+      "output": 0.025,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-06-25",
+    "knowledge_cutoff": null,
+    "description": "Turn one image into an avatar that talks: live in your voice agent's calls, or as a video.\nOne image is enough. A photo, a drawing or a cartoon. No training for each character.\nThe whole avatar moves. Face, hands and body follow the speech, at 24 frames per second.\nAny character. People, animals, creatures and robots.",
+    "docs": "https://docs.boson.ai/models/higgs-avatar/overview",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "boson",
+      "model": "higgs-avatar",
+      "base_url": "https://api.boson.ai",
+      "endpoints": {
+        "video": "POST /v1/videos",
+        "realtime": "POST /v1/avatar/sessions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "把一张图片变成会说话的数字人：可在您的语音智能体通话中实时出现，也可生成视频。\n一张图片就够。照片、绘画或卡通均可，无需为每个角色单独训练。\n整个数字人都会动。面部、双手和身体随语音而动，每秒 24 帧。\n任意角色。人物、动物、生物和机器人。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Overview - Boson",
+      "url": "https://docs.boson.ai/models/higgs-avatar/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Realtime sessions - Boson",
+      "url": "https://docs.boson.ai/models/higgs-avatar/realtime-sessions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video generation - Boson",
+      "url": "https://docs.boson.ai/models/higgs-avatar/video-generation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing - Boson",
+      "url": "https://docs.boson.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Higgs Avatar API is now available – Boson AI",
+      "url": "https://www.boson.ai/blog/higgs-avatar-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Higgs Avatar 2: bring every voice agent to life – Boson AI",
+      "url": "https://www.boson.ai/blog/higgs-avatar-2",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "smallest-hydra-v1.0",
+  "object": "model",
+  "created": 1779494400,
+  "owned_by": "smallest",
+  "name": "Hydra 1.0",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-05-23",
+    "knowledge_cutoff": null,
+    "description": "Hydra, Smallest AI's in-house speech-to-speech model, is now live. A single WebSocket carries microphone audio from your client to the model and streams synthesised response audio back - no STT → LLM → TTS pipeline in the middle.",
+    "docs": "https://docs.smallest.ai/changelog/models/2026/5/23",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-12-15",
+      "replacement": [
+        "smallest-hydra-v1.1"
+      ],
+      "source": "https://docs.smallest.ai/changelog/hydra/2026/12/15"
+    }
+  },
+  "providers": [
+    {
+      "id": "smallest",
+      "model": "hydra-v1.0",
+      "base_url": "wss://api.smallest.ai/waves/v1",
+      "endpoints": {
+        "realtime": "WS /s2s"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "hydra"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Smallest AI 自研的语音到语音模型 Hydra 现已上线。一个 WebSocket 即可将麦克风音频从客户端传给模型，并以流式返回合成的回复音频——中间没有 STT → LLM → TTS 流水线。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Changelog: Hydra - full-duplex speech-to-speech model",
+      "url": "https://docs.smallest.ai/changelog/models/2026/5/23",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog: Hydra 1.0 retired - use hydra-v1.1",
+      "url": "https://docs.smallest.ai/changelog/hydra/2026/12/15",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deprecation Notices | Smallest AI Docs",
+      "url": "https://docs.smallest.ai/api-reference/deprecations/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Hydra | Smallest AI Docs",
+      "url": "https://docs.smallest.ai/model-cards/speech-to-speech/hydra",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog: Speech-to-Speech: Hydra V1.1 released, ?model=hydra deprecated",
+      "url": "https://docs.smallest.ai/changelog/models/2026/8/20",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

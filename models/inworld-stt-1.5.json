@@ -1,0 +1,112 @@
+{
+  "id": "inworld-stt-1.5",
+  "object": "model",
+  "created": 1797465600,
+  "owned_by": "inworld",
+  "name": "Realtime STT-1.5",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "hour",
+      "input": 0.1,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-17",
+    "knowledge_cutoff": null,
+    "description": "Today we're releasing Realtime STT-1.5, our speech-to-text model for voice agents. It makes fewer errors on conversational English, it catches the one-word replies that end up lost on phone calls, and it costs $0.10 an hour of audio on every plan.\nRealtime STT-1.5 pairs an updated recognition model with SAVA, our open-source model for speech and turn detection, so the agent gets the words and knows when the caller has finished.\nIt also adds four new features, each shown below on the same audio, off and on. Turn-taking waits for the caller to finish instead of cutting in on a pause. Voice Profile reads who is speaking and how, such as an adult or a child, happy or laughing. Speakers labels who said what when several people talk. Word Timestamps time every word, so captions keep pace with the speaker.",
+    "docs": "https://inworld.ai/blog/introducing-realtime-stt-1-5",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "inworld",
+      "model": "inworld/inworld-stt-1.5",
+      "base_url": "https://api.inworld.ai",
+      "endpoints": {
+        "audio": "POST /stt/v1/transcribe"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "inworld",
+      "model": "inworld/inworld-stt-1.5",
+      "base_url": "wss://api.inworld.ai",
+      "endpoints": {
+        "realtime": "WS /stt/v1/transcribe:streamBidirectional"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "inworld/inworld-stt-1.5"
+  ],
+  "translations": {
+    "zh": {
+      "description": "今天我们发布 Realtime STT-1.5，这是我们面向语音智能体的语音转文本模型。它在对话英语上的错误更少，能捕捉到电话通话中容易丢失的单词回复，并且在每个套餐上每小时音频的费用都是 0.10 美元。\nRealtime STT-1.5 将更新后的识别模型与 SAVA（我们用于语音和轮次检测的开源模型）相结合，让智能体既能得到文字，又知道来电者何时说完。\n它还新增了四项功能，下文分别用同一段音频展示关闭与开启时的效果。轮流发言（Turn-taking）会等来电者说完，而不是在停顿时插话。声音画像（Voice Profile）识别说话的是谁以及怎么说，例如成人还是儿童、开心还是在笑。说话人（Speakers）在多人交谈时标注谁说了什么。单词时间戳（Word Timestamps）为每个词计时，让字幕跟上说话人的节奏。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Introducing Realtime STT-1.5 | Inworld AI（$0.10 an hour on every plan）",
+      "url": "https://inworld.ai/blog/introducing-realtime-stt-1-5",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech-to-Text: Realtime Streaming STT API | Inworld AI",
+      "url": "https://inworld.ai/speech-to-text",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "STT release notes | Inworld AI Docs",
+      "url": "https://docs.inworld.ai/release-notes/stt.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "STT overview | Inworld AI Docs",
+      "url": "https://docs.inworld.ai/stt/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Transcribe API reference | Inworld AI Docs",
+      "url": "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Transcribe (WebSocket) API reference | Inworld AI Docs",
+      "url": "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe-stream-websocket.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "id": "breeze-tts-2",
+  "object": "model",
+  "created": 1786060800,
+  "owned_by": "breezeblue",
+  "name": "Breeze TTS 2",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "@breeze.blue/sdk",
+      "breeze-blue"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 30,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-08-07",
+    "knowledge_cutoff": null,
+    "description": "Breeze TTS 2, a new speech model built for interactive experiences.\n\nBreeze TTS 2 brings natural-language voice design, voice direction for any voice, and low-latency streaming generation together in a single model. Built for the next generation of real-time voice AI, it enables users to design any voice, direct every performance, and bring it to life in real time.",
+    "docs": "https://breezeblue.ai/breeze-tts-2",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "breezeblue",
+      "model": "breeze-tts-2",
+      "base_url": "https://api.breeze.blue",
+      "endpoints": {
+        "audio": "POST /v1/text-to-speech/{voice_id}"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "breezeblue",
+      "model": "breeze-tts-2",
+      "base_url": "wss://api.breeze.blue",
+      "endpoints": {
+        "realtime": "WS /v1/text-to-speech/{voice_id}/stream-input"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Breeze TTS 2，为交互式体验打造的全新语音模型。\n\nBreeze TTS 2 将自然语言声音设计、面向任意声音的演绎指导以及低延迟流式生成融合在单一模型中。它为下一代实时语音 AI 而打造，让用户能够设计任意声音、指导每一次演绎，并实时将其呈现出来。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Introducing Breeze TTS 2 | Breeze Blue",
+      "url": "https://breezeblue.ai/breeze-tts-2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text to speech | Breeze Blue",
+      "url": "https://docs.breezeblue.ai/guides/text-to-speech",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Convert text to speech | Breeze Blue",
+      "url": "https://docs.breezeblue.ai/api-reference/text-to-speech/convert-text-to-speech",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Realtime text to speech | Breeze Blue",
+      "url": "https://docs.breezeblue.ai/guides/realtime-text-to-speech",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SDK quickstart | Breeze Blue",
+      "url": "https://docs.breezeblue.ai/quickstart",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Breeze Blue（官方标价 $30 / 1M characters；中日韩字符按 2 个计）",
+      "url": "https://breezeblue.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

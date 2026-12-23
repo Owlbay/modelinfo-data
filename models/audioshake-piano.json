@@ -1,0 +1,97 @@
+{
+  "id": "audioshake-piano",
+  "object": "model",
+  "created": null,
+  "owned_by": "audioshake",
+  "name": "Piano",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "audioshake"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio",
+      "video"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Isolate piano from any song with AudioShake's AI piano separator. The piano model pulls grand piano, upright, and layered piano parts out of a full mix.\nIt handles piano across genres and production styles, from a single sustained chord to a fully pedaled performance sitting under vocals and a full band.",
+    "docs": "https://www.audioshake.ai/stems/piano",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "audioshake",
+      "model": "piano",
+      "base_url": "https://api.audioshake.ai",
+      "endpoints": {
+        "audio": "POST /tasks"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "用 AudioShake 的 AI 钢琴分离器从任意歌曲中分离钢琴。钢琴模型可从完整混音中提取三角钢琴、立式钢琴以及叠加的钢琴声部。\n它能处理各种流派和制作风格的钢琴，从单个延音和弦，到人声和整支乐队之下全程使用踏板的演奏。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Piano Separator: Isolate Piano from Songs | AudioShake",
+      "url": "https://www.audioshake.ai/stems/piano",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models - AudioShake Developers",
+      "url": "https://developer.audioshake.ai/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create Task - AudioShake Developers",
+      "url": "https://developer.audioshake.ai/api-reference/tasks/create",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "List Models（GET /models 接口返回）",
+      "url": "https://api.audioshake.ai/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Formats - AudioShake Developers",
+      "url": "https://developer.audioshake.ai/api-reference/formats",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python Library & CLI - AudioShake Developers",
+      "url": "https://developer.audioshake.ai/tools/python",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Billing & Credits - AudioShake Developers",
+      "url": "https://developer.audioshake.ai/billing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "nlpearl-v2-preview",
+  "object": "model",
+  "created": null,
+  "owned_by": "nlpearl",
+  "name": "Pearl TTS v2",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 38,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Pearl TTS v2 is a conversational text-to-speech model for AI voice agents, with ~100 ms to first audio, native hesitations in six languages, and voice cloning from five seconds. Available on NLPearl and via API.",
+    "docs": "https://nlpearl.ai/text-to-speech",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "nlpearl",
+      "model": "nlpearl-v2-preview",
+      "base_url": "https://api.nlpearl.ai",
+      "endpoints": {
+        "audio": "POST /v2/Speech"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Pearl TTS v2 是面向 AI 语音智能体的对话式文本转语音模型，首段音频约 100 毫秒，原生支持六种语言的语气停顿，并可用五秒音频克隆声音。可在 NLPearl 上使用，也可通过 API 调用。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Conversational Text-to-Speech for AI Agents | Pearl TTS v2 - NLPearl",
+      "url": "https://nlpearl.ai/text-to-speech",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text to Speech | NLPearl API",
+      "url": "https://developers.nlpearl.ai/api-reference/v2/speech/text-to-speech",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text to Speech (Streaming) | NLPearl API",
+      "url": "https://developers.nlpearl.ai/api-reference/v2/speech/text-to-speech-stream",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Voice Studio | NLPearl",
+      "url": "https://developers.nlpearl.ai/pages/voice_studio",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing - NLPearl（取 Starter 档标价 $38 / 1M characters）",
+      "url": "https://nlpearl.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

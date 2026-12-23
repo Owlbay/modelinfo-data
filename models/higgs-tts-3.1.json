@@ -1,0 +1,118 @@
+{
+  "id": "higgs-tts-3.1",
+  "object": "model",
+  "created": 1796169600,
+  "owned_by": "boson",
+  "name": "Higgs TTS 3.1",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 14,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-02",
+    "knowledge_cutoff": null,
+    "description": "Chat-native text-to-speech with streaming, 197 languages, instant voice cloning, and inline emotion and style control.",
+    "docs": "https://docs.boson.ai/models/higgs-tts/overview",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "boson",
+      "model": "higgs-tts-3.1",
+      "base_url": "https://api.boson.ai",
+      "endpoints": {
+        "audio": "POST /v1/audio/speech"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "boson",
+      "model": "higgs-tts-3.1",
+      "base_url": "wss://api.boson.ai",
+      "endpoints": {
+        "realtime": "WS /v1/audio/speech/live"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "对话原生的文本转语音，支持流式输出、197 种语言、即时声音克隆，以及内联的情感与风格控制。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Overview - Boson",
+      "url": "https://docs.boson.ai/models/higgs-tts/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create a speech - Boson",
+      "url": "https://docs.boson.ai/api-reference/audio/create-a-speech",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech WebSocket - Boson",
+      "url": "https://docs.boson.ai/api-reference/tts/speech-live",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Streaming - Boson",
+      "url": "https://docs.boson.ai/models/higgs-tts/streaming",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Migrate from OpenAI - Boson",
+      "url": "https://docs.boson.ai/models/higgs-tts/openai-compatible",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing - Boson",
+      "url": "https://docs.boson.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Higgs TTS 3.1, available today: text-to-speech built for voice agents – Boson AI",
+      "url": "https://www.boson.ai/blog/higgs-tts-3-1",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "smallest-electron-2.0",
+  "object": "model",
+  "created": 1795996800,
+  "owned_by": "smallest",
+  "name": "Electron 2.0",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 49152,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-30",
+    "knowledge_cutoff": null,
+    "description": "Smallest AI's in-house LLM for voice agents: OpenAI-compatible chat completions, under 300 ms to first token, 70 languages.",
+    "docs": "https://docs.smallest.ai/model-cards/llm/electron",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "smallest",
+      "model": "electron-2.0",
+      "base_url": "https://api.india.smallest.ai/waves/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Smallest AI 自研的语音智能体大语言模型：兼容 OpenAI 的 Chat Completions，首 Token 延迟低于 300 毫秒，支持 70 种语言。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Electron | Smallest AI Docs",
+      "url": "https://docs.smallest.ai/model-cards/llm/electron",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog: Electron 2.0 on the API, scored on MTVA-Bench",
+      "url": "https://docs.smallest.ai/changelog/models/2026/11/30",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Supported Parameters | Smallest AI Docs",
+      "url": "https://docs.smallest.ai/models/llm/supported-parameters",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Prefix Caching | Smallest AI Docs",
+      "url": "https://docs.smallest.ai/models/llm/prefix-caching",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Concurrency and Limits | Smallest AI Docs",
+      "url": "https://docs.smallest.ai/api-reference/concurrency-and-limits",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

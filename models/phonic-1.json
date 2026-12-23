@@ -1,0 +1,105 @@
+{
+  "id": "phonic-1",
+  "object": "model",
+  "created": 1793232000,
+  "owned_by": "phonic",
+  "name": "Phonic-1",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "phonic"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio",
+      "text"
+    ],
+    "output": [
+      "audio",
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "input": 0.07,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-29",
+    "knowledge_cutoff": null,
+    "description": "Today we're introducing Phonic-1, the most advanced speech-to-speech model for agentic tasks. Phonic-1 captured the number one spot on the Artificial Analysis Speech to Speech Index and delivers the highest task success rate on agentic tasks at the lowest latency.",
+    "docs": "https://phonic.ai/blog/phonic-1",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "phonic",
+      "model": "phonic-1",
+      "base_url": "wss://api.phonic.ai",
+      "endpoints": {
+        "realtime": "WS /v1/sts/ws"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "今天我们推出 Phonic-1，面向智能体任务的最先进的语音到语音模型。Phonic-1 夺得 Artificial Analysis Speech to Speech Index 第一名，并以最低的延迟在智能体任务上实现最高的任务成功率。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Introducing Phonic-1 and our $27.5M Series A | Phonic Blog",
+      "url": "https://phonic.ai/blog/phonic-1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Phonic Docs",
+      "url": "https://docs.phonic.ai/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "conversations（WebSocket API 参考）| Phonic Docs",
+      "url": "https://docs.phonic.ai/api-reference/conversations/conversations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Phonic",
+      "url": "https://phonic.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "TypeScript SDK | Phonic Docs",
+      "url": "https://docs.phonic.ai/docs/get-started/installation/typescript_sdk",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK | Phonic Docs",
+      "url": "https://docs.phonic.ai/docs/get-started/installation/python_sdk",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

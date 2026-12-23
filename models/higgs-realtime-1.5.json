@@ -1,0 +1,123 @@
+{
+  "id": "higgs-realtime-1.5",
+  "object": "model",
+  "created": 1796256000,
+  "owned_by": "boson",
+  "name": "Higgs Realtime 1.5",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.75,
+      "output": 4.5,
+      "cache_read": 0.25,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-03",
+    "knowledge_cutoff": null,
+    "description": "The latest end-to-end speech-to-speech model. Consumes and produces audio directly, with built-in turn detection, barge-in handling, and tool calling. The examples in these docs use it.",
+    "docs": "https://docs.boson.ai/models/higgs-realtime/overview",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "boson",
+      "model": "higgs-realtime-1.5",
+      "base_url": "wss://api.boson.ai",
+      "endpoints": {
+        "realtime": "WS /v1/realtime"
+      },
+      "reasoning_param": "reasoning.effort"
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "最新的端到端语音到语音模型。直接接收并生成音频，内置轮次检测、插话打断处理和工具调用。本文档中的示例均使用该模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Overview - Boson",
+      "url": "https://docs.boson.ai/models/higgs-realtime/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Connections and sessions - Boson",
+      "url": "https://docs.boson.ai/models/higgs-realtime/guides/connections-and-sessions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Reasoning - Boson",
+      "url": "https://docs.boson.ai/models/higgs-realtime/guides/reasoning",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image input - Boson",
+      "url": "https://docs.boson.ai/models/higgs-realtime/guides/image-input",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Tool use - Boson",
+      "url": "https://docs.boson.ai/models/higgs-realtime/guides/tool-calling",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Migrate an existing integration - Boson",
+      "url": "https://docs.boson.ai/models/higgs-realtime/migrate-an-existing-integration",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Server events - Boson",
+      "url": "https://docs.boson.ai/api-reference/realtime/server-events",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing - Boson",
+      "url": "https://docs.boson.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Higgs Realtime 1.5: smarter, faster, cheaper – Boson AI",
+      "url": "https://www.boson.ai/blog/higgs-realtime-1-5",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "silma-tts-v2-ksa",
+  "object": "model",
+  "created": null,
+  "owned_by": "silma",
+  "name": "SILMA TTS v2 (Saudi Dialect)",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Bring hyper-realistic Saudi Najdi & Bilingual speech to your voice orchestration pipeline using our Arabic Text to Speech models. SILMA TTS v2.0 KSA delivers 280ms TTFT streaming infrastructure built explicitly for voice agent providers, telephony platforms, and conversational AI developers targeting the MENA market",
+    "docs": "https://silma.ai/saudi-tts-model",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "silma",
+      "model": "silma-tts-v2-ksa",
+      "base_url": "https://api.silma.ai/tts/v2",
+      "endpoints": {
+        "audio": "POST /stream"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "silma",
+      "model": "silma-tts-v2-ksa",
+      "base_url": "wss://api.silma.ai/tts/v2",
+      "endpoints": {
+        "realtime": "WS /ws/stream"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "使用我们的阿拉伯语文本转语音模型，为您的语音编排管线带来超逼真的沙特纳吉迪方言及双语语音。SILMA TTS v2.0 KSA 提供 280ms TTFT 的流式基础设施，专为面向中东和北非市场的语音智能体提供商、电话平台和对话式 AI 开发者打造"
+    }
+  },
+  "sources": [
+    {
+      "title": "Saudi TTS Model for the Najdi Dialect | SILMA AI",
+      "url": "https://silma.ai/saudi-tts-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SILMA TTS v2 API | SILMA TTS API | Developer Portal",
+      "url": "https://dev.silma.ai/apis/silma-tts-api-2/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SILMA AI Voice Products",
+      "url": "https://silma.ai/products",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SILMA TTS - AI Voice Studio（模型显示名称）",
+      "url": "https://app.silma.ai/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

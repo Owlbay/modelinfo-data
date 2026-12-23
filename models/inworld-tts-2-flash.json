@@ -1,0 +1,129 @@
+{
+  "id": "inworld-tts-2-flash",
+  "object": "model",
+  "created": 1786233600,
+  "owned_by": "inworld",
+  "name": "Realtime TTS-2 Flash",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "@inworld/tts",
+      "inworld-tts",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 15,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-08-09",
+    "knowledge_cutoff": null,
+    "description": "Our fastest, most cost-efficient model — built for latency-critical, high-volume workloads\n- Our lowest latency — 20 ms TTFB*, 5× faster than inworld-tts-2\n- Lowest cost per character\n- Same 200+ languages and locales as inworld-tts-2\n- High quality instant voice cloning\n* P90 time to first audio byte, measured server-side — excludes network latency.",
+    "docs": "https://docs.inworld.ai/tts/tts-models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "inworld",
+      "model": "inworld-tts-2-flash",
+      "base_url": "https://api.inworld.ai",
+      "endpoints": {
+        "audio": "POST /tts/v1/voice"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "inworld",
+      "model": "inworld-tts-2-flash",
+      "base_url": "wss://api.inworld.ai",
+      "endpoints": {
+        "realtime": "WS /tts/v1/voice:streamBidirectional"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "我们速度最快、性价比最高的模型——专为对延迟要求严苛的大批量工作负载打造\n- 我们最低的延迟——20 毫秒 TTFB*，比 inworld-tts-2 快 5 倍\n- 每字符成本最低\n- 与 inworld-tts-2 相同的 200 多种语言和地区变体\n- 高质量的即时声音克隆\n* 首个音频字节时间的 P90，在服务器端测量——不含网络延迟。"
+    }
+  },
+  "sources": [
+    {
+      "title": "TTS models | Inworld AI Docs",
+      "url": "https://docs.inworld.ai/tts/tts-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "TTS release notes | Inworld AI Docs",
+      "url": "https://docs.inworld.ai/release-notes/tts.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Inworld AI（On-Demand 标准价）",
+      "url": "https://inworld.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Synthesize speech API reference | Inworld AI Docs",
+      "url": "https://docs.inworld.ai/api-reference/ttsAPI/texttospeech/synthesize-speech.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Synthesize speech (streaming) | Inworld AI Docs",
+      "url": "https://docs.inworld.ai/tts/synthesize-speech-streaming.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Synthesize speech (WebSocket) API reference | Inworld AI Docs",
+      "url": "https://docs.inworld.ai/api-reference/ttsAPI/texttospeech/synthesize-speech-websocket.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI compatibility（TTS）| Inworld AI Docs",
+      "url": "https://docs.inworld.ai/tts/openai-compatibility.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK | Inworld AI Docs",
+      "url": "https://docs.inworld.ai/tts/python-sdk.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Node.js SDK | Inworld AI Docs",
+      "url": "https://docs.inworld.ai/tts/node-sdk.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

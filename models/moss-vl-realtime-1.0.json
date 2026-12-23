@@ -1,0 +1,103 @@
+{
+  "id": "moss-vl-realtime-1.0",
+  "object": "model",
+  "created": null,
+  "owned_by": "mosi",
+  "name": "MOSS-VL-Realtime-1.0",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "minute",
+      "input": 0.04,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "MOSS-VL-Realtime-1.0 通过一条 WebSocket 连接持续接收 JPEG、PNG 或 WebP 图像帧，并返回增量文本回答，适用于摄像头、屏幕等持续画面理解场景。",
+    "docs": "https://platform.moss.cn/docs/models/moss-vl-realtime-1.0",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "mosi",
+      "model": "moss-vl-realtime-1.0",
+      "base_url": "wss://api.mosi.cn",
+      "endpoints": {
+        "realtime": "WS /v1/realtime"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "moss-vl-realtime-1.0-2026-09-09"
+  ],
+  "translations": {
+    "en": {
+      "description": "MOSS-VL-Realtime-1.0 continuously receives JPEG, PNG, or WebP image frames over one WebSocket connection and returns incremental text answers, suited to continuous visual understanding scenarios such as cameras and screens."
+    }
+  },
+  "sources": [
+    {
+      "title": "MOSS-VL-Realtime-1.0 - MOSS API",
+      "url": "https://platform.moss.cn/docs/models/moss-vl-realtime-1.0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "MOSS-VL-Realtime-1.0 - MOSS API (English)",
+      "url": "https://platform.moss.cn/en/docs/models/moss-vl-realtime-1.0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "实时视频理解 - MOSS API",
+      "url": "https://platform.moss.cn/docs/reference/vl-realtime",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "价格 - MOSS API",
+      "url": "https://platform.moss.cn/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型 - MOSS API",
+      "url": "https://platform.moss.cn/docs/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API 概览 - MOSS API",
+      "url": "https://platform.moss.cn/docs/reference",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

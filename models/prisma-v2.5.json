@@ -1,0 +1,130 @@
+{
+  "id": "prisma-v2.5",
+  "object": "model",
+  "created": 1781827200,
+  "owned_by": "gnani",
+  "name": "Prisma v2.5",
+  "api": {
+    "types": [
+      "audio",
+      "realtime",
+      "batch"
+    ],
+    "sdk": [
+      "gnani-vachana"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "INR",
+      "unit": "hour",
+      "input": 20,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "batch"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-06-19",
+    "knowledge_cutoff": null,
+    "description": "The default speech-to-text model for Indian languages. You choose the language, and it returns the words as text, with optional number formatting, find-and-replace and word boosting.",
+    "docs": "https://docs.gnani.ai/api/STT/models/prisma-v2-5",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "gnani",
+      "model": "prisma-v2.5",
+      "base_url": "https://api.vachana.ai",
+      "endpoints": {
+        "audio": "POST /stt/v3",
+        "batch": "POST /stt/v3/batch/jobs"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "gnani",
+      "model": "prisma-v2.5",
+      "base_url": "wss://api.vachana.ai",
+      "endpoints": {
+        "realtime": "WS /stt/v3/stream"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "面向印度语言的默认语音转文字模型。由您选择语言，它将话语以文本形式返回，并可选用数字格式化、查找替换和词语增强。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Prisma v2.5 | Gnani AI Docs",
+      "url": "https://docs.gnani.ai/api/STT/models/prisma-v2-5",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Gnani AI Docs",
+      "url": "https://docs.gnani.ai/api/STT/models/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Capability matrix | Gnani AI Docs",
+      "url": "https://docs.gnani.ai/api/introduction/capability-matrix",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Realtime streaming | Gnani AI Docs",
+      "url": "https://docs.gnani.ai/api/STT/stt-websocket",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Batch transcription | Gnani AI Docs",
+      "url": "https://docs.gnani.ai/api/STTBatch/Introduction",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Label speakers | Gnani AI Docs（说话人标签与起止时间）",
+      "url": "https://docs.gnani.ai/api/STT/label-speakers",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK | Gnani AI Docs",
+      "url": "https://docs.gnani.ai/python-sdk/introduction",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Limits and billing | Gnani AI Docs（₹20/小时音频、₹18/1 万字符，不含 GST，各模型同价）",
+      "url": "https://docs.gnani.ai/resources/limits-and-billing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Gnani AI launches Prisma v2.5 | Gnani AI Newsroom（2026-06-19 发布）",
+      "url": "https://www.gnani.ai/press-releases/gnani-ai-launches-prisma-v2-5-speech-to-text-model",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

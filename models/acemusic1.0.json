@@ -1,0 +1,95 @@
+{
+  "id": "acemusic1.0",
+  "object": "model",
+  "created": null,
+  "owned_by": "acemusic",
+  "name": "ACE Music v1",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 0.12,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Stable model for song and instrumental generation.\n\nProvide a style description and optional lyrics. Without lyrics, the model generates instrumental music. Each request returns one song. Set a target duration from 30 to 360 seconds, or let the model choose.\n\nMP3 is always included; request WAV or FLAC when needed. ABC and MIDI are not supported as generation inputs through this API.",
+    "docs": "https://acemusic.ai/api-docs/models/acemusic-v1/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "acemusic",
+      "model": "acemusic1.0",
+      "base_url": "https://api.acemusic.ai",
+      "endpoints": {
+        "audio": "POST /v1/tasks"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "用于生成歌曲和器乐的稳定模型。\n\n提供风格描述和可选的歌词。不提供歌词时，模型生成纯器乐。每次请求返回一首歌曲。可将目标时长设为 30 到 360 秒，也可以由模型自行决定。\n\n始终包含 MP3；需要时可请求 WAV 或 FLAC。通过此 API 生成时，不支持以 ABC 和 MIDI 作为输入。"
+    }
+  },
+  "sources": [
+    {
+      "title": "ACE Music v1 | ACE Music API",
+      "url": "https://acemusic.ai/api-docs/models/acemusic-v1/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Music API pricing | ACE Music API（按首计价，每次请求固定生成 1 首）",
+      "url": "https://acemusic.ai/api-docs/pricing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Submit a task | ACE Music API",
+      "url": "https://acemusic.ai/api-docs/generate-song/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Generate a song | ACE Music API",
+      "url": "https://acemusic.ai/api-docs/song-generation/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Features and models | ACE Music API",
+      "url": "https://acemusic.ai/api-docs/features/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

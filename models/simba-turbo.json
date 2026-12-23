@@ -1,0 +1,115 @@
+{
+  "id": "simba-turbo",
+  "object": "model",
+  "created": 1716336000,
+  "owned_by": "speechify",
+  "name": "Simba Turbo",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "@speechify/api",
+      "speechify-api"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 10,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-05-22",
+    "knowledge_cutoff": null,
+    "description": "Simba Turbo is a text-to-speech model that emphasizes faster processing speeds and the ability to control emotional tones in the voice output. Tailored for users who require quick response times and prefer to adjust the emotional undertones to better match the context of the text being read. The audio output of this model is distinctively different from other models.",
+    "docs": "https://web.archive.org/web/20250328104423/https://docs.sws.speechify.com/docs/get-started/models",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "simba-english",
+        "simba-multilingual"
+      ],
+      "source": "https://web.archive.org/web/20260416210438/https://docs.sws.speechify.com/api-reference/api-reference/tts/audio/speech"
+    }
+  },
+  "providers": [
+    {
+      "id": "speechify",
+      "model": "simba-turbo",
+      "base_url": "https://api.speechify.ai",
+      "endpoints": {
+        "audio": "POST /v1/audio/speech"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Simba Turbo 是一款文本转语音模型，强调更快的处理速度以及控制语音输出情感语气的能力。专为需要快速响应、并希望调整情感基调以更好地契合所朗读文本语境的用户打造。该模型的音频输出与其他模型明显不同。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Text-to-Speech Models（2025-03-28，原网址 https://docs.sws.speechify.com/docs/get-started/models）| Speechify API",
+      "url": "https://web.archive.org/web/20250328104423/https://docs.sws.speechify.com/docs/get-started/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "New model, simba-turbo, and Multilingual support（2024-05-22） | SpeechifyAI Changelog",
+      "url": "https://docs.speechify.ai/build/20240522_api-new-model-simba-turbo-and-multilingual-support",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Speech（2026-04-16，model 取值含 simba-base、simba-english、simba-multilingual、simba-turbo；原网址 https://docs.sws.speechify.com/api-reference/api-reference/tts/audio/speech）| Speechify API",
+      "url": "https://web.archive.org/web/20260416210438/https://docs.sws.speechify.com/api-reference/api-reference/tts/audio/speech",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Stream（2025-03-28，流式端点接受同样四个 model 取值；原网址 https://docs.sws.speechify.com/api-reference/api-reference/tts/audio/stream）| Speechify API",
+      "url": "https://web.archive.org/web/20250328103231/https://docs.sws.speechify.com/api-reference/api-reference/tts/audio/stream",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Speechify API Pricing（2025-07-07，Pay-As-You-Go $10 / 1M characters，原网址 https://speechify.com/pricing-api/）",
+      "url": "https://web.archive.org/web/20250707184855/https://speechify.com/pricing-api/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models（在用模型清单，已不含此模型） | SpeechifyAI API Docs",
+      "url": "https://docs.speechify.ai/build/guides/concepts/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Moving off the SDKs — speechify-api、@speechify/api（api.sdk only）| SpeechifyAI API Docs",
+      "url": "https://docs.speechify.ai/build/guides/get-started/official-sdks",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

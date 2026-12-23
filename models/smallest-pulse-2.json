@@ -1,0 +1,76 @@
+{
+  "id": "smallest-pulse-2",
+  "object": "model",
+  "created": 1790812800,
+  "owned_by": "smallest",
+  "name": "Pulse 2.0",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-01",
+    "knowledge_cutoff": null,
+    "description": "English-only streaming speech to text with built-in end-of-turn detection, per-utterance emotion, and per-utterance gender - all from one WebSocket.",
+    "docs": "https://docs.smallest.ai/model-cards/speech-to-text/pulse-2-0",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "smallest",
+      "model": "pulse-2",
+      "base_url": "wss://api.smallest.ai/waves/v1",
+      "endpoints": {
+        "realtime": "WS /stt/live"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "仅支持英语的流式语音转文字，内置话轮结束检测、逐句情绪识别和逐句性别识别——全部通过一个 WebSocket 完成。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Pulse 2.0 | Smallest AI Docs",
+      "url": "https://docs.smallest.ai/model-cards/speech-to-text/pulse-2-0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog: Pulse 2.0 launch: built-in end-of-turn detection, emotion, and gender",
+      "url": "https://docs.smallest.ai/changelog/pulse-stt/2026/10/1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog: Pulse 2.0 is available on Enterprise plans",
+      "url": "https://docs.smallest.ai/changelog/pulse-stt/2026/11/30",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "faseeh-v1-preview",
+  "object": "model",
+  "created": null,
+  "owned_by": "munsit",
+  "name": "Faseeh",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "livekit-plugins-munsit",
+      "pipecat-plugins-munsit"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 100,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Faseeh is Munsit's Arabic voice synthesis model — natural, high-quality speech across multiple Arabic dialects.\nHigh-quality Arabic voice synthesis model\nNatural-sounding Arabic speech · Multiple Arabic dialects supported · High-quality voice generation · Optimized for clarity and naturalness",
+    "docs": "https://docs.munsit.com/text-to-speech/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "munsit",
+      "model": "faseeh-v1-preview",
+      "base_url": "https://api.munsit.com",
+      "endpoints": {
+        "audio": "POST /api/v1/text-to-speech/{model_id}"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "munsit",
+      "model": "faseeh-v1-preview",
+      "base_url": "wss://api.munsit.com",
+      "endpoints": {
+        "realtime": "WS /api/v1/websocket/text-to-speech"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Faseeh 是 Munsit 的阿拉伯语语音合成模型——覆盖多种阿拉伯语方言的自然、高质量语音。\n高质量阿拉伯语语音合成模型\n自然的阿拉伯语语音 · 支持多种阿拉伯语方言 · 高质量语音生成 · 针对清晰度和自然度优化"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models | Munsit Docs",
+      "url": "https://docs.munsit.com/text-to-speech/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Synthesize | Munsit Docs",
+      "url": "https://docs.munsit.com/text-to-speech/synthesize",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Audio streaming output | Munsit Docs",
+      "url": "https://docs.munsit.com/text-to-speech/audio-streaming-output",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Word timestamps | Munsit Docs",
+      "url": "https://docs.munsit.com/text-to-speech/word-timestamps",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Voice cloning | Munsit Docs",
+      "url": "https://docs.munsit.com/text-to-speech/voice-cloning",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "WebSocket protocol | Munsit Docs",
+      "url": "https://docs.munsit.com/reference/websocket",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LiveKit | Munsit Docs",
+      "url": "https://docs.munsit.com/integrations/livekit",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pipecat | Munsit Docs",
+      "url": "https://docs.munsit.com/integrations/pipecat",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Munsit Pricing（20,000 credits = $1；语音 2 credits/字符，折合 $100/百万字符）",
+      "url": "https://www.munsit.com/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

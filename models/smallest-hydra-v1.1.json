@@ -1,0 +1,87 @@
+{
+  "id": "smallest-hydra-v1.1",
+  "object": "model",
+  "created": 1787184000,
+  "owned_by": "smallest",
+  "name": "Hydra 1.1",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": "2026-08-20",
+    "knowledge_cutoff": null,
+    "description": "Full-duplex speech to speech over one WebSocket: audio in, audio out, with barge-in and tool calls handled by the model.",
+    "docs": "https://docs.smallest.ai/model-cards/speech-to-speech/hydra",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "smallest",
+      "model": "hydra-v1.1",
+      "base_url": "wss://api.smallest.ai/waves/v1",
+      "endpoints": {
+        "realtime": "WS /s2s"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "通过一个 WebSocket 实现全双工语音到语音：音频输入、音频输出，打断和工具调用均由模型处理。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Hydra | Smallest AI Docs",
+      "url": "https://docs.smallest.ai/model-cards/speech-to-speech/hydra",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog: Speech-to-Speech: Hydra V1.1 released, ?model=hydra deprecated",
+      "url": "https://docs.smallest.ai/changelog/models/2026/8/20",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Tool calling | Smallest AI Docs",
+      "url": "https://docs.smallest.ai/models/speech-to-speech/tool-calling",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing · Smallest (Hydra: Currently in beta)",
+      "url": "https://smallest.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Hydra: Full-Duplex Speech-to-Speech Model - Smallest.ai (currently invite only)",
+      "url": "https://smallest.ai/hydra",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

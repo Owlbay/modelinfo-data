@@ -1,0 +1,104 @@
+{
+  "id": "mars-8.1-flash",
+  "object": "model",
+  "created": null,
+  "owned_by": "camb-ai",
+  "name": "MARS 8.1 Flash",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "@camb-ai/sdk",
+      "camb-sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Recommended low-latency Flash model (fastest MARS 8.1)\nFastest MARS 8.1 model with improved pronunciation, prosody, and accent coverage, and supports inline English CMU phoneme overrides (e.g. `[B EY1 S]`) and non-verbal tags (e.g. `[laughter]`, `[sigh]`). Replaces legacy `mars-flash`. For best results on MARS 8.1 models, use a reference voice in the same language and accent as your target locale.",
+    "docs": "https://docs.camb.ai/models#mars-8-1-flash-48khz",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "camb-ai",
+      "model": "mars-8.1-flash",
+      "base_url": "https://client.camb.ai/apis",
+      "endpoints": {
+        "audio": "POST /tts-stream"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "camb-ai",
+      "model": "mars-8.1-flash",
+      "base_url": "wss://client.camb.ai/apis",
+      "endpoints": {
+        "realtime": "WS /live-tts/ws"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "推荐的低延迟 Flash 模型（最快的 MARS 8.1）\n最快的 MARS 8.1 模型，改进了发音、韵律和口音覆盖，并支持内联英语 CMU 音素覆写（如 `[B EY1 S]`）和非语言标签（如 `[laughter]`、`[sigh]`）。取代旧版 `mars-flash`。为使 MARS 8.1 模型达到最佳效果，请使用与目标区域设置的语言和口音相同的参考音色。"
+    }
+  },
+  "sources": [
+    {
+      "title": "MARS TTS Models - CAMB.AI",
+      "url": "https://docs.camb.ai/models#mars-8-1-flash-48khz",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Stream Text-to-Speech Audio - CAMB.AI",
+      "url": "https://docs.camb.ai/api-reference/endpoint/create-tts-stream",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Live TTS (WebSocket) - CAMB.AI",
+      "url": "https://docs.camb.ai/api-reference/websockets/live-tts",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "TypeScript SDK - CAMB.AI",
+      "url": "https://docs.camb.ai/sdk-guides/typescript-sdk",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK - CAMB.AI",
+      "url": "https://docs.camb.ai/sdk-guides/python-sdk",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | CAMB.AI（按积分套餐计费，无固定单价）",
+      "url": "https://www.camb.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

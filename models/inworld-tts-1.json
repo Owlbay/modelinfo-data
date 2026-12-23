@@ -1,0 +1,113 @@
+{
+  "id": "inworld-tts-1",
+  "object": "model",
+  "created": null,
+  "owned_by": "inworld",
+  "name": "Inworld TTS-1",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 5,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Today, we are launching Inworld TTS - a new generation of text-to-speech models that deliver cutting-edge quality and latency for the most accessible price on the market. Our flagship model at launch, Inworld TTS-1, offered realistic, context-aware speech synthesis and precise zero-shot voice cloning, outperforming comparable solutions from leading labs.\nAt launch, Inworld TTS-1 was available via API and can be experienced in the TTS Playground, where you can test pre-built voices or clone your own from a short audio sample.\nWe are also releasing Inworld TTS-1-Max, a larger, more expressive model, as experimental.",
+    "docs": "https://inworld.ai/blog/introducing-inworld-tts",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-06-15",
+      "replacement": [
+        "inworld-tts-2",
+        "inworld-tts-2-flash"
+      ],
+      "source": "https://docs.inworld.ai/tts/tts-models"
+    }
+  },
+  "providers": [
+    {
+      "id": "inworld",
+      "model": "inworld-tts-1",
+      "base_url": "https://api.inworld.ai",
+      "endpoints": {
+        "audio": "POST /tts/v1/voice"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "inworld",
+      "model": "inworld-tts-1",
+      "base_url": "wss://api.inworld.ai",
+      "endpoints": {
+        "realtime": "WS /tts/v1/voice:streamBidirectional"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "今天，我们推出 Inworld TTS——新一代文本转语音模型，以市场上最亲民的价格提供尖端的质量和延迟。我们发布时的旗舰模型 Inworld TTS-1 提供逼真、能感知上下文的语音合成和精准的零样本声音克隆，表现优于领先实验室的同类方案。\n发布时，Inworld TTS-1 可通过 API 使用，并可在 TTS Playground 中体验，您可以在那里测试预置声音，或用一小段音频样本克隆自己的声音。\n我们还以实验性形式发布 Inworld TTS-1-Max，这是一个更大、表现力更强的模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Introducing Inworld TTS-1 | Inworld AI",
+      "url": "https://inworld.ai/blog/introducing-inworld-tts",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "TTS models | Inworld AI Docs",
+      "url": "https://docs.inworld.ai/tts/tts-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Inworld AI（存档 2026-01-15：https://inworld.ai/pricing，最后一次列出 Inworld-TTS-1 与 TTS-1-Max 价格的可查存档）",
+      "url": "https://web.archive.org/web/20260115012336/https://inworld.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Developer Quickstart | Inworld AI Docs（存档 2025-12-15：https://docs.inworld.ai/docs/quickstart-tts）",
+      "url": "https://web.archive.org/web/20251215015124/https://docs.inworld.ai/docs/quickstart-tts",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Synthesize speech (WebSocket) | Inworld AI Docs（存档 2025-11-14）",
+      "url": "https://web.archive.org/web/20251114105741/https://docs.inworld.ai/api-reference/ttsAPI/texttospeech/synthesize-speech-websocket",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

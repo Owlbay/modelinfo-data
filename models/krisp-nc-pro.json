@@ -1,0 +1,71 @@
+{
+  "id": "krisp-nc-pro",
+  "object": "model",
+  "created": null,
+  "owned_by": "krisp",
+  "name": "Noise Cancellation HD",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Stream noisy audio to the Krisp Noise Cancellation WebSocket endpoint and get it back with background noise removed, in real time.\n\nStream audio to Krisp over a WebSocket and get back the same audio with background noise removed, frame by frame, in realtime. This endpoint removes background noise, not background voices. To remove background voices, use Voice Isolation. Typical uses are telephony, contact-center and voice-agent pipelines.\n\nTwo models are available: `nc-tel` (Noise Cancellation Telephony) for 8 kHz or 16 kHz audio, and `nc-pro` (Noise Cancellation HD) for wideband 32 kHz audio. Select the model with `model` in the client hello.",
+    "docs": "https://developers-docs.krisp.ai/docs/realtime-noise-cancellation",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "krisp",
+      "model": "nc-pro",
+      "base_url": "wss://streaming.krisp.ai",
+      "endpoints": {
+        "realtime": "WS /noise-cancellation"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "将带噪音频流式发送到 Krisp 噪声消除 WebSocket 端点，实时取回去除背景噪声后的音频。\n\n通过 WebSocket 将音频流式发送到 Krisp，逐帧实时取回去除背景噪声后的同一音频。此端点去除的是背景噪声，而非背景人声。要去除背景人声，请使用 Voice Isolation。典型用途包括电话、联络中心和语音智能体流水线。\n\n提供两个模型：`nc-tel`（Noise Cancellation Telephony），用于 8 kHz 或 16 kHz 音频；`nc-pro`（Noise Cancellation HD），用于 32 kHz 宽带音频。在 client hello 中用 `model` 选择模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Noise Cancellation API | Krisp Documentation",
+      "url": "https://developers-docs.krisp.ai/docs/realtime-noise-cancellation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Krisp API Overview | Krisp Documentation",
+      "url": "https://developers-docs.krisp.ai/docs/realtime-api-overview",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "audioshake-guitar",
+  "object": "model",
+  "created": null,
+  "owned_by": "audioshake",
+  "name": "Guitar",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "audioshake"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio",
+      "video"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Isolate guitar from any song with AudioShake's AI guitar splitter. The guitar model pulls every guitar part out of the mix, across styles, genres, and effects, from clean tones to heavy distortion.\nBuilt to handle the range of sounds pedals and amplifiers create, it keeps the dynamics and sustain of a guitar performance intact.",
+    "docs": "https://www.audioshake.ai/stems/guitar",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "audioshake",
+      "model": "guitar",
+      "base_url": "https://api.audioshake.ai",
+      "endpoints": {
+        "audio": "POST /tasks"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "用 AudioShake 的 AI 吉他拆分器从任意歌曲中分离吉他。吉他模型从混音中提取每一个吉他声部，涵盖各种风格、流派和效果，从清音到重度失真。\n专为应对效果器踏板和放大器产生的各种声音而打造，完整保留吉他演奏的力度变化和延音。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Guitar Isolator: Extract Guitar from Any Song | AudioShake",
+      "url": "https://www.audioshake.ai/stems/guitar",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models - AudioShake Developers",
+      "url": "https://developer.audioshake.ai/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create Task - AudioShake Developers",
+      "url": "https://developer.audioshake.ai/api-reference/tasks/create",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "List Models（GET /models 接口返回）",
+      "url": "https://api.audioshake.ai/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Formats - AudioShake Developers",
+      "url": "https://developer.audioshake.ai/api-reference/formats",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python Library & CLI - AudioShake Developers",
+      "url": "https://developer.audioshake.ai/tools/python",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Billing & Credits - AudioShake Developers",
+      "url": "https://developer.audioshake.ai/billing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

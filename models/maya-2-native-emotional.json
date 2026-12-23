@@ -1,0 +1,91 @@
+{
+  "id": "maya-2-native-emotional",
+  "object": "model",
+  "created": null,
+  "owned_by": "maya-research",
+  "name": "Maya 2 Native Emotional",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Runs as a single deployment in Mumbai and is not pre-warmed, so a US caller pays the crossing and the first turn on a connection pays socket setup.\n\nIts output is also not reproducible — identical requests return different audio, where the default model is stable for identical input.\n\nEverything else is identical — same URL, same key, same frames, same 24 kHz.",
+    "docs": "https://docs.mayaresearch.ai/reference/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "maya-research",
+      "model": "Maya 2 Native Emotional",
+      "base_url": "https://tts.mayaresearch.ai",
+      "endpoints": {
+        "audio": "POST /v1/tts"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "maya-research",
+      "model": "Maya 2 Native Emotional",
+      "base_url": "wss://tts.mayaresearch.ai",
+      "endpoints": {
+        "realtime": "WS /v1/tts/stream"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "以单一部署形式运行在孟买，且未预热，因此美国的调用方要承担跨洋传输的延迟，连接上的第一个轮次要承担套接字建立的开销。\n\n它的输出也不可复现——相同的请求会返回不同的音频，而默认模型对相同输入是稳定的。\n\n其他一切都相同——相同的 URL、相同的密钥、相同的帧、相同的 24 kHz。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models - Maya",
+      "url": "https://docs.mayaresearch.ai/reference/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Emotion tags - Maya",
+      "url": "https://docs.mayaresearch.ai/reference/emotions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "POST /v1/tts - Maya",
+      "url": "https://docs.mayaresearch.ai/api-reference/tts",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "WSS /v1/tts/stream - Maya",
+      "url": "https://docs.mayaresearch.ai/api-reference/stream",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "id": "murf-falcon-2.1",
+  "object": "model",
+  "created": 1792368000,
+  "owned_by": "murf",
+  "name": "Falcon 2.1",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "livekit-murf",
+      "murf",
+      "pipecat-murf-tts"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 10,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-19",
+    "knowledge_cutoff": null,
+    "description": "Falcon 2.1 is an ultra-fast, scalable, and reliable text-to-speech model built for real-time conversational AI. Designed for production environments, Falcon 2.1 delivers natural, human-like speech with ~100ms time-to-first-audio and scales effortlessly to thousands of concurrent sessions.\nFalcon 2.1 also runs inside your own AWS account. Subscribe on AWS Marketplace, deploy a SageMaker endpoint, and call it there. Text and audio stay in your account, and AWS bills you. To run it in your data center, private cloud, or an air-gapped network, use Murf On-Prem.",
+    "docs": "https://murf.ai/api/docs/models/falcon-2-1",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "murf",
+      "model": "falcon-2.1",
+      "base_url": "https://global.api.murf.ai",
+      "endpoints": {
+        "audio": "POST /v1/speech/stream"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "murf",
+      "model": "falcon-2.1",
+      "base_url": "wss://global.api.murf.ai",
+      "endpoints": {
+        "realtime": "WS /v1/speech/stream-input"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Falcon 2.1 是一款超快速、可扩展且可靠的文本转语音模型，专为实时对话式 AI 打造。Falcon 2.1 面向生产环境设计，以约 100 毫秒的首段音频延迟提供自然、拟人的语音，并可轻松扩展至数千个并发会话。\nFalcon 2.1 也可以在您自己的 AWS 账户内运行。在 AWS Marketplace 上订阅，部署一个 SageMaker 端点，然后在那里调用。文本和音频留在您的账户中，由 AWS 向您计费。如需在您的数据中心、私有云或物理隔离网络中运行，请使用 Murf On-Prem。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Falcon 2.1 | Murf API Documentation",
+      "url": "https://murf.ai/api/docs/models/falcon-2-1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "October 19, 2026：Falcon 2.1 Model Launch | Murf API Changelog",
+      "url": "https://murf.ai/api/docs/changelog/2026/10/19",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "HTTP streaming | Murf API Reference",
+      "url": "https://murf.ai/api/docs/api-reference/text-to-speech/stream",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "WebSocket | Murf API Reference",
+      "url": "https://murf.ai/api/docs/api-reference/text-to-speech/stream-input",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Murf AI Pricing & Plans（API）",
+      "url": "https://murf.ai/pricing?product=api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pipecat & Murf | Murf API Documentation",
+      "url": "https://murf.ai/api/docs/voice-agents/pipecat",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LiveKit & Murf | Murf API Documentation",
+      "url": "https://murf.ai/api/docs/voice-agents/livekit",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

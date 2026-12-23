@@ -1,0 +1,72 @@
+{
+  "id": "bland-oatmeal",
+  "object": "model",
+  "created": null,
+  "owned_by": "bland",
+  "name": "Oatmeal",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Oatmeal is the Model Garden model that plays a phone caller. You give it a persona prompt, stream your agent's audio to it, and it answers as that caller. Its speech and a transcript of its words come back on the same connection. Use it to test a voice agent against a realistic caller before real callers reach it.",
+    "docs": "https://docs.bland.ai/api-v1/post/oatmeal",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "bland",
+      "model": "oatmeal",
+      "base_url": "wss://api.bland.ai",
+      "endpoints": {
+        "realtime": "WS /v1/oatmeal"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Oatmeal 是 Model Garden 中扮演电话来电者的模型。你给它一段人设提示词，把你的智能体音频流式发送给它，它就会以该来电者的身份作答。它的语音及其话语的转写文本会在同一连接上返回。可用它在真实来电者接入之前，以逼真的来电者测试语音智能体。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Oatmeal (WebSocket) | Bland",
+      "url": "https://docs.bland.ai/api-v1/post/oatmeal",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Garden | Bland",
+      "url": "https://docs.bland.ai/tts/model-garden",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "lightning-large",
+  "object": "model",
+  "created": null,
+  "owned_by": "smallest",
+  "name": "Lightning Large",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "smallestai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://docs.smallest.ai/changelog/lightning-v-3-1/2026/5/19",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "lightning_v3.1"
+      ],
+      "source": "https://docs.smallest.ai/changelog/lightning-v-3-1/2026/5/19"
+    }
+  },
+  "providers": [
+    {
+      "id": "smallest",
+      "model": "lightning-large",
+      "base_url": "https://api.smallest.ai/waves/v1",
+      "endpoints": {
+        "audio": "POST /lightning-large/get_speech"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {},
+  "sources": [
+    {
+      "title": "Changelog: Lightning v2 and Lightning Large endpoints retired - 410 Gone with v3.1 migration pointer",
+      "url": "https://docs.smallest.ai/changelog/lightning-v-3-1/2026/5/19",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog: Legacy Lightning STT/TTS API reference orphans removed from docs",
+      "url": "https://docs.smallest.ai/changelog/lightning-v-3-1/2026/5/2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Voice Cloning AI in Production: Architecture, Latency, and Ethical Safeguards",
+      "url": "https://smallest.ai/blog/voice-cloning-ai-in-production-architecture-latency-and-ethical-safeguards",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

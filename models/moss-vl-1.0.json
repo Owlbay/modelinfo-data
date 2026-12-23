@@ -1,0 +1,102 @@
+{
+  "id": "moss-vl-1.0",
+  "object": "model",
+  "created": null,
+  "owned_by": "mosi",
+  "name": "MOSS-VL-1.0",
+  "api": {
+    "types": [
+      "responses"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": 8192
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 1,
+      "output": 6,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "preview",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "MOSS-VL-1.0 支持文本指令与图片、视频或多图输入，可用于图片理解、视频理解、OCR、文档解析、视觉问答和跨媒体内容分析。当前每次请求最多支持 5 张图片或 1 个视频，不支持图片与视频混合输入。",
+    "docs": "https://platform.moss.cn/docs/models/moss-vl-1.0",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "mosi",
+      "model": "moss-vl-1.0",
+      "base_url": "https://api.mosi.cn",
+      "endpoints": {
+        "responses": "POST /v1/responses"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "moss-vl-1.0-2026-07-08"
+  ],
+  "translations": {
+    "en": {
+      "description": "MOSS-VL-1.0 accepts text instructions with images, video, or multiple images for image understanding, video understanding, OCR, document parsing, visual question answering, and cross-media content analysis. Currently, each request supports up to 5 images or 1 video; images and video cannot be mixed."
+    }
+  },
+  "sources": [
+    {
+      "title": "MOSS-VL-1.0 - MOSS API",
+      "url": "https://platform.moss.cn/docs/models/moss-vl-1.0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "MOSS-VL-1.0 - MOSS API (English)",
+      "url": "https://platform.moss.cn/en/docs/models/moss-vl-1.0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "创建响应（VL） - MOSS API",
+      "url": "https://platform.moss.cn/docs/reference/responses",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "价格 - MOSS API",
+      "url": "https://platform.moss.cn/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型 - MOSS API",
+      "url": "https://platform.moss.cn/docs/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API 概览 - MOSS API",
+      "url": "https://platform.moss.cn/docs/reference",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

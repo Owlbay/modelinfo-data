@@ -1,0 +1,88 @@
+{
+  "id": "velma-2-audio-event-classifier",
+  "object": "model",
+  "created": 1789689600,
+  "owned_by": "modulate",
+  "name": "Audio Event Detection Batch",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "hour",
+      "input": 0.02,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-09-18",
+    "knowledge_cutoff": null,
+    "description": "Detect non-speech sound events in an audio file. Returns a probability for each event confidently detected, plus the audio duration, in a single synchronous response.",
+    "docs": "https://docs.modulate.ai/api-reference/audio-event-detection/batch",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "modulate",
+      "model": "velma-2-audio-event-classifier",
+      "base_url": "https://platform.modulate.ai",
+      "endpoints": {
+        "audio": "POST /api/velma-2-audio-event-classifier"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "检测音频文件中的非语音声音事件。在单次同步响应中返回每个被可信检出的事件的概率，以及音频时长。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Audio Event Detection Batch - Modulate",
+      "url": "https://docs.modulate.ai/api-reference/audio-event-detection/batch",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech to Text API Pricing & Voice AI Rates | Modulate",
+      "url": "https://www.modulate.ai/api-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Audio Event Detection API: curl & Python Guide | Modulate",
+      "url": "https://www.modulate.ai/blog/new-audio-event-detection-model-how-to-detect-non-speech-sound-events-with-the-modulate-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FAQ - Modulate",
+      "url": "https://docs.modulate.ai/faq",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "faseeh-mini-v1-preview",
+  "object": "model",
+  "created": null,
+  "owned_by": "actualize",
+  "name": "Faseeh v1 Mini Preview",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "livekit-plugins-faseeh",
+      "pipecat-plugins-faseeh"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Fast Arabic voice synthesis model\n\n- Low-latency generation\n- Multiple Arabic dialects supported\n- Faster model with optimized performance\n- Ideal for real-time applications",
+    "docs": "https://docs.faseeh.ai/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "actualize",
+      "model": "faseeh-mini-v1-preview",
+      "base_url": "https://api.faseeh.ai/api/v1",
+      "endpoints": {
+        "audio": "POST /text-to-speech/{model_id}"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "actualize",
+      "model": "faseeh-mini-v1-preview",
+      "base_url": "wss://api.faseeh.ai/api/v1",
+      "endpoints": {
+        "realtime": "WS /websocket/text-to-speech"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "快速的阿拉伯语语音合成模型\n\n- 低延迟生成\n- 支持多种阿拉伯语方言\n- 性能经过优化、速度更快的模型\n- 非常适合实时应用"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models - Faseeh Documentation",
+      "url": "https://docs.faseeh.ai/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LiveKit Plugin - Faseeh Documentation",
+      "url": "https://docs.faseeh.ai/integrations/livekit-plugin",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pipecat Plugin - Faseeh Documentation",
+      "url": "https://docs.faseeh.ai/integrations/pipecat-plugin",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text-to-Speech - Faseeh Documentation",
+      "url": "https://docs.faseeh.ai/api-reference/text-to-speech-post",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text-to-Speech Stream - Faseeh Documentation",
+      "url": "https://docs.faseeh.ai/api-reference/text-to-speech-stream",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text-To-Speech WebSocket - Faseeh Documentation",
+      "url": "https://docs.faseeh.ai/api-reference/websocket",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

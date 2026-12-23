@@ -1,0 +1,95 @@
+{
+  "id": "velma-2-ai-music-detection-streaming",
+  "object": "model",
+  "created": 1782259200,
+  "owned_by": "modulate",
+  "name": "AI Music Detection Streaming",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "hour",
+      "input": 0.07,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-06-24",
+    "knowledge_cutoff": null,
+    "description": "Real-time AI music detection over WebSocket. Per-window vocal-AI and instrumental-AI results are emitted progressively as audio arrives, followed by a final clip-level summary.\nReal-time AI music detection over WebSocket. The client streams audio and receives per-window vocal-AI and instrumental-AI results as they become available, followed by a final clip-level summary on completion.",
+    "docs": "https://docs.modulate.ai/api-reference/ai-music-detection/streaming",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "modulate",
+      "model": "velma-2-ai-music-detection-streaming",
+      "base_url": "wss://platform.modulate.ai",
+      "endpoints": {
+        "realtime": "WS /api/velma-2-ai-music-detection-streaming"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "通过 WebSocket 进行实时 AI 音乐检测。随着音频到达，逐步输出每个窗口的人声 AI 与器乐 AI 结果，最后给出片段级汇总。\n通过 WebSocket 进行实时 AI 音乐检测。客户端流式传输音频，并在每个窗口的人声 AI 与器乐 AI 结果可用时即时接收，完成时再收到最终的片段级汇总。"
+    }
+  },
+  "sources": [
+    {
+      "title": "AI Music Detection Streaming - Modulate",
+      "url": "https://docs.modulate.ai/api-reference/ai-music-detection/streaming",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech to Text API Pricing & Voice AI Rates | Modulate",
+      "url": "https://www.modulate.ai/api-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Modulate Launches AI Music Detection API for Platforms | Modulate",
+      "url": "https://www.modulate.ai/press-releases/modulate-launches-ai-music-detection-api-to-help-platforms-verify-ai-generated-music-at-scale",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "AI Music Detector: Spot AI-Generated Music by API | Modulate",
+      "url": "https://www.modulate.ai/blog/how-to-detect-ai-generated-music-modulate-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FAQ - Modulate",
+      "url": "https://docs.modulate.ai/faq",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

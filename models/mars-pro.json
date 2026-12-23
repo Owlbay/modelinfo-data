@@ -1,0 +1,100 @@
+{
+  "id": "mars-pro",
+  "object": "model",
+  "created": 1768867200,
+  "owned_by": "camb-ai",
+  "name": "MARS-Pro",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "@camb-ai/sdk",
+      "camb-sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2026-01-20",
+    "knowledge_cutoff": null,
+    "description": "Deprecated — use `mars-8.1-pro` instead. Legacy MARS 8 model retained for backward compatibility (still the server default when `speech_model` is omitted on `POST /apis/tts-stream`).",
+    "docs": "https://docs.camb.ai/models#mars-pro-deprecated-48khz",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "mars-8.1-pro"
+      ],
+      "source": "https://docs.camb.ai/models#mars-pro-deprecated-48khz"
+    }
+  },
+  "providers": [
+    {
+      "id": "camb-ai",
+      "model": "mars-pro",
+      "base_url": "https://client.camb.ai/apis",
+      "endpoints": {
+        "audio": "POST /tts-stream"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "已弃用——请改用 `mars-8.1-pro`。为向后兼容而保留的旧版 MARS 8 模型（在 `POST /apis/tts-stream` 中省略 `speech_model` 时仍是服务器默认值）。"
+    }
+  },
+  "sources": [
+    {
+      "title": "MARS TTS Models - CAMB.AI",
+      "url": "https://docs.camb.ai/models#mars-pro-deprecated-48khz",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Stream Text-to-Speech Audio - CAMB.AI",
+      "url": "https://docs.camb.ai/api-reference/endpoint/create-tts-stream",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "TypeScript SDK - CAMB.AI",
+      "url": "https://docs.camb.ai/sdk-guides/typescript-sdk",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK - CAMB.AI",
+      "url": "https://docs.camb.ai/sdk-guides/python-sdk",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "CAMB.AI Unveils MARS8: The First Family of TTS Architectures",
+      "url": "https://www.camb.ai/news/camb-ai-unveils-mars8-the-first-family-of-tts-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | CAMB.AI（按积分套餐计费，无固定单价）",
+      "url": "https://www.camb.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "id": "dd-etts-3.4",
+  "object": "model",
+  "created": null,
+  "owned_by": "deepdub",
+  "name": "eTTS 3.4",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "@deepdub/node",
+      "deepdub"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Stable production model",
+    "docs": "https://docs.deepdub.ai/sdk",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "deepdub",
+      "model": "dd-etts-3.4",
+      "base_url": "https://restapi.deepdub.ai/api/v1",
+      "endpoints": {
+        "audio": "POST /tts"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "deepdub",
+      "model": "dd-etts-3.4",
+      "base_url": "wss://wsgw.deepdub.ai",
+      "endpoints": {
+        "realtime": "WS /open"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "deepdub",
+      "model": "dd-etts-3.4",
+      "base_url": "wss://wss.deepdub.ai",
+      "endpoints": {
+        "realtime": "WS /ws"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "稳定的生产模型"
+    }
+  },
+  "sources": [
+    {
+      "title": "Python SDK - Deepdub Documentation",
+      "url": "https://docs.deepdub.ai/sdk",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "JavaScript SDK - Deepdub Documentation",
+      "url": "https://docs.deepdub.ai/sdk-javascript",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Generate Audio Streamed - Deepdub Documentation",
+      "url": "https://docs.deepdub.ai/api-reference/websocket/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LLM Integration / Voice Agents - Deepdub Documentation",
+      "url": "https://docs.deepdub.ai/api-reference/websocket/streaming",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "REST Endpoint for Testing - Deepdub Documentation",
+      "url": "https://docs.deepdub.ai/api-reference/tts/generate-and-stream-tts-audio",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}
