@@ -70,7 +70,7 @@
     "knowledge_cutoff": null,
     "description": "Qwen4-Max is the next-generation flagship multimodal model in the Qwen family, combining text generation, image and video understanding, and deep reasoning.",
     "docs": "https://help.aliyun.com/en/model-studio/qwen4-max",
-    "verified_at": "2026-12-22"
+    "verified_at": "2026-12-23"
   },
   "providers": [
     {
@@ -166,6 +166,25 @@
           "cache_write": null
         }
       ]
+    },
+    {
+      "id": "fireworks",
+      "model": "accounts/fireworks/models/qwen4-max",
+      "base_url": "https://api.fireworks.ai/inference/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "input": 1.5,
+          "output": 4.5,
+          "cache_read": 0.075,
+          "cache_write": null
+        }
+      ]
     }
   ],
   "aliases": [],
@@ -224,6 +243,16 @@
       "title": "Code Interpreter",
       "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen-code-interpreter",
       "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "Qwen4 Max API & Playground | Fireworks AI",
+      "url": "https://fireworks.ai/models/fireworks/qwen4-max",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text Models（base URL https://api.fireworks.ai/inference/v1，POST /chat/completions，model accounts/fireworks/models/…）| Fireworks Docs",
+      "url": "https://docs.fireworks.ai/guides/querying-text-models",
+      "retrieved_at": "2026-12-23"
     }
   ]
 }
