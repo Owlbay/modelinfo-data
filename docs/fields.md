@@ -13,7 +13,7 @@
 
 ## 模型 `models/<id>.json`
 
-公开接口 [`/v1/models`](https://modelinfo.dev/v1/models) 按应用的字段白名单输出（前四个与 OpenAI Models API 一致）；`providers`、`translations`、`sources` 是维护字段，不进入 `/v1/models`。`category`、`price_details`、`info.lifecycle`、`snapshot_lifecycle` 为可省略字段：现有文件不必补写。**模型的 `category`、厂商的 `country` 与 `web_search` 起的 8 个功能标签，在应用升级到数据格式 v0.8.0 并发布之前不要写进数据文件**：线上应用按固定版本严格校验，提前使用会让全部数据停止同步，而本仓库的校验拦不住。`info.lifecycle` 随 `info` 输出；`category`、`price_details` 与 `snapshot_lifecycle` 要等应用把它们加入白名单后才出现在接口里。
+公开接口 [`/v1/models`](https://modelinfo.dev/v1/models) 按应用的字段白名单输出（前四个与 OpenAI Models API 一致）；`providers`、`translations`、`sources` 是维护字段，不进入 `/v1/models`。`category`、`price_details`、`info.lifecycle`、`snapshot_lifecycle` 在格式上可省略；其中 `category` 本仓库的每个模型都要写（测试会检查），其余没有时省略。读取本仓库数据需要数据格式 v0.8.0 或更新的版本。这四个字段都会输出（`info.lifecycle` 随 `info`），文件里没有写的不出现在接口里。
 
 | 字段 | 类型 | 含义与规则 |
 |---|---|---|
@@ -22,7 +22,7 @@
 | `created` | integer \| null | 发布时间，Unix 秒（发布日 UTC 0 点）。必须与 `info.release_date` 一致；未知为 `null` |
 | `owned_by` | string | 模型厂商 ID，必须存在于 `vendors/`。转售平台、云托管的第三方模型不算该平台的模型 |
 | `name` | string | 显示名称，按官方写法，不能为空 |
-| `category` | string | **可省略**。用途分类，一个模型只有一个，见 [Category](#category)。拿不准时省略整个字段，不写 `null` |
+| `category` | string | 用途分类，一个模型只有一个，见 [Category](#category)。格式上可省略，本仓库的模型都要写；不写 `null` |
 | `api.types` | string[] | 支持的接口类型，至少一项，取值见下表 |
 | `api.sdk` | string[] | 可调用该模型的 SDK 包名（npm 或 PyPI，可含子路径），不重复；没有时 `[]` |
 | `limits.context` | integer \| null | 上下文窗口（Token），正整数 |
@@ -64,7 +64,7 @@
 
 ### Category
 
-`category` 说明模型的主要用途。可省略；写出时只能取下表之一（表中顺序即展示顺序），并满足对应的模态要求（按模型级 `modalities` 检查，错误定位到 `category`）。
+`category` 说明模型的主要用途。本仓库的模型都要写，只能取下表之一（表中顺序即展示顺序），并满足对应的模态要求（按模型级 `modalities` 检查，错误定位到 `category`）。
 
 | 取值 | 中文 | 判定 | 模态要求 |
 |---|---|---|---|
@@ -94,7 +94,7 @@
 
 ### Features
 
-只标官方文档明确写出的能力。没有标签表示「官方文档未确认」，不表示「不支持」。「主要适用」只是说明，校验不要求标签与分类对应。`web_search` 及其后共 8 个标签，在应用升级到数据格式 v0.8.0 并发布之前不要使用。
+只标官方文档明确写出的能力。没有标签表示「官方文档未确认」，不表示「不支持」。「主要适用」只是说明，校验不要求标签与分类对应。
 
 | 取值 | 中文 | 含义 | 主要适用 |
 |---|---|---|---|
@@ -241,8 +241,6 @@
 | `url` | string | 官网 `https://` 网址 |
 | `icon` | string | **可省略**。[@lobehub/icons](https://github.com/lobehub/lobe-icons) 的单色图标名 |
 | `country` | string | **可省略**。开发该模型的机构的**运营总部**所在国家/地区，ISO 3166-1 alpha-2 两位大写（如 `US`、`CN`、`FR`），必须是已分配的代码。子品牌取自身运营总部；注册地、机房不算；查不到官方依据就省略。模型不重复存国家，由 `owned_by` 推出 |
-
-`country` 在应用升级到数据格式 v0.8.0 并发布之前不要使用。
 
 ## 供应商 `providers/<id>.json`
 
