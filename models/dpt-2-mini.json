@@ -1,7 +1,7 @@
 {
   "id": "dpt-2-mini",
   "object": "model",
-  "created": null,
+  "created": 1762905600,
   "owned_by": "landing-ai",
   "name": "DPT-2 Mini",
   "api": {
@@ -30,13 +30,22 @@
     "supported": null,
     "efforts": []
   },
-  "prices": [],
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "page",
+      "input": 0.015,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
   "features": [],
   "info": {
     "status": "retired",
-    "release_date": null,
+    "release_date": "2025-11-12",
     "knowledge_cutoff": null,
-    "description": null,
+    "description": "DPT-2 mini is a lightweight model optimized for simple, digitally native documents. It provides cost-effective parsing for straightforward document structures.",
     "docs": "https://docs.landing.ai/ade/ade-overview-legacy",
     "verified_at": "2026-12-23",
     "lifecycle": {
@@ -59,9 +68,15 @@
     }
   ],
   "aliases": [
-    "dpt-2-mini-latest"
+    "dpt-2-mini-latest",
+    "dpt-2-mini-20260302",
+    "dpt-2-mini-20251003"
   ],
-  "translations": {},
+  "translations": {
+    "zh": {
+      "description": "DPT-2 mini 是一款轻量模型，针对简单的原生数字文档进行了优化。它为结构简单的文档提供高性价比的解析。"
+    }
+  },
   "sources": [
     {
       "title": "Legacy ADE Features | LandingAI Docs（Requests that use the legacy endpoint or a deprecated model return an error）",
@@ -91,6 +106,21 @@
     {
       "title": "ADE Parse (Gen1) API reference | LandingAI Docs",
       "url": "https://docs.landing.ai/api-reference/tools/ade-parse",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Document Pre-Trained Transformers (Parsing Models) | LandingAI Docs（存档，2026-05-17）",
+      "url": "https://web.archive.org/web/20260517211706/https://docs.landing.ai/ade/ade-parse-models.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | LandingAI Docs（存档，2026-05-17）（November 12, 2025: DPT-2 mini Launch）",
+      "url": "https://web.archive.org/web/20260517212649/https://docs.landing.ai/ade/ade-changelog.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing & Billing | LandingAI Docs（存档，2026-05-17）（DPT-2 mini：1.5 credits/page；Prepaid credits cost $0.01 per credit (US)，折算 $0.015/页）",
+      "url": "https://web.archive.org/web/20260517212413/https://docs.landing.ai/ade/ade-pricing",
       "retrieved_at": "2026-12-23"
     }
   ]
