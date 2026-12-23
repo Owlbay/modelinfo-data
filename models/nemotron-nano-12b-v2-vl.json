@@ -1,0 +1,135 @@
+{
+  "id": "nemotron-nano-12b-v2-vl",
+  "object": "model",
+  "created": 1761609600,
+  "owned_by": "nvidia",
+  "name": "Nemotron Nano 12B v2 VL",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": 8192
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-10-28",
+    "knowledge_cutoff": null,
+    "description": "NVIDIA Nemotron Nano 12B v2 VL model enables multi-image reasoning and video understanding, along with strong document intelligence, visual Q&A and summarization capabilities.\nThis model is ready for commercial use.",
+    "docs": "https://build.nvidia.com/nvidia/nemotron-nano-12b-v2-vl",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-08-25",
+      "source": "https://build.nvidia.com/nvidia/nemotron-nano-12b-v2-vl"
+    }
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/nemotron-nano-12b-v2-vl",
+      "base_url": "https://integrate.api.nvidia.com",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "amazon-bedrock",
+      "model": "nvidia.nemotron-nano-12b-v2",
+      "base_url": "https://bedrock-mantle.{region}.api.aws",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      }
+    },
+    {
+      "id": "amazon-bedrock",
+      "model": "nvidia.nemotron-nano-12b-v2",
+      "base_url": "https://bedrock-runtime.{region}.amazonaws.com",
+      "endpoints": {
+        "chat": "POST /model/{modelId}/converse"
+      },
+      "reasoning_param": null,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      }
+    }
+  ],
+  "aliases": [
+    "nvidia/nemotron-nano-12b-v2-vl"
+  ],
+  "translations": {
+    "zh": {
+      "description": "NVIDIA Nemotron Nano 12B v2 VL 模型支持多图推理和视频理解，并具备强大的文档智能、视觉问答和摘要能力。\n该模型可用于商业用途。"
+    }
+  },
+  "sources": [
+    {
+      "title": "nemotron-nano-12b-v2-vl Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/nemotron-nano-12b-v2-vl",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "nemotron-nano-12b-v2-vl Model Card (Markdown) | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/nemotron-nano-12b-v2-vl.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "NVIDIA Nemotron Nano 12B v2 VL BF16 - Amazon Bedrock",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-nvidia-nvidia-nemotron-nano-12b-v2-vl-bf16.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat Completions API - Amazon Bedrock",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/inference-chat-completions.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Converse - Amazon Bedrock",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/APIReference/API_runtime_Converse.html",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

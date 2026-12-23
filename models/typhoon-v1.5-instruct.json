@@ -1,0 +1,80 @@
+{
+  "id": "typhoon-v1.5-instruct",
+  "object": "model",
+  "created": 1715212800,
+  "owned_by": "typhoon",
+  "name": "Typhoon 1.5 8B Instruct",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 8192,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-05-09",
+    "knowledge_cutoff": null,
+    "description": "Llama-3-Typhoon-1.5-8B-instruct is a instruct Thai 🇹🇭 large language model with 8 billion parameters, and it is based on Llama3-8B.",
+    "docs": "https://web.archive.org/web/20250123074432/https://docs.opentyphoon.ai/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "typhoon",
+      "model": "typhoon-v1.5-instruct",
+      "base_url": "https://api.opentyphoon.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Llama-3-Typhoon-1.5-8B-instruct 是一款拥有 80 亿参数的泰语 🇹🇭 指令大语言模型，基于 Llama3-8B。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Typhoon API Docs（2025-01-23，原网址 https://docs.opentyphoon.ai/）",
+      "url": "https://web.archive.org/web/20250123074432/https://docs.opentyphoon.ai/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Hugging Face typhoon-ai/llama-3-typhoon-v1.5-8b-instruct (official org)",
+      "url": "https://huggingface.co/typhoon-ai/llama-3-typhoon-v1.5-8b-instruct",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Rate Limits | Typhoon Documentation（现行模型清单，已无此模型）",
+      "url": "https://docs.opentyphoon.ai/en/rate-limits/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

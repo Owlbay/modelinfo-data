@@ -1,0 +1,77 @@
+{
+  "id": "llama-3.2-nemoretriever-500m-rerank-v2",
+  "object": "model",
+  "created": null,
+  "owned_by": "nvidia",
+  "name": "Llama 3.2 NeMo Retriever 500M Rerank v2",
+  "api": {
+    "types": [
+      "rerank"
+    ],
+    "sdk": [
+      "langchain-nvidia-ai-endpoints"
+    ]
+  },
+  "limits": {
+    "context": 8192,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "The Llama 3.2 NeMo Retriever Reranking 500M model is optimized for providing a logit score that represents how relevant a document(s) is to a given query. The model was fine-tuned for multilingual, cross-lingual text question-answering retrieval, with support for long documents (up to 8192 tokens). This model was evaluated on 26 languages: English, Arabic, Bengali, Chinese, Czech, Danish, Dutch, Finnish, French, German, Hebrew, Hindi, Hungarian, Indonesian, Italian, Japanese, Korean, Norwegian, Persian, Polish, Portuguese, Russian, Spanish, Swedish, Thai, and Turkish.\nThe reranking model is a component in a text retrieval system to improve the overall accuracy. A text retrieval system often uses an embedding model (dense) or a lexical search (sparse) index to return relevant text passages given the input. A reranking model can be used to rerank the potential candidates into a final order. The reranking model has the question-passage pairs as an input and therefore, can process cross attention between the words. It’s not feasible to apply a Ranking model on all documents in the knowledge base, therefore, ranking models are often deployed in combination with embedding models.\nThis 500m version is pruned from the 1B version - it shares the same architecture overall, but is smaller and faster. Users should expect 90-95% of the accuracy of the 1B version, but with lower latency (as much as 2- 3x improvement) and reduced memory usage.\nThis model is ready for commercial use.\nThe Llama 3.2 NeMo Retriever Reranking 500M model is a part of the NeMo Retriever collection of NIM, which provides state-of-the-art, commercially-ready models and microservices, optimized for the lowest latency and highest throughput. It features a production-ready information retrieval pipeline with enterprise support. The models that form the core of this solution have been trained using responsibly selected, auditable data sources. With multiple pre-trained models available as starting points, developers can also readily customize them for their domain-specific use cases, such as information technology, human resource help assistants, and research & development assistants.",
+    "docs": "https://build.nvidia.com/nvidia/llama-3_2-nemoretriever-500m-rerank-v2",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-05-18",
+      "source": "https://build.nvidia.com/nvidia/llama-3_2-nemoretriever-500m-rerank-v2"
+    }
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/llama-3.2-nemoretriever-500m-rerank-v2",
+      "base_url": "https://ai.api.nvidia.com",
+      "endpoints": {
+        "rerank": "POST /v1/retrieval/nvidia/llama-3_2-nemoretriever-500m-rerank-v2/reranking"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/llama-3.2-nemoretriever-500m-rerank-v2"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Llama 3.2 NeMo Retriever Reranking 500M 模型经过优化，提供一个 logit 分数，表示文档与给定查询的相关程度。该模型针对多语言、跨语言文本问答检索进行了微调，支持长文档（最多 8192 个 token）。该模型在 26 种语言上进行了评估：英语、阿拉伯语、孟加拉语、中文、捷克语、丹麦语、荷兰语、芬兰语、法语、德语、希伯来语、印地语、匈牙利语、印尼语、意大利语、日语、韩语、挪威语、波斯语、波兰语、葡萄牙语、俄语、西班牙语、瑞典语、泰语和土耳其语。\n重排序模型是文本检索系统中用于提升整体准确度的组件。文本检索系统通常使用嵌入模型（稠密）或词法搜索（稀疏）索引，根据输入返回相关的文本段落。重排序模型可用于将潜在候选重新排列为最终顺序。重排序模型以问题-段落对作为输入，因此能够处理词与词之间的交叉注意力。对知识库中的所有文档应用排序模型并不可行，因此排序模型通常与嵌入模型结合部署。\n这个 500m 版本由 1B 版本剪枝而来——整体架构相同，但更小、更快。用户可以预期其准确度为 1B 版本的 90-95%，但延迟更低（最多改善 2-3 倍），内存占用也更少。\n该模型可用于商业用途。\nLlama 3.2 NeMo Retriever Reranking 500M 模型是 NeMo Retriever NIM 集合的一部分，该集合提供最先进的、可商用的模型和微服务，并针对最低延迟和最高吞吐量进行了优化。它提供具备企业级支持、可用于生产的信息检索流水线。构成该方案核心的模型使用经过负责任筛选、可审计的数据源训练。有多个预训练模型可作为起点，开发者还可以方便地针对特定领域的用例进行定制，例如信息技术、人力资源帮助助手和研发助手。"
+    }
+  },
+  "sources": [
+    {
+      "title": "llama-3.2-nemoretriever-500m-rerank-v2 Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/llama-3_2-nemoretriever-500m-rerank-v2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "llama-3.2-nemoretriever-500m-rerank-v2 Model Card（Markdown）| NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/llama-3_2-nemoretriever-500m-rerank-v2.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "ray-3",
+  "object": "model",
+  "created": 1758153600,
+  "owned_by": "luma",
+  "name": "Ray 3",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2025-09-18",
+    "knowledge_cutoff": null,
+    "description": "Ray3 is our next-generation video model, designed in collaboration with creatives from the entertainment, advertising, and gaming industries. With reasoning-driven generation, best-in-class video-to-video including character reference and keyframes, Draft Mode for rapid exploration and a first-to-market HDR pipeline, Ray3 brings consistency, creative control and production-grade fidelity to AI video.",
+    "docs": "https://lumalabs.ai/ray3",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "ray-3.2"
+      ],
+      "source": "https://docs.agents.lumalabs.ai/guides/videos/migration/"
+    }
+  },
+  "providers": [
+    {
+      "id": "luma",
+      "model": "ray-3",
+      "base_url": "https://api.lumalabs.ai",
+      "endpoints": {
+        "video": "POST /dream-machine/v1/generations/video"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Ray3 是我们的下一代视频模型，与来自娱乐、广告和游戏行业的创意人士合作设计。凭借推理驱动的生成、包含角色参考和关键帧的一流视频到视频能力、用于快速探索的 Draft Mode，以及率先推向市场的 HDR 流程，Ray3 为 AI 视频带来一致性、创意控制和制作级保真度。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Ray3 | Luma",
+      "url": "https://lumalabs.ai/ray3",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Migrate legacy Ray models | Luma Agents（Ray 3、Ray 2、Ray 2 Flash 等列为 retiring models，迁移到 ray-3.2；停用日以各账户收到的通知为准）",
+      "url": "https://docs.agents.lumalabs.ai/guides/videos/migration/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create a generation | Luma Dream Machine API Reference",
+      "url": "https://docs.lumalabs.ai/reference/creategeneration",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Luma AI launches Ray3 | Luma",
+      "url": "https://lumalabs.ai/news/ray3",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

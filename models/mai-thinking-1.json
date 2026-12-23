@@ -1,0 +1,115 @@
+{
+  "id": "mai-thinking-1",
+  "object": "model",
+  "created": 1786492800,
+  "owned_by": "microsoft",
+  "name": "MAI-Thinking-1",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 256000,
+    "input": null,
+    "output": 64000
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 2,
+      "output": 8,
+      "cache_read": 0.2,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": "2026-08-12",
+    "knowledge_cutoff": null,
+    "description": "MAI-Thinking-1 is a sparse Mixture-of-Experts Transformer with 35B active and 1T total parameters, developed by Microsoft AI. It is a reasoning model: given a prompt, it produces an internal chain of thought before emitting a final response, allocating reasoning effort adaptively according to prompt complexity.\nPre-training used a general-purpose text corpus spanning code, academic and PDF content, math and STEM web content, books, structured knowledge sources, and general web content. Post-training combined supervised fine-tuning on model-generated completions with reinforcement learning across verifiable reasoning, software engineering, tool-use, and instruction-following environments.\nMAI-Thinking-1 focuses on reasoning efficiency and agentic capability rather than a change in architecture or scale. Chain-of-thought sequences used in post-training were length-compressed while preserving task performance, reducing the token cost of a typical response. Post-training additionally expanded coverage of tool use, agentic task completion, instruction following, factuality, and over-refusal reduction.",
+    "docs": "https://ai.azure.com/catalog/models/MAI-Thinking-1",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2027-03-02",
+      "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
+    }
+  },
+  "providers": [
+    {
+      "id": "microsoft",
+      "model": "MAI-Thinking-1",
+      "base_url": "https://<resource-name>.services.ai.azure.com/mai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "MAI-Thinking-1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "MAI-Thinking-1 是由 Microsoft AI 开发的稀疏混合专家（MoE）Transformer，激活参数 350 亿，总参数 1 万亿。它是一款推理模型：给定提示后，它会先生成内部思维链，再输出最终回答，并根据提示的复杂程度自适应地分配推理力度。\n预训练使用通用文本语料，涵盖代码、学术与 PDF 内容、数学与 STEM 网页内容、书籍、结构化知识来源以及一般网页内容。后训练将基于模型生成补全的监督微调，与在可验证推理、软件工程、工具使用和指令遵循环境中的强化学习相结合。\nMAI-Thinking-1 专注于推理效率和智能体能力，而不是架构或规模上的改变。后训练所用的思维链序列在保持任务表现的同时进行了长度压缩，降低了典型回答的 token 成本。后训练还扩大了对工具使用、智能体任务完成、指令遵循、事实性以及减少过度拒答的覆盖。"
+    }
+  },
+  "sources": [
+    {
+      "title": "MAI-Thinking-1 — Microsoft Foundry Model Catalog",
+      "url": "https://ai.azure.com/catalog/models/MAI-Thinking-1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deploy and use MAI-Thinking models in Microsoft Foundry | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/use-foundry-models-mai-thinking",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing MAI-Thinking-1 (public preview 2026-08-12) | Microsoft AI",
+      "url": "https://microsoft.ai/news/introducing-mai-thinking-1/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Foundry Models sold by Azure | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Foundry Models pricing — Microsoft | Microsoft Azure",
+      "url": "https://azure.microsoft.com/en-us/pricing/details/ai-foundry-models/microsoft/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Azure Retail Prices API（MAI Models）| Microsoft",
+      "url": "https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20%27MAI%20Models%27",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model retirement schedule - Microsoft Foundry | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

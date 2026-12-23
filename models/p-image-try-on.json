@@ -1,0 +1,94 @@
+{
+  "id": "p-image-try-on",
+  "object": "model",
+  "created": null,
+  "owned_by": "pruna",
+  "name": "P-Image-Try-On",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image",
+      "text"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.015,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "price_details": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "amount": 0.015,
+      "charge": "request",
+      "modality": "image",
+      "note": "Price with one garment. Each additional garment adds USD 0.008."
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "p-image-try-on is Pruna's virtual try-on model that fits garments onto a person's photo. Provide a photo of a person and garment reference images, and the model will realistically dress the person in the provided garments.",
+    "docs": "https://docs.api.pruna.ai/guides/models/p-image-try-on",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pruna",
+      "model": "p-image-try-on",
+      "base_url": "https://api.pruna.ai/v1",
+      "endpoints": {
+        "images": "POST /predictions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "p-image-try-on 是 Pruna 的虚拟试穿模型，可将服装贴合到人物照片上。提供一张人物照片和服装参考图像，模型就会逼真地为该人物穿上所提供的服装。"
+    }
+  },
+  "sources": [
+    {
+      "title": "p-image-try-on | Developer Portal",
+      "url": "https://docs.api.pruna.ai/guides/models/p-image-try-on",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing - Pruna AI — USD 0.015 for the first garment, USD 0.008 per additional garment",
+      "url": "https://www.pruna.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "P-Image-Try-On - Pruna AI",
+      "url": "https://www.pruna.ai/p-image-try-on",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

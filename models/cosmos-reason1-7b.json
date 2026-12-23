@@ -1,0 +1,84 @@
+{
+  "id": "cosmos-reason1-7b",
+  "object": "model",
+  "created": 1754870400,
+  "owned_by": "nvidia",
+  "name": "Cosmos-Reason1-7B",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": 2048
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-08-11",
+    "knowledge_cutoff": null,
+    "description": "NVIDIA Cosmos Reason – an open, customizable, 7B-parameter reasoning vision language model (VLM) for physical AI and robotics - enables robots and vision AI agents to reason like humans, using prior knowledge, physics understanding and common sense to understand and act in the real world. This model understands space, time, and fundamental physics, and can serve as a planning model to reason what steps an embodied agent might take next.\nCosmos Reason excels at navigating the long tail of diverse scenarios of the physical world with spatial-temporal understanding. Cosmos Reason is post-trained with physical common sense and embodied reasoning data with supervised fine-tuning and reinforcement learning. It uses chain-of-thought reasoning capabilities to understand world dynamics without human annotations.\nGiven a video and a text prompt, the model first converts the video into tokens using a vision encoder and a special translator called a projector. These video tokens are combined with the text prompt and fed into the core model, which uses a mix of LLM modules and techniques. This enables the model to think step-by-step and provide detailed, logical responses.\nCosmos Reason can be used for robotics and physical AI applications including:\nData curation and annotation — Enable developers to automate high-quality curation and annotation of massive, diverse training datasets.\nRobot planning and reasoning — Act as the brain for deliberate, methodical decision-making in a robot vision language action (VLA) model. Now robots such as humanoids and autonomous vehicles can interpret environments and given complex commands, break them down into tasks and execute them using common sense, even in unfamiliar environments.\nVideo analytics AI agents — Extract valuable insights and perform root-cause analysis on massive volumes of video data. These agents can be used to analyze and understand recorded or live video streams across city and industrial operations.\nThe model is ready for commercial use.",
+    "docs": "https://build.nvidia.com/nvidia/cosmos-reason1-7b",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-03-24",
+      "source": "https://build.nvidia.com/nvidia/cosmos-reason1-7b"
+    }
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/cosmos-reason1-7b",
+      "base_url": "https://ai.api.nvidia.com",
+      "endpoints": {
+        "chat": "POST /v1/vlm/nvidia/cosmos-reason1-7b"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/cosmos-reason1-7b"
+  ],
+  "translations": {
+    "zh": {
+      "description": "NVIDIA Cosmos Reason 是一款开放、可定制的 70 亿参数推理视觉语言模型（VLM），面向物理 AI 和机器人，使机器人和视觉 AI 智能体能够像人类一样推理，利用先验知识、物理理解和常识来理解现实世界并在其中行动。该模型理解空间、时间和基础物理，并可作为规划模型，推理具身智能体接下来可能采取的步骤。\nCosmos Reason 凭借时空理解能力，擅长应对物理世界中各种长尾场景。Cosmos Reason 使用物理常识和具身推理数据，通过监督微调和强化学习进行后训练。它利用思维链推理能力，在没有人工标注的情况下理解世界动态。\n给定一段视频和一个文本提示，模型首先使用视觉编码器和一种称为投影器的特殊转换器将视频转换为 token。这些视频 token 与文本提示结合后输入核心模型，核心模型混合使用多种 LLM 模块和技术。这使模型能够逐步思考，并给出详细、合乎逻辑的回答。\nCosmos Reason 可用于机器人和物理 AI 应用，包括：\n数据整理与标注：使开发者能够对海量、多样的训练数据集进行高质量的自动化整理与标注。\n机器人规划与推理：在机器人视觉语言动作（VLA）模型中充当大脑，进行审慎、有条理的决策。现在，人形机器人和自动驾驶汽车等机器人可以理解环境，并在收到复杂指令时将其分解为任务，运用常识加以执行，即使在陌生环境中也是如此。\n视频分析 AI 智能体：从海量视频数据中提取有价值的洞察并进行根因分析。这些智能体可用于分析和理解城市与工业运营中的录制视频或实时视频流。\n该模型可用于商业用途。"
+    }
+  },
+  "sources": [
+    {
+      "title": "cosmos-reason1-7b Model by NVIDIA | NVIDIA NIM（含弃用公告与 API 参数）",
+      "url": "https://build.nvidia.com/nvidia/cosmos-reason1-7b",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "cosmos-reason1-7b 模型卡（官方 Markdown 版）（Build.NVIDIA.com 08/11/2025；Input Context Length 128K）",
+      "url": "https://build.nvidia.com/nvidia/cosmos-reason1-7b.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "NVIDIA Nemotron 3.5 Decision 8B Model by NVIDIA | NVIDIA NIM（Maximum Input Length：131,072 tokens (128K)，用作 NVIDIA「K」= 1024 的换算依据）",
+      "url": "https://build.nvidia.com/nvidia/nemotron-3.5-decision-8b.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

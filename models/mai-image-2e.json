@@ -1,0 +1,102 @@
+{
+  "id": "mai-image-2e",
+  "object": "model",
+  "created": 1776124800,
+  "owned_by": "microsoft",
+  "name": "MAI-Image-2-Efficient",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 32000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 5,
+      "output": 19.5,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-04-14",
+    "knowledge_cutoff": null,
+    "description": "The model has a diffusion-based generative architecture designed for text-to-image synthesis. It operates by progressively transforming random noise into a coherent image that aligns with a given text prompt. This approach leverages a flow-matching loss to learn a continuous transformation between the noise distribution and the data distribution, ensuring stable and efficient training. This combination of flow-matching objectives and diffusion inference enables the model to produce high-quality, diverse images that maintain strong alignment with the input text, making it suitable for creative generation, design tasks, and multimodal applications.\nMAI-Image-2e is based on MAI-Image-2, and is intended for use in production workflows. It’s ideal for generating large volumes of product images, marketing creatives, UI mockups, and branded assets - where speed, cost, and iteration matter most. It also performs well on short-form text (e.g., headlines, labels) and fits naturally into real-time, interactive, or batch pipelines. MAI-Image-2e is 4x more efficient and ∼22% faster than MAI-Image-2.",
+    "docs": "https://microsoft.ai/pdf/MAI-Image-2e-Model-Card.pdf",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-08-28",
+      "replacement": [
+        "mai-image-2.5-flash"
+      ],
+      "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
+    }
+  },
+  "providers": [
+    {
+      "id": "microsoft",
+      "model": "MAI-Image-2e",
+      "base_url": "https://<resource-name>.services.ai.azure.com/mai/v1",
+      "endpoints": {
+        "images": "POST /images/generations"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "MAI-Image-2e"
+  ],
+  "translations": {
+    "zh": {
+      "description": "该模型采用专为文本到图像合成设计的扩散式生成架构。它的工作方式是将随机噪声逐步转换为与给定文本提示相符的连贯图像。这种方法利用流匹配损失来学习噪声分布与数据分布之间的连续变换，确保训练稳定高效。流匹配目标与扩散推理相结合，使模型能够生成高质量、多样化且与输入文本高度一致的图像，适用于创意生成、设计任务和多模态应用。\nMAI-Image-2e 基于 MAI-Image-2，面向生产工作流使用。它非常适合大批量生成产品图片、营销创意、UI 模型图和品牌素材，这些场景最看重速度、成本和迭代。它在短文本（例如标题、标签）上也表现良好，并能自然融入实时、交互式或批处理流水线。MAI-Image-2e 的效率是 MAI-Image-2 的 4 倍，速度快约 22%。"
+    }
+  },
+  "sources": [
+    {
+      "title": "MAI-Image-2e (Efficient) Model Card (PDF) | Microsoft AI",
+      "url": "https://microsoft.ai/pdf/MAI-Image-2e-Model-Card.pdf",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "MAI Image 2 Efficient: Flagship Quality, 41% Lower Cost (2026-04-14) | Microsoft AI",
+      "url": "https://microsoft.ai/news/mai-image-2-efficient/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing MAI-Image-2-Efficient | Microsoft Community Hub",
+      "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/introducing-mai-image-2-efficient-faster-more-efficient-image-generation/4510918",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "What's new in Microsoft Foundry | April 2026 (prompts up to 32,000 tokens; POST /mai/v1/images/generations) | Microsoft Foundry Blog",
+      "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-apr-2026/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model retirement schedule - Microsoft Foundry | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

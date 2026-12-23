@@ -1,0 +1,125 @@
+{
+  "id": "phi-3-mini-128k-instruct",
+  "object": "model",
+  "created": 1713830400,
+  "owned_by": "microsoft",
+  "name": "Phi-3-mini-128k-instruct",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "azure-ai-inference",
+      "@azure-rest/ai-inference"
+    ]
+  },
+  "limits": {
+    "context": 131072,
+    "input": 131072,
+    "output": 4096
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.13,
+      "output": 0.52,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-04-23",
+    "knowledge_cutoff": "2023-10",
+    "description": "The Phi-3-Mini-128K-Instruct is a 3.8 billion-parameter, lightweight, state-of-the-art open model trained using the Phi-3 datasets. This dataset includes both synthetic data and filtered publicly available website data, with an emphasis on high-quality and reasoning-dense properties. The model belongs to the Phi-3 family with the Mini version in two variants 4K and 128K which is the context length (in tokens) that it can support.\n\nAfter initial training, the model underwent a post-training process that involved supervised fine-tuning and direct preference optimization to enhance its ability to follow instructions and adhere to safety measures. When evaluated against benchmarks that test common sense, language understanding, mathematics, coding, long-term context, and logical reasoning, the Phi-3 Mini-128K-Instruct demonstrated robust and state-of-the-art performance among models with fewer than 13 billion parameters.",
+    "docs": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-models-featured?view=azureml-api-2",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2025-08-30",
+      "replacement": [
+        "phi-4-mini-instruct"
+      ],
+      "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/retired-models"
+    }
+  },
+  "providers": [
+    {
+      "id": "microsoft",
+      "model": "Phi-3-mini-128k-instruct",
+      "base_url": "https://<your-host-name>.<your-azure-region>.models.ai.azure.com",
+      "endpoints": {
+        "chat": "POST /chat/completions?api-version=2025-04-01"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "Phi-3-mini-128k-instruct"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Phi-3-Mini-128K-Instruct 是一款 38 亿参数、轻量且先进的开放模型，使用 Phi-3 数据集训练。该数据集包含合成数据和经过筛选的公开网站数据，侧重高质量和推理密集的特性。该模型属于 Phi-3 系列的 Mini 版本，有 4K 和 128K 两个变体，这是其可支持的上下文长度（以 Token 计）。\n\n初始训练之后，该模型经过后训练，采用监督微调和直接偏好优化，以增强其遵循指令和遵守安全措施的能力。在测试常识、语言理解、数学、编程、长期上下文和逻辑推理的基准评估中，Phi-3 Mini-128K-Instruct 在参数少于 130 亿的模型中展现出稳健且先进的性能。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Featured models of Foundry model catalog（Microsoft：Phi-3-mini-128k-instruct）| Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-models-featured?view=azureml-api-2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "microsoft/Phi-3-mini-128k-instruct 官方模型卡（简介、上下文长度、训练数据截止）| Hugging Face",
+      "url": "https://huggingface.co/microsoft/Phi-3-mini-128k-instruct",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Foundry Models Pricing — Microsoft（Phi-3-mini-128k-instruct：输入 $0.13、输出 $0.52 / 1M tokens；列入 Fine-tuning models）| Microsoft Azure",
+      "url": "https://azure.microsoft.com/en-us/pricing/details/ai-foundry-models/microsoft/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Phi-3: Redefining what’s possible with SLMs (2024-04-23) | Microsoft Azure Blog",
+      "url": "https://azure.microsoft.com/en-us/blog/introducing-phi-3-redefining-whats-possible-with-slms/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Retired Foundry Models（Phi-3-mini-128k-instruct：August 30, 2025）| Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/retired-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deploy models as standard deployments（Phi-3 等 Microsoft 模型的无服务器部署）| Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/machine-learning/how-to-deploy-models-serverless?view=azureml-api-2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Azure AI Inference client library for Python（无服务器端点地址格式；api.sdk）| Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/python/api/overview/azure/ai-inference-readme?view=azure-python-preview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Azure AI Model Inference REST API（POST /chat/completions）| Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/rest/api/microsoft-foundry/modelinference/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Migrate from Azure AI Inference SDK to OpenAI SDK（@azure-rest/ai-inference；api.sdk）| Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/how-to/model-inference-to-openai-migration",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

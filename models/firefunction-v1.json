@@ -1,0 +1,87 @@
+{
+  "id": "firefunction-v1",
+  "object": "model",
+  "created": 1708387200,
+  "owned_by": "fireworks",
+  "name": "FireFunction V1",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai",
+      "fireworks-ai"
+    ]
+  },
+  "limits": {
+    "context": 32768,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools",
+    "structured_output"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2024-02-20",
+    "knowledge_cutoff": null,
+    "description": "Fireworks’ open-source function calling model.",
+    "docs": "https://fireworks.ai/models/fireworks/firefunction-v1",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "fireworks",
+      "model": "accounts/fireworks/models/firefunction-v1",
+      "base_url": "https://api.fireworks.ai/inference/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "accounts/fireworks/models/firefunction-v1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Fireworks 的开源函数调用模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "FireFunction V1 | Fireworks",
+      "url": "https://fireworks.ai/models/fireworks/firefunction-v1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FireFunction V1 - Fireworks’ GPT-4-level function calling model - 4x faster than GPT-4 and open weights | Fireworks",
+      "url": "https://fireworks.ai/blog/firefunction-v1-function-calling-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text models | Fireworks Docs",
+      "url": "https://docs.fireworks.ai/guides/querying-text-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deployments | Fireworks Docs",
+      "url": "https://docs.fireworks.ai/guides/ondemand-deployments",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

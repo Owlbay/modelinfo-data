@@ -1,0 +1,92 @@
+{
+  "id": "firefunction-v2",
+  "object": "model",
+  "created": 1718582400,
+  "owned_by": "fireworks",
+  "name": "FireFunction V2",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai",
+      "fireworks-ai"
+    ]
+  },
+  "limits": {
+    "context": 8192,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools",
+    "structured_output"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2024-06-17",
+    "knowledge_cutoff": null,
+    "description": "Fireworks’ latest and most performant function-calling model. Firefunction-v2 is based on Llama-3 and trained to excel at function-calling as well as chat and instruction-following. See blog post for more details https://fireworks.ai/blog/firefunction-v2-launch-post",
+    "docs": "https://fireworks.ai/models/fireworks/firefunction-v2",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "fireworks",
+      "model": "accounts/fireworks/models/firefunction-v2",
+      "base_url": "https://api.fireworks.ai/inference/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "accounts/fireworks/models/firefunction-v2"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Fireworks 最新、性能最强的函数调用模型。Firefunction-v2 基于 Llama-3，经训练在函数调用以及对话和指令遵循方面表现出色。更多详情见博客文章 https://fireworks.ai/blog/firefunction-v2-launch-post"
+    }
+  },
+  "sources": [
+    {
+      "title": "FireFunction V2 | Fireworks",
+      "url": "https://fireworks.ai/models/fireworks/firefunction-v2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Firefunction-v2: Function calling capability on par with GPT4o at 2.5x the speed and 10% of the cost | Fireworks",
+      "url": "https://fireworks.ai/blog/firefunction-v2-function-calling-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text models | Fireworks Docs",
+      "url": "https://docs.fireworks.ai/guides/querying-text-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deployments | Fireworks Docs",
+      "url": "https://docs.fireworks.ai/guides/ondemand-deployments",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "fireworks-ai/llama-3-firefunction-v2 · Hugging Face（官方模型卡，8k context window）",
+      "url": "https://huggingface.co/fireworks-ai/llama-3-firefunction-v2",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

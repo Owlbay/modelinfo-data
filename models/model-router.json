@@ -1,0 +1,111 @@
+{
+  "id": "model-router",
+  "object": "model",
+  "created": null,
+  "owned_by": "microsoft",
+  "name": "Model Router",
+  "api": {
+    "types": [
+      "chat",
+      "responses",
+      "messages"
+    ],
+    "sdk": [
+      "openai",
+      "anthropic"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Model Router dynamically selects the optimal large language model (LLM) for a specific query or task in real time. By evaluating factors like query complexity, cost, and performance, it efficiently routes requests to the most suitable model, ensuring high quality results while minimizing costs.",
+    "docs": "https://ai.azure.com/catalog/models/model-router",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2027-05-20",
+      "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
+    }
+  },
+  "providers": [
+    {
+      "id": "microsoft",
+      "model": "model-router",
+      "base_url": "https://<resource>.services.ai.azure.com",
+      "endpoints": {
+        "chat": "POST /openai/v1/chat/completions",
+        "responses": "POST /openai/v1/responses",
+        "messages": "POST /anthropic/v1/messages"
+      },
+      "reasoning_param": "reasoning.effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "responses": "reasoning.effort",
+        "messages": "output_config.effort"
+      }
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Model Router 会针对特定查询或任务，实时动态选择最优的大语言模型（LLM）。它通过评估查询复杂度、成本和性能等因素，将请求高效地路由到最合适的模型，在确保高质量结果的同时将成本降至最低。"
+    }
+  },
+  "sources": [
+    {
+      "title": "model-router — Microsoft Foundry Model Catalog",
+      "url": "https://ai.azure.com/catalog/models/model-router",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model router concepts | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-router",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Call model router with Responses, Chat Completions, or Messages | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/model-router-apis",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Supported models, regions, and versions for model router | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-router-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Foundry Models sold by Azure | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model retirement schedule - Microsoft Foundry | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

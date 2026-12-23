@@ -1,0 +1,90 @@
+{
+  "id": "p-video-2-pro-avatar",
+  "object": "model",
+  "created": null,
+  "owned_by": "pruna",
+  "name": "P-Video-2-Pro-Avatar",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.02,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "p-video-2-pro-avatar turns a portrait and speech into a talking video with synced lips and expressions. Provide a portrait plus either an audio file or a script. Uploaded audio sets the timing; a script is spoken with text-to-speech. Output is a 24 fps MP4 from 1 second to 3 minutes.",
+    "docs": "https://docs.api.pruna.ai/guides/models/p-video-2-pro-avatar",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pruna",
+      "model": "p-video-2-pro-avatar",
+      "base_url": "https://api.pruna.ai/v1",
+      "endpoints": {
+        "video": "POST /predictions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "p-video-2-pro-avatar 将一张肖像和语音转化为口型与表情同步的说话视频。提供一张肖像，外加一个音频文件或一段脚本。上传的音频决定时间节奏；脚本则通过文本转语音说出。输出为 24 fps 的 MP4，时长 1 秒至 3 分钟。"
+    }
+  },
+  "sources": [
+    {
+      "title": "p-video-2-pro-avatar | Developer Portal",
+      "url": "https://docs.api.pruna.ai/guides/models/p-video-2-pro-avatar",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Available Models | Developer Portal",
+      "url": "https://docs.api.pruna.ai/guides/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "P-Video-2-Pro-Avatar Model - Pruna AI",
+      "url": "https://www.pruna.ai/p-video-2-pro-avatar",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing - Pruna AI",
+      "url": "https://www.pruna.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

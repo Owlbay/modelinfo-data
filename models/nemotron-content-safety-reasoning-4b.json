@@ -1,0 +1,88 @@
+{
+  "id": "nemotron-content-safety-reasoning-4b",
+  "object": "model",
+  "created": 1769472000,
+  "owned_by": "nvidia",
+  "name": "Nemotron Content Safety Reasoning 4B",
+  "api": {
+    "types": [
+      "moderation",
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": 32768
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-01-27",
+    "knowledge_cutoff": null,
+    "description": "Nemotron Content Safety Reasoning 4B is a Large Language Model (LLM) classifier designed to function as a dynamic and adaptable guardrail for content safety and dialogue moderation (topic-following).\nIts primary advantage is the ability to enforce custom safety policies. Users can \"bring their own safety policy\", and the model will adapt its classification and reasoning to meet those specific, user-defined criteria.\nKey Features:\n- Custom Policy Adaptation: Excels at understanding and enforcing nuanced, custom safety definitions beyond generic categories.\n- Dual-Mode Operation:\n- Reasoning Off: A low-latency mode for standard, fast classification. This is very effective for vanilla safety (e.g. Nemotron Content Safety Dataset V2 safety categories).\n- Reasoning On: An advanced mode that provides explicit reasoning traces for its decisions, improving performance on complex or novel custom policies.\n- High Efficiency: Designed for a low memory footprint and low-latency inference, making it suitable for real-time applications.\nThis model is ready for commercial use.",
+    "docs": "https://build.nvidia.com/nvidia/nemotron-content-safety-reasoning-4b",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-07-15",
+      "source": "https://build.nvidia.com/nvidia/nemotron-content-safety-reasoning-4b"
+    }
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/nemotron-content-safety-reasoning-4b",
+      "base_url": "https://integrate.api.nvidia.com",
+      "endpoints": {
+        "moderation": "POST /v1/chat/completions",
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/nemotron-content-safety-reasoning-4b"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Nemotron Content Safety Reasoning 4B 是一款大语言模型（LLM）分类器，旨在作为动态且可适配的护栏，用于内容安全和对话审核（话题遵循）。\n它的主要优势是能够执行自定义安全策略。用户可以“自带安全策略”，模型会调整其分类和推理，以满足这些由用户定义的特定标准。\n主要特性：\n- 自定义策略适配：擅长理解并执行超出通用类别的、细致入微的自定义安全定义。\n- 双模式运行：\n- 关闭推理：用于标准快速分类的低延迟模式。对于普通的安全场景（例如 Nemotron Content Safety Dataset V2 的安全类别）非常有效。\n- 开启推理：为其决策提供明确推理轨迹的高级模式，可提升在复杂或新颖的自定义策略上的表现。\n- 高效率：专为低内存占用和低延迟推理而设计，适合实时应用。\n该模型可用于商业用途。"
+    }
+  },
+  "sources": [
+    {
+      "title": "nemotron-content-safety-reasoning-4b Model by NVIDIA | NVIDIA NIM（含弃用公告与 API 参数）",
+      "url": "https://build.nvidia.com/nvidia/nemotron-content-safety-reasoning-4b",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "nemotron-content-safety-reasoning-4b 模型卡（官方 Markdown 版）（Build.NVIDIA.com 01/27/2026；Input Context Length 128K）",
+      "url": "https://build.nvidia.com/nvidia/nemotron-content-safety-reasoning-4b.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "NVIDIA Nemotron 3.5 Decision 8B Model by NVIDIA | NVIDIA NIM（Maximum Input Length：131,072 tokens (128K)，用作 NVIDIA「K」= 1024 的换算依据）",
+      "url": "https://build.nvidia.com/nvidia/nemotron-3.5-decision-8b.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

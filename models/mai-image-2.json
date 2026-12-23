@@ -1,0 +1,107 @@
+{
+  "id": "mai-image-2",
+  "object": "model",
+  "created": 1773878400,
+  "owned_by": "microsoft",
+  "name": "MAI-Image-2",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 32000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 5,
+      "output": 33,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-03-19",
+    "knowledge_cutoff": null,
+    "description": "The model has a diffusion-based generative architecture designed for text-to-image synthesis. It operates by progressively transforming random noise into a coherent image that aligns with a given text prompt. This approach leverages a flow-matching loss to learn a continuous transformation between the noise distribution and the data distribution, ensuring stable and efficient training. This combination of flow-matching objectives and diffusion inference enables the model to produce high-quality, diverse images that maintain strong alignment with the input text, making it suitable for creative generation, design tasks, and multimodal applications.",
+    "docs": "https://microsoft.ai/pdf/MAI-Image-2-Model-Card.pdf",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-08-15",
+      "replacement": [
+        "mai-image-2.5"
+      ],
+      "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/retired-models"
+    }
+  },
+  "providers": [
+    {
+      "id": "microsoft",
+      "model": "MAI-Image-2",
+      "base_url": "https://<resource-name>.services.ai.azure.com/mai/v1",
+      "endpoints": {
+        "images": "POST /images/generations"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "MAI-Image-2"
+  ],
+  "translations": {
+    "zh": {
+      "description": "该模型采用专为文本到图像合成设计的扩散式生成架构。它的工作方式是将随机噪声逐步转换为与给定文本提示相符的连贯图像。这种方法利用流匹配损失来学习噪声分布与数据分布之间的连续变换，确保训练稳定高效。流匹配目标与扩散推理相结合，使模型能够生成高质量、多样化且与输入文本高度一致的图像，适用于创意生成、设计任务和多模态应用。"
+    }
+  },
+  "sources": [
+    {
+      "title": "MAI-Image-2 Model Card (PDF) | Microsoft AI",
+      "url": "https://microsoft.ai/pdf/MAI-Image-2-Model-Card.pdf",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing MAI Image 2: for limitless creativity (2026-03-19) | Microsoft AI",
+      "url": "https://microsoft.ai/news/introducing-MAI-Image-2/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing MAI-Transcribe-1, MAI-Voice-1, and MAI-Image-2 in Microsoft Foundry | Microsoft Community Hub",
+      "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/introducing-mai-transcribe-1-mai-voice-1-and-mai-image-2-in-microsoft-foundry/4507787",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "What's new in Microsoft Foundry | April 2026 (prompts up to 32,000 tokens; POST /mai/v1/images/generations) | Microsoft Foundry Blog",
+      "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-apr-2026/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Foundry Models pricing — Microsoft | Microsoft Azure",
+      "url": "https://azure.microsoft.com/en-us/pricing/details/ai-foundry-models/microsoft/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Retired models - Microsoft Foundry | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/retired-models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

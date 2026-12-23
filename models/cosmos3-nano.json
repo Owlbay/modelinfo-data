@@ -1,0 +1,86 @@
+{
+  "id": "cosmos3-nano",
+  "object": "model",
+  "created": 1780185600,
+  "owned_by": "nvidia",
+  "name": "Cosmos3 Nano",
+  "api": {
+    "types": [
+      "video",
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 262144,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "image",
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-05-31",
+    "knowledge_cutoff": null,
+    "description": "Cosmos3 Nano is NVIDIA's world foundation model for generating images, videos, and action predictions for Physical AI workflows, including robotics, autonomous vehicles, and industrial simulation. This hosted generator accepts text prompts, image and video conditioning, spatial video controls, and action trajectories. Input-media screening and visual SynthID watermarking are mandatory.",
+    "docs": "https://build.nvidia.com/nvidia/cosmos3-nano",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/cosmos3-nano",
+      "base_url": "https://ai.api.nvidia.com",
+      "endpoints": {
+        "video": "POST /v1/cosmos/nvidia/cosmos3-nano",
+        "images": "POST /v1/cosmos/nvidia/cosmos3-nano"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/cosmos3-nano"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Cosmos3 Nano 是 NVIDIA 的世界基础模型，用于为物理 AI 工作流（包括机器人、自动驾驶汽车和工业仿真）生成图像、视频和动作预测。该托管生成器接受文本提示、图像和视频条件输入、空间视频控制以及动作轨迹。输入媒体筛查和可视内容的 SynthID 水印是强制性的。"
+    }
+  },
+  "sources": [
+    {
+      "title": "cosmos3-nano Model by NVIDIA | NVIDIA NIM（含 API 参数）",
+      "url": "https://build.nvidia.com/nvidia/cosmos3-nano",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "cosmos3-nano 模型卡（官方 Markdown 版）（Context Length 262,144 tokens）",
+      "url": "https://build.nvidia.com/nvidia/cosmos3-nano.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "cosmos3-nano — API Reference（官方 Markdown 版）",
+      "url": "https://build.nvidia.com/nvidia/cosmos3-nano/apireference.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "nvidia/Cosmos3-Nano · Hugging Face（build 页注明发布信息见此卡：Hugging Face 05/31/2026）",
+      "url": "https://huggingface.co/nvidia/Cosmos3-Nano",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

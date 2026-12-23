@@ -1,0 +1,80 @@
+{
+  "id": "firesearch-ocr-v6",
+  "object": "model",
+  "created": null,
+  "owned_by": "fireworks",
+  "name": "Firesearch OCR V6",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai",
+      "fireworks-ai"
+    ]
+  },
+  "limits": {
+    "context": 8192,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "OCR model provided by Fireworks",
+    "docs": "https://fireworks.ai/models/fireworks/firesearch-ocr-v6",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "fireworks",
+      "model": "accounts/fireworks/models/firesearch-ocr-v6",
+      "base_url": "https://api.fireworks.ai/inference/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "accounts/fireworks/models/firesearch-ocr-v6"
+  ],
+  "translations": {
+    "zh": {
+      "description": "由 Fireworks 提供的 OCR 模型"
+    }
+  },
+  "sources": [
+    {
+      "title": "Firesearch OCR V6 | Fireworks",
+      "url": "https://fireworks.ai/models/fireworks/firesearch-ocr-v6",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Vision models | Fireworks Docs",
+      "url": "https://docs.fireworks.ai/guides/querying-vision-language-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deployments | Fireworks Docs",
+      "url": "https://docs.fireworks.ai/guides/ondemand-deployments",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

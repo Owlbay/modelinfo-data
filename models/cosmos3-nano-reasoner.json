@@ -1,0 +1,91 @@
+{
+  "id": "cosmos3-nano-reasoner",
+  "object": "model",
+  "created": 1780185600,
+  "owned_by": "nvidia",
+  "name": "Cosmos3-Nano-Reasoner",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 262144,
+    "input": null,
+    "output": 4096
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-05-31",
+    "knowledge_cutoff": null,
+    "description": "NVIDIA Cosmos3-Nano is an open and customizable model for physical AI and robotics that enables robots and vision AI agents to reason like humans, using prior knowledge, physics understanding and common sense to understand and act in the real world. This model understands space, time, and fundamental physics, and can serve as a planning model to reason what steps an embodied agent might take next. It is part of Cosmos3-Nano, an Omni model capable of reasoning and generation capabilities.\nThe model is ready for commercial use.",
+    "docs": "https://build.nvidia.com/nvidia/cosmos3-nano-reasoner",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-12-13",
+      "replacement": [
+        "cosmos3-nano"
+      ],
+      "source": "https://build.nvidia.com/nvidia/cosmos3-nano-reasoner"
+    }
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/cosmos3-nano-reasoner",
+      "base_url": "https://integrate.api.nvidia.com",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/cosmos3-nano-reasoner"
+  ],
+  "translations": {
+    "zh": {
+      "description": "NVIDIA Cosmos3-Nano 是一款面向物理 AI 和机器人的开放、可定制模型，使机器人和视觉 AI 智能体能够像人类一样推理，利用先验知识、物理理解和常识来理解现实世界并在其中行动。该模型理解空间、时间和基础物理，并可作为规划模型，推理具身智能体接下来可能采取的步骤。它是 Cosmos3-Nano 的一部分，后者是一款兼具推理和生成能力的全能（Omni）模型。\n该模型可用于商业用途。"
+    }
+  },
+  "sources": [
+    {
+      "title": "cosmos3-nano-reasoner Model by NVIDIA | NVIDIA NIM（含弃用公告与 API 参数）",
+      "url": "https://build.nvidia.com/nvidia/cosmos3-nano-reasoner",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "cosmos3-nano-reasoner 模型卡（官方 Markdown 版）（Build.NVIDIA.com 5/31/2026；context window 256K）",
+      "url": "https://build.nvidia.com/nvidia/cosmos3-nano-reasoner.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "cosmos3-nano 模型卡（官方 Markdown 版）（同一模型 Context Length 262,144 tokens，用作 256K 的换算依据）",
+      "url": "https://build.nvidia.com/nvidia/cosmos3-nano.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

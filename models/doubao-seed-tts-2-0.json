@@ -1,0 +1,136 @@
+{
+  "id": "doubao-seed-tts-2-0",
+  "object": "model",
+  "created": null,
+  "owned_by": "bytedance",
+  "name": "Doubao-语音合成-2.0",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 30,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "1M_characters",
+      "input": 300,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Doubao-语音合成-2.0 是豆包语音在 2024 年 Seed-TTS 基础上的全面升级版本，模型在自然度、情感表现力和场景适配能力上进一步增强",
+    "docs": "https://console.volcengine.com/ark/region:cn-beijing/model/detail?Id=doubao-seed-tts-2-0",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "bytedance",
+      "model": "seed-tts-2.0",
+      "base_url": "https://openspeech.bytedance.com",
+      "endpoints": {
+        "audio": "POST /api/v3/tts/unidirectional"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "byteplus",
+      "model": "seed-tts-2.0",
+      "base_url": "https://voice.ap-southeast-1.bytepluses.com",
+      "endpoints": {
+        "audio": "POST /api/v3/tts/unidirectional"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "USD",
+          "unit": "1M_characters",
+          "input": 30,
+          "output": null,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [
+    "seed-tts-2.0",
+    "seed-tts-2.0-standard",
+    "seed-tts-2.0-expressive"
+  ],
+  "translations": {
+    "en": {
+      "description": "Doubao-语音合成-2.0 (Doubao Speech Synthesis 2.0) is a comprehensive upgrade by Doubao Voice built on the 2024 Seed-TTS, with further enhancements in naturalness, emotional expressiveness and scenario adaptability"
+    }
+  },
+  "sources": [
+    {
+      "title": "Doubao-语音合成-2.0 模型详情 | 火山方舟",
+      "url": "https://console.volcengine.com/ark/region:cn-beijing/model/detail?Id=doubao-seed-tts-2-0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "单向流式语音合成(HTTP) | 豆包语音（X-Api-Resource-Id: seed-tts-2.0）",
+      "url": "https://docs.volcengine.com/docs/doubao-voice/unidirectional-streaming-text-to-speech-http?lang=zh",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "HTTP Chunked/SSE 单向流式 V3 | 豆包语音（model 取值 seed-tts-2.0-standard / seed-tts-2.0-expressive）",
+      "url": "https://docs.volcengine.com/docs/zh/doubao-voice/http-chunked-sse-unidirectional-streaming-v3.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型列表 | 豆包语音",
+      "url": "https://docs.volcengine.com/docs/doubao-voice/model-list?lang=zh",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "计费说明 | 豆包语音（豆包语音合成模型2.0 按调用后付费 3 元/万字符）",
+      "url": "https://docs.volcengine.com/docs/doubao-voice/billing-instructions?lang=zh",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "TTS - Unidirectional Streaming (HTTP) | BytePlus Seed Speech",
+      "url": "https://docs.byteplus.com/en/docs/byteplusvoice/unidirectional_tts_http",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text-to-Speech (TTS) Pricing | BytePlus Seed Speech (TTS 2.0 pay-as-you-go $30 / million characters)",
+      "url": "https://docs.byteplus.com/en/docs/byteplusvoice/TTS_Billing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

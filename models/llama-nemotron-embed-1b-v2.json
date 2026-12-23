@@ -1,0 +1,96 @@
+{
+  "id": "llama-nemotron-embed-1b-v2",
+  "object": "model",
+  "created": 1772150400,
+  "owned_by": "nvidia",
+  "name": "Llama Nemotron Embed 1B v2",
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 8192,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-02-27",
+    "knowledge_cutoff": null,
+    "description": "llama-nemotron-embed-1b-v2 is optimized for multilingual and cross-lingual text question-answering retrieval with support for long documents (up to 8192 tokens) and dynamic embedding size (Matryoshka embeddings). The model was evaluated across 26 languages: English, Arabic, Bengali, Chinese, Czech, Danish, Dutch, Finnish, French, German, Hebrew, Hindi, Hungarian, Indonesian, Italian, Japanese, Korean, Norwegian, Persian, Polish, Portuguese, Russian, Spanish, Swedish, Thai, and Turkish.\nllama-nemotron-embed-1b-v2 was developed by NVIDIA as part of the Nemotron retriever family.\nIn addition to enabling multilingual and cross-lingual retrieval, this model reduces data storage footprint through dynamic embedding sizing and support for longer token length, making it feasible to handle large-scale datasets efficiently.\nEmbedding models are a key component of a retrieval system, transforming text into dense vector representations (embeddings) for indexing and similarity search.\nThis model is ready for commercial/non-commercial use.",
+    "docs": "https://build.nvidia.com/nvidia/llama-nemotron-embed-1b-v2",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-08-24",
+      "source": "https://build.nvidia.com/nvidia/llama-nemotron-embed-1b-v2"
+    }
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/llama-nemotron-embed-1b-v2",
+      "base_url": "https://integrate.api.nvidia.com",
+      "endpoints": {
+        "embeddings": "POST /v1/embeddings"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/llama-nemotron-embed-1b-v2",
+    "llama-3.2-nv-embedqa-1b-v2",
+    "nvidia/llama-3.2-nv-embedqa-1b-v2"
+  ],
+  "translations": {
+    "zh": {
+      "description": "llama-nemotron-embed-1b-v2 针对多语言和跨语言文本问答检索进行了优化，支持长文档（最多 8192 个 token）和动态嵌入尺寸（Matryoshka embeddings）。该模型在 26 种语言上进行了评估：英语、阿拉伯语、孟加拉语、中文、捷克语、丹麦语、荷兰语、芬兰语、法语、德语、希伯来语、印地语、匈牙利语、印尼语、意大利语、日语、韩语、挪威语、波斯语、波兰语、葡萄牙语、俄语、西班牙语、瑞典语、泰语和土耳其语。\nllama-nemotron-embed-1b-v2 由 NVIDIA 开发，是 Nemotron 检索器系列的一部分。\n除了实现多语言和跨语言检索之外，该模型还通过动态嵌入尺寸和对更长 token 长度的支持减少了数据存储占用，使高效处理大规模数据集成为可能。\n嵌入模型是检索系统的关键组件，它将文本转换为稠密向量表示（嵌入），用于索引和相似度搜索。\n该模型可用于商业/非商业用途。"
+    }
+  },
+  "sources": [
+    {
+      "title": "llama-nemotron-embed-1b-v2 Model by NVIDIA | NVIDIA NIM（含弃用公告与 API 参数）",
+      "url": "https://build.nvidia.com/nvidia/llama-nemotron-embed-1b-v2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "llama-nemotron-embed-1b-v2 模型卡（官方 Markdown 版）（Build.NVIDIA.com 2/27/2026；Max Sequence Length 8192）",
+      "url": "https://build.nvidia.com/nvidia/llama-nemotron-embed-1b-v2.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Support Matrix for NVIDIA NeMo Retriever Embedding NIM（该模型 Max Tokens 8192；模型卡 Specifications 另写 131,072，不采用）",
+      "url": "https://docs.nvidia.com/nim/nemo-retriever/embedding/latest/support-matrix.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Release Notes for NVIDIA NeMo Retriever Embedding NIM（1.13.0：llama-3.2-nv-embedqa-1b-v2 更名为 llama-nemotron-embed-1b-v2）",
+      "url": "https://docs.nvidia.com/nim/nemo-retriever/text-embedding/1.13.0/release-notes.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "llama-3.2-nv-embedqa-1b-v2 Model by NVIDIA | NVIDIA NIM（旧 ID 的页面，旧 ID 于 2026-05-18 停用）",
+      "url": "https://build.nvidia.com/nvidia/llama-3_2-nv-embedqa-1b-v2",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

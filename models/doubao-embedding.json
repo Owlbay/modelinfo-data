@@ -1,0 +1,113 @@
+{
+  "id": "doubao-embedding",
+  "object": "model",
+  "created": 1715731200,
+  "owned_by": "bytedance",
+  "name": "Doubao-embedding",
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 4096,
+    "input": 4096,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 0.5,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2024-05-15",
+    "knowledge_cutoff": null,
+    "description": "Doubao Embedding 是一款由字节跳动研发的语义向量化模型，主要面向向量检索的使用场景，支持中、英双语，最长 4K 上下文长度。",
+    "docs": "https://console.volcengine.com/ark/region:cn-beijing/model/detail?Id=doubao-embedding",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2025-12-19",
+      "replacement": [
+        "doubao-embedding-vision"
+      ],
+      "source": "https://ark.volcengine.com/region:cn-beijing/docs/model-deprecation-notice"
+    }
+  },
+  "providers": [
+    {
+      "id": "bytedance",
+      "model": "doubao-embedding-text-240715",
+      "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+      "endpoints": {
+        "embeddings": "POST /embeddings"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "doubao-embedding-text-240715",
+    "doubao-embedding-text-240515"
+  ],
+  "translations": {
+    "en": {
+      "description": "Doubao Embedding is a semantic vectorization model developed by ByteDance, mainly intended for vector retrieval; it supports both Chinese and English, with a context length of up to 4K."
+    }
+  },
+  "sources": [
+    {
+      "title": "Doubao-embedding 模型详情 | 火山方舟",
+      "url": "https://console.volcengine.com/ark/region:cn-beijing/model/detail?Id=doubao-embedding",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型下线公告 | 火山方舟（第六批：2025-12-26 停止新购，存量服务可用）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/model-deprecation-notice",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "文本向量化 API | 火山方舟",
+      "url": "https://docs.volcengine.com/docs/ark/TextVectorizationAPI?lang=zh",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档 模型列表 | 火山方舟（原网址 https://www.volcengine.com/docs/82379/1330310）",
+      "url": "https://web.archive.org/web/20251220120635/https://www.volcengine.com/docs/82379/1330310",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型发布公告 2024 | 火山方舟（20240515 新发布 text-240515）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/model-release-announcement-2024",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型下线公告 2025 | 火山方舟（第三批：text-240515）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/model-deprecation-announcement-2025",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：火山方舟模型价格（Doubao-embedding 在线推理 0.5 元/百万 token）",
+      "url": "https://web.archive.org/web/20251219073649/https://www.volcengine.com/docs/82379/1544106",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "p-video-edit",
+  "object": "model",
+  "created": null,
+  "owned_by": "pruna",
+  "name": "P-Video-Edit",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.045,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "p-video-edit takes a source video and a text prompt, then returns an edited video. Optional reference images guide identity or style. Input video maximum length is 15 seconds.",
+    "docs": "https://docs.api.pruna.ai/guides/models/p-video-edit",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pruna",
+      "model": "p-video-edit",
+      "base_url": "https://api.pruna.ai/v1",
+      "endpoints": {
+        "video": "POST /predictions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "p-video-edit 接收一段源视频和一条文本提示词，然后返回编辑后的视频。可选的参考图像用于引导身份或风格。输入视频最长 15 秒。"
+    }
+  },
+  "sources": [
+    {
+      "title": "p-video-edit | Developer Portal",
+      "url": "https://docs.api.pruna.ai/guides/models/p-video-edit",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Available Models | Developer Portal",
+      "url": "https://docs.api.pruna.ai/guides/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "P-Video-Edit Model - Pruna AI",
+      "url": "https://www.pruna.ai/p-video-edit",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing - Pruna AI",
+      "url": "https://www.pruna.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

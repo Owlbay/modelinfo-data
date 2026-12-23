@@ -1,0 +1,102 @@
+{
+  "id": "agents-a1",
+  "object": "model",
+  "created": 1782432000,
+  "owned_by": "shlab",
+  "name": "Agents-A1",
+  "api": {
+    "types": [
+      "chat",
+      "responses",
+      "messages"
+    ],
+    "sdk": [
+      "anthropic",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 262144,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-06-26",
+    "knowledge_cutoff": null,
+    "description": "近日，上海人工智能实验室（上海AI实验室）发布智能体模型Agents-A1，连续多日位列Hugging Face全球模型趋势榜前列。\n该模型采用知识-行动图谱（Knowledge-Action Graph，KAG）构建可验证长轨迹基础设施，配套三阶段多专家蒸馏训练流程，突破了大模型依赖海量参数实现复杂科学推理的传统局限，以仅35B参数规模，在长程搜索、科学推理、指令遵循等复杂任务上比肩万亿参数主流模型，为AI驱动科学发现提供普惠化技术路径。\nAgents-A1也为通专融合基础模型的能力升级，探索出全新Scaling Law：从参数规模的横向扩张，转向交互深度的纵向拓展，可实现以更小的规模撬动更强的复杂任务自主处理能力。",
+    "docs": "https://www.shlab.org.cn/news/5444276",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "shlab",
+      "model": "Agents-A1",
+      "base_url": "https://discovery-api.intern-ai.org.cn",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "responses": "POST /v1/responses",
+        "messages": "POST /v1/messages"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "Agents-A1"
+  ],
+  "translations": {
+    "en": {
+      "description": "Shanghai Artificial Intelligence Laboratory (Shanghai AI Laboratory) recently released the agentic model Agents-A1, which ranked near the top of the Hugging Face global model trending list for many days in a row.\nThe model uses a Knowledge-Action Graph (KAG) to build a verifiable long-trajectory infrastructure, together with a three-stage multi-expert distillation training process. It breaks the traditional limitation that large models depend on massive parameter counts for complex scientific reasoning: with only 35B parameters, it rivals mainstream trillion-parameter models on complex tasks such as long-horizon search, scientific reasoning and instruction following, offering an accessible technical path for AI-driven scientific discovery.\nAgents-A1 also explores a new scaling law for upgrading the capabilities of foundation models that fuse general and specialized abilities: moving from horizontal expansion of parameter scale to vertical extension of interaction depth, so that a smaller scale can deliver stronger autonomous handling of complex tasks."
+    }
+  },
+  "sources": [
+    {
+      "title": "上海AI实验室开源Agents-A1，35B参数可助力复杂科研任务，重构大模型缩放规律 | 上海人工智能实验室",
+      "url": "https://www.shlab.org.cn/news/5444276",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型限额与计费 | 端砚 Token Plan 文档",
+      "url": "https://cdn.opencompass.org.cn/assets/TokenPlanDoc/tokenplan-doc/quick-start/04-model-limits-and-pricing.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat Completions API | 端砚 Token Plan 文档",
+      "url": "https://cdn.opencompass.org.cn/assets/TokenPlanDoc/tokenplan-doc/api-reference/03-chat-completions.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Responses API | 端砚 Token Plan 文档",
+      "url": "https://cdn.opencompass.org.cn/assets/TokenPlanDoc/tokenplan-doc/api-reference/04-responses.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Anthropic Messages API | 端砚 Token Plan 文档",
+      "url": "https://cdn.opencompass.org.cn/assets/TokenPlanDoc/tokenplan-doc/api-reference/05-anthropic-messages.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "InternScience/Agents-A1 模型卡 | Hugging Face",
+      "url": "https://huggingface.co/InternScience/Agents-A1",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

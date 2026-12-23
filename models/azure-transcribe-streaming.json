@@ -1,0 +1,84 @@
+{
+  "id": "azure-transcribe-streaming",
+  "object": "model",
+  "created": null,
+  "owned_by": "microsoft",
+  "name": "Azure Transcribe Streaming",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "microsoft-cognitiveservices-speech-sdk",
+      "azure-cognitiveservices-speech"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Azure Transcribe Streaming is a multilingual, LLM-based speech-to-text model for real-time transcription. Send audio as a continuous stream and receive intermediate results while the speaker talks, followed by a final result for each segment.",
+    "docs": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/azure-transcribe-streaming-speech-sdk",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "microsoft",
+      "model": "azure-transcribe-streaming",
+      "base_url": "wss://{region}.stt.speech.microsoft.com",
+      "endpoints": {},
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "Azure-Transcribe-Streaming"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Azure Transcribe Streaming 是一款基于 LLM 的多语言语音转文本模型，用于实时转写。以连续流的形式发送音频，在说话者讲话时接收中间结果，随后收到每个片段的最终结果。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Use Azure Transcribe Streaming with Azure Speech SDK | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/azure-transcribe-streaming-speech-sdk",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Azure Speech release notes（December 2026：Azure Transcribe Streaming (preview)）| Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/releasenotes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Use Speech service through a private endpoint（{region}.stt.speech.microsoft.com 端点格式）| Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-services-private-link",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Set up your development environment — Speech SDK（azure-cognitiveservices-speech、microsoft-cognitiveservices-speech-sdk；api.sdk）| Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/quickstarts/setup-platform",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "kumo-relational",
+  "object": "model",
+  "created": null,
+  "owned_by": "nvidia",
+  "name": "Kumo Relational",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text",
+      "score",
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "NVIDIA Kumo Relational is a structured-data foundation model for prediction over relational, multi-table data. It uses declared schemas, relationships, entity tables, fact tables, context rows, and prediction rows without requiring callers to flatten connected tables into a single feature table.\n\nThe NVIDIA Kumo Relational Inference Microservice (NIM), release 1.1.0, accepts JSON arrays-format relational payloads through a structured-data API, validates the task, schema, context, and prediction contract, and invokes the Kumo Relational driver for synchronous inference.\n\nThis model is ready for commercial or non-commercial use.",
+    "docs": "https://build.nvidia.com/nvidia/kumo-relational",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "kumo-relational",
+      "base_url": "https://ai.api.nvidia.com",
+      "endpoints": {
+        "generate": "POST /v1/structured-data/nvidia/kumo-relational/predictions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/kumo-relational"
+  ],
+  "translations": {
+    "zh": {
+      "description": "NVIDIA Kumo Relational 是一款结构化数据基础模型，用于对关系型多表数据进行预测。它使用已声明的模式、关系、实体表、事实表、上下文行和预测行，无需调用方将相互关联的表展平为单个特征表。\n\nNVIDIA Kumo Relational 推理微服务（NIM）1.1.0 版通过结构化数据 API 接受 JSON 数组格式的关系型载荷，校验任务、模式、上下文和预测契约，并调用 Kumo Relational 驱动程序进行同步推理。\n\n该模型可用于商业或非商业用途。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Kumo Relational Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/kumo-relational",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Reference | Kumo Relational Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/kumo-relational/apireference",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

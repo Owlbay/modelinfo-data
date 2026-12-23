@@ -1,0 +1,96 @@
+{
+  "id": "typhoon-v2-8b-instruct",
+  "object": "model",
+  "created": 1734566400,
+  "owned_by": "typhoon",
+  "name": "Typhoon 2 8B Instruct",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 8192,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-12-19",
+    "knowledge_cutoff": null,
+    "description": "Optimized for general Thai use cases",
+    "docs": "https://web.archive.org/web/20250517092332/https://docs.opentyphoon.ai/en/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "typhoon",
+      "model": "typhoon-v2-8b-instruct",
+      "base_url": "https://api.opentyphoon.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "针对一般泰语用例优化"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Typhoon Documentation & Developer Guide（2025-05-17，原网址 https://docs.opentyphoon.ai/en/）",
+      "url": "https://web.archive.org/web/20250517092332/https://docs.opentyphoon.ai/en/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Typhoon API Docs（2025-01-23，原网址 https://docs.opentyphoon.ai/）",
+      "url": "https://web.archive.org/web/20250123074432/https://docs.opentyphoon.ai/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Typhoon 2 Release | Typhoon",
+      "url": "https://opentyphoon.ai/blog/en/typhoon-2-release-9dd36e3882c0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Hugging Face typhoon-ai/llama3.1-typhoon2-8b-instruct (official org)",
+      "url": "https://huggingface.co/typhoon-ai/llama3.1-typhoon2-8b-instruct",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Typhoon Documentation & Developer Guide（2025-09-02，模型清单已无 v2 系列；原网址 https://docs.opentyphoon.ai/en/）",
+      "url": "https://web.archive.org/web/20250902032611/https://docs.opentyphoon.ai/en/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Rate Limits | Typhoon Documentation（现行模型清单，已无此模型）",
+      "url": "https://docs.opentyphoon.ai/en/rate-limits/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "gliner-pii",
+  "object": "model",
+  "created": 1772496000,
+  "owned_by": "nvidia",
+  "name": "GLiNER PII",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 512,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-03-03",
+    "knowledge_cutoff": null,
+    "description": "GLiNER PII is a successor to the Gretel GLiNER PII/PHI models. Built on the GLiNER bi-large base, it detects and classifies a broad range of Personally Identifiable Information (PII) and Protected Health Information (PHI) in structured and unstructured text. It is non-generative and produces span-level entity annotations with confidence scores across 55+ categories. This model was developed by NVIDIA.\nThis model is ready for commercial/non-commercial use.",
+    "docs": "https://build.nvidia.com/nvidia/gliner-pii",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-07-27",
+      "source": "https://build.nvidia.com/nvidia/gliner-pii"
+    }
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/gliner-pii",
+      "base_url": "https://integrate.api.nvidia.com",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/gliner-pii"
+  ],
+  "translations": {
+    "zh": {
+      "description": "GLiNER PII 是 Gretel GLiNER PII/PHI 模型的后继者。它基于 GLiNER bi-large 基础模型构建，可在结构化和非结构化文本中检测并分类多种个人身份信息（PII）和受保护健康信息（PHI）。它是非生成式模型，可生成跨度级实体标注，并附带置信度分数，覆盖 55 个以上类别。该模型由 NVIDIA 开发。\n该模型可用于商业/非商业用途。"
+    }
+  },
+  "sources": [
+    {
+      "title": "gliner-pii Model by NVIDIA | NVIDIA NIM（含弃用公告与 API 参数）",
+      "url": "https://build.nvidia.com/nvidia/gliner-pii",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "gliner-pii 模型卡（官方 Markdown 版）（Build.NVIDIA.com 03/03/2026；Context Length 512 tokens；Reasoning: Not supported）",
+      "url": "https://build.nvidia.com/nvidia/gliner-pii.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "nv-embed-v1",
+  "object": "model",
+  "created": null,
+  "owned_by": "nvidia",
+  "name": "NV-Embed-v1",
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 32768,
+    "input": 32768,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "The NV-Embed Model is a generalist embedding model that excels across 56 tasks, including retrieval, reranking, classification, clustering, and semantic textual similarity tasks. NV-Embed achieves the highest score of 59.36 on 15 retrieval tasks within this benchmark.\nNV-Embed features several innovative designs, such as latent vectors for improved pooled embedding output and a two-stage instruction tuning method, enhancing the accuracy of both retrieval and non-retrieval tasks. For more technical details, refer to the paper: NV-Embed: Improved Techniques for Training LLMs as Generalist Embedding Models.",
+    "docs": "https://build.nvidia.com/nvidia/nv-embed-v1",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-08-24",
+      "source": "https://build.nvidia.com/nvidia/nv-embed-v1"
+    }
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/nv-embed-v1",
+      "base_url": "https://integrate.api.nvidia.com",
+      "endpoints": {
+        "embeddings": "POST /v1/embeddings"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/nv-embed-v1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "NV-Embed 模型是一款通用嵌入模型，在 56 项任务中表现出色，包括检索、重排、分类、聚类和语义文本相似度任务。在该基准的 15 项检索任务中，NV-Embed 取得了 59.36 的最高分。\nNV-Embed 具有多项创新设计，例如用于改进池化嵌入输出的潜在向量，以及两阶段指令微调方法，提升了检索和非检索任务的准确性。更多技术细节请参阅论文：NV-Embed: Improved Techniques for Training LLMs as Generalist Embedding Models。"
+    }
+  },
+  "sources": [
+    {
+      "title": "nv-embed-v1 Model by NVIDIA | NVIDIA NIM（含弃用公告与 API 参数）",
+      "url": "https://build.nvidia.com/nvidia/nv-embed-v1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "nv-embed-v1 模型卡（官方 Markdown 版）（Max Input Tokens 32k）",
+      "url": "https://build.nvidia.com/nvidia/nv-embed-v1.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "NVIDIA Nemotron 3.5 Decision 8B Model by NVIDIA | NVIDIA NIM（Maximum Input Length：131,072 tokens (128K)，用作 NVIDIA「K」= 1024 的换算依据）",
+      "url": "https://build.nvidia.com/nvidia/nemotron-3.5-decision-8b.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

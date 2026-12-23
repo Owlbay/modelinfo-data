@@ -1,0 +1,83 @@
+{
+  "id": "nv-dinov2",
+  "object": "model",
+  "created": null,
+  "owned_by": "nvidia",
+  "name": "NV-DINOv2",
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "This model card contains pretrained weights of NV-Dinov2 model which can be used as a backbone for most of the popular computer vision tasks such as Classification, Segmentation, Detection. This model is ready for commercial use.\n\nThese weights that may be used as a starting point with the classification, segmentation, detection, change detection applications in Train Adapt Optimize (TAO) Toolkit to facilitate transfer learning.",
+    "docs": "https://build.nvidia.com/nvidia/nv-dinov2",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-04-15",
+      "replacement": [
+        "qwen/qwen3.5-122b-a10b"
+      ],
+      "source": "https://build.nvidia.com/nvidia/nv-dinov2"
+    }
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/nv-dinov2",
+      "base_url": "https://ai.api.nvidia.com",
+      "endpoints": {
+        "embeddings": "POST /v1/cv/nvidia/nv-dinov2"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/nv-dinov2"
+  ],
+  "translations": {
+    "zh": {
+      "description": "本模型卡包含 NV-Dinov2 模型的预训练权重，该模型可用作分类、分割、检测等大多数主流计算机视觉任务的骨干网络。该模型可用于商业用途。\n\n这些权重可作为 Train Adapt Optimize（TAO）Toolkit 中分类、分割、检测、变化检测应用的起点，以便进行迁移学习。"
+    }
+  },
+  "sources": [
+    {
+      "title": "nv-dinov2 Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/nv-dinov2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "nvidia / nv-dinov2 | NVIDIA NIM API Reference",
+      "url": "https://docs.api.nvidia.com/nim/reference/nvidia-nv-dinov2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Run inference on the input image. | NVIDIA NIM API Reference",
+      "url": "https://docs.api.nvidia.com/nim/reference/nvidia-nv-dinov2-infer",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

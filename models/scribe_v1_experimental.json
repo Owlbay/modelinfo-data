@@ -1,0 +1,96 @@
+{
+  "id": "scribe_v1_experimental",
+  "object": "model",
+  "created": 1743984000,
+  "owned_by": "elevenlabs",
+  "name": "Scribe v1 Experimental",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "@elevenlabs/elevenlabs-js"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "hour",
+      "input": 0.2,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2025-04-07",
+    "knowledge_cutoff": null,
+    "description": "Launched a new experimental preview of the Scribe v1 model with improvements including improved performance on audio files with multiple languages, reduced hallucinations when audio is interleaved with silence, and improved audio tags. The new model is available via the API under the model name scribe_v1_experimental",
+    "docs": "https://elevenlabs.io/docs/changelog/2025/4/7",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "scribe_v3"
+      ],
+      "source": "https://elevenlabs.io/docs/changelog/2026/11/30"
+    }
+  },
+  "providers": [
+    {
+      "id": "elevenlabs",
+      "model": "scribe_v1_experimental",
+      "base_url": "https://api.elevenlabs.io",
+      "endpoints": {
+        "audio": "POST /v1/speech-to-text"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "推出 Scribe v1 模型的新实验性预览版，改进包括：提升多语言音频文件上的表现，减少音频中夹杂静音时的幻觉，并改进音频标签。新模型可通过 API 以模型名 scribe_v1_experimental 使用"
+    }
+  },
+  "sources": [
+    {
+      "title": "April 7, 2025 | ElevenLabs Changelog",
+      "url": "https://elevenlabs.io/docs/changelog/2025/4/7",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "November 30, 2026 | ElevenLabs Changelog（对 scribe_v1_experimental 的请求改由 scribe_v3 处理并按其计费）",
+      "url": "https://elevenlabs.io/docs/changelog/2026/11/30",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API pricing | ElevenLabs（Scribe v3 每小时 0.20 美元）",
+      "url": "https://elevenlabs.io/pricing/api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create transcript | ElevenLabs API Reference",
+      "url": "https://elevenlabs.io/docs/api-reference/speech-to-text/convert",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

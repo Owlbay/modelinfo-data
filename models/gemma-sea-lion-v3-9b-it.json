@@ -1,0 +1,87 @@
+{
+  "id": "gemma-sea-lion-v3-9b-it",
+  "object": "model",
+  "created": null,
+  "owned_by": "aisingapore",
+  "name": "Gemma-SEA-LION-v3-9B-IT",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 8192,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Our Gemma-SEA-LION-v3-9B models have been continued pre-trained on top of the Gemma2 base model that is 9 billion parameters in size, and has a context length of 8192.\nThe training data for Gemma-SEA-LION-v3-9B comprises approximately 200B tokens of Burmese, Chinese, English, Filipino, Indonesia, Khmer, Lao, Malay, Tamil, Thai and Vietnamese. The training data is sampled from the Dolma dataset, the original SEA-LION pretraining data, and Wiki sources for Burmese, Chinese, English, Filipino, Khmer, Lao, Malay, Indonesian, Tamil, Thai and Vietnamese. In addition, the training data for SFT for the Instruct model includes Javanese and Sudanese.\nGemma-SEA-LION-v3-9B benefits from the strong Gemma2 performance in Southeast Asian (SEA) languages, allowing it to significantly outperform its predecessors across SEA evaluation metrics, indicating improved language capabilities for the SEA region.\nDue to its pre-training and fine-tuning data mix, Gemma-SEA-LION-v3-9B exhibits a boost in natural language reasoning (NLR) abilities in Indonesian, Tamil, Thai and Vietnamese, and achieves state-of-the-art performances in SEA instruction-following and multi-turn chat, while retaining Gemma2’s general abilities.",
+    "docs": "https://docs.sea-lion.ai/models/sea-lion-v3/gemma-sea-lion-v3-9b",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "aisingapore",
+      "model": "aisingapore/Gemma-SEA-LION-v3-9B-IT",
+      "base_url": "https://api.sea-lion.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "aisingapore/Gemma-SEA-LION-v3-9B-IT"
+  ],
+  "translations": {
+    "zh": {
+      "description": "我们的 Gemma-SEA-LION-v3-9B 模型在 90 亿参数的 Gemma2 基础模型之上进行了持续预训练，上下文长度为 8192。\nGemma-SEA-LION-v3-9B 的训练数据约含 200B tokens，涵盖缅甸语、中文、英语、菲律宾语、印尼语、高棉语、老挝语、马来语、泰米尔语、泰语和越南语。训练数据采样自 Dolma 数据集、最初的 SEA-LION 预训练数据，以及缅甸语、中文、英语、菲律宾语、高棉语、老挝语、马来语、印尼语、泰米尔语、泰语和越南语的 Wiki 来源。此外，Instruct 模型的 SFT 训练数据还包括爪哇语和巽他语。\nGemma-SEA-LION-v3-9B 受益于 Gemma2 在东南亚（SEA）语言上的强劲表现，在各项东南亚评测指标上显著超越前代模型，表明其面向东南亚地区的语言能力有所提升。\n得益于预训练和微调的数据配比，Gemma-SEA-LION-v3-9B 在印尼语、泰米尔语、泰语和越南语的自然语言推理（NLR）能力上有所提升，在东南亚指令遵循和多轮对话上达到业界领先水平，同时保留了 Gemma2 的通用能力。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Gemma-SEA-LION-v3-9B | SEA-LION Documentation",
+      "url": "https://docs.sea-lion.ai/models/sea-lion-v3/gemma-sea-lion-v3-9b",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Strands Agents SDK | SEA-LION Documentation",
+      "url": "https://docs.sea-lion.ai/guides/agents/strands_sdk",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Agentic Frameworks | SEA-LION Documentation",
+      "url": "https://docs.sea-lion.ai/guides/agents",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：SEA-LION API | SEA-LION Documentation（2025-08-04，原网址 https://docs.sea-lion.ai/guides/inferencing/api）",
+      "url": "https://web.archive.org/web/20250804164606/https://docs.sea-lion.ai/guides/inferencing/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

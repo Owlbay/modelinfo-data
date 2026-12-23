@@ -1,0 +1,106 @@
+{
+  "id": "sage-a1.5-taiyi",
+  "object": "model",
+  "created": null,
+  "owned_by": "shlab",
+  "name": "书生-A1.5-Taiyi",
+  "api": {
+    "types": [
+      "chat",
+      "responses",
+      "messages"
+    ],
+    "sdk": [
+      "anthropic",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 524288,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "近日，上海AI实验室推出元认知智能体框架书生·太一（Sage·Taiyi）。框架将科研猜想、探索路径与实证结果串联起来，以此驱动智能体在产出科研方案时持续迭代认知、调优研究路径，推动科学智能从方案生成走向依托实证动态探索的深度科研。",
+    "docs": "https://discovery.intern-ai.org.cn/token-plan/home?tabIndex=1",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "shlab",
+      "model": "Sage-A1.5-Taiyi",
+      "base_url": "https://discovery-api.intern-ai.org.cn",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "responses": "POST /v1/responses",
+        "messages": "POST /v1/messages"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "Sage-A1.5-Taiyi"
+  ],
+  "translations": {
+    "en": {
+      "description": "Shanghai AI Laboratory recently launched Sage·Taiyi (书生·太一), a metacognitive agent framework. The framework links research conjectures, exploration paths and empirical results, driving agents to keep iterating their understanding and tuning their research paths as they produce research plans, and moving scientific intelligence from plan generation toward in-depth research that explores dynamically on the basis of empirical evidence."
+    }
+  },
+  "sources": [
+    {
+      "title": "书生·端砚 Token Plan 模型列表",
+      "url": "https://discovery.intern-ai.org.cn/token-plan/home?tabIndex=1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "书生·端砚 Token Plan 可用模型接口",
+      "url": "https://discovery.intern-ai.org.cn/api/tokenplan/v1/public/models?page=1&page_size=100",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型限额与计费 | 端砚 Token Plan 文档",
+      "url": "https://cdn.opencompass.org.cn/assets/TokenPlanDoc/tokenplan-doc/quick-start/04-model-limits-and-pricing.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat Completions API | 端砚 Token Plan 文档",
+      "url": "https://cdn.opencompass.org.cn/assets/TokenPlanDoc/tokenplan-doc/api-reference/03-chat-completions.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Responses API | 端砚 Token Plan 文档",
+      "url": "https://cdn.opencompass.org.cn/assets/TokenPlanDoc/tokenplan-doc/api-reference/04-responses.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Anthropic Messages API | 端砚 Token Plan 文档",
+      "url": "https://cdn.opencompass.org.cn/assets/TokenPlanDoc/tokenplan-doc/api-reference/05-anthropic-messages.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "智能体框架书生·太一上线，补齐经验沉淀闭环，让AI推演一轮比一轮更完善 | 上海人工智能实验室",
+      "url": "https://www.shlab.org.cn/news/5444317",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

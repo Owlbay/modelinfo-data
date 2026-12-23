@@ -1,0 +1,85 @@
+{
+  "id": "nv-grounding-dino",
+  "object": "model",
+  "created": null,
+  "owned_by": "nvidia",
+  "name": "NV Grounding Dino",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Open vocabulary object detection is a computer vision technique that can detect one or multiple objects in a frame based on the text input. Object detection recognizes the individual objects in an image and places bounding boxes around the object. This model card contains pre-trained weights for the Grounding DINO object detection networks pretrained on the commercial dataset. Note that the model in this model card can be used for commercial purpose.",
+    "docs": "https://build.nvidia.com/nvidia/nv-grounding-dino",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-04-15",
+      "replacement": [
+        "openai/gpt-oss-120b"
+      ],
+      "source": "https://build.nvidia.com/nvidia/nv-grounding-dino"
+    }
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "Grounding-Dino",
+      "base_url": "https://ai.api.nvidia.com",
+      "endpoints": {
+        "generate": "POST /v1/cv/nvidia/nv-grounding-dino"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/nv-grounding-dino"
+  ],
+  "translations": {
+    "zh": {
+      "description": "开放词汇目标检测是一种计算机视觉技术，可以根据文本输入检测画面中的一个或多个目标。目标检测会识别图像中的各个目标，并在目标周围放置边界框。本模型卡包含在商业数据集上预训练的 Grounding DINO 目标检测网络的预训练权重。请注意，本模型卡中的模型可用于商业目的。"
+    }
+  },
+  "sources": [
+    {
+      "title": "nv-grounding-dino Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/nv-grounding-dino",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "nvidia / nv-grounding-dino | NVIDIA NIM API Reference",
+      "url": "https://docs.api.nvidia.com/nim/reference/nvidia-nv-grounding-dino",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Run inference on the input image/video for a given text prompt | NVIDIA NIM API Reference",
+      "url": "https://docs.api.nvidia.com/nim/reference/nvidia-nv-grounding-dino-infer",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

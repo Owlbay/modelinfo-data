@@ -1,0 +1,80 @@
+{
+  "id": "typhoon-v1.5x-70b-instruct",
+  "object": "model",
+  "created": 1717200000,
+  "owned_by": "typhoon",
+  "name": "Typhoon 1.5X 70B Instruct",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 8192,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-06-01",
+    "knowledge_cutoff": null,
+    "description": "Llama-3-Typhoon-1.5X-70B-instruct is a 70 billion parameter instruct model designed for Thai 🇹🇭 language. It demonstrates competitive performance with GPT-4-0612, and is optimized for application use cases, Retrieval-Augmented Generation (RAG), constrained generation, and reasoning tasks.\nBuilt on Typhoon 1.5 70B (not yet released) and Llama 3 70B Instruct. this model is a result of our experiment on cross-lingual transfer. It utilizes the task-arithmetic model editing technique, combining the Thai understanding capability of Typhoon with the human alignment performance of Llama 3 Instruct.",
+    "docs": "https://web.archive.org/web/20250123074432/https://docs.opentyphoon.ai/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "typhoon",
+      "model": "typhoon-v1.5x-70b-instruct",
+      "base_url": "https://api.opentyphoon.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Llama-3-Typhoon-1.5X-70B-instruct 是一款面向泰语 🇹🇭 设计的 700 亿参数指令模型。它的表现可与 GPT-4-0612 相竞争，并针对应用类用例、检索增强生成（RAG）、受约束生成和推理任务进行了优化。\n该模型基于 Typhoon 1.5 70B（尚未发布）和 Llama 3 70B Instruct 构建，是我们跨语言迁移实验的成果。它采用任务算术（task-arithmetic）模型编辑技术，将 Typhoon 的泰语理解能力与 Llama 3 Instruct 的人类对齐表现相结合。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Typhoon API Docs（2025-01-23，原网址 https://docs.opentyphoon.ai/）",
+      "url": "https://web.archive.org/web/20250123074432/https://docs.opentyphoon.ai/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Hugging Face typhoon-ai/llama-3-typhoon-v1.5x-70b-instruct (official org)",
+      "url": "https://huggingface.co/typhoon-ai/llama-3-typhoon-v1.5x-70b-instruct",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Rate Limits | Typhoon Documentation（现行模型清单，已无此模型）",
+      "url": "https://docs.opentyphoon.ai/en/rate-limits/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "llama-sea-lion-v3-70b-it",
+  "object": "model",
+  "created": 1734566400,
+  "owned_by": "aisingapore",
+  "name": "Llama-SEA-LION-v3-70B-IT",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2024-12-19",
+    "knowledge_cutoff": null,
+    "description": "Our Llama-SEA-LION-v3-70B models have been continued pre-trained on top of Llama 3.1 70B Instruct that is 70 billion parameters in size. Similar to our Llama-SEA-LION-v3-8B model, our Llama-SEA-LION-v3-70B also has a context length of 128K tokens, making them our SEA-LION models with the longest context length to date.\nLlama-SEA-LION-v3-70B was trained on data comprised of approximately 200B tokens across 11 SEA languages: Burmese, Chinese, English, Filipino, Indonesia, Khmer, Lao, Malay, Tamil, Thai and Vietnamese.\nLlama-SEA-LION-v3-70B-IT was fine-tuned in two stages on approximately 12.3M English instruction-completion pairs alongside a pool of 4.5M Southeast Asian instruction-completion pairs from SEA languages such as Indonesian, Javanese, Sundanese, Tamil, Thai and Vietnamese.",
+    "docs": "https://docs.sea-lion.ai/models/sea-lion-v3/llama-sea-lion-v3-70b",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "aisingapore",
+      "model": "aisingapore/Llama-SEA-LION-v3-70B-IT",
+      "base_url": "https://api.sea-lion.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "aisingapore/Llama-SEA-LION-v3-70B-IT"
+  ],
+  "translations": {
+    "zh": {
+      "description": "我们的 Llama-SEA-LION-v3-70B 模型在 700 亿参数的 Llama 3.1 70B Instruct 之上进行了持续预训练。与 Llama-SEA-LION-v3-8B 模型类似，Llama-SEA-LION-v3-70B 同样具有 128K tokens 的上下文长度，是我们迄今为止上下文长度最长的 SEA-LION 模型。\nLlama-SEA-LION-v3-70B 使用约 200B tokens 的数据训练，涵盖 11 种东南亚语言：缅甸语、中文、英语、菲律宾语、印尼语、高棉语、老挝语、马来语、泰米尔语、泰语和越南语。\nLlama-SEA-LION-v3-70B-IT 分两个阶段微调，使用了约 1230 万个英语指令-回答对，以及 450 万个东南亚语言指令-回答对，涵盖印尼语、爪哇语、巽他语、泰米尔语、泰语和越南语等东南亚语言。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Llama-SEA-LION-v3-70B | SEA-LION Documentation",
+      "url": "https://docs.sea-lion.ai/models/sea-lion-v3/llama-sea-lion-v3-70b",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Capabilities & Tool-Use | SEA-LION Documentation",
+      "url": "https://docs.sea-lion.ai/guides/tool_calling",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SEA-LION API | SEA-LION Documentation",
+      "url": "https://docs.sea-lion.ai/guides/inferencing/api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Strands Agents SDK | SEA-LION Documentation",
+      "url": "https://docs.sea-lion.ai/guides/agents/strands_sdk",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Agentic Frameworks | SEA-LION Documentation",
+      "url": "https://docs.sea-lion.ai/guides/agents",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SEA-LION v3: 128K Context Length and 70B Models | SEA-LION",
+      "url": "https://sea-lion.ai/blog/sea-lion-v3/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Hugging Face aisingapore/Llama-SEA-LION-v3-70B-IT config.json (official org)",
+      "url": "https://huggingface.co/aisingapore/Llama-SEA-LION-v3-70B-IT/blob/main/config.json",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

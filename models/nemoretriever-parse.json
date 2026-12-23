@@ -1,0 +1,84 @@
+{
+  "id": "nemoretriever-parse",
+  "object": "model",
+  "created": 1741132800,
+  "owned_by": "nvidia",
+  "name": "NeMo Retriever Parse",
+  "api": {
+    "types": [
+      "ocr"
+    ],
+    "sdk": [
+      "langchain-nvidia-ai-endpoints"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": 8192
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-03-05",
+    "knowledge_cutoff": null,
+    "description": "nemoretriever-parse is a general purpose text-extraction model, specifically designed to handle documents. Given an image, nemoretriever-parse is able to extract formatted-text, with bounding-boxes and the corresponding semantic class. This has downstream benefits for several tasks such as increasing the availability of training-data for Large Language Models (LLMs), improving the accuracy of retriever systems, and enhancing document understanding pipelines.\nThis model is for demonstration purposes and it is not for production usage.",
+    "docs": "https://build.nvidia.com/nvidia/nemoretriever-parse",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-08-24",
+      "source": "https://build.nvidia.com/nvidia/nemoretriever-parse"
+    }
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/nemoretriever-parse",
+      "base_url": "https://integrate.api.nvidia.com",
+      "endpoints": {
+        "ocr": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/nemoretriever-parse"
+  ],
+  "translations": {
+    "zh": {
+      "description": "nemoretriever-parse 是一款通用文本提取模型，专门设计用于处理文档。给定一张图像，nemoretriever-parse 能够提取格式化文本，以及边界框和相应的语义类别。这对若干任务有下游收益，例如增加大语言模型（LLM）训练数据的可用量、提高检索系统的准确度，以及增强文档理解流水线。\n该模型用于演示目的，不用于生产用途。"
+    }
+  },
+  "sources": [
+    {
+      "title": "nemoretriever-parse Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/nemoretriever-parse",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "nemoretriever-parse Model Card（Markdown）| NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/nemoretriever-parse.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Request response from the model（nvidia/nemoretriever-parse）| NVIDIA NIM API Reference",
+      "url": "https://docs.api.nvidia.com/nim/reference/nvidia-nemoretriever-parse-infer",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

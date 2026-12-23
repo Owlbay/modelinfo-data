@@ -1,0 +1,96 @@
+{
+  "id": "microsoft-realtime-flash-1",
+  "object": "model",
+  "created": null,
+  "owned_by": "microsoft",
+  "name": "Microsoft Realtime Flash 1",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "azure-ai-voicelive",
+      "@azure/ai-voicelive"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "text",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.11,
+      "output": 0.44,
+      "cache_read": 0.04,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "caching"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "The microsoft-realtime-flash-1 model (preview) is a cost-efficient speech-to-speech model in the Voice Live Lite tier designed for conversational and tool-calling scenarios such as customer support, appointment scheduling, and routine service requests. It processes audio and text input directly and generates spoken output through Azure text to speech voices.",
+    "docs": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-how-to#microsoft-realtime-flash-1-model-preview",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "microsoft",
+      "model": "microsoft-realtime-flash-1",
+      "base_url": "wss://<your-ai-foundry-resource-name>.services.ai.azure.com",
+      "endpoints": {
+        "realtime": "WS /voice-live/realtime?api-version=2026-04-10"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "microsoft-realtime-flash-1 模型（预览）是 Voice Live Lite 档中一款高性价比的语音到语音模型，专为客户支持、预约安排和日常服务请求等对话与工具调用场景设计。它直接处理音频和文本输入，并通过 Azure 文本转语音声音生成语音输出。"
+    }
+  },
+  "sources": [
+    {
+      "title": "How to use the Voice Live API（microsoft-realtime-flash-1 model (preview)）| Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-how-to#microsoft-realtime-flash-1-model-preview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Voice Live API overview（microsoft-realtime-flash-1 (preview)，Lite 档；缓存输入计费）| Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Azure Speech pricing（Voice Live Lite：文本输入 $0.11、缓存 $0.04、输出 $0.44；原生音频输入 $4；标准语音输出 $25 / 1M tokens）| Microsoft Azure",
+      "url": "https://azure.microsoft.com/en-us/pricing/details/speech/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Quickstart: Create a Voice Live real-time voice agent（api.sdk）| Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-quickstart",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

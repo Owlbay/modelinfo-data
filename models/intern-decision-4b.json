@@ -1,0 +1,81 @@
+{
+  "id": "intern-decision-4b",
+  "object": "model",
+  "created": null,
+  "owned_by": "shlab",
+  "name": "书生-Decision-4B",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": [
+      "typesafe-sdk"
+    ]
+  },
+  "limits": {
+    "context": 8192,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "近日，上海人工智能实验室（上海AI实验室）推出决策模型书生·明决（Decision），性能超越Jev及同类开源模型，包含0.8B、2B、4B三档参数版本。\n智能体在动态环境执行任务时，决策的速度与精度，直接决定交互的质量与任务落地的效果。书生·明决将原生视觉感知与指令遵循融为一体——在“看见”画面的同时做出精准决断。",
+    "docs": "https://www.shlab.org.cn/news/5444306",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "shlab",
+      "model": "intern-decision-4b",
+      "base_url": "https://discovery-api.intern-ai.org.cn",
+      "endpoints": {
+        "systemone": "POST /v1/systemone"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Shanghai Artificial Intelligence Laboratory (Shanghai AI Laboratory) recently launched the decision model 书生·明决 (Decision), which outperforms Jev and comparable open-source models and comes in three parameter sizes: 0.8B, 2B and 4B.\nWhen an agent carries out tasks in a dynamic environment, the speed and accuracy of its decisions directly determine the quality of interaction and how well the task is accomplished. 书生·明决 fuses native visual perception with instruction following, making precise decisions at the same time as it \"sees\" the picture."
+    }
+  },
+  "sources": [
+    {
+      "title": "看见即行动、性能超Jev，上海AI实验室推出决策模型“书生·明决”，实现响应效率与质量双升级 | 上海人工智能实验室",
+      "url": "https://www.shlab.org.cn/news/5444306",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SystemOne 决策 API | 端砚 Token Plan 文档",
+      "url": "https://cdn.opencompass.org.cn/assets/TokenPlanDoc/tokenplan-doc/api-reference/06-systemone.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "书生·端砚 Token Plan 可用模型接口",
+      "url": "https://discovery.intern-ai.org.cn/api/tokenplan/v1/public/models?page=1&page_size=100",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型限额与计费 | 端砚 Token Plan 文档",
+      "url": "https://cdn.opencompass.org.cn/assets/TokenPlanDoc/tokenplan-doc/quick-start/04-model-limits-and-pricing.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

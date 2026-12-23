@@ -1,0 +1,128 @@
+{
+  "id": "skylark-vision",
+  "object": "model",
+  "created": 1749081600,
+  "owned_by": "bytedance",
+  "name": "Skylark-vision",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": 12288
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.4,
+      "output": 1.6,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "batch"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-06-05",
+    "knowledge_cutoff": null,
+    "description": "Skylark-vision is a multimodal model excelling at image understanding, reasoning, and accurate instruction following. It's powerful in image/text extraction and complex visual question answering.",
+    "docs": "https://ai.byteplus.com/ark/region:ap-southeast-1/model/detail?Id=skylark-vision",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2025-11-17",
+      "shutdown_date": "2026-01-22",
+      "replacement": [
+        "seed-1-6-250915"
+      ],
+      "source": "https://docs.byteplus.com/docs/en/modelark/model-deprecation-notice.md"
+    }
+  },
+  "providers": [
+    {
+      "id": "byteplus",
+      "model": "skylark-vision-250515",
+      "base_url": "https://ark.ap-southeast.bytepluses.com/api/v3",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "skylark-vision-250515"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Skylark-vision 是一款多模态模型，擅长图像理解、推理和准确的指令遵循。它在图像/文本提取和复杂视觉问答方面能力强大。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Skylark-vision | BytePlus ModelArk",
+      "url": "https://ai.byteplus.com/ark/region:ap-southeast-1/model/detail?Id=skylark-vision",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档 Model List | BytePlus ModelArk（2025-07-05 存档，原网址 https://docs.byteplus.com/en/docs/ModelArk/1330310）",
+      "url": "https://web.archive.org/web/20250705191902id_/https://docs.byteplus.com/en/docs/ModelArk/1330310",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档 Pricing | BytePlus ModelArk（2026-02-17 存档，原网址 https://docs.byteplus.com/en/docs/ModelArk/1544106）",
+      "url": "https://web.archive.org/web/20260217045623id_/https://docs.byteplus.com/en/docs/ModelArk/1544106?redirect=1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档 Model Releases | BytePlus ModelArk（2025-08-21 存档，原网址 https://docs.byteplus.com/en/docs/ModelArk/1159178）",
+      "url": "https://web.archive.org/web/20250821002545id_/https://docs.byteplus.com/en/docs/ModelArk/1159178",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model releases - 2025 | BytePlus ModelArk",
+      "url": "https://docs.byteplus.com/docs/en/modelark/model-release-announcement-2025.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model deprecations | BytePlus ModelArk",
+      "url": "https://docs.byteplus.com/docs/en/modelark/model-deprecation-notice.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat API | BytePlus ModelArk",
+      "url": "https://docs.byteplus.com/docs/en/modelark/chat-api.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Base URL and authentication | BytePlus ModelArk",
+      "url": "https://docs.byteplus.com/docs/en/modelark/base-url-and-authentication.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Compatible with OpenAI API | BytePlus ModelArk (api.sdk)",
+      "url": "https://docs.byteplus.com/docs/en/modelark/compatible-with-openai-sdk.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "phi-4-multimodal-instruct",
+  "object": "model",
+  "created": 1740528000,
+  "owned_by": "microsoft",
+  "name": "Phi-4-multimodal-instruct",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 131072,
+    "input": 131072,
+    "output": 4096
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.08,
+      "output": 0.32,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2025-02-26",
+    "knowledge_cutoff": "2024-06",
+    "description": "First small multimodal model to have 3 modality inputs (text, audio, image), excelling in quality and efficiency\nThe model is intended for broad multilingual and multimodal commercial and research use. The model provides uses for general purpose AI systems and applications which require:\n- Memory/compute constrained environments\n- Latency bound scenarios\n- Strong reasoning (especially math and logic)\n- Function and tool calling\n- General image understanding\n- Optical character recognition\n- Chart and table understanding\n- Multiple image comparison\n- Multi-image or video clip summarization\n- Speech recognition\n- Speech translation\n- Speech QA\n- Speech summarization\n- Audio understanding",
+    "docs": "https://ai.azure.com/catalog/models/Phi-4-multimodal-instruct",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2027-01-17",
+      "replacement": [
+        "microsoft--phi-4 (Foundry Managed Compute)"
+      ],
+      "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
+    }
+  },
+  "providers": [
+    {
+      "id": "microsoft",
+      "model": "Phi-4-multimodal-instruct",
+      "base_url": "https://YOUR-RESOURCE-NAME.openai.azure.com/openai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "Phi-4-multimodal-instruct"
+  ],
+  "translations": {
+    "zh": {
+      "description": "首款支持 3 种模态输入（文本、音频、图像）的小型多模态模型，在质量和效率上表现出色\n该模型面向广泛的多语言、多模态商业与研究用途，适用于有以下需求的通用 AI 系统和应用：\n- 内存/算力受限的环境\n- 对延迟敏感的场景\n- 强推理能力（尤其是数学和逻辑）\n- 函数与工具调用\n- 通用图像理解\n- 光学字符识别\n- 图表与表格理解\n- 多图比较\n- 多图或视频片段摘要\n- 语音识别\n- 语音翻译\n- 语音问答\n- 语音摘要\n- 音频理解"
+    }
+  },
+  "sources": [
+    {
+      "title": "Phi-4-multimodal-instruct — Microsoft Foundry Model Catalog",
+      "url": "https://ai.azure.com/catalog/models/Phi-4-multimodal-instruct",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Foundry Models from partners and community（Microsoft：输入文本、图像、音频 131,072 Token，输出 4,096 Token，不支持工具调用）| Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-from-partners",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Foundry Models Pricing — Microsoft（Phi-4-multimodal：文本与图像输入 $0.08、音频输入 $4、输出 $0.32 / 1M tokens）| Microsoft Azure",
+      "url": "https://azure.microsoft.com/en-us/pricing/details/ai-foundry-models/microsoft/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Empowering innovation: The next generation of the Phi family (2025-02-26) | Microsoft Azure Blog",
+      "url": "https://azure.microsoft.com/en-us/blog/empowering-innovation-the-next-generation-of-the-phi-family/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "microsoft/Phi-4-multimodal-instruct 官方模型卡（训练数据截止 June 2024）| Hugging Face",
+      "url": "https://huggingface.co/microsoft/Phi-4-multimodal-instruct",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model retirement schedule（Phi-4-multimodal-instruct：GA，2027-01-17 停用）| Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Endpoints for Microsoft Foundry Models（/openai/v1 与 Chat Completions）| Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/endpoints",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Migrate from Azure AI Inference SDK to OpenAI SDK（api.sdk）| Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/how-to/model-inference-to-openai-migration",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

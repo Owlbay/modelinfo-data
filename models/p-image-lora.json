@@ -1,0 +1,78 @@
+{
+  "id": "p-image-lora",
+  "object": "model",
+  "created": null,
+  "owned_by": "pruna",
+  "name": "P-Image LoRA",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.005,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "p-image-lora extends Pruna's p-image model with support for custom LoRA (Low-Rank Adaptation) weights from HuggingFace. Load your own trained LoRAs or community LoRAs to apply unique artistic styles, characters, or concepts to your generations.",
+    "docs": "https://docs.api.pruna.ai/guides/models/p-image-lora",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pruna",
+      "model": "p-image-lora",
+      "base_url": "https://api.pruna.ai/v1",
+      "endpoints": {
+        "images": "POST /predictions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "p-image-lora 扩展了 Pruna 的 p-image 模型，支持来自 HuggingFace 的自定义 LoRA（低秩适配）权重。加载你自己训练的 LoRA 或社区 LoRA，为生成结果应用独特的艺术风格、角色或概念。"
+    }
+  },
+  "sources": [
+    {
+      "title": "p-image-lora | Developer Portal — USD 0.005 per image",
+      "url": "https://docs.api.pruna.ai/guides/models/p-image-lora",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing - Pruna AI",
+      "url": "https://www.pruna.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

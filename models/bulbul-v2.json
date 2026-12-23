@@ -1,0 +1,97 @@
+{
+  "id": "bulbul-v2",
+  "object": "model",
+  "created": null,
+  "owned_by": "sarvam",
+  "name": "Bulbul v2",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "sarvamai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "INR",
+      "unit": "1M_characters",
+      "input": 1500,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Bulbul-v2 is our flagship text-to-speech model, specifically designed for Indian languages and accents. It excels in natural-sounding speech synthesis with human-like prosody, multiple voice personalities, and comprehensive support for multi-language and code-mixed text.",
+    "docs": "https://web.archive.org/web/20250802224413/https://docs.sarvam.ai/api-reference-docs/getting-started/models/bulbul",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "sarvam",
+      "model": "bulbul:v2",
+      "base_url": "https://api.sarvam.ai",
+      "endpoints": {
+        "audio": "POST /text-to-speech"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "bulbul:v2"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Bulbul-v2 是我们的旗舰文本转语音模型，专为印度语言和口音设计。它擅长自然的语音合成，具有拟人的韵律、多种声音个性，并全面支持多语言和语码混合文本。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Bulbul | Sarvam API Docs（2025-08-02）",
+      "url": "https://web.archive.org/web/20250802224413/https://docs.sarvam.ai/api-reference-docs/getting-started/models/bulbul",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "April 1, 2025 | Sarvam Change Log",
+      "url": "https://docs.sarvam.ai/changelog/2025/4/1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Text To Speech | Sarvam API Docs（2025-08-02）",
+      "url": "https://web.archive.org/web/20250802221851/https://docs.sarvam.ai/api-reference-docs/text-to-speech/convert",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Pricing | Sarvam API Docs（2026-02-15，单列 Bulbul v2 ₹15/10K 字符）",
+      "url": "https://web.archive.org/web/20260215111905/https://docs.sarvam.ai/api-reference-docs/getting-started/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text to Speech REST | Sarvam API Docs（现行接口的 model 可选值）",
+      "url": "https://docs.sarvam.ai/api-reference/text-to-speech/convert",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

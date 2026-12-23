@@ -1,0 +1,84 @@
+{
+  "id": "p-image-2",
+  "object": "model",
+  "created": null,
+  "owned_by": "pruna",
+  "name": "P-Image-2",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.001,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "P-Image-2 generates images from text and edits or combines up to 10 reference images in one request. It can also take the style of a reference image (style_image) and make precise edits that keep every pixel outside the edit (precision: \"high\", optionally with a mask_image). Prompts are enhanced automatically unless you turn prompt_upsampling off or use mode: \"cost\".",
+    "docs": "https://docs.api.pruna.ai/guides/models/p-image-2",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pruna",
+      "model": "p-image-2",
+      "base_url": "https://api.pruna.ai/v1",
+      "endpoints": {
+        "images": "POST /predictions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "P-Image-2 可根据文本生成图像，并在一次请求中编辑或组合最多 10 张参考图像。它还可以采用参考图像的风格（style_image），并进行精确编辑，保持编辑区域之外的每个像素不变（precision: \"high\"，可选搭配 mask_image）。提示词会自动增强，除非你关闭 prompt_upsampling 或使用 mode: \"cost\"。"
+    }
+  },
+  "sources": [
+    {
+      "title": "p-image-2 | Developer Portal — USD 0.001 per image (cost mode, 0.25 MP, text-to-image) to USD 0.07 (max mode, 8 MP); USD 0.008 at the defaults",
+      "url": "https://docs.api.pruna.ai/guides/models/p-image-2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "P-Image-2 Model - Pruna AI",
+      "url": "https://www.pruna.ai/p-image-2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing - Pruna AI",
+      "url": "https://www.pruna.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

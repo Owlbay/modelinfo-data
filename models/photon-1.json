@@ -1,0 +1,101 @@
+{
+  "id": "photon-1",
+  "object": "model",
+  "created": 1733097600,
+  "owned_by": "luma",
+  "name": "Photon",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": [
+      "lumaai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.0151,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2024-12-02",
+    "knowledge_cutoff": null,
+    "description": "Announcing Luma Photon and Photon Flash.\nThe most creative, intelligent and personalizable image generation models built on a new groundbreaking architecture that delivers ultra high quality and 10x higher cost efficiency.",
+    "docs": "https://lumalabs.ai/photon",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "luma",
+      "model": "photon-1",
+      "base_url": "https://api.lumalabs.ai",
+      "endpoints": {
+        "images": "POST /dream-machine/v1/generations/image"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Luma Photon 与 Photon Flash 正式发布。\n最具创意、最智能、最可个性化的图像生成模型，基于全新的突破性架构构建，提供超高质量，成本效率高出 10 倍。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Luma Photon",
+      "url": "https://lumalabs.ai/photon",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image Generation | Luma APIs",
+      "url": "https://docs.lumalabs.ai/docs/image-generation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Generate an image | Luma Dream Machine API Reference",
+      "url": "https://docs.lumalabs.ai/reference/generateimage",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image Generation（Python SDK：lumaai）| Luma APIs",
+      "url": "https://docs.lumalabs.ai/docs/python-image-generation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Photon & Photon Flash API | Luma APIs Changelog（发布时间字段 created_at 为 2024-12-02）",
+      "url": "https://docs.lumalabs.ai/changelog/luma-photon-photon-flash-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Luma API Pricing（photon-1 按每百万像素 0.0073 美元计费；16:9、1080p 约 1.51 美分/张；原网址 https://lumalabs.ai/api/pricing）",
+      "url": "https://web.archive.org/web/20260219004826/https://lumalabs.ai/api/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "typhoon-v2-r1-70b-preview",
+  "object": "model",
+  "created": 1742169600,
+  "owned_by": "typhoon",
+  "name": "Typhoon 2 R1 70B Preview",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 8192,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-03-17",
+    "knowledge_cutoff": null,
+    "description": "As DeepSeek R1 takes the world by storm, our focus on improving reasoning capabilities continues, starting with Typhoon T1. We’re excited to introduce another experiment aimed at advancing reasoning — Typhoon2-R1–70B.\nThis new model builds upon Typhoon 2’s strong Thai language understanding and generation while significantly improving its reasoning capabilities. By leveraging DeepSeek R1, we have developed Typhoon2-DeepSeek-R1–70B — we like to refer to as Typhoon2-R1–70B.",
+    "docs": "https://opentyphoon.ai/blog/en/introducing-typhoon2-r1-70b-enhanced-reasoning-with-deepseek-r1-abcedaa9b7ad",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "typhoon",
+      "model": "typhoon-v2-r1-70b-preview",
+      "base_url": "https://api.opentyphoon.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "在 DeepSeek R1 席卷全球之际，我们从 Typhoon T1 开始，继续专注于提升推理能力。我们很高兴推出另一项旨在推进推理能力的实验——Typhoon2-R1–70B。\n这款新模型以 Typhoon 2 强大的泰语理解与生成能力为基础，同时显著提升了推理能力。借助 DeepSeek R1，我们开发了 Typhoon2-DeepSeek-R1–70B，我们习惯称之为 Typhoon2-R1–70B。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Introducing Typhoon2-R1–70B: Enhanced Reasoning with DeepSeek R1 | Typhoon",
+      "url": "https://opentyphoon.ai/blog/en/introducing-typhoon2-r1-70b-enhanced-reasoning-with-deepseek-r1-abcedaa9b7ad",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Typhoon Documentation & Developer Guide（2025-05-17，原网址 https://docs.opentyphoon.ai/en/）",
+      "url": "https://web.archive.org/web/20250517092332/https://docs.opentyphoon.ai/en/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Typhoon API Docs（2025-01-23，写明 API 上限为 8192 tokens；原网址 https://docs.opentyphoon.ai/）",
+      "url": "https://web.archive.org/web/20250123074432/https://docs.opentyphoon.ai/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Hugging Face typhoon-ai/llama3.1-typhoon2-deepseek-r1-70b-preview (official org)",
+      "url": "https://huggingface.co/typhoon-ai/llama3.1-typhoon2-deepseek-r1-70b-preview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Typhoon Documentation & Developer Guide（2025-09-02，模型清单已无 v2 系列；原网址 https://docs.opentyphoon.ai/en/）",
+      "url": "https://web.archive.org/web/20250902032611/https://docs.opentyphoon.ai/en/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Rate Limits | Typhoon Documentation（现行模型清单，已无此模型）",
+      "url": "https://docs.opentyphoon.ai/en/rate-limits/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

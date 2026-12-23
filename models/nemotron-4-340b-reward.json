@@ -1,0 +1,87 @@
+{
+  "id": "nemotron-4-340b-reward",
+  "object": "model",
+  "created": 1718323200,
+  "owned_by": "nvidia",
+  "name": "Nemotron-4 340B Reward",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 4096,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-06-14",
+    "knowledge_cutoff": "2023-06",
+    "description": "The Nemotron-4-340B-Reward is a multi-dimensional Reward Model that can be used as part of a synthetic data generation pipeline to create training data that helps researchers and developers build their own LLMs; Nemotron-4-340B-Reward consists of the Nemotron-4-340B-Base model and a linear layer that converts the final layer representation of the end-of-response token into five scalar values, each corresponding to a HelpSteer2 attribute.\nIt supports a context length of up to 4,096 tokens.\nGiven a conversation with multiple turns between user and assistant, it rates the following attributes (typically between 0 and 4) for every assistant turn.\n1. Helpfulness: Overall helpfulness of the response to the prompt.\n2. Correctness: Inclusion of all pertinent facts without errors.\n3. Coherence: Consistency and clarity of expression.\n4. Complexity: Intellectual depth required to write response (i.e. whether the response can be written by anyone with basic language competency or requires deep domain expertise).\n5. Verbosity: Amount of detail included in the response, relative to what is asked for in the prompt.\nNonetheless, if you are only interested in using it as a conventional reward model that outputs a singular scalar, we recommend using the weights [0, 0, 0, 0, 0.3, 0.74, 0.46, 0.47, -0.33] to do elementwise multiplication with the predicted attributes (which outputs 9 float values in line with Llama2-13B-SteerLM-RM but the first four are not trained or used)\nUnder the NVIDIA Open Model License, NVIDIA confirms:\n* Models are commercially usable.\n* You are free to create and distribute Derivative Models.\n* NVIDIA does not claim ownership to any outputs generated using the Models or Derivative Models.",
+    "docs": "https://build.nvidia.com/nvidia/nemotron-4-340b-reward",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2025-04-02",
+      "replacement": [
+        "llama-3.1-nemotron-70b-reward"
+      ],
+      "source": "https://build.nvidia.com/nvidia/nemotron-4-340b-reward"
+    }
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/nemotron-4-340b-reward",
+      "base_url": "https://integrate.api.nvidia.com",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/nemotron-4-340b-reward"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Nemotron-4-340B-Reward 是一款多维奖励模型，可作为合成数据生成流水线的一部分，用于创建训练数据，帮助研究人员和开发者构建自己的 LLM；Nemotron-4-340B-Reward 由 Nemotron-4-340B-Base 模型和一个线性层组成，该线性层将回复结束 token 的最后一层表示转换为五个标量值，每个值对应一个 HelpSteer2 属性。\n它支持最多 4,096 token 的上下文长度。\n给定一段用户与助手之间的多轮对话，它会为助手的每一轮回复按以下属性评分（通常在 0 到 4 之间）。\n1. 有用性：回复对提示的整体有用程度。\n2. 正确性：包含所有相关事实且没有错误。\n3. 连贯性：表达的一致性和清晰度。\n4. 复杂性：撰写回复所需的智力深度（即该回复是任何具备基本语言能力的人都能写出，还是需要深厚的领域专业知识）。\n5. 详细程度：相对于提示所要求的内容，回复中包含的细节量。\n不过，如果你只想将其用作输出单一标量的传统奖励模型，我们建议使用权重 [0, 0, 0, 0, 0.3, 0.74, 0.46, 0.47, -0.33] 与预测属性逐元素相乘（模型输出 9 个浮点值，与 Llama2-13B-SteerLM-RM 保持一致，但前四个未经训练，也不使用）\n根据 NVIDIA Open Model License，NVIDIA 确认：\n* 模型可用于商业用途。\n* 你可以自由创建和分发衍生模型。\n* NVIDIA 不对使用这些模型或衍生模型生成的任何输出主张所有权。"
+    }
+  },
+  "sources": [
+    {
+      "title": "nemotron-4-340b-reward Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/nemotron-4-340b-reward",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "nemotron-4-340b-reward Model Card (Markdown) | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/nemotron-4-340b-reward.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "NVIDIA Releases Open Synthetic Data Generation Pipeline for Training Large Language Models | NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/nemotron-4-synthetic-data-generation-llm-training/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

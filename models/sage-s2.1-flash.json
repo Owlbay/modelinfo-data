@@ -1,0 +1,116 @@
+{
+  "id": "sage-s2.1-flash",
+  "object": "model",
+  "created": null,
+  "owned_by": "shlab",
+  "name": "书生-S2.1-Flash",
+  "api": {
+    "types": [
+      "chat",
+      "responses",
+      "messages"
+    ],
+    "sdk": [
+      "anthropic",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 524288,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "high",
+      "max"
+    ]
+  },
+  "prices": [],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "近日，上海AI实验室发布并开源书生科学多模态大模型 S2.1 Flash（简称书生-S2.1 Flash）。模型融合实验室近期一系列前沿原创技术，在科学数据理解、复杂科研任务闭环执行能力上实现进阶，且同一任务下其推理成本仅为智能体模型书生·星河的十分之一，让科研工作提质、提速、提效，实现多快好省。\n科研任务通常需要多轮分析与反复验证。为此，书生-S2.1 Flash依托书生·元征（Sage·SciPerception）的统一表征架构，可支持分子、光谱、生物序列等多类专业数据输入；融合科学多模态理解与通用智能体能力，实现依托视觉感知操控科研软件，让大模型直接参与科研实操。\n实验室在递归式自我改进（RSI）方面的前期探索，也已应用至书生-S2.1 Flash。模型可在多轮任务闭环中持续迭代优化，形成面向科研场景的自进化飞轮。",
+    "docs": "https://www.shlab.org.cn/news/5444320",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "shlab",
+      "model": "Sage-S2.1-Flash",
+      "base_url": "https://discovery-api.intern-ai.org.cn",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "responses": "POST /v1/responses",
+        "messages": "POST /v1/messages"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "messages": "reasoning.effort",
+        "responses": "reasoning.effort"
+      }
+    }
+  ],
+  "aliases": [
+    "Sage-S2.1-Flash"
+  ],
+  "translations": {
+    "en": {
+      "description": "Shanghai AI Laboratory recently released and open-sourced the Intern scientific multimodal large model S2.1 Flash (Sage-S2.1 Flash for short). The model brings together a series of the laboratory's recent frontier original technologies and advances in scientific data understanding and closed-loop execution of complex research tasks, while its inference cost on the same task is only one tenth of that of the agentic model 书生·星河, raising the quality, speed and efficiency of research work so that more is achieved faster, better and at lower cost.\nResearch tasks usually require multiple rounds of analysis and repeated verification. To this end, Sage-S2.1 Flash relies on the unified representation architecture of Sage·SciPerception (书生·元征) and supports many types of specialized data input, including molecules, spectra and biological sequences; it fuses scientific multimodal understanding with general agent capabilities to operate research software through visual perception, letting the large model take part directly in hands-on research.\nThe laboratory's earlier exploration of recursive self-improvement (RSI) has also been applied to Sage-S2.1 Flash. The model can iterate and optimize continuously over multi-round closed task loops, forming a self-evolving flywheel for research scenarios."
+    }
+  },
+  "sources": [
+    {
+      "title": "科学多模态大模型书生-S2.1 Flash上线，多快好省做科研 | 上海人工智能实验室",
+      "url": "https://www.shlab.org.cn/news/5444320",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "书生·端砚 Token Plan 可用模型接口",
+      "url": "https://discovery.intern-ai.org.cn/api/tokenplan/v1/public/models?page=1&page_size=100",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型限额与计费 | 端砚 Token Plan 文档",
+      "url": "https://cdn.opencompass.org.cn/assets/TokenPlanDoc/tokenplan-doc/quick-start/04-model-limits-and-pricing.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat Completions API | 端砚 Token Plan 文档",
+      "url": "https://cdn.opencompass.org.cn/assets/TokenPlanDoc/tokenplan-doc/api-reference/03-chat-completions.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Responses API | 端砚 Token Plan 文档",
+      "url": "https://cdn.opencompass.org.cn/assets/TokenPlanDoc/tokenplan-doc/api-reference/04-responses.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Anthropic Messages API | 端砚 Token Plan 文档",
+      "url": "https://cdn.opencompass.org.cn/assets/TokenPlanDoc/tokenplan-doc/api-reference/05-anthropic-messages.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "internlm/Sage-S2.1-Flash 模型卡 | Hugging Face",
+      "url": "https://huggingface.co/internlm/Sage-S2.1-Flash",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "genmol",
+  "object": "model",
+  "created": null,
+  "owned_by": "nvidia",
+  "name": "GenMol",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": 512,
+    "output": 512
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text",
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "GenMol v2.0 (NV-GenMol-89M-v2) is a masked diffusion model trained on molecular Sequential Attachment-based Fragment Embedding (SAFE) representations for fragment-based molecule generation, which can serve as a generalist model for various drug discovery tasks, including De Novo generation, linker design, motif extension, scaffold decoration/morphing, hit generation, and lead optimization. NV-GenMol-89M-v2 was developed by NVIDIA as part of the BioNeMo NIM family.\n\nThis model is ready for commercial use.",
+    "docs": "https://build.nvidia.com/nvidia/genmol-generate",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/genmol",
+      "base_url": "https://health.api.nvidia.com",
+      "endpoints": {
+        "generate": "POST /v1/biology/nvidia/genmol/generate"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/genmol"
+  ],
+  "translations": {
+    "zh": {
+      "description": "GenMol v2.0（NV-GenMol-89M-v2）是一款掩码扩散模型，在分子的基于序列连接的片段嵌入（Sequential Attachment-based Fragment Embedding，SAFE）表示上训练，用于基于片段的分子生成，可作为适用于多种药物发现任务的通用模型，包括从头生成、连接子设计、基序延伸、骨架修饰/变形、苗头化合物生成和先导化合物优化。NV-GenMol-89M-v2 由 NVIDIA 作为 BioNeMo NIM 系列的一部分开发。\n\n该模型可用于商业用途。"
+    }
+  },
+  "sources": [
+    {
+      "title": "genmol Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/genmol-generate",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Reference | genmol Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/genmol-generate/apireference",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "nvidia / genmol | NVIDIA NIM API Reference",
+      "url": "https://docs.api.nvidia.com/nim/reference/nvidia-genmol",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Molecular Generation | NVIDIA NIM API Reference",
+      "url": "https://docs.api.nvidia.com/nim/reference/nvidia-genmol-infer",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

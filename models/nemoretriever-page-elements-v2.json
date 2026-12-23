@@ -1,0 +1,75 @@
+{
+  "id": "nemoretriever-page-elements-v2",
+  "object": "model",
+  "created": 1742169600,
+  "owned_by": "nvidia",
+  "name": "NeMo Retriever Page Elements v2",
+  "api": {
+    "types": [
+      "ocr"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-03-17",
+    "knowledge_cutoff": null,
+    "description": "The NeMo Retriever Page Elements v2 model is a specialized object detection model designed to identify and extract key elements from charts and graphs. While the underlying technology builds upon work from Megvii Technology, we developed our own base model through complete retraining rather than using pre-trained weights. YOLOX is an anchor-free version of YOLO (You Only Look Once), this model combines a simpler architecture with enhanced performance. The model is trained to detect tables, charts, infographics, and titles in documents.\nThis model supersedes the nv-yolox-page-elements model.\nThis model is ready for commercial use and is a part of the NVIDIA NeMo Retriever family of NIM microservices specifically for object detection and multimodal extraction of enterprise documents.",
+    "docs": "https://build.nvidia.com/nvidia/nemoretriever-page-elements-v2",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-08-24",
+      "source": "https://build.nvidia.com/nvidia/nemoretriever-page-elements-v2"
+    }
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/nemoretriever-page-elements-v2",
+      "base_url": "https://ai.api.nvidia.com",
+      "endpoints": {
+        "ocr": "POST /v1/cv/nvidia/nemoretriever-page-elements-v2"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/nemoretriever-page-elements-v2"
+  ],
+  "translations": {
+    "zh": {
+      "description": "NeMo Retriever Page Elements v2 模型是一款专门的目标检测模型，设计用于识别并提取图表和图形中的关键元素。虽然底层技术建立在旷视科技（Megvii Technology）的工作之上，但我们通过完全重新训练开发了自己的基础模型，而不是使用预训练权重。YOLOX 是 YOLO（You Only Look Once）的无锚框版本，该模型将更简单的架构与更强的性能相结合。该模型经过训练，可检测文档中的表格、图表、信息图和标题。\n该模型取代 nv-yolox-page-elements 模型。\n该模型可用于商业用途，是 NVIDIA NeMo Retriever 系列 NIM 微服务的一部分，专门面向企业文档的目标检测和多模态提取。"
+    }
+  },
+  "sources": [
+    {
+      "title": "nemoretriever-page-elements-v2 Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/nemoretriever-page-elements-v2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "nemoretriever-page-elements-v2 Model Card（Markdown）| NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/nemoretriever-page-elements-v2.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

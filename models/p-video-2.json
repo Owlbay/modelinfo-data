@@ -1,0 +1,86 @@
+{
+  "id": "p-video-2",
+  "object": "model",
+  "created": null,
+  "owned_by": "pruna",
+  "name": "P-Video-2",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "output": [
+      "video",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.025,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "p-video-2 is Pruna's video generation model supporting text-to-video, image-to-video, and audio-conditioned generation. Same inputs as p-video. It offers up to 1080p resolution at 24 or 48 fps, with an optional duration of up to 20 seconds — leave it empty and the model picks the length from the prompt.",
+    "docs": "https://docs.api.pruna.ai/guides/models/p-video-2",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pruna",
+      "model": "p-video-2",
+      "base_url": "https://api.pruna.ai/v1",
+      "endpoints": {
+        "video": "POST /predictions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "p-video-2 是 Pruna 的视频生成模型，支持文生视频、图生视频和音频条件生成。输入与 p-video 相同。它提供最高 1080p 分辨率、24 或 48 fps，时长可选，最长 20 秒——留空时由模型根据提示词决定长度。"
+    }
+  },
+  "sources": [
+    {
+      "title": "p-video-2 | Developer Portal — USD per second: 720p 0.025 (draft 0.015), 1080p 0.05 (draft 0.03)",
+      "url": "https://docs.api.pruna.ai/guides/models/p-video-2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "P-Video-2 Model - Pruna AI — Standard from USD 0.025 per second",
+      "url": "https://www.pruna.ai/p-video-2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing - Pruna AI",
+      "url": "https://www.pruna.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

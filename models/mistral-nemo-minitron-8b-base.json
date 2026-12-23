@@ -1,0 +1,87 @@
+{
+  "id": "mistral-nemo-minitron-8b-base",
+  "object": "model",
+  "created": 1724198400,
+  "owned_by": "nvidia",
+  "name": "Mistral-NeMo-Minitron 8B Base",
+  "api": {
+    "types": [
+      "completions"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": 1024
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-08-21",
+    "knowledge_cutoff": "2023-06",
+    "description": "Mistral-NeMo-Minitron-8B-Base is a base text-to-text model that can be adopted for a variety of natural language generation tasks. It is a large language model (LLM) obtained by pruning and distilling the Mistral-NeMo 12B; specifically, we prune the embedding dimension and MLP intermediate dimension in the model. Following pruning, we perform continued training with distillation using 380 billion tokens to arrive at the final model; we use the continuous pre-training data corpus used in Nemotron-4 15B for this purpose.",
+    "docs": "https://build.nvidia.com/nvidia/mistral-nemo-minitron-8b-base",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-04-15",
+      "replacement": [
+        "openai/gpt-oss-120b"
+      ],
+      "source": "https://build.nvidia.com/nvidia/mistral-nemo-minitron-8b-base"
+    }
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/mistral-nemo-minitron-8b-base",
+      "base_url": "https://integrate.api.nvidia.com",
+      "endpoints": {
+        "completions": "POST /v1/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/mistral-nemo-minitron-8b-base"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Mistral-NeMo-Minitron-8B-Base 是一款基础文本到文本模型，可用于多种自然语言生成任务。它是通过对 Mistral-NeMo 12B 进行剪枝和蒸馏得到的大语言模型（LLM）；具体来说，我们对模型的嵌入维度和 MLP 中间维度进行了剪枝。剪枝之后，我们使用 3800 亿 token 进行带蒸馏的持续训练，得到最终模型；为此，我们使用了 Nemotron-4 15B 所用的持续预训练数据语料。"
+    }
+  },
+  "sources": [
+    {
+      "title": "mistral-nemo-minitron-8b-base Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/mistral-nemo-minitron-8b-base",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "mistral-nemo-minitron-8b-base Model Card (Markdown) | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/mistral-nemo-minitron-8b-base.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "NVIDIA Releases Small Language Model With State-of-the-Art Accuracy | NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/mistral-nemo-minitron-8b-small-language-model/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

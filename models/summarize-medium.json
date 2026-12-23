@@ -1,0 +1,100 @@
+{
+  "id": "summarize-medium",
+  "object": "model",
+  "created": null,
+  "owned_by": "cohere",
+  "name": "Summarize Medium (Beta)",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": [
+      "cohere-ai"
+    ]
+  },
+  "limits": {
+    "context": 2048,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 15,
+      "output": 15,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "A smaller, faster version of summarize-xlarge. Almost as capable, but a lot faster.",
+    "docs": "https://web.archive.org/web/20230518035616/https://docs.cohere.com/docs/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "cohere",
+      "model": "summarize-medium",
+      "base_url": "https://api.cohere.ai",
+      "endpoints": {
+        "generate": "POST /v1/summarize"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "summarize-xlarge 的更小、更快版本。能力几乎相当，但速度快得多。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Models | Cohere Docs（2023-05-18）",
+      "url": "https://web.archive.org/web/20230518035616/https://docs.cohere.com/docs/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Co.Summarize | Cohere API Reference（2023-05-30）",
+      "url": "https://web.archive.org/web/20230530065626/https://docs.cohere.com/reference/summarize-2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Co.summarize (Beta) | Cohere Docs（2023-05-30）",
+      "url": "https://web.archive.org/web/20230530075641/https://docs.cohere.com/docs/summarize",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Pricing | Cohere（2023-06-20）",
+      "url": "https://web.archive.org/web/20230620013109/https://cohere.com/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Models | Cohere Docs（2023-09-14）",
+      "url": "https://web.archive.org/web/20230914094705/https://docs.cohere.com/docs/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deprecations | Cohere Docs",
+      "url": "https://docs.cohere.com/docs/deprecations",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "vista-3d",
+  "object": "model",
+  "created": 1710720000,
+  "owned_by": "nvidia",
+  "name": "VISTA-3D",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-03-18",
+    "knowledge_cutoff": null,
+    "description": "VISTA-3D is a specialized interactive foundation model for 3D medical imaging. It excels in providing accurate and adaptable segmentation analysis across anatomies and modalities. Utilizing a multi-head architecture, VISTA-3D adapts to varying conditions and anatomical areas, helping guide users' annotation workflow. This model is for research purposes and not for clinical usage.\n\n- Segment everything: Enables whole body exploration, crucial for understanding complex diseases affecting multiple organs and for holistic treatment planning.\n- Segment using class: Provides detailed sectional views based on specific classes, essential for targeted disease analysis or organ mapping, such as tumor identification in critical organs.\n- Segment point prompts: Enhances segmentation precision through user-directed, click-based selection. This interactive approach accelerates the creation of accurate ground-truth data, essential in medical imaging analysis.",
+    "docs": "https://build.nvidia.com/nvidia/vista-3d",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-08-24",
+      "source": "https://build.nvidia.com/nvidia/vista-3d"
+    }
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/vista-3d",
+      "base_url": "https://health.api.nvidia.com",
+      "endpoints": {
+        "images": "POST /v1/medicalimaging/nvidia/vista-3d"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/vista-3d"
+  ],
+  "translations": {
+    "zh": {
+      "description": "VISTA-3D 是一款面向 3D 医学影像的专用交互式基础模型。它擅长跨解剖部位和成像模态提供准确且适应性强的分割分析。VISTA-3D 采用多头架构，能够适应不同的条件和解剖区域，帮助引导用户的标注工作流程。该模型用于研究目的，不用于临床。\n\n- 分割全部：支持全身探查，对于理解影响多个器官的复杂疾病以及整体治疗规划至关重要。\n- 按类别分割：基于特定类别提供详细的断面视图，对于针对性的疾病分析或器官定位（例如识别关键器官中的肿瘤）必不可少。\n- 点提示分割：通过用户引导的点击式选择提高分割精度。这种交互方式可加快创建准确的真值数据，这在医学影像分析中必不可少。"
+    }
+  },
+  "sources": [
+    {
+      "title": "vista-3d Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/vista-3d",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "nvidia / vista3d | NVIDIA NIM API Reference",
+      "url": "https://docs.api.nvidia.com/nim/reference/nvidia-vista3d",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Run Inference | NVIDIA NIM API Reference",
+      "url": "https://docs.api.nvidia.com/nim/reference/nvidia-vista3d-infer",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "NVIDIA Healthcare Launches Generative AI Microservices to Advance Drug Discovery, MedTech and Digital Health | NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/news/healthcare-generative-ai-microservices",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

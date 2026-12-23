@@ -1,0 +1,92 @@
+{
+  "id": "firellava-13b",
+  "object": "model",
+  "created": 1705536000,
+  "owned_by": "fireworks",
+  "name": "FireLLaVA 13B",
+  "api": {
+    "types": [
+      "chat",
+      "completions"
+    ],
+    "sdk": [
+      "openai",
+      "fireworks-ai"
+    ]
+  },
+  "limits": {
+    "context": 4096,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2024-01-18",
+    "knowledge_cutoff": null,
+    "description": "Fireworks’ open-sourced LLaVA vision-language model trained on OSS LLM generated instruction following data. See more details on the blog post here: https://fireworks.ai/blog/firellava-the-first-commercially-permissive-oss-llava-model",
+    "docs": "https://fireworks.ai/models/fireworks/firellava-13b",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "fireworks",
+      "model": "accounts/fireworks/models/firellava-13b",
+      "base_url": "https://api.fireworks.ai/inference/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "completions": "POST /completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "accounts/fireworks/models/firellava-13b"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Fireworks 开源的 LLaVA 视觉语言模型，使用开源大语言模型生成的指令遵循数据训练。更多详情见此博客文章：https://fireworks.ai/blog/firellava-the-first-commercially-permissive-oss-llava-model"
+    }
+  },
+  "sources": [
+    {
+      "title": "FireLLaVA 13B | Fireworks",
+      "url": "https://fireworks.ai/models/fireworks/firellava-13b",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FireLLaVA: the first commercially permissive OSS LLaVA model | Fireworks",
+      "url": "https://fireworks.ai/blog/firellava-commercial-open-source-llava-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Vision models | Fireworks Docs",
+      "url": "https://docs.fireworks.ai/guides/querying-vision-language-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Completions API | Fireworks Docs",
+      "url": "https://docs.fireworks.ai/guides/completions-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deployments | Fireworks Docs",
+      "url": "https://docs.fireworks.ai/guides/ondemand-deployments",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

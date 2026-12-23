@@ -1,0 +1,71 @@
+{
+  "id": "nemotron-table-structure-v1",
+  "object": "model",
+  "created": null,
+  "owned_by": "nvidia",
+  "name": "Nemotron Table Structure v1",
+  "api": {
+    "types": [
+      "ocr"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "preview",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "The Nemotron Table Structure v1 model is a specialized object detection model designed to identify and extract the structure of tables in images. Based on YOLOX, an anchor-free version of YOLO (You Only Look Once), this model combines a simpler architecture with enhanced performance. While the underlying technology builds upon work from Megvii Technology, we developed our own base model through complete retraining rather than using pre-trained weights.\n\nThe model excels at detecting and localizing the fundamental structural elements within tables. Through careful fine-tuning, it can accurately identify and delineate three key components within tables:\n\n1. Individual cells (including merged cells)\n2. Rows\n3. Columns\n\nThis specialized focus on table structure enables precise decomposition of complex tables into their constituent parts, forming the foundation for downstream retrieval tasks. This model helps convert tables into the markdown format which can improve retrieval accuracy.\n\nThis model is ready for commercial or non-commercial use.\n\nThe Nemotron Table Structure v1 Preview API provides hosted inference for images of cropped tables.",
+    "docs": "https://build.nvidia.com/nvidia/nemotron-table-structure-v1",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/nemotron-table-structure-v1",
+      "base_url": "https://ai.api.nvidia.com",
+      "endpoints": {
+        "ocr": "POST /v1/cv/nvidia/nemotron-table-structure-v1"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/nemotron-table-structure-v1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Nemotron Table Structure v1 模型是一款专门的目标检测模型，用于识别并提取图像中表格的结构。该模型基于 YOLOX（YOLO，即 You Only Look Once 的无锚框版本），将更简洁的架构与更强的性能结合在一起。虽然底层技术建立在旷视科技（Megvii Technology）的工作之上，但我们通过完整的重新训练开发了自己的基础模型，而没有使用预训练权重。\n\n该模型擅长检测和定位表格内的基本结构元素。经过精心微调，它能够准确识别并划分表格中的三个关键组成部分：\n\n1. 单个单元格（包括合并单元格）\n2. 行\n3. 列\n\n这种对表格结构的专门聚焦，使复杂表格能够被精确分解为其组成部分，为下游检索任务奠定基础。该模型有助于将表格转换为 markdown 格式，从而提高检索准确率。\n\n该模型可用于商业或非商业用途。\n\nNemotron Table Structure v1 Preview API 为裁剪后的表格图像提供托管推理。"
+    }
+  },
+  "sources": [
+    {
+      "title": "nemotron-table-structure-v1 Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/nemotron-table-structure-v1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Reference | nemotron-table-structure-v1 Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/nemotron-table-structure-v1/apireference",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

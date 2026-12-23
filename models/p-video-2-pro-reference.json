@@ -1,0 +1,91 @@
+{
+  "id": "p-video-2-pro-reference",
+  "object": "model",
+  "created": null,
+  "owned_by": "pruna",
+  "name": "P-Video-2-Pro-Reference",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.015,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "p-video-2-pro-reference generates a video from a prompt and at least one image or video reference. It is built on MiniMax H3. Audio references are optional. Resolutions are 480p and 768p, plus 1080p, 2k and 4k, which upscale the 768p video with p-video-upscale (24 fps kept). Duration is 5–15 seconds (default 5).\nmode is speed (default) or cost. There is no quality mode. prompt_upsampler rewrites the prompt before generation: turbo (default, the fast upsampler), max, or off. It does not change the price.\nkeep_audio is off by default. Set it with exactly one audio file to keep that file as the video's audio instead of only using it as a reference. The video is generated to match it. Shorter audio plays first and the model generates the rest; longer audio is cut to duration. An audio file within 1 second of duration sets the video length. It does not change the price.\nfirst_frame_image and last_frame_image are optional soft keyframes. They count as reference images. A start or end frame needs prompt upsampling, so prompt_upsampler=off still runs turbo when one of those frames is set.\nReference limits, enforced by the model: up to 9 images including start and end frames (20 MiB, 4096 px), 3 videos (100 MiB, 1080p, 60 fps, 2–15 seconds each, 15 seconds combined), and 3 audio files (50 MiB, 15 seconds combined).",
+    "docs": "https://docs.api.pruna.ai/guides/models/p-video-2-pro-reference",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pruna",
+      "model": "p-video-2-pro-reference",
+      "base_url": "https://api.pruna.ai/v1",
+      "endpoints": {
+        "video": "POST /predictions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "p-video-2-pro-reference 根据提示词和至少一个图像或视频参考生成视频。它基于 MiniMax H3 构建。音频参考为可选。分辨率为 480p 和 768p，以及 1080p、2k 和 4k，后三者使用 p-video-upscale 对 768p 视频进行放大（保持 24 fps）。时长为 5–15 秒（默认 5 秒）。\nmode 可选 speed（默认）或 cost。没有 quality 模式。prompt_upsampler 在生成前改写提示词：turbo（默认，快速扩写器）、max 或 off。它不改变价格。\nkeep_audio 默认关闭。在恰好提供一个音频文件时启用它，可将该文件保留为视频的音频，而不只是用作参考。视频会按该音频生成以与之匹配。较短的音频先播放，其余部分由模型生成；较长的音频会截断至 duration。与 duration 相差 1 秒以内的音频文件决定视频长度。它不改变价格。\nfirst_frame_image 和 last_frame_image 是可选的软关键帧，计为参考图像。起始帧或结束帧需要提示词扩写，因此设置了其中任一帧时，prompt_upsampler=off 仍会运行 turbo。\n参考素材限制（由模型强制执行）：最多 9 张图像，包括起始帧和结束帧（20 MiB，4096 px）；3 个视频（100 MiB，1080p，60 fps，每个 2–15 秒，合计 15 秒）；以及 3 个音频文件（50 MiB，合计 15 秒）。"
+    }
+  },
+  "sources": [
+    {
+      "title": "p-video-2-pro-reference | Developer Portal",
+      "url": "https://docs.api.pruna.ai/guides/models/p-video-2-pro-reference",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Available Models | Developer Portal",
+      "url": "https://docs.api.pruna.ai/guides/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "P-Video-2-Pro-Reference Model - Pruna AI",
+      "url": "https://www.pruna.ai/p-video-2-pro-reference",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing - Pruna AI",
+      "url": "https://www.pruna.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

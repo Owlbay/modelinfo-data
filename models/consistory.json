@@ -1,0 +1,80 @@
+{
+  "id": "consistory",
+  "object": "model",
+  "created": null,
+  "owned_by": "nvidia",
+  "name": "ConsiStory",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Generating consistent characters using a pretrained SDXL text-to-image model\nhttps://research.nvidia.com/labs/par/consistory/\nThis model is ready for commercial and non-commercial use.",
+    "docs": "https://build.nvidia.com/nvidia/consistory",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2025-07-24",
+      "source": "https://build.nvidia.com/nvidia/consistory"
+    }
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/consistory",
+      "base_url": "https://ai.api.nvidia.com",
+      "endpoints": {
+        "images": "POST /v1/genai/nvidia/consistory"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/consistory"
+  ],
+  "translations": {
+    "zh": {
+      "description": "使用预训练的 SDXL 文生图模型生成一致的角色\nhttps://research.nvidia.com/labs/par/consistory/\n该模型可用于商业和非商业用途。"
+    }
+  },
+  "sources": [
+    {
+      "title": "consistory Model by NVIDIA | NVIDIA NIM（含弃用公告与 API 参数）",
+      "url": "https://build.nvidia.com/nvidia/consistory",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "consistory 模型卡（官方 Markdown 版）",
+      "url": "https://build.nvidia.com/nvidia/consistory.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ConsiStory: Training-Free Consistent Text-to-Image Generation | NVIDIA Research（显示名称）",
+      "url": "https://research.nvidia.com/labs/par/projects/consistory/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

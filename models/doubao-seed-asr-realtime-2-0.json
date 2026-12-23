@@ -1,0 +1,132 @@
+{
+  "id": "doubao-seed-asr-realtime-2-0",
+  "object": "model",
+  "created": null,
+  "owned_by": "bytedance",
+  "name": "豆包流式语音识别模型2.0",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "hour",
+      "input": 0.15,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "hour",
+      "input": 1,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "豆包流式语音识别模型基于大模型能力，可将音频实时转写为文本，实现 \"边说边出字\" 的交互体验。模型提供两种调用模式以适配不同业务场景\n双向流式：在说话过程中可逐字输出识别结果，并随着语义完整度持续修正，适用于实时会议字幕、直播字幕、智能外呼等需要即时呈现文字的场景。\n流式输入：在说完一句话后输出该句的完整识别结果，适用于智能体对话、语音消息转写、语音输入法等以句子为单位处理语音的场景。",
+    "docs": "https://docs.volcengine.com/docs/doubao-voice/model-list?lang=zh",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "bytedance",
+      "model": "seed-asr-realtime-2.0",
+      "base_url": "wss://openspeech.bytedance.com",
+      "endpoints": {
+        "realtime": "WS /api/v3/speech-to-text/realtime"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "byteplus",
+      "model": "dola-asr-realtime-2.0",
+      "base_url": "wss://voice.ap-southeast-1.bytepluses.com",
+      "endpoints": {
+        "realtime": "WS /api/v3/speech-to-text/realtime"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "USD",
+          "unit": "hour",
+          "input": 0.15,
+          "output": null,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [
+    "seed-asr-realtime-2.0",
+    "dola-asr-realtime-2.0"
+  ],
+  "translations": {
+    "en": {
+      "description": "The Doubao streaming speech recognition model is built on large-model capabilities and can transcribe audio into text in real time, delivering an interactive experience where \"text appears as you speak\". The model provides two calling modes to suit different business scenarios\nBidirectional streaming: recognition results can be output word by word during speech and are continuously corrected as the semantics become more complete, suitable for scenarios that need text presented instantly, such as real-time meeting captions, live-stream captions and intelligent outbound calls.\nStreaming input: outputs the complete recognition result of a sentence after it has been spoken, suitable for scenarios that process speech sentence by sentence, such as agent conversations, voice message transcription and voice input methods."
+    }
+  },
+  "sources": [
+    {
+      "title": "模型列表 | 豆包语音（豆包流式语音识别模型2.0）",
+      "url": "https://docs.volcengine.com/docs/doubao-voice/model-list?lang=zh",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "实时语音识别 API | 豆包语音（model 固定为 seed-asr-realtime-2.0）",
+      "url": "https://docs.volcengine.com/docs/doubao-voice/real-time-speech-recognition?lang=zh",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "实时语音识别接入必读 | 豆包语音（开通流式语音识别2.0 服务）",
+      "url": "https://docs.volcengine.com/docs/doubao-voice/realtime-voice-access-guide?lang=zh",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "计费说明 | 豆包语音（豆包流式语音识别模型2.0 按调用后付费 1 元/小时）",
+      "url": "https://docs.volcengine.com/docs/doubao-voice/billing-instructions?lang=zh",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Seed ASR Realtime - API Reference | BytePlus Seed Speech (model dola-asr-realtime-2.0)",
+      "url": "https://docs.byteplus.com/en/docs/byteplusvoice/real-time-speech-recognition",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech-to-Text (ASR) Pricing | BytePlus Seed Speech (Streaming ASR pay-as-you-go $0.15/hour)",
+      "url": "https://docs.byteplus.com/en/docs/byteplusvoice/asrbilling",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}
