@@ -4,9 +4,10 @@
   "created": 1708128000,
   "owned_by": "jina",
   "name": "Jina ColBERT v1 EN",
-  "category": "rerank",
+  "category": "embedding",
   "api": {
     "types": [
+      "embeddings",
       "rerank"
     ],
     "sdk": []
@@ -21,6 +22,7 @@
       "text"
     ],
     "output": [
+      "embedding",
       "score"
     ]
   },
@@ -53,6 +55,7 @@
       "model": "jina-colbert-v1-en",
       "base_url": "https://api.jina.ai",
       "endpoints": {
+        "embeddings": "POST /v1/embeddings",
         "rerank": "POST /v1/rerank"
       },
       "reasoning_param": null
@@ -63,7 +66,7 @@
     {
       "title": "jina-colbert-v1-en | Jina AI（This model is deprecated by newer models：jina-colbert-v2）",
       "url": "https://jina.ai/models/jina-colbert-v1-en/",
-      "retrieved_at": "2026-11-27"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Jina ColBERT v1 EN model card — 8192 doc_maxlen",
@@ -79,6 +82,11 @@
       "title": "Jina model catalogue — context_length 8192, per-token input pricing",
       "url": "https://api.jina.ai/v1/models",
       "retrieved_at": "2026-11-27"
+    },
+    {
+      "title": "Jina AI API OpenAPI（/v1/embeddings 与 /v1/rerank 均列有该模型）",
+      "url": "https://api.jina.ai/openapi.json",
+      "retrieved_at": "2026-12-23"
     }
   ]
 }
