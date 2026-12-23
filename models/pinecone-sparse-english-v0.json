@@ -1,0 +1,106 @@
+{
+  "id": "pinecone-sparse-english-v0",
+  "object": "model",
+  "created": 1733097600,
+  "owned_by": "pinecone",
+  "name": "pinecone-sparse-english-v0",
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": [
+      "pinecone",
+      "@pinecone-database/pinecone"
+    ]
+  },
+  "limits": {
+    "context": 2048,
+    "input": 2048,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.08,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2024-12-02",
+    "knowledge_cutoff": null,
+    "description": "pinecone-sparse-english-v0 is the right choice for workflows that need a learned sparse-vector representation — for example, when your application already produces sparse vectors upstream of Pinecone, or when you're pairing it with a dense encoder in a single-index hybrid workflow on the Vectors API.\nFor general-purpose text retrieval, we recommend full-text search: it runs over your raw text fields with BM25 ranking and Lucene query syntax.\nBuilt on the innovations of the DeepImpact architecture, the model directly estimates the lexical importance of tokens by using their context, unlike traditional retrieval models like BM25, which rely solely on term frequency. The model outperforms BM25 by up to 44% (average 23%) NDCG@10 on Text Retrieval Conference (TREC) Deep Learning Tracks and up to 24% (8% on average) on BEIR. For more information, see the cascading retrieval blog post.",
+    "docs": "https://docs.pinecone.io/models/pinecone-sparse-english-v0",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pinecone",
+      "model": "pinecone-sparse-english-v0",
+      "base_url": "https://api.pinecone.io",
+      "endpoints": {
+        "embeddings": "POST /embed"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "pinecone-sparse-english-v0 适合需要学习型稀疏向量表示的工作流——例如，你的应用在 Pinecone 上游已经生成稀疏向量，或者你要在 Vectors API 的单索引混合检索工作流中将它与稠密编码器搭配使用。\n对于通用文本检索，我们推荐全文搜索：它直接在你的原始文本字段上运行，采用 BM25 排序和 Lucene 查询语法。\n该模型建立在 DeepImpact 架构的创新之上，利用上下文直接估计 token 的词汇重要性，而不像 BM25 等传统检索模型那样仅依赖词频。在 Text Retrieval Conference（TREC）Deep Learning Tracks 上，该模型的 NDCG@10 比 BM25 最多高 44%（平均 23%）；在 BEIR 上最多高 24%（平均 8%）。更多信息请参阅级联检索博客文章。"
+    }
+  },
+  "sources": [
+    {
+      "title": "pinecone-sparse-english-v0 | Pinecone Docs",
+      "url": "https://docs.pinecone.io/models/pinecone-sparse-english-v0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model gallery（Max tokens 2048） | Pinecone Docs",
+      "url": "https://docs.pinecone.io/models/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Generate vectors | Pinecone API reference",
+      "url": "https://docs.pinecone.io/reference/api/latest/inference/generate-vectors",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "2024 release notes（2024-12-02） | Pinecone Docs",
+      "url": "https://docs.pinecone.io/release-notes/2024",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "2025 release notes（2025-07-28，上下文窗口由 512 提高到 2048） | Pinecone Docs",
+      "url": "https://docs.pinecone.io/release-notes/2025",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "2026 release notes（2026-03-26 正式可用） | Pinecone Docs",
+      "url": "https://docs.pinecone.io/release-notes/2026",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Pinecone",
+      "url": "https://www.pinecone.io/pricing/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

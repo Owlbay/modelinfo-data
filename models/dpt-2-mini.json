@@ -1,0 +1,97 @@
+{
+  "id": "dpt-2-mini",
+  "object": "model",
+  "created": null,
+  "owned_by": "landing-ai",
+  "name": "DPT-2 Mini",
+  "api": {
+    "types": [
+      "ocr"
+    ],
+    "sdk": [
+      "landingai-ade"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image",
+      "document"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://docs.landing.ai/ade/ade-overview-legacy",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "dpt-3-pro",
+        "dpt-2"
+      ],
+      "source": "https://docs.landing.ai/ade/ade-overview-legacy"
+    }
+  },
+  "providers": [
+    {
+      "id": "landing-ai",
+      "model": "dpt-2-mini",
+      "base_url": "https://api.va.landing.ai",
+      "endpoints": {
+        "ocr": "POST /v1/ade/parse"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "dpt-2-mini-latest"
+  ],
+  "translations": {},
+  "sources": [
+    {
+      "title": "Legacy ADE Features | LandingAI Docs（Requests that use the legacy endpoint or a deprecated model return an error）",
+      "url": "https://docs.landing.ai/ade/ade-overview-legacy",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Troubleshoot Parsing | LandingAI Docs",
+      "url": "https://docs.landing.ai/ade/ade-parse-troubleshoot",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Parsing Model Versions | LandingAI Docs",
+      "url": "https://docs.landing.ai/ade/ade-parse-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Migration Guide | LandingAI Docs",
+      "url": "https://docs.landing.ai/dpt3/migration-guide",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Supported File Types (ADE Gen1) | LandingAI Docs",
+      "url": "https://docs.landing.ai/ade/ade-file-types",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ADE Parse (Gen1) API reference | LandingAI Docs",
+      "url": "https://docs.landing.ai/api-reference/tools/ade-parse",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

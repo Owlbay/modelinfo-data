@@ -1,0 +1,105 @@
+{
+  "id": "extractor-1",
+  "object": "model",
+  "created": null,
+  "owned_by": "meragpt",
+  "name": "Extractor 1",
+  "api": {
+    "types": [
+      "generate",
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 32768,
+    "input": null,
+    "output": 4096
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.04,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "structured_output"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Give it a document, an email, a receipt, a contract or a conversation, and a JSON Schema describing what you want from it. It returns one JSON object that validates against your schema, with typed values: numbers as numbers, dates as dates, lists in document order. A field the text does not contain comes back empty rather than invented.",
+    "docs": "https://meragpt.com/models/extractor-1",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "meragpt",
+      "model": "extractor-1",
+      "base_url": "https://meragpt.com/v1",
+      "endpoints": {
+        "generate": "POST /extract",
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "给它一份文档、一封电子邮件、一张收据、一份合同或一段对话，再加上一个描述你想从中获取什么的 JSON Schema。它会返回一个能通过你的 schema 校验的 JSON 对象，其中的值带有类型：数字就是数字，日期就是日期，列表按文档中的顺序排列。文本中不包含的字段会返回为空，而不是凭空编造。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Extractor 1（extractor-1：规格与价格）| meraGPT",
+      "url": "https://meragpt.com/models/extractor-1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models（上下文、价格、单次请求上限）| meraGPT Docs",
+      "url": "https://meragpt.com/docs/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "POST /v1/extract（输入、窗口、输出上限与价格）| meraGPT Docs",
+      "url": "https://meragpt.com/docs/extract",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Extractor 1: typed answers from documents, photos and conversations（November 23, 2026，与 /v1/models 的 release_date 2026-09-02 不一致）| meraGPT Blog",
+      "url": "https://meragpt.com/blog/introducing-extractor-1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GET /v1/models（官方模型目录接口）| meraGPT",
+      "url": "https://meragpt.com/v1/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat completions（POST /v1/chat/completions）| meraGPT Docs",
+      "url": "https://meragpt.com/docs/chat-completions",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

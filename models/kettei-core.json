@@ -1,0 +1,115 @@
+{
+  "id": "kettei-core",
+  "object": "model",
+  "created": 1791936000,
+  "owned_by": "sqwish",
+  "name": "Kettei Core",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": [
+      "sqwishai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": 65536,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.02,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-14",
+    "knowledge_cutoff": null,
+    "description": "Today we’re releasing the models we built for those decisions: kettei fat, kettei chub, kettei core and kettei dot. The two larger models, fat and chub, take images as well as text; core and dot are smaller, text-only models.",
+    "docs": "https://docs.sqwish.ai/guides/models-and-fallback",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "sqwish",
+      "model": "kettei-core",
+      "base_url": "https://api.sqwish.ai",
+      "endpoints": {
+        "systemone": "POST /v1/systemone"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "今天，我们发布为这些决策构建的模型：kettei fat、kettei chub、kettei core 和 kettei dot。其中两款较大的模型 fat 和 chub 除文本外还接受图像；core 和 dot 是较小的纯文本模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "OneHot Docs — Models and fallback (model IDs, image support, 65,536 input tokens)",
+      "url": "https://docs.sqwish.ai/guides/models-and-fallback",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Sqwish Labs blog — Your AI agent is writing essays to tick boxes (kettei family and OneHot launch, published 2026-10-14; description source)",
+      "url": "https://sqwish.ai/blog/your-ai-agent-is-writing-essays-to-tick-boxes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Sqwish Labs — Models (inputs, price, fine-tuning availability)",
+      "url": "https://sqwish.ai/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OneHot Docs — Pricing (input tokens only, no output charge)",
+      "url": "https://docs.sqwish.ai/guides/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OneHot API reference — POST /v1/systemone",
+      "url": "https://docs.sqwish.ai/api-reference/decisions/run-jev-decisions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OneHot Docs — Move from Jev (base URL, /v1/systemone request and models)",
+      "url": "https://docs.sqwish.ai/guides/jev-migration",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OneHot Docs — Write good decisions (kettei models answer without reasoning)",
+      "url": "https://docs.sqwish.ai/guides/writing-decisions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OneHot Docs — Fine-tune a model",
+      "url": "https://docs.sqwish.ai/guides/fine-tuning",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OneHot Docs — Python and TypeScript clients",
+      "url": "https://docs.sqwish.ai/guides/sdks",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": "dpt-3-pro",
+  "object": "model",
+  "created": 1780012800,
+  "owned_by": "landing-ai",
+  "name": "DPT-3 Pro",
+  "api": {
+    "types": [
+      "ocr"
+    ],
+    "sdk": [
+      "landingai-ade"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image",
+      "document"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "price_details": [
+    {
+      "currency": "USD",
+      "unit": "page",
+      "amount": 0.005,
+      "charge": "input",
+      "service_tier": "standard",
+      "billing_granularity": "page",
+      "note": "Parse Jobs only."
+    },
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "amount": 2.5,
+      "charge": "output",
+      "service_tier": "standard",
+      "billing_granularity": "character",
+      "note": "Parse Jobs only. Characters in the returned Markdown."
+    },
+    {
+      "currency": "USD",
+      "unit": "page",
+      "amount": 0.01,
+      "charge": "input",
+      "service_tier": "priority",
+      "billing_granularity": "page"
+    },
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "amount": 5,
+      "charge": "output",
+      "service_tier": "priority",
+      "billing_granularity": "character",
+      "note": "Characters in the returned Markdown."
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-05-29",
+    "knowledge_cutoff": null,
+    "description": "Our highest-fidelity, most versatile parsing model, for the documents ordinary OCR gets wrong.\n\nDPT-3 Pro delivers layout understanding, form reading and handwriting OCR on scanned documents, faxes and photographs. It turns every page into structured Markdown and JSON, with each word tied to its place on the page.",
+    "docs": "https://landing.ai/ade/parse/pro",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "landing-ai",
+      "model": "dpt-3-pro",
+      "base_url": "https://api.ade.landing.ai",
+      "endpoints": {
+        "ocr": "POST /v2/parse"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "dpt-3-pro-latest",
+    "dpt-3-pro-20261111",
+    "dpt-3-pro-20260710",
+    "dpt-3-pro-20260515"
+  ],
+  "translations": {
+    "zh": {
+      "description": "我们保真度最高、用途最广的解析模型，适用于普通 OCR 会识别出错的文档。\n\nDPT-3 Pro 可对扫描文档、传真和照片进行版面理解、表单读取和手写 OCR。它将每一页转换为结构化的 Markdown 和 JSON，每个单词都对应到其在页面上的位置。"
+    }
+  },
+  "sources": [
+    {
+      "title": "DPT-3 Pro: Parsing for Scans, Handwriting and Forms | LandingAI",
+      "url": "https://landing.ai/ade/parse/pro",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Parsing Models | LandingAI Docs",
+      "url": "https://docs.landing.ai/dpt3/parse-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog (ADE Gen2) | LandingAI Docs（May 29, 2026: Preview of DPT-3 and the New Parse API）",
+      "url": "https://docs.landing.ai/dpt3/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Credit Consumption (ADE Gen2) | LandingAI Docs",
+      "url": "https://docs.landing.ai/dpt3/credit-consumption",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Plans & Billing | LandingAI Docs（On the Explore and Team plans, a credit costs $0.01）",
+      "url": "https://docs.landing.ai/ade/ade-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Supported File Types (ADE Gen2) | LandingAI Docs",
+      "url": "https://docs.landing.ai/dpt3/file-types",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ADE Parse (Gen2) API reference | LandingAI Docs",
+      "url": "https://docs.landing.ai/api-reference/parse/ade-parse",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

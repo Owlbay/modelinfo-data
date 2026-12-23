@@ -1,0 +1,89 @@
+{
+  "id": "vectara-rerank-multilingual-v1",
+  "object": "model",
+  "created": 1716854400,
+  "owned_by": "vectara",
+  "name": "Vectara Multilingual Reranker v1",
+  "api": {
+    "types": [
+      "rerank"
+    ],
+    "sdk": [
+      "vectara"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2024-05-28",
+    "knowledge_cutoff": null,
+    "description": "Slingshot, published as Vectara Multilingual Reranker v1, scores the results returned by retrieval a second time and reorders them. Boomerang produces those results.\nThe Vectara Multilingual Reranker operates as a second-pass refinement tool, building on Boomerang’s high-recall capabilities. While Boomerang quickly retrieves a broad set of relevant documents, the Multilingual Reranker delivers more precise results, ensuring that the top-ranked documents are the most relevant. This reranker also excels across both English and multilingual datasets, making it a powerful tool for global use cases.\nWhile more computationally expensive and introducing some additional latency, the multilingual reranker improves neural ranking beyond Boomerang’s initial selection by providing more precise text scoring. Think of the Slingshot reranker as a \"better Boomerang\" for refining results, with the multilingual capability serving primarily as a differentiator from other rerankers in the market, which are often English-only.",
+    "docs": "https://docs.vectara.com/docs/search-and-retrieval/rerankers/vectara-multi-lingual-reranker",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "vectara",
+      "model": "Rerank_Multilingual_v1",
+      "base_url": "https://api.vectara.io",
+      "endpoints": {
+        "rerank": "POST /v2/query"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "Rerank_Multilingual_v1",
+    "rnk_272725719"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Slingshot（以 Vectara Multilingual Reranker v1 之名发布）对检索返回的结果进行第二次打分并重新排序。这些结果由 Boomerang 产生。\nVectara 多语言重排器是一种第二轮精排工具，建立在 Boomerang 的高召回能力之上。Boomerang 快速检索出大范围的相关文档，多语言重排器则给出更精确的结果，确保排在最前面的文档最相关。该重排器在英文和多语言数据集上同样表现出色，是面向全球用例的有力工具。\n多语言重排器的计算开销更大，也会带来一些额外延迟，但它通过更精确的文本打分，在 Boomerang 初步筛选的基础上改进了神经排序。可以把 Slingshot 重排器看作用于精炼结果的“更好的 Boomerang”，其多语言能力主要是与市场上其他往往仅支持英文的重排器相区别的特点。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Vectara multilingual reranker | Vectara Docs",
+      "url": "https://docs.vectara.com/docs/search-and-retrieval/rerankers/vectara-multi-lingual-reranker",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Unlocking the State-of-the-Art Reranker: Introducing the Vectara Multilingual Reranker_v1 (2024-05-28)",
+      "url": "https://www.vectara.com/blog/unlocking-the-state-of-the-art-reranker-introducing-the-vectara-multilingual-reranker-v1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Vectara Docs",
+      "url": "https://docs.vectara.com/docs/platform-architecture/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Query multiple corpora | Vectara Docs (POST /v2/query)",
+      "url": "https://docs.vectara.com/docs/rest-api/query",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Quickstart | Vectara Docs (base URL, Python SDK)",
+      "url": "https://docs.vectara.com/docs/quickstart",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "lid-lite-608",
+  "object": "model",
+  "created": 1791244800,
+  "owned_by": "olaverse",
+  "name": "lid-lite-608",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text",
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": 0.00005,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-06",
+    "knowledge_cutoff": null,
+    "description": "lid-lite-608 is the fast member of the LID-608 line. It knows the same 608 languages and returns the same labels as lid-neural-608, but it is a small fastText model that runs anywhere, with no GPU and no deep-learning stack.",
+    "docs": "https://www.olaverselab.com/lid-lite-608",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "olaverse",
+      "model": "lid-lite-608",
+      "base_url": "https://api.olaverselab.com",
+      "endpoints": {
+        "generate": "POST /v1/language-id"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "olaverse/lid-lite-608"
+  ],
+  "translations": {
+    "zh": {
+      "description": "lid-lite-608 是 LID-608 系列中的快速型号。它认识同样的 608 种语言，返回的标签也与 lid-neural-608 相同，但它是一个小巧的 fastText 模型，可在任何地方运行，不需要 GPU，也不需要深度学习技术栈。"
+    }
+  },
+  "sources": [
+    {
+      "title": "lid-lite-608, Language identification | Olaverse Lab",
+      "url": "https://www.olaverselab.com/lid-lite-608",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Language identification | Olaverse Lab Docs",
+      "url": "https://docs.olaverselab.com/api/language-id/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model catalog | Olaverse Lab Docs",
+      "url": "https://docs.olaverselab.com/reference/models/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Olaverse Lab Docs",
+      "url": "https://docs.olaverselab.com/reference/billing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Inference API | Olaverse Lab Docs（base URL、端点；模型 ID 也可写作 olaverse/<name>）",
+      "url": "https://docs.olaverselab.com/api/overview/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GET /v1/models（官方公开模型列表：ID、端点、状态、价格）| Olaverse API",
+      "url": "https://api.olaverselab.com/v1/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "608 languages in 37 MB: building African-first language identification（2026-10-06）| Olaverse Lab",
+      "url": "https://www.olaverselab.com/blog/608-languages-in-37-mb-building-african-first-language-identification",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

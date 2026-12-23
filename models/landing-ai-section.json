@@ -1,0 +1,103 @@
+{
+  "id": "landing-ai-section",
+  "object": "model",
+  "created": 1776816000,
+  "owned_by": "landing-ai",
+  "name": "ADE Section",
+  "api": {
+    "types": [
+      "ocr"
+    ],
+    "sdk": [
+      "landingai-ade"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 2,
+      "output": 10,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "preview",
+    "release_date": "2026-04-22",
+    "knowledge_cutoff": null,
+    "description": "A section model powers the document structure analysis capabilities of the ADE Section API. The model analyzes parsed Markdown content and generates a hierarchical table of contents.",
+    "docs": "https://docs.landing.ai/ade/ade-section-models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "landing-ai",
+      "model": "section-latest",
+      "base_url": "https://api.va.landing.ai",
+      "endpoints": {
+        "ocr": "POST /v1/ade/section"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "section-latest",
+    "section-20260406"
+  ],
+  "translations": {
+    "zh": {
+      "description": "分节模型支撑 ADE Section API 的文档结构分析能力。该模型分析已解析的 Markdown 内容，并生成层级化目录。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Section Model Versions | LandingAI Docs",
+      "url": "https://docs.landing.ai/ade/ade-section-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Section | LandingAI Docs（ADE Section is in Preview）",
+      "url": "https://docs.landing.ai/ade/ade-section",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog (ADE Gen1) | LandingAI Docs（April 22, 2026: New APIs: ADE Classify and ADE Section）",
+      "url": "https://docs.landing.ai/ade/ade-changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Credit Consumption (ADE Gen1) | LandingAI Docs",
+      "url": "https://docs.landing.ai/ade/ade-credit-consumption",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Plans & Billing | LandingAI Docs（On the Explore and Team plans, a credit costs $0.01）",
+      "url": "https://docs.landing.ai/ade/ade-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ADE Section API reference | LandingAI Docs",
+      "url": "https://docs.landing.ai/api-reference/tools/ade-section",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

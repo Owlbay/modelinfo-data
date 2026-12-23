@@ -1,0 +1,102 @@
+{
+  "id": "jev-1.13.0",
+  "object": "model",
+  "created": null,
+  "owned_by": "typesafe",
+  "name": "Jev 1.13",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": [
+      "@typesafe-ai/sdk",
+      "typesafe-sdk"
+    ]
+  },
+  "limits": {
+    "context": 64000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.042,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Jev is TypeSafe's flagship model and the first System One model.",
+    "docs": "https://docs.typesafe.ai/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "typesafe",
+      "model": "jev-1.13.0",
+      "base_url": "https://api.typesafe.ai",
+      "endpoints": {
+        "systemone": "POST /v1/systemone"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Jev 是 TypeSafe 的旗舰模型，也是首个 System One 模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "TypeSafe Docs — Models (Jev 1.13: ID, price, 64k per-request context, inputs, aliases)",
+      "url": "https://docs.typesafe.ai/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "TypeSafe API reference — POST /v1/systemone",
+      "url": "https://docs.typesafe.ai/api/system-one",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "TypeSafe — Pricing (output tokens are free)",
+      "url": "https://typesafe.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "TypeSafe Docs — Images",
+      "url": "https://docs.typesafe.ai/images",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "TypeSafe Docs — Python SDK",
+      "url": "https://docs.typesafe.ai/sdk/python",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "TypeSafe Docs — JavaScript / TypeScript SDK",
+      "url": "https://docs.typesafe.ai/sdk/javascript",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

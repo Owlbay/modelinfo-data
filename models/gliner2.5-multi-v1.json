@@ -1,0 +1,122 @@
+{
+  "id": "gliner2.5-multi-v1",
+  "object": "model",
+  "created": 1787529600,
+  "owned_by": "fastino",
+  "name": "GLiNER 2.5 Multilingual",
+  "api": {
+    "types": [
+      "chat",
+      "messages",
+      "responses"
+    ],
+    "sdk": [
+      "@anthropic-ai/sdk",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 4096,
+    "input": 4096,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.03,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-08-24",
+    "knowledge_cutoff": null,
+    "description": "GLiNER2.5 Multi is Fastino's multilingual, multi-task information-extraction model. Use one schema to extract entities, classify text, build structured records, identify relations, and attach attributes to spans.",
+    "docs": "https://docs.fastino.ai/concepts/gliner",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "fastino",
+      "model": "fastino/gliner2.5-multi-v1",
+      "base_url": "https://api.fastino.ai",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "messages": "POST /v1/messages",
+        "responses": "POST /v1/responses"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "fastino/gliner2.5-multi-v1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "GLiNER2.5 Multi 是 Fastino 的多语言、多任务信息抽取模型。使用一个 schema 即可抽取实体、分类文本、构建结构化记录、识别关系，并为跨度附加属性。"
+    }
+  },
+  "sources": [
+    {
+      "title": "GLiNER2.5 - Fastino API Docs",
+      "url": "https://docs.fastino.ai/concepts/gliner",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing GLiNER2.5: Efficient Span-Free Information Extraction with Schema-Driven Interface（August 24, 2026）",
+      "url": "https://fastino.ai/blog/gliner2-5-span-free-information-extraction",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model catalog - Fastino API Docs（模型 ID、上下文、价格、微调方式）",
+      "url": "https://docs.fastino.ai/concepts/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing - Fastino API Docs",
+      "url": "https://docs.fastino.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GLiNER inference with /v1/chat/completions - Fastino API Docs",
+      "url": "https://docs.fastino.ai/inference/chat-completions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Fastino OpenAPI（/v1/chat/completions、/v1/messages、/v1/responses 接口定义）",
+      "url": "https://docs.fastino.ai/openapi.json",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Fastino API authentication: generate and use API keys - Fastino API Docs（OpenAI、Anthropic 兼容 SDK）",
+      "url": "https://docs.fastino.ai/authentication",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GET /v1/base-models（官方实时模型目录：上下文、输入上限、价格、微调）",
+      "url": "https://api.fastino.ai/v1/base-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GET /v1/models（官方兼容接口模型列表：能力）",
+      "url": "https://api.fastino.ai/v1/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

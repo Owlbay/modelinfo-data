@@ -1,0 +1,122 @@
+{
+  "id": "gliner-2.5-decide",
+  "object": "model",
+  "created": 1790208000,
+  "owned_by": "fastino",
+  "name": "GLiNER-2.5-Decide",
+  "api": {
+    "types": [
+      "chat",
+      "messages",
+      "responses"
+    ],
+    "sdk": [
+      "@anthropic-ai/sdk",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 8192,
+    "input": 8192,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.03,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-09-24",
+    "knowledge_cutoff": null,
+    "description": "GLiNER 2.5 Decide is Fastino's 340M-parameter, English decision model for schema-defined classification. Supply labels at request time and receive structured answers, probabilities, and confidence without prompting a generative model.",
+    "docs": "https://docs.fastino.ai/concepts/gliner-2-5-decide",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "fastino",
+      "model": "fastino/GLiNER-2.5-Decide",
+      "base_url": "https://api.fastino.ai",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "messages": "POST /v1/messages",
+        "responses": "POST /v1/responses"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "fastino/GLiNER-2.5-Decide"
+  ],
+  "translations": {
+    "zh": {
+      "description": "GLiNER 2.5 Decide 是 Fastino 的 3.4 亿参数英语决策模型，用于由 schema 定义的分类。在请求时提供标签，即可获得结构化答案、概率和置信度，无需向生成式模型编写提示词。"
+    }
+  },
+  "sources": [
+    {
+      "title": "GLiNER 2.5 Decide for schema-defined text classification - Fastino API Docs",
+      "url": "https://docs.fastino.ai/concepts/gliner-2-5-decide",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GLiNER2.5-Decide: An Open-Weight Model for Structured Decision Making（September 24, 2026）",
+      "url": "https://fastino.ai/blog/gliner-2-5-decide-open-weight-decision-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model catalog - Fastino API Docs（模型 ID、上下文、价格、微调方式）",
+      "url": "https://docs.fastino.ai/concepts/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing - Fastino API Docs",
+      "url": "https://docs.fastino.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GLiNER inference with /v1/chat/completions - Fastino API Docs",
+      "url": "https://docs.fastino.ai/inference/chat-completions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Fastino OpenAPI（/v1/chat/completions、/v1/messages、/v1/responses 接口定义）",
+      "url": "https://docs.fastino.ai/openapi.json",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Fastino API authentication: generate and use API keys - Fastino API Docs（OpenAI、Anthropic 兼容 SDK）",
+      "url": "https://docs.fastino.ai/authentication",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GET /v1/base-models（官方实时模型目录：上下文、输入上限、价格、微调）",
+      "url": "https://api.fastino.ai/v1/base-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GET /v1/models（官方兼容接口模型列表：能力）",
+      "url": "https://api.fastino.ai/v1/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

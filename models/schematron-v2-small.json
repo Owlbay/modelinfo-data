@@ -1,0 +1,117 @@
+{
+  "id": "schematron-v2-small",
+  "object": "model",
+  "created": 1776297600,
+  "owned_by": "inference-net",
+  "name": "Schematron V2 Small",
+  "api": {
+    "types": [
+      "chat",
+      "responses",
+      "messages"
+    ],
+    "sdk": [
+      "@ai-sdk/openai-compatible",
+      "@anthropic-ai/sdk",
+      "anthropic",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 128000,
+    "input": null,
+    "output": 4096
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.05,
+      "output": 0.23,
+      "cache_read": 0.05,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "structured_output",
+    "streaming",
+    "batch"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-04-16",
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://inference.net/models/schematron-v2-small/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "inference-net",
+      "model": "inference-net/schematron-v2-small",
+      "base_url": "https://api.inference.net/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /responses",
+        "messages": "POST /messages"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {},
+  "sources": [
+    {
+      "title": "Schematron V2 Small API: HTML-to-JSON | Inference.net",
+      "url": "https://inference.net/models/schematron-v2-small/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Schematron | Inference.net Documentation",
+      "url": "https://inference.net/docs/api/models/schematron/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Schematron V2: Frontier HTML-to-JSON extraction at a fraction of the cost | Inference.net Blog",
+      "url": "https://inference.net/blog/schematron-v2/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Live model catalog JSON | Inference.net",
+      "url": "https://inference.net/models.json",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API quickstart | Inference.net Documentation",
+      "url": "https://inference.net/docs/api/quickstart/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Batch API | Inference.net Documentation",
+      "url": "https://inference.net/docs/api/async/batch/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Anthropic SDK | Inference.net Documentation",
+      "url": "https://inference.net/docs/api/anthropic-sdk/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Vercel AI SDK | Inference.net Documentation",
+      "url": "https://inference.net/docs/integrations/vercel-ai-sdk/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

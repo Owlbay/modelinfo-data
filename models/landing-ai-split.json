@@ -1,0 +1,120 @@
+{
+  "id": "landing-ai-split",
+  "object": "model",
+  "created": 1764806400,
+  "owned_by": "landing-ai",
+  "name": "ADE Split",
+  "api": {
+    "types": [
+      "ocr"
+    ],
+    "sdk": [
+      "landingai-ade"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 2,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2025-12-04",
+    "knowledge_cutoff": null,
+    "description": "A split model powers the classification and splitting capabilities of the ADE Split API. The model analyzes parsed Markdown content and classifies pages into the Split Types you define, then separates the document into sub-documents.",
+    "docs": "https://docs.landing.ai/ade/ade-split-models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "landing-ai",
+      "model": "split-latest",
+      "base_url": "https://api.ade.landing.ai",
+      "endpoints": {
+        "ocr": "POST /v1/split"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "landing-ai",
+      "model": "split-latest",
+      "base_url": "https://api.va.landing.ai",
+      "endpoints": {
+        "ocr": "POST /v1/ade/split"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "split-latest",
+    "split",
+    "split-20261111",
+    "split-20260903",
+    "split-20251105"
+  ],
+  "translations": {
+    "zh": {
+      "description": "拆分模型支撑 ADE Split API 的分类与拆分能力。该模型分析已解析的 Markdown 内容，将页面归入您定义的拆分类型，然后把文档拆分为多个子文档。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Split Model Versions | LandingAI Docs",
+      "url": "https://docs.landing.ai/ade/ade-split-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog (ADE Gen1) | LandingAI Docs（December 4, 2025: Document Splitting Is Now in Preview）",
+      "url": "https://docs.landing.ai/ade/ade-changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Credit Consumption (ADE Gen2) | LandingAI Docs",
+      "url": "https://docs.landing.ai/dpt3/credit-consumption",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Credit Consumption (ADE Gen1) | LandingAI Docs",
+      "url": "https://docs.landing.ai/ade/ade-credit-consumption",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Plans & Billing | LandingAI Docs（On the Explore and Team plans, a credit costs $0.01）",
+      "url": "https://docs.landing.ai/ade/ade-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ADE Split (Gen2) API reference | LandingAI Docs",
+      "url": "https://docs.landing.ai/api-reference/split/ade-split",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ADE Split (Gen1) API reference | LandingAI Docs",
+      "url": "https://docs.landing.ai/api-reference/tools/ade-split",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

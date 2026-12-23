@@ -1,0 +1,116 @@
+{
+  "id": "mist-qg-1.1",
+  "object": "model",
+  "created": 1794614400,
+  "owned_by": "olaverse",
+  "name": "MIST-QG-1.1",
+  "api": {
+    "types": [
+      "chat",
+      "generate"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.1,
+      "output": 0.4,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-14",
+    "knowledge_cutoff": null,
+    "description": "MIST-QG-1.1 reads a passage and writes the questions it answers, in the passage’s own language or across languages, and you can say how many you want. It is a 4B model trained on 324 languages, built to make the (question, passage) pairs that embedders and rerankers learn from, in languages where those pairs barely exist.",
+    "docs": "https://www.olaverselab.com/MIST-QG-1.1",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "olaverse",
+      "model": "mist-qg-1.1",
+      "base_url": "https://api.olaverselab.com",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "generate": "POST /v1/questions/generate"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "olaverse/mist-qg-1.1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "MIST-QG-1.1 阅读一段文字，并写出这段文字能回答的问题，可以用该段文字自身的语言，也可以跨语言，还可以指定想要多少个问题。它是一个在 324 种语言上训练的 4B 模型，旨在为几乎没有（问题，段落）对的语言制作这类数据对，供向量模型和重排模型学习。"
+    }
+  },
+  "sources": [
+    {
+      "title": "MIST-QG-1.1, Question generation | Olaverse Lab",
+      "url": "https://www.olaverselab.com/MIST-QG-1.1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Question generation | Olaverse Lab Docs",
+      "url": "https://docs.olaverselab.com/api/questions/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Use with OpenAI and OpenRouter clients | Olaverse Lab Docs（/v1/chat/completions、/v1/systemone、流式）",
+      "url": "https://docs.olaverselab.com/get-started/compatibility/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model catalog | Olaverse Lab Docs",
+      "url": "https://docs.olaverselab.com/reference/models/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Olaverse Lab Docs",
+      "url": "https://docs.olaverselab.com/reference/billing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Inference API | Olaverse Lab Docs（base URL、端点；模型 ID 也可写作 olaverse/<name>）",
+      "url": "https://docs.olaverselab.com/api/overview/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GET /v1/models（官方公开模型列表：ID、端点、状态、价格）| Olaverse API",
+      "url": "https://api.olaverselab.com/v1/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "MIST-QG: a 4B model that writes retrieval questions in 324 languages（2026-11-14）| Olaverse Lab",
+      "url": "https://www.olaverselab.com/blog/mist-qg-a-4b-model-that-writes-retrieval-questions-in-324-languages",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "inter-2-audio",
+  "object": "model",
+  "created": 1791331200,
+  "owned_by": "interhuman",
+  "name": "Inter-2 Audio",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "@interhumanai/sdk",
+      "interhumanai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text",
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-07",
+    "knowledge_cutoff": null,
+    "description": "AI has learned to understand our words, but speech carries information far beyond the transcript. The way someone pauses, changes their tone, emphasises a word or moves through a sentence can reveal confidence, hesitation, uncertainty, engagement and more. Inter-2 Audio brings these signals into AI by interpreting what is said alongside how it is delivered, using audio alone.",
+    "docs": "https://www.interhuman.ai/inter-2-audio",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "interhuman",
+      "model": "inter-2-audio",
+      "base_url": "https://api.interhuman.ai",
+      "endpoints": {
+        "audio": "POST /v2/upload/analyze"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "interhuman",
+      "model": "inter-2-audio",
+      "base_url": "wss://api.interhuman.ai",
+      "endpoints": {
+        "realtime": "WS /v2/stream/analyze"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "AI 已经学会理解我们的话语，但语音承载的信息远远超出文字记录。一个人停顿、改变语气、强调某个词或说完一句话的方式，都能透露出信心、犹豫、不确定、投入程度等等。Inter-2 Audio 仅凭音频，将所说的内容与表达方式结合起来解读，从而把这些信号带入 AI。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Interhuman AI — Inter-2 Audio",
+      "url": "https://www.interhuman.ai/inter-2-audio",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Interhuman AI blog — Inter-2 Audio: Learning Social Signals from Speech, published 2026-10-07",
+      "url": "https://www.interhuman.ai/blog/inter-2-audio",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Interhuman Docs — Overview (models served by the API)",
+      "url": "https://docs.interhuman.ai/api-reference/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Interhuman API reference — POST /v2/upload/analyze",
+      "url": "https://docs.interhuman.ai/api-reference/upload-analyze",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Interhuman API reference — WS /v2/stream/analyze",
+      "url": "https://docs.interhuman.ai/api-reference/stream-analyze",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Interhuman AI — Pricing (credits per second, no fixed currency rate per credit)",
+      "url": "https://www.interhuman.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Interhuman Docs — TypeScript SDK",
+      "url": "https://docs.interhuman.ai/sdk-reference/typescript-sdk",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Interhuman Docs — Python SDK",
+      "url": "https://docs.interhuman.ai/sdk-reference/python-sdk",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

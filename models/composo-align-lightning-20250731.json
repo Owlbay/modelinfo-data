@@ -1,0 +1,96 @@
+{
+  "id": "composo-align-lightning-20250731",
+  "object": "model",
+  "created": null,
+  "owned_by": "composo",
+  "name": "Composo Align Lightning 20250731",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": [
+      "composo"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text",
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Fast evaluation for rapid iteration\n3 second median response time\nOptimized for development workflows and real-time feedback\nIdeal for quick iteration during development and testing",
+    "docs": "https://docs.composo.ai/documentation/getting-started/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "composo",
+      "model": "align-lightning-20250731",
+      "base_url": "https://platform.composo.ai",
+      "endpoints": {
+        "generate": "POST /api/v1/evals/reward"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "composo",
+      "model": "align-lightning-20250731",
+      "base_url": "https://us.platform.composo.ai",
+      "endpoints": {
+        "generate": "POST /api/v1/evals/reward"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "快速评估，助力快速迭代\n响应时间中位数为 3 秒\n针对开发工作流和实时反馈进行了优化\n非常适合在开发和测试期间快速迭代"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models（align-lightning-20250731：Context Window 200K tokens，Current stable version）| Composo Docs",
+      "url": "https://docs.composo.ai/documentation/getting-started/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Reward（POST /api/v1/evals/reward，model_core 参数，返回 score 与 explanation）| Composo Docs",
+      "url": "https://docs.composo.ai/api-reference/evals/reward",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Regions & Data Residency（EU 与 US 的 API base URL）| Composo Docs",
+      "url": "https://docs.composo.ai/documentation/getting-started/regions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Composo（Python SDK，model_core 参数）| Composo Docs",
+      "url": "https://docs.composo.ai/python-sdk-reference/composo-client",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Credits（按积分计费，未公布积分单价）| Composo Docs",
+      "url": "https://docs.composo.ai/documentation/billing/credits",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

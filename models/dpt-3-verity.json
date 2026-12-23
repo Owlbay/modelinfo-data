@@ -1,0 +1,137 @@
+{
+  "id": "dpt-3-verity",
+  "object": "model",
+  "created": 1787270400,
+  "owned_by": "landing-ai",
+  "name": "DPT-3 Verity",
+  "api": {
+    "types": [
+      "ocr"
+    ],
+    "sdk": [
+      "landingai-ade"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image",
+      "document"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "price_details": [
+    {
+      "currency": "USD",
+      "unit": "page",
+      "amount": 0.0015,
+      "charge": "input",
+      "service_tier": "standard",
+      "billing_granularity": "page",
+      "note": "Parse Jobs only."
+    },
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "amount": 1,
+      "charge": "output",
+      "service_tier": "standard",
+      "billing_granularity": "character",
+      "note": "Parse Jobs only. Characters in the returned Markdown."
+    },
+    {
+      "currency": "USD",
+      "unit": "page",
+      "amount": 0.003,
+      "charge": "input",
+      "service_tier": "priority",
+      "billing_granularity": "page"
+    },
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "amount": 2,
+      "charge": "output",
+      "service_tier": "priority",
+      "billing_granularity": "character",
+      "note": "Characters in the returned Markdown."
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-08-21",
+    "knowledge_cutoff": null,
+    "description": "Fast, affordable parsing of text and tables, with word-level grounding and confidence scores.\n\nDPT-3 Verity is an accurate parsing model built for speed and cost. It turns text and tables into clean Markdown, providing grounding and confidence scores for every word and table cell.",
+    "docs": "https://landing.ai/ade/parse/verity",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "landing-ai",
+      "model": "dpt-3-verity",
+      "base_url": "https://api.ade.landing.ai",
+      "endpoints": {
+        "ocr": "POST /v2/parse"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "dpt-3-verity-latest",
+    "dpt-3-verity-20261125"
+  ],
+  "translations": {
+    "zh": {
+      "description": "快速、实惠的文本与表格解析，提供单词级定位和置信度分数。\n\nDPT-3 Verity 是一款为速度和成本而打造的准确解析模型。它将文本和表格转换为干净的 Markdown，并为每个单词和表格单元格提供定位和置信度分数。"
+    }
+  },
+  "sources": [
+    {
+      "title": "DPT-3 Verity: Fast, Verifiable PDF Parsing | LandingAI",
+      "url": "https://landing.ai/ade/parse/verity",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Parsing Models | LandingAI Docs",
+      "url": "https://docs.landing.ai/dpt3/parse-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog (ADE Gen2) | LandingAI Docs（August 21, 2026: DPT-3 Verity, a New Parsing Model in Preview; December 7, 2026: DPT-3 Verity Is Generally Available）",
+      "url": "https://docs.landing.ai/dpt3/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Credit Consumption (ADE Gen2) | LandingAI Docs",
+      "url": "https://docs.landing.ai/dpt3/credit-consumption",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Plans & Billing | LandingAI Docs（On the Explore and Team plans, a credit costs $0.01）",
+      "url": "https://docs.landing.ai/ade/ade-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Supported File Types (ADE Gen2) | LandingAI Docs",
+      "url": "https://docs.landing.ai/dpt3/file-types",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ADE Parse (Gen2) API reference | LandingAI Docs",
+      "url": "https://docs.landing.ai/api-reference/parse/ade-parse",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

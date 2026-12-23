@@ -1,0 +1,105 @@
+{
+  "id": "diacnet-mini-2.0",
+  "object": "model",
+  "created": 1791244800,
+  "owned_by": "olaverse",
+  "name": "diacnet-mini-2.0",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 0.6,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-06",
+    "knowledge_cutoff": null,
+    "description": "diacnet-mini-2.0 is the compact version of diacnet-2.0. It covers the same 11 languages, including Arabic, with the same meaning hints, partial-input support and alignment, in a 300M model that is cheaper to serve.",
+    "docs": "https://www.olaverselab.com/diacnet-mini-2.0",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "olaverse",
+      "model": "diacnet-mini-2.0",
+      "base_url": "https://api.olaverselab.com",
+      "endpoints": {
+        "generate": "POST /v1/diacritize"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "olaverse/diacnet-mini-2.0"
+  ],
+  "translations": {
+    "zh": {
+      "description": "diacnet-mini-2.0 是 diacnet-2.0 的紧凑版本。它覆盖同样的 11 种语言（包括阿拉伯语），具备同样的词义提示、部分标注输入支持和对齐功能，是一个部署成本更低的 300M 模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "diacnet-mini-2.0, Diacritic restoration | Olaverse Lab",
+      "url": "https://www.olaverselab.com/diacnet-mini-2.0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Diacritic restoration | Olaverse Lab Docs",
+      "url": "https://docs.olaverselab.com/api/diacritics/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model catalog | Olaverse Lab Docs",
+      "url": "https://docs.olaverselab.com/reference/models/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Olaverse Lab Docs",
+      "url": "https://docs.olaverselab.com/reference/billing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Inference API | Olaverse Lab Docs（base URL、端点；模型 ID 也可写作 olaverse/<name>）",
+      "url": "https://docs.olaverselab.com/api/overview/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GET /v1/models（官方公开模型列表：ID、端点、状态、价格）| Olaverse API",
+      "url": "https://api.olaverselab.com/v1/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "diacnet-2.0: how we fixed Yorùbá, added Arabic, and removed 90% of our Hausa errors with one function（2026-10-06）| Olaverse Lab",
+      "url": "https://www.olaverselab.com/blog/diacnet-2-0-how-we-fixed-yoruba-added-arabic-and-removed-90-of-our-hausa-errors-with-one-function",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "drex-v1.1",
+  "object": "model",
+  "created": 1790294400,
+  "owned_by": "nace-ai",
+  "name": "Drex 1.1",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": [
+      "nace-sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-09-25",
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://console.nace.ai/docs/drex/reference/models",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-09-28",
+      "replacement": [
+        "drex-max-v2"
+      ],
+      "source": "https://console.nace.ai/docs/drex/reference/models"
+    }
+  },
+  "providers": [
+    {
+      "id": "nace-ai",
+      "model": "drex-v1.1",
+      "base_url": "https://console.nace.ai",
+      "endpoints": {
+        "systemone": "POST /v1/systemone"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {},
+  "sources": [
+    {
+      "title": "Models | Drex Docs（模型 ID、发布日、价格、输入上限，以及已停用模型的停用日期与接替模型 drex-max-v2）",
+      "url": "https://console.nace.ai/docs/drex/reference/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "List models | Drex API Reference（各模型 ID 的 release_date 与停用日期）",
+      "url": "https://console.nace.ai/docs/drex/api-reference/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Drex Max（Drex Max 是第一个能读取图像的 Drex，此前版本只读文本）",
+      "url": "https://www.nace.ai/blog/introducing-drex-max",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Drex Max | Drex Docs（存档 2026-10-19：当时只有 Drex Max 能读取图像；原网址 https://console.nace.ai/docs/drex/guides/drex-max）",
+      "url": "https://web.archive.org/web/20261019182625/https://console.nace.ai/docs/drex/guides/drex-max",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Evaluate questions | Drex API Reference（POST /v1/systemone）",
+      "url": "https://console.nace.ai/docs/drex/api-reference/systemone",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK | Nace Docs（nace-sdk）",
+      "url": "https://console.nace.ai/docs/developer-tools/python",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

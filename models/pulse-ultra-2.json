@@ -1,0 +1,109 @@
+{
+  "id": "pulse-ultra-2",
+  "object": "model",
+  "created": 1774915200,
+  "owned_by": "pulse",
+  "name": "Pulse Ultra 2",
+  "api": {
+    "types": [
+      "ocr",
+      "batch"
+    ],
+    "sdk": [
+      "@pulse-software/sdk",
+      "pulse-ai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image",
+      "document"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "batch"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-03-31",
+    "knowledge_cutoff": null,
+    "description": "After a year of building a proprietary training corpus, a dedicated human annotation pipeline, and an entirely new model architecture, we're releasing Pulse Ultra 2: our highest-accuracy document extraction model to date.\nPulse Ultra 2 is built on a completely rearchitected pipeline:\nReduced network hops. The previous Pulse architecture routed documents through multiple discrete stages, each as a separate service call: OCR, layout detection, table detection, cell extraction, structure reconstruction. Pulse Ultra 2 collapses this into a unified end-to-end architecture. Fewer hops, fewer failure points, fewer places for errors to compound.\nEnd-to-end model architecture. Instead of chaining independent models that each solve a subtask, Enterprise processes the full page in a single forward pass that jointly handles layout understanding, cell detection, text recognition, and structure prediction. This eliminates the error propagation problem where an upstream OCR mistake cascades into a downstream structure error.\nMerged cell handling. Colspan and rowspan detection was the single biggest accuracy bottleneck in the previous generation. Pulse Ultra 2 models cell spanning as a native output rather than a post-processing heuristic applied after grid detection.\nMultilingual OCR. Rebuilt text recognition for CJK (Chinese, Japanese, Korean), Arabic/RTL, and Cyrillic scripts. Our data pipeline previously was trained predominantly on Latin-script documents. Pulse Ultra 2 was trained on a multilingual corpus spanning 100+ languages.\nTable boundary detection. Improved handling of multi-table pages, borderless tables, and tables embedded in complex layouts. This is a culmination of architecture and data improvements.",
+    "docs": "https://www.runpulse.com/blog/introducing-pulse-ultra-2",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pulse",
+      "model": "ultra-2",
+      "base_url": "https://api.runpulse.com",
+      "endpoints": {
+        "ocr": "POST /parse",
+        "batch": "POST /parse/batch"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "ultra-2"
+  ],
+  "translations": {
+    "zh": {
+      "description": "经过一年时间构建专有训练语料库、专门的人工标注流程以及全新的模型架构，我们发布 Pulse Ultra 2：我们迄今准确率最高的文档提取模型。\nPulse Ultra 2 构建在完全重新设计架构的流程之上：\n减少网络跳数。此前的 Pulse 架构让文档经过多个独立阶段，每个阶段都是一次单独的服务调用：OCR、版面检测、表格检测、单元格提取、结构重建。Pulse Ultra 2 将其合并为统一的端到端架构。跳数更少，故障点更少，误差累积的环节也更少。\n端到端模型架构。Enterprise 不再串联各自解决一个子任务的独立模型，而是在单次前向传播中处理整个页面，同时完成版面理解、单元格检测、文本识别和结构预测。这消除了误差传播问题，即上游的 OCR 错误层层传递，演变为下游的结构错误。\n合并单元格处理。跨列（colspan）和跨行（rowspan）检测是上一代产品最大的单一准确率瓶颈。Pulse Ultra 2 将单元格跨越作为原生输出建模，而不是在网格检测之后应用的后处理启发式规则。\n多语言 OCR。针对 CJK（中文、日文、韩文）、阿拉伯文/RTL 和西里尔文字重建了文本识别。我们的数据管线此前主要使用拉丁文字文档训练。Pulse Ultra 2 使用涵盖 100 多种语言的多语言语料库训练。\n表格边界检测。改进了对多表格页面、无边框表格以及嵌入复杂版面的表格的处理。这是架构与数据改进的综合成果。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Introducing Pulse Ultra 2 | Pulse（2026-03-31）",
+      "url": "https://www.runpulse.com/blog/introducing-pulse-ultra-2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Parse - Pulse API",
+      "url": "https://docs.runpulse.com/v2/parse",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Extract File - Pulse API v1 (model: pulse-ultra-2)",
+      "url": "https://docs.runpulse.com/v1/api-reference/endpoint/extract",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Files and limits - Pulse API",
+      "url": "https://docs.runpulse.com/v2/files",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Batch - Pulse API",
+      "url": "https://docs.runpulse.com/v2/batch",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SDKs - Pulse API",
+      "url": "https://docs.runpulse.com/v2/sdks",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Moving from V1 - Pulse API",
+      "url": "https://docs.runpulse.com/v2/moving-from-v1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing - Pulse API（按积分计费：Parse 每页 1 credit，未公布积分单价）",
+      "url": "https://docs.runpulse.com/v2/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

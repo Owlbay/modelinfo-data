@@ -1,0 +1,122 @@
+{
+  "id": "gliguard-llmguardrails-300m",
+  "object": "model",
+  "created": 1778544000,
+  "owned_by": "fastino",
+  "name": "GLiGuard LLM Guardrails",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 8192,
+    "input": 8192,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.15,
+      "output": 0.15,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-05-12",
+    "knowledge_cutoff": null,
+    "description": "A 300M-parameter safety model that evaluates prompts and responses across four moderation dimensions in a single pass. Competitive accuracy to guard models 23-90x its size.",
+    "docs": "https://fastino.ai/models/gliguard",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-12-04",
+      "replacement": [
+        "GLiNER2",
+        "GLiNER 2.5",
+        "gliner-2.5-decide",
+        "glide"
+      ],
+      "source": "https://docs.fastino.ai/changelog"
+    }
+  },
+  "providers": [
+    {
+      "id": "fastino",
+      "model": "fastino/gliguard-LLMGuardrails-300M",
+      "base_url": "https://api.fastino.ai",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "fastino/gliguard-LLMGuardrails-300M"
+  ],
+  "translations": {
+    "zh": {
+      "description": "一款 3 亿参数的安全模型，单次推理即可从四个审核维度评估提示词和回复。准确率可与规模为其 23 至 90 倍的护栏模型相媲美。"
+    }
+  },
+  "sources": [
+    {
+      "title": "GLiGuard: Open-Source LLM Guardrails Model | Fastino Labs",
+      "url": "https://fastino.ai/models/gliguard",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog（2026-12-04：Base-model inference retired for decoder, GLiGuard and PII models）| Fastino API Docs",
+      "url": "https://docs.fastino.ai/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model catalog（2026-11-16 存档，下线前：8,192 tokens，$0.15 / $0.15）| Fastino API Docs",
+      "url": "https://web.archive.org/web/20261116035456/https://docs.fastino.ai/concepts/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model catalog（Encoders：仍可训练，full、lora）| Fastino API Docs",
+      "url": "https://docs.fastino.ai/concepts/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Fastino 官方公开接口 GET /v1/base-models（fastino/gliguard-LLMGuardrails-300M：context_window 8192，is_chat_model true，supports_inference false，training_types full、lora）",
+      "url": "https://api.fastino.ai/v1/base-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Fastino OpenAPI（servers https://api.fastino.ai；POST /v1/chat/completions；is_chat_model 定义；缓存价等于输入价表示未单独定价）",
+      "url": "https://docs.fastino.ai/openapi.json",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Authentication（OpenAI- and Anthropic-compatible SDKs）| Fastino API Docs",
+      "url": "https://docs.fastino.ai/authentication",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GLiGuard: 16x Faster Safety Moderation with a Small Language Model（2026-05-12）| Fastino Labs",
+      "url": "https://fastino.ai/blog/gliguard-16x-faster-safety-moderation-with-a-small-language-model",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

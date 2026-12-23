@@ -1,0 +1,96 @@
+{
+  "id": "landmark-1",
+  "object": "model",
+  "created": 1797465600,
+  "owned_by": "landbase",
+  "name": "Landmark-1",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": 131072,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text",
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.042,
+      "output": 0,
+      "cache_read": 0,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-17",
+    "knowledge_cutoff": null,
+    "description": "Today, we are introducing Landmark-1, the first System One model purpose-built for structured extraction.\nGiven a document, a set of questions expressed in natural language, and a user-defined schema, Landmark finds the requested information and organizes it into the specified structure in a single call, without generating a single token of text.",
+    "docs": "https://landmark.landbase.com/model",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "landbase",
+      "model": "landmark-1",
+      "base_url": "https://api.landbase.com/inference",
+      "endpoints": {
+        "systemone": "POST /extractions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "今天，我们推出 Landmark-1，这是首个专为结构化抽取打造的 System One 模型。\n给定一份文档、一组用自然语言表达的问题以及用户定义的模式，Landmark 会在一次调用中找到所请求的信息，并将其组织成指定的结构，而不生成任何一个文本 token。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Introducing Landmark, the System One extraction model（Dec 17, 2026）",
+      "url": "https://landmark.landbase.com/model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API reference（模型 ID、Base URL、输入上限 131,072 tokens、缓存输入）| Landmark",
+      "url": "https://landmark.landbase.com/docs/reference/api.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Endpoints（POST /extractions）| Landmark",
+      "url": "https://landmark.landbase.com/docs/reference/endpoints.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Landmark pricing: $0.042 per million input tokens（输出免费，缓存输入不计费）",
+      "url": "https://landmark.landbase.com/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Extraction fields and typed answers | Landmark",
+      "url": "https://landmark.landbase.com/docs/reference/extraction-fields.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "drex-max-finance",
+  "object": "model",
+  "created": 1793491200,
+  "owned_by": "nace-ai",
+  "name": "Drex Max Finance",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": [
+      "nace-sdk"
+    ]
+  },
+  "limits": {
+    "context": 262144,
+    "input": 262144,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.03,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-11-01",
+    "knowledge_cutoff": null,
+    "description": "Today we're releasing Drex for Finance, a version of Drex Max trained further on financial decisions. You send it a case, such as a transaction, an invoice, a support message or a filing excerpt, with the questions you want answered and the options for each. It picks an option and tells you how sure it is. It can only answer with the options you list, so it can't make up an answer.",
+    "docs": "https://www.nace.ai/blog/introducing-drex-for-finance",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-12-05",
+      "replacement": [
+        "drex-max-v2"
+      ],
+      "source": "https://console.nace.ai/docs/drex/reference/models"
+    }
+  },
+  "providers": [
+    {
+      "id": "nace-ai",
+      "model": "drex-max-finance",
+      "base_url": "https://console.nace.ai",
+      "endpoints": {
+        "systemone": "POST /v1/systemone"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "今天我们发布 Drex for Finance，这是在金融决策上进一步训练的 Drex Max 版本。你向它发送一个案例，例如一笔交易、一张发票、一条客服消息或一段申报文件摘录，并附上你想得到回答的问题以及每个问题的选项。它会选出一个选项，并告诉你它有多大把握。它只能用你列出的选项作答，因此无法编造答案。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Introducing Drex for Finance（Drex Max Finance 的发布博文）",
+      "url": "https://www.nace.ai/blog/introducing-drex-for-finance",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Drex Docs（模型 ID、发布日、价格、输入上限，以及已停用模型的停用日期与接替模型 drex-max-v2）",
+      "url": "https://console.nace.ai/docs/drex/reference/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "List models | Drex API Reference（各模型 ID 的 release_date 与停用日期）",
+      "url": "https://console.nace.ai/docs/drex/api-reference/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Drex Max | Drex Docs（存档 2026-11-12：Drex Max v1.1 与 Drex Max Finance 的介绍、图像输入与输入上限；原网址 https://console.nace.ai/docs/drex/guides/drex-max）",
+      "url": "https://web.archive.org/web/20261112075039/https://console.nace.ai/docs/drex/guides/drex-max",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Drex Docs（存档 2026-11-21：drex-max-v1.1、drex-max-finance、drex-v2.0 停用前均为 $0.03，发布日与输入上限；原网址 https://console.nace.ai/docs/drex/reference/models）",
+      "url": "https://web.archive.org/web/20261121130953/https://console.nace.ai/docs/drex/reference/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Drex Docs（存档 2026-12-11：drex-max-v1.2 $0.04、drex-max-finance $0.03；原网址 https://console.nace.ai/docs/drex/reference/pricing）",
+      "url": "https://web.archive.org/web/20261211073749/https://console.nace.ai/docs/drex/reference/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Oh My Pi | Drex Docs（omp 列出的 drex-max-v1.1、drex-max-finance、drex-v2.0 上下文 262K 与图像支持）",
+      "url": "https://console.nace.ai/docs/integrations/oh-my-pi",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Evaluate questions | Drex API Reference（POST /v1/systemone）",
+      "url": "https://console.nace.ai/docs/drex/api-reference/systemone",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK | Nace Docs（nace-sdk）",
+      "url": "https://console.nace.ai/docs/developer-tools/python",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

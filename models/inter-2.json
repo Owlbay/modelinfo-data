@@ -1,0 +1,115 @@
+{
+  "id": "inter-2",
+  "object": "model",
+  "created": 1790121600,
+  "owned_by": "interhuman",
+  "name": "Inter-2",
+  "api": {
+    "types": [
+      "video",
+      "realtime"
+    ],
+    "sdk": [
+      "@interhumanai/sdk",
+      "interhumanai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "text",
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-09-23",
+    "knowledge_cutoff": null,
+    "description": "AI has learned to understand our words, but words have never been the whole story. The way someone hesitates, the confidence behind a statement, a change in engagement or a moment of uncertainty all give us information that we naturally use when trying to understand another person. Inter-2 brings these social signals into AI in real time, making more of the information contained in a conversation available while it is still happening.",
+    "docs": "https://www.interhuman.ai/inter-2",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "interhuman",
+      "model": "inter-2",
+      "base_url": "https://api.interhuman.ai",
+      "endpoints": {
+        "video": "POST /v2/upload/analyze"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "interhuman",
+      "model": "inter-2",
+      "base_url": "wss://api.interhuman.ai",
+      "endpoints": {
+        "realtime": "WS /v2/stream/analyze"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "AI 已经学会理解我们的话语，但话语从来不是全部。一个人犹豫的方式、一句话背后的信心、投入程度的变化或片刻的不确定，都给了我们信息，而我们在试图理解另一个人时会自然而然地用到这些信息。Inter-2 将这些社交信号实时带入 AI，让对话中包含的更多信息在对话仍在进行时就可供使用。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Interhuman AI — Inter-2",
+      "url": "https://www.interhuman.ai/inter-2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Interhuman AI blog — Introducing Inter-2: Social Intelligence in Real Time, published 2026-09-23",
+      "url": "https://www.interhuman.ai/blog/how-we-trained-inter-2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Interhuman Docs — Overview (models served by the API)",
+      "url": "https://docs.interhuman.ai/api-reference/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Interhuman API reference — POST /v2/upload/analyze",
+      "url": "https://docs.interhuman.ai/api-reference/upload-analyze",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Interhuman API reference — WS /v2/stream/analyze",
+      "url": "https://docs.interhuman.ai/api-reference/stream-analyze",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Interhuman AI — Pricing (credits per second, no fixed currency rate per credit)",
+      "url": "https://www.interhuman.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Interhuman Docs — TypeScript SDK",
+      "url": "https://docs.interhuman.ai/sdk-reference/typescript-sdk",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Interhuman Docs — Python SDK",
+      "url": "https://docs.interhuman.ai/sdk-reference/python-sdk",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "boomerang-2023-q3",
+  "object": "model",
+  "created": 1695686400,
+  "owned_by": "vectara",
+  "name": "Boomerang",
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": [
+      "vectara"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2023-09-26",
+    "knowledge_cutoff": null,
+    "description": "Boomerang is Vectara's embedding model for retrieval. When you create a corpus without specifying encoder_name or encoder_id, Vectara uses the default encoder, boomerang-2023-q3.",
+    "docs": "https://docs.vectara.com/docs/platform-architecture/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "vectara",
+      "model": "boomerang-2023-q3",
+      "base_url": "https://api.vectara.io",
+      "endpoints": {},
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Boomerang 是 Vectara 用于检索的向量模型。创建语料库时如果没有指定 encoder_name 或 encoder_id，Vectara 会使用默认编码器 boomerang-2023-q3。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models | Vectara Docs",
+      "url": "https://docs.vectara.com/docs/platform-architecture/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Boomerang – Vectara’s New and Improved Retrieval Model (2023-09-26)",
+      "url": "https://www.vectara.com/blog/introducing-boomerang-vectaras-new-and-improved-retrieval-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Vectara REST API v2 OpenAPI — POST /v2/corpora encoder_name",
+      "url": "https://docs.vectara.com/vectara-oas-v2.yaml",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Quickstart | Vectara Docs (base URL, Python SDK)",
+      "url": "https://docs.vectara.com/docs/quickstart",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "schematron-8b",
+  "object": "model",
+  "created": 1757376000,
+  "owned_by": "inference-net",
+  "name": "Schematron 8B",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 128000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.04,
+      "output": 0.1,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "structured_output",
+    "streaming",
+    "batch"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-09-09",
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://web.archive.org/web/20260416051046/https://inference.net/models/schematron-8b/",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "schematron-v2-small"
+      ],
+      "source": "https://inference.net/docs/api/models/schematron/"
+    }
+  },
+  "providers": [
+    {
+      "id": "inference-net",
+      "model": "inference-net/schematron-8b",
+      "base_url": "https://api.inference.net/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {},
+  "sources": [
+    {
+      "title": "存档：Schematron 8B | AI Models | Inference.net（写明上下文 125K，正文写 128K，即 125×1024 = 128,000 Token；原网址 https://inference.net/models/schematron-8b/）",
+      "url": "https://web.archive.org/web/20260416051046/https://inference.net/models/schematron-8b/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Schematron | Inference.net Documentation",
+      "url": "https://inference.net/docs/api/models/schematron/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Schematron: An LLM trained for HTML -> JSON at scale | Inference.net Blog",
+      "url": "https://inference.net/blog/schematron/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Schematron 8B 已由 V2 取代的提示 | Inference.net（原网址 https://inference.net/models/schematron-8b/）",
+      "url": "https://web.archive.org/web/20260715104918/https://inference.net/models/schematron-8b/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

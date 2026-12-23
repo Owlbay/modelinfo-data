@@ -1,0 +1,118 @@
+{
+  "id": "mist-extract-1.0",
+  "object": "model",
+  "created": 1792195200,
+  "owned_by": "olaverse",
+  "name": "MIST-Extract-1.0",
+  "api": {
+    "types": [
+      "chat",
+      "ocr"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.8,
+      "output": 4,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "structured_output",
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-17",
+    "knowledge_cutoff": null,
+    "description": "MIST-Extract-1.0 turns a document into structured data. Give it a JSON template and a document as text, a photo or scan, or both, and it fills in the template, telling you how likely each value is to be right. It is a 4B model built for the everyday documents of African businesses and their customers, in English and African languages.",
+    "docs": "https://www.olaverselab.com/MIST-Extract-1.0",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "olaverse",
+      "model": "mist-extract-1.0",
+      "base_url": "https://api.olaverselab.com",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "ocr": "POST /v1/extract"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "olaverse/mist-extract-1.0"
+  ],
+  "translations": {
+    "zh": {
+      "description": "MIST-Extract-1.0 把文档转换为结构化数据。给它一个 JSON 模板和一份文档（文本、照片或扫描件，或两者兼有），它会填好模板，并告诉你每个值正确的可能性有多大。它是一个 4B 模型，专为非洲企业及其客户的日常文档打造，支持英语和非洲语言。"
+    }
+  },
+  "sources": [
+    {
+      "title": "MIST-Extract-1.0, Document extraction | Olaverse Lab",
+      "url": "https://www.olaverselab.com/MIST-Extract-1.0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Document extraction | Olaverse Lab Docs（文档与答案共用 131,072 token 上下文）",
+      "url": "https://docs.olaverselab.com/api/extraction/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Use with OpenAI and OpenRouter clients | Olaverse Lab Docs（/v1/chat/completions、/v1/systemone、流式）",
+      "url": "https://docs.olaverselab.com/get-started/compatibility/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model catalog | Olaverse Lab Docs",
+      "url": "https://docs.olaverselab.com/reference/models/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Olaverse Lab Docs",
+      "url": "https://docs.olaverselab.com/reference/billing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Inference API | Olaverse Lab Docs（base URL、端点；模型 ID 也可写作 olaverse/<name>）",
+      "url": "https://docs.olaverselab.com/api/overview/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GET /v1/models（官方公开模型列表：ID、端点、状态、价格）| Olaverse API",
+      "url": "https://api.olaverselab.com/v1/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "MIST-Extract 1.0: document extraction built for African documents（2026-10-17）| Olaverse Lab",
+      "url": "https://www.olaverselab.com/blog/mist-extract-1-0-document-extraction-built-for-african-documents",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "kanon-2-embedder",
+  "object": "model",
+  "created": 1760572800,
+  "owned_by": "isaacus",
+  "name": "Kanon 2 Embedder",
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": [
+      "isaacus"
+    ]
+  },
+  "limits": {
+    "context": 16384,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.35,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2025-10-16",
+    "knowledge_cutoff": null,
+    "description": "The predecessor of Kanon 2.5 Embedder.",
+    "docs": "https://isaacus.com/docs/models/introduction#embedding",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "isaacus",
+      "model": "kanon-2-embedder",
+      "base_url": "https://api.isaacus.com/v1",
+      "endpoints": {
+        "embeddings": "POST /embeddings"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Kanon 2.5 Embedder 的前代模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models | Isaacus Docs",
+      "url": "https://isaacus.com/docs/models/introduction#embedding",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Isaacus",
+      "url": "https://isaacus.com/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Embedding API reference | Isaacus Docs",
+      "url": "https://isaacus.com/docs/api-reference/embeddings/embedding",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Making requests（base URL、端点与 SDK） | Isaacus Docs",
+      "url": "https://isaacus.com/docs/api-reference/making-requests",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Kanon 2 Embedder（16 Oct 2025） | Isaacus",
+      "url": "https://isaacus.com/blog/introducing-kanon-2-embedder",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

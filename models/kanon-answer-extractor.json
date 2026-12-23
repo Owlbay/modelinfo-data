@@ -1,0 +1,96 @@
+{
+  "id": "kanon-answer-extractor",
+  "object": "model",
+  "created": 1746748800,
+  "owned_by": "isaacus",
+  "name": "Kanon Answer Extractor",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": [
+      "isaacus"
+    ]
+  },
+  "limits": {
+    "context": 512,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text",
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 1.5,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2025-05-09",
+    "knowledge_cutoff": null,
+    "description": "Our flagship answer extractor, designed to balance precision with throughput.",
+    "docs": "https://isaacus.com/docs/models/introduction#extractive-question-answering",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "isaacus",
+      "model": "kanon-answer-extractor",
+      "base_url": "https://api.isaacus.com/v1",
+      "endpoints": {
+        "generate": "POST /extractions/qa"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "我们的旗舰答案抽取模型，旨在兼顾精度与吞吐量。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models | Isaacus Docs",
+      "url": "https://isaacus.com/docs/models/introduction#extractive-question-answering",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Isaacus",
+      "url": "https://isaacus.com/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Extractive question answering API reference | Isaacus Docs",
+      "url": "https://isaacus.com/docs/api-reference/extractions/extractive-question-answering",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Making requests（base URL、端点与 SDK） | Isaacus Docs",
+      "url": "https://isaacus.com/docs/api-reference/making-requests",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing benchmark-breaking legal information extraction models（9 May 2025） | Isaacus",
+      "url": "https://isaacus.com/blog/introducing-benchmark-breaking-legal-information-extraction-models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

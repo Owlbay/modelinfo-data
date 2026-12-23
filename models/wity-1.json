@@ -1,0 +1,131 @@
+{
+  "id": "wity-1",
+  "object": "model",
+  "created": 1791331200,
+  "owned_by": "alphanimble",
+  "name": "Wity-1",
+  "api": {
+    "types": [
+      "systemone",
+      "generate"
+    ],
+    "sdk": [
+      "wity-sdk",
+      "wity-ai-provider"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": 100
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text",
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.042,
+      "output": 0.042,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "structured_output"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-07",
+    "knowledge_cutoff": null,
+    "description": "System 1 thinking is fast and intuitive; System 2 is slow and deliberate. A System 1.5 model moves between the two: it answers most questions in a single fast pass and thinks only when a question needs it, and either way it returns a typed decision. Wity is the first System 1.5 model, built for decisions inside software.",
+    "docs": "https://wity.alphanimble.com/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "alphanimble",
+      "model": "wity-1",
+      "base_url": "https://api.wity.alphanimble.com",
+      "endpoints": {
+        "systemone": "POST /v1/systemone",
+        "generate": "POST /v1/generate"
+      },
+      "reasoning_param": "reasoning",
+      "reasoning_params": {
+        "systemone": "reasoning",
+        "generate": null
+      }
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "系统 1 思维快速而直觉；系统 2 缓慢而审慎。System 1.5 模型在两者之间切换：它用一次快速处理回答大多数问题，只在问题需要时才思考，无论哪种方式都返回类型化的决策。Wity 是首个 System 1.5 模型，为软件内部的决策而打造。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Wity: the first System 1.5 model for typed AI decisions",
+      "url": "https://wity.alphanimble.com/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Wity: guide for AI agents and developers（接口、字段、generate 的 JSON Schema、输出上限 100 tokens、计费）",
+      "url": "https://wity.alphanimble.com/llms-full.txt",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Decide: POST /v1/systemone | Wity Docs",
+      "url": "https://wity.alphanimble.com/docs/api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Errors, limits & billing | Wity Docs",
+      "url": "https://wity.alphanimble.com/docs/limits",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Reasoning & auto mode | Wity Docs",
+      "url": "https://wity.alphanimble.com/docs/reasoning",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Images | Wity Docs",
+      "url": "https://wity.alphanimble.com/docs/images",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Wity, the First System 1.5 Model（7 October 2026）| Wity",
+      "url": "https://wity.alphanimble.com/blog/introducing-wity",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK（wity-sdk）| Wity Docs",
+      "url": "https://wity.alphanimble.com/docs/sdks/python",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "TypeScript SDK（wity-sdk）| Wity Docs",
+      "url": "https://wity.alphanimble.com/docs/sdks/typescript",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Vercel AI SDK（wity-ai-provider）| Wity Docs",
+      "url": "https://wity.alphanimble.com/docs/integrations/vercel-ai-sdk",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

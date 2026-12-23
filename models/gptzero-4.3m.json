@@ -1,0 +1,82 @@
+{
+  "id": "gptzero-4.3m",
+  "object": "model",
+  "created": 1797465600,
+  "owned_by": "gptzero",
+  "name": "GPTZero 4.3m",
+  "api": {
+    "types": [
+      "moderation"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "document"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-17",
+    "knowledge_cutoff": null,
+    "description": "Improved sentence-splitting for more accurate sentence boundaries",
+    "docs": "https://gptzero.me/news/ai-detection-model-api-updates",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "gptzero",
+      "model": "2026-12-16-multilingual",
+      "base_url": "https://api.gptzero.me",
+      "endpoints": {
+        "moderation": "POST /v2/predict/text"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "2026-12-16-multilingual"
+  ],
+  "translations": {
+    "zh": {
+      "description": "改进了句子切分，句子边界更准确"
+    }
+  },
+  "sources": [
+    {
+      "title": "GPTZero Release Notes: AI Detection Model & API Updates",
+      "url": "https://gptzero.me/news/ai-detection-model-api-updates",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Detect AI in text | GPTZero API Docs",
+      "url": "https://docs.gptzero.me/api-reference/POST/v2/predict/text.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Detect AI in files | GPTZero API Docs",
+      "url": "https://docs.gptzero.me/api-reference/POST/v2/predict/files.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "How are credits used calculated? | GPTZero Support Center（按积分计费：每词 1 credit）",
+      "url": "https://support.gptzero.me/articles/8011707113-how-are-credits-used-calculated",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

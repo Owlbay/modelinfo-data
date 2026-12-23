@@ -1,0 +1,96 @@
+{
+  "id": "composo-align-20251111",
+  "object": "model",
+  "created": null,
+  "owned_by": "composo",
+  "name": "Composo Align 20251111",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": [
+      "composo"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text",
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Expert-level Agent evaluation for production confidence\nOur flagship model for when accuracy matters most\n5-15 second response time\n90%+ agreement with domain experts on real-world evaluation tasks (vs ~70% for LLM-as-judge)\nDetailed evidence based explanations\nOptimized for evaluating complex Agentic applications end-to-end",
+    "docs": "https://docs.composo.ai/documentation/getting-started/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "composo",
+      "model": "align-20251111",
+      "base_url": "https://platform.composo.ai",
+      "endpoints": {
+        "generate": "POST /api/v1/evals/reward"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "composo",
+      "model": "align-20251111",
+      "base_url": "https://us.platform.composo.ai",
+      "endpoints": {
+        "generate": "POST /api/v1/evals/reward"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "专家级智能体评估，让你对生产环境充满信心\n我们的旗舰模型，适用于准确性最为重要的场景\n5-15 秒响应时间\n在真实世界评估任务中与领域专家的一致率达 90% 以上（LLM 作为评审约为 70%）\n基于证据的详细解释\n针对复杂智能体应用的端到端评估进行了优化"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models（align-20251111：Context Window 350K tokens，Current stable version）| Composo Docs",
+      "url": "https://docs.composo.ai/documentation/getting-started/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Reward（POST /api/v1/evals/reward，model_core 参数，返回 score 与 explanation）| Composo Docs",
+      "url": "https://docs.composo.ai/api-reference/evals/reward",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Regions & Data Residency（EU 与 US 的 API base URL）| Composo Docs",
+      "url": "https://docs.composo.ai/documentation/getting-started/regions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Composo（Python SDK，model_core 参数）| Composo Docs",
+      "url": "https://docs.composo.ai/python-sdk-reference/composo-client",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Credits（按积分计费，未公布积分单价）| Composo Docs",
+      "url": "https://docs.composo.ai/documentation/billing/credits",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

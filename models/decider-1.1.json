@@ -1,0 +1,93 @@
+{
+  "id": "decider-1.1",
+  "object": "model",
+  "created": 1794182400,
+  "owned_by": "meragpt",
+  "name": "Decider 1.1",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": [
+      "typesafe-sdk"
+    ]
+  },
+  "limits": {
+    "context": 32768,
+    "input": 32768,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.04,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-09",
+    "knowledge_cutoff": null,
+    "description": "Give it a piece of state — a support conversation, an alert, an invoice, an agent trace, a screenshot or a receipt — and a set of typed questions about it. Every question comes back as a probability distribution: yes or no, a choice between up to 255 labels, or a score on a rubric. Each question is read on its own, so adding one never moves the answers to the others, and it says \"I don't know\" when you offer that and the state does not support an answer. It speaks the System One schema, so the typesafe-sdk works against it by changing its base URL.",
+    "docs": "https://meragpt.com/models/decider-1",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "meragpt",
+      "model": "decider-1.1",
+      "base_url": "https://meragpt.com/v1",
+      "endpoints": {
+        "systemone": "POST /systemone"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "decider-1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "给它一份状态——一段客服对话、一条告警、一张发票、一段智能体轨迹、一张截图或一张收据——以及一组关于它的类型化问题。每个问题都会以概率分布的形式返回：是或否、在最多 255 个标签中做选择，或按评分标准打分。每个问题都是单独读取的，因此增加一个问题绝不会改变其他问题的答案；当你提供“我不知道”这一选项而状态又不足以支持答案时，它会回答“我不知道”。它使用 System One schema，因此只需更改 base URL，typesafe-sdk 就能与它配合使用。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Decider 1.1（decider-1：规格与价格）| meraGPT",
+      "url": "https://meragpt.com/models/decider-1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models（上下文、价格、单次请求上限）| meraGPT Docs",
+      "url": "https://meragpt.com/docs/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Decider（POST /v1/systemone，decider-1 指向最新 1.x，decider-1.1 指定版本）| meraGPT Docs",
+      "url": "https://meragpt.com/docs/decider",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Decider 1.1: it reads images and knows when it does not know, at the same price（November 9, 2026）| meraGPT Blog",
+      "url": "https://meragpt.com/blog/introducing-decider-1-1",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "dpt-1",
+  "object": "model",
+  "created": null,
+  "owned_by": "landing-ai",
+  "name": "DPT-1",
+  "api": {
+    "types": [
+      "ocr"
+    ],
+    "sdk": [
+      "landingai-ade"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image",
+      "document"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "page",
+      "input": 0.03,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "DPT-1 was the original Document Pre-Trained Transformer (DPT) model for Agentic Document Extraction. It powered basic document parsing and was the only model available when Agentic Document Extraction launched.\n\nDPT-1 has been replaced by DPT-2, which builds on DPT-1 and adds support for complex tables, additional chunk types (such as logos, barcodes, and signatures), and improved layout detection.",
+    "docs": "https://docs.landing.ai/ade/ade-overview-legacy",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "dpt-3-pro",
+        "dpt-2"
+      ],
+      "source": "https://docs.landing.ai/ade/ade-overview-legacy"
+    }
+  },
+  "providers": [
+    {
+      "id": "landing-ai",
+      "model": "dpt-1",
+      "base_url": "https://api.va.landing.ai",
+      "endpoints": {
+        "ocr": "POST /v1/ade/parse"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "dpt-1-latest",
+    "dpt-1-20250615"
+  ],
+  "translations": {
+    "zh": {
+      "description": "DPT-1 是 Agentic Document Extraction 最初的文档预训练 Transformer（DPT）模型。它支撑基础的文档解析，也是 Agentic Document Extraction 发布时唯一可用的模型。\n\nDPT-1 已被 DPT-2 取代，后者在 DPT-1 的基础上增加了对复杂表格、更多区块类型（如徽标、条形码和签名）的支持，并改进了版面检测。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Legacy ADE Features | LandingAI Docs（Requests that use the legacy endpoint or a deprecated model return an error）",
+      "url": "https://docs.landing.ai/ade/ade-overview-legacy",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog (ADE Gen1) | LandingAI Docs（DPT-1 Will Be Deprecated on March 31, 2026）",
+      "url": "https://docs.landing.ai/ade/ade-changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Parsing Model Versions | LandingAI Docs",
+      "url": "https://docs.landing.ai/ade/ade-parse-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Migration Guide | LandingAI Docs",
+      "url": "https://docs.landing.ai/dpt3/migration-guide",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Plans & Billing | LandingAI Docs（On the Explore and Team plans, a credit costs $0.01）（original pricing of parsing costing $0.03 per page）",
+      "url": "https://docs.landing.ai/ade/ade-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Credit Consumption (ADE Gen1) | LandingAI Docs",
+      "url": "https://docs.landing.ai/ade/ade-credit-consumption",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Supported File Types (ADE Gen1) | LandingAI Docs",
+      "url": "https://docs.landing.ai/ade/ade-file-types",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ADE Parse (Gen1) API reference | LandingAI Docs",
+      "url": "https://docs.landing.ai/api-reference/tools/ade-parse",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

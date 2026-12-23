@@ -1,0 +1,87 @@
+{
+  "id": "drex-max-box",
+  "object": "model",
+  "created": null,
+  "owned_by": "nace-ai",
+  "name": "Box",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": [
+      "nace-sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": 32768,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text",
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.04,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Locate finds answer spans in text. Box finds answer regions in one page image. Each request carries one instruction, and the endpoint selects its model.",
+    "docs": "https://console.nace.ai/docs/drex/guides/locate-and-box",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "nace-ai",
+      "model": "drex-max-box",
+      "base_url": "https://console.nace.ai",
+      "endpoints": {
+        "generate": "POST /v1/box"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Locate 在文本中查找答案片段。Box 在一张页面图像中查找答案区域。每个请求携带一条指令，由端点选择其模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Locate and Box | Drex Docs（API id drex-max-locate、drex-max-box，编码输入上限 32,768 token，每百万输入 token $0.04，输出不另收费）",
+      "url": "https://console.nace.ai/docs/drex/guides/locate-and-box",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Find answer boxes in a page image | Drex API Reference（POST /v1/box，响应 model 为 drex-max-box，返回坐标与分数）",
+      "url": "https://console.nace.ai/docs/drex/api-reference/box",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK | Nace Docs（nace-sdk）",
+      "url": "https://console.nace.ai/docs/developer-tools/python",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

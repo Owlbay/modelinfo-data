@@ -1,0 +1,93 @@
+{
+  "id": "copyleaks-ai-video-1-pro",
+  "object": "model",
+  "created": 1780185600,
+  "owned_by": "copyleaks",
+  "name": "AI Video 1 Pro",
+  "api": {
+    "types": [
+      "moderation"
+    ],
+    "sdk": [
+      "copyleaks"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-05-31",
+    "knowledge_cutoff": null,
+    "description": "Submit a video URL for AI-generated content detection. The endpoint is asynchronous - it returns 201 Created immediately, and the detection results are delivered to your webhook URL once processing is complete.",
+    "docs": "https://docs.copyleaks.com/reference/actions/ai-video-detector/submit",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "copyleaks",
+      "model": "ai-video-1-pro",
+      "base_url": "https://api.copyleaks.com",
+      "endpoints": {
+        "moderation": "POST /v1/ai-video-detector/{scanId}/submit"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "ai-video-1-pro"
+  ],
+  "translations": {
+    "zh": {
+      "description": "提交视频 URL 以检测 AI 生成的内容。该端点是异步的：立即返回 201 Created，处理完成后检测结果会发送到您的 webhook URL。"
+    }
+  },
+  "sources": [
+    {
+      "title": "AI Video and Speech Detector - Copyleaks API Docs（每秒 1 credit）",
+      "url": "https://docs.copyleaks.com/reference/actions/ai-video-detector/submit",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "AI Video and Speech Detector API - Copyleaks API Docs",
+      "url": "https://docs.copyleaks.com/concepts/products/ai-video-and-speech-detector-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "What's New - Copyleaks API Docs（2026-05-31 AI Video Detection API Launch）",
+      "url": "https://docs.copyleaks.com/resources/updates/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：AI Video Detector（2026-06-17 快照，唯一模型为 ai-video-1-pro）| https://docs.copyleaks.com/reference/actions/ai-video-detector/submit",
+      "url": "https://web.archive.org/web/20260617232847/https://docs.copyleaks.com/reference/actions/ai-video-detector/submit/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK Quickstart - Copyleaks API Docs",
+      "url": "https://docs.copyleaks.com/resources/sdks/python",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "JavaScript SDK Quickstart - Copyleaks API Docs",
+      "url": "https://docs.copyleaks.com/resources/sdks/javascript",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

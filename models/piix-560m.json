@@ -1,0 +1,90 @@
+{
+  "id": "piix-560m",
+  "object": "model",
+  "created": null,
+  "owned_by": "tracer",
+  "name": "PIIX-560m",
+  "api": {
+    "types": [
+      "moderation"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": 8192,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.5,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "An open-weight model for masking private data.\nIt finds names, emails, account numbers, addresses and API keys in text and masks them. 13 languages. Runs on one GPU or a laptop.",
+    "docs": "https://tracerml.ai/research/piix/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tracer",
+      "model": "tracer/piix-560m",
+      "base_url": "https://app.tracerml.ai/v1",
+      "endpoints": {
+        "moderation": "POST /privacy/detect"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "tracer/piix-560m"
+  ],
+  "translations": {
+    "zh": {
+      "description": "一款用于遮蔽隐私数据的开放权重模型。\n它在文本中找出姓名、电子邮件、账号、地址和 API 密钥并将其遮蔽。支持 13 种语言。可在单块 GPU 或笔记本电脑上运行。"
+    }
+  },
+  "sources": [
+    {
+      "title": "PIIX-560m: An Open-Weight Model for Masking Private Data | Tracer",
+      "url": "https://tracerml.ai/research/piix/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API documentation（/v1/privacy/detect、/v1/privacy/redact、PIIX pricing、8,192 tokens 上限）· Tracer",
+      "url": "https://app.tracerml.ai/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Tracer model API OpenAPI schema",
+      "url": "https://app.tracerml.ai/docs/openapi.json",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Tracer model library — tracer/piix-560m 官方模型记录",
+      "url": "https://app.tracerml.ai/v1/sbrain/public/model-library/detail?model=tracer/piix-560m",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

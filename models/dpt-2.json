@@ -1,0 +1,108 @@
+{
+  "id": "dpt-2",
+  "object": "model",
+  "created": 1759190400,
+  "owned_by": "landing-ai",
+  "name": "DPT-2",
+  "api": {
+    "types": [
+      "ocr"
+    ],
+    "sdk": [
+      "landingai-ade"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image",
+      "document"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "page",
+      "input": 0.03,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2025-09-30",
+    "knowledge_cutoff": null,
+    "description": "DPT-2 was introduced in September 2025.\n\nIt builds upon an earlier model, and offers these advanced features:\n\n- Agentic Table Captioning: DPT-2 can parse large, complex, no-gridline, and merged-cell tables with unprecedented fidelity. Every cell is preserved, aligned, and made accessible—enabling cell-level grounding so you know exactly where values came from.\n- Refined Figure Captioning: Logos, seals, and small figures are now identified precisely and concisely, eliminating the noise of verbose descriptions.\n- Smarter Layout Detection: Fewer chunks are missed, even in messy scans. DPT-2 can even detect stamps inside tables and process them separately—critical for compliance workflows.\n- Expanded Chunk Ontology: Beyond text, tables, and figures, DPT-2 now recognizes attestation (signatures, stamps, seals), ID cards, logos, barcodes, and QR codes—ensuring all document elements are classified consistently. To learn more, go to Chunk Types.",
+    "docs": "https://docs.landing.ai/ade/ade-parse-models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "landing-ai",
+      "model": "dpt-2",
+      "base_url": "https://api.va.landing.ai",
+      "endpoints": {
+        "ocr": "POST /v1/ade/parse"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "dpt-2-latest",
+    "dpt-2-20260903",
+    "dpt-2-20260410",
+    "dpt-2-20260302",
+    "dpt-2-20251103",
+    "dpt-2-20250919"
+  ],
+  "translations": {
+    "zh": {
+      "description": "DPT-2 于 2025 年 9 月推出。\n\n它建立在早期模型的基础上，提供以下高级功能：\n\n- 智能体式表格描述：DPT-2 能以前所未有的保真度解析大型、复杂、无网格线以及含合并单元格的表格。每个单元格都得到保留、对齐并可访问——实现单元格级定位，让您准确知道各个值的来源。\n- 更精细的图形描述：徽标、印章和小图形现在能被准确而简洁地识别，消除冗长描述带来的噪声。\n- 更智能的版面检测：即使是杂乱的扫描件，漏检的区块也更少。DPT-2 甚至能检测表格内的图章并单独处理——这对合规工作流至关重要。\n- 扩展的区块本体：除文本、表格和图形外，DPT-2 现在还能识别证明标记（签名、图章、印章）、身份证件、徽标、条形码和二维码——确保所有文档元素都得到一致的分类。要了解更多信息，请参阅区块类型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Parsing Model Versions | LandingAI Docs",
+      "url": "https://docs.landing.ai/ade/ade-parse-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog (ADE Gen1) | LandingAI Docs（September 30, 2025: DPT Models）",
+      "url": "https://docs.landing.ai/ade/ade-changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Credit Consumption (ADE Gen1) | LandingAI Docs（Parsing: 3 credits/page）",
+      "url": "https://docs.landing.ai/ade/ade-credit-consumption",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Plans & Billing | LandingAI Docs（On the Explore and Team plans, a credit costs $0.01）",
+      "url": "https://docs.landing.ai/ade/ade-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Supported File Types (ADE Gen1) | LandingAI Docs",
+      "url": "https://docs.landing.ai/ade/ade-file-types",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ADE Parse (Gen1) API reference | LandingAI Docs",
+      "url": "https://docs.landing.ai/api-reference/tools/ade-parse",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

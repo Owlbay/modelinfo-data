@@ -1,0 +1,117 @@
+{
+  "id": "fastino-nemotron-3.5-lightning-healthcare",
+  "object": "model",
+  "created": 1786406400,
+  "owned_by": "fastino",
+  "name": "Fastino Nemotron 3.5 Lightning Healthcare",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 8192,
+    "input": 8192,
+    "output": 4096
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.5,
+      "output": 0.5,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-08-11",
+    "knowledge_cutoff": null,
+    "description": "Fastino-Nemotron-3.5-Lightning-Healthcare is built for clinical conversation quality, medical reasoning, and extracting medical concepts from unstructured text. Across eight healthcare benchmarks and two transfer evaluations, the fine-tuned model improves over the base model on every task, with gains ranging from 4.00 to 24.59 points. Three of the evaluations were blind, held out from the training loop entirely, and two were run on tasks the model was not explicitly taught during training. All of it came from a single autonomous run: the agent researched the tasks, built the training data, and searched the recipe space without a human running any experiment.",
+    "docs": "https://fastino.ai/blog/fastino-nemotron-3-5-lightning-finance-and-healthcare",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-12-04",
+      "replacement": [
+        "GLiNER2",
+        "GLiNER 2.5",
+        "gliner-2.5-decide",
+        "glide"
+      ],
+      "source": "https://docs.fastino.ai/changelog"
+    }
+  },
+  "providers": [
+    {
+      "id": "fastino",
+      "model": "fastino/Fastino-Nemotron-3.5-Lightning-Healthcare",
+      "base_url": "https://api.fastino.ai",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "fastino/Fastino-Nemotron-3.5-Lightning-Healthcare"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Fastino-Nemotron-3.5-Lightning-Healthcare 专为临床对话质量、医学推理以及从非结构化文本中提取医学概念而打造。在八项医疗基准测试和两项迁移评估中，微调后的模型在每项任务上都优于基础模型，提升幅度为 4.00 至 24.59 分。其中三项评估为盲测，完全不进入训练循环；另有两项是在训练期间未明确教过该模型的任务上进行的。这一切都来自一次自主运行：智能体研究任务、构建训练数据并搜索配方空间，全程没有人工运行任何实验。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Introducing Fastino-Nemotron-3.5-Lightning-Finance and Fastino-Nemotron-3.5-Lightning-Healthcare（2026-08-11）| Fastino Labs",
+      "url": "https://fastino.ai/blog/fastino-nemotron-3-5-lightning-finance-and-healthcare",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog（2026-12-04：Base-model inference retired for decoder, GLiGuard and PII models）| Fastino API Docs",
+      "url": "https://docs.fastino.ai/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model catalog（2026-11-16 存档，下线前：8,192 tokens，$0.50 / $0.50，inference only）| Fastino API Docs",
+      "url": "https://web.archive.org/web/20261116035456/https://docs.fastino.ai/concepts/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Fastino 官方公开接口 GET /v1/base-models（fastino/Fastino-Nemotron-3.5-Lightning-Healthcare：context_window 8192，max_output_tokens 4096，is_chat_model true，supports_inference false）",
+      "url": "https://api.fastino.ai/v1/base-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Fastino OpenAPI（servers https://api.fastino.ai；POST /v1/chat/completions；is_chat_model 定义；缓存价等于输入价表示未单独定价）",
+      "url": "https://docs.fastino.ai/openapi.json",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Authentication（OpenAI- and Anthropic-compatible SDKs）| Fastino API Docs",
+      "url": "https://docs.fastino.ai/authentication",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Our models（官方模型列表，含发布日期）| Fastino Labs",
+      "url": "https://fastino.ai/models/fastino-models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}
