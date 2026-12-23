@@ -4,6 +4,7 @@
   "created": null,
   "owned_by": "openai",
   "name": "GPT-4o Transcribe Diarize",
+  "category": "speech",
   "api": {
     "types": [
       "audio"
@@ -41,7 +42,11 @@
       "cache_write": null
     }
   ],
-  "features": [],
+  "features": [
+    "streaming",
+    "diarization",
+    "timestamps"
+  ],
   "info": {
     "status": "deprecated",
     "release_date": null,
@@ -80,7 +85,7 @@
     {
       "title": "GPT-4o Transcribe Diarize Model | OpenAI API",
       "url": "https://developers.openai.com/api/docs/models/gpt-4o-transcribe-diarize",
-      "retrieved_at": "2026-10-15"
+      "retrieved_at": "2026-12-22"
     },
     {
       "title": "Pricing | OpenAI API",
@@ -126,6 +131,11 @@
       "title": "Deprecations | OpenAI API",
       "url": "https://developers.openai.com/api/docs/deprecations",
       "retrieved_at": "2026-11-07"
+    },
+    {
+      "title": "File transcription | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/guides/speech-to-text",
+      "retrieved_at": "2026-12-22"
     }
   ]
 }

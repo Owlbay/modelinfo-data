@@ -4,6 +4,7 @@
   "created": 1776729600,
   "owned_by": "openai",
   "name": "GPT-Image-2",
+  "category": "image",
   "api": {
     "types": [
       "images",
@@ -44,7 +45,10 @@
     }
   ],
   "features": [
-    "batch"
+    "streaming",
+    "caching",
+    "batch",
+    "editing"
   ],
   "info": {
     "status": "deprecated",
@@ -87,12 +91,12 @@
     {
       "title": "GPT-Image-2 Model | OpenAI API",
       "url": "https://developers.openai.com/api/docs/models/gpt-image-2",
-      "retrieved_at": "2026-10-11"
+      "retrieved_at": "2026-12-22"
     },
     {
       "title": "Pricing | OpenAI API",
       "url": "https://developers.openai.com/api/docs/pricing",
-      "retrieved_at": "2026-10-11"
+      "retrieved_at": "2026-12-22"
     },
     {
       "title": "Models | OpenAI API",
@@ -148,6 +152,11 @@
       "title": "Deprecations | OpenAI API（Notice date Nov 10, 2026; shutdown date Feb 10, 2027: gpt-image-2, gpt-image-2-2026-04-21）",
       "url": "https://developers.openai.com/api/docs/deprecations",
       "retrieved_at": "2026-12-04"
+    },
+    {
+      "title": "Create image",
+      "url": "https://developers.openai.com/api/reference/resources/images/methods/generate",
+      "retrieved_at": "2026-12-22"
     }
   ]
 }
