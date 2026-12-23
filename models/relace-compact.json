@@ -1,0 +1,93 @@
+{
+  "id": "relace-compact",
+  "object": "model",
+  "created": 1783900800,
+  "owned_by": "relace",
+  "name": "Relace Compact",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.2,
+      "output": 0.2,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-07-13",
+    "knowledge_cutoff": null,
+    "description": "Compress an agent trace to only the important details.\n\nRelace Compact can process agent traces at >50k tok/s, enabling just-in-time compaction without interrupting the user experience.",
+    "docs": "https://docs.relace.ai/api-reference/compact/compact",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "relace",
+      "model": "relace-compact",
+      "base_url": "https://models.relace.ai",
+      "endpoints": {
+        "generate": "POST /v1/code/compact"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "将智能体轨迹压缩到只剩重要细节。\n\nRelace Compact 处理智能体轨迹的速度超过 50k tok/s，可在不打断用户体验的情况下实现即时压缩。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Compact Trace | Relace Docs（由接口路径决定模型，请求不含 model 参数）",
+      "url": "https://docs.relace.ai/api-reference/compact/compact",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Relace Compact: 50k TPS for 50% cost savings（2026-07-13；$0.20/million input、$0.20/million output tokens）| Relace Blog",
+      "url": "https://www.relace.ai/blog/compact",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Compact Quickstart | Relace Docs",
+      "url": "https://docs.relace.ai/docs/compact/quickstart",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introduction | Relace Docs（the route determines which model you are using）",
+      "url": "https://docs.relace.ai/api-reference/introduction",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Relace Pricing（2026-08-30，原网址 https://relace.ai/pricing；写明 relace-compact，输入 $0.20、输出 $0.20，现行价格页已不列）",
+      "url": "https://web.archive.org/web/20260830204317/https://relace.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

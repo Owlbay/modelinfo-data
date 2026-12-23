@@ -1,0 +1,98 @@
+{
+  "id": "celeris-1-decision",
+  "object": "model",
+  "created": 1791417600,
+  "owned_by": "celeris",
+  "name": "Celeris-1 Decision",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": [
+      "openai",
+      "typesafe-sdk"
+    ]
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text",
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.04,
+      "output": 0,
+      "cache_read": 0.04,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-08",
+    "knowledge_cutoff": null,
+    "description": "Celeris-1-decision is a diffusion language model built for typed decisions. It takes text, structured data, or images, answers the yes/no, choice, or score questions you define with a probability for each outcome, and returns a one-sentence explanation on request. On jev-bench and typed decisions it beats Perplexity pplx-decider-v1.1-27b, Inception Mercury Decide, Jev 1.13.0 and OpenAI gpt-6-luna on both accuracy and Brier score, scoring 80.0% on jev-bench, at a 67 ms median response and $0.04 per million input tokens with output free. It returns a reason with each response, so the decisions it makes can be checked by a person, thresholded by code, and audited later.",
+    "docs": "https://celeris.ai/celeris-1-decision",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "celeris",
+      "model": "celeris-1-decision",
+      "base_url": "https://inference.celeris.ai/celeris-1-decision/v1",
+      "endpoints": {
+        "systemone": "POST /systemone"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Celeris-1-decision 是一款为类型化决策打造的扩散语言模型。它接收文本、结构化数据或图像，回答你定义的是/否、选择或评分问题，为每个结果给出概率，并可按要求返回一句话解释。在 jev-bench 和类型化决策上，它的准确率与 Brier 分数均优于 Perplexity pplx-decider-v1.1-27b、Inception Mercury Decide、Jev 1.13.0 和 OpenAI gpt-6-luna，在 jev-bench 上得分 80.0%，中位响应时间 67 毫秒，每百万输入 token 0.04 美元，输出免费。它随每次响应返回理由，因此它做出的决策可以由人检查、由代码设定阈值，并在事后审计。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Celeris-1 Decision 发布博文（2026-10-08）",
+      "url": "https://celeris.ai/celeris-1-decision",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Celeris Decision 模型页存档（2026-10-09，原网址 https://celeris.ai/decisions；规格、输入与缓存输入价格）",
+      "url": "https://web.archive.org/web/20261009112346/https://celeris.ai/decisions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Celeris Docs 存档（2026-10-15，原网址 https://docs.celeris.ai/models.md；上下文窗口）",
+      "url": "https://web.archive.org/web/20261015002612/https://docs.celeris.ai/models.md?utm_source=benchlm&utm_medium=sponsored_content&utm_campaign=celeris_1_launch&utm_content=intro_model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Decisions | Celeris Docs 存档（2026-10-15，原网址 https://docs.celeris.ai/decisions；接口与 SDK）",
+      "url": "https://web.archive.org/web/20261015042827/https://docs.celeris.ai/decisions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Celeris-1.1 Decision（同一端点，由 model 字段选择版本）",
+      "url": "https://celeris.ai/celeris-1-1-decision",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

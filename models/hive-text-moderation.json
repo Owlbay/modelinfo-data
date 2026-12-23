@@ -1,0 +1,100 @@
+{
+  "id": "hive-text-moderation",
+  "object": "model",
+  "created": null,
+  "owned_by": "hive",
+  "name": "Text Moderation",
+  "api": {
+    "types": [
+      "moderation"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": 0.0005,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Hive's Text Moderation API helps you detect and classify harmful or unwanted content across more than 30 languages. From bullying and hate speech to explicit sexual content and child exploitation, our models analyze input text with deep learning and pattern-matching to provide granular classification and actionable metadata.",
+    "docs": "https://docs.thehive.ai/docs/text-moderation-playground",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "hive",
+      "model": "hive/text-moderation",
+      "base_url": "https://api.thehive.ai/api/v3",
+      "endpoints": {
+        "moderation": "POST /hive/text-moderation"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "hive",
+      "model": "deploy/text-moderation",
+      "base_url": "https://api-sf1-cdn.deploy.com/api/v1",
+      "endpoints": {
+        "moderation": "POST /deploy/text-moderation"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "hive/text-moderation",
+    "deploy/text-moderation"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Hive 的文本审核 API 可帮助你检测并分类 30 多种语言中的有害或不受欢迎的内容。从霸凌和仇恨言论，到露骨的色情内容和儿童剥削，我们的模型结合深度学习与模式匹配来分析输入文本，提供细粒度的分类和可据以采取行动的元数据。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Text Moderation Playground（Model Key: hive/text-moderation）| Hive Docs",
+      "url": "https://docs.thehive.ai/docs/text-moderation-playground",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text Moderation（deploy/text-moderation，$0.50 / 1000 requests）| Deploy",
+      "url": "https://deploy.com/models/deploy/text-moderation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing（Text Moderation 限 100 requests/day，更高额度另行联系销售）| Deploy",
+      "url": "https://deploy.com/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text Moderation - Overview | Hive Docs",
+      "url": "https://docs.thehive.ai/docs/classification-text",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

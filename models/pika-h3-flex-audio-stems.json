@@ -1,0 +1,86 @@
+{
+  "id": "pika-h3-flex-audio-stems",
+  "object": "model",
+  "created": null,
+  "owned_by": "pika",
+  "name": "Pika H3 Flex Audio Stems",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio",
+      "video"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.001,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Pika H3 Flex Audio Stems: split up to 120 seconds of audio or video into Dialogue, Music and Effect stems, returned as a ZIP of WAV files. Billed per output stem second.",
+    "docs": "https://dev.pika.art/models/pika/pika-h3-flex/audio-stems",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pika",
+      "model": "pika/pika-h3-flex/audio-stems",
+      "base_url": "https://api.dev.pika.art",
+      "endpoints": {
+        "audio": "POST /v1/media/pika/pika-h3-flex/audio-stems"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "pika/pika-h3-flex/audio-stems"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Pika H3 Flex Audio Stems：把最长 120 秒的音频或视频拆分为对白、音乐和音效音轨，以 WAV 文件的 ZIP 压缩包返回。按输出音轨的秒数计费。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Pika H3 Flex Audio Stems | Pika API",
+      "url": "https://dev.pika.art/models/pika/pika-h3-flex/audio-stems",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pika H3 Flex Audio Stems | Pika API（接口说明，含价格）",
+      "url": "https://dev.pika.art/llms/pika/pika-h3-flex/audio-stems",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Pika API",
+      "url": "https://dev.pika.art/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

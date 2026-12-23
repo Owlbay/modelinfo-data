@@ -1,0 +1,78 @@
+{
+  "id": "yating-asr-zh-tw-health",
+  "object": "model",
+  "created": null,
+  "owned_by": "yating",
+  "name": "Yating asr-zh-tw-health",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "TWD",
+      "unit": "hour",
+      "input": 144,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Use it when speakers speak Chinese and Taiwanese in the health domain.",
+    "docs": "https://developer.yating.tw/en-US/doc/asr-ASR%20Restful%20-%20audio%20file%20transcription",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "yating",
+      "model": "asr-zh-tw-health",
+      "base_url": "https://asr.api.yating.tw",
+      "endpoints": {
+        "audio": "POST /v1/transcriptions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "当说话者在健康领域说中文和台语时使用。"
+    }
+  },
+  "sources": [
+    {
+      "title": "ASR Restful - audio file transcription（Appendix: Model codes）| Yating Dev Console",
+      "url": "https://developer.yating.tw/en-US/doc/asr-ASR%20Restful%20-%20audio%20file%20transcription",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing（ASR - Audio File Recognition TWD 144 per audio hour；不含税）| Yating Dev Console",
+      "url": "https://developer.yating.tw/en-US/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

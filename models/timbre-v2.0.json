@@ -1,0 +1,103 @@
+{
+  "id": "timbre-v2.0",
+  "object": "model",
+  "created": null,
+  "owned_by": "gnani",
+  "name": "Timbre v2.0",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "gnani-vachana"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://web.archive.org/web/20260712031921/https://docs.gnani.ai/api/TTS/tts-inference",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "timbre-v2.5",
+        "timbre-v3.0"
+      ],
+      "source": "https://docs.gnani.ai/livekit/introduction"
+    }
+  },
+  "providers": [
+    {
+      "id": "gnani",
+      "model": "timbre-v2.0",
+      "base_url": "https://api.vachana.ai",
+      "endpoints": {
+        "audio": "POST /api/v1/tts/inference"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "gnani",
+      "model": "timbre-v2.0",
+      "base_url": "wss://api.vachana.ai",
+      "endpoints": {
+        "realtime": "WS /api/v1/tts"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "vachana-voice-v3"
+  ],
+  "translations": {},
+  "sources": [
+    {
+      "title": "Text-to-Speech (REST) | Gnani Docs（存档，2026-07-12，docs.gnani.ai/api/TTS/tts-inference；Gnani Timbre v2.0 API，当时 model 取值为 vachana-voice-v3）",
+      "url": "https://web.archive.org/web/20260712031921/https://docs.gnani.ai/api/TTS/tts-inference",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text-to-Speech (Realtime) | Gnani Docs（存档，2026-07-12，docs.gnani.ai/api/TTS/tts-websocket）",
+      "url": "https://web.archive.org/web/20260712021800id_/https://docs.gnani.ai/api/TTS/tts-websocket.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Available Voices | Gnani Docs（存档，2026-08-10，docs.gnani.ai/api/TTS/available-voices；Timbre v2.0 即将弃用）",
+      "url": "https://web.archive.org/web/20260810233409id_/https://docs.gnani.ai/api/TTS/available-voices.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LiveKit Plugin | Gnani AI Docs（timbre-v2.0 已由 Gnani API 下线，改用 timbre-v2.5 或 timbre-v3.0）",
+      "url": "https://docs.gnani.ai/livekit/introduction",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK — Text-to-Speech | Gnani AI Docs（timbre-v2.0 已下线）",
+      "url": "https://docs.gnani.ai/python-sdk/text-to-speech",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

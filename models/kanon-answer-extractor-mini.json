@@ -1,0 +1,101 @@
+{
+  "id": "kanon-answer-extractor-mini",
+  "object": "model",
+  "created": 1746748800,
+  "owned_by": "isaacus",
+  "name": "Kanon Answer Extractor Mini",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": [
+      "isaacus"
+    ]
+  },
+  "limits": {
+    "context": 512,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text",
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.75,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-05-09",
+    "knowledge_cutoff": null,
+    "description": "A lighter version of the Kanon Answer Extractor, designed to maximize throughput and cost-efficiency.",
+    "docs": "https://web.archive.org/web/20260310092631/https://docs.isaacus.com/models/introduction",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "isaacus",
+      "model": "kanon-answer-extractor-mini",
+      "base_url": "https://api.isaacus.com/v1",
+      "endpoints": {
+        "generate": "POST /extractions/qa"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Kanon Answer Extractor 的轻量版本，旨在最大化吞吐量和成本效益。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models | Isaacus Docs（存档，2026-03-10）",
+      "url": "https://web.archive.org/web/20260310092631/https://docs.isaacus.com/models/introduction",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Prices | Isaacus Docs（存档，2026-03-06）（$0.75 per million tokens）",
+      "url": "https://web.archive.org/web/20260306024320/https://docs.isaacus.com/pricing/prices",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing benchmark-breaking legal information extraction models（9 May 2025） | Isaacus",
+      "url": "https://isaacus.com/blog/introducing-benchmark-breaking-legal-information-extraction-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Extractive question answering API reference | Isaacus Docs（存档，2025-05-17）",
+      "url": "https://web.archive.org/web/20250517092917/https://docs.isaacus.com/api-reference/extractions/extractive-question-answering",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Extractive question answering API reference | Isaacus Docs（存档，2026-05-16）（model 只接受 kanon-answer-extractor）",
+      "url": "https://web.archive.org/web/20260516053821/https://docs.isaacus.com/api-reference/extractions/extractive-question-answering.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Making requests（base URL 与 SDK） | Isaacus Docs",
+      "url": "https://isaacus.com/docs/api-reference/making-requests",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

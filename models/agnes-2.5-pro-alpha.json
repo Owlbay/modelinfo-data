@@ -1,0 +1,156 @@
+{
+  "id": "agnes-2.5-pro-alpha",
+  "object": "model",
+  "created": 1784851200,
+  "owned_by": "agnes",
+  "name": "Agnes 2.5 Pro Alpha",
+  "api": {
+    "types": [
+      "chat",
+      "messages",
+      "responses"
+    ],
+    "sdk": [
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 1048576,
+    "input": null,
+    "output": 65536
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.45,
+      "output": 0.9,
+      "cache_read": 0.045,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 3,
+      "output": 6,
+      "cache_read": 0.3,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2026-07-24",
+    "knowledge_cutoff": null,
+    "description": "Agnes 2.5 Pro Alpha is intended for workloads that need stronger reasoning depth than flash-class models, including complex code tasks, science and math reasoning, long-context understanding, knowledge-intensive Q&A, and agentic terminal or workflow tasks.",
+    "docs": "https://agnes-ai.com/en/docs/agnes-25-pro-alpha",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "agnes-2.5-pro"
+      ],
+      "source": "https://agnes-ai.com/en/docs/agnes-25-pro-alpha"
+    }
+  },
+  "providers": [
+    {
+      "id": "agnes",
+      "model": "agnes-2.5-pro-alpha",
+      "base_url": "https://apihub.agnes-ai.com/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "messages": "POST /messages",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": "thinking",
+      "reasoning_params": {
+        "messages": "thinking"
+      }
+    },
+    {
+      "id": "agnes",
+      "model": "agnes-2.5-pro-alpha",
+      "base_url": "https://api.agnes-ai.cn/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "messages": "POST /messages",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": "thinking",
+      "reasoning_params": {
+        "messages": "thinking"
+      },
+      "prices": [
+        {
+          "currency": "CNY",
+          "unit": "1M_tokens",
+          "input": 3,
+          "output": 6,
+          "cache_read": 0.3,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Agnes 2.5 Pro Alpha 面向需要比 Flash 级模型更强推理深度的任务，包括复杂代码任务、科学与数学推理、长上下文理解、知识密集型问答，以及智能体终端或工作流任务。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Agnes 2.5 Pro Alpha (Deprecated)（含历史价格 $0.45 / $0.90，缓存命中 $0.045）- Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/agnes-25-pro-alpha",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Agnes 2.5 Pro Alpha（已废弃）（中国站，含历史价格 ¥3.00 / ¥6.00，缓存命中 ¥0.30）- Agnes-Ai Docs",
+      "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/agnes-25-pro-alpha",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Agnes-AI/Agnes-2.5-Pro-Alpha 模型卡（上下文 1,048,576 tokens，即文档所写 1M 的精确值）| Hugging Face",
+      "url": "https://huggingface.co/Agnes-AI/Agnes-2.5-Pro-Alpha",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FAQs（国际站 Base URL）- Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/faqs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "常见问题（中国站 Base URL）- Agnes-Ai Docs",
+      "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/faqs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Overview（API Compatibility：OpenAI 兼容）- Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Opencode Integration Guide（@ai-sdk/openai-compatible）- Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/cid7",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

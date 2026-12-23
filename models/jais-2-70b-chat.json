@@ -1,0 +1,85 @@
+{
+  "id": "jais-2-70b-chat",
+  "object": "model",
+  "created": 1765238400,
+  "owned_by": "ifm",
+  "name": "Jais-2-70B-Chat",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 8192,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-12-09",
+    "knowledge_cutoff": null,
+    "description": "The second generation of the Jais family — Arabic-centric bilingual chat models developed by MBZUAI, Cerebras, and Inception, trained from scratch on 600B+ curated Arabic tokens.",
+    "docs": "https://docs.ifm.ai/jais-2/",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "jais-3-mova-36b-a4b"
+      ],
+      "source": "https://docs.ifm.ai/deprecation/"
+    }
+  },
+  "providers": [
+    {
+      "id": "ifm",
+      "model": "inceptionai/Jais-2-70B-Chat",
+      "base_url": "https://api.jaischat.ai/v1",
+      "endpoints": {},
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "inceptionai/Jais-2-70B-Chat"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Jais 系列的第二代——以阿拉伯语为中心的双语聊天模型，由 MBZUAI、Cerebras 和 Inception 开发，使用 6000 亿以上精选阿拉伯语 token 从零训练。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Jais 2 — IFM Documentation（简介；已离开托管 API）",
+      "url": "https://docs.ifm.ai/jais-2/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deprecation — IFM Documentation（inceptionai/Jais-2-70B-Chat 与 api.jaischat.ai/v1 已停用及替代模型）",
+      "url": "https://docs.ifm.ai/deprecation/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "inception42/Jais-2-70B-Chat model card — Hugging Face（Context Length 8,192）",
+      "url": "https://huggingface.co/inception42/Jais-2-70B-Chat",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Inception, Cerebras and MBZUAI release Jais 2 — MBZUAI News（发布日期 December 9, 2025；存档，原网址 https://mbzuai.ac.ae/news/inception-cerebras-and-mbzuai-release-jais-2-the-next-generation-of-the-worlds-leading-arabic-open-weight-llm/）",
+      "url": "https://web.archive.org/web/20260121195757/https://mbzuai.ac.ae/news/inception-cerebras-and-mbzuai-release-jais-2-the-next-generation-of-the-worlds-leading-arabic-open-weight-llm/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

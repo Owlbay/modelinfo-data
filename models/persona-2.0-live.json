@@ -1,0 +1,108 @@
+{
+  "id": "persona-2.0-live",
+  "object": "model",
+  "created": 1791763200,
+  "owned_by": "keyframe-labs",
+  "name": "Persona-2.0-Live",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "@keyframelabs/sdk",
+      "@keyframelabs/elements",
+      "@keyframelabs/react"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "video",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "input": null,
+      "output": 0.06,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-12",
+    "knowledge_cutoff": null,
+    "description": "Today we're releasing persona-2.0-live, our most capable real-time avatar model yet. It sets a new standard for realism, expressiveness, and control, and it is the only model in the world with precise, word-level control over expression. Write [concerned] halfway through a sentence and the face changes on the very next word.\n\nIt starts at $0.06/min, scales to thousands of concurrent sessions, and is live on every plan today. See for yourself.",
+    "docs": "https://keyframelabs.com/blog/persona-2-live",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "keyframe-labs",
+      "model": "persona-2.0-live",
+      "base_url": "https://api.keyframelabs.com/v1",
+      "endpoints": {
+        "realtime": "POST /sessions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "今天我们发布 persona-2.0-live，这是我们迄今能力最强的实时数字人模型。它在逼真度、表现力和可控性上树立了新标准，也是世界上唯一能对表情进行精确到单词级控制的模型。在句子中间写上 [concerned]，面部表情就会在紧接着的下一个词发生变化。\n\n起价为每分钟 0.06 美元，可扩展到数千个并发会话，今天起在所有套餐中上线。欢迎亲自体验。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Persona-2.0-Live — Keyframe Labs",
+      "url": "https://keyframelabs.com/blog/persona-2-live",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Persona-2.0-Live in preview — Keyframe Labs（Oct 12, 2026）",
+      "url": "https://keyframelabs.com/changelog/persona-2-live",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Persona-2.0-Live generally available — Keyframe Labs（Nov 12, 2026）",
+      "url": "https://keyframelabs.com/changelog/persona-2-live-ga",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing — Keyframe Labs（persona-2.0-live：6 credits / min；Extra minutes from $0.06 / min）",
+      "url": "https://keyframelabs.com/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create session | Keyframe Labs",
+      "url": "https://docs.keyframelabs.com/api-reference/sessions/create-session",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Choose integration path | Keyframe Labs",
+      "url": "https://docs.keyframelabs.com/guides/getting-started/choose-integration-path",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "JavaScript | Keyframe Labs",
+      "url": "https://docs.keyframelabs.com/sdk-reference/javascript",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

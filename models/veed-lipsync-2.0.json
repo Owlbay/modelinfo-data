@@ -1,0 +1,112 @@
+{
+  "id": "veed-lipsync-2.0",
+  "object": "model",
+  "created": 1783987200,
+  "owned_by": "veed",
+  "name": "VEED Lipsync 2.0",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": [
+      "veed",
+      "@veedstudio/sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video",
+      "audio"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.07,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-07-14",
+    "knowledge_cutoff": null,
+    "description": "Re-sync an existing video to a new audio track.\n\nChange the hook, fix a line or replace the voice track without reshooting.\n\nVEED Lipsync 2.0 takes an existing video of one speaker and a new audio track, and returns the video with the speaker’s mouth re-rendered to match the new audio. The rest of the shot stays as it was. No training per speaker. It costs $0.07 per second.",
+    "docs": "https://api.veed.io/models/lipsync-2.0",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "veed",
+      "model": "lipsync-2.0",
+      "base_url": "https://api.veed.io/v1",
+      "endpoints": {
+        "video": "POST /lipsync-2.0"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "让现有视频与新的音轨重新同步口型。\n\n无需重拍即可更换开场钩子、修正一句台词或替换人声音轨。\n\nVEED Lipsync 2.0 接收一段只有一位说话者的现有视频和一条新音轨，返回说话者嘴部经重新渲染以匹配新音频的视频。镜头的其余部分保持原样。无需针对每位说话者进行训练。费用为每秒 0.07 美元。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Lipsync 2.0 API · VEED API",
+      "url": "https://api.veed.io/models/lipsync-2.0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "POST /v1/lipsync-2.0 · VEED API",
+      "url": "https://api.veed.io/docs/api/post-v1-lipsync-2-0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing · VEED API",
+      "url": "https://api.veed.io/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Choosing and using a lipsync model · VEED API",
+      "url": "https://api.veed.io/docs/guides/lipsync",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "VEED Changelog",
+      "url": "https://changelog.veed.io/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "VEED x Magnific: Lipsync 2.0 API Launch | VEED",
+      "url": "https://www.veed.io/newsroom/veed-and-magnific-launch",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Getting started with the Python SDK · VEED API",
+      "url": "https://api.veed.io/docs/guides/getting-started-python",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Getting started with the Node SDK · VEED API",
+      "url": "https://api.veed.io/docs/guides/getting-started-node",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

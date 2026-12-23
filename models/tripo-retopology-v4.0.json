@@ -1,0 +1,118 @@
+{
+  "id": "tripo-retopology-v4.0",
+  "object": "model",
+  "created": null,
+  "owned_by": "tripo",
+  "name": "Tripo Retopology v4.0",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": [
+      "@vastai/tripo-sdk",
+      "tripo3d"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "3d"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 0.35,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 2.45,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Retopology v4.0 — latest retopology with expanded quad target budget and optional UV unwrap in the same task. Priced by output topology: 35 credits for a triangle mesh (GLB), 40 credits for a quad mesh (quad=true, FBX).",
+    "docs": "https://developers.tripo3d.ai/en/docs/mesh-decimate",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tripo",
+      "model": "v4.0",
+      "base_url": "https://openapi.tripo3d.ai/v3",
+      "endpoints": {
+        "3d": "POST /mesh/decimate"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "tripo",
+      "model": "v4.0",
+      "base_url": "https://openapi.tripo3d.com/v3",
+      "endpoints": {
+        "3d": "POST /mesh/decimate"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "重拓扑 v4.0：最新一代重拓扑，提高四边面目标上限，可在同一任务内选择展 UV。按输出拓扑计费：三角面网格（GLB）35 积分，四边面网格（quad=true，FBX）40 积分。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Retopology — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/mesh-decimate",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing — Tripo Developers（国际站：Retopology (v4.0 Triangle) $0.35/次，Quad $0.40/次）",
+      "url": "https://developers.tripo3d.ai/en/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing — Tripo Developers（中国站：Retopology (v4.0 Triangle) ¥2.45/次，Quad ¥2.80/次）",
+      "url": "https://developers.tripo3d.com/en/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SDK Integration — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/sdk",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introduction — Tripo Developers（中国站，Base URL https://openapi.tripo3d.com/v3）",
+      "url": "https://developers.tripo3d.com/en/docs/introduction",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

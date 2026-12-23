@@ -1,0 +1,87 @@
+{
+  "id": "pulse-ultra-2-flash",
+  "object": "model",
+  "created": null,
+  "owned_by": "pulse",
+  "name": "Pulse Ultra 2 Flash",
+  "api": {
+    "types": [
+      "ocr",
+      "batch"
+    ],
+    "sdk": [
+      "pulse-python-sdk",
+      "pulse-ts-sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image",
+      "document"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "batch"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Pulse Ultra 2 Flash — lower-latency tier, billed at 0.5 credits per page (Ultra 2: 1); requires the org to be enabled for flash. Flash skips the optional passes unless asked: selection-mark detection is off by default, and the grouped Words category is included only when extensions.altOutputs.wlbb (or footnote references) requests word-level boxes.",
+    "docs": "https://docs.runpulse.com/v1/api-reference/endpoint/extract",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pulse",
+      "model": "pulse-ultra-2-flash",
+      "base_url": "https://api.runpulse.com",
+      "endpoints": {
+        "ocr": "POST /extract",
+        "batch": "POST /batch/extract"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Pulse Ultra 2 Flash——低延迟档位，每页计费 0.5 积分（Ultra 2 为 1 积分）；需要为组织开通 flash。除非明确要求，Flash 会跳过可选处理步骤：选择标记检测默认关闭，并且只有在 extensions.altOutputs.wlbb（或脚注引用）请求词级边界框时，才会包含分组的 Words 类别。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Extract File - Pulse API v1（model 枚举与说明；每页 0.5 积分，未公布积分单价）",
+      "url": "https://docs.runpulse.com/v1/api-reference/endpoint/extract",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Batch Processing - Pulse API v1（extract_options 转发给每次 /extract 调用）",
+      "url": "https://docs.runpulse.com/v1/api-reference/endpoint/batch-overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Supported File Types - Pulse API v1",
+      "url": "https://docs.runpulse.com/v1/api-reference/supported-file-types",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SDKs - Pulse API v1",
+      "url": "https://docs.runpulse.com/v1/api-reference/sdks",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

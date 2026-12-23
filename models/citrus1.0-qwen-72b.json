@@ -1,0 +1,85 @@
+{
+  "id": "citrus1.0-qwen-72b",
+  "object": "model",
+  "created": 1752451200,
+  "owned_by": "jd",
+  "name": "Citrus1.0-Qwen-72B",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 16,
+      "output": 48,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2025-07-14",
+    "knowledge_cutoff": null,
+    "description": "Citrus 是一种医学语言模型，通过模拟医学专家的认知过程，弥合了临床专业知识与 AI 推理之间的差距。",
+    "docs": "https://docs.jdcloud.com/cn/jdaip/model%20update%20announcement",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "jd",
+      "model": "Citrus1.0-Qwen-72B",
+      "base_url": "https://modelservice.jdcloud.com",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Citrus is a medical language model that bridges the gap between clinical expertise and AI reasoning by simulating the cognitive processes of medical experts."
+    }
+  },
+  "sources": [
+    {
+      "title": "模型更新公告--JoyBuilder 模型开发平台2.0-帮助文档-京东云",
+      "url": "https://docs.jdcloud.com/cn/jdaip/model%20update%20announcement",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型服务价格及计费规则--JoyBuilder 模型开发平台2.0-帮助文档-京东云",
+      "url": "https://docs.jdcloud.com/cn/jdaip/maas-billing-rules",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "对话（Chat）API--JoyBuilder 模型开发平台2.0-帮助文档-京东云",
+      "url": "https://docs.jdcloud.com/cn/jdaip/chat",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

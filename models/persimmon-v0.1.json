@@ -1,0 +1,85 @@
+{
+  "id": "persimmon-v0.1",
+  "object": "model",
+  "created": 1788998400,
+  "owned_by": "humansand",
+  "name": "Persimmon v0.1",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": [
+      "humansand"
+    ]
+  },
+  "limits": {
+    "context": 16384,
+    "input": null,
+    "output": 4096
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 2,
+      "output": 16,
+      "cache_read": 2,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "preview",
+    "release_date": "2026-09-10",
+    "knowledge_cutoff": null,
+    "description": "Persimmon is a user model intended to model people and match human behavior in conversation. It generates responses conditioned on conversation history, user profiles and the conversation’s setting.\nGiven this context, Persimmon generates a possible continuation from the user’s perspective, reflecting both the user information provided and the situation in which the interaction takes place. Its outputs represent simulated behavior, rather than verified statements of a person’s beliefs, preferences, or intentions.\nPersimmon is intended to support the study and evaluation of systems that interact with people.",
+    "docs": "https://persimmon.humansand.ai/blog/persimmon-model-card.html",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "humansand",
+      "model": "persimmon-v0.1",
+      "base_url": "https://api.persimmon.humansand.ai/v1",
+      "endpoints": {
+        "generate": "POST /conversations/{conversation_id}/turns"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Persimmon 是一款用户模型，旨在对人进行建模，并在对话中贴合人类行为。它根据对话历史、用户画像和对话场景生成回复。\n在给定这些上下文后，Persimmon 会从用户的视角生成一种可能的后续内容，既反映所提供的用户信息，也反映互动发生的情境。它的输出代表模拟行为，而不是对某个人的信念、偏好或意图的经核实陈述。\nPersimmon 旨在支持对与人互动的系统进行研究和评估。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Persimmon v0.1 Model Card | humans&",
+      "url": "https://persimmon.humansand.ai/blog/persimmon-model-card.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Persimmon | humans&（发布博文，2026-09-10）",
+      "url": "https://persimmon.humansand.ai/blog/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Persimmon documentation | humans&（接口、上下文与输出上限、价格）",
+      "url": "https://persimmon.humansand.ai/docs/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

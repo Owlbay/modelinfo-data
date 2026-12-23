@@ -1,0 +1,148 @@
+{
+  "id": "sabia-3.1",
+  "object": "model",
+  "created": null,
+  "owned_by": "maritaca",
+  "name": "Sabiá 3.1",
+  "api": {
+    "types": [
+      "chat",
+      "responses",
+      "batch"
+    ],
+    "sdk": [
+      "openai",
+      "maritalk"
+    ]
+  },
+  "limits": {
+    "context": 128000,
+    "input": null,
+    "output": 12000
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "BRL",
+      "unit": "1M_tokens",
+      "input": 5,
+      "output": 10,
+      "cache_read": 1.25,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching",
+    "batch"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": "2024-08",
+    "description": "Modelo robusto e atualizado até agosto de 2024, com ótimo desempenho em raciocínio matemático, geração/refatoração de código e tarefas que exigem conhecimento amplo.\nExemplos de uso: Refatoração e otimização de código legado em múltiplas linguagens, síntese de relatórios de pesquisa clínica e assistente jurídico para revisão de contratos complexos.",
+    "docs": "https://web.archive.org/web/20260612204748/https://docs.maritaca.ai/pt/modelos",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "maritaca",
+      "model": "sabia-3.1",
+      "base_url": "https://chat.maritaca.ai/api",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /v1/responses",
+        "batch": "POST /batches"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "sabiá-3.1",
+    "sabia-3.1-2025-05-08",
+    "sabiá-3.1-2025-05-08"
+  ],
+  "translations": {
+    "zh": {
+      "description": "稳健的模型，知识更新至 2024 年 8 月，在数学推理、代码生成与重构以及需要广泛知识的任务上表现出色。\n用例示例：重构和优化多种语言的遗留代码、综合临床研究报告，以及用于审阅复杂合同的法律助手。"
+    },
+    "en": {
+      "description": "Robust model updated through August 2024, with excellent performance in mathematical reasoning, code generation/refactoring, and tasks that require broad knowledge.\nExample use cases: Refactoring and optimizing legacy code in multiple languages, synthesizing clinical research reports, and acting as a legal assistant for reviewing complex contracts."
+    }
+  },
+  "sources": [
+    {
+      "title": "Modelos | Maritaca API Documentation（2026-06-12 存档，简介、规格与别名）",
+      "url": "https://web.archive.org/web/20260612204748/https://docs.maritaca.ai/pt/modelos",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Modelos | Maritaca API Documentation（2025-09-07 存档，简介、上下文、价格与别名）",
+      "url": "https://web.archive.org/web/20250907174543/https://docs.maritaca.ai/pt/modelos",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Preços | Maritaca API Documentation（2026-06-12 存档，标准价与缓存价）",
+      "url": "https://web.archive.org/web/20260612200830/https://docs.maritaca.ai/pt/precos",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Listar Modelos Response | Maritaca API Documentation（2026-06-12 存档，上下文与最大输出）",
+      "url": "https://web.archive.org/web/20260612195213/https://docs.maritaca.ai/api/pt/list-models-response",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Rate Limits | Maritaca API Documentation（当前仍列出 sabia-3.1 的限额）",
+      "url": "https://docs.maritaca.ai/en/rate-limits",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Maritaca API Documentation（弃用表）",
+      "url": "https://docs.maritaca.ai/en/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat | Maritaca API Documentation（2025-07-12 存档）",
+      "url": "https://web.archive.org/web/20250712101721/https://docs.maritaca.ai/api/pt/completion",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Responses API | Maritaca API Documentation（2026-06-12 存档，函数调用与结构化输出）",
+      "url": "https://web.archive.org/web/20260612212959/https://docs.maritaca.ai/pt/responses-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Batch API | Maritaca API Documentation（2025-09-07 存档）",
+      "url": "https://web.archive.org/web/20250907182049/https://docs.maritaca.ai/pt/batch-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Cache de Prompt | Maritaca API Documentation（2026-06-12 存档）",
+      "url": "https://web.archive.org/web/20260612210044/https://docs.maritaca.ai/pt/cache-de-prompt",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Compatibilidade com a OpenAI | Maritaca API Documentation（2025-09-07 存档）",
+      "url": "https://web.archive.org/web/20250907175921/https://docs.maritaca.ai/pt/api/openai-compatibilidade",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Biblioteca | Maritaca API Documentation（2026-06-12 存档，maritalk 包支持的模型以模型页列表为准）",
+      "url": "https://web.archive.org/web/20260612212458/https://docs.maritaca.ai/pt/biblioteca",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

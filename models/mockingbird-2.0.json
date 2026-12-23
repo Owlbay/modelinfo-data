@@ -1,0 +1,93 @@
+{
+  "id": "mockingbird-2.0",
+  "object": "model",
+  "created": 1744848000,
+  "owned_by": "vectara",
+  "name": "Mockingbird 2",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": [
+      "vectara"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2025-04-17",
+    "knowledge_cutoff": null,
+    "description": "We are excited to announce the release of Mockingbird 2, our latest grounded generation model specifically finetuned for RAG with advanced crosslingual capabilities. Mockingbird 2 builds upon the success of its predecessor Mockingbird 1, bringing enhanced performance and expanded language support.\nLike Mockingbird 1, Mockingbird 2 works in any environment - SaaS, cloud, or on-premise, and empowers enterprises to achieve high accuracy in RAG responses without any concern of data leakage.\nMockingbird 2 is designed to operate seamlessly across multiple languages. Users can input queries in one language and receive responses generated from documents in another language. The generation model supports crosslingual inputs and output in the following 7 languages: English, Spanish, French, Chinese, Japanese, Korean, and Arabic.\nMockingbird 2 has been optimized to produce coherent, contextually appropriate, and informative text in various languages.",
+    "docs": "https://www.vectara.com/blog/introducing-mockingbird-2-vectaras-crosslingual-grounded-generation-model",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "vectara",
+      "model": "mockingbird-2.0",
+      "base_url": "https://api.vectara.io",
+      "endpoints": {
+        "generate": "POST /v2/query"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "我们很高兴地宣布发布 Mockingbird 2，这是我们最新的有依据生成（grounded generation）模型，专门针对 RAG 进行微调，具备先进的跨语言能力。Mockingbird 2 建立在前代 Mockingbird 1 的成功之上，带来更强的性能和更广的语言支持。\n与 Mockingbird 1 一样，Mockingbird 2 可在任何环境中运行——SaaS、云端或本地部署——让企业在 RAG 回复中获得高准确性，而无需担心数据泄露。\nMockingbird 2 旨在跨多种语言无缝运行。用户可以用一种语言输入查询，并获得根据另一种语言的文档生成的回复。该生成模型支持以下 7 种语言的跨语言输入和输出：英语、西班牙语、法语、中文、日语、韩语和阿拉伯语。\nMockingbird 2 经过优化，能够以多种语言生成连贯、契合上下文且信息丰富的文本。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Introducing Mockingbird 2 - Vectara’s crosslingual grounded generation model (2025-04-17)",
+      "url": "https://www.vectara.com/blog/introducing-mockingbird-2-vectaras-crosslingual-grounded-generation-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Vectara Docs（generation_preset_name: mockingbird-2.0）",
+      "url": "https://docs.vectara.com/docs/platform-architecture/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Query multiple corpora | Vectara Docs (POST /v2/query)",
+      "url": "https://docs.vectara.com/docs/rest-api/query",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Vectara REST API v2 OpenAPI — generation_preset_name、llm_name、stream_response",
+      "url": "https://docs.vectara.com/vectara-oas-v2.yaml",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Vectara Release Notes（2025-04-17 Mockingbird 2）",
+      "url": "https://docs.vectara.com/docs/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Quickstart | Vectara Docs (base URL, Python SDK)",
+      "url": "https://docs.vectara.com/docs/quickstart",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "tripo-texture-v2.5-20250123",
+  "object": "model",
+  "created": null,
+  "owned_by": "tripo",
+  "name": "Tripo Texture v2.5",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "3d"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 0.1,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 0.7,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "recommended for models generated with v2.5-20250123.",
+    "docs": "https://developers.tripo3d.ai/en/docs/models-texture",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-11-01",
+      "shutdown_date": "2026-12-01",
+      "replacement": [
+        "tripo-texture-v3.5-20260815"
+      ],
+      "source": "https://developers.tripo3d.ai/en/blog/legacy-model-deprecation"
+    }
+  },
+  "providers": [
+    {
+      "id": "tripo",
+      "model": "v2.5-20250123",
+      "base_url": "https://openapi.tripo3d.ai/v3",
+      "endpoints": {
+        "3d": "POST /models/texture"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "tripo",
+      "model": "v2.5-20250123",
+      "base_url": "https://openapi.tripo3d.com/v3",
+      "endpoints": {
+        "3d": "POST /models/texture"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "推荐用于由 v2.5-20250123 生成的模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Texture — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/models-texture",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Texture — Tripo Developers（原网址 https://developers.tripo3d.ai/en/docs/models-texture）",
+      "url": "https://web.archive.org/web/20261019182849/https://developers.tripo3d.ai/en/docs/models-texture",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Tripo Texture — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/models/texture",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Important Notice: Upcoming Deprecation of Legacy Tripo API Models — Tripo Developers（2026-11-01）",
+      "url": "https://developers.tripo3d.ai/en/blog/legacy-model-deprecation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Pricing — Tripo Developers（原网址 https://developers.tripo3d.ai/en/pricing；下线前国际站 Texture (Standard) $0.10/次）",
+      "url": "https://web.archive.org/web/20261108030026/https://developers.tripo3d.ai/en/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Pricing — Tripo Developers（原网址 https://developers.tripo3d.com/en/pricing；下线前中国站 Texture (Standard) ¥0.70/次）",
+      "url": "https://web.archive.org/web/20261112152333/https://developers.tripo3d.com/en/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ComfyUI Nodes — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/comfyui-nodes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introduction — Tripo Developers（中国站，Base URL https://openapi.tripo3d.com/v3）",
+      "url": "https://developers.tripo3d.com/en/docs/introduction",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

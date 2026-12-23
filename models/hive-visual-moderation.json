@@ -1,0 +1,101 @@
+{
+  "id": "hive-visual-moderation",
+  "object": "model",
+  "created": null,
+  "owned_by": "hive",
+  "name": "Visual Moderation",
+  "api": {
+    "types": [
+      "moderation"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image",
+      "video"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": 0.003,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Hive’s Visual Moderation API uses deep learning to classify images and videos (new!) into a variety of moderation categories such as sexual content, violence, drugs, hate symbols, and much more.\nEach category is represented by a model head, with each head outputting mutually exclusive class predictions and confidence scores that sum to 1.\nOur Visual Moderation Playground currently supports image AND video inputs. For videos, Hive splits the input into individual frames and returns timestamped predictions for each frame.",
+    "docs": "https://docs.thehive.ai/docs/visual-moderation-playground",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "hive",
+      "model": "hive/visual-moderation",
+      "base_url": "https://api.thehive.ai/api/v3",
+      "endpoints": {
+        "moderation": "POST /hive/visual-moderation"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "hive",
+      "model": "deploy/visual-moderation",
+      "base_url": "https://api-sf1-cdn.deploy.com/api/v1",
+      "endpoints": {
+        "moderation": "POST /deploy/visual-moderation"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "hive/visual-moderation",
+    "deploy/visual-moderation"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Hive 的视觉审核 API 使用深度学习，将图像和视频（新功能！）归入多种审核类别，例如色情内容、暴力、毒品、仇恨符号等等。\n每个类别由一个模型头表示，每个模型头输出互斥的类别预测，以及总和为 1 的置信度分数。\n我们的视觉审核 Playground 目前同时支持图像和视频输入。对于视频，Hive 会将输入拆分为单独的帧，并为每一帧返回带时间戳的预测结果。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Visual Moderation Playground（Model Key: hive/visual-moderation）| Hive Docs",
+      "url": "https://docs.thehive.ai/docs/visual-moderation-playground",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Visual Moderation（deploy/visual-moderation，$3.00 / 1000 images）| Deploy",
+      "url": "https://deploy.com/models/deploy/visual-moderation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing（Visual Moderation 限 100 requests/day，更高额度与视频另行联系销售）| Deploy",
+      "url": "https://deploy.com/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Visual Moderation - Overview | Hive Docs",
+      "url": "https://docs.thehive.ai/docs/visual-content-moderation",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

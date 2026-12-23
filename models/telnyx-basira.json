@@ -1,0 +1,93 @@
+{
+  "id": "telnyx-basira",
+  "object": "model",
+  "created": 1782777600,
+  "owned_by": "telnyx",
+  "name": "Basira",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "telnyx"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "input": 0.007,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-06-30",
+    "knowledge_cutoff": null,
+    "description": "Non-streaming Arabic transcription",
+    "docs": "https://developers.telnyx.com/docs/inference/ai-assistants/transcription-settings",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "telnyx",
+      "model": "telnyx/basira",
+      "base_url": "https://api.telnyx.com",
+      "endpoints": {},
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "非流式阿拉伯语转写"
+    }
+  },
+  "sources": [
+    {
+      "title": "Transcription Settings（Available models：telnyx/basira）| Telnyx Docs",
+      "url": "https://developers.telnyx.com/docs/inference/ai-assistants/transcription-settings",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create an assistant（transcription.model 可选值 telnyx/basira）| Telnyx API Reference",
+      "url": "https://developers.telnyx.com/api-reference/assistants/create-an-assistant",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Arabic speech models for Telnyx Voice AI（30 Jun 2026）| Telnyx Release notes",
+      "url": "https://telnyx.com/release-notes/arabic-speech-models-telnyx-voice-ai",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech-to-Text Pricing（Basira STT $0.007 per minute）| Telnyx",
+      "url": "https://telnyx.com/pricing/speech-to-text",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "TypeScript and Node.js SDK resource map | Telnyx Docs",
+      "url": "https://developers.telnyx.com/docs/development/sdk/node/resource-map.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "heygen-asr-1",
+  "object": "model",
+  "created": null,
+  "owned_by": "heygen",
+  "name": "heygen-asr-1",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Transcribe audio with heygen-asr-1. Accepts WAV or MP3 as inline base64 up to 16 MiB or an accessible uploaded audio asset ID up to 32 MiB. Raw URL inputs are rejected. Asset access and contents are checked on each retry; changed audio with the same Idempotency-Key returns 409. Requires a non-trial API key with assets:write. Audio must decode to at most 30 minutes. Requires Idempotency-Key: identical retries return the stored result; a different request with the same key or a pending request returns 409. Charges API credits; failed calls are refunded. Returns the transcript and charged usage synchronously.",
+    "docs": "https://developers.heygen.com/openapi/external-api.json",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "heygen",
+      "model": "heygen-asr-1",
+      "base_url": "https://api.heygen.com",
+      "endpoints": {
+        "audio": "POST /v3/models/audio/transcriptions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "使用 heygen-asr-1 转写音频。接受 WAV 或 MP3：内联 base64 最大 16 MiB，或可访问的已上传音频资产 ID，最大 32 MiB。不接受原始 URL 输入。每次重试都会检查资产的访问权限和内容；使用相同 Idempotency-Key 但音频已变更时返回 409。需要具有 assets:write 权限的非试用 API key。音频解码后时长不得超过 30 分钟。必须提供 Idempotency-Key：完全相同的重试返回已存储的结果；使用相同密钥的不同请求或仍在处理中的请求返回 409。消耗 API 积分；失败的调用会退款。同步返回转写文本和计费用量。"
+    }
+  },
+  "sources": [
+    {
+      "title": "HeyGen API OpenAPI 规范（Create Model Transcription，model 只接受 heygen-asr-1） | HeyGen Developers",
+      "url": "https://developers.heygen.com/openapi/external-api.json",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog（Price a create call before you run it：speech-to-speech and transcription models） | HeyGen Developers",
+      "url": "https://developers.heygen.com/docs/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing Estimate（POST /v3/models/audio/transcriptions 按音频时长计价，未列单价） | HeyGen Developers",
+      "url": "https://developers.heygen.com/docs/pricing-estimate",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

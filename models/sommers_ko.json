@@ -1,0 +1,81 @@
+{
+  "id": "sommers_ko",
+  "object": "model",
+  "created": null,
+  "owned_by": "rtzr",
+  "name": "sommers_ko",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "KRW",
+      "unit": "hour",
+      "input": 1000,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://developers.rtzr.ai/docs/en/stt-streaming/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "rtzr",
+      "model": "sommers_ko",
+      "base_url": "wss://openapi.vito.ai",
+      "endpoints": {
+        "realtime": "WS /v1/transcribe:streaming"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {},
+  "sources": [
+    {
+      "title": "Streaming STT | RTZR STT OpenAPI",
+      "url": "https://developers.rtzr.ai/docs/en/stt-streaming/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Streaming STT - WebSocket | RTZR STT OpenAPI",
+      "url": "https://developers.rtzr.ai/docs/en/stt-streaming/websocket/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "사용 요금 | RTZR STT OpenAPI（取首档每小时 1,000 韩元，不含税）",
+      "url": "https://developers.rtzr.ai/docs/pricing/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

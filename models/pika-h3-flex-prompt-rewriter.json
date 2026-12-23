@@ -1,0 +1,83 @@
+{
+  "id": "pika-h3-flex-prompt-rewriter",
+  "object": "model",
+  "created": null,
+  "owned_by": "pika",
+  "name": "Pika H3 Flex Prompt Rewriter",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": 0.02,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Pika H3 Flex Prompt Rewriter: rewrite a prompt using optional keyframes (fl2va) or image, video and audio references (ref2va), without generating media. Flat price per request.",
+    "docs": "https://dev.pika.art/models/pika/pika-h3-flex/prompt-rewriter",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pika",
+      "model": "pika/pika-h3-flex/prompt-rewriter",
+      "base_url": "https://api.dev.pika.art",
+      "endpoints": {
+        "generate": "POST /v1/media/pika/pika-h3-flex/prompt-rewriter"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "pika/pika-h3-flex/prompt-rewriter"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Pika H3 Flex Prompt Rewriter：利用可选的关键帧（fl2va）或图像、视频和音频参考（ref2va）改写提示词，不生成媒体内容。每次请求固定价格。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Pika H3 Flex Prompt Rewriter | Pika API",
+      "url": "https://dev.pika.art/models/pika/pika-h3-flex/prompt-rewriter",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pika H3 Flex Prompt Rewriter | Pika API（接口说明，含价格）",
+      "url": "https://dev.pika.art/llms/pika/pika-h3-flex/prompt-rewriter",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

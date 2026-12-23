@@ -1,0 +1,95 @@
+{
+  "id": "mist-extract-flash-1.0",
+  "object": "model",
+  "created": 1792195200,
+  "owned_by": "olaverse",
+  "name": "MIST-Extract-Flash-1.0",
+  "api": {
+    "types": [
+      "ocr"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "structured_output"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-10-17",
+    "knowledge_cutoff": null,
+    "description": "MIST-Extract-Flash-1.0 is the fast member of the MIST-Extract line. It takes the same JSON templates and the same text, photo or scan inputs as MIST-Extract-1.0, returns a confidence for every field, and processes 9.7 documents per second on a single GPU.",
+    "docs": "https://www.olaverselab.com/MIST-Extract-Flash-1.0",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "mist-extract-1.0"
+      ],
+      "source": "https://docs.olaverselab.com/api/extraction/"
+    }
+  },
+  "providers": [
+    {
+      "id": "olaverse",
+      "model": "mist-extract-flash-1.0",
+      "base_url": "https://api.olaverselab.com",
+      "endpoints": {
+        "ocr": "POST /v1/extract"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "olaverse/mist-extract-flash-1.0"
+  ],
+  "translations": {
+    "zh": {
+      "description": "MIST-Extract-Flash-1.0 是 MIST-Extract 系列中的快速型号。它接受与 MIST-Extract-1.0 相同的 JSON 模板以及相同的文本、照片或扫描件输入，为每个字段返回置信度，并可在单块 GPU 上每秒处理 9.7 份文档。"
+    }
+  },
+  "sources": [
+    {
+      "title": "MIST-Extract-Flash-1.0, Document extraction | Olaverse Lab",
+      "url": "https://www.olaverselab.com/MIST-Extract-Flash-1.0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Document extraction | Olaverse Lab Docs（mist-extract-flash-1.0 仍可传，实际运行 mist-extract-1.0）",
+      "url": "https://docs.olaverselab.com/api/extraction/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Inference API | Olaverse Lab Docs（base URL、端点；模型 ID 也可写作 olaverse/<name>）",
+      "url": "https://docs.olaverselab.com/api/overview/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "MIST-Extract 1.0: document extraction built for African documents（2026-10-17）| Olaverse Lab",
+      "url": "https://www.olaverselab.com/blog/mist-extract-1-0-document-extraction-built-for-african-documents",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "olaverse/MIST-Extract-Flash-1.0 模型卡 | Hugging Face（Context：we serve it at 131,072）",
+      "url": "https://huggingface.co/olaverse/MIST-Extract-Flash-1.0",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

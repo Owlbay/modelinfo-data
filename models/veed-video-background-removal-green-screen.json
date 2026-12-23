@@ -1,0 +1,92 @@
+{
+  "id": "veed-video-background-removal-green-screen",
+  "object": "model",
+  "created": null,
+  "owned_by": "veed",
+  "name": "VEED Video Background Removal Green screen",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": [
+      "veed",
+      "@veedstudio/sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Cut the background out of any video.\n\nSend a video and get back the subject on its own, ready to place over anything.\n\nVEED Video Background Removal takes a video and returns the foreground subject with the background cut out: a WebM with an alpha channel, or an H.264 video and an alpha matte. Standard takes up to 4K, Fast up to 1080p. Prices start at $0.008 per 30 frames.\n\nFor footage shot on a green screen, with control over green spill on the subject.",
+    "docs": "https://api.veed.io/models/video-background-removal",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "veed",
+      "model": "video-background-removal-green-screen",
+      "base_url": "https://api.veed.io/v1",
+      "endpoints": {
+        "video": "POST /video-background-removal-green-screen"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "从任意视频中抠除背景。\n\n发送一段视频，即可拿回单独的主体，可直接叠加到任何画面之上。\n\nVEED Video Background Removal 接收一段视频，返回去除背景后的前景主体：一个带 Alpha 通道的 WebM，或一个 H.264 视频加一个 Alpha 遮罩。Standard 最高支持 4K，Fast 最高支持 1080p。价格从每 30 帧 0.008 美元起。\n\n适用于绿幕拍摄的素材，可控制主体上的绿色溢出。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Video Background Removal API · VEED API",
+      "url": "https://api.veed.io/models/video-background-removal",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "POST /v1/video-background-removal-green-screen · VEED API",
+      "url": "https://api.veed.io/docs/api/post-v1-video-background-removal-green-screen",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing · VEED API",
+      "url": "https://api.veed.io/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Background Removal API | VEED Help Center",
+      "url": "https://support.veed.io/en/articles/17229290-background-removal-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Getting started with the Python SDK · VEED API",
+      "url": "https://api.veed.io/docs/guides/getting-started-python",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Getting started with the Node SDK · VEED API",
+      "url": "https://api.veed.io/docs/guides/getting-started-node",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

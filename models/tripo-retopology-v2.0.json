@@ -1,0 +1,130 @@
+{
+  "id": "tripo-retopology-v2.0",
+  "object": "model",
+  "created": null,
+  "owned_by": "tripo",
+  "name": "Tripo Retopology v2.0",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": [
+      "@vastai/tripo-sdk",
+      "tripo3d"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "3d"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 0.3,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 2.1,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Smart Retopology — rebuilds clean topology with edge preservation and detail retention.",
+    "docs": "https://developers.tripo3d.ai/en/docs/mesh-decimate",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tripo",
+      "model": "v2.0",
+      "base_url": "https://openapi.tripo3d.ai/v3",
+      "endpoints": {
+        "3d": "POST /mesh/decimate"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "tripo",
+      "model": "v2.0",
+      "base_url": "https://openapi.tripo3d.com/v3",
+      "endpoints": {
+        "3d": "POST /mesh/decimate"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "P-v2.0-20251225"
+  ],
+  "translations": {
+    "zh": {
+      "description": "智能重拓扑：重建干净拓扑，保边并保留细节。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Retopology — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/mesh-decimate",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing — Tripo Developers（国际站：Retopology (v2.0 Smart) $0.30/次）",
+      "url": "https://developers.tripo3d.ai/en/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing — Tripo Developers（中国站：Retopology (v2.0 Smart) ¥2.10/次）",
+      "url": "https://developers.tripo3d.com/en/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Tripo CLI — Tripo Developers（称 v3.0 为 newer retopology model）",
+      "url": "https://developers.tripo3d.ai/en/docs/cli",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ComfyUI Nodes — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/comfyui-nodes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SDK Integration — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/sdk",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introduction — Tripo Developers（中国站，Base URL https://openapi.tripo3d.com/v3）",
+      "url": "https://developers.tripo3d.com/en/docs/introduction",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

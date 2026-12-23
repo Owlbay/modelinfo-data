@@ -1,0 +1,99 @@
+{
+  "id": "uthana-text-to-motion-2.0",
+  "object": "model",
+  "created": null,
+  "owned_by": "uthana",
+  "name": "Text-to-Motion 2.0",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": [
+      "@uthana/client",
+      "@uthana/react",
+      "uthana"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.03,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "The text-to-motion-2.0 model supports additional parameters for fine-tuning generation",
+    "docs": "https://uthana.com/docs/api/capabilities/text-to-motion",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "uthana",
+      "model": "text-to-motion-2.0",
+      "base_url": "https://uthana.com",
+      "endpoints": {
+        "3d": "POST /graphql"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "text-to-motion-bucmd"
+  ],
+  "translations": {
+    "zh": {
+      "description": "text-to-motion-2.0 模型支持用于微调生成效果的额外参数"
+    }
+  },
+  "sources": [
+    {
+      "title": "Text to motion | Uthana API Docs",
+      "url": "https://uthana.com/docs/api/capabilities/text-to-motion",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GraphQL API | Uthana API Docs",
+      "url": "https://uthana.com/docs/api/graphql",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Pay-as-you-go motion models | Uthana（Older versions, still available）",
+      "url": "https://uthana.com/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Uthana API Docs",
+      "url": "https://uthana.com/docs/api/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Download a motion | Uthana API Docs",
+      "url": "https://uthana.com/docs/api/capabilities/downloading-motion",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

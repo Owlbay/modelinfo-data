@@ -1,0 +1,78 @@
+{
+  "id": "akoolimage2videofastv1",
+  "object": "model",
+  "created": null,
+  "owned_by": "akool",
+  "name": "Akool Image2Video Fast V1",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "video",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Fast image to video generation with Akool's AI",
+    "docs": "https://docs.akool.com/ai-tools-suite/aimodel",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "akool",
+      "model": "AkoolImage2VideoFastV1",
+      "base_url": "https://openapi.akool.com",
+      "endpoints": {
+        "video": "POST /api/open/v4/image2Video/createBySourcePrompt/batch"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "AkoolImage2VideoFastV1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "使用 Akool 的 AI 快速将图像生成视频"
+    }
+  },
+  "sources": [
+    {
+      "title": "AI Model | Akool open api documents",
+      "url": "https://docs.akool.com/ai-tools-suite/aimodel",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create Batch Image to Video | Akool open api documents",
+      "url": "https://docs.akool.com/ai-tools-suite/image2video/create-batch",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Akool Image-to-Video AI Model | Akool（官方说明 Akool 视频模型为自有模型、支持音频；页内示例作品的 model_name 为 AkoolImage2VideoFastV1）",
+      "url": "https://akool.com/models/akool",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

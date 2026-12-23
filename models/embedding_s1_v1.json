@@ -1,0 +1,64 @@
+{
+  "id": "embedding_s1_v1",
+  "object": "model",
+  "created": null,
+  "owned_by": "qihoo360",
+  "name": "embedding_s1_v1",
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "根据输入的内容，生成向量表示",
+    "docs": "https://ai.360.com/docs/413291991e0",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "qihoo360",
+      "model": "embedding_s1_v1",
+      "base_url": "https://api.360.cn/v1",
+      "endpoints": {
+        "embeddings": "POST /embeddings"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Generates vector representations from the input content"
+    }
+  },
+  "sources": [
+    {
+      "title": "向量生成 - 360智脑开放平台-官方文档",
+      "url": "https://ai.360.com/docs/413291991e0",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

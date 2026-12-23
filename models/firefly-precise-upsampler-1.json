@@ -1,0 +1,77 @@
+{
+  "id": "firefly-precise-upsampler-1",
+  "object": "model",
+  "created": 1774396800,
+  "owned_by": "adobe",
+  "name": "Precise Upsampler",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-03-25",
+    "knowledge_cutoff": null,
+    "description": "Image upscaling with the precise upsampler.",
+    "docs": "https://developer.adobe.com/firefly-services/docs/firefly-api/guides/how-tos/upscale/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "adobe",
+      "model": "precise_upsampler_v1",
+      "base_url": "https://firefly-api.adobe.io",
+      "endpoints": {
+        "images": "POST /v3/images/upscale"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "precise_upsampler_v1",
+    "creative_upsampler_v1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "使用 precise upsampler 放大图像。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Using the Firefly Upscale Image API | Adobe Firefly API",
+      "url": "https://developer.adobe.com/firefly-services/docs/firefly-api/guides/how-tos/upscale/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Firefly API Reference | Adobe Firefly API",
+      "url": "https://developer.adobe.com/firefly-services/docs/firefly-api/api/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Adobe Firefly API",
+      "url": "https://developer.adobe.com/firefly-services/docs/firefly-api/getting-started/changelog/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

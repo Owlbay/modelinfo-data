@@ -1,0 +1,67 @@
+{
+  "id": "moss-transcribe-1.0",
+  "object": "model",
+  "created": null,
+  "owned_by": "mosi",
+  "name": "moss-transcribe-1.0",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://platform.moss.cn/docs/reference/transcriptions",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-11-30",
+      "replacement": [
+        "moss-transcribe-diarize-pro"
+      ],
+      "source": "https://platform.moss.cn/docs/reference/transcriptions"
+    }
+  },
+  "providers": [
+    {
+      "id": "mosi",
+      "model": "moss-transcribe-1.0",
+      "base_url": "https://api.mosi.cn",
+      "endpoints": {
+        "audio": "POST /v1/audio/transcriptions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {},
+  "sources": [
+    {
+      "title": "音频转写 - MOSS API（moss-transcribe-1.0 于 2026-11-30 12:00 下线）",
+      "url": "https://platform.moss.cn/docs/reference/transcriptions",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

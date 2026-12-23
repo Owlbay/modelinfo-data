@@ -1,0 +1,65 @@
+{
+  "id": "yating-text-encoder-question-v1",
+  "object": "model",
+  "created": null,
+  "owned_by": "yating",
+  "name": "Yating text-encoder-question-v1",
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": 512,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "preview",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://developer.yating.tw/en-US/doc/agents-Text%20embedding(Beta)",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "yating",
+      "model": "text-encoder-question-v1",
+      "base_url": "https://agent.api.yating.tw",
+      "endpoints": {
+        "embeddings": "POST /v1/embeddings"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {},
+  "sources": [
+    {
+      "title": "Text embedding(Beta) | Yating Dev Console",
+      "url": "https://developer.yating.tw/en-US/doc/agents-Text%20embedding(Beta)",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing（未列文本生成与向量服务的价格）| Yating Dev Console",
+      "url": "https://developer.yating.tw/en-US/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

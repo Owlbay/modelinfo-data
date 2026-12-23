@@ -1,0 +1,147 @@
+{
+  "id": "higgsfield-genjutsu-v1.0",
+  "object": "model",
+  "created": 1788220800,
+  "owned_by": "higgsfield",
+  "name": "Genjutsu",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": [
+      "@higgsfield/client/v2",
+      "higgsfield-client"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.154,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-09-01",
+    "knowledge_cutoff": null,
+    "description": "Transfer motion, replace objects, or restyle a source video.",
+    "docs": "https://docs.higgsfield.ai/docs/models/genjutsu",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "higgsfield",
+      "model": "higgsfield/genjutsu/motion-transfer/v1.0",
+      "base_url": "https://api.higgsfield.ai",
+      "endpoints": {
+        "video": "POST /higgsfield/genjutsu/motion-transfer/v1.0"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "higgsfield",
+      "model": "higgsfield/genjutsu/object-swap/v1.0",
+      "base_url": "https://api.higgsfield.ai",
+      "endpoints": {
+        "video": "POST /higgsfield/genjutsu/object-swap/v1.0"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "higgsfield",
+      "model": "higgsfield/genjutsu/restyle/v1.0",
+      "base_url": "https://api.higgsfield.ai",
+      "endpoints": {
+        "video": "POST /higgsfield/genjutsu/restyle/v1.0"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "USD",
+          "unit": "second",
+          "input": null,
+          "output": 0.318,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [
+    "higgsfield/genjutsu/motion-transfer/v1.0",
+    "higgsfield/genjutsu/object-swap/v1.0",
+    "higgsfield/genjutsu/restyle/v1.0",
+    "higgsfiled/genjutsu/motion-transfer/v1.0",
+    "higgsfiled/genjutsu/object-swap/v1.0"
+  ],
+  "translations": {
+    "zh": {
+      "description": "迁移动作、替换物体，或为源视频更换风格。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Genjutsu API | Higgsfield API Docs",
+      "url": "https://docs.higgsfield.ai/docs/models/genjutsu",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Genjutsu — Motion transfer API | Higgsfield API Docs",
+      "url": "https://docs.higgsfield.ai/docs/models/genjutsu/motion-transfer",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Genjutsu — Object swap API | Higgsfield API Docs",
+      "url": "https://docs.higgsfield.ai/docs/models/genjutsu/object-swap",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Genjutsu — Restyle API | Higgsfield API Docs（480p 约 0.318 美元/秒）",
+      "url": "https://docs.higgsfield.ai/docs/models/genjutsu/restyle",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Genjutsu Motion Transfer model page and pricing | Higgsfield API",
+      "url": "https://open.higgsfield.ai/models/higgsfield/genjutsu/motion-transfer/v1.0/playground",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Genjutsu Object Swap model page and pricing | Higgsfield API",
+      "url": "https://open.higgsfield.ai/models/higgsfield/genjutsu/object-swap/v1.0/playground",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog: September 2026 | Higgsfield Creator Hub",
+      "url": "https://higgsfield.ai/creator-hub/changelog/2026-09",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "How do I use Higgsfield Genjutsu? | Higgsfield Help Center",
+      "url": "https://higgsfield.ai/creator-hub/help-center/tools/how-do-i-use-genjutsu",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

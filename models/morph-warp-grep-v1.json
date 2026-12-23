@@ -1,0 +1,95 @@
+{
+  "id": "morph-warp-grep-v1",
+  "object": "model",
+  "created": null,
+  "owned_by": "morph",
+  "name": "WarpGrep v1",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.8,
+      "output": 0.8,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Warp Grep is an AI-powered code search agent that intelligently navigates codebases to find relevant code. It uses a multi-turn conversation pattern where the agent calls tools (grep, read, list_directory, finish) to explore your repository and return precise code locations.\nThis model is specifically trained to understand code structure and make intelligent search decisions.",
+    "docs": "https://web.archive.org/web/20260118144856/https://docs.morphllm.com/api-reference/endpoint/warpgrep",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "morph",
+      "model": "morph-warp-grep-v1",
+      "base_url": "https://api.morphllm.com/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Warp Grep 是一个由 AI 驱动的代码搜索智能体，能够智能地浏览代码库以找到相关代码。它采用多轮对话模式，由智能体调用工具（grep、read、list_directory、finish）来探索你的代码仓库，并返回精确的代码位置。\n该模型经过专门训练，能够理解代码结构并做出智能的搜索决策。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Warp Grep API（2026-01-18，模型须为 morph-warp-grep-v1，原网址 https://docs.morphllm.com/api-reference/endpoint/warpgrep）",
+      "url": "https://web.archive.org/web/20260118144856/https://docs.morphllm.com/api-reference/endpoint/warpgrep",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Warp Grep | Morph Docs（2025-12-20，v1 时期价格，原网址 https://docs.morphllm.com/sdk/components/warp-grep）",
+      "url": "https://web.archive.org/web/20251220152042/https://docs.morphllm.com/sdk/components/warp-grep",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Morph API OpenAPI 规范（现行版，WarpGrepRequest 的可用模型为 morph-warp-grep-v1）",
+      "url": "https://docs.morphllm.com/api-reference/openapi.json",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Skill（现行官方模型 ID 对照表：morph-warp-grep-v1、morph-embedding-v4、morph-rerank-v4）| Morph Docs",
+      "url": "https://docs.morphllm.com/skill",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "WarpGrep v2: #1 on SWE-Bench Pro（说明 v1 与 v2 是先后两代模型）| Morph Blog",
+      "url": "https://www.morphllm.com/blog/warpgrep-v2.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

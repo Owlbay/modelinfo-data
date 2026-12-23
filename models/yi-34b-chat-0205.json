@@ -1,0 +1,82 @@
+{
+  "id": "yi-34b-chat-0205",
+  "object": "model",
+  "created": 1708905600,
+  "owned_by": "01-ai",
+  "name": "yi-34b-chat-0205",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 4096,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 2.5,
+      "output": 2.5,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-02-26",
+    "knowledge_cutoff": null,
+    "description": "支持聊天、问答、对话、写作、翻译等功能。\n在开源版 yi-34b-chat-1123 的基础上，优化了诸多性能，尤其是指令遵循能力（提升了近 30%），并降低了模型回复的延迟。\n关于 yi-34b-chat-1123 与 yi-34b-chat-0205 Prompt 性能对比，参阅「 指令遵循对比测评 」。",
+    "docs": "https://web.archive.org/web/20240413134807/https://platform.lingyiwanwu.com/docs",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "01-ai",
+      "model": "yi-34b-chat-0205",
+      "base_url": "https://api.lingyiwanwu.com/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Supports chat, question answering, dialogue, writing, translation, and other functions.\nBuilding on the open-source yi-34b-chat-1123, it optimizes many aspects of performance, especially instruction following (improved by nearly 30%), and reduces the latency of model responses.\nFor a comparison of prompt performance between yi-34b-chat-1123 and yi-34b-chat-0205, see \"Instruction-Following Comparison Evaluation\"."
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：零一万物大模型 API 文档（2024-04-13，原网址 https://platform.lingyiwanwu.com/docs）",
+      "url": "https://web.archive.org/web/20240413134807/https://platform.lingyiwanwu.com/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models endpoint | 零一万物 API（返回 Model service has been discontinued）",
+      "url": "https://api.lingyiwanwu.com/v1/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

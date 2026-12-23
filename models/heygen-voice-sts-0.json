@@ -1,0 +1,88 @@
+{
+  "id": "heygen-voice-sts-0",
+  "object": "model",
+  "created": 1793145600,
+  "owned_by": "heygen",
+  "name": "heygen-voice-sts-0",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "input": 0.12,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-28",
+    "knowledge_cutoff": null,
+    "description": "Convert a recording into an instant voice. Keep the words and timing.\n\n`POST /v3/models/audio/sts` converts a recording into a voice from your workspace. The words and timing stay the same. The response contains a WAV URL and its duration.",
+    "docs": "https://developers.heygen.com/docs/voices/speech-to-speech",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "heygen",
+      "model": "heygen-voice-sts-0",
+      "base_url": "https://api.heygen.com",
+      "endpoints": {
+        "audio": "POST /v3/models/audio/sts"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "将一段录音转换为即时音色，保留词句和时间节奏。\n\n`POST /v3/models/audio/sts` 把录音转换成你工作区中的某个音色。词句和时间节奏保持不变。响应包含一个 WAV 网址及其时长。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Speech to Speech | HeyGen Developers",
+      "url": "https://developers.heygen.com/docs/voices/speech-to-speech",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Convert Speech（model_id 只接受 heygen-voice-sts-0） | HeyGen Developers",
+      "url": "https://developers.heygen.com/docs/reference/convert-model-speech",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "HeyGen API Pricing & Credits Explained — HeyGen Voice Model（Speech to speech (instant voices)：$0.12 per minute）",
+      "url": "https://help.heygen.com/en/articles/10060327-heygen-api-pricing-credits-explained",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "What’s new at HeyGen: October 2026（Voice Mirroring, our speech-to-speech mode launched October 28）",
+      "url": "https://www.heygen.com/blog/heygen-october-2026-release",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}
