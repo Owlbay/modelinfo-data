@@ -1,0 +1,150 @@
+{
+  "id": "doubao-seedance-2-6-flash",
+  "object": "model",
+  "created": null,
+  "owned_by": "bytedance",
+  "name": "Doubao-Seedance-2.6-Flash",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": null,
+      "output": 3.2,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": null,
+      "output": 19,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "面向高频、批量视频生产的轻量级模型，延续 Seedance-2.6 的核心创作能力，兼顾生成效果与成本。",
+    "docs": "https://ark.volcengine.com/region:cn-beijing/docs/seedance-2-5-and-2-6",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "bytedance",
+      "model": "doubao-seedance-2-6-flash-261215",
+      "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+      "endpoints": {
+        "video": "POST /contents/generations/tasks"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "byteplus",
+      "model": "dreamina-seedance-2-6-flash-261215",
+      "base_url": "https://ark.ap-southeast.bytepluses.com/api/v3",
+      "endpoints": {
+        "video": "POST /contents/generations/tasks"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "input": null,
+          "output": 3.2,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [
+    "doubao-seedance-2-6-flash-261215"
+  ],
+  "translations": {
+    "en": {
+      "description": "A lightweight model for high-frequency, batch video production. It retains the core creative capabilities of Seedance-2.6 while balancing generation quality and cost."
+    }
+  },
+  "sources": [
+    {
+      "title": "模型发布公告 | 火山方舟（202612 新发布 doubao-seedance-2-6-flash-261215）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/model-release-announcement",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型列表 | 火山方舟",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/model-list",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型价格 | 火山方舟（Doubao-Seedance-2.6-flash 刊例价；记录 480p 输入含视频 19 元/M token）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/model-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Doubao-Seedance-2.6 与 2.5 系列教程 | 火山方舟",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/seedance-2-5-and-2-6",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "创建视频生成任务 | 火山方舟",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/create-video-generation-task-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model releases | BytePlus ModelArk（202612 dreamina-seedance-2-6-flash-261215）",
+      "url": "https://ai.byteplus.com/ark/region:ap-southeast-1/docs/model-release-announcement",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model catalog | BytePlus ModelArk",
+      "url": "https://ai.byteplus.com/ark/region:ap-southeast-1/docs/model-list",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | BytePlus ModelArk（Dreamina-Seedance-2.6-flash list price; records 480p with video input $3.20/M tokens）",
+      "url": "https://ai.byteplus.com/ark/region:ap-southeast-1/docs/model-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Dreamina-Seedance-2.6 and 2.5 series tutorial | BytePlus ModelArk",
+      "url": "https://ai.byteplus.com/ark/region:ap-southeast-1/docs/seedance-2-5-and-2-6",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create a video generation task | BytePlus ModelArk",
+      "url": "https://docs.byteplus.com/en/docs/modelark/create-video-generation-task-api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}
