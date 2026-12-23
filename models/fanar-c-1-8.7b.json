@@ -1,0 +1,80 @@
+{
+  "id": "fanar-c-1-8.7b",
+  "object": "model",
+  "created": null,
+  "owned_by": "fanar",
+  "name": "Fanar-C-1-8.7B",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "deprecated",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Fanar Prime: an 8.7B model continually pre-trained from Gemma-2-9B on Arabic, English and code. Being replaced by Fanar-C-2-27B.",
+    "docs": "https://fanar.qa/en/models",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "fanar-c-2-27b"
+      ],
+      "source": "https://fanar.qa/en/models"
+    }
+  },
+  "providers": [
+    {
+      "id": "fanar",
+      "model": "Fanar-C-1-8.7B",
+      "base_url": "https://api.fanar.qa",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Fanar Prime：以 Gemma-2-9B 为基础，使用阿拉伯语、英语和代码持续预训练的 8.7B 模型。正由 Fanar-C-2-27B 取代。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Fanar Models",
+      "url": "https://fanar.qa/en/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Fanar API OpenAPI specification",
+      "url": "https://api.fanar.qa/openapi.json",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

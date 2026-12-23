@@ -1,0 +1,90 @@
+{
+  "id": "tavus-phoenix-4",
+  "object": "model",
+  "created": 1771372800,
+  "owned_by": "tavus",
+  "name": "Phoenix-4",
+  "category": "video",
+  "api": {
+    "types": [
+      "video",
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-02-18",
+    "knowledge_cutoff": null,
+    "description": "Phoenix-4 is the first real-time model to generate and control emotional states, active listening behavior, and continuous facial motion as a single, unified system. It is a real-time behavior generation engine, built from the ground up, that goes beyond photorealism to transform conversation data into emotionally responsive, context-aware facial expression and head motion with millisecond-level latency. It is a full-duplex model that listens and responds simultaneously, generates every pixel from the full head and shoulders down to individual eye blinks, and gives you explicit control over how emotion is expressed across both speaking and listening states. No other real-time model has achieved this.",
+    "docs": "https://www.tavus.io/blog/phoenix-4-real-time-human-rendering-with-emotional-intelligence",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tavus",
+      "model": "phoenix-4",
+      "base_url": "https://tavusapi.com",
+      "endpoints": {
+        "video": "POST /v2/videos",
+        "realtime": "POST /v2/conversations"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Phoenix-4 是首个将情绪状态、主动倾听行为和连续面部动作作为单一统一系统来生成和控制的实时模型。它是一个从零构建的实时行为生成引擎，超越照片级真实感，以毫秒级延迟将对话数据转化为具有情绪回应、能感知上下文的面部表情和头部动作。它是一个全双工模型，可同时倾听和回应，生成从完整头肩部到每一次眨眼的每一个像素，并让你能够明确控制在说话和倾听两种状态下如何表达情绪。没有其他实时模型做到这一点。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Phoenix-4: Real-Time Human Rendering with Emotional Intelligence",
+      "url": "https://www.tavus.io/blog/phoenix-4-real-time-human-rendering-with-emotional-intelligence",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create Face | Tavus Docs",
+      "url": "https://docs.tavus.io/api-reference/faces/create-face",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Choose a Model and Training Path | Tavus Docs",
+      "url": "https://docs.tavus.io/sections/faces/which-training-path",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Generate Video | Tavus Docs",
+      "url": "https://docs.tavus.io/api-reference/video-request/create-video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create Conversation | Tavus Docs",
+      "url": "https://docs.tavus.io/api-reference/conversations/create-conversation",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

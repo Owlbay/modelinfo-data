@@ -1,0 +1,102 @@
+{
+  "id": "hy-3d-component",
+  "object": "model",
+  "created": 1765324800,
+  "owned_by": "tencent",
+  "name": "Hy3D Component",
+  "category": "3d",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "3d"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 0.6,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 3.6,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2025-12-10",
+    "knowledge_cutoff": null,
+    "description": "组件生成接口，输入3D 模型后，可自动识别模型结构，生成对应模型的3D 组件。",
+    "docs": "https://cloud.tencent.com/document/product/1823/137176",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tencent",
+      "model": "hy-3d-component",
+      "base_url": "https://tokenhub.tencentmaas.com",
+      "endpoints": {
+        "3d": "POST /v1/api/3d/submit"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Component generation API: after a 3D model is input, it automatically recognizes the model structure and generates the corresponding 3D components of the model."
+    }
+  },
+  "sources": [
+    {
+      "title": "Hy3D Component 调用指南 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/137176",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型列表 | 腾讯云 TokenHub（3D 生成：Hy3D Component，调用参数 hy-3d-component）",
+      "url": "https://cloud.tencent.com/document/product/1823/130051",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型价格 | 腾讯云 TokenHub（Hy3D Component：30 积分/次；1 积分对应 0.12 元）",
+      "url": "https://cloud.tencent.com/document/product/1823/130055",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Model pricing | Tencent Cloud TokenHub（原网址 https://www.tencentcloud.com/document/product/1300/78937，页面更新于 2026-12-21）",
+      "url": "https://web.archive.org/web/20261222014936/https://www.tencentcloud.com/document/product/1300/78937",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "产品动态 | 腾讯混元生3D（2025-12-10 组件生成接口上线）",
+      "url": "https://cloud.tencent.com/document/product/1804/120694",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

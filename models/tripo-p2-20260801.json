@@ -1,0 +1,125 @@
+{
+  "id": "tripo-p2-20260801",
+  "object": "model",
+  "created": null,
+  "owned_by": "tripo",
+  "name": "Tripo P2",
+  "category": "3d",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": [
+      "@vastai/tripo-sdk",
+      "tripo3d"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 1,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 7,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Tripo P2.0 is the upgrade to P1, built for games and real-time production pipelines, and it generates meshes that are easier to edit, rig, and animate. Native quad topology comes with smooth, logical edge flow, and mesh density is allocated where detail is needed. The face budget rises to 50,000 triangles or 25,000 quads, giving detailed characters, hard-surface assemblies, vehicles, and architectural props richer detail. Text, single-image, and multiview inputs are supported, and multiview gives precise control over the sides and back.\n- Native quad topology with clean edge flow\n- Up to 50,000 triangles or 25,000 quads\n- Ready for rigging, animation, and editing",
+    "docs": "https://developers.tripo3d.ai/en/models/p2",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tripo",
+      "model": "P2-20260801",
+      "base_url": "https://openapi.tripo3d.ai/v3",
+      "endpoints": {
+        "3d": "POST /generation/text-to-model"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "tripo",
+      "model": "P2-20260801",
+      "base_url": "https://openapi.tripo3d.com/v3",
+      "endpoints": {
+        "3d": "POST /generation/text-to-model"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Tripo P2.0 是 P1 的升级版，面向游戏与实时生产管线打造，生成的网格更易于编辑、绑骨和制作动画。原生四边面拓扑带来流畅、合乎逻辑的布线，并把网格密度分配到需要细节的地方。面数预算提升到 50,000 个三角面或 25,000 个四边面，让精细角色、硬表面组件、车辆和建筑道具拥有更丰富的细节。支持文本、单图和多视图输入，多视图可精确控制侧面和背面。\n- 原生四边面拓扑，布线干净\n- 最高 50,000 个三角面或 25,000 个四边面\n- 可直接用于绑骨、动画与编辑"
+    }
+  },
+  "sources": [
+    {
+      "title": "Tripo P2 — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/models/p2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text to 3D Model — P Series — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/generation-text-to-model/p",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image to 3D Model — P Series — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/generation-image-to-model/p",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing — Tripo Developers（国际站：P2 无贴图 $1.00/次，标准贴图 $1.10/次）",
+      "url": "https://developers.tripo3d.ai/en/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing — Tripo Developers（中国站：P2 无贴图 ¥7.00/次，标准贴图 ¥7.70/次）",
+      "url": "https://developers.tripo3d.com/en/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SDK Integration — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/sdk",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introduction — Tripo Developers（中国站，Base URL https://openapi.tripo3d.com/v3）",
+      "url": "https://developers.tripo3d.com/en/docs/introduction",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

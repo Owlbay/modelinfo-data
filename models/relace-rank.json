@@ -1,0 +1,99 @@
+{
+  "id": "relace-rank",
+  "object": "model",
+  "created": 1747180800,
+  "owned_by": "relace",
+  "name": "Relace Rank",
+  "category": "rerank",
+  "api": {
+    "types": [
+      "rerank"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.05,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-05-14",
+    "knowledge_cutoff": null,
+    "description": "Assess the relevance of each file in your codebase to a user's query.",
+    "docs": "https://web.archive.org/web/20260514220923/https://docs.relace.ai/api-reference/code-reranker/rank-v2.md",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "relace",
+      "model": "relace-rank",
+      "base_url": "https://ranker.endpoint.relace.run",
+      "endpoints": {
+        "rerank": "POST /v2/code/rank"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "评估代码库中每个文件与用户查询的相关性。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Rank Code | Relace Docs（2026-05-14，原网址 https://docs.relace.ai/api-reference/code-reranker/rank-v2.md；由接口路径决定模型，请求不含 model 参数）",
+      "url": "https://web.archive.org/web/20260514220923/https://docs.relace.ai/api-reference/code-reranker/rank-v2.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Code Reranker Quickstart | Relace Docs（2026-05-14，原网址 https://docs.relace.ai/docs/code-reranker/quickstart.md）",
+      "url": "https://web.archive.org/web/20260514230756/https://docs.relace.ai/docs/code-reranker/quickstart.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Relace Pricing（2026-07-19，原网址 https://relace.ai/pricing；relace-rank 输入 $0.05）",
+      "url": "https://web.archive.org/web/20260719041516/https://relace.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SoTA Code Retrieval with Embeddings + Rerank（2025-05-14，发布 Relace 的代码向量与重排模型，正文未写出模型 ID）| Relace Blog",
+      "url": "https://www.relace.ai/blog/code-retrieval",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introduction | Relace Docs（现行模型接口只列 /v1/code/apply、/v1/code/compact、/v1/search/chat/completions 等，已不含重排接口）",
+      "url": "https://docs.relace.ai/api-reference/introduction",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Relace 文档目录 llms.txt（现行文档已不列 Rank Code 页面）",
+      "url": "https://docs.relace.ai/llms.txt",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

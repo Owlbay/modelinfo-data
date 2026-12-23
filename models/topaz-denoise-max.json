@@ -1,0 +1,90 @@
+{
+  "id": "topaz-denoise-max",
+  "object": "model",
+  "created": 1777334400,
+  "owned_by": "topaz",
+  "name": "Denoise Max",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-04-28",
+    "knowledge_cutoff": null,
+    "description": "Denoise Max is a next-generation generative denoising model that delivers the highest quality results in the Denoise family, incorporating technology advancements from Wonder 2. It removes noise and grain with significantly reduced artifacts while intelligently sharpening blurry areas without affecting already sharp detail.\nDenoise Max performs best on medium to high quality images with light noise or structured grain, and excels across a wide range of content including portraits, hazy images, and fine textures such as skin, hair, and small details.",
+    "docs": "https://developer.topazlabs.com/image-models/denoising/denoise-max",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "Denoise Max",
+      "base_url": "https://api.topazlabs.com/image/v1",
+      "endpoints": {
+        "images": "POST /denoise-gen/async"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Denoise Max 是新一代生成式降噪模型，融合了来自 Wonder 2 的技术进步，可提供 Denoise 系列中最高质量的结果。它在去除噪点和颗粒的同时显著减少伪影，并智能锐化模糊区域，而不影响本已清晰的细节。\nDenoise Max 在带有轻微噪点或结构性颗粒的中高质量图像上表现最佳，并擅长处理多种内容，包括人像、雾蒙蒙的图像，以及皮肤、头发和微小细节等精细纹理。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Denoise Max | Developer Documentation",
+      "url": "https://developer.topazlabs.com/image-models/denoising/denoise-max",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/image",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Topaz Labs | Next-Gen Update",
+      "url": "https://www.topazlabs.com/updates/next-gen",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "The Next-Gen Release - April 2026",
+      "url": "https://www.topazlabs.com/news/the-next-gen-release---april-2026",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

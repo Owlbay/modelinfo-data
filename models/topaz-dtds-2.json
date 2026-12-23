@@ -1,0 +1,82 @@
+{
+  "id": "topaz-dtds-2",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Dione Robust Dehalo",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Dione Robust Dehalo combines Dione Robust's handling of difficult interlaced content with halo removal.\nDione models expect interlaced input and output progressive frames. For progressive sources, use Proteus or Artemis.",
+    "docs": "https://developer.topazlabs.com/video-models/upscaling-and-enhancement/precision/dione-robust-dehalo",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "dtds-2",
+      "base_url": "https://api.topazlabs.com",
+      "endpoints": {
+        "video": "POST /video/"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "dtds-2"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Dione Robust Dehalo 将 Dione Robust 处理棘手隔行扫描内容的能力与去光晕功能结合在一起。\nDione 系列模型要求输入隔行扫描视频，并输出逐行扫描帧。对于逐行扫描素材，请使用 Proteus 或 Artemis。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Dione Robust Dehalo | Developer Documentation",
+      "url": "https://developer.topazlabs.com/video-models/upscaling-and-enhancement/precision/dione-robust-dehalo",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

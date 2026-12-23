@@ -1,0 +1,102 @@
+{
+  "id": "sensenova-v6-turbo",
+  "object": "model",
+  "created": 1744156800,
+  "owned_by": "sensetime",
+  "name": "SenseNova-V6-Turbo",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 32768,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 1.5,
+      "output": 4.5,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2025-04-09",
+    "knowledge_cutoff": null,
+    "description": "日日新-商量融合模态大模型-轻量版\n实现图片、文本、视频能力的原生统一，突破传统多模态分立局限，在多模基础能力、语言基础能力等核心维度全面领先，文理兼修，在多项测评中多次位列国内外第一梯队水平。",
+    "docs": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/model/fusionllm/FusionLLMs",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "sensenova",
+      "model": "SenseNova-V6-Turbo",
+      "base_url": "https://api.sensenova.cn/compatible-mode/v2",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "SenseNova-V6-Turbo"
+  ],
+  "translations": {
+    "en": {
+      "description": "SenseNova SenseChat fusion-modality large model - lightweight version\nAchieves native unification of image, text, and video capabilities, breaking through the limitations of traditionally separate modalities. It leads across core dimensions such as basic multimodal capabilities and basic language capabilities, is strong in both the humanities and sciences, and has repeatedly ranked in the first tier in China and abroad in multiple evaluations."
+    }
+  },
+  "sources": [
+    {
+      "title": "融合模态模型 | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/model/fusionllm/FusionLLMs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "发布动态 | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/release",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型调用计费 | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI 接口兼容模式 | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/overview/compatible-mode",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "图文对话生成 | 大装置帮助中心（stream、thinking 参数，图片与视频输入）",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/vision/ChatCompletions/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

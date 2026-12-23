@@ -47,7 +47,13 @@
     "knowledge_cutoff": null,
     "description": "jina-colbert-v1-en is a 137M-parameter English late-interaction retrieval model that produces token-level embeddings (128-dimensional per token) instead of a single document vector. This enables cross-encoder quality with bi-encoder efficiency: documents are indexed once, and relevance scoring happens at query time via max-pooling and summation across token pairs. It supports 8,192-token documents and was the first Jina model to bring ColBERT-style retrieval to production.",
     "docs": "https://jina.ai/models/jina-colbert-v1-en/",
-    "verified_at": "2026-11-27"
+    "verified_at": "2026-11-27",
+    "lifecycle": {
+      "replacement": [
+        "jina-colbert-v2"
+      ],
+      "source": "https://jina.ai/models/jina-colbert-v1-en"
+    }
   },
   "providers": [
     {
@@ -87,6 +93,11 @@
       "title": "Jina model catalogue — context_length 8192, per-token input pricing",
       "url": "https://api.jina.ai/v1/models",
       "retrieved_at": "2026-11-27"
+    },
+    {
+      "title": "jina-colbert-v1-en - Jina AI",
+      "url": "https://jina.ai/models/jina-colbert-v1-en",
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Jina AI API OpenAPI（/v1/embeddings 与 /v1/rerank 均列有该模型）",

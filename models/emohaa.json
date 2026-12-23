@@ -1,0 +1,91 @@
+{
+  "id": "emohaa",
+  "object": "model",
+  "created": null,
+  "owned_by": "zhipu",
+  "name": "Emohaa",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "@ai-sdk/zai",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 8192,
+    "input": null,
+    "output": 4096
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 15,
+      "output": 15,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Emohaa 是智谱推出的专业心理咨询模型，学习了经典的 Hill 助人理论，拥有人类心理咨询师的专业话术能力。该模型具有较强的倾听、情感映射、共情等情绪支持能力，帮助用户了解自身想法和感受，学习应对情绪问题，帮助用户实现乐观、积极的心理和情感状态。",
+    "docs": "https://docs.bigmodel.cn/cn/guide/models/humanoid/emohaa",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "zhipu",
+      "model": "emohaa",
+      "base_url": "https://open.bigmodel.cn/api/paas/v4",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Emohaa is a professional psychological counseling model launched by Zhipu. It has learned the classic Hill helping theory and has the professional conversational skills of a human counselor. The model has strong emotional support capabilities such as listening, emotional reflection and empathy, helping users understand their own thoughts and feelings, learn to cope with emotional problems, and achieve an optimistic and positive psychological and emotional state."
+    }
+  },
+  "sources": [
+    {
+      "title": "Emohaa | 智谱AI开放文档",
+      "url": "https://docs.bigmodel.cn/cn/guide/models/humanoid/emohaa",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Emohaa 接口文档 | 智谱旧版文档（文档站数据接口）",
+      "url": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=62",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型概览 | 智谱AI开放文档（2026-07-16 存档，原网址 https://docs.bigmodel.cn/cn/guide/start/model-overview）",
+      "url": "https://web.archive.org/web/20260716095218/https://docs.bigmodel.cn/cn/guide/start/model-overview",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

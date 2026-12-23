@@ -1,0 +1,120 @@
+{
+  "id": "animate-anyone-detect-gen2",
+  "object": "model",
+  "created": 1733788800,
+  "owned_by": "alibaba",
+  "name": "animate-anyone-detect-gen2",
+  "category": "decision",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": 0.000574,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "image",
+      "input": 0.004,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-12-10",
+    "knowledge_cutoff": null,
+    "description": "animate-anyone-detect-gen2是一个图像检测模型，专门用于检测输入的图片是否满足animate-anyone-gen2模型所需的人物图像规范。",
+    "docs": "https://web.archive.org/web/20250413082220/https://help.aliyun.com/zh/model-studio/animate-anyone-detect-api",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-07-10",
+      "shutdown_date": "2026-10-10",
+      "replacement": [
+        "qwen-image-3.0"
+      ],
+      "source": "https://www.aliyun.com/notice/118434"
+    }
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "animate-anyone-detect-gen2",
+      "base_url": "https://dashscope.aliyuncs.com",
+      "endpoints": {
+        "images": "POST /api/v1/services/aigc/image2video/aa-detect"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "animate-anyone-detect-gen2 is an image detection model dedicated to checking whether an input image meets the person image specifications required by the animate-anyone-gen2 model."
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：AnimateAnyone 图像检测API详情 | 大模型服务平台百炼（原网址 https://help.aliyun.com/zh/model-studio/animate-anyone-detect-api）",
+      "url": "https://web.archive.org/web/20250413082220/https://help.aliyun.com/zh/model-studio/animate-anyone-detect-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：模型列表 | 大模型服务平台百炼（原网址 https://help.aliyun.com/zh/model-studio/models）",
+      "url": "https://web.archive.org/web/20260309124508/https://help.aliyun.com/zh/model-studio/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Models | Alibaba Cloud Model Studio（原网址 https://www.alibabacloud.com/help/en/model-studio/models）",
+      "url": "https://web.archive.org/web/20260304021333/https://www.alibabacloud.com/help/en/model-studio/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型上架与更新-大模型服务平台百炼-阿里云",
+      "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "【大模型服务平台百炼】部分老旧模型下线通知-阿里云官网公告",
+      "url": "https://www.aliyun.com/notice/118434",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型下线机制说明-大模型服务平台百炼-阿里云",
+      "url": "https://help.aliyun.com/zh/model-studio/model-depreciation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "部分老旧模型下线通知 - 千问AI平台",
+      "url": "https://platform.qianwenai.com/docs/changelog/model-deprecations/old-models.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

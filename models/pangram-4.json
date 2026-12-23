@@ -1,0 +1,101 @@
+{
+  "id": "pangram-4",
+  "object": "model",
+  "created": 1785283200,
+  "owned_by": "pangram",
+  "name": "Pangram 4",
+  "category": "moderation",
+  "api": {
+    "types": [
+      "moderation",
+      "batch"
+    ],
+    "sdk": [
+      "pangram-sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "batch"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-07-29",
+    "knowledge_cutoff": null,
+    "description": "Pangram 4 is an AI detection model released by Pangram Labs on July 29, 2026. It is the successor to Pangram 3.3.2, with significant improvements to overall accuracy, robustness to adversarial attacks, and the more fine-grained detection of AI-assisted and mixed-authorship text.\nAs with the Pangram 3 series, Pangram 4 uses technology from the EditLens technical report. However, Pangram 4 expands on the EditLens work substantially, introducing an MoE backbone; humanizer, tokenwise, and mixed-authorship prediction heads; and a two stage training process.",
+    "docs": "https://www.pangram.com/research/model-card/pangram-4",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pangram",
+      "model": "pangram-4",
+      "base_url": "https://text.external-api.pangram.com",
+      "endpoints": {
+        "moderation": "POST /task",
+        "batch": "POST /bulk"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Pangram 4 是 Pangram Labs 于 2026 年 7 月 29 日发布的 AI 检测模型。它是 Pangram 3.3.2 的后继版本，在整体准确率、对抗攻击的稳健性，以及对 AI 辅助文本和混合作者文本的更细粒度检测方面都有显著提升。\n与 Pangram 3 系列一样，Pangram 4 使用了 EditLens 技术报告中的技术。不过，Pangram 4 在 EditLens 的基础上做了大幅扩展，引入了 MoE 主干网络，人性化改写（humanizer）、逐 token 和混合作者预测头，以及两阶段训练流程。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Pangram 4 model card | Pangram",
+      "url": "https://www.pangram.com/research/model-card/pangram-4",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models - Pangram Labs",
+      "url": "https://docs.pangram.com/api-reference/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "AI Detection - Pangram Labs",
+      "url": "https://docs.pangram.com/api-reference/ai-detection",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Bulk API - Pangram Labs",
+      "url": "https://docs.pangram.com/api-reference/bulk-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK - Pangram Labs",
+      "url": "https://docs.pangram.com/sdk/python",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pangram 4 migration guide | Pangram（2026-07-29 经 API 发布）",
+      "url": "https://www.pangram.com/blog/pangram-4-migration-guide",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Pangram（文本按每 100 词 $0.05 计费）",
+      "url": "https://www.pangram.com/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

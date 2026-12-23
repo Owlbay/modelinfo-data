@@ -1,0 +1,94 @@
+{
+  "id": "solar-decide",
+  "object": "model",
+  "created": 1790035200,
+  "owned_by": "upstage",
+  "name": "Solar Decide",
+  "category": "decision",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 524288,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.1,
+      "output": 0,
+      "cache_read": 0.1,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "preview",
+    "release_date": "2026-09-22",
+    "knowledge_cutoff": null,
+    "description": "Solar Decide is Upstage's structured decision model, served as a System One endpoint on Solar Mini 4. Send a state along with typed questions, and it returns a choice, a score, or a yes/no answer, each with a calibrated probability taken directly from the model rather than written out as text. Because it generates no prose, each decision takes a single forward pass and output tokens are free. With a 512K context window, an entire document can serve as the state. Solar Decide uses the same /v1/systemone schema as Jev, bringing Solar Mini 4's strong Korean understanding to routing, classification, and policy checks.",
+    "docs": "https://console.upstage.ai/docs/models/solar-decide",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "upstage",
+      "model": "solar-decide",
+      "base_url": "https://api.upstage.ai/v1",
+      "endpoints": {
+        "systemone": "POST /systemone"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Solar Decide 是 Upstage 的结构化决策模型，以 System One 端点的形式在 Solar Mini 4 上提供服务。发送一个状态和带类型的问题，它会返回一个选项、一个分数或一个是/否答案，每个结果都附带直接取自模型、而非以文本形式写出的校准概率。由于不生成文字内容，每次决策只需一次前向传播，且输出 token 免费。凭借 512K 上下文窗口，整篇文档都可以作为状态。Solar Decide 使用与 Jev 相同的 /v1/systemone 模式（schema），将 Solar Mini 4 出色的韩语理解能力带入路由、分类和策略检查。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Solar Decide | Upstage Docs",
+      "url": "https://console.upstage.ai/docs/models/solar-decide",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "All Models and Version History | Upstage Model Catalog",
+      "url": "https://console.upstage.ai/docs/models/history",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "System One API | Upstage Docs",
+      "url": "https://console.upstage.ai/api/systemone",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Upstage",
+      "url": "https://console.upstage.ai/docs/resources/changelog.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Responses API | Upstage Docs",
+      "url": "https://console.upstage.ai/api/responses",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

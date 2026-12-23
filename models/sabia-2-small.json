@@ -1,0 +1,138 @@
+{
+  "id": "sabia-2-small",
+  "object": "model",
+  "created": 1710288000,
+  "owned_by": "maritaca",
+  "name": "Sabiá-2 Small",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat",
+      "completions",
+      "generate"
+    ],
+    "sdk": [
+      "openai",
+      "maritalk"
+    ]
+  },
+  "limits": {
+    "context": 8192,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.2,
+      "output": 0.6,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "BRL",
+      "unit": "1M_tokens",
+      "input": 1,
+      "output": 3,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-03-13",
+    "knowledge_cutoff": null,
+    "description": "Nosso modelo mais básico, desenvolvido para tarefas simples. Ideal para aplicações que priorizam velocidade e custo.\nExemplos de uso: Gerar postagens breves para redes sociais, tradução de textos curtos, sugestões de nomes de produtos",
+    "docs": "https://web.archive.org/web/20241207021425/https://docs.maritaca.ai/pt/modelos",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2025-01-15",
+      "replacement": [
+        "sabiazinho-4"
+      ],
+      "source": "https://docs.maritaca.ai/en/models"
+    }
+  },
+  "providers": [
+    {
+      "id": "maritaca",
+      "model": "sabia-2-small",
+      "base_url": "https://chat.maritaca.ai/api",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "completions": "POST /completions",
+        "generate": "POST /chat/inference"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "sabia-2-small-2024-03-13"
+  ],
+  "translations": {
+    "zh": {
+      "description": "我们最基础的模型，为简单任务而开发。非常适合优先考虑速度和成本的应用。\n用例示例：为社交媒体生成简短帖子、翻译短文本、产品名称建议"
+    },
+    "en": {
+      "description": "Our most basic model, developed for simple tasks. Ideal for applications that prioritize speed and cost.\nExample use cases: Generating brief social media posts, translating short texts, product name suggestions"
+    }
+  },
+  "sources": [
+    {
+      "title": "Modelos | Maritaca API Documentation（2024-12-07 存档）",
+      "url": "https://web.archive.org/web/20241207021425/https://docs.maritaca.ai/pt/modelos",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Sabiá-2 | Maritaca-ai（2024-04-25 存档）",
+      "url": "https://web.archive.org/web/20240425021409/https://www.maritaca.ai/en/sabia-2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Maritaca AI（2024-09-11 存档，美元价格与上下文）",
+      "url": "https://web.archive.org/web/20240911141646/https://www.maritaca.ai/en",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Maritaca AI（2024-06-12 存档，雷亚尔价格与上下文）",
+      "url": "https://web.archive.org/web/20240612140334/https://www.maritaca.ai/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "maritalk API documentation（2024-03-15 存档）",
+      "url": "https://web.archive.org/web/20240315224134/https://maritaca-ai.github.io/maritalk-api/maritalk.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Compatibilidade com a OpenAI | Maritaca API Documentation（2024-12-07 存档）",
+      "url": "https://web.archive.org/web/20241207015011/https://docs.maritaca.ai/pt/maritalk-api/openai-compatibilidade",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Começo Rápido | Maritaca API Documentation（2024-12-07 存档）",
+      "url": "https://web.archive.org/web/20241207031344/https://docs.maritaca.ai/pt/maritalk-api/comeco-rapido",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

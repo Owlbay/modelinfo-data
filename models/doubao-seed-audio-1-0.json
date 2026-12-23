@@ -1,0 +1,133 @@
+{
+  "id": "doubao-seed-audio-1-0",
+  "object": "model",
+  "created": null,
+  "owned_by": "bytedance",
+  "name": "Doubao-Seed-Audio-1.0",
+  "category": "music",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "input": null,
+      "output": 0.15,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "minute",
+      "input": null,
+      "output": 1,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "voice_cloning",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "豆包音频生成模型是面向声音创作者的下一代语音合成引擎。 0 样本多模态音频创造，解决了长程生成场景中多角色音色难保持、情绪风格难控制的痛点，将声音创作从 “工程问题” 重新定义为 “创作问题”。",
+    "docs": "https://console.volcengine.com/ark/region:cn-beijing/model/detail?Id=doubao-seed-audio-1-0",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "bytedance",
+      "model": "seed-audio-1.0",
+      "base_url": "https://openspeech.bytedance.com",
+      "endpoints": {
+        "audio": "POST /api/v3/tts/create"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "byteplus",
+      "model": "seed-audio-1.0",
+      "base_url": "https://voice.ap-southeast-1.bytepluses.com",
+      "endpoints": {
+        "audio": "POST /api/v3/tts/create"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "USD",
+          "unit": "minute",
+          "input": null,
+          "output": 0.15,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [
+    "seed-audio-1.0"
+  ],
+  "translations": {
+    "en": {
+      "description": "The Doubao audio generation model is a next-generation speech synthesis engine for sound creators. Its zero-shot multimodal audio creation solves the pain points of keeping multiple characters' timbres consistent and controlling emotional style in long-form generation, redefining sound creation from an \"engineering problem\" to a \"creative problem\"."
+    }
+  },
+  "sources": [
+    {
+      "title": "Doubao-音频生成-1.0 模型详情 | 火山方舟",
+      "url": "https://console.volcengine.com/ark/region:cn-beijing/model/detail?Id=doubao-seed-audio-1-0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "音频生成1.0 HTTP 接口 | 豆包语音",
+      "url": "https://docs.volcengine.com/docs/doubao-voice/audio-generation-http?lang=zh",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型列表 | 豆包语音",
+      "url": "https://docs.volcengine.com/docs/doubao-voice/model-list?lang=zh",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "计费说明 | 豆包语音（豆包音频生成模型1.0 按调用后付费 1 元/分钟）",
+      "url": "https://docs.volcengine.com/docs/doubao-voice/billing-instructions?lang=zh",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Audio 1.0 API | BytePlus Seed Speech",
+      "url": "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Audio 1.0 Pricing | BytePlus Seed Speech (pay-as-you-go $0.15/minute)",
+      "url": "https://docs.byteplus.com/en/docs/byteplusvoice/audiopricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

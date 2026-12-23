@@ -1,0 +1,163 @@
+{
+  "id": "interfaze-1",
+  "object": "model",
+  "created": null,
+  "owned_by": "interfaze",
+  "name": "Interfaze 1",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@interfaze-ai/ai-sdk",
+      "@interfaze-ai/langchain",
+      "interfaze",
+      "interfaze-langchain",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 1000000,
+    "input": null,
+    "output": 32000
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio",
+      "document",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 1.5,
+      "output": 3.5,
+      "cache_read": 0,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching",
+    "web_search",
+    "code_execution",
+    "computer_use",
+    "diarization",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Our flagship model for the highest accuracy on deterministic tasks.\ninterfaze-1 is the flagship Interfaze model, for when accuracy matters most. It has a 1M-token context window for long documents, transcripts and many files in one request.",
+    "docs": "https://interfaze.ai/docs/models/interfaze-1",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "interfaze",
+      "model": "interfaze-1",
+      "base_url": "https://api.interfaze.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": "reasoning_effort"
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "我们的旗舰模型，在确定性任务上具有最高准确率。\ninterfaze-1 是 Interfaze 的旗舰模型，适用于准确率最重要的场景。它拥有 1M token 的上下文窗口，可在一次请求中处理长文档、转录稿和大量文件。"
+    }
+  },
+  "sources": [
+    {
+      "title": "interfaze-1 model card - Interfaze",
+      "url": "https://interfaze.ai/docs/models/interfaze-1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing - Interfaze",
+      "url": "https://interfaze.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Limits - Interfaze",
+      "url": "https://interfaze.ai/docs/limits",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat Completion API - Interfaze",
+      "url": "https://interfaze.ai/docs/api/chat-completion",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Structured Outputs - Interfaze",
+      "url": "https://interfaze.ai/docs/structured-output",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Function / Tool Calling - Interfaze",
+      "url": "https://interfaze.ai/docs/function-calling",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Streaming - Interfaze",
+      "url": "https://interfaze.ai/docs/streaming",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Caching - Interfaze",
+      "url": "https://interfaze.ai/docs/caching",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Interfaze 文档首页（SDK、模型对照）",
+      "url": "https://interfaze.ai/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Web search - Interfaze",
+      "url": "https://interfaze.ai/docs/web/web-search.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Code Sandboxing and Execution - Interfaze",
+      "url": "https://interfaze.ai/docs/compute/code-sandboxing.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "STT Speaker Diarization - Interfaze",
+      "url": "https://interfaze.ai/docs/audio/stt-speaker-diarization.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Precontext - Interfaze",
+      "url": "https://interfaze.ai/docs/precontext.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GUI Detection - Interfaze",
+      "url": "https://interfaze.ai/docs/vision/gui-detection.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

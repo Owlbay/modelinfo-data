@@ -1,0 +1,102 @@
+{
+  "id": "glm-4-airx",
+  "object": "model",
+  "created": null,
+  "owned_by": "zhipu",
+  "name": "GLM-4-AirX",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai",
+      "zai-sdk"
+    ]
+  },
+  "limits": {
+    "context": 8192,
+    "input": null,
+    "output": 4095
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 10,
+      "output": 10,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "web_search"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "GLM-4-AirX 专为低延时、高并发场景设计，利用 15T 高质量数据进行预训练，特别纳入了丰富的推理类合成数据，为后续的强化学习扩展奠定了基础。在后训练阶段，除了进行面向对话场景的人类偏好对齐，我们还通过拒绝采样和强化学习等技术，重点增强了模型在指令遵循、工程代码生成、函数调用等任务上的表现，以强化智能体任务所需的原子能力。\n该模型在保障与 GLM-4-Air-250414 的同等性能外，还进行了模型基础组件的技术迭代，推理环节中包含了prefill和decoder的自回归输出两个阶段，使得 GLM-4-AirX 获得更快推理速度和更强大的推理能力。",
+    "docs": "https://docs.bigmodel.cn/cn/guide/models/text/glm-4",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "zhipu",
+      "model": "glm-4-airx",
+      "base_url": "https://open.bigmodel.cn/api/paas/v4",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "GLM-4-AirX is designed for low-latency, high-concurrency scenarios. It is pre-trained on 15T of high-quality data, with a rich set of synthetic reasoning data specially included, laying the foundation for subsequent reinforcement learning scaling. In the post-training stage, in addition to human preference alignment for dialogue scenarios, we also used techniques such as rejection sampling and reinforcement learning to focus on enhancing the model's performance on tasks such as instruction following, engineering code generation and function calling, strengthening the atomic capabilities required for agentic tasks.\nWhile maintaining performance equivalent to GLM-4-Air-250414, the model has also undergone technical iteration of its basic components; the inference process includes two stages, prefill and the autoregressive output of the decoder, giving GLM-4-AirX faster inference speed and more powerful reasoning capabilities."
+    }
+  },
+  "sources": [
+    {
+      "title": "GLM-4 | 智谱 AI 开放文档",
+      "url": "https://docs.bigmodel.cn/cn/guide/models/text/glm-4",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API 定价 | 智谱 AI 开放文档",
+      "url": "https://docs.bigmodel.cn/cn/guide/start/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "核心参数（各模型最大 max_tokens） | 智谱 AI 开放文档",
+      "url": "https://docs.bigmodel.cn/cn/guide/start/concept-param",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI API 兼容 | 智谱 AI 开放文档",
+      "url": "https://docs.bigmodel.cn/cn/guide/develop/openai/introduction",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GLM-4 接口文档 | 智谱旧版文档",
+      "url": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=78",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

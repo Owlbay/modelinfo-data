@@ -1,0 +1,167 @@
+{
+  "id": "agnes-3.0-pro",
+  "object": "model",
+  "created": null,
+  "owned_by": "agnes",
+  "name": "Agnes 3.0 Pro",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "chat",
+      "messages",
+      "responses"
+    ],
+    "sdk": [
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 1048576,
+    "input": null,
+    "output": 262144
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.1,
+      "output": 0.3,
+      "cache_read": 0.01,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 0.7,
+      "output": 2,
+      "cache_read": 0.07,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Agnes 3.0 Pro is Agnes AI's new-generation Pro model, focused on real-world agentic tasks, professional document understanding, scientific coding, and long-context analysis. It is designed for applications that combine evidence, tools, and reasoning to address complex work.",
+    "docs": "https://agnes-ai.com/en/docs/agnes-30-pro",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "agnes",
+      "model": "agnes-3.0-pro",
+      "base_url": "https://apihub.agnes-ai.com/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "messages": "POST /messages",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": "thinking",
+      "reasoning_params": {
+        "messages": "thinking"
+      }
+    },
+    {
+      "id": "agnes",
+      "model": "agnes-3.0-pro",
+      "base_url": "https://api.agnes-ai.cn/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "messages": "POST /messages",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": "thinking",
+      "reasoning_params": {
+        "messages": "thinking"
+      },
+      "prices": [
+        {
+          "currency": "CNY",
+          "unit": "1M_tokens",
+          "input": 0.7,
+          "output": 2,
+          "cache_read": 0.07,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Agnes 3.0 Pro 是 Agnes AI 的新一代 Pro 模型，聚焦真实场景的智能体任务、专业文档理解、科学编码和长上下文分析。它面向结合证据、工具与推理来处理复杂工作的应用而设计。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Agnes 3.0 Pro - Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/agnes-30-pro",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Agnes 3.0 Pro（中国站）- Agnes-Ai Docs",
+      "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/agnes-30-pro",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Pricing（取刊例价 List price，不取天使用户体验价与闲时七折）- Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型定价（中国站人民币刊例价）- Agnes-Ai Docs",
+      "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FAQs（国际站 Base URL）- Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/faqs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "常见问题（中国站 Base URL）- Agnes-Ai Docs",
+      "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/faqs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Overview（API Compatibility：OpenAI 兼容）- Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Opencode Integration Guide（@ai-sdk/openai-compatible）- Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/cid7",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Prompt caching - Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/prompt-caching",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Agnes-AI/Agnes-2.5-Pro-Alpha 模型卡（K/M 换算依据：1M = 1,048,576 tokens）| Hugging Face",
+      "url": "https://huggingface.co/Agnes-AI/Agnes-2.5-Pro-Alpha",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

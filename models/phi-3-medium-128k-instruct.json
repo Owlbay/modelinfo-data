@@ -1,0 +1,128 @@
+{
+  "id": "phi-3-medium-128k-instruct",
+  "object": "model",
+  "created": 1716249600,
+  "owned_by": "microsoft",
+  "name": "Phi-3-medium-128k-instruct",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "azure-ai-inference",
+      "@azure-rest/ai-inference"
+    ]
+  },
+  "limits": {
+    "context": 131072,
+    "input": 131072,
+    "output": 4096
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.17,
+      "output": 0.68,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "fine_tuning"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-05-21",
+    "knowledge_cutoff": "2023-10",
+    "description": "The Phi-3-Medium-128K-Instruct is a 14B parameters, lightweight, state-of-the-art open model trained with the Phi-3 datasets that includes both synthetic data and the filtered publicly available websites data with a focus on high-quality and reasoning dense properties. The model belongs to the Phi-3 family with the Medium version in two variants 4k and 128K which is the context length (in tokens) that it can support.\n\nThe model has underwent a post-training process that incorporates both supervised fine-tuning and direct preference optimization for the instruction following and safety measures. When assessed against benchmarks testing common sense, language understanding, math, code, long context and logical reasoning, Phi-3-Medium-128K-Instruct showcased a robust and state-of-the-art performance among models of the same-size and next-size-up.",
+    "docs": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-models-featured?view=azureml-api-2",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2025-08-30",
+      "replacement": [
+        "phi-4"
+      ],
+      "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/retired-models"
+    }
+  },
+  "providers": [
+    {
+      "id": "microsoft",
+      "model": "Phi-3-medium-128k-instruct",
+      "base_url": "https://<your-host-name>.<your-azure-region>.models.ai.azure.com",
+      "endpoints": {
+        "chat": "POST /chat/completions?api-version=2025-04-01"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "Phi-3-medium-128k-instruct"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Phi-3-Medium-128K-Instruct 是一款 14B 参数、轻量且先进的开放模型，使用 Phi-3 数据集训练，该数据集包含合成数据和经过筛选的公开网站数据，侧重高质量和推理密集的特性。该模型属于 Phi-3 系列的 Medium 版本，有 4k 和 128K 两个变体，这是其可支持的上下文长度（以 Token 计）。\n\n该模型经过后训练，结合了监督微调和直接偏好优化，以提升指令遵循能力和安全性。在测试常识、语言理解、数学、代码、长上下文和逻辑推理的基准评估中，Phi-3-Medium-128K-Instruct 在同等规模及更大一级规模的模型中展现出稳健且先进的性能。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Featured models of Foundry model catalog（Microsoft：Phi-3-medium-128k-instruct）| Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-models-featured?view=azureml-api-2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "microsoft/Phi-3-medium-128k-instruct 官方模型卡（简介、上下文长度、训练数据截止）| Hugging Face",
+      "url": "https://huggingface.co/microsoft/Phi-3-medium-128k-instruct",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Foundry Models Pricing — Microsoft（Phi-3-medium-128k-instruct：输入 $0.17、输出 $0.68 / 1M tokens；列入 Fine-tuning models）| Microsoft Azure",
+      "url": "https://azure.microsoft.com/en-us/pricing/details/ai-foundry-models/microsoft/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "New models added to the Phi-3 family, available on Microsoft Azure (2024-05-21) | Microsoft Azure Blog",
+      "url": "https://azure.microsoft.com/en-us/blog/new-models-added-to-the-phi-3-family-available-on-microsoft-azure/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Retired Foundry Models（Phi-3-medium-128k-instruct：August 30, 2025）| Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/retired-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deploy models as standard deployments（Phi-3 等 Microsoft 模型的无服务器部署）| Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/machine-learning/how-to-deploy-models-serverless?view=azureml-api-2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Azure AI Inference client library for Python（无服务器端点地址格式；api.sdk）| Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/python/api/overview/azure/ai-inference-readme?view=azure-python-preview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Azure AI Model Inference REST API（POST /chat/completions）| Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/rest/api/microsoft-foundry/modelinference/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Migrate from Azure AI Inference SDK to OpenAI SDK（@azure-rest/ai-inference；api.sdk）| Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/how-to/model-inference-to-openai-migration",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

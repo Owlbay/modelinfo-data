@@ -1,0 +1,173 @@
+{
+  "id": "landing-ai-extract",
+  "object": "model",
+  "created": 1757635200,
+  "owned_by": "landing-ai",
+  "name": "ADE Extract",
+  "category": "ocr",
+  "api": {
+    "types": [
+      "ocr"
+    ],
+    "sdk": [
+      "landingai-ade"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 2,
+      "output": 10,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "price_details": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "amount": 2,
+      "charge": "input",
+      "service_tier": "standard",
+      "billing_granularity": "character",
+      "note": "Gen2 Extract Jobs; also the single rate of the Gen1 Extract API."
+    },
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "amount": 10,
+      "charge": "output",
+      "service_tier": "standard",
+      "billing_granularity": "character",
+      "note": "Gen2 Extract Jobs; also the single rate of the Gen1 Extract API."
+    },
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "amount": 4,
+      "charge": "input",
+      "service_tier": "priority",
+      "billing_granularity": "character",
+      "note": "Gen2 synchronous requests and priority jobs."
+    },
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "amount": 20,
+      "charge": "output",
+      "service_tier": "priority",
+      "billing_granularity": "character",
+      "note": "Gen2 synchronous requests and priority jobs."
+    }
+  ],
+  "features": [
+    "structured_output"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2025-09-12",
+    "knowledge_cutoff": null,
+    "description": "An extraction model powers the field extraction capabilities of the ADE Extract API. It analyzes your Markdown content and extracts structured data according to your JSON schema.",
+    "docs": "https://docs.landing.ai/ade/ade-extract-models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "landing-ai",
+      "model": "extract-latest",
+      "base_url": "https://api.ade.landing.ai",
+      "endpoints": {
+        "ocr": "POST /v2/extract"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "landing-ai",
+      "model": "extract-latest",
+      "base_url": "https://api.va.landing.ai",
+      "endpoints": {
+        "ocr": "POST /v1/ade/extract"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "extract-latest",
+    "extract-20261111",
+    "extract-20260903",
+    "extract-20260819",
+    "extract-20260710",
+    "extract-20260630",
+    "extract-20260314"
+  ],
+  "translations": {
+    "zh": {
+      "description": "抽取模型支撑 ADE Extract API 的字段抽取能力。它分析您的 Markdown 内容，并按照您的 JSON schema 抽取结构化数据。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Extraction Model Versions | LandingAI Docs",
+      "url": "https://docs.landing.ai/ade/ade-extract-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Extract Input Parameters | LandingAI Docs",
+      "url": "https://docs.landing.ai/dpt3/extract-input",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog (ADE Gen1) | LandingAI Docs（September 12, 2025: Separate APIs for Parsing & Extraction）",
+      "url": "https://docs.landing.ai/ade/ade-changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog (ADE Gen2) | LandingAI Docs",
+      "url": "https://docs.landing.ai/dpt3/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Credit Consumption (ADE Gen2) | LandingAI Docs",
+      "url": "https://docs.landing.ai/dpt3/credit-consumption",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Credit Consumption (ADE Gen1) | LandingAI Docs",
+      "url": "https://docs.landing.ai/ade/ade-credit-consumption",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Plans & Billing | LandingAI Docs（On the Explore and Team plans, a credit costs $0.01）",
+      "url": "https://docs.landing.ai/ade/ade-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ADE Extract (Gen2) API reference | LandingAI Docs",
+      "url": "https://docs.landing.ai/api-reference/extract/ade-extract",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ADE Extract (Gen1) API reference | LandingAI Docs",
+      "url": "https://docs.landing.ai/api-reference/tools/ade-extract",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

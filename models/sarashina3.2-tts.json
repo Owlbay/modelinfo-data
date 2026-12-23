@@ -1,0 +1,94 @@
+{
+  "id": "sarashina3.2-tts",
+  "object": "model",
+  "created": null,
+  "owned_by": "sb-intuitions",
+  "name": "Sarashina3.2 TTS",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "JPY",
+      "unit": "1M_characters",
+      "input": 0,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "日本語テキストを入力として、音声を生成する音声合成（Text-to-Speech）モデルです。読み上げ・音声案内・コンテンツのナレーションなど、テキストを音声で届けたい用途に適しています。\nプリセット音声: 女性音声 2 種（ja_f_1 / ja_f_2）と男性音声 1 種（ja_m_1）から、voice パラメータで選択できます。\n発話速度の調整: speed パラメータで、発話速度を 0.25〜4.0 倍の範囲で指定できます。\n多様な出力形式: wav / pcm / flac / mp3 / opus から、用途に応じた音声形式を選択できます。サンプリングレートは wav / pcm / flac / mp3 が 24kHz、opus が 48kHz で、いずれもモノラルです。\n再現性の向上: seed パラメータを指定すると、同じ入力テキストとシード値で近い結果が得られやすくなります。\n詳細は Speech Synthesis API リファレンス を参照してください。",
+    "docs": "https://docs.sarashina.ai/models#sarashina3-2-tts",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "sb-intuitions",
+      "model": "sarashina3.2-tts",
+      "base_url": "https://api.sarashina.ai",
+      "endpoints": {
+        "audio": "POST /v1/audio/speech"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "以日语文本为输入并生成语音的语音合成（Text-to-Speech）模型。适合朗读、语音引导、内容旁白等希望以语音传达文本的用途。\n预设音色：可通过 voice 参数从 2 种女声（ja_f_1 / ja_f_2）和 1 种男声（ja_m_1）中选择。\n语速调整：可通过 speed 参数在 0.25〜4.0 倍范围内指定语速。\n多样的输出格式：可根据用途从 wav / pcm / flac / mp3 / opus 中选择音频格式。采样率方面，wav / pcm / flac / mp3 为 24kHz，opus 为 48kHz，均为单声道。\n提升可复现性：指定 seed 参数后，相同的输入文本和种子值更容易得到相近的结果。\n详情请参阅 Speech Synthesis API 参考。"
+    },
+    "en": {
+      "description": "A speech synthesis (text-to-speech) model that takes Japanese text as input and generates speech. It is suited to uses where you want to deliver text as audio, such as reading aloud, voice guidance, and content narration.\nPreset voices: With the voice parameter, you can choose from 2 female voices (ja_f_1 / ja_f_2) and 1 male voice (ja_m_1).\nSpeaking rate adjustment: The speed parameter lets you specify the speaking rate in the range of 0.25x to 4.0x.\nVarious output formats: You can choose an audio format from wav / pcm / flac / mp3 / opus to suit your use case. The sampling rate is 24kHz for wav / pcm / flac / mp3 and 48kHz for opus, all in mono.\nImproved reproducibility: Specifying the seed parameter makes it easier to obtain similar results with the same input text and seed value.\nFor details, see the Speech Synthesis API reference."
+    }
+  },
+  "sources": [
+    {
+      "title": "Sarashina3.2 TTS · モデル一覧 – Sarashina API Docs",
+      "url": "https://docs.sarashina.ai/models#sarashina3-2-tts",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Sarashina API Docs（概要）",
+      "url": "https://docs.sarashina.ai/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Audio API (TTS) – Sarashina API Docs",
+      "url": "https://docs.sarashina.ai/api-reference/speech-synthesis",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Sarashina｜日本語に強い国産AI（全 9 个 API 模型处于免费 beta「無償ベータ版」，正文由前端渲染）",
+      "url": "https://sarashina.ai/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "wand-dubbing-clone-v1",
+  "object": "model",
+  "created": null,
+  "owned_by": "tencent",
+  "name": "WAND-Dubbing-Clone-v1",
+  "category": "translation",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "input": 0.1228,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "voice_cloning"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "翻译视频字幕与配音，输出目标语言视频。",
+    "docs": "https://cloud.tencent.com/document/product/1823/135800",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tencent",
+      "model": "wand-dubbing-clone-v1",
+      "base_url": "https://tokenhub.tencentmaas.com",
+      "endpoints": {
+        "audio": "POST /v1/wand/dubbing/async_generation"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Translates video subtitles and dubbing, and outputs a video in the target language."
+    }
+  },
+  "sources": [
+    {
+      "title": "WAND AI 配音（WAND-Dubbing-Clone）| 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/135800",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型列表 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/130051",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型价格 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/130055",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

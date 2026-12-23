@@ -1,0 +1,92 @@
+{
+  "id": "maya-2-native",
+  "object": "model",
+  "created": null,
+  "owned_by": "maya-research",
+  "name": "Maya 2 Native",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Built around the rhythm and pronunciation of individual languages. A typical use case is an order update that switches between Hindi and English in a single sentence.",
+    "docs": "https://www.mayaresearch.ai/models/maya-2/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "maya-research",
+      "model": "Maya 2 Native",
+      "base_url": "https://tts.mayaresearch.ai",
+      "endpoints": {
+        "audio": "POST /v1/tts"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "maya-research",
+      "model": "Maya 2 Native",
+      "base_url": "wss://tts.mayaresearch.ai",
+      "endpoints": {
+        "realtime": "WS /v1/tts/stream"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "围绕各个语言自身的节奏与发音打造。典型用例是在一句话中于印地语和英语之间切换的订单更新。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Maya 2 | Maya Research",
+      "url": "https://www.mayaresearch.ai/models/maya-2/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models - Maya",
+      "url": "https://docs.mayaresearch.ai/reference/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "POST /v1/tts - Maya",
+      "url": "https://docs.mayaresearch.ai/api-reference/tts",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "WSS /v1/tts/stream - Maya",
+      "url": "https://docs.mayaresearch.ai/api-reference/stream",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

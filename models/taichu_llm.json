@@ -1,0 +1,79 @@
+{
+  "id": "taichu_llm",
+  "object": "model",
+  "created": null,
+  "owned_by": "taichu",
+  "name": "Taichu-LLM",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": 8192
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "基于海量高质数据训练，具有更强的文本理解、内容创作、对话问答等能力。",
+    "docs": "https://docs.wair.ac.cn/intelligent/maas/use_model.html",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "taichu",
+      "model": "taichu_llm",
+      "base_url": "https://cloud.zidongtaichu.com/maas/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Trained on massive high-quality data, with stronger capabilities in text understanding, content creation, conversational Q&A and more."
+    }
+  },
+  "sources": [
+    {
+      "title": "模型调用 | 紫东太初文档中心",
+      "url": "https://docs.wair.ac.cn/intelligent/maas/use_model.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "预置语言大模型服务接口说明 | 紫东太初文档中心",
+      "url": "https://docs.wair.ac.cn/intelligent/maas/llmIntro.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "调用说明 | 紫东太初云",
+      "url": "https://docs.zidongtaichu.com/intelligent/maas/use_model",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

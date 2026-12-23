@@ -1,0 +1,98 @@
+{
+  "id": "slam-1",
+  "object": "model",
+  "created": 1745366400,
+  "owned_by": "assemblyai",
+  "name": "Slam-1",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "hour",
+      "input": 0.27,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "diarization",
+    "timestamps"
+  ],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2025-04-23",
+    "knowledge_cutoff": null,
+    "description": "Slam-1 is the most powerful prompt-based Speech Language Model that’s customizable to your transcription needs. Improve transcription accuracy for your industry terminology and specific use cases through prompting, without complex custom model development.",
+    "docs": "https://www.assemblyai.com/blog/slam-1-public-beta",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "assemblyai-stt-3-7"
+      ],
+      "source": "https://www.assemblyai.com/llms/models.md"
+    }
+  },
+  "providers": [
+    {
+      "id": "assemblyai",
+      "model": "slam-1",
+      "base_url": "https://api.assemblyai.com",
+      "endpoints": {
+        "audio": "POST /v2/transcript"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Slam-1 是功能最强大的基于提示词的语音语言模型，可按你的转写需求定制。通过提示词即可提高行业术语和特定用例的转写准确率，无需复杂的定制模型开发。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Slam-1 now in public beta: the most powerful prompt-based Speech Language Model to unlock real world outcomes | AssemblyAI",
+      "url": "https://www.assemblyai.com/blog/slam-1-public-beta",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "AssemblyAI Models — Authoritative Reference (legacy identifiers)",
+      "url": "https://www.assemblyai.com/llms/models.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | AssemblyAI",
+      "url": "https://www.assemblyai.com/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Products | AssemblyAI (FAQ: Slam-1 $0.27/hr)",
+      "url": "https://webflow.assemblyai.com/products",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

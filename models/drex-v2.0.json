@@ -1,0 +1,123 @@
+{
+  "id": "drex-v2.0",
+  "object": "model",
+  "created": 1791244800,
+  "owned_by": "nace-ai",
+  "name": "Drex 2.0",
+  "category": "decision",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": [
+      "nace-sdk"
+    ]
+  },
+  "limits": {
+    "context": 262144,
+    "input": 262144,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.03,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-10-06",
+    "knowledge_cutoff": null,
+    "description": "We introduce Drex v2.0 from Nace.AI, a decision model that answers typed questions about a given context. Pass the context as state (request format) with one or more named questions, and get a probability for every option back in one forward pass. Nothing is generated. Drex v2.0 beats Jev head to head in the eight-game arena (60.9%) and on email classification (AUC 0.984 against 0.981), and it runs on your own hardware with Python, llama.cpp or Ollama. It is built on Qwen3.6-35B-A3B, a mixture of experts with 35B parameters and about 3B active per token, with a Kev pointer head, and is released under the Nace.AI Open RAIL-M license.",
+    "docs": "https://console.nace.ai/docs/drex/reference/models",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-11-24",
+      "replacement": [
+        "drex-max-v2"
+      ],
+      "source": "https://console.nace.ai/docs/drex/reference/models"
+    }
+  },
+  "providers": [
+    {
+      "id": "nace-ai",
+      "model": "drex-v2.0",
+      "base_url": "https://console.nace.ai",
+      "endpoints": {
+        "systemone": "POST /v1/systemone"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "我们推出来自 Nace.AI 的 Drex v2.0，这是一款就给定上下文回答带类型问题的决策模型。将上下文作为 state（请求格式）传入，并附上一个或多个命名问题，即可在一次前向传播中得到每个选项的概率。不生成任何内容。Drex v2.0 在八款游戏的竞技场中正面击败 Jev（60.9%），在邮件分类上也胜出（AUC 0.984 对 0.981），并且可以用 Python、llama.cpp 或 Ollama 在你自己的硬件上运行。它基于 Qwen3.6-35B-A3B 构建，这是一个拥有 350 亿参数、每个 token 约激活 30 亿参数的混合专家模型，并配有 Kev 指针头，以 Nace.AI Open RAIL-M 许可证发布。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models | Drex Docs（模型 ID、发布日、价格、输入上限，以及已停用模型的停用日期与接替模型 drex-max-v2）",
+      "url": "https://console.nace.ai/docs/drex/reference/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "List models | Drex API Reference（各模型 ID 的 release_date 与停用日期）",
+      "url": "https://console.nace.ai/docs/drex/api-reference/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Drex Docs（存档 2026-11-21：drex-max-v1.1、drex-max-finance、drex-v2.0 停用前均为 $0.03，发布日与输入上限；原网址 https://console.nace.ai/docs/drex/reference/models）",
+      "url": "https://web.archive.org/web/20261121130953/https://console.nace.ai/docs/drex/reference/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Limits | Drex Docs（存档 2026-10-19：各模型的状态上限与单题输入上限；原网址 https://console.nace.ai/docs/drex/reference/limits）",
+      "url": "https://web.archive.org/web/20261019214403/https://console.nace.ai/docs/drex/reference/limits",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Drex Max | Drex Docs（存档 2026-10-19：当时只有 Drex Max 能读取图像；原网址 https://console.nace.ai/docs/drex/guides/drex-max）",
+      "url": "https://web.archive.org/web/20261019182625/https://console.nace.ai/docs/drex/guides/drex-max",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Oh My Pi | Drex Docs（omp 列出的 drex-max-v1.1、drex-max-finance、drex-v2.0 上下文 262K 与图像支持）",
+      "url": "https://console.nace.ai/docs/integrations/oh-my-pi",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "nace-ai/drex-v2.0 模型卡（Nace.AI 官方 Hugging Face 组织）",
+      "url": "https://huggingface.co/nace-ai/drex-v2.0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Evaluate questions | Drex API Reference（POST /v1/systemone）",
+      "url": "https://console.nace.ai/docs/drex/api-reference/systemone",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK | Nace Docs（nace-sdk）",
+      "url": "https://console.nace.ai/docs/developer-tools/python",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

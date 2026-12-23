@@ -1,0 +1,83 @@
+{
+  "id": "lingx-tts-2",
+  "object": "model",
+  "created": null,
+  "owned_by": "lingx",
+  "name": "LingX-TTS 2.0",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 19,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "voice_cloning"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "今天，我们推出了LingX-TTS 2.0模型，一款支持零样本音色克隆的高表现力语音生成模型。该模型通过参考音频和对应文本生成新的语音，在保持说话人音色特征的同时，完成自然、生动的语音表达，并支持笑、叹气、咳嗽等23种副语言在指定位置精准读出。同时，模型能够流利准确地朗读符号单位、数学公式、多音字和绕口令，使得其在教育、工程、技术等专业场景的落地成为可能。",
+    "docs": "https://lingx.cn/tts2.html",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "lingx",
+      "model": "lingx-tts-2",
+      "base_url": "https://lingx.cn/api",
+      "endpoints": {
+        "audio": "POST /open/v1/audio/speech-v2"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Today, we launched the LingX-TTS 2.0 model, a highly expressive speech generation model that supports zero-shot voice cloning. The model generates new speech from reference audio and its corresponding text, delivering natural, vivid vocal expression while preserving the speaker's timbre, and supports 23 kinds of paralanguage, such as laughing, sighing and coughing, voiced precisely at specified positions. The model can also read symbols and units, mathematical formulas, polyphonic characters and tongue twisters fluently and accurately, making it possible to deploy it in professional scenarios such as education, engineering and technology."
+    }
+  },
+  "sources": [
+    {
+      "title": "LingX-TTS 2.0 发布：音色克隆，让声音身份延续到每一句新表达",
+      "url": "https://lingx.cn/tts2.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LingX-TTS 2.0 API 参考｜聆芯智语",
+      "url": "https://lingx.cn/tts-api-doc.html",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

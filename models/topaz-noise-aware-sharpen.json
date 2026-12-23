@@ -1,0 +1,90 @@
+{
+  "id": "topaz-noise-aware-sharpen",
+  "object": "model",
+  "created": 1778716800,
+  "owned_by": "topaz",
+  "name": "Noise-Aware Sharpen",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-05-14",
+    "knowledge_cutoff": null,
+    "description": "Noise-Aware Sharpen is an intelligent automatic sharpening model that uses AI-driven image analysis to evaluate both image quality and scene content before applying sharpening. Unlike traditional sharpening tools that enhance detail and noise equally, the model automatically separates true image detail from digital noise and compression artifacts before intelligently restoring clarity. The result is sharper textures, facial features, fur, and fine edges while preserving the natural character of the original image.\nBy avoiding aggressive edge enhancement, Noise-Aware Sharpen reduces halos, oversharpening, and harsh digital artifacts commonly introduced by conventional sharpening filters. This model is especially effective for low-light, high ISO, wildlife, sports, nighttime, or grain-heavy photography where visible grain or noise is already present or intentionally part of the atmosphere of the shot. It performs best on high-resolution and production-quality imagery where preserving realism and fine detail is critical.",
+    "docs": "https://developer.topazlabs.com/image-models/sharpening/noise-aware-sharpen",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "Auto Sharpen",
+      "base_url": "https://api.topazlabs.com/image/v1",
+      "endpoints": {
+        "images": "POST /sharpen/async"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Noise-Aware Sharpen 是一款智能自动锐化模型，在锐化之前先通过 AI 驱动的图像分析评估图像质量和场景内容。传统锐化工具会同等增强细节和噪点，而该模型会先自动将真实的图像细节与数字噪点、压缩伪影区分开，再智能地恢复清晰度。由此得到更清晰的纹理、面部特征、毛发和精细边缘，同时保留原始图像的自然特征。\nNoise-Aware Sharpen 避免激进的边缘增强，从而减少传统锐化滤镜常带来的光晕、过度锐化和生硬的数字伪影。该模型尤其适用于低光、高 ISO、野生动物、体育、夜间或颗粒感较重的摄影，即画面中本就存在可见的颗粒或噪点，或颗粒、噪点是画面氛围中有意保留的一部分。它在高分辨率、制作级品质的影像上表现最佳，对这类影像而言，保留真实感和精细细节至关重要。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Noise-Aware Sharpen | Developer Documentation",
+      "url": "https://developer.topazlabs.com/image-models/sharpening/noise-aware-sharpen",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/image",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Topaz Labs | Speed Update",
+      "url": "https://www.topazlabs.com/updates/speed",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Topaz Labs | Updates",
+      "url": "https://www.topazlabs.com/updates",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

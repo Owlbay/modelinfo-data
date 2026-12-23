@@ -1,0 +1,99 @@
+{
+  "id": "heygen-avatar-iii",
+  "object": "model",
+  "created": null,
+  "owned_by": "heygen",
+  "name": "HeyGen Avatar III",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "input": null,
+      "output": 0.6,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "batch"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Avatar III is a HeyGen rendering engine on the v3 API, built around a dedicated photo-to-video pipeline — a higher-quality re-engineered model for photo avatars and video avatars (digital twins and studio avatars).",
+    "docs": "https://developers.heygen.com/docs/avatar-iii",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "heygen",
+      "model": "avatar_iii",
+      "base_url": "https://api.heygen.com",
+      "endpoints": {
+        "video": "POST /v3/videos"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "avatar_iii"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Avatar III 是 v3 API 上的 HeyGen 渲染引擎，围绕专用的照片转视频流水线构建——这是一款重新设计、质量更高的模型，适用于照片数字人和视频数字人（数字分身与影棚数字人）。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Avatar III | HeyGen Developers",
+      "url": "https://developers.heygen.com/docs/avatar-iii",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models — engine.type 对照表 | HeyGen Developers",
+      "url": "https://developers.heygen.com/docs/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create Video | HeyGen Developers",
+      "url": "https://developers.heygen.com/docs/reference/create-video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "HeyGen API Pricing & Credits Explained — Avatar III engine（取最低档：Digital Twin，每分钟）",
+      "url": "https://help.heygen.com/en/articles/10060327-heygen-api-pricing-credits-explained",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create Video Batch | HeyGen Developers",
+      "url": "https://developers.heygen.com/docs/reference/create-video-batch",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

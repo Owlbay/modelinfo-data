@@ -1,0 +1,76 @@
+{
+  "id": "fanar-oryx-ivu-2",
+  "object": "model",
+  "created": null,
+  "owned_by": "fanar",
+  "name": "Fanar-Oryx-IVU-2",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Arabic and English image and video understanding, culturally aware and able to read Arabic calligraphy.",
+    "docs": "https://fanar.qa/en/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "fanar",
+      "model": "Fanar-Oryx-IVU-2",
+      "base_url": "https://api.fanar.qa",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "支持阿拉伯语和英语的图像与视频理解，具备文化感知能力，并能识读阿拉伯书法。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Fanar Models",
+      "url": "https://fanar.qa/en/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Fanar API OpenAPI specification",
+      "url": "https://api.fanar.qa/openapi.json",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

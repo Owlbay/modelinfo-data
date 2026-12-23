@@ -1,0 +1,153 @@
+{
+  "id": "mureka-7.6",
+  "object": "model",
+  "created": 1765238400,
+  "owned_by": "skywork",
+  "name": "Mureka V7.6",
+  "category": "music",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 0.03,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 0.25,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "voice_cloning",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2025-12-09",
+    "knowledge_cutoff": null,
+    "description": "By V7.6, MusiCoT further covered different musical languages and natural languages, and multilingual stability and quality continued to improve.",
+    "docs": "https://www.mureka.ai/blog_en/what-is-mureka.html",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "mureka",
+      "model": "mureka-7.6",
+      "base_url": "https://api.mureka.ai",
+      "endpoints": {
+        "audio": "POST /v1/song/generate"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "mureka",
+      "model": "mureka-7.6",
+      "base_url": "https://api.mureka.cn",
+      "endpoints": {
+        "audio": "POST /v1/song/generate"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "CNY",
+          "unit": "request",
+          "input": null,
+          "output": 0.25,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "到 V7.6，MusiCoT 进一步覆盖不同的音乐语言与自然语言，多语言稳定性和质量持续提升。"
+    }
+  },
+  "sources": [
+    {
+      "title": "What is Mureka? | Mureka",
+      "url": "https://www.mureka.ai/blog_en/what-is-mureka.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Mureka API Platform",
+      "url": "https://platform.mureka.ai/docs/en/changelog.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Lyrics to song | Mureka API Platform（API 参考，model 枚举）",
+      "url": "https://platform.mureka.ai/docs/api/operations/post-v1-song-generate.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Generate instrumental | Mureka API Platform（API 参考，model 枚举）",
+      "url": "https://platform.mureka.ai/docs/api/operations/post-v1-instrumental-generate.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Generate soundtrack | Mureka API Platform（API 参考，图片/视频配乐，model 枚举）",
+      "url": "https://platform.mureka.ai/docs/api/operations/post-v1-soundtrack-generate.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "APIs & Pricing | Mureka API Platform（Lyrics to song，美元/首）",
+      "url": "https://platform.mureka.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API 定价 | Mureka API Platform（国内站，歌词生曲，元/首）",
+      "url": "https://platform.mureka.cn/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Quickstart | Mureka API Platform",
+      "url": "https://platform.mureka.ai/docs/en/quickstart.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "快速入门 | Mureka API Platform（国内站）",
+      "url": "https://platform.mureka.cn/docs/cn/quickstart.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "歌词生成歌曲 | Mureka API Platform（国内站 API 参考，model 枚举）",
+      "url": "https://platform.mureka.cn/docs/api/operations/post-v1-song-generate.html",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "zoom-guardrails",
+  "object": "model",
+  "created": 1797292800,
+  "owned_by": "zoom",
+  "name": "Zoom Guardrails",
+  "category": "moderation",
+  "api": {
+    "types": [
+      "moderation"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.042,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-15",
+    "knowledge_cutoff": null,
+    "description": "Use the zoom-guardrails model to classify text against 11 predefined safety categories. The categories are fixed by the model, so the request contains input and no questions.",
+    "docs": "https://developers.zoom.us/docs/ai-services/decisions/guardrails/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "zoom",
+      "model": "zoom-guardrails",
+      "base_url": "https://api.zoom.us/v2",
+      "endpoints": {
+        "moderation": "POST /aiservices/decisions/decide"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "使用 zoom-guardrails 模型，按 11 个预定义安全类别对文本进行分类。类别由模型固定，因此请求只包含 input，不包含 questions。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Guardrails（zoom-guardrails）| Zoom Developer Docs",
+      "url": "https://developers.zoom.us/docs/ai-services/decisions/guardrails/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Decisions API（Models：zoom-decisions、zoom-decisions-pro、zoom-guardrails）| Zoom Developer Docs",
+      "url": "https://developers.zoom.us/docs/ai-services/decisions/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Pricing（Decisions $0.042、Decisions Pro $0.10、Guardrails $0.042 per 1M tokens）| Zoom AI Services",
+      "url": "https://www.zoom.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "How Zoom Guardrails 1.0 advances the safety intelligence behind our Conversation-to-Completion vision（Published on December 15, 2026）| Zoom",
+      "url": "https://www.zoom.com/en/ai-research/from-conversation-to-trusted-completion-with-zoom-ai-services/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

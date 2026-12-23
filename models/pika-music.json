@@ -1,0 +1,99 @@
+{
+  "id": "pika-music",
+  "object": "model",
+  "created": 1786665600,
+  "owned_by": "pika",
+  "name": "Pika Music",
+  "category": "music",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "input": null,
+      "output": 0.015,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "voice_cloning"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-08-14",
+    "knowledge_cutoff": null,
+    "description": "Generate original music from a text description, lyrics, musical reference, and voice sample.",
+    "docs": "https://dev.pika.art/models/pika/pika-audio/pika-music",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pika",
+      "model": "pika/pika-audio/pika-music",
+      "base_url": "https://api.dev.pika.art",
+      "endpoints": {
+        "audio": "POST /v1/media/pika/pika-audio/pika-music"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "pika/pika-audio/pika-music"
+  ],
+  "translations": {
+    "zh": {
+      "description": "根据文字描述、歌词、音乐参考和人声样本生成原创音乐。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Pika Music | Pika API",
+      "url": "https://dev.pika.art/models/pika/pika-audio/pika-music",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pika Music | Pika API（接口说明）",
+      "url": "https://dev.pika.art/llms/pika/pika-audio/pika-music",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Everything You Want to Hear — Pika Blog",
+      "url": "https://pika.art/blog/pika-audio-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Pika Music — Pika Blog",
+      "url": "https://pika.art/blog/pika-music",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Pika API",
+      "url": "https://dev.pika.art/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "glm-asr",
+  "object": "model",
+  "created": 1745366400,
+  "owned_by": "zhipu",
+  "name": "GLM-ASR",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "zai-sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "minute",
+      "input": 0.06,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2025-04-23",
+    "knowledge_cutoff": null,
+    "description": "GLM-ASR 是智谱新一代语音识别模型，相较于传统 ASR 模型，GLM-ASR 在上下文智能理解、抗噪性能及多语言转录等方面取得了显著提升，可以被广泛地应用于各类语音转文本的场景中。",
+    "docs": "https://docs.bigmodel.cn/cn/guide/models/sound-and-video/glm-asr",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "zhipu",
+      "model": "glm-asr",
+      "base_url": "https://open.bigmodel.cn/api/paas/v4",
+      "endpoints": {
+        "audio": "POST /audio/transcriptions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "GLM-ASR is Zhipu's new-generation speech recognition model. Compared with traditional ASR models, GLM-ASR achieves significant improvements in intelligent context understanding, noise robustness and multilingual transcription, and can be widely applied in all kinds of speech-to-text scenarios."
+    }
+  },
+  "sources": [
+    {
+      "title": "GLM-ASR | 智谱 AI 开放文档",
+      "url": "https://docs.bigmodel.cn/cn/guide/models/sound-and-video/glm-asr",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型与产品发布记录 | 智谱 AI 开放文档",
+      "url": "https://docs.bigmodel.cn/cn/update/new-releases",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GLM-ASR 接口文档（旧版文档数据接口，含分句时间 segments）| 智谱 AI 开放平台",
+      "url": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=336",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

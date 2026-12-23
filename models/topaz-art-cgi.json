@@ -1,0 +1,96 @@
+{
+  "id": "topaz-art-cgi",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Art & CGI",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Art & CGI is tailored for non-photographic imagery such as illustrations, digital art, renders, and stylized graphics. It preserves clean edges, flat color regions, and intentional line work without introducing photographic texture.",
+    "docs": "https://developer.topazlabs.com/image-models/upscaling-and-enhancement/precision/art-and-cgi",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "topaz-wonder-3.5"
+      ],
+      "source": "https://developer.topazlabs.com/image-models/upscaling-and-enhancement/precision/art-and-cgi"
+    }
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "CGI",
+      "base_url": "https://api.topazlabs.com/image/v1",
+      "endpoints": {
+        "images": "POST /enhance/async"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Art & CGI 专为插画、数字艺术、渲染图和风格化图形等非摄影图像打造。它保留干净的边缘、平涂色块和有意为之的线条，不会引入摄影纹理。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Art & CGI | Developer Documentation",
+      "url": "https://developer.topazlabs.com/image-models/upscaling-and-enhancement/precision/art-and-cgi",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/image",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "All Active Models | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/all-active-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Precision Upscaling | Developer Documentation",
+      "url": "https://developer.topazlabs.com/image-models/upscaling-and-enhancement/precision",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

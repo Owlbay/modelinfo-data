@@ -1,0 +1,80 @@
+{
+  "id": "nv-embedcode-7b-v1",
+  "object": "model",
+  "created": null,
+  "owned_by": "nvidia",
+  "name": "NV-EmbedCode-v1",
+  "category": "embedding",
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "The NV-EmbedCode model is a 7B Mistral-based embedding model optimized for code retrieval, supporting text, code, and hybrid queries.\nCode retrieval is a critical task in many domains including coding assistance, code explanation, summarization, and documentation search. NV-EmbedCode transforms the input code or textual data into dense vector representations, known as embeddings, enabling effective retrieval and search.\nThis model is ready for commercial use.\nNV-EmbdeCode is part of NVIDIA's effort to provide state-of-the-art, commercially-ready models and microservices, optimized for the lowest latency and highest throughput. The models that form the core of this solution have been trained using responsibly selected, auditable data sources.",
+    "docs": "https://build.nvidia.com/nvidia/nv-embedcode-7b-v1",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-08-24",
+      "source": "https://build.nvidia.com/nvidia/nv-embedcode-7b-v1"
+    }
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/nv-embedcode-7b-v1",
+      "base_url": "https://integrate.api.nvidia.com",
+      "endpoints": {
+        "embeddings": "POST /v1/embeddings"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/nv-embedcode-7b-v1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "NV-EmbedCode 模型是一款基于 Mistral 的 7B 嵌入模型，针对代码检索进行了优化，支持文本、代码和混合查询。\n代码检索是许多领域中的关键任务，包括编码辅助、代码解释、摘要和文档搜索。NV-EmbedCode 将输入的代码或文本数据转换为稠密向量表示（即嵌入），从而实现有效的检索和搜索。\n该模型可用于商业用途。\nNV-EmbdeCode 是 NVIDIA 提供先进的、可商用的模型和微服务这一工作的一部分，这些模型和微服务针对最低延迟和最高吞吐量进行了优化。构成该解决方案核心的模型使用负责任地挑选的、可审计的数据源训练。"
+    }
+  },
+  "sources": [
+    {
+      "title": "nv-embedcode-7b-v1 Model by NVIDIA | NVIDIA NIM（含弃用公告与 API 参数）",
+      "url": "https://build.nvidia.com/nvidia/nv-embedcode-7b-v1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "nv-embedcode-7b-v1 模型卡（官方 Markdown 版）（上下文说法不一：Specifications 写 4,096 tokens，正文写理论约 131K，API 参数写最大 8192 tokens，故为 null）",
+      "url": "https://build.nvidia.com/nvidia/nv-embedcode-7b-v1.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

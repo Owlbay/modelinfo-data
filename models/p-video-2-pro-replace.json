@@ -1,0 +1,94 @@
+{
+  "id": "p-video-2-pro-replace",
+  "object": "model",
+  "created": null,
+  "owned_by": "pruna",
+  "name": "P-Video-2-Pro-Replace",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "video",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.05,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "editing"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "P-Video-2-Pro-Replace puts the person from a picture into a source video. The camera, framing, background, other people, timing and motion of the video stay as they are, and the source soundtrack is kept: the new person's lips follow the original audio. Give one picture to replace the main person, or two pictures and an instruction_prompt saying who replaces whom. Videos from 1 to 120 seconds, output at 480p, 768p, 1080p, 2k or 4k, 24 fps.",
+    "docs": "https://docs.api.pruna.ai/guides/models/p-video-2-pro-replace",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pruna",
+      "model": "p-video-2-pro-replace",
+      "base_url": "https://api.pruna.ai/v1",
+      "endpoints": {
+        "video": "POST /predictions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "P-Video-2-Pro-Replace 将图片中的人物放入源视频。视频的镜头、构图、背景、其他人物、时间节奏和动作保持不变，并保留源音轨：新人物的口型跟随原始音频。提供一张图片可替换主要人物，或提供两张图片以及说明谁替换谁的 instruction_prompt。视频时长 1 至 120 秒，输出为 480p、768p、1080p、2k 或 4k，24 fps。"
+    }
+  },
+  "sources": [
+    {
+      "title": "p-video-2-pro-replace | Developer Portal",
+      "url": "https://docs.api.pruna.ai/guides/models/p-video-2-pro-replace",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Available Models | Developer Portal",
+      "url": "https://docs.api.pruna.ai/guides/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "P-Video-2-Pro-Replace Model - Pruna AI",
+      "url": "https://www.pruna.ai/p-video-2-pro-replace",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing - Pruna AI",
+      "url": "https://www.pruna.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

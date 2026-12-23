@@ -1,0 +1,126 @@
+{
+  "id": "agnes-video-3.0-preview",
+  "object": "model",
+  "created": null,
+  "owned_by": "agnes",
+  "name": "Agnes Video 3.0 Preview",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.08,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "input": null,
+      "output": 0.5,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "preview",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Agnes Video 3.0 Preview is Agnes AI's next-generation text-to-video model.",
+    "docs": "https://agnes-ai.com/en/docs/agnes-video-30-preview",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "agnes",
+      "model": "agnes-video-3.0-preview",
+      "base_url": "https://apihub.agnes-ai.com/v1",
+      "endpoints": {
+        "video": "POST /videos"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "agnes",
+      "model": "agnes-video-3.0-preview",
+      "base_url": "https://api.agnes-ai.cn/v1",
+      "endpoints": {
+        "video": "POST /videos"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "CNY",
+          "unit": "second",
+          "input": null,
+          "output": 0.5,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Agnes Video 3.0 Preview 是 Agnes AI 的新一代文生视频模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Agnes Video 3.0 Preview | Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/agnes-video-30-preview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Agnes Video 3.0 Preview（中国站）| Agnes-Ai 文档",
+      "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/agnes-video-30-preview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Pricing（1080P $0.08 / second）| Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型定价（中国站，1080P ¥0.50 / 秒）| Agnes-Ai 文档",
+      "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FAQs（国际站 Base URL https://apihub.agnes-ai.com/v1 与各端点路径）| Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/faqs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "常见问题（中国站 Base URL https://api.agnes-ai.cn/v1）| Agnes-Ai 文档",
+      "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/faqs",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

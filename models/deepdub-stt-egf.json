@@ -1,0 +1,68 @@
+{
+  "id": "deepdub-stt-egf",
+  "object": "model",
+  "created": null,
+  "owned_by": "deepdub",
+  "name": "stt-egf",
+  "category": "speech",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "The earlier stt-egf model transcribes Hebrew and English only. It returns no error for other languages, so use chorus for them.",
+    "docs": "https://docs.deepdub.ai/api-reference/stt/realtime",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "deepdub",
+      "model": "stt-egf",
+      "base_url": "wss://wsgw.deepdub.ai",
+      "endpoints": {
+        "realtime": "WS /transcribe-websocket"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "较早的 stt-egf 模型仅转写希伯来语和英语。对其他语言它不会返回错误，因此其他语言请使用 chorus。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Real-time speech-to-text - Deepdub Documentation",
+      "url": "https://docs.deepdub.ai/api-reference/stt/realtime",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

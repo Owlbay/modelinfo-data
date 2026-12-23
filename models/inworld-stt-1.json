@@ -1,0 +1,125 @@
+{
+  "id": "inworld-stt-1",
+  "object": "model",
+  "created": null,
+  "owned_by": "inworld",
+  "name": "Realtime STT-1",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "hour",
+      "input": 0.1,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "diarization",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Inworld STT transcribes speech in 30 languages with high accuracy and low latency for live voice agents. Alongside the transcript, it returns Voice Profile signals: age, gender, emotion, vocal style, and accent. You can tune turn detection or control turns yourself.\nUse synchronous transcription for complete audio files, and bidirectional WebSocket streaming for live audio. Both run the same models: inworld/inworld-stt-1.5, the latest, and inworld/inworld-stt-1.",
+    "docs": "https://docs.inworld.ai/stt/overview",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "inworld",
+      "model": "inworld/inworld-stt-1",
+      "base_url": "https://api.inworld.ai",
+      "endpoints": {
+        "audio": "POST /stt/v1/transcribe"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "inworld",
+      "model": "inworld/inworld-stt-1",
+      "base_url": "wss://api.inworld.ai",
+      "endpoints": {
+        "realtime": "WS /stt/v1/transcribe:streamBidirectional"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "inworld/inworld-stt-1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Inworld STT 能以高准确率和低延迟转写 30 种语言的语音，面向实时语音智能体。除转写文本外，它还返回声音画像（Voice Profile）信号：年龄、性别、情绪、声音风格和口音。您可以调整轮次检测，也可以自行控制轮次。\n完整音频文件使用同步转写，实时音频使用双向 WebSocket 流式传输。两者运行相同的模型：最新的 inworld/inworld-stt-1.5，以及 inworld/inworld-stt-1。"
+    }
+  },
+  "sources": [
+    {
+      "title": "STT overview | Inworld AI Docs",
+      "url": "https://docs.inworld.ai/stt/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "STT release notes | Inworld AI Docs",
+      "url": "https://docs.inworld.ai/release-notes/stt.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Inworld AI（On-Demand 标准价）",
+      "url": "https://inworld.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LLM Inference Models | Inworld AI（Realtime STT-1）",
+      "url": "https://inworld.ai/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Transcribe API reference | Inworld AI Docs",
+      "url": "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Transcribe (WebSocket) API reference | Inworld AI Docs",
+      "url": "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe-stream-websocket.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speaker diarization | Inworld AI Docs",
+      "url": "https://docs.inworld.ai/stt/speaker-diarization",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Transcribe API reference | Inworld AI Docs",
+      "url": "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

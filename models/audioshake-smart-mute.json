@@ -1,0 +1,83 @@
+{
+  "id": "audioshake-smart-mute",
+  "object": "model",
+  "created": null,
+  "owned_by": "audioshake",
+  "name": "Smart Mute",
+  "category": "music",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "audioshake"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio",
+      "video"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Intelligently mute selected content while preserving the rest.",
+    "docs": "https://api.audioshake.ai/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "audioshake",
+      "model": "smart_mute",
+      "base_url": "https://api.audioshake.ai",
+      "endpoints": {
+        "audio": "POST /tasks"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "智能静音所选内容，同时保留其余部分。"
+    }
+  },
+  "sources": [
+    {
+      "title": "List Models（GET /models 接口返回：名称、说明、输入输出格式、access 为 requestAccess，未给出积分）",
+      "url": "https://api.audioshake.ai/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "List Models - AudioShake Developers（id 即 POST /tasks 的 model 取值；access 字段含义）",
+      "url": "https://developer.audioshake.ai/api-reference/models/list",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create Task - AudioShake Developers",
+      "url": "https://developer.audioshake.ai/api-reference/tasks/create",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python Library & CLI - AudioShake Developers",
+      "url": "https://developer.audioshake.ai/tools/python",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "flux-video-edit-v1",
+  "object": "model",
+  "created": null,
+  "owned_by": "black-forest-labs",
+  "name": "FLUX Video Edit [fast]",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.03,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "editing"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Edit an existing clip with a prompt: remove, add or replace objects, change the setting, restyle, change text or dialogue.\nSend FLUX Video Edit [fast] a clip and say what should be different. Everything the prompt doesn't mention stays as shot: length, framing, camera, timing and audio all come from the source.",
+    "docs": "https://docs.bfl.ml/flux_tools/flux_video_edit",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "black-forest-labs",
+      "model": "flux-tools/video-edit-v1",
+      "base_url": "https://api.bfl.ai",
+      "endpoints": {
+        "video": "POST /v1/flux-tools/video-edit-v1"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "flux-tools/video-edit-v1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "用提示词编辑现有片段：移除、添加或替换物体，更改场景，重塑风格，更改文字或对白。\n向 FLUX Video Edit [fast] 发送一段片段，并说明需要改变什么。提示词未提及的一切都保持拍摄时的原样：时长、取景、镜头、节奏和音频均来自源片段。"
+    }
+  },
+  "sources": [
+    {
+      "title": "FLUX Video Edit | Black Forest Labs Docs",
+      "url": "https://docs.bfl.ml/flux_tools/flux_video_edit",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Edit a video | Black Forest Labs Docs",
+      "url": "https://docs.bfl.ml/api-reference/tools/video-edit",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Black Forest Labs",
+      "url": "https://bfl.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FLUX API OpenAPI specification",
+      "url": "https://api.bfl.ai/openapi.json",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

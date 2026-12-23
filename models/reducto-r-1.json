@@ -1,0 +1,106 @@
+{
+  "id": "reducto-r-1",
+  "object": "model",
+  "created": null,
+  "owned_by": "reducto",
+  "name": "r-1",
+  "category": "ocr",
+  "api": {
+    "types": [
+      "ocr"
+    ],
+    "sdk": [
+      "reductoai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image",
+      "document"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "page",
+      "input": 0.01,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "batch"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "r-1 is Reducto's parsing model. It reads each page in one pass and returns text, tables, figures, layout, reading order, and formatting, with a bounding box for every block. You do not need to turn on OCR modes, formatting options, figure summaries, or agentic passes. r-1 does that work by default.",
+    "docs": "https://docs.reducto.ai/parse/r-1",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "reducto",
+      "model": "r-1",
+      "base_url": "https://platform.reducto.ai",
+      "endpoints": {
+        "ocr": "POST /parse"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "r-1-latest"
+  ],
+  "translations": {
+    "zh": {
+      "description": "r-1 是 Reducto 的解析模型。它一次性读取每个页面，返回文本、表格、图、版面、阅读顺序和格式，并为每个块给出边界框。你无需开启 OCR 模式、格式选项、图摘要或智能体处理步骤，r-1 默认就会完成这些工作。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Parse r-1 and r-1 mini | Reducto Documentation",
+      "url": "https://docs.reducto.ai/parse/r-1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Versions | Reducto Documentation",
+      "url": "https://docs.reducto.ai/reference/model-versions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Usage and Pricing（r-1 $10 / 1,000 pages） | Reducto Documentation",
+      "url": "https://docs.reducto.ai/reference/credit-usage",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Batch Queue | Reducto Documentation",
+      "url": "https://docs.reducto.ai/workflows/batch-queue",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Upload（支持的文件格式） | Reducto Documentation",
+      "url": "https://docs.reducto.ai/upload/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Quickstart（SDK 安装） | Reducto Documentation",
+      "url": "https://docs.reducto.ai/quickstart",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

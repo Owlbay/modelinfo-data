@@ -1,0 +1,154 @@
+{
+  "id": "gigachat-2-pro",
+  "object": "model",
+  "created": 1741824000,
+  "owned_by": "sber",
+  "name": "GigaChat 2 Pro",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "chat",
+      "batch"
+    ],
+    "sdk": [
+      "gigachat",
+      "langchain-gigachat",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 128000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "output": [
+      "text",
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "RUB",
+      "unit": "1M_tokens",
+      "input": 500,
+      "output": 500,
+      "cache_read": 0,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching",
+    "batch"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2025-03-13",
+    "knowledge_cutoff": null,
+    "description": "Модель лучше справляется со сложными инструкциями и решает комплексные задачи. Сильна в суммаризации, рерайтинге, редактировании текстов и ответах на вопросы. Эффективна в прикладных областях, например, в экономике и юриспруденции",
+    "docs": "https://developers.sber.ru/docs/ru/gigachat/models/gigachat-2-pro",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "sber",
+      "model": "GigaChat-2-Pro",
+      "base_url": "https://api.giga.chat/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "batch": "POST /batches"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "GigaChat-Pro"
+  ],
+  "translations": {
+    "zh": {
+      "description": "该模型能更好地处理复杂指令并解决综合性任务。擅长摘要、改写、文本编辑和问答。在经济、法律等应用领域表现高效"
+    },
+    "en": {
+      "description": "The model copes better with complex instructions and solves multi-faceted tasks. It is strong at summarization, rewriting, text editing and question answering. It is effective in applied fields such as economics and law"
+    }
+  },
+  "sources": [
+    {
+      "title": "GigaChat 2 Pro | Документация для разработчиков",
+      "url": "https://developers.sber.ru/docs/ru/gigachat/models/gigachat-2-pro",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Выбор модели для генерации | Документация для разработчиков",
+      "url": "https://developers.sber.ru/docs/ru/gigachat/guides/selecting-a-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Обновления моделей | Документация для разработчиков",
+      "url": "https://developers.sber.ru/docs/ru/gigachat/models/updates",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Тарифы GigaChat API для физлиц | Документация для разработчиков",
+      "url": "https://developers.sber.ru/docs/ru/gigachat/tariffs/individual-tariffs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Тарифы GigaChat API для юрлиц | Документация для разработчиков",
+      "url": "https://developers.sber.ru/docs/ru/gigachat/tariffs/legal-tariffs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Подсчет токенов（缓存 Token 不计费） | Документация для разработчиков",
+      "url": "https://developers.sber.ru/docs/ru/gigachat/guides/counting-tokens",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Сгенерировать ответ (POST /v1/chat/completions) | Документация для разработчиков",
+      "url": "https://developers.sber.ru/docs/ru/gigachat/api/reference/rest/post-chat",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Работа с функциями | Документация для разработчиков",
+      "url": "https://developers.sber.ru/docs/ru/gigachat/guides/functions/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Генерация структурированных данных | Документация для разработчиков",
+      "url": "https://developers.sber.ru/docs/ru/gigachat/guides/structured-output",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Потоковая генерация токенов | Документация для разработчиков",
+      "url": "https://developers.sber.ru/docs/ru/gigachat/guides/response-token-streaming",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Обработка задач в пакетном режиме | Документация для разработчиков",
+      "url": "https://developers.sber.ru/docs/ru/gigachat/guides/batches",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Пакет запросов (POST /v1/batches) | Документация для разработчиков",
+      "url": "https://developers.sber.ru/docs/ru/gigachat/api/reference/rest/post-batches",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Совместимость с OpenAI | Документация для разработчиков",
+      "url": "https://developers.sber.ru/docs/ru/gigachat/guides/compatible-openai",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "quasar-438b",
+  "object": "model",
+  "created": 1785888000,
+  "owned_by": "multiverse-computing",
+  "name": "Quasar 438B",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat",
+      "responses"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "high",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.11,
+      "output": 0.33,
+      "cache_read": 0.0099,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-08-05",
+    "knowledge_cutoff": null,
+    "description": "Quasar 438B is exposed through POST /v1/chat/completions using the standard OpenAI-compatible chat payload. It supports function / tool calling (tools, tool_choice, assistant tool_calls) and works with structured outputs via response_format where applicable.",
+    "docs": "https://web.archive.org/web/20260903102803/https://docs.compactif.ai/models/quasar_438b/",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-11-03",
+      "replacement": [
+        "quasar-1-2-358b"
+      ],
+      "source": "https://docs.compactif.ai/deprecations/"
+    }
+  },
+  "providers": [
+    {
+      "id": "compactifai",
+      "model": "quasar-438b",
+      "base_url": "https://api.compactif.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "responses": "reasoning.effort"
+      }
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Quasar 438B 通过 POST /v1/chat/completions 提供，使用标准的 OpenAI 兼容对话请求体。它支持函数/工具调用（tools、tool_choice、助手 tool_calls），并在适用时可通过 response_format 使用结构化输出。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Quasar 438B | CompactifAI API（原网址 https://docs.compactif.ai/models/quasar_438b/）",
+      "url": "https://web.archive.org/web/20260903102803/https://docs.compactif.ai/models/quasar_438b/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deprecations | CompactifAI API",
+      "url": "https://docs.compactif.ai/deprecations/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | CompactifAI API（上线、2026-10-22 价格、停用）",
+      "url": "https://docs.compactif.ai/changelog/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Responses API | CompactifAI API（原网址 https://docs.compactif.ai/features/responses/）",
+      "url": "https://web.archive.org/web/20260903102803/https://docs.compactif.ai/features/responses/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Structured Output | CompactifAI API（原网址 https://docs.compactif.ai/features/structured-output）",
+      "url": "https://web.archive.org/web/20260903102803/https://docs.compactif.ai/features/structured-output",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Multi Modality | CompactifAI API（不支持多模态）（原网址 https://docs.compactif.ai/features/multi-modality/）",
+      "url": "https://web.archive.org/web/20260903102803/https://docs.compactif.ai/features/multi-modality/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Frequently Asked Questions | CompactifAI API（流式输出）",
+      "url": "https://docs.compactif.ai/faq/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models Catalog | CompactifAI API（现行目录已不含该模型）",
+      "url": "https://docs.compactif.ai/models/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

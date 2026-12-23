@@ -1,0 +1,98 @@
+{
+  "id": "audioshake-music-removal",
+  "object": "model",
+  "created": null,
+  "owned_by": "audioshake",
+  "name": "Music Removal",
+  "category": "music",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "audioshake"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio",
+      "video"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Strip background music from any audio or video content while keeping speech and sound effects intact. Use this for cleaning up interviews with music beds, preparing content for re-editing, or isolating non-musical audio.",
+    "docs": "https://developer.audioshake.ai/music-removal",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "audioshake",
+      "model": "music_removal",
+      "base_url": "https://api.audioshake.ai",
+      "endpoints": {
+        "audio": "POST /tasks"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "从任何音频或视频内容中去除背景音乐，同时完整保留语音和音效。可用于清理带有背景音乐的采访、为重新剪辑准备内容，或分离出非音乐音频。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Music Removal - AudioShake Developers",
+      "url": "https://developer.audioshake.ai/music-removal",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models - AudioShake Developers",
+      "url": "https://developer.audioshake.ai/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create Task - AudioShake Developers",
+      "url": "https://developer.audioshake.ai/api-reference/tasks/create",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "List Models（GET /models 接口返回）",
+      "url": "https://api.audioshake.ai/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Formats - AudioShake Developers",
+      "url": "https://developer.audioshake.ai/api-reference/formats",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python Library & CLI - AudioShake Developers",
+      "url": "https://developer.audioshake.ai/tools/python",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Billing & Credits - AudioShake Developers",
+      "url": "https://developer.audioshake.ai/billing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

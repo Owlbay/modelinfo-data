@@ -1,0 +1,95 @@
+{
+  "id": "qwen2-audio-instruct",
+  "object": "model",
+  "created": null,
+  "owned_by": "alibaba",
+  "name": "Qwen2-Audio-Instruct",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "dashscope-sdk-official"
+    ]
+  },
+  "limits": {
+    "context": 8000,
+    "input": 6000,
+    "output": 1500
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "相比qwen-audio-chat提升了音频理解能力，且新增了语音聊天能力。",
+    "docs": "https://web.archive.org/web/20251112053150/https://help.aliyun.com/zh/model-studio/audio-language-model",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2025-12-25",
+      "shutdown_date": "2026-03-30",
+      "replacement": [
+        "qwen3-omni-flash"
+      ],
+      "source": "https://www.aliyun.com/notice/117824"
+    }
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "qwen2-audio-instruct",
+      "base_url": "https://dashscope.aliyuncs.com",
+      "endpoints": {
+        "audio": "POST /api/v1/services/aigc/multimodal-generation/generation"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "qwen2-audio"
+  ],
+  "translations": {
+    "en": {
+      "description": "Improves audio understanding over qwen-audio-chat and adds voice chat capability."
+    }
+  },
+  "sources": [
+    {
+      "title": "音频理解（Qwen-Audio）-大模型服务平台百炼-阿里云（存档 2025-11-12）",
+      "url": "https://web.archive.org/web/20251112053150/https://help.aliyun.com/zh/model-studio/audio-language-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "【大模型服务平台百炼】部分历史主线模型下线通知-阿里云官网公告",
+      "url": "https://www.aliyun.com/notice/117824",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型下线机制说明-大模型服务平台百炼-阿里云（存档 2026-04-21）",
+      "url": "https://web.archive.org/web/20260421121634/https://help.aliyun.com/zh/model-studio/model-depreciation?spm=0.0.0.i4",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型下线机制说明-大模型服务平台百炼-阿里云",
+      "url": "https://help.aliyun.com/zh/model-studio/model-depreciation",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

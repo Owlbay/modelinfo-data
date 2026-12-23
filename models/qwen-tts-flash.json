@@ -1,0 +1,109 @@
+{
+  "id": "qwen-tts-flash",
+  "object": "model",
+  "created": null,
+  "owned_by": "alibaba",
+  "name": "qwen-tts-flash",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.23,
+      "output": 1.434,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 1.6,
+      "output": 10,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://help.aliyun.com/zh/model-studio/model-pricing",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-11-30",
+      "shutdown_date": "2027-03-01",
+      "replacement": [
+        "qwen-audio-3.1-tts-flash"
+      ],
+      "source": "https://www.aliyun.com/notice/118917"
+    }
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "qwen-tts-flash",
+      "base_url": "https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com",
+      "endpoints": {},
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {},
+  "sources": [
+    {
+      "title": "阿里云百炼模型价格-大模型服务平台百炼(Model Studio)-阿里云帮助中心",
+      "url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Alibaba Cloud Model Studio model prices - Alibaba Cloud Model Studio - Alibaba Cloud Documentation Center",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "百炼Base URL地址与计费方案总览-大模型服务平台百炼(Model Studio)-阿里云帮助中心",
+      "url": "https://help.aliyun.com/zh/model-studio/base-url",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型下线机制说明-大模型服务平台百炼(Model Studio)-阿里云帮助中心",
+      "url": "https://help.aliyun.com/zh/model-studio/model-depreciation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "【大模型服务平台百炼】部分历史老旧模型下线通知-阿里云官网公告",
+      "url": "https://www.aliyun.com/notice/118917",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "部分历史老旧模型下线通知 - 千问AI平台",
+      "url": "https://platform.qianwenai.com/docs/changelog/model-deprecations/118917.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

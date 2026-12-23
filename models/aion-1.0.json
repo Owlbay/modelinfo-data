@@ -1,0 +1,104 @@
+{
+  "id": "aion-1.0",
+  "object": "model",
+  "created": 1738108800,
+  "owned_by": "aionlabs",
+  "name": "Aion 1.0",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": 32768
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 4,
+      "output": 8,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-01-29",
+    "knowledge_cutoff": null,
+    "description": "A variant of DeepSeek R1 optimized for immersive roleplaying and storytelling.",
+    "docs": "https://web.archive.org/web/20260713092619id_/https://www.aionlabs.ai/docs/models/",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-07-04",
+      "replacement": [
+        "aion-2.0"
+      ],
+      "source": "https://web.archive.org/web/20260713092619id_/https://www.aionlabs.ai/docs/models/"
+    }
+  },
+  "providers": [
+    {
+      "id": "aionlabs",
+      "model": "aion-labs/aion-1.0",
+      "base_url": "https://api.aionlabs.ai",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "aion-labs/aion-1.0"
+  ],
+  "translations": {
+    "zh": {
+      "description": "DeepSeek R1 的一个变体，针对沉浸式角色扮演和故事创作进行了优化。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Models | Aion Labs Docs（2026-07-13，原网址 https://www.aionlabs.ai/docs/models/）",
+      "url": "https://web.archive.org/web/20260713092619id_/https://www.aionlabs.ai/docs/models/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：API Reference | Aion Labs Docs（2026-06-09，原网址 https://www.aionlabs.ai/docs/api-reference/）",
+      "url": "https://web.archive.org/web/20260609152223/https://www.aionlabs.ai/docs/api-reference/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Reference | Aion Labs Docs",
+      "url": "https://api.aionlabs.ai/docs/api-reference/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models endpoint | Aion Labs API",
+      "url": "https://api.aionlabs.ai/v1/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

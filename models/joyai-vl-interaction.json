@@ -1,0 +1,97 @@
+{
+  "id": "joyai-vl-interaction",
+  "object": "model",
+  "created": null,
+  "owned_by": "jd",
+  "name": "JoyAI-VL-Interaction",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 0.5,
+      "output": 2,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "The first open, vision-driven real-time interaction model — it watches a live video stream and decides on its own when to speak, stay silent, or delegate. While enabling online, real-time interaction, this release also delivers powerful offline video understanding, making it the most comprehensive open-source model for video-related capabilities in the 8B parameter class.",
+    "docs": "https://docs.jdcloud.com/cn/jdaip/maas-billing-rules",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "jd",
+      "model": "JoyAI-VL-Interaction",
+      "base_url": "https://modelservice.jdcloud.com",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "首个开放的、由视觉驱动的实时交互模型：它观看实时视频流，并自行决定何时说话、何时保持沉默、何时委派任务。在实现在线实时交互的同时，该版本还具备强大的离线视频理解能力，使其成为 8B 参数级别中视频相关能力最全面的开源模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "模型服务价格及计费规则--JoyBuilder 模型开发平台2.0-帮助文档-京东云",
+      "url": "https://docs.jdcloud.com/cn/jdaip/maas-billing-rules",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "对话（Chat）API--JoyBuilder 模型开发平台2.0-帮助文档-京东云",
+      "url": "https://docs.jdcloud.com/cn/jdaip/chat",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "jdopensource/JoyAI-VL-Interaction · Hugging Face",
+      "url": "https://huggingface.co/jdopensource/JoyAI-VL-Interaction",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "jdopensource/JoyAI-VL-Interaction config.json · Hugging Face",
+      "url": "https://huggingface.co/jdopensource/JoyAI-VL-Interaction/raw/main/config.json",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

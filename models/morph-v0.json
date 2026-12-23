@@ -1,0 +1,73 @@
+{
+  "id": "morph-v0",
+  "object": "model",
+  "created": null,
+  "owned_by": "morph",
+  "name": "morph-v0",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://docs.morphllm.com/api-reference/endpoint/models",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "morph-v3-fast",
+        "morph-v3-large"
+      ],
+      "source": "https://docs.morphllm.com/api-reference/endpoint/models"
+    }
+  },
+  "providers": [
+    {
+      "id": "morph",
+      "model": "morph-v0",
+      "base_url": "https://api.morphllm.com/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {},
+  "sources": [
+    {
+      "title": "List Models（morph-v0、morph-v2 为旧版 Fast Apply ID，仍可调用但不再列出）| Morph Docs",
+      "url": "https://docs.morphllm.com/api-reference/endpoint/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Apply API（morph-v3-fast、morph-v3-large 模型表，POST /v1/chat/completions，stream）| Morph Docs",
+      "url": "https://docs.morphllm.com/api-reference/endpoint/apply",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

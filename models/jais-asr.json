@@ -1,0 +1,79 @@
+{
+  "id": "jais-asr",
+  "object": "model",
+  "created": null,
+  "owned_by": "ifm",
+  "name": "Jais ASR",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "IFM/Jais-ASR is IFM's state-of-the-art speech recognition model for Arabic as it is spoken. It is based on IFM/Jais-3-4B.",
+    "docs": "https://docs.ifm.ai/jais-asr/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "ifm",
+      "model": "IFM/Jais-ASR",
+      "base_url": "https://api.ifm.ai/v1",
+      "endpoints": {
+        "audio": "POST /audio/transcriptions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "IFM/Jais-ASR"
+  ],
+  "translations": {
+    "zh": {
+      "description": "IFM/Jais-ASR 是 IFM 面向实际口语阿拉伯语的最先进语音识别模型。它基于 IFM/Jais-3-4B。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Jais ASR — IFM Documentation",
+      "url": "https://docs.ifm.ai/jais-asr/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model overview — IFM Documentation（上下文、托管 API 可用性）",
+      "url": "https://docs.ifm.ai/model-catalog/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Transcriptions API — IFM Documentation",
+      "url": "https://docs.ifm.ai/transcription/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

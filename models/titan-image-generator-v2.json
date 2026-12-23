@@ -1,0 +1,131 @@
+{
+  "id": "titan-image-generator-v2",
+  "object": "model",
+  "created": 1722902400,
+  "owned_by": "amazon",
+  "name": "Amazon Titan Image Generator G1 v2",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": [
+      "@aws-sdk/client-bedrock-runtime"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.008,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "fine_tuning",
+    "editing"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-08-06",
+    "knowledge_cutoff": null,
+    "description": "Amazon Titan Image Generator G1 is an image generation model that enables users to generate and edit images in versatile ways. Users can create images that match their text-based descriptions by simply inputting natural language prompts. Furthermore, they can upload and edit existing images, including applying text-based prompts without the need for a mask, or editing specific parts of an image using an image mask. The model also supports outpainting, which extends the boundaries of an image, and inpainting, which fills in missing areas. It offers the ability to generate variations of an image based on an optional text prompt, as well as instant customization options that allow users to transfer styles using reference images or combine styles from multiple references, all without requiring any fine-tuning.\n\nAmazon Titan Image Generator G1 v2 adds several advanced capabilities. It allows users to use reference images to guide image generation, where the output image aligns with the layout and composition of the reference image while still following the textual prompt. It also includes an automatic background removal feature, which can remove backgrounds from images containing multiple objects without any user input. The model provides precise control over the color palette of generated images, allowing users to preserve a brand's visual identity without the requirement for additional fine-tuning. Additionally, the subject consistency feature enables users to fine-tune the model with reference images to preserve the chosen subject (e.g., pet, shoe or handbag) in generated images. This comprehensive suite of features empowers users to unleash their creative potential and bring their imaginative visions to life.",
+    "docs": "https://docs.aws.amazon.com/bedrock/latest/userguide/titan-image-models.html",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2025-12-30",
+      "shutdown_date": "2026-06-30",
+      "replacement": [
+        "nova-canvas",
+        "Nova 2 Omni"
+      ],
+      "source": "https://web.archive.org/web/20260216110702/https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle.html"
+    }
+  },
+  "providers": [
+    {
+      "id": "amazon-bedrock",
+      "model": "amazon.titan-image-generator-v2:0",
+      "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com",
+      "endpoints": {
+        "images": "POST /model/{modelId}/invoke"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "amazon.titan-image-generator-v2:0"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Amazon Titan Image Generator G1 是一款图像生成模型，使用户能够以多种方式生成和编辑图像。用户只需输入自然语言提示词，即可创建与文本描述相符的图像。此外，用户还可以上传并编辑现有图像，包括无需蒙版即可应用基于文本的提示词，或使用图像蒙版编辑图像的特定部分。该模型还支持外绘（outpainting），即扩展图像边界，以及内绘（inpainting），即填补缺失区域。它能够根据可选的文本提示词生成图像的变体，并提供即时定制选项，让用户可以使用参考图像迁移风格，或组合多个参考图像的风格，而且全程无需任何微调。\n\nAmazon Titan Image Generator G1 v2 新增了多项高级功能。它允许用户使用参考图像引导图像生成，使输出图像在遵循文本提示词的同时，与参考图像的布局和构图保持一致。它还包含自动背景移除功能，无需任何用户输入即可从包含多个对象的图像中移除背景。该模型可精确控制生成图像的调色板，让用户无需额外微调即可保持品牌的视觉识别。此外，主体一致性功能使用户能够使用参考图像微调模型，从而在生成的图像中保留所选主体（例如宠物、鞋子或手提包）。这套全面的功能让用户能够释放创作潜力，将富有想象力的构想变为现实。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Amazon Titan Image Generator G1 model - Amazon Bedrock",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/titan-image-models.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Amazon Titan Image Generator G1 models (request parameters) - Amazon Bedrock",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-parameters-titan-image.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Titan Image Generator v2 now available on Amazon Bedrock - AWS",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2024/08/titan-image-generator-v2-amazon-bedrock/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Amazon Bedrock Pricing",
+      "url": "https://aws.amazon.com/bedrock/pricing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Model lifecycle - Amazon Bedrock（原网址 https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle.html）",
+      "url": "https://web.archive.org/web/20260216110702/https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Titan Image Generator G1 v2 - Amazon Bedrock（原网址 https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-titan-image-generator-g1-v2.html）",
+      "url": "https://web.archive.org/web/20260730215444/https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-titan-image-generator-g1-v2.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "InvokeModel - Amazon Bedrock API Reference (POST /model/{modelId}/invoke)",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/APIReference/API_runtime_InvokeModel.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SDK support — @aws-sdk/client-bedrock-runtime (api.sdk only)",
+      "url": "https://docs.aws.amazon.com/AWSJavaScriptSDK/v3/latest/client/bedrock-runtime/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Customize a model with fine-tuning in Amazon Bedrock",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/custom-model-fine-tuning.html",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

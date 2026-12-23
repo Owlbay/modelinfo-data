@@ -1,0 +1,135 @@
+{
+  "id": "agnes-video-v2.0",
+  "object": "model",
+  "created": null,
+  "owned_by": "agnes",
+  "name": "Agnes Video V2.0",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.005,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "input": null,
+      "output": 0.035,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Agnes Video V2.0 is a production-oriented video generation model that supports text-to-video, image-to-video, and keyframe animation. Video generation uses an asynchronous task API: create a task first, then retrieve the result through video_id or task_id.\nDevelopers can generate high-quality videos from text prompts or image URLs. The model is suitable for storytelling, marketing videos, product demos, social media content, app motion assets, and AI creative workflows.",
+    "docs": "https://agnes-ai.com/en/docs/agnes-video-v20",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-09-25",
+      "replacement": [
+        "agnes-video-2.5",
+        "agnes-video-2.5-flash"
+      ],
+      "source": "https://agnes-ai.com/en/docs/agnes-video-v20"
+    }
+  },
+  "providers": [
+    {
+      "id": "agnes",
+      "model": "agnes-video-v2.0",
+      "base_url": "https://apihub.agnes-ai.com/v1",
+      "endpoints": {
+        "video": "POST /videos"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "agnes",
+      "model": "agnes-video-v2.0",
+      "base_url": "https://api.agnes-ai.cn/v1",
+      "endpoints": {
+        "video": "POST /videos"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "CNY",
+          "unit": "second",
+          "input": null,
+          "output": 0.035,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Agnes Video V2.0 是一款面向生产场景的视频生成模型，支持文生视频、图生视频和关键帧动画。视频生成采用异步任务 API：先创建任务，再通过 video_id 或 task_id 获取结果。\n开发者可以使用文本提示词或图片 URL 生成高质量视频。该模型适用于故事讲述、营销视频、产品演示、社交媒体内容、应用动态素材和 AI 创意工作流。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Agnes Video V2.0 (Retired)（2026-09-25 23:59:59 UTC+8 下线）- Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/agnes-video-v20",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Agnes Video V2.0（下线前的介绍、参数、接口与标准价）- Agnes-Ai Docs（2026-08-03，原网址 https://wiki.agnes-ai.com/en/docs/agnes-video-v20）",
+      "url": "https://web.archive.org/web/20260803013940/https://wiki.agnes-ai.com/en/docs/agnes-video-v20",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Agnes Video V2.0（中国站，接口地址 api.agnes-ai.cn）- Agnes-Ai Docs（2026-08-03，原网址 https://wiki.agnes-ai.cn/en/docs/agnes-video-v20）",
+      "url": "https://web.archive.org/web/20260803013937/https://wiki.agnes-ai.cn/en/docs/agnes-video-v20",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Model Pricing（刊例价 $0.005 / 秒）- Agnes-Ai Docs（2026-09-17，原网址 https://wiki.agnes-ai.com/en/docs/pricing）",
+      "url": "https://web.archive.org/web/20260917035633/https://wiki.agnes-ai.com/en/docs/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：模型定价（中国站刊例价 ¥0.035 / 秒）- Agnes-Ai Docs（2026-09-10，原网址 https://wiki.agnes-ai.cn/zh-Hans/docs/pricing）",
+      "url": "https://web.archive.org/web/20260910143930/https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Agnes Video V2.0（已下线）（中国站）- Agnes-Ai Docs",
+      "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/agnes-video-v20",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

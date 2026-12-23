@@ -1,0 +1,83 @@
+{
+  "id": "glm-5.1-highspeed",
+  "object": "model",
+  "created": null,
+  "owned_by": "zhipu",
+  "name": "GLM-5.1-HighSpeed",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai",
+      "zai-sdk"
+    ]
+  },
+  "limits": {
+    "context": 202752,
+    "input": null,
+    "output": 131072
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "GLM-5.1-HighSpeed 是智谱旗舰模型 GLM-5.1 的高速版本。通过在推理引擎、调度系统与底层基础设施三个层面的系统级优化，模型输出速度达到 400 tokens/s，刷新当前全球大模型厂商 API 的速度上限。同时，这也是国产大模型首次将旗舰级能力与极低延迟同时带入生产环境，打破了响应速度与模型质量不可兼得的局限。",
+    "docs": "https://docs.bigmodel.cn/cn/guide/models/text/glm-5.1-highspeed",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "zhipu",
+      "model": "glm-5.1-highspeed",
+      "base_url": "https://open.bigmodel.cn/api/paas/v4",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": "thinking.type"
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "GLM-5.1-HighSpeed is the high-speed version of GLM-5.1, Zhipu's flagship model. Through system-level optimization across three layers, namely the inference engine, the scheduling system and the underlying infrastructure, the model reaches an output speed of 400 tokens/s, breaking the current API speed ceiling among large model vendors worldwide. It is also the first time a Chinese large model has brought flagship-level capability and extremely low latency into production at the same time, breaking the constraint that response speed and model quality cannot both be achieved."
+    }
+  },
+  "sources": [
+    {
+      "title": "GLM-5.1-HighSpeed | 智谱 AI 开放文档",
+      "url": "https://docs.bigmodel.cn/cn/guide/models/text/glm-5.1-highspeed",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI API 兼容 | 智谱 AI 开放文档",
+      "url": "https://docs.bigmodel.cn/cn/guide/develop/openai/introduction",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GLM-5.1 config.json (max_position_embeddings 202752) | Hugging Face",
+      "url": "https://huggingface.co/zai-org/GLM-5.1/blob/main/config.json",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "firefly-video-1",
+  "object": "model",
+  "created": 1745452800,
+  "owned_by": "adobe",
+  "name": "Firefly Video Model",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2025-04-24",
+    "knowledge_cutoff": null,
+    "description": "Generate a five second video using a text prompt.",
+    "docs": "https://developer.adobe.com/firefly-services/docs/firefly-api/api/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "adobe",
+      "model": "video1_standard",
+      "base_url": "https://firefly-api.adobe.io",
+      "endpoints": {
+        "video": "POST /v3/videos/generate"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "video1_standard"
+  ],
+  "translations": {
+    "zh": {
+      "description": "使用文本提示词生成五秒视频。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Firefly API Reference | Adobe Firefly API",
+      "url": "https://developer.adobe.com/firefly-services/docs/firefly-api/api/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Adobe Firefly API",
+      "url": "https://developer.adobe.com/firefly-services/docs/firefly-api/getting-started/changelog/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Adobe Revolutionizes AI-Assisted Creativity with Firefly, the All-In-One Home for AI Content Creation, with New Partner and Firefly Models | Adobe News",
+      "url": "https://news.adobe.com/news/2025/04/adobe-revolutionizes-ai-assisted-creativity-firefly",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Technical Usage Notes (Generate Video API) | Adobe Firefly API",
+      "url": "https://developer.adobe.com/firefly-services/docs/firefly-api/getting-started/usage-notes/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

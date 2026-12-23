@@ -1,0 +1,102 @@
+{
+  "id": "telephony",
+  "object": "model",
+  "created": 1699228800,
+  "owned_by": "google",
+  "name": "Telephony",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio",
+      "batch"
+    ],
+    "sdk": [
+      "google-cloud-speech",
+      "@google-cloud/speech"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "input": 0.016,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "batch",
+    "diarization"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2023-11-06",
+    "knowledge_cutoff": null,
+    "description": "Use this model for audio that originates from an audio phone call, typically recorded at an 8 kHz sampling rate. Ideal for customer service, teleconferencing, and automated kiosk applications.",
+    "docs": "https://docs.cloud.google.com/speech-to-text/docs/transcription-model",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "此模型适用于源自电话通话的音频，通常以 8 kHz 采样率录制。非常适合客户服务、电话会议和自动化自助终端应用。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Compare transcription models | Cloud Speech-to-Text",
+      "url": "https://docs.cloud.google.com/speech-to-text/docs/transcription-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Compare transcription models（V1）| Cloud Speech-to-Text",
+      "url": "https://docs.cloud.google.com/speech-to-text/docs/v1/transcription-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech-to-Text supported languages | Cloud Speech-to-Text",
+      "url": "https://docs.cloud.google.com/speech-to-text/docs/speech-to-text-supported-languages",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Cloud Speech-to-Text release notes",
+      "url": "https://docs.cloud.google.com/speech-to-text/docs/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech-to-Text pricing（V2 API Standard recognition，0–500,000 分钟档 $0.016 / 分钟）| Google Cloud",
+      "url": "https://cloud.google.com/speech-to-text/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Cloud Speech-to-Text client libraries（npm install @google-cloud/speech；pip install --upgrade google-cloud-speech）",
+      "url": "https://docs.cloud.google.com/speech-to-text/docs/libraries",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Cloud Speech-to-Text V1 supported languages",
+      "url": "https://docs.cloud.google.com/speech-to-text/docs/v1/speech-to-text-supported-languages",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

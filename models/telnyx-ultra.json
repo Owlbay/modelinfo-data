@@ -1,0 +1,109 @@
+{
+  "id": "telnyx-ultra",
+  "object": "model",
+  "created": 1773619200,
+  "owned_by": "telnyx",
+  "name": "Telnyx Ultra",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "telnyx"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 32,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "voice_cloning"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-03-16",
+    "knowledge_cutoff": null,
+    "description": "Telnyx Ultra text-to-speech delivers sub-100ms latency across 38 languages, available exclusively through the TTS REST API for ultra-fast voice synthesis.\nSub-100ms latency. 38 languages.",
+    "docs": "https://developers.telnyx.com/docs/voice/tts/providers/telnyx/ultra",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "telnyx",
+      "model": "Telnyx.Ultra",
+      "base_url": "https://api.telnyx.com",
+      "endpoints": {
+        "audio": "POST /v2/text-to-speech/speech"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Telnyx Ultra 文本转语音在 38 种语言上实现低于 100 毫秒的延迟，仅通过 TTS REST API 提供，用于超高速语音合成。\n延迟低于 100 毫秒。支持 38 种语言。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Ultra | Telnyx Docs",
+      "url": "https://developers.telnyx.com/docs/voice/tts/providers/telnyx/ultra",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Telnyx native TTS provider | Telnyx Docs",
+      "url": "https://developers.telnyx.com/docs/voice/tts/providers/telnyx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "REST API | Telnyx TTS Docs",
+      "url": "https://developers.telnyx.com/docs/voice/tts/rest-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text-to-Speech Overview | Telnyx Docs",
+      "url": "https://developers.telnyx.com/docs/voice/tts/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text-to-Speech Pricing | Telnyx",
+      "url": "https://telnyx.com/pricing/text-to-speech",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Telnyx Ultra Voices | Telnyx Release notes",
+      "url": "https://telnyx.com/release-notes/telnyx-ultra-text-to-speech-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "TypeScript and Node.js SDK resource map | Telnyx Docs",
+      "url": "https://developers.telnyx.com/docs/development/sdk/node/resource-map.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

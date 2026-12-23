@@ -1,0 +1,103 @@
+{
+  "id": "voyage-code-2",
+  "object": "model",
+  "created": 1705968000,
+  "owned_by": "voyage",
+  "name": "Voyage Code 2",
+  "category": "embedding",
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": [
+      "voyageai"
+    ]
+  },
+  "limits": {
+    "context": 16000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.12,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2024-01-23",
+    "knowledge_cutoff": null,
+    "description": "Optimized for code retrieval (17% better than alternatives). Previous generation of code embeddings.",
+    "docs": "https://www.mongodb.com/docs/voyageai/models/text-embeddings/",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2027-12-01",
+      "replacement": [
+        "voyage-code-4"
+      ],
+      "source": "https://docs.voyageai.com/docs/choose-a-model.md"
+    }
+  },
+  "providers": [
+    {
+      "id": "voyage",
+      "model": "voyage-code-2",
+      "base_url": "https://api.voyageai.com",
+      "endpoints": {
+        "embeddings": "POST /v1/embeddings"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "针对代码检索优化（比替代方案好 17%）。上一代代码嵌入模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Text Embeddings - Voyage AI by MongoDB - MongoDB Docs",
+      "url": "https://www.mongodb.com/docs/voyageai/models/text-embeddings/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Voyage AI Embedding and Reranking Models Overview（Pricing）- Voyage AI by MongoDB - MongoDB Docs",
+      "url": "https://www.mongodb.com/docs/voyageai/models/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "voyage-code-2: Elevate Your Code Retrieval – Voyage AI",
+      "url": "https://blog.voyageai.com/2024/01/23/voyage-code-2-elevate-your-code-retrieval/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deprecations | Voyage AI Documentation",
+      "url": "https://docs.voyageai.com/docs/choose-a-model.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text Embeddings | Voyage AI Documentation（REST 接口与 Python 包）",
+      "url": "https://docs.voyageai.com/docs/embeddings.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

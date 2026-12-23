@@ -1,0 +1,104 @@
+{
+  "id": "fashn-edit",
+  "object": "model",
+  "created": 1764547200,
+  "owned_by": "fashn",
+  "name": "Edit",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": [
+      "fashn"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.075,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "editing"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": "2025-12-01",
+    "knowledge_cutoff": null,
+    "description": "Edit is a versatile post-processing endpoint that preserves identity and product fidelity while executing freeform instructions. Use it to change poses or viewpoints for extra angles, style a shot with accessories or lighting, or fix issues in Product to Model or Model Swap outputs.",
+    "docs": "https://docs.fashn.ai/api-reference/edit",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "fashn",
+      "model": "edit",
+      "base_url": "https://api.fashn.ai",
+      "endpoints": {
+        "images": "POST /v1/run"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Edit 是一个多用途的后期处理端点，在执行自由形式指令的同时保持身份特征和商品保真度。可用它改变姿势或视角以获得更多角度，用配饰或灯光为画面做造型，或修复 Product to Model、Model Swap 输出中的问题。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Edit | FASHN Documentation",
+      "url": "https://docs.fashn.ai/api-reference/edit",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Lifecycle | FASHN Documentation",
+      "url": "https://docs.fashn.ai/api-overview/model-lifecycle",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FASHN API Pricing: Pay-As-You-Go Credits（1 credit = $0.075；Fast / 1K 每张 1 credit）| FASHN Help",
+      "url": "https://help.fashn.ai/plans-and-pricing/api-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Fundamentals | FASHN Documentation",
+      "url": "https://docs.fashn.ai/api-overview/api-fundamentals",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "TypeScript | FASHN Documentation",
+      "url": "https://docs.fashn.ai/sdk/typescript",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python | FASHN Documentation",
+      "url": "https://docs.fashn.ai/sdk/python",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

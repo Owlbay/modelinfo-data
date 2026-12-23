@@ -1,0 +1,125 @@
+{
+  "id": "flux-tts",
+  "object": "model",
+  "created": 1786492800,
+  "owned_by": "deepgram",
+  "name": "Flux TTS",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "@ai-sdk/deepgram",
+      "@deepgram/sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 45,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-08-12",
+    "knowledge_cutoff": null,
+    "description": "Deepgram Flux TTS is text-to-speech built for real-time conversations: a model and API designed for the realities of a voice agent pipeline, not a one-shot text-to-audio pipe. It's served on the /v2/speak endpoint and shares one set of Flux TTS voices across two transports. When a user barges in, Interrupt reports exactly what they heard (text_spoken) — the hard part of agent state reconciliation, answered by the API instead of reconstructed by hand.",
+    "docs": "https://developers.deepgram.com/docs/flux-tts/overview",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "deepgram",
+      "model": "flux-sienna-en",
+      "base_url": "https://api.deepgram.com",
+      "endpoints": {
+        "audio": "POST /v2/speak"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "deepgram",
+      "model": "flux-sienna-en",
+      "base_url": "wss://api.deepgram.com",
+      "endpoints": {
+        "realtime": "WS /v2/speak"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "flux-sienna-en",
+    "flux-anouk-nl",
+    "flux-arnaud-fr",
+    "flux-benjamin-de",
+    "flux-ajay-hi",
+    "flux-angela-it",
+    "flux-ayumi-ja",
+    "flux-bianca-pt",
+    "flux-andrei-ru",
+    "flux-aina-es"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Deepgram Flux TTS 是为实时对话打造的文本转语音：其模型与 API 针对语音智能体流水线的实际情况设计，而不是一次性的文本转音频管道。它通过 /v2/speak 端点提供服务，两种传输方式共用同一套 Flux TTS 音色。当用户插话打断时，Interrupt 会准确报告用户听到了什么（text_spoken）——智能体状态对账中最难的部分由 API 直接给出，无需手工重建。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Flux TTS overview | Deepgram Docs",
+      "url": "https://developers.deepgram.com/docs/flux-tts/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Flux TTS Voices & Languages | Deepgram Docs",
+      "url": "https://developers.deepgram.com/docs/flux-tts/voices",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Getting started with Flux TTS | Deepgram Docs",
+      "url": "https://developers.deepgram.com/docs/flux-tts/quickstart",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Getting started with Flux TTS batch (REST) | Deepgram Docs",
+      "url": "https://developers.deepgram.com/docs/flux-tts/batch",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Deepgram",
+      "url": "https://deepgram.com/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "August 12, 2026 — Flux TTS is Generally Available | Deepgram Changelog",
+      "url": "https://developers.deepgram.com/changelog/2026/8/12",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

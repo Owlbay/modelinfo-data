@@ -1,0 +1,112 @@
+{
+  "id": "qwen-72b-chat",
+  "object": "model",
+  "created": null,
+  "owned_by": "alibaba",
+  "name": "Qwen-72B-Chat",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "dashscope",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 32000,
+    "input": 30000,
+    "output": 2000
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 20,
+      "output": 20,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "fine_tuning"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "阿里云的通义千问-开源版。",
+    "docs": "https://web.archive.org/web/20250405164059/https://help.aliyun.com/zh/model-studio/models",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2025-04-02",
+      "shutdown_date": "2025-05-08",
+      "replacement": [
+        "qwen2.5-72b-instruct"
+      ],
+      "source": "https://www.aliyun.com/notice/117139"
+    }
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "qwen-72b-chat",
+      "base_url": "https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com",
+      "endpoints": {
+        "chat": "POST /compatible-mode/v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Alibaba Cloud's Qwen open-source edition."
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：模型列表_大模型服务平台百炼(Model Studio)-阿里云帮助中心（原网址 https://help.aliyun.com/zh/model-studio/models）",
+      "url": "https://web.archive.org/web/20250405164059/https://help.aliyun.com/zh/model-studio/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI兼容-Chat（支持的模型：Qwen 大语言模型商业版、开源版）-大模型服务平台百炼-阿里云帮助中心",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-api-via-openai-chat-completions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "大模型服务平台百炼部分历史快照模型下线通知-阿里云官网公告",
+      "url": "https://www.aliyun.com/notice/117139",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：模型下线机制说明-阿里云帮助中心（列有替代模型，原网址 https://help.aliyun.com/zh/model-studio/model-depreciation）",
+      "url": "https://web.archive.org/web/20250515011023/https://help.aliyun.com/zh/model-studio/model-depreciation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型下线机制说明-大模型服务平台百炼-阿里云",
+      "url": "https://help.aliyun.com/zh/model-studio/model-depreciation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：如何定制通义千问模型",
+      "url": "https://web.archive.org/web/20240521012510/https://help.aliyun.com/zh/dashscope/developer-reference/finetune-qwen",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

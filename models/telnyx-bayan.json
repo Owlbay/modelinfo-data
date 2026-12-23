@@ -1,0 +1,119 @@
+{
+  "id": "telnyx-bayan",
+  "object": "model",
+  "created": 1782777600,
+  "owned_by": "telnyx",
+  "name": "Telnyx Bayan",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "telnyx"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 32,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "voice_cloning"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-06-30",
+    "knowledge_cutoff": null,
+    "description": "Telnyx Bayan is an Arabic text-to-speech model covering 13 dialects plus English, ideal for Arabic-language voice agents on the Telnyx TTS API.\nArabic voice model, 113 speakers across 13 dialects (Modern Standard Arabic plus Egyptian, Emirati, Saudi, Jordanian, Iraqi, Lebanese, Syrian, Palestinian, Kuwaiti, Bahraini, Qatari, and Omani), plus a set of English speakers. Native audio is 16kHz.",
+    "docs": "https://developers.telnyx.com/docs/voice/tts/providers/telnyx/bayan",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "telnyx",
+      "model": "Telnyx.Bayan",
+      "base_url": "https://api.telnyx.com",
+      "endpoints": {
+        "audio": "POST /v2/text-to-speech/speech"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "telnyx",
+      "model": "Telnyx.Bayan",
+      "base_url": "wss://api.telnyx.com",
+      "endpoints": {
+        "realtime": "WS /v2/text-to-speech/speech"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Telnyx Bayan 是一款阿拉伯语文本转语音模型，覆盖 13 种方言及英语，非常适合在 Telnyx TTS API 上构建阿拉伯语语音智能体。\n阿拉伯语语音模型，提供覆盖 13 种方言的 113 位说话人（现代标准阿拉伯语，以及埃及、阿联酋、沙特、约旦、伊拉克、黎巴嫩、叙利亚、巴勒斯坦、科威特、巴林、卡塔尔和阿曼方言），另有一组英语说话人。原生音频为 16kHz。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Bayan | Telnyx Docs",
+      "url": "https://developers.telnyx.com/docs/voice/tts/providers/telnyx/bayan",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Telnyx native TTS provider | Telnyx Docs",
+      "url": "https://developers.telnyx.com/docs/voice/tts/providers/telnyx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "REST API | Telnyx TTS Docs",
+      "url": "https://developers.telnyx.com/docs/voice/tts/rest-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text-to-Speech WebSocket lifecycle | Telnyx Docs",
+      "url": "https://developers.telnyx.com/docs/voice/tts/websocket-streaming",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Telnyx Pricing (per-character rates × 1,000,000)",
+      "url": "https://telnyx.com/pricing.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Arabic speech models for Telnyx Voice AI | Telnyx Release notes",
+      "url": "https://telnyx.com/release-notes/arabic-speech-models-telnyx-voice-ai",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "TypeScript and Node.js SDK resource map | Telnyx Docs",
+      "url": "https://developers.telnyx.com/docs/development/sdk/node/resource-map.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

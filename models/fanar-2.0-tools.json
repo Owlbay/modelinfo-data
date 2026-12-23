@@ -1,0 +1,75 @@
+{
+  "id": "fanar-2.0-tools",
+  "object": "model",
+  "created": null,
+  "owned_by": "fanar",
+  "name": "Fanar-2.0-Tools",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 8192,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Fanar-C-1-8.7B extended for tool calling: it picks which of your tools to call, and with what arguments.",
+    "docs": "https://fanar.qa/en/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "fanar",
+      "model": "Fanar-2.0-Tools",
+      "base_url": "https://api.fanar.qa",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "在 Fanar-C-1-8.7B 基础上扩展了工具调用能力：由它选择调用你的哪些工具，以及传入什么参数。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Fanar Models",
+      "url": "https://fanar.qa/en/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Fanar API OpenAPI specification",
+      "url": "https://api.fanar.qa/openapi.json",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

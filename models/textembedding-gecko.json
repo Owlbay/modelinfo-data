@@ -1,0 +1,129 @@
+{
+  "id": "textembedding-gecko",
+  "object": "model",
+  "created": 1683676800,
+  "owned_by": "google",
+  "name": "Text Embedding Gecko",
+  "category": "embedding",
+  "api": {
+    "types": [
+      "embeddings",
+      "batch"
+    ],
+    "sdk": [
+      "@google-cloud/aiplatform",
+      "google-cloud-aiplatform"
+    ]
+  },
+  "limits": {
+    "context": 2048,
+    "input": 2048,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 0.025,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "batch",
+    "fine_tuning"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2023-05-10",
+    "knowledge_cutoff": null,
+    "description": "Returns model embeddings for text inputs.",
+    "docs": "https://web.archive.org/web/20231204175215/https://cloud.google.com/vertex-ai/docs/generative-ai/learn/models",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2025-05-24",
+      "replacement": [
+        "gemini-embedding-001"
+      ],
+      "source": "https://docs.cloud.google.com/gemini/platform/models/model-versions"
+    }
+  },
+  "providers": [
+    {
+      "id": "vertex-ai",
+      "model": "textembedding-gecko@003",
+      "base_url": "https://{LOCATION}-aiplatform.googleapis.com",
+      "endpoints": {
+        "embeddings": "POST /v1/projects/{PROJECT_ID}/locations/{LOCATION}/publishers/google/models/textembedding-gecko@003:predict",
+        "batch": "POST /v1/projects/{PROJECT_ID}/locations/{LOCATION}/batchPredictionJobs"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "textembedding-gecko@003",
+    "textembedding-gecko@002",
+    "textembedding-gecko@001",
+    "textembedding-gecko@latest"
+  ],
+  "translations": {
+    "zh": {
+      "description": "返回文本输入的模型嵌入向量。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Available models | Generative AI on Vertex AI（原网址 https://cloud.google.com/vertex-ai/docs/generative-ai/learn/models）",
+      "url": "https://web.archive.org/web/20231204175215/https://cloud.google.com/vertex-ai/docs/generative-ai/learn/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model versions and lifecycle | Gemini platform",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/model-versions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Google models | Generative AI on Vertex AI（原网址 https://cloud.google.com/vertex-ai/generative-ai/docs/learn/models）",
+      "url": "https://web.archive.org/web/20240902002959/https://cloud.google.com/vertex-ai/generative-ai/docs/learn/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Vertex AI release notes",
+      "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Pricing | Generative AI on Vertex AI（原网址 https://cloud.google.com/vertex-ai/generative-ai/pricing）",
+      "url": "https://web.archive.org/web/20250115042548/https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Text embeddings API | Generative AI on Vertex AI（原网址 https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/text-embeddings-api）",
+      "url": "https://web.archive.org/web/20240901121144/https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/text-embeddings-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Model versions and lifecycle | Vertex AI（原网址 https://cloud.google.com/vertex-ai/docs/generative-ai/learn/model-versioning）",
+      "url": "https://web.archive.org/web/20240112131340/https://cloud.google.com/vertex-ai/docs/generative-ai/learn/model-versioning",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Get batch text embeddings predictions | Generative AI on Vertex AI（原网址 https://cloud.google.com/vertex-ai/generative-ai/docs/embeddings/batch-prediction-genai-embeddings）",
+      "url": "https://web.archive.org/web/20240910155621/https://cloud.google.com/vertex-ai/generative-ai/docs/embeddings/batch-prediction-genai-embeddings",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

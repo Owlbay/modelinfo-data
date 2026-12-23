@@ -1,0 +1,96 @@
+{
+  "id": "joyai-llm-1.3t",
+  "object": "model",
+  "created": 1780444800,
+  "owned_by": "jd",
+  "name": "JoyAI-LLM-1.3T",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": 16384
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 3.5,
+      "output": 14,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-06-03",
+    "knowledge_cutoff": null,
+    "description": "JoyAI-LLM-1.3T是京东自研的1.3万亿参数大语言模型，支持128k长上下文、深度推理与工具调用，最大输出16k，适用于复杂文本生成与推理任务。",
+    "docs": "https://docs.jdcloud.com/cn/jdaip/model%20update%20announcement",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "jd",
+      "model": "JoyAI-LLM-1.3T",
+      "base_url": "https://modelservice.jdcloud.com",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "JoyAI-LLM-1.3T is a 1.3-trillion-parameter large language model developed in-house by JD.com. It supports a 128k long context, deep reasoning, and tool calling, with a maximum output of 16k, and is suited to complex text generation and reasoning tasks."
+    }
+  },
+  "sources": [
+    {
+      "title": "模型更新公告--JoyBuilder 模型开发平台2.0-帮助文档-京东云",
+      "url": "https://docs.jdcloud.com/cn/jdaip/model%20update%20announcement",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型服务价格及计费规则--JoyBuilder 模型开发平台2.0-帮助文档-京东云",
+      "url": "https://docs.jdcloud.com/cn/jdaip/maas-billing-rules",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "对话（Chat）API--JoyBuilder 模型开发平台2.0-帮助文档-京东云",
+      "url": "https://docs.jdcloud.com/cn/jdaip/chat",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "jdopensource/JoyAI-LLM-Flash config.json · Hugging Face（京东 128K = 131,072 的换算依据）",
+      "url": "https://huggingface.co/jdopensource/JoyAI-LLM-Flash/raw/main/config.json",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

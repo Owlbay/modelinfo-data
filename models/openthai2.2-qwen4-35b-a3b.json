@@ -1,0 +1,90 @@
+{
+  "id": "openthai2.2-qwen4-35b-a3b",
+  "object": "model",
+  "created": 1796515200,
+  "owned_by": "iapp",
+  "name": "OpenThai 2.2 Qwen4 35B-A3B",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 65536,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "THB",
+      "unit": "1M_tokens",
+      "input": 12.5,
+      "output": 25,
+      "cache_read": 12.5,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-06",
+    "knowledge_cutoff": null,
+    "description": "Chat completions on OpenThai 2.2 Qwen4 35B-A3B, Qwen4-35B-A3B fine-tuned to keep its answers in Thai and English, through an OpenAI-compatible endpoint.",
+    "docs": "https://iapp.co.th/en/docs/llm/openthai2p2-qwen4",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "iapp",
+      "model": "openthai2.2-qwen4-35b-a3b",
+      "base_url": "https://api.iapp.co.th/v3/llm/openthai2p2-qwen4",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": "chat_template_kwargs.enable_thinking"
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "通过兼容 OpenAI 的端点，在 OpenThai 2.2 Qwen4 35B-A3B 上进行对话补全；该模型是经过微调、使回答保持为泰语和英语的 Qwen4-35B-A3B。"
+    }
+  },
+  "sources": [
+    {
+      "title": "OpenThai 2.2 Qwen4 35B-A3B | iApp Technology",
+      "url": "https://iapp.co.th/en/docs/llm/openthai2p2-qwen4",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenThai 2.2 Qwen4 35B-A3B: Qwen4 that answers in Thai and English without stray Chinese, as open weights and an API（2026-12-06 起提供 API） | iApp Technology",
+      "url": "https://iapp.co.th/en/blog/openthai2p2-qwen4-35b-a3b",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing（官方按积分 IC 计价，页面同时列出泰铢价，基准价 1 IC = 1.25 THB；每百万 Token 输入 12.50、输出 25.00 THB） | iApp Technology",
+      "url": "https://iapp.co.th/en/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

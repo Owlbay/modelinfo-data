@@ -1,0 +1,123 @@
+{
+  "id": "gliguard-pii-multi",
+  "object": "model",
+  "created": 1783468800,
+  "owned_by": "fastino",
+  "name": "GLiGuard PII Multilingual",
+  "category": "moderation",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 8192,
+    "input": 8192,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.15,
+      "output": 0.15,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-07-08",
+    "knowledge_cutoff": null,
+    "description": "A 300M-parameter multilingual model that runs LLM safety moderation and PII detection in a single forward pass. Cutting latency by half with no drop in accuracy.",
+    "docs": "https://fastino.ai/models/gliner2-guardrails-pii-multi",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-12-04",
+      "replacement": [
+        "GLiNER2",
+        "GLiNER 2.5",
+        "gliner-2.5-decide",
+        "glide"
+      ],
+      "source": "https://docs.fastino.ai/changelog"
+    }
+  },
+  "providers": [
+    {
+      "id": "fastino",
+      "model": "fastino/gliguard-PII-multi",
+      "base_url": "https://api.fastino.ai",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "fastino/gliguard-PII-multi"
+  ],
+  "translations": {
+    "zh": {
+      "description": "一款 3 亿参数的多语言模型，在单次前向传播中同时完成 LLM 安全审核和 PII 检测。延迟减半，准确率不降。"
+    }
+  },
+  "sources": [
+    {
+      "title": "GLiNER2 Guardrails and PII Detection（GLiNER2-Guardrails-PII-Multi）| Fastino Labs",
+      "url": "https://fastino.ai/models/gliner2-guardrails-pii-multi",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog（2026-12-04：Base-model inference retired for decoder, GLiGuard and PII models）| Fastino API Docs",
+      "url": "https://docs.fastino.ai/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model catalog（2026-11-16 存档，下线前：8,192 tokens，$0.15 / $0.15）| Fastino API Docs",
+      "url": "https://web.archive.org/web/20261116035456/https://docs.fastino.ai/concepts/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Fastino 官方公开接口 GET /v1/base-models（fastino/gliguard-PII-multi：label 为 GLiNER2-Guardrails-PII-Multi，context_window 8192，is_chat_model true，supports_inference false，supports_training false）",
+      "url": "https://api.fastino.ai/v1/base-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Fastino OpenAPI（servers https://api.fastino.ai；POST /v1/chat/completions；is_chat_model 定义；缓存价等于输入价表示未单独定价）",
+      "url": "https://docs.fastino.ai/openapi.json",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Authentication（OpenAI- and Anthropic-compatible SDKs）| Fastino API Docs",
+      "url": "https://docs.fastino.ai/authentication",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GLiNER2-Guardrails-PII-Multi: Safety moderation and privacy filtering in a SLM（2026-07-08）| Fastino Labs",
+      "url": "https://fastino.ai/blog/gliner2-guardrails-pii-multi-safety-moderation-privacy-filtering-small-language-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Our models（官方模型列表，含发布日期）| Fastino Labs",
+      "url": "https://fastino.ai/models/fastino-models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

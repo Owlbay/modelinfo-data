@@ -1,0 +1,82 @@
+{
+  "id": "topaz-aion-1",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Aion",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Aion is built for high-resolution inputs and large, complex motion across the frame. It enables extreme slow motion by synthesizing new frames with advanced motion analysis, minimizing duplication and instability even in demanding scenes.\nAion is the best choice for footage with heavy parallax, fast camera movement, or immersive formats where maximum motion accuracy is required.",
+    "docs": "https://developer.topazlabs.com/video-models/frame-interpolation/aion",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "aion-1",
+      "base_url": "https://api.topazlabs.com",
+      "endpoints": {
+        "video": "POST /video/"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "aion-1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Aion 专为高分辨率输入以及画面中大幅度、复杂的运动而打造。它通过先进的运动分析合成新帧，实现极致慢动作，即使在高难度场景中也能最大限度地减少重复帧和不稳定现象。\n对于视差强烈、镜头快速移动的素材，或要求最高运动准确度的沉浸式格式，Aion 是最佳选择。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Aion | Developer Documentation",
+      "url": "https://developer.topazlabs.com/video-models/frame-interpolation/aion",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

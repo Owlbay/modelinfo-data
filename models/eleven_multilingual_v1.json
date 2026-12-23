@@ -1,0 +1,108 @@
+{
+  "id": "eleven_multilingual_v1",
+  "object": "model",
+  "created": 1682553600,
+  "owned_by": "elevenlabs",
+  "name": "Eleven Multilingual v1",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "@elevenlabs/elevenlabs-js"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "voice_cloning",
+    "timestamps"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2023-04-27",
+    "knowledge_cutoff": null,
+    "description": "First multilingual model (outclassed by v2 models)",
+    "docs": "https://web.archive.org/web/20260605163456/https://elevenlabs.io/docs/overview/models",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2025-09-29",
+      "shutdown_date": "2026-07-09",
+      "replacement": [
+        "eleven_multilingual_v2"
+      ],
+      "source": "https://elevenlabs.io/docs/changelog/2026/6/8"
+    }
+  },
+  "providers": [
+    {
+      "id": "elevenlabs",
+      "model": "eleven_multilingual_v1",
+      "base_url": "https://api.elevenlabs.io",
+      "endpoints": {
+        "audio": "POST /v1/text-to-speech/{voice_id}"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "首个多语言模型（性能已被 v2 模型超越）"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Models | ElevenLabs Documentation（Deprecated models；原网址 https://elevenlabs.io/docs/overview/models）",
+      "url": "https://web.archive.org/web/20260605163456/https://elevenlabs.io/docs/overview/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "June 8, 2026 | ElevenLabs Changelog（2026-07-09 移除）",
+      "url": "https://elevenlabs.io/docs/changelog/2026/6/8",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "September 29, 2025 | ElevenLabs Changelog（首次弃用公告）",
+      "url": "https://elevenlabs.io/docs/changelog/2025/9/29",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | ElevenLabs Documentation（现行模型表与弃用表已无此模型）",
+      "url": "https://elevenlabs.io/docs/overview/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create speech | ElevenLabs API Reference",
+      "url": "https://elevenlabs.io/docs/api-reference/text-to-speech/convert",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Eleven Multilingual v1: Our New Speech Synthesis Model | ElevenLabs Blog",
+      "url": "https://elevenlabs.io/blog/eleven-multilingual-v1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create speech with timing | ElevenLabs Documentation（2025-04-30 存档）",
+      "url": "https://web.archive.org/web/20250430162531/https://elevenlabs.io/docs/api-reference/text-to-speech/convert-with-timestamps",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

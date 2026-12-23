@@ -1,0 +1,80 @@
+{
+  "id": "topaz-standard-max",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Standard Max",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Standard Max is a generative model that delivers high-quality, natural results while remaining efficient enough to run on a wide range of devices. It achieves detail and realism comparable to generative upscaling models, without the heavy hardware requirements or long processing times typically associated with them.\nStandard Max delivers strong results across all image types and resolutions, and is especially effective on low-resolution images where it restores photorealistic detail with clean textures and minimal artifacts. It also performs reliably on medium and high-quality sources, making it a versatile and dependable choice for everyday upscaling.",
+    "docs": "https://developer.topazlabs.com/image-models/upscaling-and-enhancement/generative/standard-max",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "Standard MAX",
+      "base_url": "https://api.topazlabs.com/image/v1",
+      "endpoints": {
+        "images": "POST /enhance-gen/async"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Standard Max 是一款生成式模型，可提供高质量、自然的结果，同时足够高效，能在各种设备上运行。它的细节和真实感可与生成式放大模型相媲美，而没有这类模型通常伴随的高硬件要求或漫长处理时间。\nStandard Max 在所有图像类型和分辨率上都有出色表现，对低分辨率图像尤其有效，能以干净的纹理和极少的伪影恢复照片级真实细节。它在中等质量和高质量素材上同样表现可靠，是日常放大的通用、可靠之选。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Standard Max | Developer Documentation",
+      "url": "https://developer.topazlabs.com/image-models/upscaling-and-enhancement/generative/standard-max",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/image",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

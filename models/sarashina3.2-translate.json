@@ -1,0 +1,92 @@
+{
+  "id": "sarashina3.2-translate",
+  "object": "model",
+  "created": null,
+  "owned_by": "sb-intuitions",
+  "name": "Sarashina3.2 translate",
+  "category": "translation",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "JPY",
+      "unit": "1M_characters",
+      "input": 0,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "高精度な日英および英日翻訳に特化してチューニングされた専用モデルです（Sarashina3 translate の後継モデル）。ビジネス文書、プレスリリース、ニュース記事、技術・学術論文から、スポーツ記事、日常会話、ネットスラング・カジュアル表現まで、文脈やトーンを汲み取った自然な翻訳を実現します。\nプロ品質の自然な表現: 原文の意味やニュアンスを損なわず、ターゲット言語として極めて自然で読みやすい文体を出力します（プロ翻訳者による評価でも高い優位性を獲得）。\nジャンルへの順応性: 学術論文、プレスリリースから、スポーツ記事、日常会話、ネットスラング・カジュアル表現まで、文脈に応じた適切な訳し分けが可能です。\n常体・敬体の文体指定（β版）: Translate API の style パラメータで、日本語訳の文体を plain（常体）／polite（敬体）に制御できます。詳細は Translate API リファレンス を参照してください。",
+    "docs": "https://docs.sarashina.ai/models#sarashina3-2-translate",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "sb-intuitions",
+      "model": "sarashina3.2-translate",
+      "base_url": "https://api.sarashina.ai",
+      "endpoints": {
+        "generate": "POST /v1/translate"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "专为高精度日译英和英译日调优的专用模型（Sarashina3 translate 的后继模型）。从商务文档、新闻稿、新闻报道、技术与学术论文，到体育报道、日常会话、网络俚语与随意表达，都能把握语境和语气，实现自然的翻译。\n专业品质的自然表达：在不损失原文含义和细微差别的前提下，输出在目标语言中极为自然、易读的文体（在专业译者的评价中也获得较高优势）。\n对不同体裁的适应性：从学术论文、新闻稿，到体育报道、日常会话、网络俚语与随意表达，都能根据语境恰当地区分译法。\n常体、敬体的文体指定（β 版）：可通过 Translate API 的 style 参数，将日语译文的文体控制为 plain（常体）／polite（敬体）。详情请参阅 Translate API 参考。"
+    },
+    "en": {
+      "description": "A dedicated model tuned specifically for high-accuracy Japanese-to-English and English-to-Japanese translation (the successor to Sarashina3 translate). From business documents, press releases, news articles, and technical and academic papers to sports articles, everyday conversation, and internet slang and casual expressions, it delivers natural translations that capture context and tone.\nProfessional-quality natural expression: Without losing the meaning or nuance of the original, it outputs text that is extremely natural and easy to read in the target language (it also achieved a strong advantage in evaluations by professional translators).\nAdaptability to genres: From academic papers and press releases to sports articles, everyday conversation, and internet slang and casual expressions, it can translate appropriately according to context.\nPlain/polite style specification (beta): With the style parameter of the Translate API, you can control the style of the Japanese translation as plain (plain form) / polite (polite form). For details, see the Translate API reference."
+    }
+  },
+  "sources": [
+    {
+      "title": "Sarashina3.2 translate · モデル一覧 – Sarashina API Docs",
+      "url": "https://docs.sarashina.ai/models#sarashina3-2-translate",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Sarashina API Docs（概要）",
+      "url": "https://docs.sarashina.ai/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Translate API – Sarashina API Docs",
+      "url": "https://docs.sarashina.ai/api-reference/translate",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Sarashina｜日本語に強い国産AI（全 9 个 API 模型处于免费 beta「無償ベータ版」，正文由前端渲染）",
+      "url": "https://sarashina.ai/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

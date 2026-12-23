@@ -1,0 +1,81 @@
+{
+  "id": "topaz-bloom-1-creative",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Bloom 1 Creative",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Bloom Creative is a generative AI upscaling model designed for native GenAI images, enlarging AI-generated artwork, illustrations, and CG renders by up to 8× while creatively introducing new detail, texture, and visual elements.\nBloom is guided by an optional prompt input and offers adjustable creativity levels, ranging from zero to bold, allowing users to subtly enhance existing detail or introduce significant, dynamic new elements.",
+    "docs": "https://developer.topazlabs.com/image-models/upscaling-and-enhancement/creative/bloom-1-creative",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "Bloom",
+      "base_url": "https://api.topazlabs.com/image/v1",
+      "endpoints": {
+        "images": "POST /enhance-gen/async"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Bloom Creative 是一款专为原生 GenAI 图像设计的生成式 AI 放大模型，可将 AI 生成的艺术作品、插画和 CG 渲染图放大至最高 8 倍，同时创造性地引入新的细节、纹理和视觉元素。\nBloom 由可选的提示词输入引导，并提供从零到大胆的可调创意级别，让用户既可以细微增强现有细节，也可以引入显著而富有动感的新元素。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Bloom 1 Creative | Developer Documentation",
+      "url": "https://developer.topazlabs.com/image-models/upscaling-and-enhancement/creative/bloom-1-creative",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/image",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

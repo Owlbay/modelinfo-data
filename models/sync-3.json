@@ -1,0 +1,117 @@
+{
+  "id": "sync-3",
+  "object": "model",
+  "created": 1775433600,
+  "owned_by": "sync",
+  "name": "sync-3",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": [
+      "@sync.so/sdk",
+      "syncsdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.13325,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "batch"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-04-06",
+    "knowledge_cutoff": null,
+    "description": "sync-3 is the sync. labs lipsync model with 4k native output that handles close-ups, extreme angles, obstructions and still images.",
+    "docs": "https://sync.so/docs/models/sync-3",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "sync",
+      "model": "sync-3",
+      "base_url": "https://api.sync.so/v2",
+      "endpoints": {
+        "video": "POST /generate"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "sync-3 是 sync. labs 的口型同步模型，原生 4K 输出，可处理特写、极端角度、遮挡和静态图像。"
+    }
+  },
+  "sources": [
+    {
+      "title": "sync-3 | sync. labs",
+      "url": "https://sync.so/docs/models/sync-3",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "List Models | sync. labs",
+      "url": "https://sync.so/docs/api-reference/api/models-api/list",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create Generation | sync. labs",
+      "url": "https://sync.so/docs/api-reference/api/generate-api/create",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Overview | sync. labs",
+      "url": "https://sync.so/docs/api-reference/api-overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Batch Processing | sync. labs",
+      "url": "https://sync.so/docs/api-reference/guides/batch-processing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SDKs | sync. labs",
+      "url": "https://sync.so/docs/developer-guides/sdk",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "pricing | sync. labs（按输出帧计费，取 Hobbyist/Creator 无折扣档在 25 fps 下的官方每秒价）",
+      "url": "https://sync.so/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "sync-3: the most intelligent lipsync model | sync. labs blog (April 6, 2026)",
+      "url": "https://sync.so/blog/sync-3-most-intelligent-lipsync-model",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

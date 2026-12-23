@@ -1,0 +1,95 @@
+{
+  "id": "callstack-apex",
+  "object": "model",
+  "created": 1790812800,
+  "owned_by": "callstack",
+  "name": "Apex",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat",
+      "messages"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 262144,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.5,
+      "output": 3,
+      "cache_read": 0.2,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-01",
+    "knowledge_cutoff": null,
+    "description": "Apex is a large language model specialised in React Native and React engineering: building new apps, integrating React Native into existing native applications, and migrating between architectures, frameworks and versions.",
+    "docs": "https://apex.callstack.com/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "callstack",
+      "model": "apex",
+      "base_url": "https://api.callstack.ai",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "apex",
+    "apex-20261001"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Apex 是一款专精 React Native 与 React 工程的大语言模型：构建新应用、将 React Native 集成到现有原生应用中，以及在架构、框架和版本之间迁移。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Apex Models",
+      "url": "https://apex.callstack.com/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Apex — Agentic coding model for mobile and web",
+      "url": "https://apex.callstack.com/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Apex llms.txt",
+      "url": "https://apex.callstack.com/llms.txt",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Apex Developer Console",
+      "url": "https://platform.callstack.ai",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

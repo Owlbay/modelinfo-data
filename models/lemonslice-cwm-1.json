@@ -1,0 +1,101 @@
+{
+  "id": "lemonslice-cwm-1",
+  "object": "model",
+  "created": 1790121600,
+  "owned_by": "lemonslice",
+  "name": "Character World Model-1 (CWM-1)",
+  "category": "video",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "livekit-agents",
+      "@livekit/agents-plugin-lemonslice",
+      "pipecat-ai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image",
+      "audio"
+    ],
+    "output": [
+      "video",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-09-23",
+    "knowledge_cutoff": null,
+    "description": "Today we're releasing Character World Model-1 (CWM-1), the most controllable interactive avatar model in the world. CWM-1 is a causal, few-step video diffusion transformer that generates every frame of a character — face, body, hands, and the scene around them — live, as the conversation happens. It has a built-in emotion engine that decides what the character does and feels, not just what it says. Every technical detail was optimized to create characters that are controllable and expressive.\nCWM-1 is free to try, and available via API for LemonSlice Enterprise and Ultra customers.",
+    "docs": "https://lemonslice.com/cwm-1",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "lemonslice",
+      "model": "cwm-1",
+      "base_url": "https://lemonslice.com/api",
+      "endpoints": {
+        "realtime": "POST /liveai/sessions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "今天我们发布 Character World Model-1（CWM-1），全球最可控的交互式数字人模型。CWM-1 是一个因果、少步数的视频扩散 Transformer，随着对话进行，实时生成角色的每一帧画面——面部、身体、双手以及周围场景。它内置情绪引擎，不仅决定角色说什么，还决定角色做什么、有什么感受。每个技术细节都经过优化，以打造可控且富有表现力的角色。\nCWM-1 可免费试用，并通过 API 向 LemonSlice Enterprise 与 Ultra 客户提供。"
+    }
+  },
+  "sources": [
+    {
+      "title": "CWM-1: Real-Time Interactive Avatar Model | LemonSlice",
+      "url": "https://lemonslice.com/cwm-1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Emotion Engine - LemonSlice",
+      "url": "https://lemonslice.com/docs/reference/cwm-1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create session - LemonSlice",
+      "url": "https://lemonslice.com/docs/api-reference/create-session",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LiveKit Integration - LemonSlice",
+      "url": "https://lemonslice.com/docs/livekit",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pipecat Integration - LemonSlice",
+      "url": "https://lemonslice.com/docs/pipecat",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LemonSlice Blog: Avatar Research & Product Updates",
+      "url": "https://lemonslice.com/blog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog: What We Shipped | LemonSlice",
+      "url": "https://lemonslice.com/changelog",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

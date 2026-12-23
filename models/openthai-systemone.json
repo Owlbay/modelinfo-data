@@ -1,0 +1,94 @@
+{
+  "id": "openthai-systemone",
+  "object": "model",
+  "created": 1789862400,
+  "owned_by": "iapp",
+  "name": "OpenThai SystemOne",
+  "category": "decision",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 65536,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "THB",
+      "unit": "request",
+      "input": 0.0025,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-09-20",
+    "knowledge_cutoff": null,
+    "description": "Typed decisions on Thai and English text: send a state and questions, and get a calibrated probability for every option in one forward pass, with no text generated.",
+    "docs": "https://iapp.co.th/en/docs/llm/openthai-systemone",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "iapp",
+      "model": "openthai-systemone",
+      "base_url": "https://api.iapp.co.th",
+      "endpoints": {
+        "systemone": "POST /v3/store/openthai/systemone"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "对泰语和英语文本做类型化决策：发送一个状态和若干问题，一次前向计算即可得到每个选项的校准概率，不生成任何文本。"
+    }
+  },
+  "sources": [
+    {
+      "title": "OpenThai SystemOne（Changelog：v0.1 于 20 Sep 2026 上线托管 API；每请求最多 64K tokens） | iApp Technology",
+      "url": "https://iapp.co.th/en/docs/llm/openthai-systemone",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenThai SystemOne — Open Thai and English System One Decision Model (0.8B)（not a reasoning model） | iApp Technology",
+      "url": "https://iapp.co.th/en/openmodels/openthai-systemone",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenThai SystemOne — an open Thai and English System One model you can run on a laptop | iApp Technology",
+      "url": "https://iapp.co.th/en/blog/openthai-systemone-launch",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenThai 2.0 — Open-Source Thai Knowledge, Document and Agentic AI（换算口径：262,144 tokens 写作 256K，即 1K = 1024） | iApp Technology",
+      "url": "https://iapp.co.th/en/openmodels/openthai2p0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing（官方按积分 IC 计价，页面同时列出泰铢价，基准价 1 IC = 1.25 THB；每 1,000 次请求 2.50 THB） | iApp Technology",
+      "url": "https://iapp.co.th/en/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

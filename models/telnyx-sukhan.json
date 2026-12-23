@@ -1,0 +1,113 @@
+{
+  "id": "telnyx-sukhan",
+  "object": "model",
+  "created": null,
+  "owned_by": "telnyx",
+  "name": "Telnyx Sukhan",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "telnyx"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 30,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Telnyx Sukhan is an Urdu text-to-speech model with a curated set of 14 voices, ideal for Urdu-language voice agents on the Telnyx TTS API.\nUrdu-only voice model, 14 curated voices. No prosody controls (speed/pitch) or language selection — each voice speaks Urdu only. Native audio is 22050Hz.",
+    "docs": "https://developers.telnyx.com/docs/voice/tts/providers/telnyx/sukhan",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "telnyx",
+      "model": "Telnyx.Sukhan",
+      "base_url": "https://api.telnyx.com",
+      "endpoints": {
+        "audio": "POST /v2/text-to-speech/speech"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "telnyx",
+      "model": "Telnyx.Sukhan",
+      "base_url": "wss://api.telnyx.com",
+      "endpoints": {
+        "realtime": "WS /v2/text-to-speech/speech"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Telnyx Sukhan 是一款乌尔都语文本转语音模型，提供 14 个精选音色，非常适合在 Telnyx TTS API 上构建乌尔都语语音智能体。\n仅支持乌尔都语的语音模型，14 个精选音色。不提供韵律控制（语速/音高）或语言选择——每个音色只说乌尔都语。原生音频为 22050Hz。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Sukhan | Telnyx Docs",
+      "url": "https://developers.telnyx.com/docs/voice/tts/providers/telnyx/sukhan",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Telnyx native TTS provider | Telnyx Docs",
+      "url": "https://developers.telnyx.com/docs/voice/tts/providers/telnyx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "REST API | Telnyx TTS Docs",
+      "url": "https://developers.telnyx.com/docs/voice/tts/rest-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text-to-Speech WebSocket lifecycle | Telnyx Docs",
+      "url": "https://developers.telnyx.com/docs/voice/tts/websocket-streaming",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Telnyx Pricing (per-character rates × 1,000,000)",
+      "url": "https://telnyx.com/pricing.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "TypeScript and Node.js SDK resource map | Telnyx Docs",
+      "url": "https://developers.telnyx.com/docs/development/sdk/node/resource-map.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

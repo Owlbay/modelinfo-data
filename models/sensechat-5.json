@@ -1,0 +1,117 @@
+{
+  "id": "sensechat-5",
+  "object": "model",
+  "created": null,
+  "owned_by": "sensetime",
+  "name": "SenseChat-5",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai",
+      "sensenova"
+    ]
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": 131072
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 8,
+      "output": 20,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "最新版本模型 (V5)，128K上下文长度，语言、知识、推理、数学、代码等领域能力显著提升，达到或超越GPT-4 Turbo",
+    "docs": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/overview/compatible-mode",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "sensenova",
+      "model": "SenseChat-5",
+      "base_url": "https://api.sensenova.cn/compatible-mode/v2",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "SenseChat-5-1202"
+  ],
+  "translations": {
+    "en": {
+      "description": "Latest version of the model (V5), with a 128K context length; capabilities in language, knowledge, reasoning, mathematics, code and other areas are significantly improved, matching or surpassing GPT-4 Turbo"
+    }
+  },
+  "sources": [
+    {
+      "title": "OpenAI 接口兼容模式（含模型列表与单价） | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/overview/compatible-mode",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "商量大语言模型-通用（2026-02-18 存档，原网址 https://www.sensecore.cn/help/docs/model-as-a-service/nova/model/llm/GeneralLLM）",
+      "url": "https://web.archive.org/web/20260218161648/https://www.sensecore.cn/help/docs/model-as-a-service/nova/model/llm/GeneralLLM",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Tokens按量后付费（2026-01-14 存档，原网址 https://www.sensecore.cn/help/docs/model-as-a-service/nova/pricing）",
+      "url": "https://web.archive.org/web/20260114034653/https://www.sensecore.cn/help/docs/model-as-a-service/nova/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Tokens量包预付费 | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/pricing/pricing_token_quota",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "TPM配额包预付费 | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/pricing/pricing_tpm_quota",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "对话生成（无会话历史） | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/chat/ChatCompletions/ChatCompletion",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "官方库（Python 库 sensenova） | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/chat/GetStarted/Library",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "发布动态 | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/release",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

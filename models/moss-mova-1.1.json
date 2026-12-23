@@ -1,0 +1,84 @@
+{
+  "id": "moss-mova-1.1",
+  "object": "model",
+  "created": null,
+  "owned_by": "mosi",
+  "name": "MOSS-MOVA-1.1",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "video",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "preview",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "根据文字描述和可选的首帧、尾帧图片，异步生成带对白、音效与背景音乐的 MP4 视频。",
+    "docs": "https://platform.moss.cn/docs/models/moss-mova-1.1",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "mosi",
+      "model": "moss-mova-1.1",
+      "base_url": "https://api.mosi.cn",
+      "endpoints": {
+        "video": "POST /v1/videos/generations"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "moss-mova-1.1-2026-12-02"
+  ],
+  "translations": {
+    "en": {
+      "description": "Asynchronously generates MP4 videos with dialogue, sound effects and background music from a text description and optional first-frame and last-frame images."
+    }
+  },
+  "sources": [
+    {
+      "title": "MOSS-MOVA-1.1 - MOSS API",
+      "url": "https://platform.moss.cn/docs/models/moss-mova-1.1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "创建视频任务 - MOSS API",
+      "url": "https://platform.moss.cn/docs/reference/videos-create",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API 概览 - MOSS API",
+      "url": "https://platform.moss.cn/docs/reference",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型 - MOSS API",
+      "url": "https://platform.moss.cn/docs/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

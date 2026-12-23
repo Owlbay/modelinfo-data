@@ -1,0 +1,126 @@
+{
+  "id": "hi3d-multicolor",
+  "object": "model",
+  "created": 1784073600,
+  "owned_by": "hi3d",
+  "name": "Multicolor",
+  "category": "3d",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "3d"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 0.4,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 2.8,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-07-15",
+    "knowledge_cutoff": null,
+    "description": "Process the model with a selected color count",
+    "docs": "https://docs.hi3d.ai/en/api/api-reference/list/multicolor-create-task",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "hi3d",
+      "model": "multicolor",
+      "base_url": "https://api.hitem3d.ai",
+      "endpoints": {
+        "3d": "POST /open-api/v1/multicolor/create-task"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "hi3d",
+      "model": "multicolor",
+      "base_url": "https://api.hitem3d.cn",
+      "endpoints": {
+        "3d": "POST /open-api/v1/multicolor/create-task"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "CNY",
+          "unit": "request",
+          "input": null,
+          "output": 2.8,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "按选定的颜色数量处理模型"
+    }
+  },
+  "sources": [
+    {
+      "title": "Multicolor | Hi3D Docs",
+      "url": "https://docs.hi3d.ai/en/api/api-reference/list/multicolor-create-task",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "多色 | Hi3D Docs（国内站，api.hitem3d.cn）",
+      "url": "https://docs.hi3d.cn/zh/api/api-reference/list/multicolor-create-task",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models & capabilities | Hi3D Docs",
+      "url": "https://docs.hi3d.ai/en/api/getting-started/introduction",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model pricing | Hi3D Docs（Multicolor 20 积分/次，刊例价 $0.40）",
+      "url": "https://docs.hi3d.ai/en/api/getting-started/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型定价 | Hi3D Docs（国内站，Multicolor 20 积分/次，刊例价 ￥2.80）",
+      "url": "https://docs.hi3d.cn/zh/api/getting-started/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Hi3D Docs",
+      "url": "https://docs.hi3d.ai/en/api/api-reference/changelog",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

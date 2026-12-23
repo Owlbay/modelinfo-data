@@ -1,0 +1,118 @@
+{
+  "id": "ampersand-v0.1",
+  "object": "model",
+  "created": 1792454400,
+  "owned_by": "humansand",
+  "name": "Ampersand v0.1",
+  "category": "text",
+  "api": {
+    "types": [
+      "responses",
+      "generate"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 1000000,
+    "input": null,
+    "output": 999999
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 1,
+      "output": 5.2,
+      "cache_read": 0.2,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-20",
+    "knowledge_cutoff": null,
+    "description": "Ampersand is a collaborator model trained to understand the long-term consequences of its actions and help groups of people achieve long-term goals together.\nFor applications supporting workplace and social groups: reasoning together, asking questions, surfacing context, and working through disagreements. Ampersand supports people’s judgment; it does not replace their decisions.",
+    "docs": "https://ampersand.humansand.ai/blog/model-card.html",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "humansand",
+      "model": "ampersand-v0.1",
+      "base_url": "https://ampersand.humansand.ai/v1",
+      "endpoints": {
+        "responses": "POST /responses",
+        "generate": "POST /agents/sessions"
+      },
+      "reasoning_param": "reasoning.effort",
+      "reasoning_params": {
+        "responses": "reasoning.effort",
+        "generate": "agent.reasoning.effort"
+      }
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Ampersand 是一款协作者模型，经过训练以理解自身行为的长期后果，并帮助人群共同实现长期目标。\n适用于支持工作团队与社交群体的应用：共同推理、提出问题、呈现背景信息，以及化解分歧。Ampersand 支持人们的判断，不取代他们的决定。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Ampersand v0.1 Model Card | humans&（2026-10-20）",
+      "url": "https://ampersand.humansand.ai/blog/model-card.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Responses API | Ampersand Docs（上下文窗口、输出上限、JSON 输出）",
+      "url": "https://ampersand.humansand.ai/docs/responses-api.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Build with Ampersand（Agents API 快速开始，含 Tutor 模型）",
+      "url": "https://ampersand.humansand.ai/docs/index.html.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Integration | Ampersand Docs（推理强度、输入上限）",
+      "url": "https://ampersand.humansand.ai/docs/GUIDES.html.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API reference | Ampersand Docs",
+      "url": "https://ampersand.humansand.ai/docs/API_REFERENCE.html.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing and limits | Ampersand Docs",
+      "url": "https://ampersand.humansand.ai/docs/PRICING.html.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

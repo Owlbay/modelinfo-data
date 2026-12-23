@@ -1,0 +1,120 @@
+{
+  "id": "emoji-v1",
+  "object": "model",
+  "created": 1736985600,
+  "owned_by": "alibaba",
+  "name": "emoji-v1",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.011469,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "input": null,
+      "output": 0.08,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-01-16",
+    "knowledge_cutoff": null,
+    "description": "emoji-v1是一个人物视频生成模型，用于输入通过检测的图片、对应区域的范围值以及表情包模板id，生成表情包视频。",
+    "docs": "https://web.archive.org/web/20250522134755/https://help.aliyun.com/zh/model-studio/emoji-api",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-07-10",
+      "shutdown_date": "2026-10-10",
+      "replacement": [
+        "wan2.7-r2v"
+      ],
+      "source": "https://platform.qianwenai.com/docs/changelog/model-deprecations/old-models.md"
+    }
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "emoji-v1",
+      "base_url": "https://dashscope.aliyuncs.com",
+      "endpoints": {
+        "video": "POST /api/v1/services/aigc/image2video/video-synthesis"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "emoji-v1 is a character video generation model that takes an image that has passed detection, the bounding values of the corresponding regions, and an emoji template ID as input, and generates an emoji video."
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Emoji 视频生成API参考（原网址 https://help.aliyun.com/zh/model-studio/emoji-api）",
+      "url": "https://web.archive.org/web/20250522134755/https://help.aliyun.com/zh/model-studio/emoji-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Alibaba Cloud model list and pricing（原网址 https://www.alibabacloud.com/help/en/model-studio/models）",
+      "url": "https://web.archive.org/web/20260304021333/https://www.alibabacloud.com/help/en/model-studio/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：模型列表与价格（原网址 https://help.aliyun.com/zh/model-studio/models）",
+      "url": "https://web.archive.org/web/20250707192422/https://help.aliyun.com/zh/model-studio/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型上架与更新-大模型服务平台百炼-阿里云",
+      "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "【大模型服务平台百炼】部分老旧模型下线通知-阿里云官网公告",
+      "url": "https://www.aliyun.com/notice/118434",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "部分老旧模型下线通知 - 千问AI平台",
+      "url": "https://platform.qianwenai.com/docs/changelog/model-deprecations/old-models.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型下线机制说明-大模型服务平台百炼(Model Studio)-阿里云帮助中心",
+      "url": "https://help.aliyun.com/zh/model-studio/model-depreciation",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

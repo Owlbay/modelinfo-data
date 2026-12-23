@@ -1,0 +1,101 @@
+{
+  "id": "mai-voice-1",
+  "object": "model",
+  "created": null,
+  "owned_by": "microsoft",
+  "name": "MAI-Voice-1",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "microsoft-cognitiveservices-speech-sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 22,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "batch",
+    "voice_cloning"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "MAI‑Voice-1 is a text‑to‑speech(TTS) model that generates high‑fidelity, highly natural, and expressive speech. It captures human‑like intonation, rhythm, and emotional nuance, enabling more engaging and lifelike conversational experiences. It strictly follows the provided transcript and supports per‑turn emotion control",
+    "docs": "https://ai.azure.com/catalog/models/MAI-Voice-1",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "microsoft",
+      "model": "MAI-Voice-1",
+      "base_url": "https://<region>.tts.speech.microsoft.com",
+      "endpoints": {
+        "audio": "POST /cognitiveservices/v1"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "MAI-Voice-1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "MAI‑Voice-1 是一款文本转语音（TTS）模型，可生成高保真、高度自然且富有表现力的语音。它捕捉拟人的语调、节奏和情感细微变化，带来更引人入胜、栩栩如生的对话体验。它严格遵循所提供的文字稿，并支持按话轮控制情感"
+    }
+  },
+  "sources": [
+    {
+      "title": "MAI-Voice-1 — Microsoft Foundry Model Catalog",
+      "url": "https://ai.azure.com/catalog/models/MAI-Voice-1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "MAI-Voice-1 Model Card (PDF) | Microsoft AI",
+      "url": "https://microsoft.ai/pdf/MAI-Voice-1-Model-Card.pdf",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "What's new - Speech service (public preview of MAI-Voice-1) | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/releasenotes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing MAI-Transcribe-1, MAI-Voice-1, and MAI-Image-2 in Microsoft Foundry | Microsoft Community Hub",
+      "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/introducing-mai-transcribe-1-mai-voice-1-and-mai-image-2-in-microsoft-foundry/4507787",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "3 new MAI models available in Foundry | Microsoft AI",
+      "url": "https://microsoft.ai/news/today-were-announcing-3-new-world-class-mai-models-available-in-foundry/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "topaz-wonder-4",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Wonder 4",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Wonder 4 is our most advanced all-in-one model for enhancement and upscaling, designed to automatically improve image quality in one step without manual adjustments. From low-resolution photos to high-resolution images, Wonder 4 intelligently identifies and corrects noise, blur, compression artifacts, image damage, and facial details, while preserving natural textures.\nWonder 4 uses a new mixture-of-experts architecture trained to intelligently identify and correct multiple image problems at once. Unlike traditional models that apply the same corrections across an entire image, Wonder 4 analyzes each region independently and applies the enhancements it needs. This intelligent approach delivers superior results in a single pass, without chaining multiple models.",
+    "docs": "https://developer.topazlabs.com/image-models/upscaling-and-enhancement/generative/wonder-4",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "Wonder 4",
+      "base_url": "https://api.topazlabs.com/image/v1",
+      "endpoints": {
+        "images": "POST /enhance-gen/async"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Wonder 4 是我们最先进的一体化增强与放大模型，旨在一步自动提升图像质量，无需手动调整。从低分辨率照片到高分辨率图像，Wonder 4 都能智能识别并修正噪点、模糊、压缩伪影、图像损伤和面部细节，同时保留自然纹理。\nWonder 4 采用全新的混合专家架构，经过训练可同时智能识别并修正多种图像问题。与对整张图像施加相同修正的传统模型不同，Wonder 4 会独立分析每个区域，并施加该区域所需的增强。这种智能方式单次处理即可提供更出色的结果，无需串联多个模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Wonder 4 | Developer Documentation",
+      "url": "https://developer.topazlabs.com/image-models/upscaling-and-enhancement/generative/wonder-4",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/image",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

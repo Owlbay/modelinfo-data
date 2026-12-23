@@ -1,0 +1,126 @@
+{
+  "id": "agnes-sys1-1.0",
+  "object": "model",
+  "created": null,
+  "owned_by": "agnes",
+  "name": "Agnes Sys1 1.0",
+  "category": "decision",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.03,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 0.21,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Agnes Sys1 1.0 is an Agnes AI decision model. Describe the current situation in `state` and define the questions in `questions`. The response returns structured results under matching keys in `answers`, rather than a chat completion.\nThe example in this guide routes a support request to a team and separately evaluates whether the user requests urgent handling. Other possible applications include workflow routing, intent classification, and business-rule screening.",
+    "docs": "https://agnes-ai.com/en/docs/agnes-sys1-10",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "agnes",
+      "model": "agnes-sys1-1.0",
+      "base_url": "https://apihub.agnes-ai.com/v1",
+      "endpoints": {
+        "systemone": "POST /systemone"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "agnes",
+      "model": "agnes-sys1-1.0",
+      "base_url": "https://api.agnes-ai.cn/v1",
+      "endpoints": {
+        "systemone": "POST /systemone"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "CNY",
+          "unit": "1M_tokens",
+          "input": 0.21,
+          "output": 0,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Agnes Sys1 1.0 是 Agnes AI 的决策模型。在 `state` 中描述当前情况，在 `questions` 中定义问题，响应会在 `answers` 中以对应的键返回结构化结果，而不是聊天补全。\n本指南的示例将一条客服请求分派给相应团队，并单独判断用户是否要求紧急处理。其他可能的应用包括工作流路由、意图分类和业务规则筛查。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Agnes Sys1 1.0 - Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/agnes-sys1-10",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Agnes Sys1 1.0（中国站）- Agnes-Ai Docs",
+      "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/agnes-sys1-10",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Pricing（取刊例价 List price，不取天使用户体验价）- Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型定价（中国站人民币刊例价）- Agnes-Ai Docs",
+      "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FAQs（国际站 Base URL）- Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/faqs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "常见问题（中国站 Base URL）- Agnes-Ai Docs",
+      "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/faqs",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

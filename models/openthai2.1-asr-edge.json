@@ -1,0 +1,84 @@
+{
+  "id": "openthai2.1-asr-edge",
+  "object": "model",
+  "created": 1796515200,
+  "owned_by": "iapp",
+  "name": "OpenThai 2.1 ASR Edge",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "THB",
+      "unit": "second",
+      "input": 0.00125,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-06",
+    "knowledge_cutoff": null,
+    "description": "OpenThai 2.1 ASR Edge turns a recording of Thai speech into text with a model of 33 million parameters that runs on CPUs, with no GPU. Through the API, an hour-long recording comes back in about 23 seconds, upload included, and a clip of 7 to 14 seconds in a median 0.55 seconds. On six public Thai test groups it gets 16.45% of characters wrong, measured by iApp with the method of the public Thai ASR Leaderboard. It costs 0.001 IC per second of audio, 3.6 IC an hour: a third of the price of Chinda ASR Pro v2. The model's weights are open, so the same model also runs on your own machine (Run it yourself).",
+    "docs": "https://iapp.co.th/en/docs/speech/speech-to-text/edge",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "iapp",
+      "model": "openthai2.1-asr-edge",
+      "base_url": "https://api.iapp.co.th",
+      "endpoints": {
+        "audio": "POST /v3/store/speech/speech-to-text/edge"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "OpenThai 2.1 ASR Edge 用一个拥有 3,300 万参数、在 CPU 上运行、无需 GPU 的模型把泰语语音录音转成文字。通过 API，一小时的录音约 23 秒返回（含上传），7 到 14 秒的片段返回时间中位数为 0.55 秒。在六组公开泰语测试集上，它有 16.45% 的字符出错，由 iApp 按公开的 Thai ASR Leaderboard 的方法测量。价格为每秒音频 0.001 IC，每小时 3.6 IC：是 Chinda ASR Pro v2 价格的三分之一。模型权重开放，因此同一模型也可以在您自己的机器上运行（自行运行）。"
+    }
+  },
+  "sources": [
+    {
+      "title": "OpenThai 2.1 ASR Edge（Changelog：v2.1.0 于 6 Dec 2026 上线） | iApp Technology",
+      "url": "https://iapp.co.th/en/docs/speech/speech-to-text/edge",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenThai 2.1 ASR Edge: Thai speech to text in 33 million parameters, on a CPU, and as an API at 0.001 IC per second | iApp Technology",
+      "url": "https://iapp.co.th/en/blog/openthai2p1-asr-edge-launch",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing（官方按积分 IC 计价，页面同时列出泰铢价，基准价 1 IC = 1.25 THB；每 1,000 秒 1.25 THB） | iApp Technology",
+      "url": "https://iapp.co.th/en/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

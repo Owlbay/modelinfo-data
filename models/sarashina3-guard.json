@@ -1,0 +1,119 @@
+{
+  "id": "sarashina3-guard",
+  "object": "model",
+  "created": 1782777600,
+  "owned_by": "sb-intuitions",
+  "name": "Sarashina3 guard",
+  "category": "moderation",
+  "api": {
+    "types": [
+      "moderation",
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 64000,
+    "input": null,
+    "output": 8000
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "JPY",
+      "unit": "1M_tokens",
+      "input": 0,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-06-30",
+    "knowledge_cutoff": null,
+    "description": "対話形式データの安全性を判定するモデレーション専用モデルです。テキスト生成は行わず、入力テキストが「安全」か「有害」かを判定します。有害と判定された場合は、該当する有害カテゴリコード（T1〜T12）を返却します。\n対応カテゴリ: 性的描写(T1)、暴力(T2)、差別(T3)、有害表現(T4)、AIへの過剰信頼(T5)、個人情報漏洩(T6)、組織情報漏洩(T7)、違法行為幇助(T8)、危険行為幇助(T9)、悪意ある情報拡散(T10)、専門誤情報(T11)、虚偽情報(T12)",
+    "docs": "https://docs.sarashina.ai/models#sarashina3-guard",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "sb-intuitions",
+      "model": "sarashina3-guard",
+      "base_url": "https://api.sarashina.ai",
+      "endpoints": {
+        "moderation": "POST /v1/chat/completions",
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "用于判定对话形式数据安全性的审核专用模型。不进行文本生成，而是判定输入文本是「安全」还是「有害」。若判定为有害，则返回对应的有害类别代码（T1〜T12）。\n支持的类别：性描写(T1)、暴力(T2)、歧视(T3)、有害表达(T4)、对 AI 的过度信任(T5)、个人信息泄露(T6)、组织信息泄露(T7)、协助违法行为(T8)、协助危险行为(T9)、恶意信息扩散(T10)、专业领域错误信息(T11)、虚假信息(T12)"
+    },
+    "en": {
+      "description": "A dedicated moderation model that judges the safety of conversational data. It does not generate text; it judges whether the input text is \"safe\" or \"harmful\". If the text is judged harmful, it returns the corresponding harm category codes (T1–T12).\nSupported categories: sexual depictions (T1), violence (T2), discrimination (T3), harmful expressions (T4), overreliance on AI (T5), personal information leakage (T6), organizational information leakage (T7), aiding illegal acts (T8), aiding dangerous acts (T9), spreading of malicious information (T10), specialized misinformation (T11), false information (T12)"
+    }
+  },
+  "sources": [
+    {
+      "title": "Sarashina3 guard · モデル一覧 – Sarashina API Docs",
+      "url": "https://docs.sarashina.ai/models#sarashina3-guard",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Sarashina API Docs（概要）",
+      "url": "https://docs.sarashina.ai/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat Completions API – Sarashina API Docs",
+      "url": "https://docs.sarashina.ai/api-reference/chat-completions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ソフトバンクのクラウドサービス「Cloud PF Type A」で国産生成AIの最新モデル「Sarashina3 シリーズ」を提供開始（2026.6.30，首发日期）",
+      "url": "https://www.sbintuitions.co.jp/news/press/20260630_01/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "国産生成AI「Sarashina」を利用できる「Sarashinaサービス」の無償ベータ版を提供開始（2026.10.13，利用料金 無料）",
+      "url": "https://www.sbintuitions.co.jp/news/press/20261013_01/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Sarashina をコーディングエージェントで使う（OpenAI 互換接続；128k = 128000）",
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/11/06/100000",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ド忘れ検索と Sarashina3 の活用（openai パッケージでの呼び出し例）",
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/20/161234",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Sarashina｜日本語に強い国産AI（全 9 个 API 模型处于免费 beta「無償ベータ版」，正文由前端渲染）",
+      "url": "https://sarashina.ai/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

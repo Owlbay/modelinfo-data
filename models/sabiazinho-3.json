@@ -1,0 +1,166 @@
+{
+  "id": "sabiazinho-3",
+  "object": "model",
+  "created": null,
+  "owned_by": "maritaca",
+  "name": "Sabiazinho 3",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat",
+      "responses",
+      "batch"
+    ],
+    "sdk": [
+      "openai",
+      "maritalk"
+    ]
+  },
+  "limits": {
+    "context": 32000,
+    "input": null,
+    "output": 12000
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "BRL",
+      "unit": "1M_tokens",
+      "input": 1,
+      "output": 3,
+      "cache_read": 0.25,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching",
+    "batch",
+    "web_search"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Nosso modelo mais econômico, projetado para tarefas mais simples. Ideal para aplicações que priorizam velocidade e custo.\nExemplos de uso: Tradução de textos, gerar descrições de produtos, resumos de artigos, criação de respostas para FAQs, ideias de conteúdo para blogs",
+    "docs": "https://web.archive.org/web/20250907174543/https://docs.maritaca.ai/pt/modelos",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "maritaca",
+      "model": "sabiazinho-3",
+      "base_url": "https://chat.maritaca.ai/api",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /v1/responses",
+        "batch": "POST /batches"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "sabiazinho-3-2025-02-06",
+    "sabiazinho-3-2024-11-13",
+    "sabia-3-small",
+    "sabiazim-3"
+  ],
+  "snapshot_lifecycle": [
+    {
+      "id": "sabiazinho-3-2024-11-13",
+      "shutdown_date": "2025-03-06",
+      "replacement": [
+        "sabiazinho-4"
+      ],
+      "source": "https://docs.maritaca.ai/en/models"
+    }
+  ],
+  "translations": {
+    "zh": {
+      "description": "我们最经济的模型，为较简单的任务设计。非常适合优先考虑速度和成本的应用。\n用例示例：文本翻译、生成产品描述、文章摘要、编写常见问题解答、博客内容创意"
+    },
+    "en": {
+      "description": "Our most economical model, designed for simpler tasks. Ideal for applications that prioritize speed and cost.\nExample use cases: Translating texts, generating product descriptions, summarizing articles, creating answers for FAQs, content ideas for blogs"
+    }
+  },
+  "sources": [
+    {
+      "title": "Modelos | Maritaca API Documentation（2025-09-07 存档，简介、上下文、价格与别名）",
+      "url": "https://web.archive.org/web/20250907174543/https://docs.maritaca.ai/pt/modelos",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Modelos | Maritaca API Documentation（2026-06-12 存档，简介、规格与别名）",
+      "url": "https://web.archive.org/web/20260612204748/https://docs.maritaca.ai/pt/modelos",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Preços | Maritaca API Documentation（2026-06-12 存档，标准价与缓存价）",
+      "url": "https://web.archive.org/web/20260612200830/https://docs.maritaca.ai/pt/precos",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Listar Modelos Response | Maritaca API Documentation（2026-06-12 存档，上下文与最大输出）",
+      "url": "https://web.archive.org/web/20260612195213/https://docs.maritaca.ai/api/pt/list-models-response",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Rate Limits | Maritaca API Documentation（当前仍列出 sabiazinho-3 的限额）",
+      "url": "https://docs.maritaca.ai/en/rate-limits",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Maritaca API Documentation（弃用表）",
+      "url": "https://docs.maritaca.ai/en/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat | Maritaca API Documentation（2025-07-12 存档）",
+      "url": "https://web.archive.org/web/20250712101721/https://docs.maritaca.ai/api/pt/completion",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Responses API | Maritaca API Documentation（2026-06-12 存档，函数调用与结构化输出）",
+      "url": "https://web.archive.org/web/20260612212959/https://docs.maritaca.ai/pt/responses-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Batch API | Maritaca API Documentation（2025-09-07 存档）",
+      "url": "https://web.archive.org/web/20250907182049/https://docs.maritaca.ai/pt/batch-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Cache de Prompt | Maritaca API Documentation（2026-06-12 存档）",
+      "url": "https://web.archive.org/web/20260612210044/https://docs.maritaca.ai/pt/cache-de-prompt",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Compatibilidade com a OpenAI | Maritaca API Documentation（2025-09-07 存档）",
+      "url": "https://web.archive.org/web/20250907175921/https://docs.maritaca.ai/pt/api/openai-compatibilidade",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Biblioteca | Maritaca API Documentation（2026-06-12 存档，maritalk 包支持的模型以模型页列表为准）",
+      "url": "https://web.archive.org/web/20260612212458/https://docs.maritaca.ai/pt/biblioteca",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Built-in Tools | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/tools",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

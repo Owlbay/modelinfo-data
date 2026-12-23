@@ -1,0 +1,96 @@
+{
+  "id": "ernie-wizshot-me",
+  "object": "model",
+  "created": null,
+  "owned_by": "baidu",
+  "name": "ERNIE-Wizshot-ME",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "input": null,
+      "output": 0.7,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "AI 视频生成大模型，让图片中的人物自然开口、生动演绎。无需真人出镜或实拍，即可生成 4s~15s、1080p 高清真人风格视频。尤其擅长刻画微表情：在人物近景与特写场景下，细腻呈现眉眼变化、嘴角牵动、视线转移等细节。",
+    "docs": "https://cloud.baidu.com/doc/qianfan-api/s/8mwbylac7",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "baidu",
+      "model": "ernie-wizshot-me",
+      "base_url": "https://qianfan.baidubce.com",
+      "endpoints": {
+        "video": "POST /v2/mm/ernie/ernie-wizshot-me"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "An AI video generation model that makes the person in an image speak naturally and perform vividly. With no real person on camera and no live shooting, it generates 4s–15s, 1080p high-definition videos in a live-action style. It is especially good at portraying micro-expressions: in medium close-up and close-up shots of people, it finely renders details such as changes in the brows and eyes, movements of the corners of the mouth, and shifts of gaze."
+    }
+  },
+  "sources": [
+    {
+      "title": "创建视频生成任务（ERNIE-Wizshot-ME） | 百度千帆 API 参考",
+      "url": "https://cloud.baidu.com/doc/qianfan-api/s/8mwbylac7",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "查询视频生成任务（ERNIE-Wizshot-ME） | 百度千帆 API 参考",
+      "url": "https://cloud.baidu.com/doc/qianfan-api/s/Imwc2p4go",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "文心三款新模型重磅发布，覆盖全模态生产力 | 百度智能云",
+      "url": "https://cloud.baidu.com/product/qianfan_home/model_3.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型服务计费 | 百度千帆",
+      "url": "https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型列表 | 百度千帆",
+      "url": "https://cloud.baidu.com/doc/qianfan/s/rmh4stp0j",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

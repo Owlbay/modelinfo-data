@@ -1,0 +1,82 @@
+{
+  "id": "lightning-v2",
+  "object": "model",
+  "created": null,
+  "owned_by": "smallest",
+  "name": "Lightning v2",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming",
+    "voice_cloning"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Smallest.ai's Lightning-v2 is a general-purpose streaming multilingual TTS model designed for real-time applications. Lightning V2 has proven itself to be a versatile model, supporting 16 languages with another 9 in beta testing.",
+    "docs": "https://smallest.ai/research/evaluating-the-lightning-v2-multilingual-tts-model",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "lightning_v3.1"
+      ],
+      "source": "https://docs.smallest.ai/changelog/lightning-v-3-1/2026/5/19"
+    }
+  },
+  "providers": [
+    {
+      "id": "smallest",
+      "model": "lightning-v2",
+      "base_url": "https://api.smallest.ai/waves/v1",
+      "endpoints": {},
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Smallest.ai 的 Lightning-v2 是一款通用的流式多语言 TTS 模型，专为实时应用设计。Lightning V2 已证明自己是一款用途广泛的模型，支持 16 种语言，另有 9 种正在 Beta 测试。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Evaluating the Lightning-v2 Multilingual TTS Model",
+      "url": "https://smallest.ai/research/evaluating-the-lightning-v2-multilingual-tts-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog: Lightning v2 and Lightning Large endpoints retired - 410 Gone with v3.1 migration pointer",
+      "url": "https://docs.smallest.ai/changelog/lightning-v-3-1/2026/5/19",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Smallest AI vs Observe.AI: Why Full-Stack Voice Infrastructure Wins",
+      "url": "https://smallest.ai/blog/smallest-ai-vs-observeai-why-full-stack-voice-infrastructure-wins",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

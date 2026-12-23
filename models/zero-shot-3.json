@@ -1,0 +1,103 @@
+{
+  "id": "zero-shot-3",
+  "object": "model",
+  "created": null,
+  "owned_by": "jd",
+  "name": "LiveTTS",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_characters",
+      "input": 170,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "voice_cloning"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "LiveTTS 是京东 JoyAI 推出的高保真流式语音合成模型，基于扩散架构训练，支持零样本音色复刻、多情感调节、语速可控，覆盖多语种与国内多方言，仅需 3‑10 秒参考音频即可完成音色克隆，输出自然流畅、韵律真实的合成音频，支持流式实时生成，适配数字人播报、AI 播客、智能客服、有声内容生产等业务场景，兼容主流语音服务调用范式。",
+    "docs": "https://joymaas.jdcloud.com/models/LiveTTS",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "jd",
+      "model": "zero-shot-3",
+      "base_url": "https://modelservice.jdcloud.com",
+      "endpoints": {
+        "audio": "POST /v1/tts/byteStream"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "jd",
+      "model": "LiveTTS",
+      "base_url": "https://modelservice.jdcloud.com",
+      "endpoints": {
+        "audio": "POST /v1/tts/byteStream"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "LiveTTS"
+  ],
+  "translations": {
+    "en": {
+      "description": "LiveTTS is a high-fidelity streaming speech synthesis model from JD.com's JoyAI. Trained on a diffusion architecture, it supports zero-shot voice cloning, multi-emotion adjustment, and controllable speaking rate, and covers multiple languages and multiple Chinese dialects. Voice cloning needs only 3‑10 seconds of reference audio, and the model outputs synthesized audio that is natural and fluent with realistic prosody. It supports real-time streaming generation, suits business scenarios such as digital human broadcasting, AI podcasts, intelligent customer service, and audio content production, and is compatible with mainstream speech service calling conventions."
+    }
+  },
+  "sources": [
+    {
+      "title": "LiveTTS - JoyMaaS 模型广场 - 京东云",
+      "url": "https://joymaas.jdcloud.com/models/LiveTTS",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LiveTTS 语音合成调用示例（JoyMaaS 模型详情页的示例文档）",
+      "url": "https://aiagent.s3.cn-north-1.jdcloud-oss.com/llm-model/example_LiveTTS_1_demo.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型服务价格及计费规则--JoyBuilder 模型开发平台2.0-帮助文档-京东云",
+      "url": "https://docs.jdcloud.com/cn/jdaip/maas-billing-rules",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LiveTTS 模型介绍（JoyMaaS 模型详情页的介绍文档）",
+      "url": "https://joybuilder.s3.cn-north-1.jdcloud-oss.com/llm-model/std-LiveTTS_readme.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

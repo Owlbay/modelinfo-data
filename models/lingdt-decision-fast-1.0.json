@@ -1,0 +1,91 @@
+{
+  "id": "lingdt-decision-fast-1.0",
+  "object": "model",
+  "created": null,
+  "owned_by": "ant",
+  "name": "LingDT-Decision-Fast-1.0",
+  "category": "decision",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text",
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 0.2,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "蚂蚁数科自研System One模型LingDT-Decision（Ling 版）， 主要用于各种软件研发过程的决策类型任务。能解决传统大语言模型（LLM）在效率、可靠性和成本上存在的根本性错配问题。目前LingDT-Decision模型支持choice（单选）、noul（判断）、score（打分）三种常见决策模式， 还原生支持多选和信息抽取功能。此外，模型在返回的置信度方面实现深度对齐，使得模型更加可靠、可信，目前LingDT-Decision已经在客服、风控、金融等多个产业AI场景应用验证。",
+    "docs": "https://maas.antdigital.com/models/modelservice-1795057387430001240",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "computrix",
+      "model": "lingdt-decision-fast-1.0",
+      "base_url": "https://maas-api.computrix.ai",
+      "endpoints": {
+        "systemone": "POST /v1/systemone"
+      },
+      "reasoning_param": null,
+      "prices": []
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "LingDT-Decision (Ling version) is a System One model developed in-house by Ant Digital Technologies, mainly used for decision-type tasks in various software development processes. It resolves the fundamental mismatch of traditional large language models (LLMs) in efficiency, reliability, and cost. The LingDT-Decision model currently supports three common decision modes, choice (single-select), noul (judgment), and score (scoring), and also natively supports multi-select and information extraction. In addition, the model achieves deep alignment in the confidence it returns, making it more reliable and trustworthy. LingDT-Decision has already been validated in multiple industrial AI scenarios such as customer service, risk control, and finance."
+    }
+  },
+  "sources": [
+    {
+      "title": "LingDT-Decision-Fast-1.0 | 蚂蚁数科大模型服务平台（DTMaaS）模型详情页",
+      "url": "https://maas.antdigital.com/models/modelservice-1795057387430001240",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LingDT-Decision-Fast-1.0 | DTMaaS 模型信息接口（调用 ID、模态、协议、参数、价格）",
+      "url": "https://maas.antdigital.com/api/v1/model-service/public/get/modelservice-1795057387430001240",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LingDT-Decision-Fast-1.0 | Computrix 模型页",
+      "url": "https://computrix.ai/sg/models/modelservice-1795081518001001464",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LingDT-Decision-Fast-1.0 | Computrix 模型信息接口（调用地址、示例代码、协议）",
+      "url": "https://computrix.ai/api/v1/model-service/public/get/modelservice-1795081518001001464",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

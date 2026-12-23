@@ -1,0 +1,82 @@
+{
+  "id": "creatify-aurora-v1-fast",
+  "object": "model",
+  "created": null,
+  "owned_by": "creatify",
+  "name": "Aurora 1.0 Fast",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Aurora 1.0 (720p) and Aurora 1.0 Fast (faster, lower resolution): talking videos from up to 5 minutes of audio.",
+    "docs": "https://docs.creatify.ai/api-documentation/aurora/model-aurora-1",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "creatify",
+      "model": "aurora_v1_fast",
+      "base_url": "https://api.creatify.ai",
+      "endpoints": {
+        "video": "POST /api/aurora/"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Aurora 1.0（720p）和 Aurora 1.0 Fast（更快、分辨率更低）：用最长 5 分钟的音频生成说话视频。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Aurora 1.0 and 1.0 Fast API: Long Avatar Videos - Creatify.ai",
+      "url": "https://docs.creatify.ai/api-documentation/aurora/model-aurora-1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Aurora API: Photo to Avatar Video - Creatify.ai",
+      "url": "https://docs.creatify.ai/api-documentation/aurora/aurora",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create an Aurora task - Creatify.ai",
+      "url": "https://docs.creatify.ai/api-reference/aurora/post-aurora",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Creatify API Billing and Credits - Creatify.ai（按积分计费，官方未给出积分固定单价）",
+      "url": "https://docs.creatify.ai/billing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

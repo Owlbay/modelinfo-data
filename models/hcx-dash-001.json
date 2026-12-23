@@ -1,0 +1,101 @@
+{
+  "id": "hcx-dash-001",
+  "object": "model",
+  "created": 1714003200,
+  "owned_by": "naver",
+  "name": "HyperCLOVA X HCX-DASH-001",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 4096,
+    "input": 3500,
+    "output": 4096
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "KRW",
+      "unit": "1M_tokens",
+      "input": 1000,
+      "output": 1000,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "fine_tuning"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2024-04-25",
+    "knowledge_cutoff": null,
+    "description": "HCX-DASH is offered at a lower price than the current HyperCLOVA X model, HCX-003. Clients can access this new model in CLOVA Studio for just one-fifth of the cost of existing models. Moreover, HCX-DASH boasts enhanced speed with its efficient utilization of computing resources.",
+    "docs": "https://guide.ncloud-docs.com/docs/clovastudio-model",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "naver",
+      "model": "HCX-DASH-001",
+      "base_url": "https://clovastudio.stream.ntruss.com/v1/openai",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "HCX-DASH-001"
+  ],
+  "translations": {
+    "zh": {
+      "description": "HCX-DASH 的价格低于当前的 HyperCLOVA X 模型 HCX-003。客户只需现有模型五分之一的成本，即可在 CLOVA Studio 中使用这款新模型。此外，HCX-DASH 高效利用计算资源，速度也有所提升。"
+    }
+  },
+  "sources": [
+    {
+      "title": "CLOVA Studio 모델 | NAVER Cloud 가이드",
+      "url": "https://guide.ncloud-docs.com/docs/clovastudio-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat Completions | CLOVA Studio API Guide (NAVER Cloud)",
+      "url": "https://api.ncloud-docs.com/docs/en/clovastudio-chatcompletions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI compatibility | CLOVA Studio API Guide (NAVER Cloud)",
+      "url": "https://api.ncloud-docs.com/docs/en/clovastudio-openaicompatibility",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "CLOVA Studio inference pricing — KRW per 1,000 tokens (excluding VAT)",
+      "url": "https://www.ncloud.com/product/aiService/clovaStudio#pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "HyperCLOVA X Introduces New Model “DASH” for Faster Performance and Lower Costs | NAVER Corp. (April 26, 2024)",
+      "url": "https://www.navercorp.com/en/media/pressReleasesDetail?seq=31747",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

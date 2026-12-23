@@ -1,0 +1,91 @@
+{
+  "id": "krisp-viva-tel",
+  "object": "model",
+  "created": null,
+  "owned_by": "krisp",
+  "name": "VIVA-tel",
+  "category": "speech",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "hour",
+      "input": 0.18,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Stream noisy audio to the Krisp Voice Isolation WebSocket endpoint and get it back with background voices and noise removed, in real time.\n\nStream noisy audio to Krisp over a WebSocket and get back the same audio with background noise and voices removed, frame by frame, in realtime. Typical uses are cleaning up telephony and contact-center audio before it reaches a listener, a recorder or a speech recognizer.",
+    "docs": "https://developers-docs.krisp.ai/docs/realtime-voice-isolation",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "krisp",
+      "model": "VIVA-tel",
+      "base_url": "wss://streaming.krisp.ai",
+      "endpoints": {
+        "realtime": "WS /voice-isolation"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "将带噪音频流式发送到 Krisp 语音隔离 WebSocket 端点，实时取回去除背景人声和噪声后的音频。\n\n通过 WebSocket 将带噪音频流式发送到 Krisp，逐帧实时取回去除背景噪声和人声后的同一音频。典型用途是在电话和联络中心音频到达听者、录音设备或语音识别器之前对其进行清理。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Voice Isolation API | Krisp Documentation",
+      "url": "https://developers-docs.krisp.ai/docs/realtime-voice-isolation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models & versions | Krisp Documentation",
+      "url": "https://developers-docs.krisp.ai/docs/models-and-versions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Krisp API Overview | Krisp Documentation",
+      "url": "https://developers-docs.krisp.ai/docs/realtime-api-overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Krisp Pricing Plans",
+      "url": "https://krisp.ai/pricing/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "vivix-w1-stream",
+  "object": "model",
+  "created": null,
+  "owned_by": "vivix",
+  "name": "Vivix W1 Stream",
+  "category": "world",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "output": [
+      "video",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "preview",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Create a continuously generated story, connect to its control channel, and play the result.\nStreaming World lets an application start a continuously generated story and steer what happens next while the video is playing.",
+    "docs": "https://docs.vivix.ai/streaming-world/configuration",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "vivix",
+      "model": "vivix-w1-stream",
+      "base_url": "https://api.vivix.ai",
+      "endpoints": {
+        "realtime": "POST /v1/streaming-world/sessions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "创建持续生成的故事，连接其控制通道并播放结果。\nStreaming World 让应用能够开启一个持续生成的故事，并在视频播放过程中引导接下来的情节。"
+    }
+  },
+  "sources": [
+    {
+      "title": "W1: Streaming World - Vivix API Platform",
+      "url": "https://docs.vivix.ai/streaming-world/configuration",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models - Vivix API Platform",
+      "url": "https://docs.vivix.ai/overview/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Sessions - Vivix API Platform",
+      "url": "https://docs.vivix.ai/streaming-world/api-references/sessions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Streaming Control - Vivix API Platform",
+      "url": "https://docs.vivix.ai/streaming-world/control",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Vivix W1 Technical Report — Streaming Multimodal Generation",
+      "url": "https://vivix.ai/research/tech-report-vivix-w1",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

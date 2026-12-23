@@ -1,0 +1,88 @@
+{
+  "id": "yi-medium-200k",
+  "object": "model",
+  "created": null,
+  "owned_by": "01-ai",
+  "name": "Yi-Medium-200K",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 12,
+      "output": 12,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "200K超长上下文窗口，提供长文本深度理解和生成能力。\n适用于长文本的理解和生成，如文档阅读、问答、构建知识库等场景。",
+    "docs": "https://web.archive.org/web/20241203121745/https://platform.lingyiwanwu.com/docs",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "01-ai",
+      "model": "yi-medium-200k",
+      "base_url": "https://api.lingyiwanwu.com/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "An ultra-long 200K context window, providing deep understanding and generation capabilities for long text.\nSuitable for long-text understanding and generation, in scenarios such as document reading, question answering, and knowledge base construction."
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：零一万物大模型开放平台 文档中心（2024-12-03，原网址 https://platform.lingyiwanwu.com/docs）",
+      "url": "https://web.archive.org/web/20241203121745/https://platform.lingyiwanwu.com/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：零一万物大模型开放平台 API 参考（2024-09-09，原网址 https://platform.lingyiwanwu.com/docs/api-reference）",
+      "url": "https://web.archive.org/web/20240909201606/https://platform.lingyiwanwu.com/docs/api-reference",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models endpoint | 零一万物 API（返回 Model service has been discontinued）",
+      "url": "https://api.lingyiwanwu.com/v1/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

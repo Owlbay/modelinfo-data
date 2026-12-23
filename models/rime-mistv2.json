@@ -1,0 +1,136 @@
+{
+  "id": "rime-mistv2",
+  "object": "model",
+  "created": 1738800000,
+  "owned_by": "rime",
+  "name": "Mist v2",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 30,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "voice_cloning",
+    "timestamps"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-02-06",
+    "knowledge_cutoff": null,
+    "description": "We are thrilled to announce the release of Mist v2, the latest evolution of Rime's groundbreaking conversational voice model. Building upon the success of the original Mist, which set new standards in synthetic speech, Mist v2 now powers tens of millions of phone calls every month, delivering even faster and more lifelike interactions.",
+    "docs": "https://www.rime.ai/resources/introducing-mist-v2",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-11-11",
+      "shutdown_date": "2026-12-03",
+      "replacement": [
+        "rime-mistv3"
+      ],
+      "source": "https://docs.rime.ai/docs/migrate-legacy-mist"
+    }
+  },
+  "providers": [
+    {
+      "id": "rime",
+      "model": "mistv2",
+      "base_url": "https://users.rime.ai",
+      "endpoints": {
+        "audio": "POST /v1/rime-tts"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "rime",
+      "model": "mistv2",
+      "base_url": "wss://users-ws.rime.ai",
+      "endpoints": {
+        "realtime": "WS /ws2"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "我们非常高兴地宣布发布 Mist v2，这是 Rime 突破性对话语音模型的最新演进。初代 Mist 为合成语音树立了新标准，在其成功的基础上，Mist v2 如今每月为数千万通电话提供支持，带来更快、更逼真的交互。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Introducing Mist v2 | Rime",
+      "url": "https://www.rime.ai/resources/introducing-mist-v2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models - Rime Docs",
+      "url": "https://docs.rime.ai/docs/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Move from Mist v1 or Mist v2 to Mist v3 - Rime Docs",
+      "url": "https://docs.rime.ai/docs/migrate-legacy-mist",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog - Rime Docs",
+      "url": "https://docs.rime.ai/docs/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Mist v2 Streaming HTTP - Rime Docs（存档 2026-06-06）",
+      "url": "https://web.archive.org/web/20260606132348/https://docs.rime.ai/api-reference/mistv2/http.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Mist v2 Websockets JSON - Rime Docs（存档 2026-06-06）",
+      "url": "https://web.archive.org/web/20260606131400/https://docs.rime.ai/api-reference/mistv2/websockets-json.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Blog | Rime（存档 2025-03-13：Introducing Mist v2，February 6, 2025）",
+      "url": "https://web.archive.org/web/20250313154243/https://www.rime.ai/blog/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Rime（存档 2026-06-12：Arcana $0.04、Mist $0.03 / 1k characters）",
+      "url": "https://web.archive.org/web/20260612051822/https://rime.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Enterprise Voice Cloning - Rime Docs",
+      "url": "https://web.archive.org/web/20251108063536/https://docs.rime.ai/platform/voice-cloning",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

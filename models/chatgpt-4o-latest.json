@@ -53,7 +53,15 @@
     "knowledge_cutoff": "2023-10-01",
     "description": "GPT-4o model used in ChatGPT\nChatGPT-4o was a model alias for the GPT-4o snapshot used in ChatGPT. It has been deprecated and removed from the API. We recommend using GPT-6.3 Astra for most API integrations.",
     "docs": "https://developers.openai.com/api/docs/models/chatgpt-4o-latest",
-    "verified_at": "2026-10-15"
+    "verified_at": "2026-10-15",
+    "lifecycle": {
+      "deprecation_notice_date": "2025-11-18",
+      "shutdown_date": "2026-02-17",
+      "replacement": [
+        "gpt-5.1-chat-latest"
+      ],
+      "source": "https://developers.openai.com/api/docs/deprecations"
+    }
   },
   "providers": [
     {
@@ -82,7 +90,7 @@
     {
       "title": "Deprecations | OpenAI API",
       "url": "https://developers.openai.com/api/docs/deprecations",
-      "retrieved_at": "2026-10-11"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Official model release / pricing documentation",

@@ -1,0 +1,126 @@
+{
+  "id": "landing-ai-classify",
+  "object": "model",
+  "created": 1776816000,
+  "owned_by": "landing-ai",
+  "name": "ADE Classify",
+  "category": "ocr",
+  "api": {
+    "types": [
+      "ocr"
+    ],
+    "sdk": [
+      "landingai-ade"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image",
+      "document"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "page",
+      "input": 0.005,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-04-22",
+    "knowledge_cutoff": null,
+    "description": "Use the Classify API to classify each page in a document by type. You provide a document and a list of classes, and the API assigns a class to each page.\n\nUse those classes to decide how to handle each page downstream, for example which pages to parse, how to split a batch, or which extraction schema to apply.",
+    "docs": "https://docs.landing.ai/dpt3/classify",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "landing-ai",
+      "model": "classify-latest",
+      "base_url": "https://api.ade.landing.ai",
+      "endpoints": {
+        "ocr": "POST /v1/ade/classify"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "landing-ai",
+      "model": "classify-latest",
+      "base_url": "https://api.va.landing.ai",
+      "endpoints": {
+        "ocr": "POST /v1/ade/classify"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "classify-latest",
+    "classify-20261111",
+    "classify-20260903",
+    "classify-20260420"
+  ],
+  "translations": {
+    "zh": {
+      "description": "使用 Classify API 按类型对文档中的每一页进行分类。您提供一份文档和一个类别列表，API 会为每一页分配一个类别。\n\n利用这些类别决定下游如何处理每一页，例如解析哪些页面、如何拆分批次，或应用哪个抽取 schema。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Classify | LandingAI Docs",
+      "url": "https://docs.landing.ai/dpt3/classify",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog (ADE Gen1) | LandingAI Docs（April 22, 2026: New APIs: ADE Classify and ADE Section）",
+      "url": "https://docs.landing.ai/ade/ade-changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog (ADE Gen2) | LandingAI Docs",
+      "url": "https://docs.landing.ai/dpt3/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Credit Consumption (ADE Gen2) | LandingAI Docs",
+      "url": "https://docs.landing.ai/dpt3/credit-consumption",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Credit Consumption (ADE Gen1) | LandingAI Docs",
+      "url": "https://docs.landing.ai/ade/ade-credit-consumption",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Plans & Billing | LandingAI Docs（On the Explore and Team plans, a credit costs $0.01）",
+      "url": "https://docs.landing.ai/ade/ade-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ADE Classify (Gen2) API reference | LandingAI Docs",
+      "url": "https://docs.landing.ai/api-reference/classify/ade-classify",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ADE Classify (Gen1) API reference | LandingAI Docs",
+      "url": "https://docs.landing.ai/api-reference/tools/ade-classify",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "murf-falcon-2",
+  "object": "model",
+  "created": 1781568000,
+  "owned_by": "murf",
+  "name": "Falcon 2",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "murf"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 10,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "timestamps"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-06-16",
+    "knowledge_cutoff": null,
+    "description": "Falcon 2 is an ultra-fast, scalable, and reliable speech synthesis model built for real-time conversational AI. Designed for production environments, Falcon 2 delivers natural, human-like speech with ~100ms time-to-first-audio and scales effortlessly to thousands of concurrent sessions.",
+    "docs": "https://web.archive.org/web/20260922180100/https://murf.ai/api/docs/text-to-speech-models/falcon-2",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-10-19",
+      "replacement": [
+        "murf-falcon-2.1"
+      ],
+      "source": "https://murf.ai/api/docs/changelog/2026/10/19"
+    }
+  },
+  "providers": [
+    {
+      "id": "murf",
+      "model": "falcon-2",
+      "base_url": "https://global.api.murf.ai",
+      "endpoints": {
+        "audio": "POST /v1/speech/stream"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "murf",
+      "model": "falcon-2",
+      "base_url": "wss://global.api.murf.ai",
+      "endpoints": {
+        "realtime": "WS /v1/speech/stream-input"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "falcon2"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Falcon 2 是一款超快速、可扩展且可靠的语音合成模型，专为实时对话式 AI 打造。Falcon 2 面向生产环境设计，以约 100 毫秒的首段音频延迟提供自然、拟人的语音，并可轻松扩展至数千个并发会话。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Falcon 2 | Murf API Documentation（原网址 https://murf.ai/api/docs/text-to-speech-models/falcon-2）",
+      "url": "https://web.archive.org/web/20260922180100/https://murf.ai/api/docs/text-to-speech-models/falcon-2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "June 16, 2026：Falcon 2 Model Launch | Murf API Changelog",
+      "url": "https://murf.ai/api/docs/changelog/2026/6/16",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "October 19, 2026：Falcon 2.1 Model Launch | Murf API Changelog",
+      "url": "https://murf.ai/api/docs/changelog/2026/10/19",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "HTTP streaming | Murf API Reference",
+      "url": "https://murf.ai/api/docs/api-reference/text-to-speech/stream",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "WebSocket | Murf API Reference",
+      "url": "https://murf.ai/api/docs/api-reference/text-to-speech/stream-input",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "October 9, 2026 | Murf API | Documentation",
+      "url": "https://murf.ai/api/docs/changelog/2026/10/9",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

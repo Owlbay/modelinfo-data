@@ -1,0 +1,100 @@
+{
+  "id": "olala-v1.0-summarise",
+  "object": "model",
+  "created": 1794960000,
+  "owned_by": "ovhcloud",
+  "name": "Olala-v1.0-summarise",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat",
+      "responses"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": 16384
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-18",
+    "knowledge_cutoff": null,
+    "description": "Olala v1.0 Summarise 7A1B is a document summarization reasoning model from OVHcloud, with 6.8B total parameters and 1.5B active parameters: it reasons, then writes a structured summary of the document sent in the user message. It supports chat and tool calling.",
+    "docs": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/olala-v1-0-summarise/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "ovhcloud",
+      "model": "Olala-v1.0-summarise",
+      "base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "responses": "reasoning.effort"
+      }
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Olala v1.0 Summarise 7A1B 是 OVHcloud 推出的文档摘要推理模型，总参数 68 亿，激活参数 15 亿：它先进行推理，然后为用户消息中发送的文档撰写结构化摘要。它支持对话和工具调用。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Olala-v1.0-summarise | OVHcloud AI Endpoints（Release date Nov 18, 2026；Free；Context 62k）",
+      "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/olala-v1-0-summarise/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "AI Endpoints catalogue | OVHcloud（Olala 系列标注 Free）",
+      "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models endpoint | OVHcloud AI Endpoints（max_completion_tokens 16384；context_length 32768 与详情页 62k 冲突，未采用）",
+      "url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

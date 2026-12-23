@@ -1,0 +1,118 @@
+{
+  "id": "drex-v1.5",
+  "object": "model",
+  "created": 1790553600,
+  "owned_by": "nace-ai",
+  "name": "Drex 1.5",
+  "category": "decision",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": [
+      "nace-sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": 139264,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.05,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-09-28",
+    "knowledge_cutoff": null,
+    "description": "A decision model from Nace.AI: it reads a state (text or JSON) and typed questions (choice, noul, ordinal score) and returns a probability for every option in one forward pass per question. Nothing is generated. It serves the TypeSafe-compatible /v1/systemone API through the bundled Kev code, the same request and response format as the hosted Drex API and the open Drex DLM.",
+    "docs": "https://console.nace.ai/docs/drex/reference/models",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-11-08",
+      "replacement": [
+        "drex-max-v2"
+      ],
+      "source": "https://console.nace.ai/docs/drex/reference/models"
+    }
+  },
+  "providers": [
+    {
+      "id": "nace-ai",
+      "model": "drex-v1.5",
+      "base_url": "https://console.nace.ai",
+      "endpoints": {
+        "systemone": "POST /v1/systemone"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "来自 Nace.AI 的决策模型：它读取一个状态（文本或 JSON）和带类型的问题（choice、noul、有序的 score），并以每个问题一次前向传播的方式返回每个选项的概率。不生成任何内容。它通过随附的 Kev 代码提供兼容 TypeSafe 的 /v1/systemone API，请求与响应格式同托管的 Drex API 和开放的 Drex DLM 相同。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models | Drex Docs（模型 ID、发布日、价格、输入上限，以及已停用模型的停用日期与接替模型 drex-max-v2）",
+      "url": "https://console.nace.ai/docs/drex/reference/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "List models | Drex API Reference（各模型 ID 的 release_date 与停用日期）",
+      "url": "https://console.nace.ai/docs/drex/api-reference/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Drex Docs（存档 2026-11-02：drex-max $0.03、drex-max-v1.1 $0.03、drex-v1.5 $0.05，发布日与输入上限；原网址 https://console.nace.ai/docs/drex/reference/models）",
+      "url": "https://web.archive.org/web/20261102102341/https://console.nace.ai/docs/drex/reference/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Limits | Drex Docs（存档 2026-10-19：各模型的状态上限与单题输入上限；原网址 https://console.nace.ai/docs/drex/reference/limits）",
+      "url": "https://web.archive.org/web/20261019214403/https://console.nace.ai/docs/drex/reference/limits",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Drex Max | Drex Docs（存档 2026-10-19：当时只有 Drex Max 能读取图像；原网址 https://console.nace.ai/docs/drex/guides/drex-max）",
+      "url": "https://web.archive.org/web/20261019182625/https://console.nace.ai/docs/drex/guides/drex-max",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "nace-ai/drex-v1.5 模型卡（Nace.AI 官方 Hugging Face 组织）",
+      "url": "https://huggingface.co/nace-ai/drex-v1.5",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Evaluate questions | Drex API Reference（POST /v1/systemone）",
+      "url": "https://console.nace.ai/docs/drex/api-reference/systemone",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK | Nace Docs（nace-sdk）",
+      "url": "https://console.nace.ai/docs/developer-tools/python",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

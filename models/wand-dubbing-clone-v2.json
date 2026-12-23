@@ -1,0 +1,86 @@
+{
+  "id": "wand-dubbing-clone-v2",
+  "object": "model",
+  "created": null,
+  "owned_by": "tencent",
+  "name": "WAND-Dubbing-Clone-v2",
+  "category": "translation",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "input": 0.2061,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "voice_cloning"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "翻译视频字幕与配音，输出目标语言视频。最新模型版本，相比 v1 表达措辞更自然，高保真还原原声情绪、语气与说话韵律，复刻质感更贴近真人原版。",
+    "docs": "https://cloud.tencent.com/document/product/1823/135800",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tencent",
+      "model": "wand-dubbing-clone-v2",
+      "base_url": "https://tokenhub.tencentmaas.com",
+      "endpoints": {
+        "audio": "POST /v1/wand/dubbing/async_generation"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Translates video subtitles and dubbing, and outputs a video in the target language. The latest model version: compared with v1, its wording is more natural, it reproduces the emotion, tone and speech rhythm of the original voice with high fidelity, and the cloned texture is closer to the real original speaker."
+    }
+  },
+  "sources": [
+    {
+      "title": "WAND AI 配音（WAND-Dubbing-Clone）| 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/135800",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型列表 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/130051",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型价格 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/130055",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

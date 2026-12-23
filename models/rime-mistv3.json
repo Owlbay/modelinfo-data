@@ -1,0 +1,131 @@
+{
+  "id": "rime-mistv3",
+  "object": "model",
+  "created": 1775433600,
+  "owned_by": "rime",
+  "name": "Mist v3",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "rimelabs-sdk",
+      "@rimelabs/sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "input": null,
+      "output": 0.03,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "voice_cloning",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-04-06",
+    "knowledge_cutoff": null,
+    "description": "Mist v3, released March 2026, is the low-latency model in the Mist family.\n- Typical time to first byte is well below 100ms\n- Supports English, French, German, and Spanish\n- Supports custom pauses, and inline pronunciation control in English\n- 78 voices. Browse them in the Mist v3 catalog\n- speedAlpha values above 1.0 produce faster speech\n- Uses modelId: mistv3",
+    "docs": "https://docs.rime.ai/docs/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "rime",
+      "model": "mistv3",
+      "base_url": "https://mist.api.rime.ai",
+      "endpoints": {
+        "audio": "POST /"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "rime",
+      "model": "mistv3",
+      "base_url": "wss://mist.api.rime.ai",
+      "endpoints": {
+        "realtime": "WS /ws"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Mist v3 于 2026 年 3 月发布，是 Mist 系列中的低延迟模型。\n- 典型首字节时间远低于 100 毫秒\n- 支持英语、法语、德语和西班牙语\n- 支持自定义停顿，并支持英语的行内发音控制\n- 78 个音色，可在 Mist v3 目录中浏览\n- speedAlpha 值大于 1.0 时语速更快\n- 使用 modelId: mistv3"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models - Rime Docs",
+      "url": "https://docs.rime.ai/docs/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Mist v3 HTTP API | Rime Docs",
+      "url": "https://docs.rime.ai/api-reference/mistv3/http",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Mist v3 WebSocket API | Rime Docs",
+      "url": "https://docs.rime.ai/api-reference/mistv3/websocket-v1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Rime AI Voice Pricing and Plans（Flex 按量价）",
+      "url": "https://www.rime.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog - Rime Docs",
+      "url": "https://docs.rime.ai/docs/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Mist v3: TTS Built for Enterprise Scale | Rime",
+      "url": "https://www.rime.ai/resources/introducing-mist-v3-enterprise-tts",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "TTS SDK reference | Rime Docs",
+      "url": "https://docs.rime.ai/api-reference/sdk/tts",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Rime SDK overview | Rime Docs",
+      "url": "https://docs.rime.ai/api-reference/sdk/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Enterprise voice cloning | Rime Docs",
+      "url": "https://docs.rime.ai/platform/voice-cloning.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "mai-ds-r1",
+  "object": "model",
+  "created": 1744848000,
+  "owned_by": "microsoft",
+  "name": "MAI-DS-R1",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat",
+      "responses"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": 163840,
+    "output": 163840
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 1.35,
+      "output": 5.4,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-04-17",
+    "knowledge_cutoff": null,
+    "description": "Today we’re releasing MAI-DS-R1, a new open weights DeepSeek R1 model variant, via both Azure AI Foundry and HuggingFace. This new model has been post-trained by the Microsoft AI team to improve its responsiveness on blocked topics and its risk profile, while maintaining its reasoning capabilities and competitive performance.",
+    "docs": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/introducing-mai-ds-r1/4405076",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-02-27",
+      "replacement": [
+        "Any DeepSeek model available in the Model catalog"
+      ],
+      "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/retired-models"
+    }
+  },
+  "providers": [
+    {
+      "id": "microsoft",
+      "model": "MAI-DS-R1",
+      "base_url": "https://YOUR-RESOURCE-NAME.openai.azure.com/openai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "MAI-DS-R1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "今天，我们通过 Azure AI Foundry 和 HuggingFace 发布 MAI-DS-R1，这是一款新的开放权重 DeepSeek R1 模型变体。这款新模型由 Microsoft AI 团队进行了后训练，以改善其对被屏蔽话题的响应能力和风险状况，同时保持其推理能力和有竞争力的性能。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Introducing MAI-DS-R1 (2025-04-17) | Microsoft Community Hub",
+      "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/introducing-mai-ds-r1/4405076",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Featured models of Foundry model catalog (MAI-DS-R1: input 163,840 / output 163,840 tokens, reasoning content) | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-models-featured?view=azureml-api-2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Azure OpenAI v1 API (MAI-DS-R1 chat completions example) | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/api-version-lifecycle",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "How to generate text responses with Microsoft Foundry Models (Responses API supported models: MAI-DS-R1) | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/generate-responses",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Foundry Models pricing — Microsoft | Microsoft Azure",
+      "url": "https://azure.microsoft.com/en-us/pricing/details/ai-foundry-models/microsoft/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Azure Retail Prices API（Azure Deepseek Models）| Microsoft",
+      "url": "https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20%27Azure%20Deepseek%20Models%27",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Retired models - Microsoft Foundry | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/retired-models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

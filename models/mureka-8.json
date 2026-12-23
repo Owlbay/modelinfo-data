@@ -1,0 +1,158 @@
+{
+  "id": "mureka-8",
+  "object": "model",
+  "created": 1769558400,
+  "owned_by": "skywork",
+  "name": "Mureka V8",
+  "category": "music",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 0.045,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 0.33,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "voice_cloning",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-01-28",
+    "knowledge_cutoff": null,
+    "description": "The materials describe Mureka V8 as a major leap toward real-world creation. The focus of V8 included musicality, arrangement completeness, vocal expression, and overall audio texture: melodies became more developed, the contrast between verse and chorus became clearer, vocals matched prompts better, and mixing and spatial depth felt closer to a complete work.\nThe point of V8 is that evaluation is no longer only about whether the model can produce sound. It also asks whether a song has complete structure, clear expression, and a musical texture you can keep listening to.",
+    "docs": "https://www.mureka.ai/blog_en/what-is-mureka.html",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "mureka",
+      "model": "mureka-8",
+      "base_url": "https://api.mureka.ai",
+      "endpoints": {
+        "audio": "POST /v1/song/generate"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "mureka",
+      "model": "mureka-8",
+      "base_url": "https://api.mureka.cn",
+      "endpoints": {
+        "audio": "POST /v1/song/generate"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "CNY",
+          "unit": "request",
+          "input": null,
+          "output": 0.33,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "资料将 Mureka V8 描述为迈向真实创作的一次重大飞跃。V8 的重点包括音乐性、编曲完成度、人声表达和整体音质质感：旋律更有发展，主歌与副歌的对比更清晰，人声更贴合提示词，混音与空间层次也更接近完整作品。\nV8 的意义在于，评价不再只看模型能否生成声音，还要看一首歌是否具备完整的结构、清晰的表达，以及可以持续聆听的音乐质感。"
+    }
+  },
+  "sources": [
+    {
+      "title": "What is Mureka? | Mureka",
+      "url": "https://www.mureka.ai/blog_en/what-is-mureka.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "昆仑天工Mureka V8重磅发布 | 昆仑万维集团官方公众号（kunlun.com 新闻动态链接；1 月 28 日发布）",
+      "url": "https://mp.weixin.qq.com/s/p9d1WCjxae1EJhaIJ_qReg",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Mureka API Platform",
+      "url": "https://platform.mureka.ai/docs/en/changelog.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Lyrics to song | Mureka API Platform（API 参考，model 枚举）",
+      "url": "https://platform.mureka.ai/docs/api/operations/post-v1-song-generate.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Generate instrumental | Mureka API Platform（API 参考，model 枚举）",
+      "url": "https://platform.mureka.ai/docs/api/operations/post-v1-instrumental-generate.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Generate soundtrack | Mureka API Platform（API 参考，图片/视频配乐，model 枚举）",
+      "url": "https://platform.mureka.ai/docs/api/operations/post-v1-soundtrack-generate.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "APIs & Pricing | Mureka API Platform（Lyrics to song，美元/首）",
+      "url": "https://platform.mureka.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API 定价 | Mureka API Platform（国内站，歌词生曲，元/首）",
+      "url": "https://platform.mureka.cn/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Quickstart | Mureka API Platform",
+      "url": "https://platform.mureka.ai/docs/en/quickstart.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "快速入门 | Mureka API Platform（国内站）",
+      "url": "https://platform.mureka.cn/docs/cn/quickstart.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "歌词生成歌曲 | Mureka API Platform（国内站 API 参考，model 枚举）",
+      "url": "https://platform.mureka.cn/docs/api/operations/post-v1-song-generate.html",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

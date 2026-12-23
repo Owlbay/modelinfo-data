@@ -1,0 +1,104 @@
+{
+  "id": "t2v-01",
+  "object": "model",
+  "created": null,
+  "owned_by": "minimax",
+  "name": "T2V-01",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 0.43,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 3,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Legacy 01-series text-to-video models (720P 6s, retained for backward compatibility; MiniMax-H3 series recommended for new integrations).",
+    "docs": "https://platform.minimax.io/docs/api-reference/video-generation-t2v",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "minimax",
+      "model": "T2V-01",
+      "base_url": "https://api.minimax.io",
+      "endpoints": {
+        "video": "POST /v1/video_generation"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "T2V-01"
+  ],
+  "translations": {
+    "zh": {
+      "description": "01 系列历史文生视频模型（720P 6s，兼容保留；新项目推荐使用 MiniMax-H3 系列）。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Create Text-to-Video Generation Task | MiniMax API Docs",
+      "url": "https://platform.minimax.io/docs/api-reference/video-generation-t2v",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model List | MiniMax API Docs",
+      "url": "https://platform.minimax.io/docs/faq/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing Overview | MiniMax API Docs",
+      "url": "https://platform.minimax.io/docs/pricing/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "定价概览 | MiniMax 开放平台文档",
+      "url": "https://platform.minimax.cn/docs/pricing/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型列表 | MiniMax 开放平台文档",
+      "url": "https://platform.minimax.cn/docs/faq/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

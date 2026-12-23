@@ -1,0 +1,85 @@
+{
+  "id": "llama-3.2-nemoretriever-300m-embed-v1",
+  "object": "model",
+  "created": null,
+  "owned_by": "nvidia",
+  "name": "Llama 3.2 NeMo Retriever Embedding 300M v1",
+  "category": "embedding",
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 8192,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "The Llama 3.2 NeMo Retriever Embedding 300M model is optimized for multilingual and cross-lingual text question-answering retrieval with support for long documents (up to 8192 tokens). This model was evaluated on 26 languages: English, Arabic, Bengali, Chinese, Czech, Danish, Dutch, Finnish, French, German, Hebrew, Hindi, Hungarian, Indonesian, Italian, Japanese, Korean, Norwegian, Persian, Polish, Portuguese, Russian, Spanish, Swedish, Thai, and Turkish.\nIn addition to enabling multilingual and cross-lingual question-answering retrieval, this model enables support for longer token length, making it feasible to handle large-scale datasets efficiently.\nAn embedding model is a crucial component of a text retrieval system, as it transforms textual information into dense vector representations. They are typically transformer encoders that process tokens of input text (for example: question, passage) to output an embedding.ß\nThe Llama 3.2 NeMo Retriever Embedding 300M model is a part of the NVIDIA NeMo Retriever collection of NIMs, which provide state-of-the-art, commercially-ready models and microservices, optimized for the lowest latency and highest throughput. It features a production-ready information retrieval pipeline with enterprise support. The models that form the core of this solution have been trained using responsibly selected, auditable data sources. With multiple pre-trained models available as starting points, developers can also readily customize them for domain-specific use cases, such as information technology, human resource help assistants, and research & development research assistants.\nThis model is ready for commercial use.",
+    "docs": "https://build.nvidia.com/nvidia/llama-3_2-nemoretriever-300m-embed-v1",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-05-18",
+      "source": "https://build.nvidia.com/nvidia/llama-3_2-nemoretriever-300m-embed-v1"
+    }
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/llama-3.2-nemoretriever-300m-embed-v1",
+      "base_url": "https://integrate.api.nvidia.com",
+      "endpoints": {
+        "embeddings": "POST /v1/embeddings"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/llama-3.2-nemoretriever-300m-embed-v1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Llama 3.2 NeMo Retriever Embedding 300M 模型针对多语言和跨语言文本问答检索进行了优化，支持长文档（最多 8192 个 token）。该模型在 26 种语言上进行了评估：英语、阿拉伯语、孟加拉语、中文、捷克语、丹麦语、荷兰语、芬兰语、法语、德语、希伯来语、印地语、匈牙利语、印尼语、意大利语、日语、韩语、挪威语、波斯语、波兰语、葡萄牙语、俄语、西班牙语、瑞典语、泰语和土耳其语。\n除了实现多语言和跨语言问答检索之外，该模型还支持更长的 token 长度，使高效处理大规模数据集成为可能。\n嵌入模型是文本检索系统的关键组件，因为它将文本信息转换为稠密向量表示。它们通常是 Transformer 编码器，处理输入文本（例如：问题、段落）的 token 并输出嵌入向量。\nLlama 3.2 NeMo Retriever Embedding 300M 模型是 NVIDIA NeMo Retriever NIM 系列的一部分，提供先进的、可商用的模型和微服务，并针对最低延迟和最高吞吐量进行了优化。它具有可用于生产环境的信息检索流水线，并提供企业级支持。构成该解决方案核心的模型使用负责任地挑选的、可审计的数据源训练。由于有多个预训练模型可作为起点，开发者还可以轻松地针对特定领域的用例进行定制，例如信息技术、人力资源帮助助手以及研发研究助手。\n该模型可用于商业用途。"
+    }
+  },
+  "sources": [
+    {
+      "title": "llama-3_2-nemoretriever-300m-embed-v1 Model by NVIDIA | NVIDIA NIM（含弃用公告与 API 参数）",
+      "url": "https://build.nvidia.com/nvidia/llama-3_2-nemoretriever-300m-embed-v1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "llama-3_2-nemoretriever-300m-embed-v1 模型卡（官方 Markdown 版）（maximum context length 8192 tokens；Key Features 另写 128k，以支持矩阵为准；发布日期只写到 2025-07）",
+      "url": "https://build.nvidia.com/nvidia/llama-3_2-nemoretriever-300m-embed-v1.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Support Matrix for NVIDIA NeMo Retriever Embedding NIM（1.12.0，该模型 Max Tokens 8192）",
+      "url": "https://docs.nvidia.com/nim/nemo-retriever/text-embedding/1.12.0/support-matrix.html",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

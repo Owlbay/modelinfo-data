@@ -1,0 +1,84 @@
+{
+  "id": "morph-prism-text",
+  "object": "model",
+  "created": null,
+  "owned_by": "morph",
+  "name": "Prism",
+  "category": "decision",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 16384,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.042,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "preview",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Check whether text was written by an AI model, and which provider's model wrote it.\nPrism scores text for AI authorship. Send the text. Prism returns the probability that an AI model wrote it, plus a distribution over which provider's model it came from. It generates no text, so there's nothing to parse.",
+    "docs": "https://docs.morphllm.com/models/prism",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "morph",
+      "model": "prism-text",
+      "base_url": "https://api.morphllm.com",
+      "endpoints": {
+        "systemone": "POST /v1/systemone"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "检查文本是否由 AI 模型撰写，以及由哪家供应商的模型撰写。\nPrism 对文本的 AI 作者身份进行评分。发送文本，Prism 会返回该文本由 AI 模型撰写的概率，以及它来自哪家供应商模型的分布。它不生成文本，因此无需解析。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Prism（beta）| Morph Docs",
+      "url": "https://docs.morphllm.com/models/prism",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Morph 官方实时模型清单（模型介绍、上下文、最大输出、标价；API 文档指定的模型数据来源）",
+      "url": "https://www.morphllm.com/api/models/json?prices=list",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Morph Pricing（官方 Markdown 版）",
+      "url": "https://www.morphllm.com/pricing.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

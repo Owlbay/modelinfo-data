@@ -1,0 +1,137 @@
+{
+  "id": "k2-horizon-375b-a23b",
+  "object": "model",
+  "created": 1788393600,
+  "owned_by": "ifm",
+  "name": "K2 Horizon 375B A23B",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat",
+      "responses"
+    ],
+    "sdk": [
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 524288,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "high"
+    ]
+  },
+  "prices": [],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-09-03",
+    "knowledge_cutoff": "2025-12",
+    "description": "K2-Horizon is IFM's frontier reasoning series, built for agentic tool use and long-horizon tasks. Six open-weight sizes run from on-device to datacenter; the 375B sparse MoE is the model served on the hosted API.",
+    "docs": "https://docs.ifm.ai/introduction/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "ifm",
+      "model": "IFM/K2-Horizon-375B-A23B",
+      "base_url": "https://api.ifm.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "responses": "reasoning.effort"
+      }
+    }
+  ],
+  "aliases": [
+    "IFM/K2-Horizon-375B-A23B"
+  ],
+  "translations": {
+    "zh": {
+      "description": "K2-Horizon 是 IFM 的前沿推理系列，为智能体工具使用和长程任务而打造。六种开放权重规格覆盖从端侧到数据中心；其中 375B 稀疏 MoE 是托管 API 上提供的模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "K2 Horizon — IFM Documentation（数据截止 December 2025；仅支持 high 推理强度）",
+      "url": "https://docs.ifm.ai/introduction/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model overview — IFM Documentation（上下文、托管 API 可用性）",
+      "url": "https://docs.ifm.ai/model-catalog/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GET /v1/models — IFM API（公开模型列表：显示名、上下文、支持的端点）",
+      "url": "https://api.ifm.ai/v1/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Codex — IFM Documentation（context window 524,288 tokens）",
+      "url": "https://docs.ifm.ai/codex/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Reasoning — IFM Documentation",
+      "url": "https://docs.ifm.ai/reasoning/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat completions API — IFM Documentation",
+      "url": "https://docs.ifm.ai/chat-completions/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Responses API — IFM Documentation",
+      "url": "https://docs.ifm.ai/responses/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Custom function calling — IFM Documentation",
+      "url": "https://docs.ifm.ai/custom-function-calling/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Streaming — IFM Documentation",
+      "url": "https://docs.ifm.ai/streaming/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Structured output — IFM Documentation",
+      "url": "https://docs.ifm.ai/structured-output/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenCode — IFM Documentation（@ai-sdk/openai-compatible）",
+      "url": "https://docs.ifm.ai/opencode/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "K2 Horizon Press Release — Institute of Foundation Models（发布日期 September 3, 2026；存档，原网址 https://ifm.ai/k2/press-release/）",
+      "url": "https://web.archive.org/web/20261220014241/https://ifm.ai/k2/press-release/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

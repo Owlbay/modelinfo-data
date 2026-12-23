@@ -1,0 +1,141 @@
+{
+  "id": "reka-flash-research",
+  "object": "model",
+  "created": 1752105600,
+  "owned_by": "reka",
+  "name": "Reka Research",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": 0.025,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "price_details": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "amount": 0.025,
+      "charge": "request",
+      "modality": "text",
+      "condition": "standard",
+      "billing_granularity": "request"
+    },
+    {
+      "currency": "USD",
+      "unit": "request",
+      "amount": 0.035,
+      "charge": "request",
+      "modality": "text",
+      "condition": "parallel_thinking_low",
+      "billing_granularity": "request"
+    },
+    {
+      "currency": "USD",
+      "unit": "request",
+      "amount": 0.06,
+      "charge": "request",
+      "modality": "text",
+      "condition": "parallel_thinking_high",
+      "billing_granularity": "request"
+    }
+  ],
+  "features": [
+    "structured_output",
+    "streaming",
+    "web_search"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-07-10",
+    "knowledge_cutoff": null,
+    "description": "We are excited to introduce Reka Research, a state-of-the-art agentic AI that can browse the web and private documents to answer complex questions. Reka Research can synthesize information from multiple sources in a multi-hop manner, reasoning in natural language before taking each step. It overcomes the limitations of shallow web search and traditional RAG, without the massive overhead of existing deep research solutions. Reka Research performs work that typically requires hours in minutes.",
+    "docs": "https://reka.ai/news/reka-research-knowledge-made-accessible",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "reka",
+      "model": "reka-flash-research",
+      "base_url": "https://api.reka.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "reka-flash-research-20250708"
+  ],
+  "translations": {
+    "zh": {
+      "description": "我们很高兴推出 Reka Research，这是一款先进的智能体 AI，可浏览网页和私有文档来回答复杂问题。Reka Research 能以多跳方式综合多个来源的信息，并在采取每一步之前用自然语言进行推理。它克服了浅层网页搜索和传统 RAG 的局限，又没有现有深度研究方案的巨大开销。Reka Research 能在几分钟内完成通常需要数小时的工作。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Reka Research: Knowledge Made Accessible（Jul 10, 2025）",
+      "url": "https://reka.ai/news/reka-research-knowledge-made-accessible",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Reka Research | Reka API（2026-04-21，兼容 OpenAI /chat/completions，支持流式与结构化 JSON）",
+      "url": "https://web.archive.org/web/20260421034119id_/https://docs.reka.ai/research/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Streaming | Reka Research（2026-05-18）",
+      "url": "https://web.archive.org/web/20260518002811id_/https://docs.reka.ai/research/streaming",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：API Pricing | Reka API（2026-07-17）",
+      "url": "https://web.archive.org/web/20260717144639id_/https://docs.reka.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "How to Leverage Reka Research to Build Smarter AI Apps（Sep 10, 2025）",
+      "url": "https://reka.ai/news/how-to-leverage-reka-research-to-build-smarter-ai-apps",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Parallel Thinking for Reka Research（Sep 25, 2025）",
+      "url": "https://reka.ai/news/introducing-parallel-thinking-for-reka-research",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Reka API Docs（现行模型列表已无该模型）",
+      "url": "https://docs.reka.ai/chat/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

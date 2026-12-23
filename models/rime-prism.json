@@ -1,0 +1,117 @@
+{
+  "id": "rime-prism",
+  "object": "model",
+  "created": 1793145600,
+  "owned_by": "rime",
+  "name": "Prism",
+  "category": "speech",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "rimelabs-sdk",
+      "@rimelabs/sdk"
+    ]
+  },
+  "limits": {
+    "context": 65536,
+    "input": null,
+    "output": 2048
+  },
+  "modalities": {
+    "input": [
+      "audio",
+      "text"
+    ],
+    "output": [
+      "audio",
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "none",
+      "low",
+      "medium",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "input": 0.08,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-28",
+    "knowledge_cutoff": null,
+    "description": "More and more calls are being automated using voice agents. A long pause, a robotic filler, or an agent that talks over them makes callers hang up or ask for a person. This is why builders are under pressure to make automated calls feel natural, and to get the job done during the call.\nPrism is built exactly for that. It's a speech-to-speech model that hears the caller's audio, not just a transcript. It replies at a natural conversation pace. When it needs to look something up, it says something like \"Let me check that\" while your system works behind the scenes. This way there's no dead air.\nPrism speaks in Rime's natural-sounding voices, which are what callers judge first. Additionally, enterprises can fine-tune Prism to their calls, which can significantly increase the rate of call completion. This ultimately maximizes business outcomes at large call volumes. The Prism page has more on what it can do.",
+    "docs": "https://docs.rime.ai/docs/prism/overview",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "rime",
+      "model": "prism",
+      "base_url": "wss://prism.api.rime.ai",
+      "endpoints": {
+        "realtime": "WS /v1/realtime"
+      },
+      "reasoning_param": "reasoning.effort"
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "越来越多的通话正由语音智能体自动完成。长时间停顿、机械的填充语，或者智能体抢话，都会让来电者挂断电话或要求转人工。正因如此，开发者面临着让自动化通话听起来自然、并在通话中把事情办成的压力。\nPrism 正是为此而打造的。它是一款语音到语音模型，听到的是来电者的音频，而不仅仅是转写文本。它以自然的对话节奏作答。需要查询信息时，它会说类似“我查一下”的话，同时您的系统在后台处理。这样就不会出现冷场。\nPrism 使用 Rime 自然的音色说话，而音色正是来电者最先评判的。此外，企业可以针对自己的通话微调 Prism，从而显著提高通话完成率。这最终会在大通话量下实现业务成果最大化。Prism 页面有更多关于其能力的介绍。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Prism - Rime Docs",
+      "url": "https://docs.rime.ai/docs/prism/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Prism WebSocket | Rime Docs",
+      "url": "https://docs.rime.ai/api-reference/prism/websocket",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Errors and limits（Prism）- Rime Docs",
+      "url": "https://docs.rime.ai/docs/prism/errors",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Manage a session（Prism）- Rime Docs",
+      "url": "https://docs.rime.ai/docs/prism/sessions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Rime AI Voice Pricing and Plans（Flex 按量价）",
+      "url": "https://www.rime.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog - Rime Docs",
+      "url": "https://docs.rime.ai/docs/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Rime SDK overview | Rime Docs",
+      "url": "https://docs.rime.ai/api-reference/sdk/overview",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

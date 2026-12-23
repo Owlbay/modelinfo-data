@@ -1,0 +1,90 @@
+{
+  "id": "p-video-upscale",
+  "object": "model",
+  "created": null,
+  "owned_by": "pruna",
+  "name": "P-Video-Upscale",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "video",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.01,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "p-video-upscale takes an existing video and returns a higher-resolution H.264 MP4. The output keeps the source aspect ratio and copies the source audio when the input has any. A clip that is already larger than the chosen target is not shrunk.",
+    "docs": "https://docs.api.pruna.ai/guides/models/p-video-upscale",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pruna",
+      "model": "p-video-upscale",
+      "base_url": "https://api.pruna.ai/v1",
+      "endpoints": {
+        "video": "POST /predictions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "p-video-upscale 接收一段现有视频，返回更高分辨率的 H.264 MP4。输出保持源视频的宽高比，并在输入含有音频时复制源音频。已经大于所选目标的片段不会被缩小。"
+    }
+  },
+  "sources": [
+    {
+      "title": "p-video-upscale | Developer Portal",
+      "url": "https://docs.api.pruna.ai/guides/models/p-video-upscale",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Available Models | Developer Portal",
+      "url": "https://docs.api.pruna.ai/guides/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "P-Video-2-Pro-Upscale Model - Pruna AI",
+      "url": "https://www.pruna.ai/p-video-upscale",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing - Pruna AI",
+      "url": "https://www.pruna.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "sonar-medium-online",
+  "object": "model",
+  "created": 1708646400,
+  "owned_by": "perplexity",
+  "name": "Sonar Medium Online",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 12000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming",
+    "web_search"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-02-23",
+    "knowledge_cutoff": null,
+    "description": "We are excited to announce the launch of our latest Perplexity models: sonar-small-chat and sonar-medium-chat, along with their search-enhanced versions, sonar-small-online and sonar-medium-online. These new additions surpass our earlier models in cost-efficiency, speed, and performance.",
+    "docs": "https://web.archive.org/web/20240301095120id_/https://docs.perplexity.ai/docs/model-cards",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2024-05-07",
+      "shutdown_date": "2024-05-14",
+      "replacement": [
+        "llama-3-sonar-small-32k-online",
+        "llama-3-sonar-large-32k-online"
+      ],
+      "source": "https://web.archive.org/web/20240513183305id_/https://docs.perplexity.ai/changelog/new-models-llama-3-sonar-family"
+    }
+  },
+  "providers": [
+    {
+      "id": "perplexity",
+      "model": "sonar-medium-online",
+      "base_url": "https://api.perplexity.ai",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "我们很高兴地宣布推出最新的 Perplexity 模型：sonar-small-chat 和 sonar-medium-chat，以及它们的搜索增强版本 sonar-small-online 和 sonar-medium-online。这些新增模型在成本效益、速度和性能上均超越我们此前的模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Supported Models | Perplexity Docs（2024-03-01）",
+      "url": "https://web.archive.org/web/20240301095120id_/https://docs.perplexity.ai/docs/model-cards",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：API Updates February 2024 | Perplexity Docs",
+      "url": "https://web.archive.org/web/20240224154334id_/https://docs.perplexity.ai/changelog/api-updates-february-2024",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Model Deprecation Notice | Perplexity Docs（as of May 14）",
+      "url": "https://web.archive.org/web/20240513183305id_/https://docs.perplexity.ai/changelog/new-models-llama-3-sonar-family",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Pricing | Perplexity Docs（2024-03-26，Token 价另加每千次请求 5 美元，混合计费）",
+      "url": "https://web.archive.org/web/20240326231357id_/https://docs.perplexity.ai/docs/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Chat Completions | Perplexity API Reference（POST /chat/completions，model 取值含该 ID，支持 stream）",
+      "url": "https://web.archive.org/web/20240301112923id_/https://docs.perplexity.ai/reference/post_chat_completions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Getting Started with pplx-api（OpenAI client-compatible）",
+      "url": "https://web.archive.org/web/20240301095240id_/https://docs.perplexity.ai/docs/getting-started",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

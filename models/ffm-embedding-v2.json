@@ -1,0 +1,111 @@
+{
+  "id": "ffm-embedding-v2",
+  "object": "model",
+  "created": null,
+  "owned_by": "twcc",
+  "name": "FFM-embedding-v2",
+  "category": "embedding",
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 8192,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "TWD",
+      "unit": "1M_tokens",
+      "input": 2,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "FFM-embedding-v2 增強了與 OpenAI API 的兼容性並提升了上下文長度(context window)，提供更強的繁中語意處理能力，以及能在繁中語意空間中檢索到更準確的語句。使用者可以透過 API 更靈活地設置參數來強化 embedding 的正確性，以及調整 向量維度(dimension) 設定讓使用者的向量儲存空間的使用率最佳化。",
+    "docs": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/models/embedding",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "twcc",
+      "model": "ffm-embedding-v2",
+      "base_url": "https://api-ams.twcloud.ai/api/models",
+      "endpoints": {
+        "embeddings": "POST /embeddings"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "FFM-embedding-v2 improves compatibility with the OpenAI API and increases the context window. It offers stronger semantic processing of Traditional Chinese and can retrieve more accurate sentences in the Traditional Chinese semantic space. Through the API, users can set parameters more flexibly to improve embedding accuracy, and adjust the vector dimension setting to make the best use of their vector storage space."
+    }
+  },
+  "sources": [
+    {
+      "title": "FFM-embedding-v2(含 v2.1)、FFM-embedding | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/models/embedding",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "AFS 可用模型列表 | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/available-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FFM 系列模型特性與規格 | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/models/ffm-model-spec",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Embedding API 及參數說明 | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/api-and-parameters/embedding-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Compatible with Open AI | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/api-and-parameters/api-compatible-with-openai",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FFM-Embedding-v2 - 台智雲",
+      "url": "https://www.twcloud.ai/ai-cloud/ffm/embedding/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API 取得所需資訊及參數說明 | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/api-and-parameters/api-parameter-information",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "產品價目表 | TWAI（新台幣，未稅，每千 Token × 1000）",
+      "url": "https://docs.twcloud.ai/docs/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

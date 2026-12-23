@@ -1,0 +1,87 @@
+{
+  "id": "p-image-edit",
+  "object": "model",
+  "created": null,
+  "owned_by": "pruna",
+  "name": "P-Image-Edit",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.01,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "editing"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "P-Image-Edit is Pruna's premium image editing model that can work with 1-5 reference images simultaneously. It supports complex compositions, style transfers, and targeted edits with text instructions. You can select a primary reference image or let the model intelligently combine all inputs.",
+    "docs": "https://docs.api.pruna.ai/guides/models/p-image-edit",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pruna",
+      "model": "p-image-edit",
+      "base_url": "https://api.pruna.ai/v1",
+      "endpoints": {
+        "images": "POST /predictions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "P-Image-Edit 是 Pruna 的高级图像编辑模型，可同时处理 1-5 张参考图像。它支持通过文本指令进行复杂合成、风格迁移和针对性编辑。你可以选择一张主参考图像，也可以让模型智能地组合所有输入。"
+    }
+  },
+  "sources": [
+    {
+      "title": "P-Image-Edit | Developer Portal — USD 0.01 per image",
+      "url": "https://docs.api.pruna.ai/guides/models/p-image-edit",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "P-Image-Edit - Pruna AI",
+      "url": "https://www.pruna.ai/p-image-edit",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing - Pruna AI",
+      "url": "https://www.pruna.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

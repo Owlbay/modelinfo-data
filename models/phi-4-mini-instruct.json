@@ -1,0 +1,132 @@
+{
+  "id": "phi-4-mini-instruct",
+  "object": "model",
+  "created": 1740528000,
+  "owned_by": "microsoft",
+  "name": "Phi-4-mini-instruct",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 131072,
+    "input": 131072,
+    "output": 4096
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.075,
+      "output": 0.3,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "fine_tuning"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2025-02-26",
+    "knowledge_cutoff": "2024-06",
+    "description": "The model with only 3.8B-param achieves a similar level of multilingual language understanding and reasoning ability as much larger models. However, it is still fundamentally limited by its size for certain tasks. The model simply does not have the capacity to store too much factual knowledge, therefore, users may experience factual incorrectness. However, it may be possible to resolve such weakness by augmenting Phi-4 with a search engine, particularly when using the model under RAG settings.",
+    "docs": "https://ai.azure.com/catalog/models/Phi-4-mini-instruct",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2027-01-17",
+      "replacement": [
+        "microsoft--phi-4 (Foundry Managed Compute)"
+      ],
+      "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
+    }
+  },
+  "providers": [
+    {
+      "id": "microsoft",
+      "model": "Phi-4-mini-instruct",
+      "base_url": "https://<resource>.openai.azure.com/openai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "Phi-4-mini-instruct"
+  ],
+  "translations": {
+    "zh": {
+      "description": "该模型仅有 38 亿参数，却达到了与大得多的模型相近的多语言理解和推理能力水平。不过，对于某些任务，它从根本上仍受限于自身规模。该模型没有足够的容量存储过多事实知识，因此用户可能会遇到事实性错误。不过，或许可以通过为 Phi-4 配备搜索引擎来解决这一弱点，尤其是在 RAG 设置下使用该模型时。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Phi-4-mini-instruct — Microsoft Foundry Model Catalog",
+      "url": "https://ai.azure.com/catalog/models/Phi-4-mini-instruct",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Empowering innovation: The next generation of the Phi family (2025-02-26, Phi-4-mini now available in Azure AI Foundry) | Microsoft Azure Blog",
+      "url": "https://azure.microsoft.com/en-us/blog/empowering-innovation-the-next-generation-of-the-phi-family/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Welcome to the new Phi-4 models - Microsoft Phi-4-mini & Phi-4-multimodal (2025-02-26, Phi-4-mini-instruct) | Microsoft Community Hub",
+      "url": "https://techcommunity.microsoft.com/blog/educatordeveloperblog/welcome-to-the-new-phi-4-models---microsoft-phi-4-mini--phi-4-multimodal/4386037",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Foundry Models from partners and community (Microsoft) | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-from-partners",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Endpoints for Microsoft Foundry Models | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/endpoints",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Foundry Models pricing — Microsoft | Microsoft Azure",
+      "url": "https://azure.microsoft.com/en-us/pricing/details/ai-foundry-models/microsoft/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Azure Retail Prices API（Azure Phi Models）| Microsoft",
+      "url": "https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20%27Azure%20Phi%20Models%27",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model retirement schedule - Microsoft Foundry | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "microsoft/Phi-4-mini-instruct model card | Hugging Face",
+      "url": "https://huggingface.co/microsoft/Phi-4-mini-instruct",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Fine-tune models with Microsoft Foundry (classic) | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry-classic/concepts/fine-tuning-overview",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

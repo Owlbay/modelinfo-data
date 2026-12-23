@@ -1,0 +1,79 @@
+{
+  "id": "hamsa-general-v2.0",
+  "object": "model",
+  "created": null,
+  "owned_by": "hamsa",
+  "name": "Hamsa-General-V2.0",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "batch",
+    "diarization",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Hamsa-General-V2.0 for media, podcasts and pre-recorded content",
+    "docs": "https://tryhamsa.com/products/ai-models/speech-to-text-api/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "hamsa",
+      "model": "Hamsa-General-V2.0",
+      "base_url": "https://api.tryhamsa.com",
+      "endpoints": {
+        "audio": "POST /v1/jobs/transcribe"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Hamsa-General-V2.0 适用于媒体、播客和预先录制的内容"
+    }
+  },
+  "sources": [
+    {
+      "title": "Arabic Speech to Text API | Hamsa（可选模型 Hamsa-General-V2.0 与 Hamsa-Conversational-V1.0）",
+      "url": "https://tryhamsa.com/products/ai-models/speech-to-text-api/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Media Platform API | Hamsa（STT 模型）",
+      "url": "https://tryhamsa.com/products/media/api/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Transcribe Route | Hamsa Docs（存档，2026-05-20，docs.tryhamsa.com/api-reference/endpoint/transcribe；端点与 model 取值，现行文档已不含此页）",
+      "url": "https://web.archive.org/web/20260520131210/https://docs.tryhamsa.com/api-reference/endpoint/transcribe",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "id": "reducto-r-1-mini",
+  "object": "model",
+  "created": 1793836800,
+  "owned_by": "reducto",
+  "name": "r-1 mini",
+  "category": "ocr",
+  "api": {
+    "types": [
+      "ocr"
+    ],
+    "sdk": [
+      "reductoai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image",
+      "document"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "page",
+      "input": 0.001,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "batch"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-05",
+    "knowledge_cutoff": null,
+    "description": "r-1 mini gives premium parsing without the premium cost. At $1 per 1,000 pages, it breaks a new price barrier for high-accuracy document parsing.",
+    "docs": "https://docs.reducto.ai/parse/r-1#r-1-mini",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "reducto",
+      "model": "r-1-mini",
+      "base_url": "https://platform.reducto.ai",
+      "endpoints": {
+        "ocr": "POST /parse"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "r-1-mini-latest"
+  ],
+  "translations": {
+    "zh": {
+      "description": "r-1 mini 提供高端的解析能力，而无需高端的成本。它的价格为每 1,000 页 1 美元，为高精度文档解析突破了新的价格门槛。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Parse r-1 and r-1 mini | Reducto Documentation",
+      "url": "https://docs.reducto.ai/parse/r-1#r-1-mini",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Versions | Reducto Documentation",
+      "url": "https://docs.reducto.ai/reference/model-versions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Usage and Pricing（r-1-mini $1 / 1,000 pages） | Reducto Documentation",
+      "url": "https://docs.reducto.ai/reference/credit-usage",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Batch Queue | Reducto Documentation",
+      "url": "https://docs.reducto.ai/workflows/batch-queue",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Upload（支持的文件格式） | Reducto Documentation",
+      "url": "https://docs.reducto.ai/upload/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Quickstart（SDK 安装） | Reducto Documentation",
+      "url": "https://docs.reducto.ai/quickstart",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing r-1 mini: premium parsing without the premium price（November 5, 2026） | Reducto",
+      "url": "https://reducto.ai/blog/reducto-r-1-mini-parse-model",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

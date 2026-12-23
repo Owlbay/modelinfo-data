@@ -1,0 +1,105 @@
+{
+  "id": "p-image-ideogram",
+  "object": "model",
+  "created": null,
+  "owned_by": "pruna",
+  "name": "P-Image-Ideogram",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "very low",
+      "low",
+      "medium",
+      "high",
+      "very high"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.003,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "P-Image-Ideogram generates high-quality images from text prompts, including layouts with rendered text. Choose a thinking level to balance generation speed and quality, and generate at either 1K or 2K.",
+    "docs": "https://docs.api.pruna.ai/guides/models/p-image-ideogram",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pruna",
+      "model": "p-image-ideogram",
+      "base_url": "https://api.pruna.ai/v1",
+      "endpoints": {
+        "images": "POST /predictions"
+      },
+      "reasoning_param": "thinking"
+    },
+    {
+      "id": "ideogram",
+      "model": "p-image-ideogram",
+      "base_url": "https://api.ideogram.ai",
+      "endpoints": {
+        "images": "POST /v2/image/generate/p-image-ideogram"
+      },
+      "reasoning_param": null,
+      "reasoning_efforts": []
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "P-Image-Ideogram 根据文本提示词生成高质量图像，包括带有渲染文字的版式。选择思考级别以平衡生成速度与质量，并可按 1K 或 2K 生成。"
+    }
+  },
+  "sources": [
+    {
+      "title": "P-Image-Ideogram | Developer Portal — USD 0.003 per image (very low, 1K) to USD 0.066 (very high, 2K)",
+      "url": "https://docs.api.pruna.ai/guides/models/p-image-ideogram",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "P-Image-Ideogram Model - Pruna AI",
+      "url": "https://www.pruna.ai/p-image-ideogram",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Generate with P-Image Ideogram | Ideogram API Docs",
+      "url": "https://developer.ideogram.ai/api-reference/images/generate/p-image-ideogram",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Choose a Model | Ideogram API Docs — P-Image Ideogram 1K, USD 0.003 very low to USD 0.033 very high",
+      "url": "https://developer.ideogram.ai/v2/ideogram-api/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "morph-v3-fast",
+  "object": "model",
+  "created": null,
+  "owned_by": "morph",
+  "name": "morph-v3-fast",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 262144,
+    "input": null,
+    "output": 131072
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.8,
+      "output": 1.2,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Morph's fastest apply model for code edits. 10,500+ tokens/sec with 96% accuracy for rapid code transformations.",
+    "docs": "https://docs.morphllm.com/api-reference/endpoint/apply",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "morph",
+      "model": "morph-v3-fast",
+      "base_url": "https://api.morphllm.com/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Morph 最快的代码编辑应用（apply）模型。每秒 10,500+ token，准确率 96%，用于快速代码转换。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Apply API（morph-v3-fast、morph-v3-large 模型表，POST /v1/chat/completions，stream）| Morph Docs",
+      "url": "https://docs.morphllm.com/api-reference/endpoint/apply",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Morph 官方实时模型清单（模型介绍、上下文、最大输出、标价；API 文档指定的模型数据来源）",
+      "url": "https://www.morphllm.com/api/models/json?prices=list",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Morph Pricing（官方 Markdown 版）",
+      "url": "https://www.morphllm.com/pricing.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Morph（官方 Markdown 版，专用模型的价格与上下文）",
+      "url": "https://www.morphllm.com/models.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Fast Apply Model | Morph（官方 Markdown 版，两款模型均为 262K 上下文）",
+      "url": "https://www.morphllm.com/fast-apply-model.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

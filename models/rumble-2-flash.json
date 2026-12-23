@@ -1,0 +1,96 @@
+{
+  "id": "rumble-2-flash",
+  "object": "model",
+  "created": 1793664000,
+  "owned_by": "reson8",
+  "name": "Rumble-2-Flash",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "pipecat-reson8"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "EUR",
+      "unit": "hour",
+      "input": 0.0114,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-03",
+    "knowledge_cutoff": null,
+    "description": "A model optimized for speed on the Prerecorded API: upload a file and get its plain transcript back. It is a good fit when you need just the text of a recording, without speaker labels, timestamps, or vocabulary customisation.\n\nLanguages: Afrikaans, Albanian, Arabic, Basque, Bengali, Bosnian, Cantonese, Catalan, Cebuano, Chinese, Croatian, Czech, Danish, Dutch, English, Filipino, Finnish, French, German, Greek, Hindi, Hungarian, Icelandic, Indonesian, Italian, Japanese, Korean, Latvian, Lithuanian, Macedonian, Malay, Maltese, Norwegian Bokmål, Persian, Polish, Portuguese, Romanian, Russian, Serbian, Spanish, Swedish, Thai, Turkish, Ukrainian, and Vietnamese. See Languages for the language codes.\n\nSupports `encoding`, `sample_rate`, `channels`, and `language`. Requests with `diarize`, `include_timestamps`, `include_words`, `include_confidence`, `phrases`, `custom_model_id`, `filler_mode`, or `number_format` are rejected, and a custom model configured on the API client is not applied.",
+    "docs": "https://docs.reson8.dev/speech-to-text/models/#rumble-2-flash",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "reson8",
+      "model": "rumble-2-flash",
+      "base_url": "https://api.reson8.dev",
+      "endpoints": {
+        "audio": "POST /v1/speech-to-text/prerecorded"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "在 Prerecorded API 上针对速度优化的模型：上传文件即可取回纯文本转写结果。当你只需要录音的文本，而不需要说话人标签、时间戳或词汇定制时，它非常适合。\n\n语言：南非荷兰语、阿尔巴尼亚语、阿拉伯语、巴斯克语、孟加拉语、波斯尼亚语、粤语、加泰罗尼亚语、宿务语、中文、克罗地亚语、捷克语、丹麦语、荷兰语、英语、菲律宾语、芬兰语、法语、德语、希腊语、印地语、匈牙利语、冰岛语、印度尼西亚语、意大利语、日语、韩语、拉脱维亚语、立陶宛语、马其顿语、马来语、马耳他语、书面挪威语、波斯语、波兰语、葡萄牙语、罗马尼亚语、俄语、塞尔维亚语、西班牙语、瑞典语、泰语、土耳其语、乌克兰语和越南语。语言代码请参阅 Languages。\n\n支持 `encoding`、`sample_rate`、`channels` 和 `language`。带有 `diarize`、`include_timestamps`、`include_words`、`include_confidence`、`phrases`、`custom_model_id`、`filler_mode` 或 `number_format` 的请求会被拒绝，在 API 客户端上配置的自定义模型也不会生效。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models | Reson8 Documentation",
+      "url": "https://docs.reson8.dev/speech-to-text/models/#rumble-2-flash",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Meet Rumble-2-Flash | Reson8",
+      "url": "https://www.reson8.dev/blog/rumble-2-flash",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Prerecorded API | Reson8 Documentation",
+      "url": "https://docs.reson8.dev/api/speech-to-text/prerecorded/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Reson8（标准价取 Launch 档按量单价）",
+      "url": "https://www.reson8.dev/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pipecat | Reson8 Documentation",
+      "url": "https://docs.reson8.dev/integrations/pipecat/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

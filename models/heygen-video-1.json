@@ -1,0 +1,100 @@
+{
+  "id": "heygen-video-1",
+  "object": "model",
+  "created": 1790726400,
+  "owned_by": "heygen",
+  "name": "HeyGen Video 1",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "output": [
+      "video",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.02,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-09-30",
+    "knowledge_cutoff": null,
+    "description": "HeyGen Video is our general-purpose video model, built on MiniMax H3 and post-trained by HeyGen. Give it a prompt and it generates the whole scene: subject, setting, light and sound together, in one call. Clips run 5 to 30 seconds in all three modes with `turbo` or `quality` enhancement. Each clip has its own audio track of dialogue, ambience and sound effects, so there is no separate speech pass, lip-sync step or avatar to pick.",
+    "docs": "https://developers.heygen.com/docs/models/heygen-video",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "heygen",
+      "model": "heygen-video-1",
+      "base_url": "https://api.heygen.com",
+      "endpoints": {
+        "video": "POST /v3/models/videos"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "heygen_video_1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "HeyGen Video 是我们的通用视频模型，基于 MiniMax H3 构建，并由 HeyGen 进行后训练。给它一段提示词，它就能在一次调用中生成整个场景：主体、环境、光线和声音一并生成。使用 `turbo` 或 `quality` 增强时，三种模式下的片段时长均为 5 到 30 秒。每个片段都有自己的音轨，包含对白、环境声和音效，因此无需单独的语音处理、口型同步步骤，也无需挑选数字人。"
+    }
+  },
+  "sources": [
+    {
+      "title": "HeyGen Video | HeyGen Developers",
+      "url": "https://developers.heygen.com/docs/models/heygen-video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "HeyGen API Pricing & Credits Explained — HeyGen Video Model（取最低档：文生/图生视频 480p，每秒输出）",
+      "url": "https://help.heygen.com/en/articles/10060327-heygen-api-pricing-credits-explained",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Cinematic Avatar — model: heygen_video_1 | HeyGen Developers",
+      "url": "https://developers.heygen.com/docs/cinematic-avatar",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog — HeyGen Video API | HeyGen Developers",
+      "url": "https://developers.heygen.com/docs/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "What’s new at HeyGen: October 2026（HeyGen Video launched on September 30）",
+      "url": "https://www.heygen.com/blog/heygen-october-2026-release",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

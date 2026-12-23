@@ -1,0 +1,114 @@
+{
+  "id": "chinda-asr-pro-v2-multilingual",
+  "object": "model",
+  "created": null,
+  "owned_by": "iapp",
+  "name": "Chinda ASR Pro v2 Multilingual",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "THB",
+      "unit": "second",
+      "input": 0.00375,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "diarization",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Chinda ASR English turns a recording of English speech into text, one timestamped segment per speaker turn. The Base and Pro paths take the same request, return the same response and cost the same, 0.003 IC per second of audio (10.8 IC per hour).",
+    "docs": "https://iapp.co.th/en/docs/speech/speech-to-text/english",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "iapp",
+      "model": "chinda-asr-pro-v2-multilingual",
+      "base_url": "https://api.iapp.co.th",
+      "endpoints": {
+        "audio": "POST /v3/store/speech/speech-to-text/base/en"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "iapp",
+      "model": "chinda-asr-pro-v2-multilingual",
+      "base_url": "https://api.iapp.co.th",
+      "endpoints": {
+        "audio": "POST /v3/store/speech/speech-to-text/pro/en"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "iapp",
+      "model": "chinda-asr-pro-v2-multilingual",
+      "base_url": "https://api.iapp.co.th",
+      "endpoints": {
+        "audio": "POST /v3/store/speech/speech-to-text/base/zh"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "iapp",
+      "model": "chinda-asr-pro-v2-multilingual",
+      "base_url": "https://api.iapp.co.th",
+      "endpoints": {
+        "audio": "POST /v3/store/speech/speech-to-text/pro/zh"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Chinda ASR English 把英语语音录音转成文字，每个说话人轮次为一个带时间戳的片段。Base 与 Pro 两条路径接受相同的请求、返回相同的响应，价格也相同，均为每秒音频 0.003 IC（每小时 10.8 IC）。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Chinda ASR English: English Speech-to-Text（响应 model 为 chinda-asr-pro-v2-multilingual） | iApp Technology",
+      "url": "https://iapp.co.th/en/docs/speech/speech-to-text/english",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chinda ASR Chinese: Chinese Speech-to-Text（同一模型的中文路径） | iApp Technology",
+      "url": "https://iapp.co.th/en/docs/speech/speech-to-text/chinese",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing（官方按积分 IC 计价，页面同时列出泰铢价，基准价 1 IC = 1.25 THB；每 1,000 秒 3.75 THB） | iApp Technology",
+      "url": "https://iapp.co.th/en/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

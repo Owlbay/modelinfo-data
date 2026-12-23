@@ -1,0 +1,97 @@
+{
+  "id": "krea-2-medium-turbo",
+  "object": "model",
+  "created": null,
+  "owned_by": "krea",
+  "name": "Krea 2 Turbo",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": [
+      "@krea-ai/sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.015,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Fastest medium quality Krea 2 model.",
+    "docs": "https://www.krea.ai/docs/api-reference/krea/krea-2-turbo",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "krea",
+      "model": "krea-2/medium-turbo",
+      "base_url": "https://api.krea.ai",
+      "endpoints": {
+        "images": "POST /generate/image/krea/krea-2/medium-turbo"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "速度最快的中等质量 Krea 2 模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Krea 2 Turbo - Krea",
+      "url": "https://www.krea.ai/docs/api-reference/krea/krea-2-turbo",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Krea 2 API overview - Krea",
+      "url": "https://www.krea.ai/docs/developers/krea-2/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "KREA API Pricing - Model Costs & Compute Billing",
+      "url": "https://www.krea.ai/app/api/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Krea changelog - Krea",
+      "url": "https://www.krea.ai/docs/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Krea 2 Turbo: Generate Images in 2 Seconds（June 3, 2026，与更新日志的 June 4, 2026 不一致）- Krea",
+      "url": "https://www.krea.ai/blog/krea-2-turbo",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

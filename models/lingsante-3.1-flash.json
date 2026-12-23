@@ -1,0 +1,110 @@
+{
+  "id": "lingsante-3.1-flash",
+  "object": "model",
+  "created": 1795305600,
+  "owned_by": "ant",
+  "name": "LingSante-3.1-flash",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 1024000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 0,
+      "output": 0,
+      "cache_read": 0,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-22",
+    "knowledge_cutoff": null,
+    "description": "LingSante-3.1-flash 是一个面向健康与医疗场景增强的混合专家模型（MoE）。模型基于 Ling-3.1-flash 构建，总参数量为 560B，每个 Token 激活约 25B 参数，支持最长 1M 上下文。\n模型经过医学领域持续预训练、混合中期训练、监督微调、分领域强化学习和多教师 On-Policy 蒸馏，在保持通用知识、推理、代码与工具使用能力的同时，重点增强四个方面的能力：医学知识理解与复杂推理、符合专业边界的医疗沟通与行为决策、面向循证问题的深度检索与证据综合，以及需要多轮交互和工具调用的长程医疗工作流执行。\nLingSante-3.1-flash 适用于医学问答、复杂病例分析、临床资料理解、专业健康沟通、医学证据检索与综合，以及医疗 Agent 等研究和应用场景。模型将医学推理、专业行为、外部证据获取和长程任务执行整合到统一模型中，并保持了具有竞争力的通用推理和 Agent 能力。\n模型咨询：https://render.alipay.com/p/yuyan/180020010001266478/index.html?surveyId=DUhFzZy0CLYBHWPn",
+    "docs": "https://maas.antdigital.com/models/modelservice-1795159402147001536",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "computrix",
+      "model": "lingsante-3.1-flash",
+      "base_url": "https://maas-api.computrix.ai",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": "enable_thinking",
+      "prices": []
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "LingSante-3.1-flash is a Mixture-of-Experts (MoE) model enhanced for health and medical scenarios. Built on Ling-3.1-flash, the model has 560B total parameters, activates approximately 25B parameters per token, and supports a context of up to 1M.\nThe model has undergone continual pretraining in the medical domain, mixed mid-training, supervised fine-tuning, domain-specific reinforcement learning, and multi-teacher On-Policy distillation. While retaining general knowledge, reasoning, coding, and tool-use capabilities, it focuses on strengthening four areas: medical knowledge understanding and complex reasoning; medical communication and behavioral decision-making that respect professional boundaries; deep retrieval and evidence synthesis for evidence-based questions; and execution of long-horizon medical workflows that require multi-turn interaction and tool calling.\nLingSante-3.1-flash is suitable for research and application scenarios such as medical question answering, complex case analysis, clinical document understanding, professional health communication, medical evidence retrieval and synthesis, and medical agents. The model integrates medical reasoning, professional behavior, external evidence acquisition, and long-horizon task execution into a unified model, while maintaining competitive general reasoning and agent capabilities.\nModel inquiries: https://render.alipay.com/p/yuyan/180020010001266478/index.html?surveyId=DUhFzZy0CLYBHWPn"
+    }
+  },
+  "sources": [
+    {
+      "title": "LingSante-3.1-flash | 蚂蚁数科大模型服务平台（DTMaaS）模型详情页",
+      "url": "https://maas.antdigital.com/models/modelservice-1795159402147001536",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LingSante-3.1-flash | DTMaaS 模型信息接口（调用 ID、模态、协议、参数、价格）",
+      "url": "https://maas.antdigital.com/api/v1/model-service/public/get/modelservice-1795159402147001536",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LingSante-3.1-flash | Computrix 模型页",
+      "url": "https://computrix.ai/sg/models/modelservice-1795159585527001414",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LingSante-3.1-flash | Computrix 模型信息接口（调用地址、示例代码、协议）",
+      "url": "https://computrix.ai/api/v1/model-service/public/get/modelservice-1795159585527001414",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LingSante: From Reasoning to Real-World Workflows | Ant Ling Blog（November 22, 2026）",
+      "url": "https://developer.ant-ling.com/en/blogs/lingsante-3.1-flash",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LingSante：从医学推理到真实工作流 | 蚂蚁百灵博客（API 体验地址）",
+      "url": "https://developer.ant-ling.com/zh-CN/blogs/lingsante-3.1-flash",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LingSante-3.1-flash model card | inclusionAI（enable_thinking）",
+      "url": "https://huggingface.co/inclusionAI/LingSante-3.1-flash",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -41,14 +41,24 @@
       "cache_write": null
     }
   ],
-  "features": [],
+  "features": [
+    "editing"
+  ],
   "info": {
     "status": "retired",
     "release_date": "2025-10-30",
     "knowledge_cutoff": null,
     "description": "Qwen image editing Plus model with faster inference and support for returning multiple images in a single request.",
     "docs": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-api",
-    "verified_at": "2026-10-11"
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-07-10",
+      "shutdown_date": "2026-10-10",
+      "replacement": [
+        "qwen-image-3.0"
+      ],
+      "source": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation"
+    }
   },
   "providers": [
     {
@@ -59,7 +69,10 @@
       "reasoning_param": null
     }
   ],
-  "aliases": [],
+  "aliases": [
+    "qwen-image-edit-plus-2025-10-30",
+    "qwen-image-edit-plus-2025-12-15"
+  ],
   "translations": {
     "zh": {
       "description": "Qwen 图像编辑 Plus 模型，推理更快，并支持单次请求返回多张图像。"
@@ -85,6 +98,26 @@
       "title": "[Model Studio] Notice of Retirement for Selected Legacy Long-tail Models | Alibaba Cloud",
       "url": "https://www.alibabacloud.com/en/notice/model_studio_notice_of_retirement_for_selected_legacy_longtail_models_7d4",
       "retrieved_at": "2026-10-11"
+    },
+    {
+      "title": "【大模型服务平台百炼】部分老旧模型下线通知-阿里云官网公告",
+      "url": "https://www.aliyun.com/notice/118434",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model decommissioning policy - Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/model-depreciation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "部分老旧模型下线通知 - 千问AI平台",
+      "url": "https://platform.qianwenai.com/docs/changelog/model-deprecations/old-models.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Qwen - image editing API reference | Alibaba Cloud Model Studio（2026-01-28，列有本模型，按文字编辑指令改图，原网址 https://www.alibabacloud.com/help/en/model-studio/qwen-image-edit-api）",
+      "url": "https://web.archive.org/web/20260128215532/https://www.alibabacloud.com/help/en/model-studio/qwen-image-edit-api",
+      "retrieved_at": "2026-12-23"
     }
   ]
 }

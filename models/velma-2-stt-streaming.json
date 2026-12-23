@@ -1,0 +1,93 @@
+{
+  "id": "velma-2-stt-streaming",
+  "object": "model",
+  "created": 1773792000,
+  "owned_by": "modulate",
+  "name": "Multilingual Transcription Streaming",
+  "category": "speech",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "hour",
+      "input": 0.06,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "diarization",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-03-18",
+    "knowledge_cutoff": null,
+    "description": "Real-time speech-to-text over WebSocket, with optional speaker diarization, emotion detection, accent detection, and PII/PHI tagging.\nReal-time speech-to-text over WebSocket. Streams audio to the server and receives transcribed utterances as they are processed, with optional speaker diarization, emotion detection, accent detection, and PII/PHI tagging.",
+    "docs": "https://docs.modulate.ai/api-reference/stt/streaming",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "modulate",
+      "model": "velma-2-stt-streaming",
+      "base_url": "wss://platform.modulate.ai",
+      "endpoints": {
+        "realtime": "WS /api/velma-2-stt-streaming"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "通过 WebSocket 进行实时语音转文字，可选说话人分离、情绪检测、口音检测和 PII/PHI 标记。\n通过 WebSocket 进行实时语音转文字。将音频流式传输到服务器，并在处理过程中接收转写后的话语，可选说话人分离、情绪检测、口音检测和 PII/PHI 标记。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Speech-to-Text Transcription Streaming Multilingual - Modulate",
+      "url": "https://docs.modulate.ai/api-reference/stt/streaming",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech to Text API Pricing & Voice AI Rates | Modulate",
+      "url": "https://www.modulate.ai/api-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Modulate Launches Velma Transcribe at 90% Lower Cost | Modulate",
+      "url": "https://www.modulate.ai/press-releases/modulate-launches-velma-transcribe-high-performance-transcription-for-real-world-conversations-at-90-lower-cost",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FAQ - Modulate",
+      "url": "https://docs.modulate.ai/faq",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

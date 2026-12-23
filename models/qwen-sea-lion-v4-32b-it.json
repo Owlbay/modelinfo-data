@@ -1,0 +1,88 @@
+{
+  "id": "qwen-sea-lion-v4-32b-it",
+  "object": "model",
+  "created": 1760659200,
+  "owned_by": "aisingapore",
+  "name": "Qwen-SEA-LION-v4-32B-IT",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2025-10-17",
+    "knowledge_cutoff": null,
+    "description": "SEA-LION is a collection of Large Language Models (LLMs) which have been pretrained and instruct-tuned for the Southeast Asia (SEA) region.\nQwen-SEA-LION-v4-32B-IT is based on Qwen3, which provides a strong foundation with support for over 100 languages and advanced reasoning capabilities. The model underwent continued pre-training on approximately 100B tokens sampled from the SEA-Pile v2 pretraining corpus of over one trillion tokens across 7 SEA languages: Burmese, Indonesian, Malay, Filipino, Tamil, Thai, and Vietnamese. Finally, it was post-trained on a high-quality dataset of approximately 8 million question-and-answer pairs to create the final instruction-tuned model.\nQwen-SEA-LION-v4-32B-IT inherits the following features from Qwen3-32B:\n- 32,768 of context length natively",
+    "docs": "https://docs.sea-lion.ai/models/sea-lion-v4/qwen-sea-lion-v4-32b",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "aisingapore",
+      "model": "aisingapore/Qwen-SEA-LION-v4-32B-IT",
+      "base_url": "https://api.sea-lion.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": "chat_template_kwargs.enable_thinking"
+    }
+  ],
+  "aliases": [
+    "aisingapore/Qwen-SEA-LION-v4-32B-IT"
+  ],
+  "translations": {
+    "zh": {
+      "description": "SEA-LION 是一系列面向东南亚（SEA）地区进行预训练和指令微调的大语言模型（LLM）。\nQwen-SEA-LION-v4-32B-IT 基于 Qwen3，后者提供了坚实的基础，支持 100 多种语言并具备先进的推理能力。该模型在约 100B tokens 上进行了持续预训练，这些数据采样自 SEA-Pile v2 预训练语料库，该语料库包含超过一万亿 tokens，覆盖 7 种东南亚语言：缅甸语、印尼语、马来语、菲律宾语、泰米尔语、泰语和越南语。最后，模型在约 800 万个问答对组成的高质量数据集上进行后训练，得到最终的指令微调模型。\nQwen-SEA-LION-v4-32B-IT 从 Qwen3-32B 继承了以下特性：\n- 原生 32,768 上下文长度"
+    }
+  },
+  "sources": [
+    {
+      "title": "Qwen-SEA-LION-v4-32B-IT | SEA-LION Documentation",
+      "url": "https://docs.sea-lion.ai/models/sea-lion-v4/qwen-sea-lion-v4-32b",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SEA-LION API | SEA-LION Documentation",
+      "url": "https://docs.sea-lion.ai/guides/inferencing/api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenClaw with SEA-LION: Running Multilingual Personal AI Assistants | SEA-LION",
+      "url": "https://sea-lion.ai/blog/openclaw-with-sea-lion-running-multilingual-personal-ai-assistants/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Announcing Qwen-SEA-LION-v4: Advanced Reasoning and Language Depth for Southeast Asia | SEA-LION",
+      "url": "https://sea-lion.ai/blog/qwen-sea-lion-v4-advanced-reasoning/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

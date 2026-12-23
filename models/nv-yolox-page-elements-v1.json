@@ -1,0 +1,77 @@
+{
+  "id": "nv-yolox-page-elements-v1",
+  "object": "model",
+  "created": null,
+  "owned_by": "nvidia",
+  "name": "NV YOLOX Page Elements v1",
+  "category": "ocr",
+  "api": {
+    "types": [
+      "ocr"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "YOLOX is an anchor-free version of YOLO (You Only Look Once) one-shot object detection model series, with a simpler design, better performance and less restrictive license. It’s from Megvii Technology. This model is a YOLOX-L version fine-tuned on 26,000 images from Digital Corpora dataset, with annotations from Azure AI Document Intelligence. The model is trained to detect tables, charts and titles in documents.\nThis model is ready for commercial use.",
+    "docs": "https://build.nvidia.com/nvidia/nv-yolox-page-elements-v1",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-08-24",
+      "source": "https://build.nvidia.com/nvidia/nv-yolox-page-elements-v1"
+    }
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/nv-yolox-page-elements-v1",
+      "base_url": "https://ai.api.nvidia.com",
+      "endpoints": {
+        "ocr": "POST /v1/cv/nvidia/nv-yolox-page-elements-v1"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/nv-yolox-page-elements-v1",
+    "nvidia/nv-yolox-structured-images-v1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "YOLOX 是 YOLO（You Only Look Once）单阶段目标检测模型系列的无锚框版本，设计更简单、性能更好、许可证限制更少。它来自旷视科技（Megvii Technology）。该模型是一个 YOLOX-L 版本，在来自 Digital Corpora 数据集的 26,000 张图像上微调，标注来自 Azure AI Document Intelligence。该模型经过训练，可检测文档中的表格、图表和标题。\n该模型可用于商业用途。"
+    }
+  },
+  "sources": [
+    {
+      "title": "nv-yolox-page-elements-v1 Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/nv-yolox-page-elements-v1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "nv-yolox-page-elements-v1 Model Card（Markdown）| NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/nv-yolox-page-elements-v1.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

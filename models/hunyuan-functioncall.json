@@ -1,0 +1,111 @@
+{
+  "id": "hunyuan-functioncall",
+  "object": "model",
+  "created": 1720051200,
+  "owned_by": "tencent",
+  "name": "hunyuan-functioncall",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 32768,
+    "input": 28672,
+    "output": 4096
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 4,
+      "output": 8,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-07-04",
+    "knowledge_cutoff": null,
+    "description": "混元最新 MOE 架构 FunctionCall 模型，经过高质量的 FunctionCall 数据训练，上下文窗口达 32K，增强了复杂指令和多轮理解能力，增强了开源 BenchMark 的效果，在多个维度的评测指标上处于领先。",
+    "docs": "https://web.archive.org/web/20251204203358/https://cloud.tencent.com/document/product/1729/104753",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tencent",
+      "model": "hunyuan-functioncall",
+      "base_url": "https://api.hunyuan.cloud.tencent.com/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Hunyuan's latest MoE-architecture FunctionCall model, trained on high-quality FunctionCall data, with a context window of 32K. It has stronger complex-instruction and multi-turn understanding and better results on open-source benchmarks, and leads on evaluation metrics across multiple dimensions."
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：产品概述 | 腾讯混元大模型（原网址 https://cloud.tencent.com/document/product/1729/104753）",
+      "url": "https://web.archive.org/web/20251204203358/https://cloud.tencent.com/document/product/1729/104753",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：产品动态 | 腾讯混元大模型（原网址 https://cloud.tencent.com/document/product/1729/97765）",
+      "url": "https://web.archive.org/web/20260623023700/https://cloud.tencent.com/document/product/1729/97765",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：混元生文计费概述 | 腾讯混元大模型（原网址 https://cloud.tencent.com/document/product/1729/97731）",
+      "url": "https://web.archive.org/web/20260110102408/https://cloud.tencent.com/document/product/1729/97731",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "对话 ChatCompletions 接口 | 腾讯混元大模型",
+      "url": "https://cloud.tencent.com/document/product/1729/105701",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：混元 OpenAI 兼容接口相关调用示例 | 腾讯混元大模型（原网址 https://cloud.tencent.com/document/product/1729/111007）",
+      "url": "https://web.archive.org/web/20250827113300/https://cloud.tencent.com/document/product/1729/111007",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "【TokenHub】腾讯云大模型旧平台下线及 TokenHub 迁移公告",
+      "url": "https://cloud.tencent.com/announce/detail/2287",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "【大模型服务平台 TokenHub】关于语言模型阶梯区间 K 值计算调整的通知（2026-11-24 前 1K = 1024 token）",
+      "url": "https://cloud.tencent.com/announce/detail/2590",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

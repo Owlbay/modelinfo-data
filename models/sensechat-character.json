@@ -1,0 +1,91 @@
+{
+  "id": "sensechat-character",
+  "object": "model",
+  "created": null,
+  "owned_by": "sensetime",
+  "name": "SenseChat-Character",
+  "category": "text",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": [
+      "sensenova"
+    ]
+  },
+  "limits": {
+    "context": 8192,
+    "input": null,
+    "output": 1024
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 12,
+      "output": 12,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "日日新-商量大语言模型-拟人对话\n角色创建与定制：支持设置角色基本信息、详细设定、对话风格、开场白等人设信息创建AI角色\n知识库构建：支持行业领先的知识库构建，大幅提升AI角色知识能力，使其可精准回复角色设定、人物关系、世界观、剧情/事件记忆相关内容\n长对话记忆：支持8K上下文长度，使AI角色可精准记忆几十轮以上历史对话内容\n多人群聊：支持三人及以上群聊对话，使AI角色可识别自我身份及人物关系，并符合逻辑地推动剧情\n角色亲密度：支持设置不同档位的对话亲密度，使AI角色可在不同阶段给予用户不同对话体验",
+    "docs": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/model/llm/CharacterLLM",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "sensenova",
+      "model": "SenseChat-Character",
+      "base_url": "https://api.sensenova.cn",
+      "endpoints": {
+        "generate": "POST /v1/llm/character/chat-completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "SenseNova SenseChat large language model - character dialogue\nCharacter creation and customization: supports creating AI characters by setting persona information such as basic character information, detailed settings, dialogue style and opening lines\nKnowledge base construction: supports industry-leading knowledge base construction, greatly improving the knowledge of AI characters so that they can accurately respond on character settings, character relationships, worldview, and plot/event memory\nLong dialogue memory: supports an 8K context length, allowing AI characters to accurately remember dozens of rounds or more of dialogue history\nGroup chat: supports group conversations of three or more people, allowing AI characters to recognize their own identity and character relationships and advance the plot logically\nCharacter intimacy: supports setting different levels of dialogue intimacy, allowing AI characters to give users different dialogue experiences at different stages"
+    }
+  },
+  "sources": [
+    {
+      "title": "拟人对话（SenseChat-Character-Pro、SenseChat-Character） | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/model/llm/CharacterLLM",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Tokens按量后付费 | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/pricing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "拟人对话生成 | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/chat/CharacterChat/ChatCompletions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "官方库（Python 库 sensenova） | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/chat/GetStarted/Library",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

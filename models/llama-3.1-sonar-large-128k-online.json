@@ -1,7 +1,7 @@
 {
   "id": "llama-3.1-sonar-large-128k-online",
   "object": "model",
-  "created": null,
+  "created": 1722384000,
   "owned_by": "perplexity",
   "name": "Llama 3.1 Sonar Large 128k Online",
   "category": "text",
@@ -33,14 +33,25 @@
     "efforts": []
   },
   "prices": [],
-  "features": [],
+  "features": [
+    "streaming",
+    "web_search"
+  ],
   "info": {
     "status": "retired",
-    "release_date": null,
+    "release_date": "2024-07-31",
     "knowledge_cutoff": null,
     "description": "Perplexity Sonar large online model (70B parameters) in the Llama 3.1 family, with web search and a 127,072-token context.",
     "docs": "https://docs.perplexity.ai/docs/resources/changelog",
-    "verified_at": "2026-11-07"
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2025-02-22",
+      "replacement": [
+        "sonar",
+        "sonar-pro"
+      ],
+      "source": "https://docs.perplexity.ai/docs/resources/changelog.md"
+    }
   },
   "providers": [
     {
@@ -61,12 +72,12 @@
     {
       "title": "Changelog | Perplexity Docs（as of February 22, 2025, llama-3.1-sonar-large-128k-online will no longer be available via API）",
       "url": "https://docs.perplexity.ai/docs/resources/changelog",
-      "retrieved_at": "2026-11-07"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "存档：Supported Models | Perplexity Docs（原网址 https://docs.perplexity.ai/docs/model-cards）",
       "url": "https://web.archive.org/web/20240826042122/https://docs.perplexity.ai/docs/model-cards",
-      "retrieved_at": "2026-10-11"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "SDK support — openai (api.sdk only)",
@@ -76,12 +87,27 @@
     {
       "title": "Supported Models - Perplexity docs (archived 2024-09-14)",
       "url": "https://web.archive.org/web/20240914045158/https://docs.perplexity.ai/guides/model-cards",
-      "retrieved_at": "2026-10-31"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Changelog - Perplexity docs (archived 2024)",
       "url": "https://web.archive.org/web/2024/https://docs.perplexity.ai/changelog",
       "retrieved_at": "2026-10-31"
+    },
+    {
+      "title": "Introducing New and Improved Sonar Models",
+      "url": "https://web.archive.org/web/20240803160834id_/https://docs.perplexity.ai/changelog/introducing-new-and-improved-sonar-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog",
+      "url": "https://docs.perplexity.ai/docs/resources/changelog.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Chat Completions | Perplexity API Reference（2024-08-19，model 取值含该 ID，支持 stream）",
+      "url": "https://web.archive.org/web/20240819235614id_/https://docs.perplexity.ai/reference/post_chat_completions",
+      "retrieved_at": "2026-12-23"
     }
   ]
 }

@@ -1,0 +1,90 @@
+{
+  "id": "topaz-face-recovery-3",
+  "object": "model",
+  "created": 1778716800,
+  "owned_by": "topaz",
+  "name": "Face Recovery 3",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-05-14",
+    "knowledge_cutoff": null,
+    "description": "Face Recovery 3 restores recognizable facial detail from low-resolution, damaged, or heavily compressed images. It produces more realistic, natural-looking faces than earlier versions and automatically detects and processes every face in the image.\nIt works best when faces in the input are smaller than 512 × 512 pixels. For larger faces, use Detail Faces.",
+    "docs": "https://developer.topazlabs.com/image-models/upscaling-and-enhancement/precision/face-recovery-3",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "Face Recovery V3",
+      "base_url": "https://api.topazlabs.com/image/v1",
+      "endpoints": {
+        "images": "POST /restore-gen/async"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Face Recovery 3 从低分辨率、受损或严重压缩的图像中恢复可辨认的面部细节。与早期版本相比，它生成的人脸更真实、更自然，并会自动检测和处理图像中的每一张人脸。\n当输入中的人脸小于 512 × 512 像素时效果最佳。对于更大的人脸，请使用 Detail Faces。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Face Recovery 3 | Developer Documentation",
+      "url": "https://developer.topazlabs.com/image-models/upscaling-and-enhancement/precision/face-recovery-3",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/image",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Topaz Labs | Speed Update",
+      "url": "https://www.topazlabs.com/updates/speed",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Topaz Labs | Updates",
+      "url": "https://www.topazlabs.com/updates",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

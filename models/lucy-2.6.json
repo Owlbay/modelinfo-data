@@ -1,0 +1,133 @@
+{
+  "id": "lucy-2.6",
+  "object": "model",
+  "created": null,
+  "owned_by": "decart",
+  "name": "Lucy 2.6",
+  "category": "video",
+  "api": {
+    "types": [
+      "realtime",
+      "video"
+    ],
+    "sdk": [
+      "@decartai/sdk",
+      "decart"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.02,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "editing"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Edit any element in a live video stream - add, replace, or remove objects, swap characters, change backgrounds, and apply effects in realtime.\nTransform any video in realtime with AI-powered editing at 720p. Lucy 2.6 is a general editing model - capable across edit type, object, and scene.",
+    "docs": "https://docs.platform.decart.ai/models/realtime/lucy-2.6",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "decart",
+      "model": "lucy-2.6",
+      "base_url": "wss://api.decart.ai",
+      "endpoints": {
+        "realtime": "WS /v1/stream"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "decart",
+      "model": "lucy-2.6",
+      "base_url": "https://api.decart.ai",
+      "endpoints": {
+        "video": "POST /v1/jobs/lucy-2.6"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "USD",
+          "unit": "second",
+          "input": null,
+          "output": 0.04,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [
+    "lucy-latest"
+  ],
+  "translations": {
+    "zh": {
+      "description": "编辑实时视频流中的任意元素：添加、替换或移除物体，替换角色，更换背景，并实时应用特效。\n通过 AI 驱动的编辑，以 720p 实时转换任意视频。Lucy 2.6 是一款通用编辑模型，能够胜任各种编辑类型、物体和场景。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Lucy 2.6 Realtime | Decart Platform",
+      "url": "https://docs.platform.decart.ai/models/realtime/lucy-2.6",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Lucy 2.6 API Reference | Decart Platform",
+      "url": "https://docs.platform.decart.ai/api-reference/lucy-26",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Decart Platform",
+      "url": "https://docs.platform.decart.ai/getting-started/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Decart Platform",
+      "url": "https://docs.platform.decart.ai/getting-started/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Decart Platform",
+      "url": "https://docs.platform.decart.ai/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "JavaScript SDK | Decart Platform",
+      "url": "https://docs.platform.decart.ai/sdks/javascript",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK | Decart Platform",
+      "url": "https://docs.platform.decart.ai/sdks/python",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "id": "tripo-v3.1-20260211",
+  "object": "model",
+  "created": null,
+  "owned_by": "tripo",
+  "name": "Tripo H3.1",
+  "category": "3d",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": [
+      "@vastai/tripo-sdk",
+      "tripo3d"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 0.1,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 0.7,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "H3.1, high-precision model; supports quad and smart_low_poly",
+    "docs": "https://developers.tripo3d.ai/en/docs/models-and-versions",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tripo",
+      "model": "v3.1-20260211",
+      "base_url": "https://openapi.tripo3d.ai/v3",
+      "endpoints": {
+        "3d": "POST /generation/text-to-model"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "tripo",
+      "model": "v3.1-20260211",
+      "base_url": "https://openapi.tripo3d.com/v3",
+      "endpoints": {
+        "3d": "POST /generation/text-to-model"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "H3.1，高精度模型；支持 quad 和 smart_low_poly"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models & Versions — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/models-and-versions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text to 3D Model — H Series — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/generation-text-to-model/standard",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image to 3D Model — H Series — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/generation-image-to-model/standard",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing — Tripo Developers（国际站：H3.1 Text to 3D 无贴图 $0.10/次，Image to 3D 无贴图 $0.20/次）",
+      "url": "https://developers.tripo3d.ai/en/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing — Tripo Developers（中国站：H3.1 Text to 3D 无贴图 ¥0.70/次，Image to 3D 无贴图 ¥1.40/次）",
+      "url": "https://developers.tripo3d.com/en/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SDK Integration — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/sdk",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introduction — Tripo Developers（中国站，Base URL https://openapi.tripo3d.com/v3）",
+      "url": "https://developers.tripo3d.com/en/docs/introduction",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

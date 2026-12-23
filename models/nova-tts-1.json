@@ -1,0 +1,99 @@
+{
+  "id": "nova-tts-1",
+  "object": "model",
+  "created": 1724803200,
+  "owned_by": "sensetime",
+  "name": "nova-tts-1",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "voice_cloning"
+  ],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2024-08-28",
+    "knowledge_cutoff": null,
+    "description": "日日新-语音大模型-语音合成\n基于先进的 AI 大模型技术，商汤的语音合成模型深度融合了文本理解与语音生成，开创了一种全新的语音合成技术。与传统语音合成技术相比，商汤的模型在韵律和节奏方面实现了前所未有的自然度，能够生成高度自然且个性化的语音，为用户带来更加生动、富有情感的听觉体验。",
+    "docs": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/model/audio",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "sensenova-audio-tts-0901",
+        "sensenova-audio-clone-0901"
+      ],
+      "source": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/audio/TTS/Speech"
+    }
+  },
+  "providers": [
+    {
+      "id": "sensenova",
+      "model": "nova-tts-1",
+      "base_url": "https://api.sensenova.cn",
+      "endpoints": {
+        "audio": "POST /v1/audio/speech"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "SenseNova speech large model - speech synthesis\nBased on advanced large AI model technology, SenseTime's speech synthesis model deeply integrates text understanding and speech generation, pioneering a brand-new speech synthesis technology. Compared with traditional speech synthesis technology, SenseTime's model achieves unprecedented naturalness in prosody and rhythm, and can generate highly natural and personalized speech, giving users a more vivid and emotionally rich listening experience."
+    }
+  },
+  "sources": [
+    {
+      "title": "日日新-语音大模型（nova-tts-1） | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/model/audio",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "语音合成(即将下线) | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/audio/TTS/Speech",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "语音快速复刻(即将下线) | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/audio/TTS/Speech_clone",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "语音快速复刻（新版接口） | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/audio/TTS/Speech_clone_new",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "发布动态 | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/release",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Tokens按量后付费（nova-tts-1 限时免费体验） | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/pricing/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

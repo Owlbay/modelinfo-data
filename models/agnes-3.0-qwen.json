@@ -1,0 +1,86 @@
+{
+  "id": "agnes-3.0-qwen",
+  "object": "model",
+  "created": null,
+  "owned_by": "agnes",
+  "name": "agnes-3.0-qwen",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "chat",
+      "responses"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 1048576,
+    "input": null,
+    "output": 65536
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "medium",
+      "xhigh"
+    ]
+  },
+  "prices": [],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "A multimodal reasoning model available as open weights. The model is a hybrid linear-attention / full-attention Mixture-of-Experts architecture (512 experts, 10 active per token) with a multi-token-prediction head, combining long-context understanding with strong coding, agentic, and scientific reasoning at the throughput and cost needed for production workloads.",
+    "docs": "https://huggingface.co/Agnes-AI/Agnes-3.0-Qwen",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "agnes",
+      "model": "agnes-3.0-qwen",
+      "base_url": "https://apihub.agnes-ai.com/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": "chat_template_kwargs.reasoning_effort",
+      "reasoning_params": {
+        "chat": "chat_template_kwargs.reasoning_effort"
+      }
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "一款以开放权重提供的多模态推理模型。该模型采用线性注意力与全注意力混合的混合专家（MoE）架构（512 个专家，每个 token 激活 10 个），并带有多 token 预测头，将长上下文理解与强大的编码、智能体和科学推理能力相结合，同时具备生产负载所需的吞吐量和成本。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Agnes-AI/Agnes-3.0-Qwen 模型卡（写明由 https://apihub.agnes-ai.com/v1 提供及调用示例）| Hugging Face",
+      "url": "https://huggingface.co/Agnes-AI/Agnes-3.0-Qwen",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FAQs（国际站 Base URL）- Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/faqs",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

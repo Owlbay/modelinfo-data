@@ -46,7 +46,13 @@
     "knowledge_cutoff": null,
     "description": "jina-clip-v1 is a 223M-parameter multimodal embedding model that achieves state-of-the-art performance on both text-to-text and text-to-image retrieval tasks — a first among CLIP-family models. Unlike standard CLIP models that sacrifice text-only retrieval for cross-modal alignment, jina-clip-v1 uses multi-task contrastive training to maintain strong performance across all retrieval combinations. It supports 12,288-token text context, roughly 160× the original CLIP's 77-token limit.",
     "docs": "https://jina.ai/models/jina-clip-v1/",
-    "verified_at": "2026-11-27"
+    "verified_at": "2026-11-27",
+    "lifecycle": {
+      "replacement": [
+        "jina-clip-v2"
+      ],
+      "source": "https://jina.ai/models/jina-clip-v1"
+    }
   },
   "providers": [
     {
@@ -85,6 +91,11 @@
       "title": "Official catalog: USD0.00000005 per input token; 8192 context conflicts with model page",
       "url": "https://api.jina.ai/v1/models",
       "retrieved_at": "2026-11-27"
+    },
+    {
+      "title": "jina-clip-v1 - Jina AI",
+      "url": "https://jina.ai/models/jina-clip-v1",
+      "retrieved_at": "2026-12-23"
     }
   ]
 }

@@ -1,0 +1,121 @@
+{
+  "id": "tripo-segment-v2.0-20260430",
+  "object": "model",
+  "created": null,
+  "owned_by": "tripo",
+  "name": "Tripo Segmentation v2.0",
+  "category": "3d",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": [
+      "@vastai/tripo-sdk",
+      "tripo3d"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "3d"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 0.4,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 2.8,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Perform semantic segmentation on a 3D model and automatically split it into semantic parts using v2.0-20260430 (default). Legacy v1.0-20250506 was retired on December 1, 2026 and returns HTTP 400 (code=2015).",
+    "docs": "https://developers.tripo3d.ai/en/docs/mesh-segment",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tripo",
+      "model": "v2.0-20260430",
+      "base_url": "https://openapi.tripo3d.ai/v3",
+      "endpoints": {
+        "3d": "POST /mesh/segment"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "tripo",
+      "model": "v2.0-20260430",
+      "base_url": "https://openapi.tripo3d.com/v3",
+      "endpoints": {
+        "3d": "POST /mesh/segment"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "对 3D 模型执行语义分割，并使用 v2.0-20260430（默认）自动将其拆分为语义部件。旧版 v1.0-20250506 已于 2026 年 12 月 1 日下线，调用返回 HTTP 400（code=2015）。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Segmentation — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/mesh-segment",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing — Tripo Developers（国际站：Segmentation $0.40/次）",
+      "url": "https://developers.tripo3d.ai/en/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing — Tripo Developers（中国站：Segmentation ¥2.80/次）",
+      "url": "https://developers.tripo3d.com/en/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SDK Integration — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/sdk",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introduction — Tripo Developers（中国站，Base URL https://openapi.tripo3d.com/v3）",
+      "url": "https://developers.tripo3d.com/en/docs/introduction",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

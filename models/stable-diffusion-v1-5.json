@@ -1,0 +1,77 @@
+{
+  "id": "stable-diffusion-v1-5",
+  "object": "model",
+  "created": null,
+  "owned_by": "stability",
+  "name": "Stable Diffusion 1.5",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Initialized with the weights of the Stable-Diffusion-v1-2 checkpoint and subsequently fine-tuned on 595k steps at resolution 512x512 on \"laion-aesthetics v2 5+\" and 10% dropping of the text-conditioning to improve classifier-free guidance sampling.",
+    "docs": "https://docs.stability.ai/release-notes",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "stable-diffusion-v1-6"
+      ],
+      "source": "https://docs.stability.ai/release-notes"
+    }
+  },
+  "providers": [
+    {
+      "id": "stability",
+      "model": "stable-diffusion-v1-5",
+      "base_url": "https://api.stability.ai",
+      "endpoints": {
+        "images": "POST /v1/generation/{engine_id}/text-to-image"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "以 Stable-Diffusion-v1-2 检查点的权重初始化，随后在 “laion-aesthetics v2 5+” 上以 512x512 分辨率微调 595k 步，并丢弃 10% 的文本条件，以改进无分类器引导采样。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Release Notes - Stability AI API Platform",
+      "url": "https://docs.stability.ai/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Stability AI Platform 文档与价格页脚本（platform.stability.ai/docs、/pricing，2023-08-08）",
+      "url": "https://web.archive.org/web/20230808044844jm_/https://platform.stability.ai/assets/index-d49059be.js",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

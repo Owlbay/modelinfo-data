@@ -1,0 +1,89 @@
+{
+  "id": "topaz-hyp-2.5",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Hyperion 2.5",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Hyperion 2.5 is an SDR-to-HDR conversion model, designed to produce richer HDR results with improved color handling, tonal separation, highlight detail, and overall clarity.\nIt automatically redistributes luminance and color information across highlights, midtones, and shadows while preserving fine detail, with noticeable improvements in text, small faces, and fast motion. Hyperion 2.5 also expands the available color and luminance range, including a wider nit range, providing greater flexibility for VFX compositing, color grading, and playback on modern HDR displays.\nHyperion 2.5 is particularly well suited for converting 8-bit GenAI video into professional-quality 10-bit ProRes or 16-bit EXR formats for HDR finishing and VFX pipelines. It also supports 10-bit 4K HDR source footage, allowing even 10-bit GenAI outputs to be converted to 16-bit EXR for higher-precision compositing, grading, and finishing workflows.",
+    "docs": "https://developer.topazlabs.com/video-models/other-utilities/hyperion-2.5",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "topaz-hyp-3",
+        "topaz-hbd-1"
+      ],
+      "source": "https://developer.topazlabs.com/resources/model-deprecations"
+    }
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "hyp-2.5",
+      "base_url": "https://api.topazlabs.com",
+      "endpoints": {
+        "video": "POST /video/"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "hyp-2.5"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Hyperion 2.5 是一款 SDR 转 HDR 模型，旨在产生更丰富的 HDR 效果，并改进色彩处理、影调分离、高光细节和整体清晰度。\n它会自动在高光、中间调和阴影之间重新分配亮度与色彩信息，同时保留精细细节，在文字、小尺寸人脸和快速运动方面有明显改进。Hyperion 2.5 还扩展了可用的色彩与亮度范围，包括更宽的尼特范围，为 VFX 合成、调色以及在现代 HDR 显示设备上播放提供更大的灵活性。\nHyperion 2.5 尤其适合将 8-bit 生成式 AI 视频转换为专业品质的 10-bit ProRes 或 16-bit EXR 格式，用于 HDR 精修和 VFX 流程。它还支持 10-bit 4K HDR 源素材，因此即便是 10-bit 的生成式 AI 输出，也可以转换为 16-bit EXR，用于更高精度的合成、调色和精修工作流。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Hyperion 2.5 | Developer Documentation",
+      "url": "https://developer.topazlabs.com/video-models/other-utilities/hyperion-2.5",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

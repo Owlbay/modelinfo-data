@@ -1,0 +1,103 @@
+{
+  "id": "veed-fabric-2.0",
+  "object": "model",
+  "created": 1796256000,
+  "owned_by": "veed",
+  "name": "VEED Fabric 2.0",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": [
+      "veed",
+      "@veedstudio/sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image",
+      "audio"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.1,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-03",
+    "knowledge_cutoff": null,
+    "description": "Turn an image and a speech recording into a talking video, up to 5 minutes long and up to 2K.\n\nUp to 5 minutes of talking video in one take, with lips that close on every M, B and P, and a result you can use on the first try.\n\nVEED Fabric 2.0 turns one image and up to 5 minutes of speech audio into a lip-synced talking video, in one take with no cut, at up to 2K. There is no prompt, so the first result is a reliable one. It costs $0.10–$0.25 per second.",
+    "docs": "https://api.veed.io/models/fabric-2.0",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "veed",
+      "model": "fabric-2.0",
+      "base_url": "https://api.veed.io/v1",
+      "endpoints": {
+        "video": "POST /fabric-2.0"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "将一张图像和一段语音录音变成说话视频，最长 5 分钟，最高 2K。\n\n一次生成最长 5 分钟的说话视频，每个 M、B、P 音嘴唇都会闭合，首次尝试就能得到可用的结果。\n\nVEED Fabric 2.0 将一张图像和最长 5 分钟的语音音频变成口型同步的说话视频，一镜到底、没有剪切，最高 2K。没有提示词，因此首个结果就很可靠。费用为每秒 0.10–0.25 美元。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Fabric 2.0 API · VEED API",
+      "url": "https://api.veed.io/models/fabric-2.0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "POST /v1/fabric-2.0 · VEED API",
+      "url": "https://api.veed.io/docs/api/post-v1-fabric-2-0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing · VEED API",
+      "url": "https://api.veed.io/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Fabric 2.0 is now live on the VEED API | VEED",
+      "url": "https://www.veed.io/newsroom/fabric-2-0-is-live",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Getting started with the Python SDK · VEED API",
+      "url": "https://api.veed.io/docs/guides/getting-started-python",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Getting started with the Node SDK · VEED API",
+      "url": "https://api.veed.io/docs/guides/getting-started-node",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

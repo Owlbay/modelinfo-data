@@ -1,0 +1,83 @@
+{
+  "id": "llama-3.3-nemotron-super-49b-v1.5",
+  "object": "model",
+  "created": 1753401600,
+  "owned_by": "nvidia",
+  "name": "Llama 3.3 Nemotron Super 49B v1.5",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": 65536
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-07-25",
+    "knowledge_cutoff": null,
+    "description": "Llama-3.3-Nemotron-Super-49B-v1.5 is a significantly upgraded version of Llama-3.3-Nemotron-Super-49B-v1 and is a large language model (LLM) which is a derivative of Meta Llama-3.3-70B-Instruct (AKA the reference model). It is a reasoning model that is post trained for reasoning, human chat preferences, and agentic tasks, such as RAG and tool calling. The model supports a context length of 128K tokens.\nLlama-3.3-Nemotron-Super-49B-v1.5 is a model which offers a great tradeoff between model accuracy and efficiency. Efficiency (throughput) directly translates to savings. Using a novel Neural Architecture Search (NAS) approach, we greatly reduce the model’s memory footprint, enabling larger workloads, as well as fitting the model on a single GPU at high workloads (H200). This NAS approach enables the selection of a desired point in the accuracy-efficiency tradeoff. For more information on the NAS approach, please refer to this paper\nThe model underwent a multi-phase post-training process to enhance both its reasoning and non-reasoning capabilities. This includes a supervised fine-tuning stage for Math, Code, Science, and Tool Calling. Additionally, the model went through multiple stages of Reinforcement Learning (RL) including Reward-aware Preference Optimization (RPO) for chat, Reinforcement Learning with Verifiable Rewards (RLVR) for reasoning, and iterative Direct Preference Optimization (DPO) for Tool Calling capability enhancements. The final checkpoint was achieved after merging several RL and DPO checkpoints.\nThis model is part of the Llama Nemotron Collection. You can find the other model(s) in this family here:\n- Llama-3.1-Nemotron-Nano-4B-v1.1\n- Llama-3.1-Nemotron-Ultra-253B-v1\nThis model is ready for commercial use.",
+    "docs": "https://build.nvidia.com/nvidia/llama-3_3-nemotron-super-49b-v1_5",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-08-25",
+      "source": "https://build.nvidia.com/nvidia/llama-3_3-nemotron-super-49b-v1_5"
+    }
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/llama-3.3-nemotron-super-49b-v1.5",
+      "base_url": "https://integrate.api.nvidia.com",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/llama-3.3-nemotron-super-49b-v1.5"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Llama-3.3-Nemotron-Super-49B-v1.5 是 Llama-3.3-Nemotron-Super-49B-v1 的大幅升级版本，是一款大语言模型（LLM），衍生自 Meta Llama-3.3-70B-Instruct（即参考模型）。它是一款针对推理、人类对话偏好以及 RAG 和工具调用等智能体任务进行后训练的推理模型。该模型支持 128K token 的上下文长度。\nLlama-3.3-Nemotron-Super-49B-v1.5 是一款在模型准确度与效率之间提供出色权衡的模型。效率（吞吐量）直接转化为成本节约。通过一种新颖的神经架构搜索（NAS）方法，我们大幅降低了模型的内存占用，支持更大的工作负载，并使模型能够在高负载下装入单个 GPU（H200）。这种 NAS 方法使得可以在准确度与效率的权衡中选择所需的点。有关 NAS 方法的更多信息，请参阅这篇论文\n该模型经历了多阶段后训练过程，以增强其推理和非推理能力。这包括针对数学、代码、科学和工具调用的监督微调阶段。此外，该模型还经历了多个强化学习（RL）阶段，包括用于对话的奖励感知偏好优化（RPO）、用于推理的可验证奖励强化学习（RLVR），以及用于增强工具调用能力的迭代式直接偏好优化（DPO）。最终检查点由多个 RL 和 DPO 检查点合并得到。\n该模型属于 Llama Nemotron 系列（Collection）。你可以在这里找到该系列的其他模型：\n- Llama-3.1-Nemotron-Nano-4B-v1.1\n- Llama-3.1-Nemotron-Ultra-253B-v1\n该模型可用于商业用途。"
+    }
+  },
+  "sources": [
+    {
+      "title": "llama-3.3-nemotron-super-49b-v1.5 Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/llama-3_3-nemotron-super-49b-v1_5",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "llama-3_3-nemotron-super-49b-v1_5 Model Card (Markdown) | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/llama-3_3-nemotron-super-49b-v1_5.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

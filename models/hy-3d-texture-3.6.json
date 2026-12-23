@@ -1,0 +1,85 @@
+{
+  "id": "hy-3d-texture-3.6",
+  "object": "model",
+  "created": null,
+  "owned_by": "tencent",
+  "name": "Hy3D Texture 3.6",
+  "category": "3d",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image",
+      "3d"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 2.4,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "支持根据输入的3D 几何模型结合参考图片，智能生成细节丰富、质感细腻的高质量纹理贴图，提升3D 模型的视觉表现力与真实感。",
+    "docs": "https://cloud.tencent.com/document/product/1823/141615",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tencent",
+      "model": "hy-3d-texture-3.6",
+      "base_url": "https://tokenhub.tencentmaas.com",
+      "endpoints": {
+        "3d": "POST /v1/api/3d/submit"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Intelligently generates high-quality texture maps with rich detail and fine material feel from an input 3D geometry model combined with reference images, enhancing the visual expressiveness and realism of 3D models."
+    }
+  },
+  "sources": [
+    {
+      "title": "大模型服务平台 TokenHub Hy3D Texture 3.6 调用指南",
+      "url": "https://cloud.tencent.com/document/product/1823/141615",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "大模型服务平台 TokenHub 模型列表",
+      "url": "https://cloud.tencent.com/document/product/1823/130051",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "大模型服务平台 TokenHub 模型价格",
+      "url": "https://cloud.tencent.com/document/product/1823/130055",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

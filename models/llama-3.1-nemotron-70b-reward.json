@@ -1,0 +1,88 @@
+{
+  "id": "llama-3.1-nemotron-70b-reward",
+  "object": "model",
+  "created": 1727913600,
+  "owned_by": "nvidia",
+  "name": "Llama 3.1 Nemotron 70B Reward",
+  "category": "decision",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": 4096,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-10-03",
+    "knowledge_cutoff": null,
+    "description": "Llama-3.1-Nemotron-70B-Reward is a large language model customized by NVIDIA to predict the quality of LLM generated responses.\nThis model is ready for commercial use.",
+    "docs": "https://build.nvidia.com/nvidia/llama-3_1-nemotron-70b-reward",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-04-15",
+      "replacement": [
+        "openai/gpt-oss-120b"
+      ],
+      "source": "https://build.nvidia.com/nvidia/llama-3_1-nemotron-70b-reward"
+    }
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/llama-3.1-nemotron-70b-reward",
+      "base_url": "https://integrate.api.nvidia.com",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/llama-3.1-nemotron-70b-reward"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Llama-3.1-Nemotron-70B-Reward 是由 NVIDIA 定制的大语言模型，用于预测 LLM 生成回复的质量。\n该模型可用于商业用途。"
+    }
+  },
+  "sources": [
+    {
+      "title": "llama-3.1-nemotron-70b-reward Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/llama-3_1-nemotron-70b-reward",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "llama-3_1-nemotron-70b-reward Model Card (Markdown) | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/llama-3_1-nemotron-70b-reward.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "New Reward Model Helps Improve LLM Alignment with Human Preferences | NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/new-reward-model-helps-improve-llm-alignment-with-human-preferences/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

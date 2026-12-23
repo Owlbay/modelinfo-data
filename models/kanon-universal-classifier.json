@@ -1,0 +1,101 @@
+{
+  "id": "kanon-universal-classifier",
+  "object": "model",
+  "created": null,
+  "owned_by": "isaacus",
+  "name": "Kanon Universal Classifier",
+  "category": "decision",
+  "api": {
+    "types": [
+      "rerank"
+    ],
+    "sdk": [
+      "isaacus"
+    ]
+  },
+  "limits": {
+    "context": 512,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 1,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Our flagship universal classification model.",
+    "docs": "https://isaacus.com/docs/models/introduction#universal-classification",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "isaacus",
+      "model": "kanon-universal-classifier",
+      "base_url": "https://api.isaacus.com/v1",
+      "endpoints": {
+        "rerank": "POST /rerankings"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "我们的旗舰通用分类模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models | Isaacus Docs",
+      "url": "https://isaacus.com/docs/models/introduction#universal-classification",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Isaacus",
+      "url": "https://isaacus.com/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Reranking API reference | Isaacus Docs",
+      "url": "https://isaacus.com/docs/api-reference/rerankings/reranking",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Universal classification（POST /classifications/universal） API reference | Isaacus Docs",
+      "url": "https://isaacus.com/docs/api-reference/classifications/universal-classification",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Making requests（base URL、端点与 SDK） | Isaacus Docs",
+      "url": "https://isaacus.com/docs/api-reference/making-requests",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Universal classification（可用于分类与重排端点） | Isaacus Docs",
+      "url": "https://isaacus.com/docs/capabilities/universal-classification",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

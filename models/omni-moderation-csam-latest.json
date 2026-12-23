@@ -1,0 +1,91 @@
+{
+  "id": "omni-moderation-csam-latest",
+  "object": "model",
+  "created": 1794787200,
+  "owned_by": "openai",
+  "name": "OpenAI CSAM Image Classifier",
+  "category": "moderation",
+  "api": {
+    "types": [
+      "moderation"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": 0,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-16",
+    "knowledge_cutoff": null,
+    "description": "The OpenAI CSAM Image Classifier helps reviewers prioritize images that may contain child sexual abuse material (CSAM), including AI-generated material.\nThe classifier is available to approved organizations at no cost. Apply for access.\nThe classifier takes one image as input and returns signals for two categories: potential CSAM and potential AI-generated CSAM. To use the classifier, set the model to omni-moderation-csam-latest.",
+    "docs": "https://developers.openai.com/api/docs/guides/csam-classifier",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "openai",
+      "model": "omni-moderation-csam-latest",
+      "base_url": "https://api.openai.com",
+      "endpoints": {
+        "moderation": "POST /v1/moderations"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "OpenAI CSAM 图像分类器帮助审核人员优先处理可能包含儿童性虐待材料（CSAM）的图像，包括 AI 生成的材料。\n该分类器免费提供给经批准的组织。申请访问权限。\n该分类器接受一张图像作为输入，并返回两个类别的信号：潜在 CSAM 和潜在的 AI 生成 CSAM。要使用该分类器，请将模型设置为 omni-moderation-csam-latest。"
+    }
+  },
+  "sources": [
+    {
+      "title": "CSAM classifier | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/guides/csam-classifier",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create moderation | OpenAI API Reference",
+      "url": "https://developers.openai.com/api/reference/resources/moderations/methods/create",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Batch API（不支持 omni-moderation-csam-latest）| OpenAI API",
+      "url": "https://developers.openai.com/api/docs/guides/batch",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

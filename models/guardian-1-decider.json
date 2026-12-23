@@ -1,0 +1,100 @@
+{
+  "id": "guardian-1-decider",
+  "object": "model",
+  "created": 1797292800,
+  "owned_by": "perplexity",
+  "name": "Guardian 1 Decider",
+  "category": "moderation",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": [
+      "@perplexity-ai/perplexity_ai",
+      "perplexityai"
+    ]
+  },
+  "limits": {
+    "context": 262144,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.02,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "batch",
+    "web_search"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-15",
+    "knowledge_cutoff": null,
+    "description": "Guardian 1 Decider is a decision model for cybersecurity. You send a log, an agent session, or other content as `state` and ask a yes/no question about it in plain English. The model returns the probability that the answer is yes. Your code compares that probability to a threshold and acts on the result.\nThe question is your policy. To change the policy, change the question text. You do not retrain a classifier.",
+    "docs": "https://docs.perplexity.ai/docs/decisions/guardian",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "perplexity",
+      "model": "guardian-1-decider",
+      "base_url": "https://api.perplexity.ai",
+      "endpoints": {
+        "systemone": "POST /v1/decisions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "guardian-decider-latest",
+    "perplexity/guardian-1-decider",
+    "perplexity/guardian-decider-latest"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Guardian 1 Decider 是面向网络安全的决策模型。你把日志、智能体会话或其他内容作为 `state` 发送，并用平实的英语就其提出一个是非问题。模型返回答案为“是”的概率。你的代码将该概率与阈值比较，并据此采取行动。\n问题就是你的策略。要更改策略，只需更改问题文本，无需重新训练分类器。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Guardian | Perplexity Docs",
+      "url": "https://docs.perplexity.ai/docs/decisions/guardian",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Perplexity Docs（Decisions API Pricing：guardian-1-decider）",
+      "url": "https://docs.perplexity.ai/docs/getting-started/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Answer questions | Perplexity API Reference（POST /v1/decisions，可用模型名与图像输入）",
+      "url": "https://docs.perplexity.ai/api-reference/decisions-post",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Perplexity Docs（As of December 15, 2026）",
+      "url": "https://docs.perplexity.ai/docs/resources/changelog.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

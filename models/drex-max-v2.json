@@ -1,0 +1,141 @@
+{
+  "id": "drex-max-v2",
+  "object": "model",
+  "created": 1796947200,
+  "owned_by": "nace-ai",
+  "name": "Drex Max v2",
+  "category": "decision",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": [
+      "nace-sdk",
+      "@typesafe-ai/sdk",
+      "typesafe-sdk",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 262144,
+    "input": 262144,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.04,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "batch",
+    "computer_use"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-11",
+    "knowledge_cutoff": null,
+    "description": "Drex Max is a multimodal decision model and the most accurate Drex: it reads text and images, including financial documents. It takes the same request as every other model on POST /v1/systemone and returns the same answer format.",
+    "docs": "https://console.nace.ai/docs/drex/guides/drex-max",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "nace-ai",
+      "model": "drex-max-v2",
+      "base_url": "https://console.nace.ai",
+      "endpoints": {
+        "systemone": "POST /v1/systemone"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "drex-latest",
+    "nacedm-latest"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Drex Max 是一款多模态决策模型，也是最准确的 Drex：它读取文本和图像，包括财务文档。它与 POST /v1/systemone 上的其他所有模型接受相同的请求，并返回相同的答案格式。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Drex Max | Drex Docs（Drex Max v2 的介绍、$0.04 每百万输入 token、限制与图像输入）",
+      "url": "https://console.nace.ai/docs/drex/guides/drex-max",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Drex Docs（模型 ID、发布日、价格、输入上限，以及已停用模型的停用日期与接替模型 drex-max-v2）",
+      "url": "https://console.nace.ai/docs/drex/reference/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "List models | Drex API Reference（各模型 ID 的 release_date 与停用日期）",
+      "url": "https://console.nace.ai/docs/drex/api-reference/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Limits | Drex Docs（drex-max-v2 整个请求的输入上限 262,144 token；TypeSafe SDK 可直接使用）",
+      "url": "https://console.nace.ai/docs/drex/reference/limits",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Drex Docs（drex-max-v2 每百万输入 token $0.04，输出 token 不计费）",
+      "url": "https://console.nace.ai/docs/drex/reference/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Drex Max v2: our strongest decision model（2026-12-11 发布，每个请求上下文 262,144 token）",
+      "url": "https://www.nace.ai/blog/drex-max-v2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Batches | Drex Docs（POST /v1/batches，解析到 drex-max-v2）",
+      "url": "https://console.nace.ai/docs/drex/guides/batches",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI-compatible decisions | Drex Docs（可用 openai SDK 调用；没有推理 token）",
+      "url": "https://console.nace.ai/docs/drex/guides/openai-compatible-decisions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Evaluate questions (OpenAI Decisions format) | Drex API Reference（reasoning_tokens 恒为 0：Drex has no reasoning tokens）",
+      "url": "https://console.nace.ai/docs/drex/api-reference/decisions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Evaluate questions | Drex API Reference（POST /v1/systemone）",
+      "url": "https://console.nace.ai/docs/drex/api-reference/systemone",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK | Nace Docs（nace-sdk）",
+      "url": "https://console.nace.ai/docs/developer-tools/python",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Drex for browser use: every click is one decision | Nace.AI",
+      "url": "https://www.nace.ai/drex/browser-use",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

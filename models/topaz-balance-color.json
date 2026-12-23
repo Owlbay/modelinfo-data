@@ -1,0 +1,80 @@
+{
+  "id": "topaz-balance-color",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Balance Color",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Balance Color automatically corrects color casts and white balance problems to produce natural, consistent color across a wide range of images. It neutralizes tints from mixed or artificial lighting without manual grading, and keeps skin tones and neutrals where they should be.\nIt's a fast, reliable first step for any pipeline where images arrive with unpredictable color.",
+    "docs": "https://developer.topazlabs.com/image-models/color-and-lighting/balance-color",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "White Balance",
+      "base_url": "https://api.topazlabs.com/image/v1",
+      "endpoints": {
+        "images": "POST /lighting/async"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Balance Color 可自动校正偏色和白平衡问题，在各种各样的图像上生成自然、一致的色彩。它无需手动调色即可中和混合光源或人造光源造成的色偏，并让肤色和中性色保持应有的样子。\n对于任何会收到色彩不可预测的图像的处理流程，它都是快速、可靠的第一步。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Balance Color | Developer Documentation",
+      "url": "https://developer.topazlabs.com/image-models/color-and-lighting/balance-color",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/image",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

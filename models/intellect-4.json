@@ -1,0 +1,105 @@
+{
+  "id": "intellect-4",
+  "object": "model",
+  "created": 1797552000,
+  "owned_by": "prime-intellect",
+  "name": "INTELLECT-4",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 1048576,
+    "input": null,
+    "output": 131072
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "high",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.1,
+      "output": 0.4,
+      "cache_read": 0.01,
+      "cache_write": 0.1
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-18",
+    "knowledge_cutoff": null,
+    "description": "Today we're releasing INTELLECT-4, a 284B-parameter Mixture-of-Experts model with 13B active parameters and a 1M-token context window, trained natively as a recursive language model (RLM), to handle long-running agentic work.",
+    "docs": "https://www.primeintellect.ai/blog/intellect-4",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "prime-intellect",
+      "model": "PrimeIntellect/INTELLECT-4",
+      "base_url": "https://api.pinference.ai/api/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": "reasoning_effort"
+    }
+  ],
+  "aliases": [
+    "PrimeIntellect/INTELLECT-4"
+  ],
+  "translations": {
+    "zh": {
+      "description": "今天我们发布 INTELLECT-4：一款 284B 参数的混合专家模型，激活参数 13B，上下文窗口 1M token，原生训练为递归语言模型（RLM），用于处理长时间运行的智能体工作。"
+    }
+  },
+  "sources": [
+    {
+      "title": "INTELLECT-4 | Prime Intellect Blog",
+      "url": "https://www.primeintellect.ai/blog/intellect-4",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "List models | Prime Inference API",
+      "url": "https://api.pinference.ai/api/v1/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat Completions API | Prime Intellect Docs",
+      "url": "https://docs.primeintellect.ai/api-reference/inference-chat-completions.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Prime Inference | Prime Intellect Docs",
+      "url": "https://docs.primeintellect.ai/inference/overview.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "PrimeIntellect/INTELLECT-4 | Hugging Face",
+      "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

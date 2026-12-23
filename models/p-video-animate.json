@@ -1,0 +1,92 @@
+{
+  "id": "p-video-animate",
+  "object": "model",
+  "created": null,
+  "owned_by": "pruna",
+  "name": "P-Video-Animate",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "video",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.03,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "p-video-animate takes a source RGB video and a subject reference image, then animates the referenced subject using the motion and audio from the source video.",
+    "docs": "https://docs.api.pruna.ai/guides/models/p-video-animate",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pruna",
+      "model": "p-video-animate",
+      "base_url": "https://api.pruna.ai/v1",
+      "endpoints": {
+        "video": "POST /predictions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "p-video-animate 接收一段源 RGB 视频和一张主体参考图像，然后使用源视频中的动作和音频让所参考的主体动起来。"
+    }
+  },
+  "sources": [
+    {
+      "title": "p-video-animate | Developer Portal",
+      "url": "https://docs.api.pruna.ai/guides/models/p-video-animate",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Available Models | Developer Portal",
+      "url": "https://docs.api.pruna.ai/guides/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "P-Video-Animate Model - Pruna AI",
+      "url": "https://www.pruna.ai/p-video-animate",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing - Pruna AI",
+      "url": "https://www.pruna.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

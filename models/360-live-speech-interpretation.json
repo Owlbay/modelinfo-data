@@ -1,0 +1,81 @@
+{
+  "id": "360-live-speech-interpretation",
+  "object": "model",
+  "created": 1787788800,
+  "owned_by": "qihoo360",
+  "name": "360/live-speech-interpretation",
+  "category": "translation",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "input": 0,
+      "output": 0.00138889,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-08-27",
+    "knowledge_cutoff": null,
+    "description": "360自研大模型实时语音同传服务，支持流式语音识别、实时文本翻译与语音合成，实现“边说话边翻译、边翻译边播报”的效果。支持复杂场景下的高精度语音识别与低延迟翻译，支持中英双语及中英混说，精准处理长句、口语及专业术语，适用于跨语言会议、在线会议、直播及多语言交流等场景。",
+    "docs": "https://ai.360.com/open/zh/models/360/live-speech-interpretation",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "qihoo360",
+      "model": "360/live-speech-interpretation",
+      "base_url": "https://api.360.cn/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "360/live-speech-interpretation"
+  ],
+  "translations": {
+    "en": {
+      "description": "A real-time simultaneous speech interpretation service built on 360's self-developed large model. It supports streaming speech recognition, real-time text translation and speech synthesis, translating while the speaker talks and reading the translation aloud as it is produced. It supports high-accuracy speech recognition and low-latency translation in complex scenarios, supports both Chinese and English as well as mixed Chinese-English speech, and accurately handles long sentences, colloquial speech and technical terms. It is suited to cross-language meetings, online meetings, live streaming, multilingual exchange and similar scenarios."
+    }
+  },
+  "sources": [
+    {
+      "title": "360/live-speech-interpretation_360智脑开放平台",
+      "url": "https://ai.360.com/open/zh/models/360/live-speech-interpretation",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

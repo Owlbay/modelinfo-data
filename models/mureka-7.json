@@ -1,0 +1,138 @@
+{
+  "id": "mureka-7",
+  "object": "model",
+  "created": 1753747200,
+  "owned_by": "skywork",
+  "name": "Mureka V7",
+  "category": "music",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 0.03,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 0.25,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-07-29",
+    "knowledge_cutoff": null,
+    "description": "V7 and V7.5 continued to refine MusiCoT in multi-scale and multi-dimensional ways, covering harmony, melody, and structure. Preference alignment and reinforcement learning were also used to improve stability and usability.",
+    "docs": "https://www.mureka.ai/blog_en/what-is-mureka.html",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "mureka-7.5"
+      ],
+      "source": "https://platform.mureka.ai/docs/en/changelog.html"
+    }
+  },
+  "providers": [
+    {
+      "id": "mureka",
+      "model": "mureka-7",
+      "base_url": "https://api.mureka.ai",
+      "endpoints": {
+        "audio": "POST /v1/song/generate"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "mureka",
+      "model": "mureka-7",
+      "base_url": "https://api.mureka.cn",
+      "endpoints": {
+        "audio": "POST /v1/song/generate"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "CNY",
+          "unit": "request",
+          "input": null,
+          "output": 0.25,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "V7 和 V7.5 继续以多尺度、多维度的方式打磨 MusiCoT，覆盖和声、旋律与结构；同时还采用偏好对齐与强化学习来提升稳定性和可用性。"
+    }
+  },
+  "sources": [
+    {
+      "title": "What is Mureka? | Mureka",
+      "url": "https://www.mureka.ai/blog_en/what-is-mureka.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Mureka API Platform",
+      "url": "https://platform.mureka.ai/docs/en/changelog.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档 Mureka API 定价页数据（原网址 https://platform.mureka.ai/static/js/pricing-Cy864B8n.js，2025-09-24，含 V6、V7、O1 的美元与人民币单价）",
+      "url": "https://web.archive.org/web/20250924062416/https://platform.mureka.ai/static/js/pricing-Cy864B8n.js",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Lyrics to song | Mureka API Platform（API 参考，现行 model 枚举已不含该模型）",
+      "url": "https://platform.mureka.ai/docs/api/operations/post-v1-song-generate.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Quickstart | Mureka API Platform",
+      "url": "https://platform.mureka.ai/docs/en/quickstart.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "快速入门 | Mureka API Platform（国内站）",
+      "url": "https://platform.mureka.cn/docs/cn/quickstart.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "更新日志 | Mureka API Platform（国内站）",
+      "url": "https://platform.mureka.cn/docs/cn/changelog.html",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

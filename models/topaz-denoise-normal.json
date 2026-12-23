@@ -1,0 +1,87 @@
+{
+  "id": "topaz-denoise-normal",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Denoise Normal",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Denoise Normal is a general-purpose noise reduction model for everyday images with low to medium noise from low light or compression. It removes noise while preserving fine detail and natural texture, without over-processing.\nIt was designed as the starting point for denoising non-RAW images. For new integrations, use Denoise Max, which removes noise with fewer artifacts and sharpens soft areas automatically.",
+    "docs": "https://developer.topazlabs.com/image-models/denoising/denoise-normal",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-10-29",
+      "replacement": [
+        "topaz-denoise-max"
+      ],
+      "source": "https://developer.topazlabs.com/resources/model-deprecations"
+    }
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "Normal",
+      "base_url": "https://api.topazlabs.com/image/v1",
+      "endpoints": {
+        "images": "POST /denoise/async"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Denoise Normal 是一款通用降噪模型，适用于因低光或压缩而带有低到中等噪点的日常图像。它在去除噪点的同时保留精细细节和自然纹理，不会过度处理。\n它的设计定位是为非 RAW 图像降噪的起点。新的集成请使用 Denoise Max，它去除噪点时产生的伪影更少，并会自动锐化偏软的区域。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Denoise Normal | Developer Documentation",
+      "url": "https://developer.topazlabs.com/image-models/denoising/denoise-normal",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/image",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

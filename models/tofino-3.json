@@ -1,0 +1,119 @@
+{
+  "id": "tofino-3",
+  "object": "model",
+  "created": 1787184000,
+  "owned_by": "augure",
+  "name": "Tofino 3",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 256000,
+    "input": null,
+    "output": 16384
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "document"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CAD",
+      "unit": "1M_tokens",
+      "input": 0.6,
+      "output": 2,
+      "cache_read": 0.6,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-08-20",
+    "knowledge_cutoff": null,
+    "description": "Our everyday model. Bilingual, low-latency, tuned for drafting, summarization, translation, and quick answers. Free on every plan.",
+    "docs": "https://augureai.ca/models/tofino-3",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "augure",
+      "model": "tofino-3",
+      "base_url": "https://api.augureai.ca/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "我们的日常模型。双语、低延迟，针对起草、摘要、翻译和快速回答进行了调优。所有套餐均可免费使用。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Tofino 3 | Augure",
+      "url": "https://augureai.ca/models/tofino-3",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models and lifecycle | Augure Docs",
+      "url": "https://augureai.ca/docs/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Augure API reference | Augure Docs",
+      "url": "https://augureai.ca/docs/api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI-compatible API hosted in Canada | Augure Docs",
+      "url": "https://augureai.ca/docs/openai-compatible",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Developer API（含价格） | Augure",
+      "url": "https://augureai.ca/developers",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Augure Docs",
+      "url": "https://augureai.ca/docs/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Use Augure with LlamaIndex（写明 256K 对应 context_window 256000） | Augure Docs",
+      "url": "https://augureai.ca/docs/integrations/llamaindex",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Use Augure with the Vercel AI SDK | Augure Docs",
+      "url": "https://augureai.ca/docs/integrations/vercel-ai-sdk",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "wand-vega-image-flash",
+  "object": "model",
+  "created": null,
+  "owned_by": "tencent",
+  "name": "WAND-Vega-Image-1.0-Flash",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.0358,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "image",
+      "input": null,
+      "output": 0.267,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "WAND-Vega-Image-1.0-Flash 生图模型，生成速度与画面质量均衡，适合短视频封面、社交媒体配图、营销物料等日常创作场景，兼顾效率与效果。",
+    "docs": "https://cloud.tencent.com/document/product/1823/137203",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tencent",
+      "model": "wand-vega-image-flash",
+      "base_url": "https://tokenhub.tencentmaas.com",
+      "endpoints": {
+        "images": "POST /v1/wand/vega-images/generations"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "WAND-Vega-Image-1.0-Flash image generation model: it balances generation speed and image quality, and suits everyday creative scenarios such as short-video covers, social media images and marketing materials, delivering both efficiency and results."
+    }
+  },
+  "sources": [
+    {
+      "title": "WAND 生图调用指南 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/137203",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型列表 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/130051",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型价格 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/130055",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Model pricing | Tencent Cloud TokenHub（原网址 https://www.tencentcloud.com/document/product/1300/78937，页面更新于 2026-12-21）",
+      "url": "https://web.archive.org/web/20261222014936/https://www.tencentcloud.com/document/product/1300/78937",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

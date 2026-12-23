@@ -1,0 +1,117 @@
+{
+  "id": "anam-cara-4.1-express",
+  "object": "model",
+  "created": 1792454400,
+  "owned_by": "anam",
+  "name": "Cara-4.1 Express",
+  "category": "video",
+  "api": {
+    "types": [
+      "realtime",
+      "video"
+    ],
+    "sdk": [
+      "@anam-ai/js-sdk",
+      "anam"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "video",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-20",
+    "knowledge_cutoff": null,
+    "description": "A real-time avatar model that animates more expressively, with closer lip sync. In a blind study, at least 51 of 60 raters scored Anam above each of HeyGen, Tavus and LemonSlice.\n\nGive the avatar a performance style such as \"lively, with energetic head nodding and smiling\" with Director Notes, and its expressions follow that direction while it speaks and while it listens. Anam recommends it for new integrations, and existing ones can stay on Cara 4.",
+    "docs": "https://anam.ai/changelog/cara-4-1-express",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "anam",
+      "model": "cara-4.1-express",
+      "base_url": "https://api.anam.ai/v1",
+      "endpoints": {
+        "realtime": "POST /auth/session-token",
+        "video": "POST /avatar-videos"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "一款实时数字人形象模型，动画更富表现力，口型同步更贴合。在一项盲测研究中，60 名评分者中至少有 51 名给 Anam 的评分高于 HeyGen、Tavus 和 LemonSlice 中的每一家。\n\n通过 Director Notes 为数字人设定表演风格，例如“活泼，伴有充满活力的点头和微笑”，它在说话和倾听时的表情都会遵循这一指示。Anam 推荐新集成使用该模型，现有集成可以继续使用 Cara 4。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Cara-4.1 Express: more expressive avatars with closer lip sync, on every plan | Anam",
+      "url": "https://anam.ai/changelog/cara-4-1-express",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Choose an Anam Avatar Model | Anam Docs",
+      "url": "https://anam.ai/docs/introduction/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "create session token | Anam API reference",
+      "url": "https://anam.ai/docs/api-reference/sessions/create-session-token",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Anam Documentation",
+      "url": "https://anam.ai/docs/introduction/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Install the Anam Python SDK",
+      "url": "https://anam.ai/docs/python-sdk/installation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Cara-4.1 Express | Anam",
+      "url": "https://anam.ai/cara-4-1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Anam Pricing - Real-Time AI Avatar API Plans",
+      "url": "https://anam.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Generate avatar videos | Anam Docs",
+      "url": "https://anam.ai/docs/avatar-videos/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "create avatar video | Anam API reference",
+      "url": "https://anam.ai/docs/api-reference/avatar-videos/create-an-avatar-video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Director Notes | Anam Docs",
+      "url": "https://anam.ai/docs/personas/director-notes",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "moss-live-1.1",
+  "object": "model",
+  "created": 1797206400,
+  "owned_by": "mosi",
+  "name": "MOSS-Live-1.1",
+  "category": "speech",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "@mossai/mosslive"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio",
+      "video"
+    ],
+    "output": [
+      "audio",
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "minute",
+      "input": 0.25,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming",
+    "web_search",
+    "voice_cloning",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-14",
+    "knowledge_cutoff": null,
+    "description": "面向实时语音助手、视频问答和屏幕协作。",
+    "docs": "https://platform.moss.cn/docs/models/moss-live-1.1",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "mosi",
+      "model": "moss-live-1.1",
+      "base_url": "wss://api.mosi.cn",
+      "endpoints": {
+        "realtime": "WS /v1/realtime"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "mosi",
+      "model": "moss-live-1.1",
+      "base_url": "https://api.mosi.cn",
+      "endpoints": {
+        "realtime": "POST /v1/realtime/rtc/grants"
+      },
+      "reasoning_param": null,
+      "modalities": {
+        "input": [
+          "audio"
+        ],
+        "output": [
+          "audio",
+          "text"
+        ]
+      }
+    }
+  ],
+  "aliases": [
+    "moss-live-1.1-2026-12-03",
+    "moss-live-1.0"
+  ],
+  "translations": {
+    "en": {
+      "description": "Built for realtime voice assistants, video Q&A, and screen collaboration."
+    }
+  },
+  "sources": [
+    {
+      "title": "MOSS-Live-1.1 - MOSS API",
+      "url": "https://platform.moss.cn/docs/models/moss-live-1.1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "创建实时对话（WebSocket） - MOSS API",
+      "url": "https://platform.moss.cn/docs/reference/moss-live",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "创建实时语音对话（WebRTC） - MOSS API",
+      "url": "https://platform.moss.cn/docs/reference/moss-live-webrtc",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "价格 - MOSS API",
+      "url": "https://platform.moss.cn/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型 - MOSS API",
+      "url": "https://platform.moss.cn/docs/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "不抢话、更懂交流节奏：MOSS-Live 多项交互指标跑赢 GPT、豆包，迎来 1.1 升级 - 模思智能",
+      "url": "https://www.moss.cn/blog/moss-live-1-1-upgrade-outperforms-gpt-doubao-interaction",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "MOSS-Live-1.1 - MOSS API（英文版）",
+      "url": "https://platform.moss.cn/en/docs/models/moss-live-1.1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "联网搜索（WebSearch）- MOSS API",
+      "url": "https://platform.moss.cn/docs/tools/websearch",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

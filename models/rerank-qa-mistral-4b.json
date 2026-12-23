@@ -1,0 +1,81 @@
+{
+  "id": "rerank-qa-mistral-4b",
+  "object": "model",
+  "created": null,
+  "owned_by": "nvidia",
+  "name": "Rerank QA Mistral 4B",
+  "category": "rerank",
+  "api": {
+    "types": [
+      "rerank"
+    ],
+    "sdk": [
+      "langchain-nvidia-ai-endpoints"
+    ]
+  },
+  "limits": {
+    "context": 8192,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "The NVIDIA Retrieval QA Ranking Models is a model optimized for providing a probability score that a given passage contains the information to answer a question. The ranking model is a component in a text retrieval system to improve the overall accuracy. A text retrieval system often uses an embedding model (dense) or lexical search (sparse) index to return relevant text passages given the input. A ranking model can be used to rerank the potential candidate into a final order. Ranking model has the query-passage pairs as an input and therefore, can process cross attention between the words. It would not be feasible to apply a Ranking model on all documents in the knowledge base, therefore, ranking models are often deployed in combination with embedding models.\nNVIDIA Retrieval QA Ranking Model is a part of NVIDIA NeMo Retriever, which provides state-of-the-art, commercially-ready models and microservices, optimized for the lowest latency and highest throughput. It features a production-ready information retrieval pipeline with enterprise support. The models that form the core of this solution have been trained using responsibly selected, auditable data sources. With multiple pre-trained models available as starting points, developers can also readily customize them for their domain-specific use cases, such as Information Technology, Human Resource help assistants, and Research & Development research assistants.",
+    "docs": "https://build.nvidia.com/nvidia/rerank-qa-mistral-4b",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-08-24",
+      "replacement": [
+        "nemotron-3.5-rerank-8b"
+      ],
+      "source": "https://build.nvidia.com/nvidia/rerank-qa-mistral-4b"
+    }
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/rerank-qa-mistral-4b",
+      "base_url": "https://ai.api.nvidia.com",
+      "endpoints": {
+        "rerank": "POST /v1/retrieval/nvidia/reranking"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/rerank-qa-mistral-4b"
+  ],
+  "translations": {
+    "zh": {
+      "description": "NVIDIA Retrieval QA Ranking Models 是一款经过优化的模型，提供一个概率分数，表示给定段落包含回答某个问题所需信息的概率。排序模型是文本检索系统中用于提升整体准确度的组件。文本检索系统通常使用嵌入模型（稠密）或词法搜索（稀疏）索引，根据输入返回相关的文本段落。排序模型可用于将潜在候选重新排列为最终顺序。排序模型以查询-段落对作为输入，因此能够处理词与词之间的交叉注意力。对知识库中的所有文档应用排序模型并不可行，因此排序模型通常与嵌入模型结合部署。\nNVIDIA Retrieval QA Ranking Model 是 NVIDIA NeMo Retriever 的一部分，后者提供最先进的、可商用的模型和微服务，并针对最低延迟和最高吞吐量进行了优化。它提供具备企业级支持、可用于生产的信息检索流水线。构成该方案核心的模型使用经过负责任筛选、可审计的数据源训练。有多个预训练模型可作为起点，开发者还可以方便地针对特定领域的用例进行定制，例如信息技术、人力资源帮助助手和研发研究助手。"
+    }
+  },
+  "sources": [
+    {
+      "title": "rerank-qa-mistral-4b Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/rerank-qa-mistral-4b",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "rerank-qa-mistral-4b Model Card（Markdown）| NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/rerank-qa-mistral-4b.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

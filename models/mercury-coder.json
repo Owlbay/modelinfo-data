@@ -1,0 +1,134 @@
+{
+  "id": "mercury-coder",
+  "object": "model",
+  "created": 1740528000,
+  "owned_by": "inception",
+  "name": "Mercury Coder",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat",
+      "completions"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 128000,
+    "input": null,
+    "output": 16384
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.25,
+      "output": 1,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-02-26",
+    "knowledge_cutoff": null,
+    "description": "Mercury Coder is a dLLM specifically optimized for code generation. When evaluated on standard coding benchmarks, Mercury Coder achieves excellent quality across numerous benchmarks, often surpassing the performance of speed-optimized autoregressive models like GPT-4o Mini and Claude 3.5 Haiku while being up to 10x faster.",
+    "docs": "https://www.inceptionlabs.ai/blog/introducing-mercury",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "inception",
+      "model": "mercury-coder",
+      "base_url": "https://api.inceptionlabs.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "completions": "POST /fim/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "mercury-coder-small"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Mercury Coder 是一款专门针对代码生成优化的 dLLM。在标准编程基准测试中，Mercury Coder 在众多基准上取得出色的质量，往往超过 GPT-4o Mini 和 Claude 3.5 Haiku 等速度优化的自回归模型，同时速度最高快 10 倍。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Introducing Mercury, the World’s First Commercial-Scale Diffusion Large Language Model | Inception",
+      "url": "https://www.inceptionlabs.ai/blog/introducing-mercury",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Introducing Mercury, the World’s First Commercial-Scale Diffusion Large Language Model | Inception（2025-10-12，页面标注 Feb 26, 2025）",
+      "url": "https://web.archive.org/web/20251012173728id_/https://www.inceptionlabs.ai/blog/introducing-mercury",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Models, Endpoints, and Pricing | Inception Platform（2026-01-16）",
+      "url": "https://web.archive.org/web/20260116115743id_/https://docs.inceptionlabs.ai/get-started/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Models, Endpoints, and Pricing | Inception Platform（2025-11-03，Tool Calling、Structured Outputs）",
+      "url": "https://web.archive.org/web/20251103234632id_/https://docs.inceptionlabs.ai/get-started/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "A Midsummer Day's Update | Inception（128K 上下文、tool calling、structured output）",
+      "url": "https://www.inceptionlabs.ai/blog/midsummer-update",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Documentation | Inception Platform（2025-08-03，OpenAI Client，示例模型 mercury、mercury-coder，Structured Outputs）",
+      "url": "https://web.archive.org/web/20250803090822id_/https://platform.inceptionlabs.ai/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Inception Docs（现行列表已无该模型）",
+      "url": "https://docs.inceptionlabs.ai/get-started/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "List available models | Inception API（现行列表已无该模型）",
+      "url": "https://api.inceptionlabs.ai/v1/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing the Inception API | Inception（首发时的 API 模型 ID 为 mercury-coder-small）",
+      "url": "https://www.inceptionlabs.ai/blog/introducing-inception-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Documentation | Mercury Platform（2025-04-25，示例模型 mercury-coder-small）",
+      "url": "https://web.archive.org/web/20250425012310id_/https://platform.inceptionlabs.ai/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Models | Inception Chat（2025-08-04，ID lambda.mercury-coder-small 的名称为 Mercury Coder）",
+      "url": "https://web.archive.org/web/20250804114808id_/https://chat.inceptionlabs.ai/api/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

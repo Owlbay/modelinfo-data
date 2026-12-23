@@ -1,0 +1,123 @@
+{
+  "id": "drex-v1.0",
+  "object": "model",
+  "created": 1790208000,
+  "owned_by": "nace-ai",
+  "name": "Drex 1.0",
+  "category": "decision",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": [
+      "nace-sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": 32768,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.04,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-09-24",
+    "knowledge_cutoff": null,
+    "description": "Today we are releasing Drex by Nace.AI. It does not write. You give it a state and a set of typed questions, and one forward pass returns a probability for every option you supplied. There is no token stream, no chain of thought, and no JSON to repair. It cannot invent an option you did not give it, because it never generates anything at all.",
+    "docs": "https://www.nace.ai/blog/introducing-drex",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-10-21",
+      "replacement": [
+        "drex-max-v2"
+      ],
+      "source": "https://console.nace.ai/docs/drex/reference/models"
+    }
+  },
+  "providers": [
+    {
+      "id": "nace-ai",
+      "model": "drex-v1.0",
+      "base_url": "https://console.nace.ai",
+      "endpoints": {
+        "systemone": "POST /v1/systemone"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "今天我们发布 Nace.AI 的 Drex。它不写作。你给它一个状态和一组带类型的问题，一次前向传播就会为你提供的每个选项返回概率。没有 token 流，没有思维链，也没有需要修复的 JSON。它无法凭空造出你没有给它的选项，因为它根本不生成任何内容。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Introducing Drex, a small model that decides instead of writing（2026-09-24 发布首个 Drex；无 token 流、无思维链）",
+      "url": "https://www.nace.ai/blog/introducing-drex",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Drex Docs（模型 ID、发布日、价格、输入上限，以及已停用模型的停用日期与接替模型 drex-max-v2）",
+      "url": "https://console.nace.ai/docs/drex/reference/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "List models | Drex API Reference（各模型 ID 的 release_date 与停用日期）",
+      "url": "https://console.nace.ai/docs/drex/api-reference/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Drex Docs（存档 2026-10-19：drex-v1.0 $0.04、drex-v1.5 $0.05、drex-v2.0 $0.06，状态与输入上限；原网址 https://console.nace.ai/docs/drex/reference/models）",
+      "url": "https://web.archive.org/web/20261019221307/https://console.nace.ai/docs/drex/reference/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Limits | Drex Docs（存档 2026-10-19：各模型的状态上限与单题输入上限；原网址 https://console.nace.ai/docs/drex/reference/limits）",
+      "url": "https://web.archive.org/web/20261019214403/https://console.nace.ai/docs/drex/reference/limits",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Drex Max | Drex Docs（存档 2026-10-19：当时只有 Drex Max 能读取图像；原网址 https://console.nace.ai/docs/drex/guides/drex-max）",
+      "url": "https://web.archive.org/web/20261019182625/https://console.nace.ai/docs/drex/guides/drex-max",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Drex, a small model that decides（存档 2026-09-25：首发模型标为 Drex 1.0；原网址 https://www.nace.ai/drex）",
+      "url": "https://web.archive.org/web/20260925191118/https://www.nace.ai/drex",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Evaluate questions | Drex API Reference（POST /v1/systemone）",
+      "url": "https://console.nace.ai/docs/drex/api-reference/systemone",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK | Nace Docs（nace-sdk）",
+      "url": "https://console.nace.ai/docs/developer-tools/python",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

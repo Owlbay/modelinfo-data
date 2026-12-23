@@ -1,0 +1,94 @@
+{
+  "id": "stable-diffusion-v1-6",
+  "object": "model",
+  "created": 1699574400,
+  "owned_by": "stability",
+  "name": "Stable Diffusion 1.6",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.009,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "editing"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2023-11-10",
+    "knowledge_cutoff": null,
+    "description": "This model is designed to be a higher quality, more cost-effective alternative to stable-diffusion-v1-5 and is ideal for users who are looking to replace it in their workflows. stable-diffusion-v1-6 has been optimized to provide higher quality 512px generations when compared to stable-diffusion-v1-5.",
+    "docs": "https://docs.stability.ai/release-notes",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2025-07-24",
+      "replacement": [
+        "stable-diffusion-xl-1024-v1-0"
+      ],
+      "source": "https://docs.stability.ai/release-notes"
+    }
+  },
+  "providers": [
+    {
+      "id": "stability",
+      "model": "stable-diffusion-v1-6",
+      "base_url": "https://api.stability.ai",
+      "endpoints": {
+        "images": "POST /v1/generation/{engine_id}/text-to-image"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "该模型旨在成为 stable-diffusion-v1-5 的更高质量、更具性价比的替代品，非常适合希望在工作流中替换它的用户。与 stable-diffusion-v1-5 相比，stable-diffusion-v1-6 经过优化，可提供更高质量的 512px 生成结果。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Release Notes - Stability AI API Platform",
+      "url": "https://docs.stability.ai/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Stable Point Aware 3D - Stability AI API Platform（https://docs.stability.ai/api-reference/3d/stable-point-aware-3d）",
+      "url": "https://web.archive.org/web/20261211012856/https://docs.stability.ai/api-reference/3d/stable-point-aware-3d",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Stability AI Platform 价格页与 API 参考脚本（platform.stability.ai/pricing、/docs/api-reference，2025-07-11）",
+      "url": "https://web.archive.org/web/20250711034703jm_/https://platform.stability.ai/assets/index-200c6f9c.js",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

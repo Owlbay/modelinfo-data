@@ -1,0 +1,120 @@
+{
+  "id": "trinity-large-preview",
+  "object": "model",
+  "created": 1769472000,
+  "owned_by": "arcee",
+  "name": "Trinity-Large-Preview",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.45,
+      "output": 0.15,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-01-27",
+    "knowledge_cutoff": "2024",
+    "description": "Trinity Large (Preview) is a 400B-parameter (13B active) sparse mixture-of-experts language model, engineered to scale model capacity while maintaining inference efficiency over long contexts, with strong performance in reasoning-heavy workloads including math, coding-related tasks, and multi-step agent workflows.",
+    "docs": "https://docs.arcee.ai/arcee-language-models/trinity-family/trinity-large-preview",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "arcee",
+      "model": "trinity-large-preview",
+      "base_url": "https://api.arcee.ai/api/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Trinity Large（Preview）是一款拥有 4000 亿参数（激活 130 亿）的稀疏混合专家语言模型，旨在扩大模型容量的同时保持长上下文下的推理效率，在数学、编码相关任务和多步骤智能体工作流等重推理负载中表现强劲。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Trinity-Large-Preview | Arcee AI Documentation（写明托管上下文为 128k）",
+      "url": "https://docs.arcee.ai/arcee-language-models/trinity-family/trinity-large-preview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Trinity Family | Arcee AI Documentation（API Model Name 现为 Not Hosted）",
+      "url": "https://docs.arcee.ai/arcee-language-models/trinity-family",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Models Overview | Arcee AI Documentation（2026-07-15，写明 API 调用名、上下文与知识截止，原网址 https://docs.arcee.ai/get-started/models-overview.md）",
+      "url": "https://web.archive.org/web/20260715194210/https://docs.arcee.ai/get-started/models-overview.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Pricing | Arcee AI Documentation（2026-07-15，原网址 https://docs.arcee.ai/get-started/pricing.md）",
+      "url": "https://web.archive.org/web/20260715195321/https://docs.arcee.ai/get-started/pricing.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Arcee Model Overview | Arcee AI Documentation（2026-10-01，写明自家模型只剩 Trinity-Large-Thinking 可通过 API 调用，原网址 https://docs.arcee.ai/arcee-language-models/arcee-model-overview）",
+      "url": "https://web.archive.org/web/20261001034147/https://docs.arcee.ai/arcee-language-models/arcee-model-overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Arcee AI Documentation（现已不列自家模型）",
+      "url": "https://docs.arcee.ai/get-started/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Trinity Large | Arcee AI Blog（2026-01-27，写明 Preview 不是推理模型、预览 API 按 128k 上下文运行）",
+      "url": "https://www.arcee.ai/blog/trinity-large",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Trinity Models | Arcee AI",
+      "url": "https://www.arcee.ai/trinity",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Streaming Messages | Arcee AI Documentation",
+      "url": "https://docs.arcee.ai/capabilities/streaming-messages",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

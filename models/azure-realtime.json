@@ -1,0 +1,101 @@
+{
+  "id": "azure-realtime",
+  "object": "model",
+  "created": null,
+  "owned_by": "microsoft",
+  "name": "Azure Realtime",
+  "category": "speech",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "azure-ai-voicelive",
+      "@azure/ai-voicelive"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "text",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 4,
+      "output": null,
+      "cache_read": 0.4,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "The azure-realtime model is a dedicated real-time model that uses a curated set of native voices designed for natural-sounding real-time speech output.",
+    "docs": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-how-to#azure-realtime-model",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "microsoft",
+      "model": "azure-realtime",
+      "base_url": "wss://<your-ai-foundry-resource-name>.services.ai.azure.com",
+      "endpoints": {
+        "realtime": "WS /voice-live/realtime?api-version=2026-04-10"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "azure-realtime 模型是一款专用实时模型，使用一组精选的原生声音，专为自然流畅的实时语音输出而设计。"
+    }
+  },
+  "sources": [
+    {
+      "title": "How to use the Voice Live API（azure-realtime model）| Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-how-to#azure-realtime-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Voice Live API overview（azure-realtime，Pro 档；缓存输入计费）| Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Azure Speech release notes（2026-07-25 Azure Realtime 正式可用）| Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/releasenotes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Azure Speech pricing（Voice Live Pro：文本输入 $4、缓存 $0.4；原生音频输入 $32、输出 $64 / 1M tokens；文本输出分两档且未写明 azure-realtime 属哪档）| Microsoft Azure",
+      "url": "https://azure.microsoft.com/en-us/pricing/details/speech/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Quickstart: Create a Voice Live real-time voice agent（api.sdk）| Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-quickstart",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

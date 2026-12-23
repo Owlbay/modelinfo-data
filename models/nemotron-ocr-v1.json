@@ -1,0 +1,77 @@
+{
+  "id": "nemotron-ocr-v1",
+  "object": "model",
+  "created": 1772409600,
+  "owned_by": "nvidia",
+  "name": "Nemotron OCR v1",
+  "category": "ocr",
+  "api": {
+    "types": [
+      "ocr"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-03-02",
+    "knowledge_cutoff": null,
+    "description": "nemotron-ocr-v1 is a text recognition model designed for robust end-to-end optical character recognition (OCR) on complex real-world images and documents. It integrates three core neural network modules: a detector for text region localization, a recognizer for transcription of detected regions, and a relational model for layout and reading-order analysis.\nThis model is optimized for a wide variety of OCR tasks, including multi-line, multi-block, and natural scene text, and supports advanced reading order analysis via its relational model component. It is production-ready with a focus on speed and accuracy on both document and natural scene images.\nThis model is ready for commercial/non-commercial use.",
+    "docs": "https://build.nvidia.com/nvidia/nemotron-ocr-v1",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/nemotron-ocr-v1",
+      "base_url": "https://ai.api.nvidia.com",
+      "endpoints": {
+        "ocr": "POST /v1/cv/nvidia/nemotron-ocr-v1"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/nemotron-ocr-v1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "nemotron-ocr-v1 是一款文本识别模型，专为在复杂的真实世界图像和文档上进行稳健的端到端光学字符识别（OCR）而设计。它集成了三个核心神经网络模块：用于文本区域定位的检测器、用于转录检测区域的识别器，以及用于版面和阅读顺序分析的关系模型。\n该模型针对多种 OCR 任务进行了优化，包括多行、多区块和自然场景文本，并通过其关系模型组件支持高级阅读顺序分析。它可用于生产，注重在文档和自然场景图像上的速度与准确度。\n该模型可用于商业/非商业用途。"
+    }
+  },
+  "sources": [
+    {
+      "title": "nemotron-ocr-v1 Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/nemotron-ocr-v1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "nemotron-ocr-v1 Model Card（Markdown）| NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/nemotron-ocr-v1.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "nemotron-ocr-v1 — API Reference | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/nemotron-ocr-v1/apireference.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

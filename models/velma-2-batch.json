@@ -1,0 +1,98 @@
+{
+  "id": "velma-2-batch",
+  "object": "model",
+  "created": 1780444800,
+  "owned_by": "modulate",
+  "name": "Velma Triage Batch",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text",
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "hour",
+      "input": 0.75,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "diarization",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-06-03",
+    "knowledge_cutoff": null,
+    "description": "Run full conversation analysis on an uploaded audio file — transcription, conversation type, participant roles, behaviors, topics, sentiment, and summary in one response.",
+    "docs": "https://docs.modulate.ai/api-reference/velma/batch",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "modulate",
+      "model": "velma-2-batch",
+      "base_url": "https://platform.modulate.ai",
+      "endpoints": {
+        "audio": "POST /api/velma-2-batch"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "对上传的音频文件进行完整的对话分析，在一次响应中返回转写、对话类型、参与者角色、行为、话题、情感倾向和摘要。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Velma Batch - Modulate",
+      "url": "https://docs.modulate.ai/api-reference/velma/batch",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech to Text API Pricing & Voice AI Rates | Modulate",
+      "url": "https://www.modulate.ai/api-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Velma API: Real-Time Emotion & Behavior Detection | Modulate",
+      "url": "https://www.modulate.ai/blog/velma-is-now-available-via-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Modulate Expands Velma with Conversation Intelligence | Modulate",
+      "url": "https://www.modulate.ai/press-releases/modulate-expands-velma-platform-with-voice-native-real-time-conversation-intelligence-for-enterprises",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Velma Triage - Modulate",
+      "url": "https://docs.modulate.ai/get-started/velma",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

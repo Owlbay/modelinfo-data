@@ -1,0 +1,105 @@
+{
+  "id": "munsit",
+  "object": "model",
+  "created": null,
+  "owned_by": "munsit",
+  "name": "Munsit",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "livekit-plugins-munsit"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "hour",
+      "input": 0.3,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "diarization",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Arabic. Optimized for Arabic speech recognition, with strong performance across dialects and accents.",
+    "docs": "https://docs.munsit.com/speech-to-text/get-started",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "munsit",
+      "model": "munsit",
+      "base_url": "https://api.munsit.com",
+      "endpoints": {
+        "audio": "POST /api/v1/audio/transcribe"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "munsit",
+      "model": "munsit",
+      "base_url": "wss://api.munsit.com",
+      "endpoints": {
+        "realtime": "WS /api/v1/listen"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "阿拉伯语。针对阿拉伯语语音识别优化，在各种方言和口音上均有出色表现。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Speech to Text | Munsit Docs",
+      "url": "https://docs.munsit.com/speech-to-text/get-started",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Transcribe（含价格：基础转写 $0.30/小时音频） | Munsit Docs",
+      "url": "https://docs.munsit.com/speech-to-text/transcribe",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Live streaming | Munsit Docs",
+      "url": "https://docs.munsit.com/speech-to-text/streaming",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LiveKit | Munsit Docs",
+      "url": "https://docs.munsit.com/integrations/livekit",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "topaz-slp-2",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Starlight Precise 2",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Starlight Precise 2 is a second generation diffusion video model designed to deliver more natural faces and skin tones for native GenAI video sources. It prioritizes realism and quality while preserving artistic intent.\nPrecise 2 intelligently refines facial detail, skin texture, and structure. Using a single frame diffusion architecture, it reduces ghosting and instability in fast moving, inconsistent, or heavily compressed footage, resulting in improved clarity and temporal consistency.",
+    "docs": "https://developer.topazlabs.com/video-models/upscaling-and-enhancement/generative/starlight-precise-2",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-10-29",
+      "replacement": [
+        "topaz-sl-2.7"
+      ],
+      "source": "https://developer.topazlabs.com/resources/model-deprecations"
+    }
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "slp-2",
+      "base_url": "https://api.topazlabs.com",
+      "endpoints": {
+        "video": "POST /video/"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "slp-2"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Starlight Precise 2 是第二代扩散视频模型，旨在为原生生成式 AI 视频素材带来更自然的人脸和肤色。它优先考虑真实感与质量，同时保留艺术意图。\nPrecise 2 智能优化面部细节、皮肤纹理和结构。它采用单帧扩散架构，减少快速运动、不一致或高度压缩素材中的重影和不稳定，从而提升清晰度与时间一致性。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Starlight Precise 2 | Developer Documentation",
+      "url": "https://developer.topazlabs.com/video-models/upscaling-and-enhancement/generative/starlight-precise-2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

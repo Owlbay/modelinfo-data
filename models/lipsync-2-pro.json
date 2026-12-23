@@ -1,0 +1,116 @@
+{
+  "id": "lipsync-2-pro",
+  "object": "model",
+  "created": null,
+  "owned_by": "sync",
+  "name": "lipsync-2-pro",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": [
+      "@sync.so/sdk",
+      "syncsdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "video",
+      "audio"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.08325,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "batch"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "lipsync-2-pro is a state-of-the-art video editing model that generates studio-grade lipsyncing in minutes, not weeks.\n\nSeamlessly edit what anyone says in any video while preserving their unique speaking style and sharp details like natural teeth and facial features - even in 4k.",
+    "docs": "https://sync.so/lipsync-2-pro",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "sync",
+      "model": "lipsync-2-pro",
+      "base_url": "https://api.sync.so/v2",
+      "endpoints": {
+        "video": "POST /generate"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "lipsync-2-pro 是一款先进的视频编辑模型，只需几分钟而非几周即可生成影棚级口型同步。\n\n无缝编辑任何视频中任何人所说的内容，同时保留其独特的说话风格，以及自然牙齿、面部特征等清晰细节，即使是 4K 也不例外。"
+    }
+  },
+  "sources": [
+    {
+      "title": "sync. labs - lipsync-2-pro | studio-grade ai lip-sync model",
+      "url": "https://sync.so/lipsync-2-pro",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Lipsync models | sync. labs",
+      "url": "https://sync.so/docs/models/lipsync",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "List Models | sync. labs",
+      "url": "https://sync.so/docs/api-reference/api/models-api/list",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create Generation | sync. labs",
+      "url": "https://sync.so/docs/api-reference/api/generate-api/create",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Overview | sync. labs",
+      "url": "https://sync.so/docs/api-reference/api-overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Batch Processing | sync. labs",
+      "url": "https://sync.so/docs/api-reference/guides/batch-processing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SDKs | sync. labs",
+      "url": "https://sync.so/docs/developer-guides/sdk",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "pricing | sync. labs（按输出帧计费，取 Hobbyist/Creator 无折扣档在 25 fps 下的官方每秒价）",
+      "url": "https://sync.so/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "rodin-gen-2.5",
+  "object": "model",
+  "created": 1779580800,
+  "owned_by": "hyper3d",
+  "name": "Rodin Gen-2.5",
+  "category": "3d",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-05-24",
+    "knowledge_cutoff": null,
+    "description": "Generate 3D assets from images or text with Rodin Gen-2.5.",
+    "docs": "https://docs.hyper3d.ai/en/api-specification/rodin-gen2-5",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "hyper3d",
+      "model": "Gen-2.5-Medium",
+      "base_url": "https://api.hyper3d.com",
+      "endpoints": {
+        "3d": "POST /api/v2/rodin"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "Gen-2.5-Extreme-Low",
+    "Gen-2.5-Low",
+    "Gen-2.5-Medium",
+    "Gen-2.5-High",
+    "Gen-2.5-Extreme-High",
+    "Gen-2.5-Max"
+  ],
+  "translations": {
+    "zh": {
+      "description": "使用 Rodin Gen-2.5 从图像或文本生成 3D 资产。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Rodin Gen-2.5 | Hyper3D Docs（tier 取值、端点；0.5 积分/次起）",
+      "url": "https://docs.hyper3d.ai/en/api-specification/rodin-gen2-5",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "New models — Changelog | Hyper3D（Rodin Gen-2.5，2026-05-24）",
+      "url": "https://hyper3d.ai/changelog/type/model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "3D Model Generation API | Hyper3D Rodin（API 按积分计费，从套餐扣除，未给出 API 积分的固定单价）",
+      "url": "https://hyper3d.ai/features/api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Hyper3D（直购积分 1.50 美元/积分只列在不含 API 的免费版；含 API 的套餐未标固定单价）",
+      "url": "https://hyper3d.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

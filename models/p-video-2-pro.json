@@ -1,0 +1,91 @@
+{
+  "id": "p-video-2-pro",
+  "object": "model",
+  "created": null,
+  "owned_by": "pruna",
+  "name": "P-Video-2-Pro",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "video",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.01,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "p-video-2-pro is Pruna's video generation model, built on Minimax H3. It supports text-to-video and first/last-frame conditioning at 480p and 768p, plus 1080p, 2k and 4k, which upscale the 768p video with p-video-upscale (24 fps kept). Duration is 5–15 seconds (default 5). Output is 24 fps and includes generated audio. Audio input is not exposed.\nmode selects the generation recipe: speed (default, faster), quality, or cost. prompt_upsampler is independent: off, turbo (default), or max.",
+    "docs": "https://docs.api.pruna.ai/guides/models/p-video-2-pro",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pruna",
+      "model": "p-video-2-pro",
+      "base_url": "https://api.pruna.ai/v1",
+      "endpoints": {
+        "video": "POST /predictions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "p-video-2-pro 是 Pruna 的视频生成模型，基于 Minimax H3 构建。它支持 480p 和 768p 的文生视频与首/尾帧条件控制，以及 1080p、2k 和 4k，后三者使用 p-video-upscale 对 768p 视频进行放大（保持 24 fps）。时长为 5–15 秒（默认 5 秒）。输出为 24 fps，并包含生成的音频。不开放音频输入。\nmode 用于选择生成方案：speed（默认，更快）、quality 或 cost。prompt_upsampler 独立设置：off、turbo（默认）或 max。"
+    }
+  },
+  "sources": [
+    {
+      "title": "p-video-2-pro | Developer Portal",
+      "url": "https://docs.api.pruna.ai/guides/models/p-video-2-pro",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Available Models | Developer Portal",
+      "url": "https://docs.api.pruna.ai/guides/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "P-Video-2-Pro Model - Pruna AI",
+      "url": "https://www.pruna.ai/p-video-2-pro",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing - Pruna AI",
+      "url": "https://www.pruna.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

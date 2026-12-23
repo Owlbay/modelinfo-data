@@ -1,0 +1,101 @@
+{
+  "id": "fashn-tryon-v1.6",
+  "object": "model",
+  "created": 1750809600,
+  "owned_by": "fashn",
+  "name": "FASHN Virtual Try-On v1.6",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": [
+      "fashn"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.075,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2025-06-25",
+    "knowledge_cutoff": null,
+    "description": "Virtual Try-On v1.6 is a fast, lightweight virtual try-on model optimized for real-time e-commerce integrations.",
+    "docs": "https://docs.fashn.ai/api-reference/tryon-v1-6",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "fashn",
+      "model": "tryon-v1.6",
+      "base_url": "https://api.fashn.ai",
+      "endpoints": {
+        "images": "POST /v1/run"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Virtual Try-On v1.6 是一款快速、轻量的虚拟试穿模型，针对实时电商集成进行了优化。"
+    }
+  },
+  "sources": [
+    {
+      "title": "FASHN Virtual Try-On v1.6 | FASHN Documentation",
+      "url": "https://docs.fashn.ai/api-reference/tryon-v1-6",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Lifecycle | FASHN Documentation",
+      "url": "https://docs.fashn.ai/api-overview/model-lifecycle",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FASHN API Pricing: Pay-As-You-Go Credits（1 credit = $0.075；每张 1 credit）| FASHN Help",
+      "url": "https://help.fashn.ai/plans-and-pricing/api-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Fundamentals | FASHN Documentation",
+      "url": "https://docs.fashn.ai/api-overview/api-fundamentals",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "TypeScript | FASHN Documentation",
+      "url": "https://docs.fashn.ai/sdk/typescript",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python | FASHN Documentation",
+      "url": "https://docs.fashn.ai/sdk/python",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

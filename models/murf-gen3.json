@@ -1,0 +1,99 @@
+{
+  "id": "murf-gen3",
+  "object": "model",
+  "created": null,
+  "owned_by": "murf",
+  "name": "Murf Speech Gen 3",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "murf"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 30,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "voice_cloning",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Murf Speech Gen 3 is our most realistic text-to-speech model. Built on Murf’s proprietary generative neural architecture, it delivers voices that generate studio-like voiceovers. Trained on 70,000+ hours of diverse and ethically sourced audio, Gen 3 captures natural rhythm, emotion, and pronunciation with high accuracy. With native 44.1kHz output, it captures the full range of human hearing and preserves subtle speech details for crystal-clear, lifelike audio.",
+    "docs": "https://murf.ai/api/docs/models/gen-3",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "murf",
+      "model": "GEN3",
+      "base_url": "https://api.murf.ai",
+      "endpoints": {
+        "audio": "POST /v1/speech/generate"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Murf Speech Gen 3 是我们最逼真的文本转语音模型。它基于 Murf 专有的生成式神经架构构建，所提供的音色可生成录音棚般的配音。Gen 3 使用超过 70,000 小时多样且来源合乎道德的音频训练，能高精度地捕捉自然的节奏、情感和发音。凭借原生 44.1kHz 输出，它覆盖人类听觉的完整范围，并保留细微的语音细节，带来清澈透亮、栩栩如生的音频。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Gen3 | Murf API Documentation",
+      "url": "https://murf.ai/api/docs/models/gen-3",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Synthesize or non-streaming (Gen3) | Murf API Documentation",
+      "url": "https://murf.ai/api/docs/text-to-speech/synthesize",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Synthesize Speech | Murf API Reference",
+      "url": "https://murf.ai/api/docs/api-reference/text-to-speech/generate",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Murf AI Pricing & Plans（API）",
+      "url": "https://murf.ai/pricing?product=api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Instant Voice Cloning | Murf API | Documentation",
+      "url": "https://murf.ai/api/docs/voices-styles/instant-voice-cloning",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

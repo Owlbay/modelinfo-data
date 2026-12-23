@@ -1,0 +1,96 @@
+{
+  "id": "doubao-seed-world-1-0-preview",
+  "object": "model",
+  "created": 1797379200,
+  "owned_by": "bytedance",
+  "name": "Doubao-Seed-World-1.0",
+  "category": "world",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": [
+      "@volcengine/seed-world",
+      "arkruntime"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "preview",
+    "release_date": "2026-12-16",
+    "knowledge_cutoff": null,
+    "description": "Doubao-Seed-World-1.0（下文简称 Seed-World-1.0）是新一代实时交互世界模型，基于对时空关系与物理规律的理解，实时生成高真实感、音画同步的动态世界，支持键鼠操作、自然语言指令及拖拽轨迹控制，实现沉浸式世界探索与可控制的世界状态更改。例如，在山间小路上向前走、转身望向山顶，或输入“让天色变暗”。模型会根据用户当下的动作和指令，实时生成后续画面。",
+    "docs": "https://ark.volcengine.com/region:cn-beijing/docs/seed-world-1-0",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "bytedance",
+      "model": "doubao-seed-world-1-0-preview-261215",
+      "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+      "endpoints": {
+        "video": "POST /seed_world/worlds"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "doubao-seed-world-1-0-preview-261215"
+  ],
+  "translations": {
+    "en": {
+      "description": "Doubao-Seed-World-1.0 (hereinafter Seed-World-1.0) is a new-generation real-time interactive world model. Based on an understanding of spatiotemporal relationships and physical laws, it generates highly realistic dynamic worlds with synchronized audio and visuals in real time, and supports keyboard and mouse operation, natural-language instructions and drag-trajectory control, enabling immersive world exploration and controllable changes to the state of the world. For example, walk forward along a mountain path, turn to look up at the summit, or enter \"make the sky darker\". The model generates the subsequent visuals in real time according to the user's current actions and instructions."
+    }
+  },
+  "sources": [
+    {
+      "title": "Doubao-Seed-World-1.0 接入教程 | 火山方舟（邀测）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/seed-world-1-0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "创建世界 API | 火山方舟",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/create-world-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型列表 | 火山方舟（世界模型）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/model-list",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型发布公告 | 火山方舟（202612 新发布，邀测）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/model-release-announcement",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型价格 | 火山方舟（世界模型单价仅邀测用户可见）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/model-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "谭待：提效与增收 / Agent 技术底座（2026-12-16 Seed-World 1.0 预览发布）",
+      "url": "https://docs.volcengine.com/docs/zh/force/02-efficiency-growth-agent-foundation.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

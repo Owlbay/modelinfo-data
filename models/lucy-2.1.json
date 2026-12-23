@@ -1,0 +1,136 @@
+{
+  "id": "lucy-2.1",
+  "object": "model",
+  "created": null,
+  "owned_by": "decart",
+  "name": "Lucy 2.1",
+  "category": "video",
+  "api": {
+    "types": [
+      "realtime",
+      "video"
+    ],
+    "sdk": [
+      "@decartai/sdk",
+      "decart"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.02,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "editing"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Transform yourself into any character in realtime with AI-powered video editing at 720p\nLucy 2.1 is our most advanced realtime video editing model. Upload a reference image and watch yourself transform into that character live. It builds on everything in our original Lucy realtime model and adds character reference: provide any face, and Lucy 2.1 maps your movements and expressions onto that identity in real time.",
+    "docs": "https://docs.platform.decart.ai/models/realtime/lucy-2.1",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "decart",
+      "model": "lucy-2.1",
+      "base_url": "wss://api.decart.ai",
+      "endpoints": {
+        "realtime": "WS /v1/stream"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "decart",
+      "model": "lucy-2.1",
+      "base_url": "https://api.decart.ai",
+      "endpoints": {
+        "video": "POST /v1/jobs/lucy-2.1"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "USD",
+          "unit": "second",
+          "input": null,
+          "output": 0.04,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "通过 AI 驱动的 720p 视频编辑，实时将自己变身为任意角色\nLucy 2.1 是我们最先进的实时视频编辑模型。上传一张参考图，即可看着自己实时变身为该角色。它以我们最初的 Lucy 实时模型的全部能力为基础，并新增了角色参考：提供任意面孔，Lucy 2.1 就会将你的动作和表情实时映射到该身份上。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Lucy 2.1 Realtime | Decart Platform",
+      "url": "https://docs.platform.decart.ai/models/realtime/lucy-2.1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Lucy 2.1 API Reference | Decart Platform",
+      "url": "https://docs.platform.decart.ai/api-reference/lucy-21",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Decart Platform",
+      "url": "https://docs.platform.decart.ai/getting-started/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Decart Platform",
+      "url": "https://docs.platform.decart.ai/getting-started/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "WS Signaling Proxy | Decart Platform（实时接口地址）",
+      "url": "https://docs.platform.decart.ai/integrations/signaling-proxy-ws",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Resolve Model Aliases | Decart Platform（2026-12-23 调用该接口，lucy-2.1 返回 410 This model has been retired）",
+      "url": "https://docs.platform.decart.ai/api-reference/resolve-model-aliases",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "JavaScript SDK | Decart Platform",
+      "url": "https://docs.platform.decart.ai/sdks/javascript",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK | Decart Platform",
+      "url": "https://docs.platform.decart.ai/sdks/python",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "id": "tripo-segment-v1.0-20250506",
+  "object": "model",
+  "created": null,
+  "owned_by": "tripo",
+  "name": "Tripo Segmentation v1.0",
+  "category": "3d",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "3d"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 0.4,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 2.8,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Legacy v1.0-20250506 was retired on December 1, 2026 and returns HTTP 400 (code=2015).",
+    "docs": "https://developers.tripo3d.ai/en/docs/mesh-segment",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-11-01",
+      "shutdown_date": "2026-12-01",
+      "replacement": [
+        "tripo-segment-v2.0-20260430"
+      ],
+      "source": "https://developers.tripo3d.ai/en/blog/legacy-model-deprecation"
+    }
+  },
+  "providers": [
+    {
+      "id": "tripo",
+      "model": "v1.0-20250506",
+      "base_url": "https://openapi.tripo3d.ai/v3",
+      "endpoints": {
+        "3d": "POST /mesh/segment"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "tripo",
+      "model": "v1.0-20250506",
+      "base_url": "https://openapi.tripo3d.com/v3",
+      "endpoints": {
+        "3d": "POST /mesh/segment"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "旧版 v1.0-20250506 已于 2026 年 12 月 1 日下线，调用返回 HTTP 400（code=2015）。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Segmentation — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/mesh-segment",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Important Notice: Upcoming Deprecation of Legacy Tripo API Models — Tripo Developers（2026-11-01）",
+      "url": "https://developers.tripo3d.ai/en/blog/legacy-model-deprecation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Pricing — Tripo Developers（原网址 https://developers.tripo3d.ai/en/pricing；下线前国际站 Segmentation $0.40/次）",
+      "url": "https://web.archive.org/web/20261108030026/https://developers.tripo3d.ai/en/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Pricing — Tripo Developers（原网址 https://developers.tripo3d.com/en/pricing；下线前中国站 Segmentation ¥2.80/次）",
+      "url": "https://web.archive.org/web/20261112152333/https://developers.tripo3d.com/en/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ComfyUI Nodes — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/comfyui-nodes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introduction — Tripo Developers（中国站，Base URL https://openapi.tripo3d.com/v3）",
+      "url": "https://developers.tripo3d.com/en/docs/introduction",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

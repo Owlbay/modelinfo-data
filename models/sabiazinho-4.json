@@ -1,0 +1,174 @@
+{
+  "id": "sabiazinho-4",
+  "object": "model",
+  "created": 1767571200,
+  "owned_by": "maritaca",
+  "name": "Sabiazinho 4",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat",
+      "responses",
+      "batch"
+    ],
+    "sdk": [
+      "openai",
+      "maritalk"
+    ]
+  },
+  "limits": {
+    "context": 128000,
+    "input": null,
+    "output": 32768
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "BRL",
+      "unit": "1M_tokens",
+      "input": 1,
+      "output": 4,
+      "cache_read": 0.25,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching",
+    "batch",
+    "web_search"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-01-05",
+    "knowledge_cutoff": "2024-08",
+    "description": "Optimized for large-scale applications with a focus on speed, low cost, and solid accuracy. Delivers the best performance in agentic workflows and is recommended for information extraction, educational assessments, and legal applications, including awareness of the Brazilian legal context.\nExample use cases: Drafting and reviewing legal documents, analyzing contracts, applying and interpreting Brazilian law, classifying and extracting information from documents, supporting large-scale educational assessments, and running agentic multi-step automations with fast responses and lower cost.",
+    "docs": "https://docs.maritaca.ai/en/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "maritaca",
+      "model": "sabiazinho-4",
+      "base_url": "https://chat.maritaca.ai/api",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /v1/responses",
+        "batch": "POST /batches"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "maritaca",
+      "model": "sabiazinho-4-br-sp",
+      "base_url": "https://chat.maritaca.ai/api",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /v1/responses",
+        "batch": "POST /batches"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "BRL",
+          "unit": "1M_tokens",
+          "input": 1.3,
+          "output": 5.2,
+          "cache_read": 0.33,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [
+    "sabiazinho-4-2026-01-06",
+    "sabia-4-small",
+    "sabiazim-4",
+    "sabiazinho-4-br-sp"
+  ],
+  "translations": {
+    "zh": {
+      "description": "针对大规模应用优化，侧重速度、低成本和可靠的准确性。在智能体工作流中表现最佳，推荐用于信息抽取、教育评估和法律应用，并了解巴西法律背景。\n用例示例：起草和审阅法律文件、分析合同、适用和解释巴西法律、对文档进行分类和信息抽取、支持大规模教育评估，以及以快速响应和较低成本运行多步骤智能体自动化。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/precos",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Sabiazinho-4 — Maritaca AI",
+      "url": "https://www.maritaca.ai/en/blog/sabiazinho-4/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "List Models Response | Maritaca API Documentation（128K = 128000、1M = 1000000、32K = 32768 的依据）",
+      "url": "https://docs.maritaca.ai/api/en/list-models-response",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Modelos | Maritaca API Documentation（2026-05-19 存档，训练数据截止）",
+      "url": "https://web.archive.org/web/20260519074746/https://docs.maritaca.ai/pt/modelos",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/api/pt/completion",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Responses API | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/responses-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Prompt Caching | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/prompt-caching",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Structured Outputs | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/structured-outputs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Batch API | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/batch-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Document & PDF Processing | Maritaca API Documentation（图片与文档先经 OCR 转成文本再交给模型）",
+      "url": "https://docs.maritaca.ai/en/files",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Library | Maritaca API Documentation（maritalk 包）",
+      "url": "https://docs.maritaca.ai/en/library",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Built-in Tools | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/tools",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

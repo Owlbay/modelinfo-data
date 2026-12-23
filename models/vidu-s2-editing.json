@@ -1,0 +1,117 @@
+{
+  "id": "vidu-s2-editing",
+  "object": "model",
+  "created": 1789430400,
+  "owned_by": "shengshu",
+  "name": "Vidu S2-Editing",
+  "category": "video",
+  "api": {
+    "types": [
+      "realtime",
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image",
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.005,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "input": null,
+      "output": 0.03125,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "editing"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-09-15",
+    "knowledge_cutoff": null,
+    "description": "Vidu S2-Editing: Real-time editing model\nApplies the visual style of a reference image to a live video stream in real time.\nChanges a subject's clothing in real time using a garment reference image.\nReplaces the person in a live video stream with a referenced subject in real time.\nReplaces the background in real time using a reference image.",
+    "docs": "https://www.genspi.com/en/vidu-s2/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "shengshu",
+      "model": "vidu-s2-editing",
+      "base_url": "https://api.vidu.com",
+      "endpoints": {
+        "realtime": "POST /live/s_editing/realtime",
+        "video": "POST /ent/s_editing/offline"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Vidu S2-Editing：实时编辑模型\n将参考图的视觉风格实时应用到直播视频流。\n利用服装参考图实时更换主体的服装。\n将直播视频流中的人物实时替换为参考主体。\n利用参考图实时替换背景。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Vidu S2: The World's Leading Real-Time Interactive and Real-Time Editing Model",
+      "url": "https://www.genspi.com/en/vidu-s2/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Detailed Parameters（Vidu S2-Editing Offline Edition）· Vidu Live",
+      "url": "https://platform.vidu.com/vidu-stream/doc/vidu-s2-editing/async/parameters",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Detailed Parameters（Vidu S2-Editing Real-time Edition）· Vidu Live",
+      "url": "https://platform.vidu.com/vidu-stream/doc/vidu-s2-editing/realtime/parameters",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Step 2: Create a Task（Vidu S3-Editing Offline Edition）· Vidu Live",
+      "url": "https://platform.vidu.com/vidu-stream/doc/s3-editing/async/steps/create",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Update Notice | Vidu API",
+      "url": "https://platform.vidu.com/docs/api-reference/updates.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing · Vidu Live",
+      "url": "https://platform.vidu.com/vidu-stream/doc/s3-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "计费说明 · Vidu Live",
+      "url": "https://platform.vidu.cn/vidu-stream/doc/s3-pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

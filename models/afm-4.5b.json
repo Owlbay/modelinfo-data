@@ -1,0 +1,110 @@
+{
+  "id": "afm-4.5b",
+  "object": "model",
+  "created": 1753747200,
+  "owned_by": "arcee",
+  "name": "AFM-4.5B",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 65536,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "structured_output",
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-07-29",
+    "knowledge_cutoff": null,
+    "description": "AFM-4.5B is the first model available in the Arcee Foundation Model family. AFM-4.5B is a 4.5 billion parameter small language model, which delivers enterprise performance comparable to much larger models at vastly lower hosting costs, while being efficient enough to run on low-RAM GPUs or even CPUs.\n\nAFM-4.5B comes in two variants - base and instruct. The base model was trained on a dataset of 8 trillion tokens, comprising 6.5 trillion tokens of general pre-training data followed by 1.5 trillion tokens of mid-training data with enhanced focus on mathematical reasoning and code generation. Following pre-training, the model underwent supervised fine-tuning on high-quality instruction datasets. The instruction-tuned model was further refined through reinforcement learning on verifiable rewards as well as for human preference.\n\nWe used a modified version of TorchTitan for pre-training, Axolotl for supervised fine-tuning, and a modified version of Verifiers for reinforcement learning.",
+    "docs": "https://docs.arcee.ai/arcee-language-models/afm-4.5b",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "arcee",
+      "model": "arcee-ai/AFM-4.5B",
+      "base_url": "https://api.arcee.ai/api/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "AFM-4.5B 是 Arcee Foundation Model 系列中首款可用的模型。AFM-4.5B 是一款拥有 45 亿参数的小语言模型，以低得多的托管成本提供可与大得多的模型相媲美的企业级性能，同时足够高效，可在低显存 GPU 甚至 CPU 上运行。\n\nAFM-4.5B 有基础版和指令版两个变体。基础模型在 8 万亿 Token 的数据集上训练，其中包括 6.5 万亿 Token 的通用预训练数据，以及随后 1.5 万亿 Token、更侧重数学推理和代码生成的中期训练数据。预训练之后，模型在高质量指令数据集上进行了监督微调。指令微调后的模型又通过基于可验证奖励以及人类偏好的强化学习进一步优化。\n\n我们使用修改版的 TorchTitan 进行预训练，使用 Axolotl 进行监督微调，并使用修改版的 Verifiers 进行强化学习。"
+    }
+  },
+  "sources": [
+    {
+      "title": "AFM-4.5B | Arcee AI Documentation",
+      "url": "https://docs.arcee.ai/arcee-language-models/afm-4.5b",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Quick Start | Arcee AI Documentation（2025-11-18，示例调用名 arcee-ai/AFM-4.5B，原网址 https://docs.arcee.ai/）",
+      "url": "https://web.archive.org/web/20251118002108/https://docs.arcee.ai/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Overview | Arcee AI Documentation（2025-11-12，上下文 64k，原网址 https://docs.arcee.ai/get-started/overview）",
+      "url": "https://web.archive.org/web/20251112172725/https://docs.arcee.ai/get-started/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Pricing | Arcee AI Documentation（2025-11-18，只写限时免费、未给标准价，原网址 https://docs.arcee.ai/get-started/pricing）",
+      "url": "https://web.archive.org/web/20251118001745/https://docs.arcee.ai/get-started/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Structured Outputs | Arcee AI Documentation（2025-11-18，示例用 arcee-ai/AFM-4.5B 输出 JSON，原网址 https://docs.arcee.ai/capabilities/structured-outputs）",
+      "url": "https://web.archive.org/web/20251118014319/https://docs.arcee.ai/capabilities/structured-outputs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Streaming Messages | Arcee AI Documentation（2025-11-18，示例用 arcee-ai/AFM-4.5B 流式调用，原网址 https://docs.arcee.ai/capabilities/streaming-messages）",
+      "url": "https://web.archive.org/web/20251118002906/https://docs.arcee.ai/capabilities/streaming-messages",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Announcing the Official Launch of AFM-4.5B | Arcee AI Blog（2025-07-29，写明没有专门的推理模式）",
+      "url": "https://www.arcee.ai/blog/announcing-the-official-launch-of-afm-4-5b",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Models Overview | Arcee AI Documentation（2026-01-18，写明 Trinity Mini 是当时唯一可通过 API 调用的模型，原网址 https://docs.arcee.ai/get-started/models-overview）",
+      "url": "https://web.archive.org/web/20260118144828/https://docs.arcee.ai/get-started/models-overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Arcee AI Documentation（现已不列自家模型）",
+      "url": "https://docs.arcee.ai/get-started/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

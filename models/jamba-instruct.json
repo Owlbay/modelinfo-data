@@ -1,0 +1,106 @@
+{
+  "id": "jamba-instruct",
+  "object": "model",
+  "created": 1714608000,
+  "owned_by": "ai21",
+  "name": "Jamba Instruct",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "ai21"
+    ]
+  },
+  "limits": {
+    "context": 262144,
+    "input": null,
+    "output": 4096
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.5,
+      "output": 0.7,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-05-02",
+    "knowledge_cutoff": "2024-02",
+    "description": "Built on top of our flagship base model, Jamba Instruct is tailored for commercial use. It is a chat model with instruction-following capability, and integrates safety features and guardrails. Most importantly, this model is optimized for real-world deployment. Jamba responses can include markdown; if you do not want markdown in any responses, indicate it in your system or initial contextual prompt.",
+    "docs": "https://web.archive.org/web/20250126113007id_/https://docs.ai21.com/docs/jamba-models",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "Jamba 1.5"
+      ],
+      "source": "https://web.archive.org/web/20240822210234id_/https://docs.ai21.com/reference/jamba-instruct-api"
+    }
+  },
+  "providers": [
+    {
+      "id": "ai21",
+      "model": "jamba-instruct",
+      "base_url": "https://api.ai21.com/studio/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "jamba-instruct-preview"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Jamba Instruct 构建于我们的旗舰基础模型之上，专为商业用途打造。它是具备指令遵循能力的对话模型，并集成了安全功能和护栏。最重要的是，该模型针对实际部署进行了优化。Jamba 的回复可能包含 markdown；如果你不希望任何回复中出现 markdown，请在系统提示或初始上下文提示中说明。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Jamba | AI21 Docs（Jamba Instruct 介绍与知识截止）",
+      "url": "https://web.archive.org/web/20250126113007id_/https://docs.ai21.com/docs/jamba-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Jamba-Instruct (Deprecated) | AI21 API Reference",
+      "url": "https://web.archive.org/web/20240822210234id_/https://docs.ai21.com/reference/jamba-instruct-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Built for the Enterprise: Introducing AI21’s Jamba-Instruct Model | AI21 Blog（May 2, 2024）",
+      "url": "https://www.ai21.com/blog/announcing-jamba-instruct/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Pricing | AI21（2024-12-12，Jamba-Instruct DEPRECATED）",
+      "url": "https://web.archive.org/web/20241212150458id_/https://www.ai21.com/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deprecation notice for AI21 Jamba and Maestro APIs（Jamba API 于 2026-08-09 整体停用）",
+      "url": "https://docs.ai21.com/august-deprecation-notice.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "id": "ampersand-tutor-v0.2",
+  "object": "model",
+  "created": 1796774400,
+  "owned_by": "humansand",
+  "name": "&Tutor v0.2",
+  "category": "text",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": 249856,
+    "output": 32768
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "high",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 1,
+      "output": 5.2,
+      "cache_read": 0.2,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-09",
+    "knowledge_cutoff": null,
+    "description": "&Tutor is a tutor model trained to maximize a student’s understanding. It learns from interactions with Persimmon acting as a simulated student.\nFor educational applications that help learners reason through problems, identify misconceptions and build understanding. &Tutor supports learners and educators; consequential educational decisions require human judgment.",
+    "docs": "https://tutor.humansand.ai/blog/model-card",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "humansand",
+      "model": "ampersand-tutor-v0.2",
+      "base_url": "https://ampersand.humansand.ai/v1",
+      "endpoints": {
+        "generate": "POST /agents/sessions"
+      },
+      "reasoning_param": "agent.reasoning.effort"
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "&Tutor 是一款导师模型，训练目标是最大化学生的理解。它从与扮演模拟学生的 Persimmon 的互动中学习。\n适用于帮助学习者推理问题、发现误解并建立理解的教育应用。&Tutor 支持学习者与教育者；重大的教育决定需要由人来判断。"
+    }
+  },
+  "sources": [
+    {
+      "title": "&Tutor Model Card | humans&",
+      "url": "https://tutor.humansand.ai/blog/model-card",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Build with Ampersand（Agents API 快速开始，含 Tutor 模型）",
+      "url": "https://ampersand.humansand.ai/docs/index.html.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Integration | Ampersand Docs（推理强度、输入上限）",
+      "url": "https://ampersand.humansand.ai/docs/GUIDES.html.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API reference | Ampersand Docs",
+      "url": "https://ampersand.humansand.ai/docs/API_REFERENCE.html.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing and limits | Ampersand Docs",
+      "url": "https://ampersand.humansand.ai/docs/PRICING.html.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing &Tutor | humans&（v0.2 新检查点 2026-12-09）",
+      "url": "https://tutor.humansand.ai/blog/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

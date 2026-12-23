@@ -1,0 +1,106 @@
+{
+  "id": "nova-embedding-stable",
+  "object": "model",
+  "created": null,
+  "owned_by": "sensetime",
+  "name": "nova-embedding-stable",
+  "category": "embedding",
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": [
+      "sensenova"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": 512,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 0.5,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "商汤科技SenseNova日日新开放平台官方Embedding模型",
+    "docs": "https://web.archive.org/web/20260218143018/https://www.sensecore.cn/help/docs/model-as-a-service/nova/model/embedding",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "sensenova",
+      "model": "nova-embedding-stable",
+      "base_url": "https://api.sensenova.cn",
+      "endpoints": {
+        "embeddings": "POST /v1/llm/embeddings"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "SenseTime's official embedding model on the SenseNova open platform"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档 向量大模型 | 大装置帮助中心（原网址 https://www.sensecore.cn/help/docs/model-as-a-service/nova/model/embedding，2026-02-18）",
+      "url": "https://web.archive.org/web/20260218143018/https://www.sensecore.cn/help/docs/model-as-a-service/nova/model/embedding",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档 Tokens按量后付费 | 大装置帮助中心（原网址 https://www.sensecore.cn/help/docs/model-as-a-service/nova/pricing，2026-01-14）",
+      "url": "https://web.archive.org/web/20260114034653/https://www.sensecore.cn/help/docs/model-as-a-service/nova/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Tokens Postpaid | 大装置帮助中心（英文版价格页）",
+      "url": "https://www.sensecore.cn/help/en/docs/model-as-a-service/nova/pricing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "文本向量化 | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/chat/Embeddings/Embedding",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "创建知识库（现行接口页，embedding.model 默认值为 nova-embedding-stable） | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/chat/KnowledgeBases/CreateKnowledgeBase",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "官方库（Python 库 sensenova） | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/chat/GetStarted/Library",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Tokens按量后付费 | 大装置帮助中心（现行价格页已不含该模型）",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/pricing/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

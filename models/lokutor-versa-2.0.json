@@ -1,0 +1,115 @@
+{
+  "id": "lokutor-versa-2.0",
+  "object": "model",
+  "created": null,
+  "owned_by": "lokutor",
+  "name": "Versa 2.0",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "@lokutor/sdk",
+      "lokutor"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 4.1,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "voice_cloning"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Our speech foundation model. It generates speech one 80 ms frame at a time, each frame drawn in a single step, for every stream in flight at once. Thirteen languages: nine in ten voices, and Dutch, Polish, Romanian and Russian with a female and a male voice each. Any new voice from a few seconds of reference audio.\n\nFirst audio in about 17 ms for one request and a median of about 90 ms with 36 simultaneous streams on one GPU. Zero-shot clones of held-out speakers, read back by a recogniser, score 5.68% mean word error across seven languages, against 5.44% for real recordings of the same sentences (1 December 2026 release).\n\n181.3 million deployable parameters, plus a 136.1 million text table",
+    "docs": "https://lokutor.com/models/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "lokutor",
+      "model": "versa-2.0",
+      "base_url": "https://api.lokutor.com",
+      "endpoints": {
+        "audio": "POST /tts/synthesize"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "lokutor",
+      "model": "versa-2.0",
+      "base_url": "wss://api.lokutor.com",
+      "endpoints": {
+        "realtime": "WS /ws/tts"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "我们的语音基础模型。它每次生成一个 80 毫秒的语音帧，每帧一步绘制完成，并同时服务所有进行中的语音流。支持十三种语言：其中九种各有十个音色，荷兰语、波兰语、罗马尼亚语和俄语各有一个女声和一个男声。只需几秒参考音频即可获得任意新音色。\n\n单个请求的首段音频约 17 毫秒；在一块 GPU 上同时处理 36 路流时，中位数约 90 毫秒。对未参与训练的说话人做零样本克隆，再由识别器回读，七种语言的平均词错误率为 5.68%，而相同句子的真人录音为 5.44%（2026 年 12 月 1 日版本）。\n\n1.813 亿个可部署参数，外加 1.361 亿的文本表"
+    }
+  },
+  "sources": [
+    {
+      "title": "Our models: Versa, Turno, Psst, Conv and Ito | Lokutor",
+      "url": "https://lokutor.com/models/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Voices, Languages & Models | Lokutor",
+      "url": "https://docs.lokutor.com/voices-languages-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing and billing | Lokutor",
+      "url": "https://docs.lokutor.com/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "REST API | Lokutor",
+      "url": "https://docs.lokutor.com/api-reference/rest",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Real-time Streaming | Lokutor",
+      "url": "https://docs.lokutor.com/api-reference/streaming",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SDK Overview | Lokutor",
+      "url": "https://docs.lokutor.com/sdk/introduction",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

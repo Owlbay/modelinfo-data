@@ -1,0 +1,158 @@
+{
+  "id": "mureka-9.5",
+  "object": "model",
+  "created": 1787011200,
+  "owned_by": "skywork",
+  "name": "Mureka V9.5",
+  "category": "music",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 0.15,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 1,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "voice_cloning",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-08-18",
+    "knowledge_cutoff": null,
+    "description": "Mureka V9.5 makes music generation more natural, with stronger structure, more room in arrangements, more convincing vocals, and steadier prompt control.",
+    "docs": "https://www.mureka.ai/blog_en/mureka-v9-5-model-changes.html",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "mureka",
+      "model": "mureka-9.5",
+      "base_url": "https://api.mureka.ai",
+      "endpoints": {
+        "audio": "POST /v1/song/generate"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "mureka",
+      "model": "mureka-9.5",
+      "base_url": "https://api.mureka.cn",
+      "endpoints": {
+        "audio": "POST /v1/song/generate"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "CNY",
+          "unit": "request",
+          "input": null,
+          "output": 1,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Mureka V9.5 让音乐生成更自然：结构更扎实，编曲更有空间，人声更可信，提示词控制更稳定。"
+    }
+  },
+  "sources": [
+    {
+      "title": "What Changed in the Mureka V9.5 Model? | Mureka",
+      "url": "https://www.mureka.ai/blog_en/mureka-v9-5-model-changes.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Mureka V9.5 重磅上线 | 昆仑万维集团官方公众号（kunlun.com 新闻动态链接；2026-08-18「今天，我们正式发布」）",
+      "url": "https://mp.weixin.qq.com/s/YSm_YXYMXvQ6gbDwwHePww",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Mureka API Platform",
+      "url": "https://platform.mureka.ai/docs/en/changelog.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Lyrics to song | Mureka API Platform（API 参考，model 枚举）",
+      "url": "https://platform.mureka.ai/docs/api/operations/post-v1-song-generate.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Generate instrumental | Mureka API Platform（API 参考，model 枚举）",
+      "url": "https://platform.mureka.ai/docs/api/operations/post-v1-instrumental-generate.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Generate soundtrack | Mureka API Platform（API 参考，图片/视频配乐，model 枚举）",
+      "url": "https://platform.mureka.ai/docs/api/operations/post-v1-soundtrack-generate.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "APIs & Pricing | Mureka API Platform（Lyrics to song，美元/首）",
+      "url": "https://platform.mureka.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API 定价 | Mureka API Platform（国内站，歌词生曲，元/首）",
+      "url": "https://platform.mureka.cn/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Quickstart | Mureka API Platform",
+      "url": "https://platform.mureka.ai/docs/en/quickstart.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "快速入门 | Mureka API Platform（国内站）",
+      "url": "https://platform.mureka.cn/docs/cn/quickstart.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "歌词生成歌曲 | Mureka API Platform（国内站 API 参考，model 枚举）",
+      "url": "https://platform.mureka.cn/docs/api/operations/post-v1-song-generate.html",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

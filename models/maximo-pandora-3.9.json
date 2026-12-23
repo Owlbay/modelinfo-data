@@ -1,0 +1,114 @@
+{
+  "id": "maximo-pandora-3.9",
+  "object": "model",
+  "created": 1787702400,
+  "owned_by": "maximo",
+  "name": "Maximo Pandora 3.9",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "chat",
+      "responses"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 1000000,
+    "input": null,
+    "output": 128000
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 1,
+      "output": 3,
+      "cache_read": 0.05,
+      "cache_write": 1
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-08-26",
+    "knowledge_cutoff": null,
+    "description": "Maximo Pandora 3.9 is the balanced model of the public Pandora line, built for reasoning, coding, research, visual understanding, and long-running agentic work. It supports the complete Low, Medium, High, XHigh, and Max reasoning range with a 1M-token context window, image input, and input caching. Pricing is $1/M input and $3/M output with cached input at $0.05/M tokens.",
+    "docs": "https://maximoai.co/platform/models/maximo-pandora-3.9",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "maximo",
+      "model": "maximo-pandora-3.9",
+      "base_url": "https://api.maximoai.co",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "responses": "POST /v1/responses"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "responses": null
+      }
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Maximo Pandora 3.9 是公开 Pandora 系列中的均衡型模型，面向推理、编程、研究、视觉理解和长时间运行的智能体工作而打造。它支持完整的 Low、Medium、High、XHigh 和 Max 推理档位，具备 1M Token 上下文窗口、图像输入和输入缓存。价格为每百万输入 Token $1、每百万输出 Token $3，缓存输入为每百万 Token $0.05。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Maximo Pandora 3.9 (maximo-pandora-3.9) Pricing & Specs（简介、价格、规格、端点）| Maximo AI API Platform",
+      "url": "https://maximoai.co/platform/models/maximo-pandora-3.9",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models & Token Pricing | Maximo AI API Platform（价格、上下文、最大输出；缓存写入按输入价计费）",
+      "url": "https://maximoai.co/platform/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Documentation & Developer Reference (v1)（端点、流式、工具调用、JSON 输出、提示缓存、reasoning_effort、OpenAI SDK）| Maximo AI API Platform",
+      "url": "https://maximoai.co/platform/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Maximo AI 官方模型接口 GET /v1/models（精确上下文与最大输出 Token 数、推理强度取值、输入模态）",
+      "url": "https://api.maximoai.co/v1/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "About Maximo AI（Pandora 3.9 于 2026-08-26 发布）",
+      "url": "https://maximoai.co/about",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

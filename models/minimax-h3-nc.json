@@ -1,0 +1,80 @@
+{
+  "id": "minimax-h3-nc",
+  "object": "model",
+  "created": null,
+  "owned_by": "minimax",
+  "name": "MiniMax-H3-NC",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "MiniMax H3 Fast by Nunchux AI, for fast previews and rapid iteration. Supports text-to-video, image-to-video (first / last frame), and reference-to-video (reference image / video / audio); 480P / 768P resolution, 2K is not supported; 4–15s duration.",
+    "docs": "https://platform.minimax.io/docs/api-reference/video-generation-v2-create",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "minimax",
+      "model": "MiniMax-H3-NC",
+      "base_url": "https://api.minimax.io",
+      "endpoints": {
+        "video": "POST /v2/video_generation"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "MiniMax-H3-NC"
+  ],
+  "translations": {
+    "zh": {
+      "description": "由 Nunchux AI 提供的 MiniMax H3 Fast，用于快速预览和快速迭代。支持文生视频、图生视频（首帧 / 尾帧）和参考生视频（参考图片 / 视频 / 音频）；分辨率 480P / 768P，不支持 2K；时长 4–15 秒。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Create Video Generation Task | MiniMax API Docs",
+      "url": "https://platform.minimax.io/docs/api-reference/video-generation-v2-create",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing Overview | MiniMax API Docs",
+      "url": "https://platform.minimax.io/docs/pricing/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "The H3 Family: Models, Community, and What's Next - MiniMax Research | MiniMax",
+      "url": "https://www.minimax.io/blog/minimax-h3-family",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "baichuan-npc-lite",
+  "object": "model",
+  "created": null,
+  "owned_by": "baichuan",
+  "name": "Baichuan-NPC-Lite",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 4000,
+    "input": null,
+    "output": 512
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 9.9,
+      "output": 9.9,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://platform.baichuan-ai.com/docs-v2/npc",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "baichuan",
+      "model": "Baichuan-NPC-Lite",
+      "base_url": "https://api.baichuan-ai.com/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "Baichuan-NPC-Lite"
+  ],
+  "sources": [
+    {
+      "title": "角色大模型接口文档 | 百川智能开放平台",
+      "url": "https://platform.baichuan-ai.com/docs-v2/npc",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "百川价格说明（存档，platform.baichuan-ai.com/price）",
+      "url": "https://web.archive.org/web/20240927095837/https://platform.baichuan-ai.com/price",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "价格说明 | 百川智能开放平台",
+      "url": "https://platform.baichuan-ai.com/prices",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Responses 接口文档 | 百川智能开放平台",
+      "url": "https://platform.baichuan-ai.com/docs-v2/responses-common",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "atria-dawn-preview",
+  "object": "model",
+  "created": null,
+  "owned_by": "shlab",
+  "name": "Atria Dawn Preview",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat",
+      "responses"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 256000,
+    "input": null,
+    "output": 65536
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "none",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
+  },
+  "prices": [],
+  "features": [
+    "tools"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Atria Dawn Preview is a preview release of a new-generation agentic model developed by the Shanghai Artificial Intelligence Laboratory. Built on the 744B-parameter MoE GLM-5.2 foundation model, it targets research and engineering scenarios that demand continuous environmental understanding, tool use, and multi-step task completion.\nThe model is designed to drive open-ended problems toward executable, verifiable, and reproducible results. By combining task objectives with environmental feedback, it supports the full loop of problem analysis, solution design, tool use, code implementation, experiment execution, result analysis, and failure recovery.",
+    "docs": "https://huggingface.co/internlm/Atria-Dawn-Preview",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "shlab",
+      "model": "Atria-Dawn-Preview",
+      "base_url": "https://api.atria-asi.ai",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "responses": "POST /v1/responses"
+      },
+      "reasoning_param": "reasoning_effort"
+    }
+  ],
+  "aliases": [
+    "Atria-Dawn-Preview"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Atria Dawn Preview 是由上海人工智能实验室开发的新一代智能体模型的预览版。它基于 744B 参数的 MoE 基础模型 GLM-5.2 构建，面向需要持续理解环境、使用工具和完成多步骤任务的科研与工程场景。\n该模型旨在推动开放性问题走向可执行、可验证、可复现的结果。通过将任务目标与环境反馈相结合，它支持问题分析、方案设计、工具使用、代码实现、实验执行、结果分析和故障恢复的完整闭环。"
+    }
+  },
+  "sources": [
+    {
+      "title": "internlm/Atria-Dawn-Preview 模型卡 | Hugging Face",
+      "url": "https://huggingface.co/internlm/Atria-Dawn-Preview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Atria API 模型列表接口（返回 410 Service retired）",
+      "url": "https://api.atria-asi.ai/v1/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

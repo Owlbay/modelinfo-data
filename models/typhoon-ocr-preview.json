@@ -1,0 +1,88 @@
+{
+  "id": "typhoon-ocr-preview",
+  "object": "model",
+  "created": 1747612800,
+  "owned_by": "typhoon",
+  "name": "Typhoon OCR 1 (7B)",
+  "category": "ocr",
+  "api": {
+    "types": [
+      "ocr"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai",
+      "typhoon-ocr"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image",
+      "document"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2025-05-19",
+    "knowledge_cutoff": null,
+    "description": "OpenTyphoon.ai offers specialized OCR model optimized for Thai text recognition and document processing. Our OCR model is designed to handle various types of documents, images, and forms with high accuracy.\ntyphoon-ocr-preview exposes the original Typhoon OCR v1 model to support existing workflows and will be deprecated on 31 December 2025.",
+    "docs": "https://docs.opentyphoon.ai/en/ocr/",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2025-11-14",
+      "replacement": [
+        "typhoon-ocr"
+      ],
+      "source": "https://opentyphoon.ai/blog/en/typhoon-ocr-release"
+    }
+  },
+  "providers": [
+    {
+      "id": "typhoon",
+      "model": "typhoon-ocr-preview",
+      "base_url": "https://api.opentyphoon.ai/v1",
+      "endpoints": {
+        "ocr": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "OpenTyphoon.ai 提供针对泰语文字识别和文档处理优化的专用 OCR 模型。我们的 OCR 模型旨在高准确率地处理各类文档、图像和表单。\ntyphoon-ocr-preview 提供最初的 Typhoon OCR v1 模型，以支持现有工作流，并将于 2025 年 12 月 31 日弃用。"
+    }
+  },
+  "sources": [
+    {
+      "title": "OCR Model | Typhoon Documentation",
+      "url": "https://docs.opentyphoon.ai/en/ocr/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Typhoon OCR 1.5: A Smaller, More Robust, and Faster Vision-Language OCR for Real-World Thai and English Documents | Typhoon",
+      "url": "https://opentyphoon.ai/blog/en/typhoon-ocr-release",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Hugging Face typhoon-ai/typhoon-ocr-7b (official org)",
+      "url": "https://huggingface.co/typhoon-ai/typhoon-ocr-7b",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

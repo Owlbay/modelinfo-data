@@ -1,0 +1,75 @@
+{
+  "id": "yating-general_v2_7b_4bit",
+  "object": "model",
+  "created": null,
+  "owned_by": "yating",
+  "name": "Yating general_v2_7b_4bit",
+  "category": "text",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": 512,
+    "output": 2048
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "preview",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "用於知識問答與對話。",
+    "docs": "https://developer.yating.tw/en-US/doc/agents-Text%20generation(Beta)",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "yating",
+      "model": "general_v2_7b_4bit",
+      "base_url": "https://agent.api.yating.tw",
+      "endpoints": {
+        "generate": "POST /v1/textGenerations"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "For knowledge question answering and conversation."
+    }
+  },
+  "sources": [
+    {
+      "title": "Text generation(Beta) | Yating Dev Console",
+      "url": "https://developer.yating.tw/en-US/doc/agents-Text%20generation(Beta)",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text generation(Beta)（中文版：用途介绍、maxTokens 1–2048、对话示例）| Yating Dev Console",
+      "url": "https://developer.yating.tw/zh-TW/doc/agents-!Text%20generation(Beta)",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing（未列文本生成与向量服务的价格）| Yating Dev Console",
+      "url": "https://developer.yating.tw/en-US/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

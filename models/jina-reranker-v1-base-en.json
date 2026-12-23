@@ -45,7 +45,13 @@
     "knowledge_cutoff": null,
     "description": "jina-reranker-v1-base-en is a 137M-parameter English cross-encoder reranker that refines search results by performing token-level analysis of query-document pairs. It delivers a 20% improvement in search accuracy over baseline vector search, making it the workhorse of Jina's first-generation reranker family. It is now superseded by the multilingual v2 and listwise v3 families.",
     "docs": "https://jina.ai/models/jina-reranker-v1-base-en/",
-    "verified_at": "2026-11-27"
+    "verified_at": "2026-11-27",
+    "lifecycle": {
+      "replacement": [
+        "jina-reranker-v2-base-multilingual"
+      ],
+      "source": "https://jina.ai/models/jina-reranker-v1-base-en"
+    }
   },
   "providers": [
     {
@@ -79,6 +85,11 @@
       "title": "Jina model catalogue — context_length 8192, per-token input pricing",
       "url": "https://api.jina.ai/v1/models",
       "retrieved_at": "2026-11-27"
+    },
+    {
+      "title": "jina-reranker-v1-base-en - Jina AI",
+      "url": "https://jina.ai/models/jina-reranker-v1-base-en",
+      "retrieved_at": "2026-12-23"
     }
   ]
 }

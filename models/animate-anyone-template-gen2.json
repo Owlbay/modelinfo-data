@@ -1,0 +1,120 @@
+{
+  "id": "animate-anyone-template-gen2",
+  "object": "model",
+  "created": 1733788800,
+  "owned_by": "alibaba",
+  "name": "animate-anyone-template-gen2",
+  "category": "decision",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.011469,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "input": null,
+      "output": 0.08,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-12-10",
+    "knowledge_cutoff": null,
+    "description": "animate-anyone-template-gen2是一个人物动作模板生成模型，可基于人物运动视频提取人物动作并制作模板。",
+    "docs": "https://web.archive.org/web/20250413082214/https://help.aliyun.com/zh/model-studio/animate-anyone-template-api",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-07-10",
+      "shutdown_date": "2026-10-10",
+      "replacement": [
+        "wan2.7-r2v"
+      ],
+      "source": "https://platform.qianwenai.com/docs/changelog/model-deprecations/old-models.md"
+    }
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "animate-anyone-template-gen2",
+      "base_url": "https://dashscope.aliyuncs.com",
+      "endpoints": {
+        "video": "POST /api/v1/services/aigc/image2video/aa-template-generation/"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "animate-anyone-template-gen2 is a character motion template generation model that extracts character motions from a character motion video and creates a template."
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：AnimateAnyone动作模板生成API详情（原网址 https://help.aliyun.com/zh/model-studio/animate-anyone-template-api）",
+      "url": "https://web.archive.org/web/20250413082214/https://help.aliyun.com/zh/model-studio/animate-anyone-template-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：图生舞蹈视频-舞动人像AnimateAnyone（原网址 https://help.aliyun.com/zh/model-studio/animateanyone-quick-start/）",
+      "url": "https://web.archive.org/web/20250516120003/https://help.aliyun.com/zh/model-studio/animateanyone-quick-start/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Alibaba Cloud model list and pricing（原网址 https://www.alibabacloud.com/help/en/model-studio/models）",
+      "url": "https://web.archive.org/web/20260304021333/https://www.alibabacloud.com/help/en/model-studio/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型上架与更新-大模型服务平台百炼-阿里云",
+      "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "【大模型服务平台百炼】部分老旧模型下线通知-阿里云官网公告",
+      "url": "https://www.aliyun.com/notice/118434",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "部分老旧模型下线通知 - 千问AI平台",
+      "url": "https://platform.qianwenai.com/docs/changelog/model-deprecations/old-models.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型下线机制说明-大模型服务平台百炼(Model Studio)-阿里云帮助中心",
+      "url": "https://help.aliyun.com/zh/model-studio/model-depreciation",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

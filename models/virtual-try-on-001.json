@@ -1,0 +1,98 @@
+{
+  "id": "virtual-try-on-001",
+  "object": "model",
+  "created": null,
+  "owned_by": "google",
+  "name": "Virtual Try-On",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": [
+      "google-genai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.06,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "The Virtual Try-On model (virtual-try-on-001) lets you generate virtual try-on images from an image of a person and product photos that you provide.",
+    "docs": "https://docs.cloud.google.com/gemini/platform/models/vto/virtual-try-on-001",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-09-14",
+      "shutdown_date": "2027-03-15",
+      "source": "https://docs.cloud.google.com/gemini/platform/models/vto/virtual-try-on-001"
+    }
+  },
+  "providers": [
+    {
+      "id": "vertex-ai",
+      "model": "virtual-try-on-001",
+      "base_url": "https://{REGION}-aiplatform.googleapis.com",
+      "endpoints": {
+        "images": "POST /v1/projects/{PROJECT_ID}/locations/{REGION}/publishers/google/models/virtual-try-on-001:predict"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "virtual-try-on-preview-08-04"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Virtual Try-On 模型（virtual-try-on-001）可以根据你提供的人物图片和商品照片生成虚拟试穿图片。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Virtual Try-On（Release date January 20, 2026；Deprecation date September 14, 2026；Retirement date March 15, 2027）| Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/vto/virtual-try-on-001",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Gemini platform pricing | Google Cloud（Virtual Try-On $0.06 每张图）",
+      "url": "https://cloud.google.com/model-garden/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Generate Virtual Try-On Images（POST …/models/virtual-try-on-001:predict；google-genai recontext_image）| Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/capabilities/generate-virtual-try-on-images",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Vertex AI release notes（January 23, 2026 GA；取代 virtual-try-on-preview-08-04）",
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

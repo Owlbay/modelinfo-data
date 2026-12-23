@@ -1,0 +1,101 @@
+{
+  "id": "fanout-1.1",
+  "object": "model",
+  "created": 1794441600,
+  "owned_by": "meragpt",
+  "name": "Fanout 1.1",
+  "category": "text",
+  "api": {
+    "types": [
+      "generate",
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 4096,
+    "input": null,
+    "output": 160
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.04,
+      "output": 0.16,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-12",
+    "knowledge_cutoff": null,
+    "description": "Give it a question someone would put to an AI assistant, and it returns the web searches that assistant is likely to run before it answers. Built from searches observed directly from ChatGPT, Claude and Gemini rather than from queries invented by prompting a larger model. If you care whether your pages get cited in AI answers, those searches are what decide it.",
+    "docs": "https://meragpt.com/models/fanout-1",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "meragpt",
+      "model": "fanout-1.1",
+      "base_url": "https://meragpt.com/v1",
+      "endpoints": {
+        "generate": "POST /fanout",
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "fanout-1",
+    "query-fanout-1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "给它一个人们会向 AI 助手提出的问题，它会返回该助手在回答之前可能执行的网页搜索。它基于直接从 ChatGPT、Claude 和 Gemini 观察到的搜索构建，而不是通过提示更大的模型凭空编造的查询。如果你在意自己的页面是否会在 AI 回答中被引用，决定这一点的正是这些搜索。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Fanout 1.1（fanout-1：规格与价格）| meraGPT",
+      "url": "https://meragpt.com/models/fanout-1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models（上下文、价格、单次请求上限）| meraGPT Docs",
+      "url": "https://meragpt.com/docs/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "POST /v1/fanout（请求参数与限制）| meraGPT Docs",
+      "url": "https://meragpt.com/docs/fanout",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Fanout 1.1: the searches an AI assistant runs, with real products and this year’s dates（November 12, 2026）| meraGPT Blog",
+      "url": "https://meragpt.com/blog/introducing-fanout-1-1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat completions（POST /v1/chat/completions）| meraGPT Docs",
+      "url": "https://meragpt.com/docs/chat-completions",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

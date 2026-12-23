@@ -1,0 +1,86 @@
+{
+  "id": "joyai-asr",
+  "object": "model",
+  "created": null,
+  "owned_by": "jd",
+  "name": "JoyAI-ASR",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "hour",
+      "input": 2.5,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "diarization",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "JoyAI-ASR 是京东推出的端云两用语音识别模型，支持实时流式与离线语音转写，强化嘈杂环境、方言、行业专业术语识别能力，可输出带标点、时间戳、说话人区分的文本结果，支持中英文混合、长音频分片处理，适配会议转写、直播字幕、客服语音质检、音频档案解析等业务场景，兼容主流语音服务调用范式，可便捷集成到语音处理业务链路。",
+    "docs": "https://docs.jdcloud.com/cn/jdaip/maas-billing-rules",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "jd",
+      "model": "JoyAI-ASR",
+      "base_url": "https://modelservice.jdcloud.com",
+      "endpoints": {},
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "JoyAI-ASR is a speech recognition model from JD.com for both on-device and cloud use. It supports real-time streaming and offline speech transcription, with strengthened recognition of noisy environments, dialects and industry terminology. It can output text with punctuation, timestamps and speaker separation, and supports mixed Chinese and English as well as chunked processing of long audio. It suits business scenarios such as meeting transcription, live-stream captions, customer-service voice quality inspection and audio archive analysis, is compatible with mainstream speech service calling conventions, and can be easily integrated into speech processing pipelines."
+    }
+  },
+  "sources": [
+    {
+      "title": "模型服务价格及计费规则--JoyBuilder 模型开发平台2.0-帮助文档-京东云",
+      "url": "https://docs.jdcloud.com/cn/jdaip/maas-billing-rules",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "对话（Chat）API--JoyBuilder 模型开发平台2.0-帮助文档-京东云",
+      "url": "https://docs.jdcloud.com/cn/jdaip/chat",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "JoyAI-ASR 模型介绍（京东云 JoyBuilder 存储桶）",
+      "url": "https://joybuilder.s3.cn-north-1.jdcloud-oss.com/llm-model/std-JoyAI-ASR_readme.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

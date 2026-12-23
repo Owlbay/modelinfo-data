@@ -1,0 +1,96 @@
+{
+  "id": "cliptagger-12b",
+  "object": "model",
+  "created": 1755129600,
+  "owned_by": "inference-net",
+  "name": "ClipTagger 12B",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 8192,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.3,
+      "output": 0.5,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "structured_output",
+    "streaming",
+    "batch"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-08-14",
+    "knowledge_cutoff": null,
+    "description": "ClipTagger-12b is a highly efficient, open-source 12-billion parameter vision-language model designed for scalable video understanding, providing frontier-quality performance through schema-consistent JSON outputs for video frames at a fraction of the cost of leading closed-source models.\nClipTagger-12b is a 12-billion parameter vision-language model (VLM) designed for video understanding at massive scale. Developed by Inference.net in collaboration with Grass, this model was created to meet the demanding requirements of trillion-scale video frame captioning workloads.\nClipTagger-12b exceeds or matches the performance of GPT-4.1 and Claude 4 Sonnet, while costing 15x less per generation.\nThe model generates structured, schema-consistent JSON outputs for every video frame, making it ideal for building searchable video databases, content moderation systems, and accessibility tools. It maintains temporal consistency across frames while delivering frontier-quality performance at a fraction of the cost of closed-source alternatives.",
+    "docs": "https://web.archive.org/web/20260605182417/https://inference.net/models/cliptagger-12b/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "inference-net",
+      "model": "inference-net/cliptagger-12b",
+      "base_url": "https://api.inference.net/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "ClipTagger-12b 是一款高效的开源视觉语言模型，拥有 120 亿参数，专为可扩展的视频理解而设计，通过为视频帧输出符合 schema 的一致 JSON，以远低于领先闭源模型的成本提供前沿级质量。\nClipTagger-12b 是一款 120 亿参数的视觉语言模型（VLM），为超大规模视频理解而设计。该模型由 Inference.net 与 Grass 合作开发，用于满足万亿级视频帧描述任务的严苛要求。\nClipTagger-12b 的性能达到或超过 GPT-4.1 和 Claude 4 Sonnet，而每次生成的成本低 15 倍。\n该模型为每个视频帧生成结构化、符合 schema 的 JSON 输出，非常适合构建可搜索的视频数据库、内容审核系统和无障碍工具。它在各帧之间保持时间一致性，同时以远低于闭源方案的成本提供前沿级质量。"
+    }
+  },
+  "sources": [
+    {
+      "title": "ClipTagger 12B 模型页存档（2026-06-05，原网址 https://inference.net/models/cliptagger-12b/）",
+      "url": "https://web.archive.org/web/20260605182417/https://inference.net/models/cliptagger-12b/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing ClipTagger-12b | Inference.net Blog（2025-08-14）",
+      "url": "https://inference.net/blog/cliptagger-12b/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ClipTagger | Inference.net Documentation 存档（2026-04-19，原网址 https://docs.inference.net/workhorse-models/cliptagger）",
+      "url": "https://web.archive.org/web/20260419074204/https://docs.inference.net/workhorse-models/cliptagger",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Inference.net 模型列表接口（现已不含该模型）",
+      "url": "https://api.inference.net/v1/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

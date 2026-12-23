@@ -1,0 +1,117 @@
+{
+  "id": "tofino-2.5",
+  "object": "model",
+  "created": null,
+  "owned_by": "augure",
+  "name": "Tofino 2.5",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 256000,
+    "input": null,
+    "output": 32768
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CAD",
+      "unit": "1M_tokens",
+      "input": 0.5,
+      "output": 1.5,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Our everyday model. Bilingual, low-latency, tuned for drafting, summarization, translation, and quick answers. Free on every plan.",
+    "docs": "https://web.archive.org/web/20260607052457/https://augureai.ca/models/tofino-2-5",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-08-20",
+      "shutdown_date": "2026-09-19",
+      "replacement": [
+        "tofino-3"
+      ],
+      "source": "https://augureai.ca/docs/models"
+    }
+  },
+  "providers": [
+    {
+      "id": "augure",
+      "model": "tofino-2.5",
+      "base_url": "https://api.augureai.ca/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "我们的日常模型。双语、低延迟，针对起草、摘要、翻译和快速回答进行了调优。所有套餐均可免费使用。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Tofino 2.5 | Augure（存档，原网址 https://augureai.ca/models/tofino-2-5）",
+      "url": "https://web.archive.org/web/20260607052457/https://augureai.ca/models/tofino-2-5",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models and lifecycle | Augure Docs",
+      "url": "https://augureai.ca/docs/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Documentation | Augure（2026-06-15 存档，原网址 https://augureai.ca/docs/api）",
+      "url": "https://web.archive.org/web/20260615115813/https://augureai.ca/docs/api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Developer API | Augure（2026-04-12 存档，原网址 https://augureai.ca/developers）",
+      "url": "https://web.archive.org/web/20260412030547/https://augureai.ca/developers",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Developer API | Augure（2026-09-16 存档，原网址 https://augureai.ca/developers）",
+      "url": "https://web.archive.org/web/20260916121458/https://augureai.ca/developers",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Augure Docs",
+      "url": "https://augureai.ca/docs/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Use Augure with LlamaIndex（写明 256K 对应 context_window 256000） | Augure Docs",
+      "url": "https://augureai.ca/docs/integrations/llamaindex",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

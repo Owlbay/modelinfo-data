@@ -1,0 +1,95 @@
+{
+  "id": "spark-x2.6-1.7b",
+  "object": "model",
+  "created": 1794268800,
+  "owned_by": "iflytek",
+  "name": "Spark-X2.6-1.7B",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat",
+      "responses",
+      "messages"
+    ],
+    "sdk": [
+      "@ai-sdk/anthropic",
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "@anthropic-ai/sdk",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 1048576,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-10",
+    "knowledge_cutoff": null,
+    "description": "Spark-X2.6-1.7B在代码、智能体、长文本及多语言能力上实现大幅提升，新增三档推理模式，自研推理框架下的推理效率较 ollama 有所提升。",
+    "docs": "https://maas.xfyun.cn/modelSquare/base/2631407350724635",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "iflytek",
+      "model": "spark-x2.6-1.7b",
+      "base_url": "https://maas-api.cn-huabei-1.xf-yun.com",
+      "endpoints": {
+        "chat": "POST /v2/chat/completions",
+        "responses": "POST /v1/responses",
+        "messages": "POST /anthropic/v1/messages"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Spark-X2.6-1.7B achieves substantial improvements in coding, agent, long-text and multilingual capabilities, adds three reasoning modes, and delivers somewhat higher inference efficiency than ollama under its self-developed inference framework."
+    }
+  },
+  "sources": [
+    {
+      "title": "Spark-X2.6-1.7B 模型详情 | 讯飞星辰 MaaS 模型广场",
+      "url": "https://maas.xfyun.cn/modelSquare/base/2631407350724635",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "星辰 MaaS 模型目录（Spark-X2.6-1.7B）",
+      "url": "https://maas.xfyun.cn/api/v1/gpt-finetune/model/base/list-v2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI Chat 接口文档 | 讯飞星辰 MaaS",
+      "url": "https://maas.xfyun.cn/document/guide/3%E3%80%81API%20%E6%8E%A5%E5%8F%A3/3.1%20%E6%98%9F%E7%81%AB%E6%A8%A1%E5%9E%8B%20API/3.1.1%20Chat.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI Responses 接口文档 | 讯飞星辰 MaaS",
+      "url": "https://maas.xfyun.cn/document/guide/3%E3%80%81API%20%E6%8E%A5%E5%8F%A3/3.1%20%E6%98%9F%E7%81%AB%E6%A8%A1%E5%9E%8B%20API/3.1.2%20Responses.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Anthropic 接口文档 | 讯飞星辰 MaaS",
+      "url": "https://maas.xfyun.cn/document/guide/3%E3%80%81API%20%E6%8E%A5%E5%8F%A3/3.1%20%E6%98%9F%E7%81%AB%E6%A8%A1%E5%9E%8B%20API/3.1.3%20Anthropic.html",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

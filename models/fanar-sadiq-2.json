@@ -1,0 +1,100 @@
+{
+  "id": "fanar-sadiq-2",
+  "object": "model",
+  "created": null,
+  "owned_by": "fanar",
+  "name": "Fanar-Sadiq-2",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat",
+      "generate"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming",
+    "web_search"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Routes each Islamic question to a specialised module: cited fiqh answers, exact Quran verse lookup with quotation checks, zakat and inheritance calculators, and deep research.",
+    "docs": "https://fanar.qa/en/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "fanar",
+      "model": "Fanar-Sadiq-2",
+      "base_url": "https://api.fanar.qa",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null,
+      "features": [
+        "streaming"
+      ]
+    },
+    {
+      "id": "fanar",
+      "model": "Fanar-Sadiq-2",
+      "base_url": "https://api.fanar.qa",
+      "endpoints": {
+        "generate": "POST /v1/sadiq/deep-research"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "fanar",
+      "model": "Fanar-Sadiq-2",
+      "base_url": "https://api.fanar.qa",
+      "endpoints": {
+        "generate": "POST /v1/sadiq/validate"
+      },
+      "reasoning_param": null,
+      "features": [
+        "streaming"
+      ]
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "将每个伊斯兰相关问题路由到专门的模块：附引用的伊斯兰教法（fiqh）解答、带引文校验的古兰经经文精确查找、天课与遗产继承计算器，以及深度研究。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Fanar Models",
+      "url": "https://fanar.qa/en/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Fanar API OpenAPI specification",
+      "url": "https://api.fanar.qa/openapi.json",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

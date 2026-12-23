@@ -1,0 +1,106 @@
+{
+  "id": "mxbai-rerank-large-v1",
+  "object": "model",
+  "created": 1709164800,
+  "owned_by": "mixedbread",
+  "name": "mxbai-rerank-large-v1",
+  "category": "rerank",
+  "api": {
+    "types": [
+      "rerank"
+    ],
+    "sdk": [
+      "@mixedbread/sdk"
+    ]
+  },
+  "limits": {
+    "context": 512,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.15,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2024-02-29",
+    "knowledge_cutoff": null,
+    "description": "mxbai-rerank-large-v1 is the flagship model in the Mixedbread rerank family, offering great accuracy and performance for semantic search enhancement. This open-source reranking model excels at boosting search results, particularly for complex and domain-specific queries, and can be seamlessly integrated into existing keyword-based search systems.",
+    "docs": "https://www.mixedbread.com/blog/mxbai-rerank-v1",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-12-21",
+      "shutdown_date": "2027-01-01",
+      "replacement": [
+        "mxbai-rerank-large-v2"
+      ],
+      "source": "https://www.mixedbread.com/docs/production/model-lifecycle"
+    }
+  },
+  "providers": [
+    {
+      "id": "mixedbread",
+      "model": "mixedbread-ai/mxbai-rerank-large-v1",
+      "base_url": "https://api.mixedbread.com",
+      "endpoints": {
+        "rerank": "POST /v1/reranking"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "mixedbread-ai/mxbai-rerank-large-v1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "mxbai-rerank-large-v1 是 Mixedbread rerank 系列的旗舰模型，为增强语义搜索提供出色的准确率和性能。这款开源重排序模型擅长提升搜索结果，尤其适合复杂查询和特定领域的查询，并可无缝集成到现有的基于关键词的搜索系统中。"
+    }
+  },
+  "sources": [
+    {
+      "title": "mxbai-rerank-v1 | Mixedbread Blog",
+      "url": "https://www.mixedbread.com/blog/mxbai-rerank-v1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Lifecycle | Mixedbread Docs",
+      "url": "https://www.mixedbread.com/docs/production/model-lifecycle",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：mxbai-rerank-large-v1 | Mixedbread Docs（原网址 https://www.mixedbread.com/docs/models/reranking/mxbai-rerank-large-v1）",
+      "url": "https://web.archive.org/web/20251115151753/https://www.mixedbread.com/docs/models/reranking/mxbai-rerank-large-v1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Mixedbread API OpenAPI 规范",
+      "url": "https://api.mixedbread.com/openapi.json",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Mixedbread Docs",
+      "url": "https://www.mixedbread.com/docs/changelog",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

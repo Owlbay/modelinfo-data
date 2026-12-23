@@ -1,0 +1,125 @@
+{
+  "id": "celeris-1-magnus",
+  "object": "model",
+  "created": 1788134400,
+  "owned_by": "celeris",
+  "name": "Celeris-1 Magnus",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "chat",
+      "responses",
+      "completions"
+    ],
+    "sdk": [
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": 16384
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "medium",
+      "xhigh"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.2,
+      "output": 0.7,
+      "cache_read": 0.02,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-08-31",
+    "knowledge_cutoff": null,
+    "description": "The fastest model for agentic work.\nMagnus is built for agents that need to think, use tools, and get things done, without waiting around.",
+    "docs": "https://celeris.ai/celeris-1-magnus",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "celeris",
+      "model": "celeris-1-magnus",
+      "base_url": "https://inference.celeris.ai/celeris-1-magnus/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /responses",
+        "completions": "POST /completions"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "responses": "chat_template_kwargs.enable_thinking"
+      }
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "用于智能体工作的最快模型。\nMagnus 专为需要思考、使用工具并把事情做完而无需干等的智能体打造。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Celeris-1 Magnus: the fastest model for agentic use cases",
+      "url": "https://celeris.ai/celeris-1-magnus",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Celeris Docs",
+      "url": "https://docs.celeris.ai/models.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Making requests | Celeris Docs",
+      "url": "https://docs.celeris.ai/making-requests.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image input | Celeris Docs",
+      "url": "https://docs.celeris.ai/images.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API reference | Celeris Docs",
+      "url": "https://docs.celeris.ai/api-reference.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Celeris Docs",
+      "url": "https://docs.celeris.ai/pricing.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Celeris-1 Magnus（2026-08-31）",
+      "url": "https://celeris.ai/introducing-celeris-1-magnus",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

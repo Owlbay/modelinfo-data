@@ -1,0 +1,91 @@
+{
+  "id": "glm-realtime-air",
+  "object": "model",
+  "created": null,
+  "owned_by": "zhipu",
+  "name": "GLM-Realtime-Air",
+  "category": "speech",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": 1024
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio",
+      "video"
+    ],
+    "output": [
+      "text",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "minute",
+      "input": 0.3,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming",
+    "web_search"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "GLM-Realtime 是一款音视频通话模型，能够提供实时的视频通话功能，通话记忆时长长达 2 分钟，具有跨文本、音频和视频进行实时推理的能力。",
+    "docs": "https://docs.bigmodel.cn/cn/guide/models/sound-and-video/glm-realtime",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "zhipu",
+      "model": "glm-realtime-air",
+      "base_url": "wss://open.bigmodel.cn/api/paas/v4",
+      "endpoints": {
+        "realtime": "WS /realtime"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "GLM-Realtime is an audio and video call model that provides real-time video calling, with a call memory of up to 2 minutes and the ability to reason in real time across text, audio and video."
+    }
+  },
+  "sources": [
+    {
+      "title": "GLM-Realtime | 智谱 AI 开放文档",
+      "url": "https://docs.bigmodel.cn/cn/guide/models/sound-and-video/glm-realtime",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API 定价 | 智谱 AI 开放文档",
+      "url": "https://docs.bigmodel.cn/cn/guide/start/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "音视频通话（接口参数） | 智谱 AI 开放文档",
+      "url": "https://docs.bigmodel.cn/cn/asyncapi/realtime",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

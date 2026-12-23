@@ -1,0 +1,98 @@
+{
+  "id": "neural4d-3.0",
+  "object": "model",
+  "created": null,
+  "owned_by": "dreamtech",
+  "name": "N4D 3.0",
+  "category": "3d",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 0.1,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Capture fine details and crisp lettering in 4K³ geometry. Start with a front view and add references from any angle.",
+    "docs": "https://www.neural4d.com/features/n4d-3-0",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "dreamtech",
+      "model": "dreamtech/neural4d-3.0",
+      "base_url": "https://api.neural4d.com/openapi/v1",
+      "endpoints": {
+        "3d": "POST /3dmodels/generations"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "dreamtech/neural4d-3.0",
+    "dreamtech/neural4d-2.5"
+  ],
+  "translations": {
+    "zh": {
+      "description": "以 4K³ 几何捕捉精细细节与清晰的文字。从正面视图开始，再添加任意角度的参考图。"
+    }
+  },
+  "sources": [
+    {
+      "title": "N4D 3.0 | Four Upgrades to AI 3D Model Generation",
+      "url": "https://www.neural4d.com/features/n4d-3-0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create 3D model generation tasks | Neural4D API Docs（模型 ID、端点、输入；neural4d-2.5 为兼容标识，新任务一律返回 neural4d-3.0）",
+      "url": "https://docs.neural4d.com/en/v1-api-reference/3d-generation/create-3d-generation-tasks",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Quickstart | Neural4D API Docs（Base URL）",
+      "url": "https://docs.neural4d.com/en/v1-overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Neural4D Pricing（按积分计费：生成 10 积分/次，加贴图、加 PBR 各另加 10 积分）",
+      "url": "https://www.neural4d.com/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Neural4D 首页 FAQ（文生 3D、图生 3D 不带贴图均为 10 积分/次；积分包固定价 100 积分 = 1 美元）",
+      "url": "https://www.neural4d.com/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

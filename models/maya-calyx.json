@@ -1,0 +1,87 @@
+{
+  "id": "maya-calyx",
+  "object": "model",
+  "created": null,
+  "owned_by": "maya-research",
+  "name": "Maya Calyx",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Text-to-speech for eleven Indian languages, including Indian English. Several voices, both speaking every language, streaming 24 kHz audio over a single HTTP POST.\n\nAudio starts arriving before the full clip is generated and keeps streaming, so you can play it as it lands instead of waiting for the whole thing.",
+    "docs": "https://www.mayaresearch.ai/llm.txt",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "maya-research",
+      "model": "Maya Calyx",
+      "base_url": "https://tts.mayaresearch.ai",
+      "endpoints": {
+        "audio": "POST /v1/tts"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "maya-research",
+      "model": "Maya Calyx",
+      "base_url": "wss://tts.mayaresearch.ai",
+      "endpoints": {
+        "realtime": "WS /v1/tts/stream"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "面向十一种印度语言（包括印度英语）的文本转语音。有多个音色，均能说所有语言，通过单个 HTTP POST 以流式方式输出 24 kHz 音频。\n\n音频在整段片段生成完之前就开始到达并持续流式传输，因此你可以边接收边播放，而不必等待全部完成。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Maya Calyx API",
+      "url": "https://www.mayaresearch.ai/llm.txt",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Developers | Maya Research",
+      "url": "https://www.mayaresearch.ai/developers/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Maya Calyx | Voice library | Maya Research",
+      "url": "https://www.mayaresearch.ai/voices/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

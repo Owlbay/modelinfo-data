@@ -1,0 +1,122 @@
+{
+  "id": "mo-2.1",
+  "object": "model",
+  "created": null,
+  "owned_by": "modaic",
+  "name": "Mo 2.1",
+  "category": "decision",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": [
+      "modaic"
+    ]
+  },
+  "limits": {
+    "context": 262144,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text",
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.04,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "fine_tuning"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "A multimodal decision model from Modaic that classifies documents and extracts fields from text and images in one request.\nMo 2.1 is Modaic’s 27B decision model for text and images. It combines classification and field extraction in one request. Given an invoice, it can identify the document type, read the total as a number and format the due date for your database.\nMo 2.1 can also show where an answer came from. For a text input, Span returns the exact substring and its start and end offsets. For a scanned page, Box returns coordinates you can use to highlight the relevant region. Span is available at inference time only.",
+    "docs": "https://modaic.dev/models/mo-2.1",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "modaic",
+      "model": "mo-2.1",
+      "base_url": "https://modaic.dev/api",
+      "endpoints": {
+        "systemone": "POST /v1/systemone"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "mo-latest"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Modaic 的多模态决策模型，可在一次请求中对文档分类，并从文本和图像中提取字段。\nMo 2.1 是 Modaic 面向文本和图像的 27B 决策模型。它在一次请求中结合分类与字段提取。给定一张发票，它可以识别文档类型、将总额读取为数字，并按您的数据库格式化到期日。\nMo 2.1 还可以显示答案的出处。对于文本输入，Span 返回精确的子串及其起止偏移量。对于扫描页面，Box 返回可用于高亮相关区域的坐标。Span 仅在推理时可用。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Mo 2.1 | Modaic",
+      "url": "https://modaic.dev/models/mo-2.1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Mo 2.1（官方 Markdown 版）| Modaic",
+      "url": "https://modaic.dev/models/mo-2.1.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Modaic llms.txt（262k-token context window）",
+      "url": "https://modaic.dev/llms.txt",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model APIs overview | Modaic Docs",
+      "url": "https://docs.modaic.dev/docs/model-apis/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Run Inference（POST /v1/systemone）| Modaic Docs",
+      "url": "https://docs.modaic.dev/docs/api-reference/inference/run-inference",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deprecation（mo-latest 指向 mo-2.1）| Modaic Docs",
+      "url": "https://docs.modaic.dev/docs/model-apis/deprecation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Modaic Docs",
+      "url": "https://docs.modaic.dev/docs/reference/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Fine-tuning (RLCD) | Modaic Docs",
+      "url": "https://docs.modaic.dev/docs/models/finetuning_models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SDK installation | Modaic Docs",
+      "url": "https://docs.modaic.dev/docs/sdks/installation",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

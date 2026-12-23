@@ -1,0 +1,142 @@
+{
+  "id": "corti-s1-instant",
+  "object": "model",
+  "created": 1787184000,
+  "owned_by": "corti",
+  "name": "Corti S1 Instant",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat",
+      "messages",
+      "responses",
+      "completions"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 1048576,
+    "input": 1048576,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 1,
+      "output": 4,
+      "cache_read": 0.1,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-08-20",
+    "knowledge_cutoff": null,
+    "description": "Standard models produce a chain-of-thought reasoning trace before the final answer. The trace is visible in the reasoning field of chat-completion responses and as structured type: \"reasoning\" output items in the Responses API. The -instant variants skip this step and return only the answer, making them faster and cheaper per token.",
+    "docs": "https://docs.corti.ai/models/models#reasoning-vs-instant",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "corti",
+      "model": "corti-s1-instant",
+      "base_url": "https://ai.eu.corti.app",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "messages": "POST /anthropic/v1/messages",
+        "responses": "POST /v1/responses",
+        "completions": "POST /v1/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "标准模型会在最终答案之前生成思维链推理轨迹。该轨迹可在 chat-completion 响应的 reasoning 字段中看到，在 Responses API 中则以结构化的 type: \"reasoning\" 输出项呈现。-instant 变体跳过这一步，只返回答案，因此速度更快、每 token 成本更低。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models — Corti API Documentation（价格表数值为 API 模型列表与官网价格页的两倍，未采用）",
+      "url": "https://docs.corti.ai/models/models#reasoning-vs-instant",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GET /v1/models — Corti Models API（公开模型列表，EU：max_input_tokens、capabilities、effort.levels、cost）",
+      "url": "https://ai.eu.corti.app/v1/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Corti Models — S1 and open-weight LLMs（价格表，含 -instant 与 embedding）",
+      "url": "https://corti.ai/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing — Corti（Corti Models 价格）",
+      "url": "https://corti.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Corti Models release notes（2026-08-20 General Availability；底座升级记录）",
+      "url": "https://docs.corti.ai/release-notes/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Regions — Corti API Documentation（EU / US base URL；US 由 Azure 托管的 OpenAI 模型提供）",
+      "url": "https://docs.corti.ai/models/regions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "List available models — Corti API Reference（模型 ID、-instant 不产生推理、推理强度）",
+      "url": "https://docs.corti.ai/api-reference/corti-models/models/list-available-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create chat completion — Corti API Reference（tools、response_format、stream、reasoning_effort）",
+      "url": "https://docs.corti.ai/api-reference/corti-models/chat/create-chat-completion",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create response — Corti API Reference",
+      "url": "https://docs.corti.ai/api-reference/corti-models/responses/create-response",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create message (Anthropic) — Corti API Reference",
+      "url": "https://docs.corti.ai/api-reference/corti-models/anthropic/create-message-anthropic",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create completion — Corti API Reference",
+      "url": "https://docs.corti.ai/api-reference/corti-models/completions/create-completion",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Replace your LLM provider — Corti API Documentation（OpenAI SDK 用法、图像输入）",
+      "url": "https://docs.corti.ai/models/quickstart",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

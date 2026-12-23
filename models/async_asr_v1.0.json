@@ -1,0 +1,106 @@
+{
+  "id": "async_asr_v1.0",
+  "object": "model",
+  "created": null,
+  "owned_by": "async",
+  "name": "Async ASR v1.0",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "hour",
+      "input": 0.5,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Multilingual speech recognition model. Supports file upload and real-time streaming via WebSocket.",
+    "docs": "https://docs.async.com/models-2161359m0",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "async",
+      "model": "async_asr_v1.0",
+      "base_url": "https://api.async.com",
+      "endpoints": {
+        "audio": "POST /speech_to_text"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "async",
+      "model": "async_asr_v1.0",
+      "base_url": "wss://api.async.com",
+      "endpoints": {
+        "realtime": "WS /speech_to_text/stream"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "多语言语音识别模型。支持文件上传，以及通过 WebSocket 进行实时流式传输。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models | Async Voice API Docs",
+      "url": "https://docs.async.com/models-2161359m0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Billing & Pricing | Async Voice API Docs",
+      "url": "https://docs.async.com/billing-pricing-2243956m0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Getting Started with the Async Voice API（API 地址）| Async Voice API Docs",
+      "url": "https://docs.async.com/getting-started-with-the-async-voice-api-990331m0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech to Text | Async Voice API Docs",
+      "url": "https://docs.async.com/speech-to-text-39464639e0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech to Text (WebSocket) | Async Voice API Docs",
+      "url": "https://docs.async.com/speech-to-text-websocket-3509403w0",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -54,15 +54,22 @@
     "knowledge_cutoff": null,
     "description": "Previous-generation speech-to-speech model.",
     "docs": "https://docs.x.ai/developers/models/grok-voice-2.0",
-    "verified_at": "2026-11-07"
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-10-14",
+      "replacement": [
+        "grok-voice-3.0"
+      ],
+      "source": "https://web.archive.org/web/20261020000000/https://docs.x.ai/developers/release-notes"
+    }
   },
   "providers": [
     {
       "id": "xai",
       "model": "grok-voice-2.0",
-      "base_url": "https://api.x.ai",
+      "base_url": "wss://api.grok.com",
       "endpoints": {
-        "realtime": "GET /v1/realtime"
+        "realtime": "WS /v1/realtime"
       },
       "reasoning_param": null
     }
@@ -100,6 +107,21 @@
       "title": "Models and Pricing（Voice Pricing：grok-voice-2.0）| xAI Docs",
       "url": "https://docs.x.ai/developers/pricing",
       "retrieved_at": "2026-10-20"
+    },
+    {
+      "title": "Release Notes（2026-10-19 存档）",
+      "url": "https://web.archive.org/web/20261020000000/https://docs.x.ai/developers/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Release notes",
+      "url": "https://docs.x.ai/developers/release-notes.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Voice | Inference API - REST API Reference | SpaceXSI Docs（WebSocket endpoint: wss://api.grok.com/v1/realtime）",
+      "url": "https://docs.grok.com/developers/rest-api-reference/inference/voice",
+      "retrieved_at": "2026-12-23"
     }
   ]
 }

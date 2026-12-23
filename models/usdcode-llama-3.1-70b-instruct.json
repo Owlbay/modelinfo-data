@@ -1,0 +1,87 @@
+{
+  "id": "usdcode-llama-3.1-70b-instruct",
+  "object": "model",
+  "created": null,
+  "owned_by": "nvidia",
+  "name": "USD Code",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": 2048
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "USD Code is an OpenUSD Python code generation and knowledge answering model that helps developers to write OpenUSD code and answer OpenUSD knowledge questions.\nThe following NIM are used by USD Code:\n- Llama-3.1-70b-instruct\n- nv-embedqa-e5-v5\nLlama-3.1-70b-instruct is used to drive the code generation and the agentic workflow, while NVIDIA Retrieval QA E5 Embedding is used for Retrieval Augmented Generation (RAG) to answer OpenUSD knowledge questions, USD code generation, and high-level Helper Function-based code generation. Helper Functions provide high-level abstractions leveraging the USD API, enabling developers to efficiently manage complex tasks such as creating, modifying, and querying USD scene.\nThis model is ready for commercial use.",
+    "docs": "https://build.nvidia.com/nvidia/usdcode",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-03-26",
+      "source": "https://build.nvidia.com/nvidia/usdcode"
+    }
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/usdcode-llama-3.1-70b-instruct",
+      "base_url": "https://integrate.api.nvidia.com",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/usdcode-llama-3.1-70b-instruct"
+  ],
+  "translations": {
+    "zh": {
+      "description": "USD Code 是一款 OpenUSD Python 代码生成与知识问答模型，帮助开发者编写 OpenUSD 代码并回答 OpenUSD 知识问题。\nUSD Code 使用以下 NIM：\n- Llama-3.1-70b-instruct\n- nv-embedqa-e5-v5\nLlama-3.1-70b-instruct 用于驱动代码生成和智能体工作流，NVIDIA Retrieval QA E5 Embedding 则用于检索增强生成（RAG），以回答 OpenUSD 知识问题、生成 USD 代码以及进行基于高层辅助函数的代码生成。辅助函数利用 USD API 提供高层抽象，使开发者能够高效管理创建、修改和查询 USD 场景等复杂任务。\n该模型可用于商业用途。"
+    }
+  },
+  "sources": [
+    {
+      "title": "usdcode Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/usdcode",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "usdcode Model Card (Markdown) | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/usdcode.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "llama-3_3-nemotron-super-49b-v1 Model Card (Markdown) | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/llama-3_3-nemotron-super-49b-v1.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

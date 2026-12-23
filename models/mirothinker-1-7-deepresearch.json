@@ -1,0 +1,92 @@
+{
+  "id": "mirothinker-1-7-deepresearch",
+  "object": "model",
+  "created": null,
+  "owned_by": "miromind",
+  "name": "MiroThinker 1.7 Deep Research",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat",
+      "responses"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 262144,
+    "input": null,
+    "output": 16384
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 4,
+      "output": 25,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "web_search",
+    "code_execution"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Flagship deep research model. Stronger reasoning depth and broader tool use.",
+    "docs": "https://platform.miromind.ai/docs/chat-completions",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "miromind",
+      "model": "mirothinker-1-7-deepresearch",
+      "base_url": "https://api.miromind.ai",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "responses": "POST /v1/responses"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "旗舰深度研究模型。推理深度更强，工具使用更广泛。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Chat Completions API | MiroMind Platform",
+      "url": "https://platform.miromind.ai/docs/chat-completions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing & Billing | MiroMind Platform（标准价；网页抓取另收 $0.05/次；限时 25% 折扣未计入）",
+      "url": "https://platform.miromind.ai/docs/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Responses API | MiroMind Platform",
+      "url": "https://platform.miromind.ai/docs/responses-api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

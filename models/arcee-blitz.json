@@ -1,0 +1,103 @@
+{
+  "id": "arcee-blitz",
+  "object": "model",
+  "created": 1740096000,
+  "owned_by": "arcee",
+  "name": "Arcee Blitz",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 32768,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.45,
+      "output": 0.75,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-02-21",
+    "knowledge_cutoff": null,
+    "description": "Arcee-Blitz (24B) is a new Mistral-based 24B model distilled from DeepSeek, designed to be both fast and efficient. We view it as a practical “workhorse” model that can tackle a range of tasks without the overhead of larger architectures.",
+    "docs": "https://docs.arcee.ai/other/post-trains",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "arcee",
+      "model": "blitz",
+      "base_url": "https://conductor.arcee.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Arcee-Blitz（24B）是一款基于 Mistral、从 DeepSeek 蒸馏而来的全新 24B 模型，兼顾快速与高效。我们将其视为一款实用的“主力”模型，能够处理各类任务，而没有更大架构的开销。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Post Trains | Arcee AI Documentation（写明已退役）",
+      "url": "https://docs.arcee.ai/other/post-trains",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Direct Model Invocation | Arcee AI Documentation",
+      "url": "https://docs.arcee.ai/arcee-conductor/features-and-functionality/direct-model-invocation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Arcee Conductor 文档（价格见页内图片）",
+      "url": "https://docs.arcee.ai/arcee-conductor/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Meet Arcee-Maestro-7B-Preview and Arcee-Blitz | Arcee AI Blog（2025-02-20，原网址 https://www.arcee.ai/blog/arcee-maestro-7b-preview-arcee-blitz-advancing-reasoning-and-speed-in-smaller-models）",
+      "url": "https://web.archive.org/web/20250220170554/https://www.arcee.ai/blog/arcee-maestro-7b-preview-arcee-blitz-advancing-reasoning-and-speed-in-smaller-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Arcee AI SLMs Now Available on Together.ai and OpenRouter | Arcee AI Blog（2025-06-24，原网址 https://www.arcee.ai/blog/arcee-ai-small-language-models-on-together-ai-and-openrouter）",
+      "url": "https://web.archive.org/web/20250624092602/https://www.arcee.ai/blog/arcee-ai-small-language-models-on-together-ai-and-openrouter",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "arcee-ai/Arcee-Blitz | Hugging Face",
+      "url": "https://huggingface.co/arcee-ai/Arcee-Blitz",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

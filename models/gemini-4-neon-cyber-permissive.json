@@ -1,0 +1,192 @@
+{
+  "id": "gemini-4-neon-cyber-permissive",
+  "object": "model",
+  "created": 1795392000,
+  "owned_by": "google",
+  "name": "Gemini 4 Neon for cyber",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "generate",
+      "chat",
+      "batch",
+      "interactions"
+    ],
+    "sdk": [
+      "@google/genai",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 1048576,
+    "input": null,
+    "output": 65536
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "document"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 3,
+      "output": 15,
+      "cache_read": 0.15,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching",
+    "batch",
+    "web_search",
+    "code_execution",
+    "computer_use"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-23",
+    "knowledge_cutoff": null,
+    "description": "Gemini Neon for cyber is a version of Gemini Neon for defensive cybersecurity use cases, such as vulnerability discovery, reverse engineering, exploit verification, and patch generation. Gemini Neon for cyber is a Google Frontier Cyber Model subject to Section 31 of the Service Specific Terms (for details, see Abuse monitoring).",
+    "docs": "https://docs.cloud.google.com/gemini/platform/models/gemini/4-neon#cyber",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "vertex-ai",
+      "model": "gemini-4-neon-cyber-permissive",
+      "base_url": "https://aiplatform.googleapis.com",
+      "endpoints": {
+        "generate": "POST /v1/projects/{PROJECT_ID}/locations/global/publishers/google/models/gemini-4-neon-cyber-permissive:generateContent",
+        "interactions": "POST /v1/projects/{PROJECT_ID}/locations/global/interactions"
+      },
+      "reasoning_param": "generationConfig.thinkingConfig.thinkingLevel",
+      "reasoning_params": {
+        "generate": "generationConfig.thinkingConfig.thinkingLevel",
+        "interactions": "generation_config.thinking_level"
+      }
+    },
+    {
+      "id": "vertex-ai",
+      "model": "google/gemini-4-neon-cyber-permissive",
+      "base_url": "https://aiplatform.googleapis.com",
+      "endpoints": {
+        "chat": "POST /v1/projects/{PROJECT_ID}/locations/global/endpoints/openapi/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Gemini Neon for cyber 是 Gemini Neon 的一个版本，面向防御性网络安全用例，例如漏洞发现、逆向工程、漏洞利用验证和补丁生成。Gemini Neon for cyber 是一款 Google Frontier Cyber Model，受《服务专用条款》第 31 节约束（详情请参阅滥用监控）。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Gemini Neon（Gemini Neon for cyber；Model ID gemini-4-neon-cyber-permissive；allowlist only；默认 HIGH，支持 LOW、MEDIUM、HIGH、XHIGH）| Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/4-neon#cyber",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model versions and lifecycle | Gemini platform | Google Cloud Documentation（gemini-4-neon-cyber-permissive，November 23, 2026）",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/model-versions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Gemini platform pricing | Google Cloud（Gemini 4 Neon Cyber Permissive Global 标准价 $3 / $15，cache read $0.15）",
+      "url": "https://cloud.google.com/model-garden/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Thinking（Gemini Neon for cyber：LOW、MEDIUM、HIGH、XHIGH）| Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/capabilities/thinking",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Interactions API（Supported models 含 Gemini Neon for cyber）| Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/capabilities/interactions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Interactions API developer guide（POST /v1/projects/PROJECT_ID/locations/global/interactions）| Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/capabilities/interactions/developer-guide",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat Completions API（支持的模型含 Gemini Neon for cyber）| Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/migrate/openai",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Batch inference（支持的模型含 Gemini Neon for cyber）| Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/consumption-options/batch-inference",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Structured output（支持的模型含 Gemini Neon for cyber）| Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/capabilities/control-generated-output",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Context caching（支持的模型含 Gemini Neon for cyber）| Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/capabilities/context-caching",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Function calling（支持的模型含 Gemini Neon for cyber）| Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/tools/function-calling",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Get started with the Gemini platform（API_ENDPOINT https://aiplatform.googleapis.com；npm install @google/genai）| Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/start",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI compatibility（base_url https://aiplatform.googleapis.com/v1/projects/{project_id}/locations/{location}/endpoints/openapi；模型名 google/<model>） | Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/start/openai",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Release notes（Gemini 4 Neon for cyber GA；GenerateContent、Interactions API、Chat Completions API；共用 1,048,576 Token 上限）| Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Grounding with Google Search",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/tools/grounding/grounding-with-google-search",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Code execution",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/tools/code-execution",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Computer use",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/tools/computer-use",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

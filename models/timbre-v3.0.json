@@ -1,0 +1,123 @@
+{
+  "id": "timbre-v3.0",
+  "object": "model",
+  "created": 1791936000,
+  "owned_by": "gnani",
+  "name": "Timbre v3.0",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "gnani-vachana"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "INR",
+      "unit": "1M_characters",
+      "input": 1800,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-14",
+    "knowledge_cutoff": null,
+    "description": "Timbre v3.0 is Gnani’s latest text-to-speech (TTS) model. It adds 12 inline audio tags for expressions, mid-sentence code-switching (in beta), Indian-format number and date reading, and time to first byte under 150 ms. It ships with 13 voices.",
+    "docs": "https://www.gnani.ai/resources/timbre-v3",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "gnani",
+      "model": "timbre-v3.0",
+      "base_url": "https://api.vachana.ai",
+      "endpoints": {
+        "audio": "POST /api/v1/tts/inference"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "gnani",
+      "model": "timbre-v3.0",
+      "base_url": "wss://api.vachana.ai",
+      "endpoints": {
+        "realtime": "WS /api/v1/tts"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Timbre v3.0 是 Gnani 最新的文本转语音（TTS）模型。它新增了 12 个用于表达情感的行内音频标签、句中语码转换（测试版）、印度格式的数字与日期朗读，首字节时间低于 150 毫秒。它附带 13 种音色。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Gnani Timbre v3.0 | Gnani AI",
+      "url": "https://www.gnani.ai/resources/timbre-v3",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text-to-Speech (REST) | Gnani AI Docs",
+      "url": "https://docs.gnani.ai/api/TTS/tts-inference",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text-to-Speech (Streaming) | Gnani AI Docs",
+      "url": "https://docs.gnani.ai/api/TTS/tts-sse",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text-to-Speech (Realtime) | Gnani AI Docs",
+      "url": "https://docs.gnani.ai/api/TTS/tts-websocket",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Capability matrix | Gnani AI Docs",
+      "url": "https://docs.gnani.ai/api/introduction/capability-matrix",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK — Text-to-Speech | Gnani AI Docs",
+      "url": "https://docs.gnani.ai/python-sdk/text-to-speech",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Limits and billing | Gnani AI Docs（₹20/小时音频、₹18/1 万字符，不含 GST，各模型同价）",
+      "url": "https://docs.gnani.ai/resources/limits-and-billing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Gnani AI launches Timbre v3.0 | Gnani AI Newsroom（2026-10-14 发布）",
+      "url": "https://www.gnani.ai/press-releases/gnani-ai-launches-timbre-v3-0-expressive-ai-speech",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

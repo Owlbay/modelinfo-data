@@ -46,7 +46,8 @@
   ],
   "features": [
     "structured_output",
-    "streaming"
+    "streaming",
+    "fine_tuning"
   ],
   "info": {
     "status": "retired",
@@ -54,7 +55,15 @@
     "knowledge_cutoff": null,
     "description": "Open-weight Qwen3 model with switchable thinking and non-thinking modes.",
     "docs": "https://www.alibabacloud.com/help/en/model-studio/text-generation-model",
-    "verified_at": "2026-10-11"
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-06-08",
+      "shutdown_date": "2026-10-10",
+      "replacement": [
+        "qwen3.6-flash"
+      ],
+      "source": "https://platform.qianwenai.com/docs/changelog/model-deprecations/delayed-deprecation.md"
+    }
   },
   "providers": [
     {
@@ -93,6 +102,31 @@
       "title": "[Model Studio] Notice on the Postponed Retirement of Selected Legacy Models | Alibaba Cloud",
       "url": "https://www.alibabacloud.com/en/notice/model_studio_notice_on_the_postponed_retirement_of_selected_legacy_models_7d0",
       "retrieved_at": "2026-10-11"
+    },
+    {
+      "title": "【大模型服务平台百炼】部分历史快照模型下线通知-阿里云官网公告",
+      "url": "https://www.aliyun.com/notice/118345",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "部分老旧模型延期下线通知 - 千问AI平台",
+      "url": "https://platform.qianwenai.com/docs/changelog/model-deprecations/delayed-deprecation.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "部分历史快照模型下线通知 - 千问AI平台",
+      "url": "https://platform.qianwenai.com/docs/changelog/model-deprecations/snapshot-models.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型调优简介 - 阿里云百炼（支持的模型表：qwen3-14b 勾选 SFT、DPO）",
+      "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/model-training-overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "微调训练计费 - 千问AI平台（历史型号的北京训练单价）",
+      "url": "https://platform.qianwenai.com/docs/developer-guides/fine-tuning/training-billing.md",
+      "retrieved_at": "2026-12-23"
     }
   ]
 }

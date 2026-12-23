@@ -1,0 +1,114 @@
+{
+  "id": "stt-translate",
+  "object": "model",
+  "created": 1782259200,
+  "owned_by": "gradium",
+  "name": "stt-translate",
+  "category": "translation",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "gradium"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-06-24",
+    "knowledge_cutoff": null,
+    "description": "stt-translate takes speech in any of five languages and returns translated text in any of the same five languages: English (EN), French (FR), German (DE), Spanish (ES), and Portuguese (PT). Any source language maps to any target language across that set, in any direction, for 20 language pairs in total.\n\nInspired by the Hibiki-Zero framework for learning real-time speech translation (Labiausse et al.: arxiv.org/abs/2602.11072), we build a model that optimizes low latency and high accuracy jointly through Reinforcement Learning. Because translation happens inside the speech model rather than in a separate text stage downstream, there is no intermediate transcript to wait on and no handoff between systems. You can try it live on the live translation page.",
+    "docs": "https://gradium.ai/blog/launching-gradium-translate",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "gradium",
+      "model": "stt-translate",
+      "base_url": "https://api.gradium.ai",
+      "endpoints": {
+        "audio": "POST /api/speech/asr"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "gradium",
+      "model": "stt-translate",
+      "base_url": "wss://api.gradium.ai",
+      "endpoints": {
+        "audio": "WS /api/speech/asr"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "stt-translate 接收五种语言中任意一种的语音，并以同样这五种语言中的任意一种返回翻译后的文本：英语（EN）、法语（FR）、德语（DE）、西班牙语（ES）和葡萄牙语（PT）。在这一范围内，任何源语言都可以按任意方向对应任何目标语言，共 20 个语言对。\n\n受用于学习实时语音翻译的 Hibiki-Zero 框架（Labiausse 等：arxiv.org/abs/2602.11072）启发，我们构建了一个通过强化学习同时优化低延迟与高准确率的模型。由于翻译发生在语音模型内部，而不是在下游单独的文本阶段，因此无需等待中间转写文本，系统之间也没有交接。您可以在实时翻译页面上现场试用。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Launching Gradium Translate: the best accuracy-latency tradeoff against gemini-3.5-live-translate and gpt-realtime-translate | Gradium（June 24, 2026）",
+      "url": "https://gradium.ai/blog/launching-gradium-translate",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech-to-Text Overview | Gradium API",
+      "url": "https://docs.gradium.ai/guides/speech-to-text-overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "STT WebSocket Stream | Gradium API Reference",
+      "url": "https://docs.gradium.ai/api-reference/endpoint/stt-websocket",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "STT POST Endpoint | Gradium API Reference",
+      "url": "https://docs.gradium.ai/api-reference/endpoint/stt-post",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech-to-Speech (WebSocket) | Gradium API",
+      "url": "https://docs.gradium.ai/guides/speech-to-speech",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Credits | Gradium API",
+      "url": "https://docs.gradium.ai/guides/credits",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Gradium",
+      "url": "https://gradium.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech-to-Text (WebSocket) - Gradium API",
+      "url": "https://docs.gradium.ai/guides/speech-to-text",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

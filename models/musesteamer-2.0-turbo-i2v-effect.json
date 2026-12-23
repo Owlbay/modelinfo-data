@@ -1,0 +1,103 @@
+{
+  "id": "musesteamer-2.0-turbo-i2v-effect",
+  "object": "model",
+  "created": null,
+  "owned_by": "baidu",
+  "name": "MuseSteamer-2.0-Turbo-I2V-Effect",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "video",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 1.4,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "支持多特效风格的有声动态视频内容生成。",
+    "docs": "https://cloud.baidu.com/doc/qianfan-docs/s/amejnlwya",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-02-06",
+      "shutdown_date": "2026-02-06",
+      "source": "https://cloud.baidu.com/doc/qianfan/s/zmh4stou3"
+    }
+  },
+  "providers": [
+    {
+      "id": "baidu",
+      "model": "musesteamer-2.0-turbo-i2v-effect",
+      "base_url": "https://qianfan.baidubce.com",
+      "endpoints": {
+        "video": "POST /video/generations"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "MuseSteamer-2.0-Turbo-I2V-Effect",
+    "MuseSteamer-2.0-Turbo-Effect"
+  ],
+  "translations": {
+    "en": {
+      "description": "Supports generation of dynamic video content with sound in multiple special-effect styles."
+    }
+  },
+  "sources": [
+    {
+      "title": "百度蒸汽机（MuseSteamer）MCP | 百度千帆",
+      "url": "https://cloud.baidu.com/doc/qianfan-docs/s/amejnlwya",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "创建视频生成任务（蒸汽机 2.0） | 百度千帆 API 参考",
+      "url": "https://cloud.baidu.com/doc/qianfan-api/s/Xme6ul5g4",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "视频生成 | 百度千帆",
+      "url": "https://cloud.baidu.com/doc/qianfan-docs/s/rmejr4y27",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型版本升级及退役机制 | 百度千帆（模型退役历史记录列有该模型，页面误写为 MMuseSteamer-2.0-Turbo-I2V-Effect）",
+      "url": "https://cloud.baidu.com/doc/qianfan/s/zmh4stou3",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型服务计费 | 百度千帆（2025-11-13 存档）",
+      "url": "https://web.archive.org/web/20251113210835/https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "evon-v3.5",
+  "object": "model",
+  "created": 1796256000,
+  "owned_by": "gnani",
+  "name": "Gnani Evon v3.5",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "gnani-vachana",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "none",
+      "minimal",
+      "low",
+      "medium",
+      "high"
+    ]
+  },
+  "prices": [],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "web_search"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-03",
+    "knowledge_cutoff": null,
+    "description": "Gnani Evon v3.5 is Gnani AI's Indic LLM for voice agents, chat, and enterprise workflows, available through the Gnani AI API. It covers 30 Indian languages plus English, in native script, romanised text, and Hinglish, and switches reasoning on or off per request.",
+    "docs": "https://www.gnani.ai/resources/evon-v3-5",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "gnani",
+      "model": "evon-v3.5",
+      "base_url": "https://api.vachana.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": "reasoning_effort",
+      "limits": {
+        "context": 65536,
+        "input": 63488,
+        "output": 16384
+      }
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Gnani Evon v3.5 是 Gnani AI 面向语音智能体、聊天和企业工作流的印度语言大模型，可通过 Gnani AI API 使用。它覆盖 30 种印度语言及英语，支持本族文字、罗马化文本和印地英语混合（Hinglish），并可按请求开启或关闭推理。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Gnani Evon v3.5 | Gnani AI",
+      "url": "https://www.gnani.ai/resources/evon-v3-5",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Gnani Evon API | Gnani AI Docs（调用 ID 为 evon-v3.5）",
+      "url": "https://docs.gnani.ai/api/LLM/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat Completions | Gnani AI Docs",
+      "url": "https://docs.gnani.ai/api/LLM/chat-completions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Limits | Gnani AI Docs（企业版 128K；Free 与按量付费 64K 上下文、62K 输入、16K 输出）",
+      "url": "https://docs.gnani.ai/api/LLM/limits",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Thinking | Gnani AI Docs",
+      "url": "https://docs.gnani.ai/api/LLM/thinking",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Tool calling | Gnani AI Docs",
+      "url": "https://docs.gnani.ai/api/LLM/tool-calling",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "JSON output | Gnani AI Docs",
+      "url": "https://docs.gnani.ai/api/LLM/structured-outputs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Migrating from OpenAI | Gnani AI Docs（SDK）",
+      "url": "https://docs.gnani.ai/api/LLM/openai-compatibility",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Gnani AI launches Evon 3.5 | Gnani AI Newsroom（2026-12-03 发布）",
+      "url": "https://www.gnani.ai/press-releases/gnani-ai-launches-evon-3-5-indic-language-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Web search | Gnani AI Docs",
+      "url": "https://docs.gnani.ai/api/LLM/web-search",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

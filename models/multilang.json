@@ -1,0 +1,72 @@
+{
+  "id": "multilang",
+  "object": "model",
+  "created": null,
+  "owned_by": "iflytek",
+  "name": "星火多语种大模型",
+  "category": "text",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": 131072,
+    "output": 8192
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "当前已支持日语、韩语、俄语、阿拉伯语、法语、西班牙语、葡萄牙语和德语等8种语言。基于先进的自然语言处理技术，为用户提供卓越的语言理解及生成能力，助力各类语言沟通需求，在语言理解、文本生成、文本翻译等三大能力上达到国内领先水平",
+    "docs": "https://www.xfyun.cn/services/multilang",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "iflytek",
+      "model": "multilang",
+      "base_url": "wss://spark-api-n.xf-yun.com",
+      "endpoints": {
+        "generate": "WS /v1.1/chat_multilang"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Currently supports 8 languages: Japanese, Korean, Russian, Arabic, French, Spanish, Portuguese and German. Based on advanced natural language processing technology, it provides users with excellent language understanding and generation capabilities, serves all kinds of language communication needs, and reaches a leading level in China in three major capabilities: language understanding, text generation and text translation"
+    }
+  },
+  "sources": [
+    {
+      "title": "星火多语种大模型 | 讯飞开放平台",
+      "url": "https://www.xfyun.cn/services/multilang",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "多语种大模型 Web API 文档 | 讯飞开放平台",
+      "url": "https://www.xfyun.cn/doc/spark/Spark_Multi_Langs.html",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "ernie-3.5-128k",
+  "object": "model",
+  "created": 1715817600,
+  "owned_by": "baidu",
+  "name": "ERNIE-3.5-128K",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@baiducloud/qianfan"
+    ]
+  },
+  "limits": {
+    "context": 131072,
+    "input": 126976,
+    "output": 8192
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 0.8,
+      "output": 2,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "web_search"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-05-16",
+    "knowledge_cutoff": null,
+    "description": "ERNIE 3.5是百度自研的旗舰级大规模⼤语⾔模型，覆盖海量中英文语料，具有强大的通用能力，可满足绝大部分对话问答、创作生成、插件应用场景要求；支持自动对接百度搜索插件，保障问答信息时效。ERNIE-3.5-128K是模型的一个版本，2024年5月16日发布，提升上下文窗口长度至128K。",
+    "docs": "https://ai.baidu.com/ai-doc/WENXINWORKSHOP/dlw4ptsq7",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-09-24",
+      "shutdown_date": "2026-10-29",
+      "replacement": [
+        "deepseek-v4.1-flash"
+      ],
+      "source": "https://cloud.baidu.com/doc/qianfan/s/zmh4stou3"
+    }
+  },
+  "providers": [
+    {
+      "id": "baidu",
+      "model": "ernie-3.5-128k",
+      "base_url": "https://qianfan.baidubce.com",
+      "endpoints": {
+        "chat": "POST /v2/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "ERNIE-3.5-128K",
+    "ernie-3.5-128k-preview"
+  ],
+  "translations": {
+    "en": {
+      "description": "ERNIE 3.5 is Baidu's self-developed flagship large-scale language model. Covering massive Chinese and English corpora, it has strong general capabilities that meet the requirements of the vast majority of dialogue Q&A, creative generation, and plugin application scenarios; it supports automatic integration with the Baidu Search plugin to keep Q&A information up to date. ERNIE-3.5-128K is a version of the model, released on May 16, 2024, that increases the context window length to 128K."
+    }
+  },
+  "sources": [
+    {
+      "title": "ERNIE-3.5-128K | 百度智能云千帆大模型平台",
+      "url": "https://ai.baidu.com/ai-doc/WENXINWORKSHOP/dlw4ptsq7",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型版本升级及退役机制 | 百度千帆（模型退役历史记录列有 ERNIE-3.5-128K）",
+      "url": "https://cloud.baidu.com/doc/qianfan/s/zmh4stou3",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型更新记录 | 百度千帆",
+      "url": "https://cloud.baidu.com/doc/qianfan/s/Kmh4stnjp",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "千帆ModelBuilder关于ERNIE系列模型刊例价调整公告 | 百度智能云",
+      "url": "https://ai.baidu.com/ai-doc/WENXINWORKSHOP/3m1jdtoz1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "平台更新记录 | 百度智能云千帆大模型平台",
+      "url": "https://ai.baidu.com/ai-doc/WENXINWORKSHOP/Dlfmc9dxj",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型服务 V1 接口下线及迁移说明 | 百度千帆",
+      "url": "https://cloud.baidu.com/doc/qianfan/s/rmse4vxp8",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

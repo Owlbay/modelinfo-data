@@ -1,0 +1,75 @@
+{
+  "id": "lingx-full-duplex",
+  "object": "model",
+  "created": null,
+  "owned_by": "lingx",
+  "name": "LingX-Live-1",
+  "category": "speech",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "audio",
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools",
+    "streaming",
+    "voice_cloning"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "今天，我们正式推出 LingX-Live-1，一款支持音色定制的原生全双工语音模型，能在持续对话中调用工具，与后台智能体协作。LingX-Live-1 采用全双工架构构建，即使正在说话，也能听见你。你可以随时插一句，补充刚想到的细节，它能结合你的话、语气和语言线索理解你的意思，并用合适的语气和节奏回应。LingX-Live-1 具备强大的工具调用能力，也能协同后台大模型或智能体完成复杂的工作，你可以继续交谈，无需等待任务结束。LingX-Live-1 也能记住你在交谈中提到的偏好和细节，你还可以通过声音克隆，用熟悉的声音与自己交流。",
+    "docs": "https://lingx.cn/live.html",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "lingx",
+      "model": "full_duplex",
+      "base_url": "wss://lingx.cn/api",
+      "endpoints": {
+        "realtime": "WS /open/v1/audio/live/ws"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Today, we officially launch LingX-Live-1, a native full-duplex voice model with customizable timbre that can call tools during an ongoing conversation and collaborate with background agents. Built on a full-duplex architecture, LingX-Live-1 can hear you even while it is speaking. You can cut in at any time to add a detail you just thought of; it combines your words, tone and linguistic cues to understand what you mean, and responds with a suitable tone and rhythm. LingX-Live-1 has powerful tool-calling capabilities and can also work with background large models or agents to complete complex work, so you can keep talking without waiting for the task to finish. LingX-Live-1 can also remember the preferences and details you mention in conversation, and through voice cloning you can talk with yourself in a familiar voice."
+    }
+  },
+  "sources": [
+    {
+      "title": "LingX-Live-1 发布：交互更自然，协作更简单｜聆芯智语",
+      "url": "https://lingx.cn/live.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LingX 实时语音 API 参考｜聆芯智语",
+      "url": "https://lingx.cn/api-doc.html",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

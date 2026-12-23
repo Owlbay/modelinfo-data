@@ -1,0 +1,108 @@
+{
+  "id": "flux-pro-1.0",
+  "object": "model",
+  "created": 1722470400,
+  "owned_by": "black-forest-labs",
+  "name": "FLUX.1 [pro]",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.05,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "fine_tuning"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-08-01",
+    "knowledge_cutoff": null,
+    "description": "The best of FLUX.1, offering state-of-the-art performance image generation with top of the line prompt following, visual quality, image detail and output diversity. Sign up for FLUX.1 [pro] access via our API. FLUX.1 [pro] is also available via Replicate and fal.ai. Moreover we offer dedicated and customized enterprise solutions – reach out via flux@blackforestlabs.ai to get in touch.",
+    "docs": "https://bfl.ai/blog/24-08-01-bfl",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2025-10-03",
+      "shutdown_date": "2025-10-31",
+      "replacement": [
+        "flux-pro-1.1",
+        "flux-kontext-pro"
+      ],
+      "source": "https://docs.bfl.ml/release-notes"
+    }
+  },
+  "providers": [
+    {
+      "id": "black-forest-labs",
+      "model": "flux-pro",
+      "base_url": "https://api.bfl.ai",
+      "endpoints": {
+        "images": "POST /v1/flux-pro"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "flux-pro"
+  ],
+  "translations": {
+    "zh": {
+      "description": "FLUX.1 中的最佳版本，提供最先进的图像生成性能，在提示词遵循、视觉质量、图像细节和输出多样性方面均属顶尖。可通过我们的 API 注册获取 FLUX.1 [pro] 的使用权限。FLUX.1 [pro] 也可通过 Replicate 和 fal.ai 使用。此外，我们还提供专属的定制企业解决方案——请通过 flux@blackforestlabs.ai 与我们联系。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Announcing Black Forest Labs",
+      "url": "https://bfl.ai/blog/24-08-01-bfl",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "BFL API OpenAPI specification（2025-07-03 存档，原网址 https://api.bfl.ai/openapi.json）",
+      "url": "https://web.archive.org/web/20250703145522id_/https://api.bfl.ai/openapi.json",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing - BFL Docs（2025-03-28 存档，原网址 https://docs.bfl.ml/pricing/）",
+      "url": "https://web.archive.org/web/20250328074007/https://docs.bfl.ml/pricing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Release Notes | Black Forest Labs Docs",
+      "url": "https://docs.bfl.ml/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FLUX API OpenAPI specification",
+      "url": "https://api.bfl.ai/openapi.json",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

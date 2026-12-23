@@ -1,0 +1,158 @@
+{
+  "id": "hydra-1-flash",
+  "object": "model",
+  "created": 1797379200,
+  "owned_by": "perplexity",
+  "name": "Perplexity Hydra 1 Flash",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat",
+      "messages",
+      "responses"
+    ],
+    "sdk": [
+      "@anthropic-ai/sdk",
+      "@perplexity-ai/perplexity_ai",
+      "anthropic",
+      "openai",
+      "perplexityai"
+    ]
+  },
+  "limits": {
+    "context": 1048576,
+    "input": null,
+    "output": 32768
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "none",
+      "minimal",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.15,
+      "output": 0.5,
+      "cache_read": 0.03,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "structured_output",
+    "streaming",
+    "caching",
+    "batch",
+    "web_search"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-16",
+    "knowledge_cutoff": null,
+    "description": "Perplexity Hydra 1 Flash is a 321B-parameter MoE model (8 of 288 experts active per token) post-trained from GLM-5.3-Flash with large-scale asynchronous reinforcement learning for single-agent and multi-agent web research.\nPeers share the same policy weights, execute web searches and code in a JavaScript sandbox, and coordinate asynchronously over a shared message board.",
+    "docs": "https://docs.perplexity.ai/docs/agent-api/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "perplexity",
+      "model": "perplexity/hydra-1-flash",
+      "base_url": "https://api.perplexity.ai/orchestrator/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "messages": "POST /messages",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "messages": "output_config.effort",
+        "responses": "reasoning.effort"
+      },
+      "features": [
+        "streaming",
+        "caching"
+      ]
+    },
+    {
+      "id": "perplexity",
+      "model": "perplexity/hydra-1-flash",
+      "base_url": "https://api.perplexity.ai",
+      "endpoints": {
+        "responses": "POST /v1/responses"
+      },
+      "reasoning_param": "reasoning.effort"
+    }
+  ],
+  "aliases": [
+    "perplexity/hydra-1-flash"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Perplexity Hydra 1 Flash 是一个 321B 参数的 MoE 模型（每个 token 激活 288 个专家中的 8 个），由 GLM-5.3-Flash 经大规模异步强化学习后训练而成，面向单智能体和多智能体网络研究。\n各个对等智能体共享相同的策略权重，在 JavaScript 沙箱中执行网络搜索和代码，并通过共享留言板异步协调。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Agent API Models | Perplexity Docs（Perplexity 一栏：perplexity/hydra-1-flash 的上下文、最大输出与价格）",
+      "url": "https://docs.perplexity.ai/docs/agent-api/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Orchestrator Models & Pricing | Perplexity Docs（上下文、输出与价格；实测该模型在 Orchestrator API 上不遵循 JSON Schema）",
+      "url": "https://docs.perplexity.ai/docs/orchestrator/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Perplexity Orchestrator API（Chat Completions、Responses、Messages 三种格式的端点与 SDK）",
+      "url": "https://docs.perplexity.ai/docs/orchestrator/quickstart",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Reasoning & Caching | Perplexity Docs（推理强度取值、推理文本与自动缓存）",
+      "url": "https://docs.perplexity.ai/docs/orchestrator/reasoning-and-caching",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Output Control | Perplexity Docs（流式与结构化输出）",
+      "url": "https://docs.perplexity.ai/docs/agent-api/output-control",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Batch API | Perplexity Docs（接受 Agent API 模型表中的任意模型）",
+      "url": "https://docs.perplexity.ai/docs/agent-api/batch",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Agent API Quickstart | Perplexity Docs（POST /v1/agent，/v1/responses 为兼容别名）",
+      "url": "https://docs.perplexity.ai/docs/agent-api/quickstart",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Perplexity Docs（As of December 16, 2026）",
+      "url": "https://docs.perplexity.ai/docs/resources/changelog.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "perplexity-ai/hydra-1-flash 官方模型卡 | Hugging Face",
+      "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

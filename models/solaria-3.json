@@ -1,0 +1,197 @@
+{
+  "id": "solaria-3",
+  "object": "model",
+  "created": 1781049600,
+  "owned_by": "gladia",
+  "name": "Solaria-3",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "@gladiaio/sdk",
+      "gladiaio-sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "EUR",
+      "unit": "hour",
+      "input": 0.17,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "diarization",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-06-10",
+    "knowledge_cutoff": null,
+    "description": "Solaria-3 is built for production audio - noisy, fast-paced, and conversational. Best-in-class on real customer recordings in English and core European languages, with higher precision on the names, terms, and entities that matter most in business scenarios.",
+    "docs": "https://www.gladia.io/solaria-3",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "gladia",
+      "model": "solaria-3",
+      "base_url": "https://api.gladia.io",
+      "endpoints": {
+        "audio": "POST /v2/pre-recorded"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "gladia",
+      "model": "solaria-3",
+      "base_url": "https://eu.api.gladia.io",
+      "endpoints": {
+        "realtime": "POST /v2/live"
+      },
+      "reasoning_param": null,
+      "modalities": {
+        "input": [
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "prices": [
+        {
+          "currency": "EUR",
+          "unit": "hour",
+          "input": 0.35,
+          "output": null,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    },
+    {
+      "id": "gladia",
+      "model": "solaria-3",
+      "base_url": "wss://eu.api.gladia.io",
+      "endpoints": {
+        "realtime": "WS /v2/live"
+      },
+      "reasoning_param": null,
+      "modalities": {
+        "input": [
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "prices": [
+        {
+          "currency": "EUR",
+          "unit": "hour",
+          "input": 0.35,
+          "output": null,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Solaria-3 专为生产环境音频打造——嘈杂、快节奏、对话式。在英语和核心欧洲语言的真实客户录音上表现同类最佳，对商业场景中最重要的人名、术语和实体有更高的识别精度。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Solaria-3 ASR Model | Gladia",
+      "url": "https://www.gladia.io/solaria-3",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Gladia Docs",
+      "url": "https://docs.gladia.io/chapters/introduction/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Initiate a transcription | Gladia API Reference",
+      "url": "https://docs.gladia.io/api-reference/v2/pre-recorded/init",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech-to-Text API Pricing: Pay As You Go | Gladia",
+      "url": "https://www.gladia.io/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog: Solaria-3 (June 10, 2026) | Gladia",
+      "url": "https://www.gladia.io/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Solaria-3 | Gladia Blog",
+      "url": "https://www.gladia.io/blog/solaria-3-speech-to-text-model-for-european-languages",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SDK | Gladia Docs",
+      "url": "https://docs.gladia.io/chapters/how-to-use-gladia/sdk",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Supported files & duration | Gladia Docs",
+      "url": "https://docs.gladia.io/chapters/limits-and-specifications/supported-formats",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Get result | Gladia API Reference",
+      "url": "https://docs.gladia.io/api-reference/v2/pre-recorded/get",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech-to-text models（Gladia Connect；solaria-3 支持实时与预录）| Gladia Docs",
+      "url": "https://eu.docs.gladia.io/introduction/models/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Initiate a session（Gladia Connect；model 取值含 solaria-3）| Gladia API Reference",
+      "url": "https://eu.docs.gladia.io/api-reference/v2/live/init/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Live WebSocket（Gladia Connect）| Gladia API Reference",
+      "url": "https://eu.docs.gladia.io/api-reference/v2/live/websocket/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing a new generation of Gladia（2026-12-03，Solaria-3 实时引擎上线，0.35 欧元/小时起）| Gladia Blog",
+      "url": "https://www.gladia.io/blog/introducing-gladia-connect-real-time",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "id": "carina-60b",
+  "object": "model",
+  "created": 1784073600,
+  "owned_by": "multiverse-computing",
+  "name": "Carina 60B",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat",
+      "messages",
+      "responses",
+      "completions"
+    ],
+    "sdk": [
+      "openai",
+      "anthropic"
+    ]
+  },
+  "limits": {
+    "context": 100000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.022,
+      "output": 0.085,
+      "cache_read": 0.0022,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching",
+    "web_search"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-07-15",
+    "knowledge_cutoff": null,
+    "description": "General-purpose text and tool-connected applications in English and Spanish.\nGenerate text and connect responses to application tools, with English and Spanish support.",
+    "docs": "https://docs.compactif.ai/models/carina_60b/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "compactifai",
+      "model": "carina-60b",
+      "base_url": "https://api.compactif.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "messages": "POST /messages",
+        "responses": "POST /responses",
+        "completions": "POST /completions"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "messages": "thinking",
+        "responses": "reasoning.effort"
+      }
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "面向英语和西班牙语的通用文本应用与连接工具的应用。\n生成文本，并将回复与应用工具相连接，支持英语和西班牙语。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Carina 60B | CompactifAI API",
+      "url": "https://docs.compactif.ai/models/carina_60b/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Carina 60B - Model Library - Multiverse Computing（模型简介）",
+      "url": "https://multiversecomputing.com/models/carina-60b",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | CompactifAI API",
+      "url": "https://docs.compactif.ai/pricing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | CompactifAI API",
+      "url": "https://docs.compactif.ai/changelog/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models Catalog | CompactifAI API（各区域上下文长度，k = thousand）",
+      "url": "https://docs.compactif.ai/models/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat Completion | CompactifAI API（端点、流式参数与可用模型）",
+      "url": "https://docs.compactif.ai/features/chat-completion/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Responses API | CompactifAI API",
+      "url": "https://docs.compactif.ai/features/responses/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Anthropic Messages API | CompactifAI API",
+      "url": "https://docs.compactif.ai/features/anthropic-messages/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Multi Modality | CompactifAI API",
+      "url": "https://docs.compactif.ai/features/multi-modality/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Frequently Asked Questions | CompactifAI API（流式输出）",
+      "url": "https://docs.compactif.ai/faq/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text Generation | CompactifAI API（/v1/completions 可用模型）",
+      "url": "https://docs.compactif.ai/features/text-generation/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI API Compatibility | CompactifAI API（OpenAI SDK）",
+      "url": "https://docs.compactif.ai/openai-compatibility/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Tool Calling | CompactifAI API",
+      "url": "https://docs.compactif.ai/features/tool-calling/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Structured Output | CompactifAI API",
+      "url": "https://docs.compactif.ai/features/structured-output",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

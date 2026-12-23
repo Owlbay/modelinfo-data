@@ -1,0 +1,65 @@
+{
+  "id": "semantic_similarity_s1_v1",
+  "object": "model",
+  "created": null,
+  "owned_by": "qihoo360",
+  "name": "semantic_similarity_s1_v1",
+  "category": "rerank",
+  "api": {
+    "types": [
+      "rerank"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "根据输入一条查询内容和一组内容，计算待查询内容和这组内容里每一条的相似度",
+    "docs": "https://ai.360.com/docs/413291994e0",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "qihoo360",
+      "model": "semantic_similarity_s1_v1",
+      "base_url": "https://api.360.cn/v1",
+      "endpoints": {
+        "rerank": "POST /semantic_similarity"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Given one query and a set of contents, computes the similarity between the query and each item in the set"
+    }
+  },
+  "sources": [
+    {
+      "title": "语义相似度计算 - 360智脑开放平台-官方文档",
+      "url": "https://ai.360.com/docs/413291994e0",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "microsoft-decision-1",
+  "object": "model",
+  "created": 1791504000,
+  "owned_by": "microsoft",
+  "name": "Microsoft-Decision-1",
+  "category": "decision",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 32768,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.042,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "preview",
+    "release_date": "2026-10-09",
+    "knowledge_cutoff": null,
+    "description": "Microsoft-Decision-1 is a decision-scoring model: given a situation and a question with a fixed set of answer options, it returns a calibrated probability for each option instead of generated text. It is built on Alibaba's open-weight Qwen3.5-9B and post-trained by Microsoft. Training data consists of publicly available datasets subject to Microsoft's Open Data process, plus synthetic data created by the team. We will also rebase on other models, including MAI and OpenAI.",
+    "docs": "https://ai.azure.com/catalog/models/Microsoft-Decision-1",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2027-02-04",
+      "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
+    }
+  },
+  "providers": [
+    {
+      "id": "microsoft",
+      "model": "Microsoft-Decision-1",
+      "base_url": "https://<your-resource>.services.ai.azure.com",
+      "endpoints": {
+        "systemone": "POST /providers/microsoft/v1/systemone"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "Microsoft-Decision-1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Microsoft-Decision-1 是一款决策评分模型：给定一个情境和一个带固定答案选项集的问题，它返回每个选项的校准概率，而不是生成文本。它基于 Alibaba 的开放权重模型 Qwen3.5-9B 构建，并由 Microsoft 进行后训练。训练数据包括遵循 Microsoft 开放数据流程的公开数据集，以及团队创建的合成数据。我们还将基于其他模型重新构建，包括 MAI 和 OpenAI。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Microsoft-Decision-1 — Microsoft Foundry Model Catalog",
+      "url": "https://ai.azure.com/catalog/models/Microsoft-Decision-1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Microsoft-Decision-1 in Microsoft Foundry (2026-10-09, public preview; /providers/microsoft/v1/systemone) | Microsoft Community Hub",
+      "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/introducing-microsoft-decision-1-in-microsoft-foundry-for-decision-and-classific/4562742",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Microsoft-Decision-1 (input $0.042 per 1M tokens; output tokens free) | Microsoft",
+      "url": "https://commandline.microsoft.com/microsoft-decision-1-model-foundry/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Announcing Decision APIs as actions in Azure Logic Apps (introduced October 9, 2026, in public preview) | Microsoft Community Hub",
+      "url": "https://techcommunity.microsoft.com/blog/integrationsonazureblog/announcing-decision-apis-as-actions-in-azure-logic-apps/4573643",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Foundry Models pricing — Microsoft | Microsoft Azure",
+      "url": "https://azure.microsoft.com/en-us/pricing/details/ai-foundry-models/microsoft/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Azure Retail Prices API（Microsoft Decision Models）| Microsoft",
+      "url": "https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20%27Microsoft%20Decision%20Models%27",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model retirement schedule - Microsoft Foundry | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

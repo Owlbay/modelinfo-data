@@ -1,0 +1,121 @@
+{
+  "id": "hunyuan-turbos-vision",
+  "object": "model",
+  "created": 1743984000,
+  "owned_by": "tencent",
+  "name": "hunyuan-turbos-vision",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 32768,
+    "input": 16384,
+    "output": 16384
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 3,
+      "output": 9,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-04-07",
+    "knowledge_cutoff": null,
+    "description": "此模型适用于图文理解场景，是基于混元最新 turbos 的新一代视觉语言旗舰大模型，聚焦图文理解相关任务，包括基于图片的实体识别、知识问答、文案创作、拍照解题等方面，相比前一代模型全面提升。",
+    "docs": "https://web.archive.org/web/20251204203358/https://cloud.tencent.com/document/product/1729/104753",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-06-22",
+      "replacement": [
+        "youtu-vita",
+        "hy-vision-2.0-instruct"
+      ],
+      "source": "https://cloud.tencent.com/announce/detail/2310"
+    }
+  },
+  "providers": [
+    {
+      "id": "tencent",
+      "model": "hunyuan-turbos-vision",
+      "base_url": "https://api.hunyuan.cloud.tencent.com/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "hunyuan-turbos-vision-20250619"
+  ],
+  "translations": {
+    "en": {
+      "description": "This model is suited to image-text understanding scenarios. It is a new-generation flagship vision-language model based on the latest Hunyuan turbos, focused on image-text understanding tasks including image-based entity recognition, knowledge Q&A, copywriting and solving photographed problems, with across-the-board improvements over the previous generation."
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：产品概述 | 腾讯混元大模型（原网址 https://cloud.tencent.com/document/product/1729/104753）",
+      "url": "https://web.archive.org/web/20251204203358/https://cloud.tencent.com/document/product/1729/104753",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：产品动态 | 腾讯混元大模型（原网址 https://cloud.tencent.com/document/product/1729/97765）",
+      "url": "https://web.archive.org/web/20260623023700/https://cloud.tencent.com/document/product/1729/97765",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：混元生文计费概述 | 腾讯混元大模型（原网址 https://cloud.tencent.com/document/product/1729/97731）",
+      "url": "https://web.archive.org/web/20260110102408/https://cloud.tencent.com/document/product/1729/97731",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "对话 ChatCompletions 接口 | 腾讯混元大模型",
+      "url": "https://cloud.tencent.com/document/product/1729/105701",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：混元 OpenAI 兼容接口相关调用示例 | 腾讯混元大模型（原网址 https://cloud.tencent.com/document/product/1729/111007）",
+      "url": "https://web.archive.org/web/20250827113300/https://cloud.tencent.com/document/product/1729/111007",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "【大模型服务平台 TokenHub】关于腾讯云混元多模态模型服务迁移通知",
+      "url": "https://cloud.tencent.com/announce/detail/2310",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "【大模型服务平台 TokenHub】关于语言模型阶梯区间 K 值计算调整的通知（2026-11-24 前 1K = 1024 token）",
+      "url": "https://cloud.tencent.com/announce/detail/2590",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

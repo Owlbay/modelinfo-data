@@ -1,0 +1,77 @@
+{
+  "id": "humain-m3-research-preview",
+  "object": "model",
+  "created": null,
+  "owned_by": "humain",
+  "name": "HUMAIN M3 Research Preview",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Once approved, you can use the full checkpoint to push the model to its limits — and your feedback shapes the next checkpoints.",
+    "docs": "https://node.humain.com/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "humain",
+      "model": "humain-m3-research-preview",
+      "base_url": "https://api.node.humain.com/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "获批后，你可以使用完整检查点，把模型推向极限——你的反馈将影响后续检查点。"
+    }
+  },
+  "sources": [
+    {
+      "title": "HUMAIN Node — HUMAIN M3",
+      "url": "https://node.humain.com/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "HUMAIN Node llms.txt",
+      "url": "https://node.humain.com/llms.txt",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

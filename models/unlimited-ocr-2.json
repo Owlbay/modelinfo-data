@@ -1,0 +1,87 @@
+{
+  "id": "unlimited-ocr-2",
+  "object": "model",
+  "created": 1793059200,
+  "owned_by": "baidu",
+  "name": "Unlimited-OCR-2",
+  "category": "ocr",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image",
+      "document"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 1,
+      "output": 4,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-27",
+    "knowledge_cutoff": null,
+    "description": "Unlimited-OCR-2 是百度文心开源的多模态文档解析模型（约 3B 总参，0.5B 激活 MoE）。核心用 SR-SWA 把文本–视觉交互压到固定参考集，算力与显存近乎恒定，支持数十页到百页级一站式解析，并在 MPDocBench、MarathonDocBench 等超长文档评测上领先。一次输出文本、表格、公式、版式与阅读顺序，适合办公、教育、金融等长文档场景。",
+    "docs": "https://cloud.baidu.com/doc/qianfan-api/s/umwbk71d8",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "baidu",
+      "model": "unlimited-ocr-2",
+      "base_url": "https://qianfan.baidubce.com",
+      "endpoints": {
+        "chat": "POST /v2/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Unlimited-OCR-2 is a multimodal document parsing model open-sourced by Baidu ERNIE (about 3B total parameters, 0.5B activated, MoE). At its core, SR-SWA compresses text–vision interaction into a fixed reference set, keeping compute and GPU memory nearly constant; it supports one-stop parsing of documents from dozens to around a hundred pages, and leads on ultra-long document benchmarks such as MPDocBench and MarathonDocBench. It outputs text, tables, formulas, layout, and reading order in one pass, making it suitable for long-document scenarios in office work, education, finance, and more."
+    }
+  },
+  "sources": [
+    {
+      "title": "Unlimited-OCR-2 | 百度千帆 API 参考",
+      "url": "https://cloud.baidu.com/doc/qianfan-api/s/umwbk71d8",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "百度千帆产品页",
+      "url": "https://cloud.baidu.com/product/qianfan.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "【开放公测】文心 Unlimited OCR 2 开源发布，超长文档解析迎来“页数自由” | 百度 AI 开放平台",
+      "url": "https://ai.baidu.com/support/news?action=detail&id=3290",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "step-r1-v-mini",
+  "object": "model",
+  "created": 1744070400,
+  "owned_by": "stepfun",
+  "name": "Step-R1-V-Mini",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 100000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 2.5,
+      "output": 8,
+      "cache_read": 0.5,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "caching"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-04-08",
+    "knowledge_cutoff": null,
+    "description": "多模态推理模型Step-R1-V-Mini，支持图文输入、文字输出、有良好的指令遵循和通用能力，能够高精度感知图像并完成复杂推理任务。",
+    "docs": "https://chat.stepfun.com/docs/zh/step-r1-v-mini",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "stepfun",
+      "model": "step-r1-v-mini",
+      "base_url": "https://api.stepfun.com/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Step-R1-V-Mini is a multimodal reasoning model that supports image-text input and text output, has good instruction following and general capabilities, and can perceive images with high precision and complete complex reasoning tasks."
+    }
+  },
+  "sources": [
+    {
+      "title": "Step-R1-V-Mini ：多模态推理成员，轻量亦强大 | 阶跃AI",
+      "url": "https://chat.stepfun.com/docs/zh/step-r1-v-mini",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "推理大模型 – Step API（存档，原网址 https://platform.stepfun.com/docs/llm/reasoning）",
+      "url": "https://web.archive.org/web/20251013015149/https://platform.stepfun.com/docs/llm/reasoning",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "定价与限速 - StepFun 开放平台文档中心（存档，原网址 https://platform.stepfun.com/docs/zh/guides/pricing/details）",
+      "url": "https://web.archive.org/web/20260416070313/https://platform.stepfun.com/docs/zh/guides/pricing/details",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "文本大模型 | 阶跃星辰开放平台（存档，原网址 https://platform.stepfun.com/docs/llm/text）",
+      "url": "https://web.archive.org/web/20251230045933/https://platform.stepfun.com/docs/llm/text",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat Completions API | StepFun 开放平台文档",
+      "url": "https://platform.stepfun.com/docs/zh/api-reference/chat/chat-completion-create",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "从 OpenAI 迁移至阶跃星辰 | StepFun 开放平台文档",
+      "url": "https://platform.stepfun.com/docs/zh/guides/developer/openai",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Prompt 缓存 | StepFun 开放平台文档（其他模型的支持情况以对应模型文档和定价表为准）",
+      "url": "https://platform.stepfun.com/docs/zh/guides/developer/prompt-cache",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型列表 | StepFun 开放平台文档（现行列表已不含该模型）",
+      "url": "https://platform.stepfun.com/docs/zh/guides/models/list",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

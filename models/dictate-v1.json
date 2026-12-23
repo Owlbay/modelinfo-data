@@ -1,0 +1,123 @@
+{
+  "id": "dictate-v1",
+  "object": "model",
+  "created": 1795392000,
+  "owned_by": "sarvam",
+  "name": "Sarvam Dictate",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "sarvamai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "INR",
+      "unit": "minute",
+      "input": 0.5,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-23",
+    "knowledge_cutoff": null,
+    "description": "Sarvam Dictate is a dictation API that turns audio into the text a person meant to type, in English and 22 Indian languages. You send the audio with context from your app: a vocabulary of the user’s names and terms, a document such as a CRM record or product list, a line about the situation, and a style. One call returns the finished text next to the raw transcript. You can apply up to 1000 keyterms. Regular speech to text writes down what it heard. Dictate writes what the person meant, so names, terms and format come out right.",
+    "docs": "https://docs.sarvam.ai/api/api-guides-tutorials/dictate/overview",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "sarvam",
+      "model": "dictate-v1",
+      "base_url": "https://api.sarvam.ai",
+      "endpoints": {
+        "audio": "POST /v2/dictate"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "sarvam",
+      "model": "dictate-v1",
+      "base_url": "wss://api.sarvam.ai",
+      "endpoints": {
+        "realtime": "WS /v2/dictate/ws"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "dictate-v1-2026-11-11",
+    "dictate-v1-2026-11-05",
+    "dictate-v1-2026-11-04"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Sarvam Dictate 是一个听写 API，可将音频转换为说话人原本想要输入的文本，支持英语和 22 种印度语言。你在发送音频时附上来自应用的上下文：包含用户姓名和术语的词汇表、CRM 记录或产品列表等文档、一句情境说明，以及一种风格。一次调用即可同时返回成稿文本和原始转写。最多可应用 1000 个关键词。普通的语音转文字写下它听到的内容，Dictate 写下说话人想表达的内容，因此姓名、术语和格式都能正确呈现。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Dictate API | Sarvam API Docs",
+      "url": "https://docs.sarvam.ai/api/api-guides-tutorials/dictate/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pin a Model Version | Sarvam API Docs",
+      "url": "https://docs.sarvam.ai/api/api-guides-tutorials/dictate/how-to/pin-model-version",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Dictate a Clip | Sarvam API Docs",
+      "url": "https://docs.sarvam.ai/api-reference/dictate/clip",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Dictate WebSocket | Sarvam API Docs",
+      "url": "https://docs.sarvam.ai/api-reference/dictate/ws",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Sarvam API Docs",
+      "url": "https://docs.sarvam.ai/api/getting-started/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing & Credits | Sarvam API Docs",
+      "url": "https://docs.sarvam.ai/api/getting-started/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Sarvam Dictate | Sarvam AI",
+      "url": "https://www.sarvam.ai/blogs/sarvam-dictate",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

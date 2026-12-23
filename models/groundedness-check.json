@@ -1,0 +1,105 @@
+{
+  "id": "groundedness-check",
+  "object": "model",
+  "created": 1714608000,
+  "owned_by": "upstage",
+  "name": "Groundedness Check",
+  "category": "moderation",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 32768,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 1,
+      "output": 1,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-05-02",
+    "knowledge_cutoff": null,
+    "description": "Large Language Models (LLMs) are capable of generating detailed, information-rich content, but they are also prone to hallucinations—producing factually incorrect or ungrounded responses. One popular approach to address this limitation is to provide LLMs with reference text, often called \"context,\" which helps generate more accurate outputs. This method is known as Retrieval Augmented Generation (RAG).\n\nWhile RAG enhances the accuracy of LLM outputs by grounding them in provided context, it doesn't always guarantee truthfulness. Therefore, an additional verification step is necessary to ensure the model’s response aligns with the given context. The Groundedness check API is designed precisely for this purpose: it evaluates whether a model-generated response is grounded in the provided context. Based on this check, the API will classify the response as grounded, not grounded, or uncertain.\n\nIncorporating the Groundedness Check API significantly improves the reliability of the system. By validating responses before they are delivered, it helps ensure factual accuracy, reducing the risk of hallucinations to nearly zero.",
+    "docs": "https://console.upstage.ai/docs/others/groundedness-checking",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2025-10-21",
+      "source": "https://console.upstage.ai/docs/resources/changelog.md"
+    }
+  },
+  "providers": [
+    {
+      "id": "upstage",
+      "model": "groundedness-check",
+      "base_url": "https://api.upstage.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "groundedness-check-240502",
+    "solar-1-mini-groundedness-check"
+  ],
+  "translations": {
+    "zh": {
+      "description": "大语言模型（LLM）能够生成详细、信息丰富的内容，但也容易产生幻觉——给出与事实不符或缺乏依据的回复。解决这一局限的一种常用方法是向 LLM 提供参考文本（通常称为“上下文”），以帮助生成更准确的输出。这种方法称为检索增强生成（RAG）。\n\n虽然 RAG 通过让 LLM 的输出以所提供的上下文为依据来提高准确性，但并不总能保证真实性。因此，需要额外的验证步骤来确保模型的回复与给定上下文一致。Groundedness check API 正是为此设计的：它评估模型生成的回复是否以所提供的上下文为依据。根据这一检查，API 会将回复分类为有依据、无依据或不确定。\n\n引入 Groundedness Check API 可显著提高系统的可靠性。通过在回复交付之前进行验证，它有助于确保事实准确性，将幻觉风险降低到接近于零。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Groundedness checking | Upstage Docs",
+      "url": "https://console.upstage.ai/docs/others/groundedness-checking",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "All Models and Version History | Upstage Model Catalog",
+      "url": "https://console.upstage.ai/docs/models/history",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Groundedness checking API | Upstage Docs",
+      "url": "https://console.upstage.ai/api/groundedness-checking",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Upstage",
+      "url": "https://console.upstage.ai/docs/resources/changelog.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Upstage AI（2025-10-05 存档）",
+      "url": "https://web.archive.org/web/20251005180944/https://upstage.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

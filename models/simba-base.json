@@ -1,0 +1,125 @@
+{
+  "id": "simba-base",
+  "object": "model",
+  "created": null,
+  "owned_by": "speechify",
+  "name": "Simba Base",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "@speechify/api",
+      "speechify-api"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 10,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "voice_cloning",
+    "timestamps"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://docs.speechify.ai/build/20240620_base_model_deprecation",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2024-06-20",
+      "replacement": [
+        "simba-english",
+        "simba-multilingual"
+      ],
+      "source": "https://docs.speechify.ai/build/20240620_base_model_deprecation"
+    }
+  },
+  "providers": [
+    {
+      "id": "speechify",
+      "model": "simba-base",
+      "base_url": "https://api.speechify.ai",
+      "endpoints": {
+        "audio": "POST /v1/audio/speech"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {},
+  "sources": [
+    {
+      "title": "Simba base model deprecated（2024-06-20） | SpeechifyAI Changelog",
+      "url": "https://docs.speechify.ai/build/20240620_base_model_deprecation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "New model, simba-turbo, and Multilingual support（2024-05-22，The original, known as simba-base） | SpeechifyAI Changelog",
+      "url": "https://docs.speechify.ai/build/20240522_api-new-model-simba-turbo-and-multilingual-support",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Speech（2026-04-16，model 取值含 simba-base、simba-english、simba-multilingual、simba-turbo；原网址 https://docs.sws.speechify.com/api-reference/api-reference/tts/audio/speech）| Speechify API",
+      "url": "https://web.archive.org/web/20260416210438/https://docs.sws.speechify.com/api-reference/api-reference/tts/audio/speech",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Stream（2025-03-28，流式端点接受同样四个 model 取值；原网址 https://docs.sws.speechify.com/api-reference/api-reference/tts/audio/stream）| Speechify API",
+      "url": "https://web.archive.org/web/20250328103231/https://docs.sws.speechify.com/api-reference/api-reference/tts/audio/stream",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Speechify API Pricing（2025-07-07，Pay-As-You-Go $10 / 1M characters，原网址 https://speechify.com/pricing-api/）",
+      "url": "https://web.archive.org/web/20250707184855/https://speechify.com/pricing-api/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models（在用模型清单，已不含此模型） | SpeechifyAI API Docs",
+      "url": "https://docs.speechify.ai/build/guides/concepts/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Moving off the SDKs — speechify-api、@speechify/api（api.sdk only）| SpeechifyAI API Docs",
+      "url": "https://docs.speechify.ai/build/guides/get-started/official-sdks",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create | Speechify API",
+      "url": "https://web.archive.org/web/20260122002607/https://docs.sws.speechify.com/api-reference/api-reference/tts/voices/create",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech marks | Speechify API",
+      "url": "https://web.archive.org/web/20250328104917/https://docs.sws.speechify.com/docs/features/speech-marks",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

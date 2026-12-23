@@ -1,0 +1,82 @@
+{
+  "id": "topaz-hbd-1",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Hyperion 3 Bit-Depth",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Hyperion 3 Bit-Depth is designed to convert 8-bit SDR video into higher-precision 10-bit and 16-bit formats. The model produces smoother tonal transitions and greater color precision, providing more flexibility for professional post-production workflows.\nUnlike Hyperion 3 HDR, which expands brightness for HDR displays, Hyperion 3 Bit-Depth is designed for scene-referred workflows without increasing peak luminance or adding additional nit values. It is particularly well suited for converting 8-bit GenAI video and traditional SDR footage into higher-precision formats for VFX compositing, color grading, and general finishing.\nBoth Hyperion 3 models output HDR-capable formats. Hyperion 3 Bit-Depth increases precision without changing the original brightness range. For HDR viewing with brighter highlights, use Hyperion 3 HDR.",
+    "docs": "https://developer.topazlabs.com/video-models/other-utilities/hyperion-3-bit-depth",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "hbd-1",
+      "base_url": "https://api.topazlabs.com",
+      "endpoints": {
+        "video": "POST /video/"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "hbd-1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Hyperion 3 Bit-Depth 旨在将 8-bit SDR 视频转换为更高精度的 10-bit 和 16-bit 格式。该模型能产生更平滑的影调过渡和更高的色彩精度，为专业后期制作工作流提供更大的灵活性。\n与为 HDR 显示设备扩展亮度的 Hyperion 3 HDR 不同，Hyperion 3 Bit-Depth 专为场景参考（scene-referred）工作流设计，不会提高峰值亮度，也不会增加额外的尼特值。它尤其适合将 8-bit 生成式 AI 视频和传统 SDR 素材转换为更高精度的格式，用于 VFX 合成、调色和一般的后期精修。\n两个 Hyperion 3 模型都能输出支持 HDR 的格式。Hyperion 3 Bit-Depth 在不改变原始亮度范围的情况下提高精度。如需高光更明亮的 HDR 观看效果，请使用 Hyperion 3 HDR。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Hyperion 3 Bit-Depth | Developer Documentation",
+      "url": "https://developer.topazlabs.com/video-models/other-utilities/hyperion-3-bit-depth",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

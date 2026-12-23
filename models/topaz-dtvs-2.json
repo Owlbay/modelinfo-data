@@ -1,0 +1,82 @@
+{
+  "id": "topaz-dtvs-2",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Dione Dehalo",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Dione Dehalo deinterlaces while removing halos and edge fringing common in interlaced sources.\nDione models expect interlaced input and output progressive frames. For progressive sources, use Proteus or Artemis.",
+    "docs": "https://developer.topazlabs.com/video-models/upscaling-and-enhancement/precision/dione-dehalo",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "dtvs-2",
+      "base_url": "https://api.topazlabs.com",
+      "endpoints": {
+        "video": "POST /video/"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "dtvs-2"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Dione Dehalo 在去隔行的同时，去除隔行扫描素材中常见的光晕和边缘镶边。\nDione 系列模型要求输入隔行扫描视频，并输出逐行扫描帧。对于逐行扫描素材，请使用 Proteus 或 Artemis。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Dione Dehalo | Developer Documentation",
+      "url": "https://developer.topazlabs.com/video-models/upscaling-and-enhancement/precision/dione-dehalo",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

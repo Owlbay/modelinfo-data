@@ -1,0 +1,126 @@
+{
+  "id": "hive-vision-language-model",
+  "object": "model",
+  "created": null,
+  "owned_by": "hive",
+  "name": "Hive Vision Language Model",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 65536,
+    "input": 65536,
+    "output": 2048
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.5,
+      "output": 2.5,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "structured_output"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "A VLM is an LLM you prompt that understands images and can return structured answers—so it behaves like a classifier for your custom policy, with lightning-fast responses.\nOur Hive Vision Language Model is trained on Hive’s proprietary data, delivering leading performance with the speed and flexibility required for production vision tasks.\nBest-in-class moderation – Flags sexual content, hate, drugs, and other moderation classes.\nDeep multimodal comprehension – Detects fine-grained objects, reads text, and understands spatial and semantic relationships to provide a rich understanding.\nAll-in-one task engine – Generate captions, answer questions, run OCR—all through a single endpoint.",
+    "docs": "https://docs.thehive.ai/docs/hive-vision-language-model-vlm",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "hive",
+      "model": "hive/vision-language-model",
+      "base_url": "https://api.thehive.ai/api/v3",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null,
+      "limits": {
+        "context": null,
+        "input": 16384,
+        "output": 2048
+      }
+    },
+    {
+      "id": "hive",
+      "model": "hive/vision-language-model",
+      "base_url": "https://api-va1.thehive.ai/api/v3",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "hive",
+      "model": "deploy/vision-language-model",
+      "base_url": "https://api-sf1-cdn.deploy.com/api/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null,
+      "limits": {
+        "context": null,
+        "input": 16384,
+        "output": 2048
+      }
+    }
+  ],
+  "aliases": [
+    "hive/vision-language-model",
+    "deploy/vision-language-model"
+  ],
+  "translations": {
+    "zh": {
+      "description": "VLM 是一种可通过提示词驱动、能够理解图像并返回结构化答案的 LLM，因此它就像一个适配你自定义策略的分类器，响应速度极快。\n我们的 Hive Vision Language Model 使用 Hive 的专有数据训练，以生产级视觉任务所需的速度和灵活性提供领先性能。\n一流的审核能力——标记色情内容、仇恨、毒品及其他审核类别。\n深度多模态理解——检测细粒度物体、读取文字，并理解空间与语义关系，从而提供丰富的理解。\n一体化任务引擎——生成图像描述、回答问题、运行 OCR，全部通过单一端点完成。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Hive Vision Language Model (VLM) | Hive Docs",
+      "url": "https://docs.thehive.ai/docs/hive-vision-language-model-vlm",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "DeployVLM | Deploy",
+      "url": "https://deploy.com/models/deploy/vision-language-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Deploy",
+      "url": "https://deploy.com/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Hive is now Deploy – Hive",
+      "url": "https://thehive.ai/blog/hive-is-now-deploy",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

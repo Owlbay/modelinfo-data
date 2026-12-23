@@ -1,0 +1,82 @@
+{
+  "id": "topaz-thd-3",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Theia Fine Tune Detail",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Theia Fine Tune Detail adds as much per-frame detail as possible, with manual control over clarity and sharpness. Detail can vary slightly from frame to frame.\nUse it when maximum sharpness matters more than temporal consistency. For more stable results, use Theia Fine Tune Fidelity.",
+    "docs": "https://developer.topazlabs.com/video-models/upscaling-and-enhancement/precision/theia-fine-tune-detail",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "thd-3",
+      "base_url": "https://api.topazlabs.com",
+      "endpoints": {
+        "video": "POST /video/"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "thd-3"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Theia Fine Tune Detail 会尽可能多地增加逐帧细节，并可手动控制清晰度和锐度。细节在帧与帧之间可能略有差异。\n当最大锐度比时间一致性更重要时使用它。如需更稳定的结果，请使用 Theia Fine Tune Fidelity。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Theia Fine Tune Detail | Developer Documentation",
+      "url": "https://developer.topazlabs.com/video-models/upscaling-and-enhancement/precision/theia-fine-tune-detail",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

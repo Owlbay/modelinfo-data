@@ -1,0 +1,126 @@
+{
+  "id": "rime-coda",
+  "object": "model",
+  "created": 1779148800,
+  "owned_by": "rime",
+  "name": "Coda",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "rimelabs-sdk",
+      "@rimelabs/sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "input": null,
+      "output": 0.05,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "voice_cloning",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-05-19",
+    "knowledge_cutoff": null,
+    "description": "Coda, released May 2026, is Rime's flagship TTS model. It pairs an LLM backbone with a dedicated speech inference engine trained on full-duplex conversational data.\n- Received the highest voice-quality scores in Rime's human evaluations for naturalness, prosody, and artifact-free output\n- Sub-100ms model latency on the GPU engine when self-hosted or on-prem\n- Cloud API users typically add 25 to 50ms of network round-trip time from most of the continental US, because coda.api.rime.ai and mist.api.rime.ai route each request to the nearest Rime region\n- Ten cloud API languages: English, Arabic, Dutch, French, German, Hindi, Italian, Japanese, Portuguese, and Spanish. Each voice serves one of them\n- Word-level timestamps for text-audio alignment and interruption handling\n- Supports spell() for spelling sequences letter by letter or number by number\n- Accepts a custom lexicon of X-SAMPA pronunciations in English, German, Spanish, French, Italian, and Portuguese\n- Available with modelId: coda",
+    "docs": "https://docs.rime.ai/docs/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "rime",
+      "model": "coda",
+      "base_url": "https://coda.api.rime.ai",
+      "endpoints": {
+        "audio": "POST /"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "rime",
+      "model": "coda",
+      "base_url": "wss://coda.api.rime.ai",
+      "endpoints": {
+        "realtime": "WS /ws"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Coda 于 2026 年 5 月发布，是 Rime 的旗舰 TTS 模型。它将 LLM 主干与专用语音推理引擎相结合，并使用全双工对话数据训练。\n- 在 Rime 的人工评测中，自然度、韵律和无瑕疵输出方面获得最高的语音质量评分\n- 自托管或本地部署时，在 GPU 引擎上的模型延迟低于 100 毫秒\n- 从美国本土大部分地区访问时，云端 API 用户通常会增加 25 至 50 毫秒的网络往返时间，因为 coda.api.rime.ai 和 mist.api.rime.ai 会将每个请求路由到最近的 Rime 区域\n- 云端 API 支持十种语言：英语、阿拉伯语、荷兰语、法语、德语、印地语、意大利语、日语、葡萄牙语和西班牙语。每个音色对应其中一种语言\n- 提供词级时间戳，用于文本与音频对齐以及打断处理\n- 支持 spell()，可逐字母或逐数字拼读序列\n- 接受英语、德语、西班牙语、法语、意大利语和葡萄牙语的 X-SAMPA 发音自定义词典\n- 通过 modelId: coda 使用"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models - Rime Docs",
+      "url": "https://docs.rime.ai/docs/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Coda HTTP API | Rime Docs",
+      "url": "https://docs.rime.ai/api-reference/coda/http",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Coda WebSocket API | Rime Docs",
+      "url": "https://docs.rime.ai/api-reference/coda/websocket-v1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Rime AI Voice Pricing and Plans（Flex 按量价）",
+      "url": "https://www.rime.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog - Rime Docs",
+      "url": "https://docs.rime.ai/docs/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "TTS SDK reference | Rime Docs",
+      "url": "https://docs.rime.ai/api-reference/sdk/tts",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Rime SDK overview | Rime Docs",
+      "url": "https://docs.rime.ai/api-reference/sdk/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Enterprise voice cloning | Rime Docs",
+      "url": "https://docs.rime.ai/platform/voice-cloning.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "id": "rime-mist",
+  "object": "model",
+  "created": null,
+  "owned_by": "rime",
+  "name": "Mist v1",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 30,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "voice_cloning",
+    "timestamps"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Today marks the launch of Rime's new, next-gen conversational voice model, Mist. With this launch, true conversational synthetic speech is at hand and enterprise-ready.\nRime is releasing Mist, the first TTS model to reproduce the genre-specific characteristics of voice, served via API at sub-200ms latencies for most input sequences.",
+    "docs": "https://www.rime.ai/resources/introducing-mist-next-gen-conversational-voice-synthesis",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-11-11",
+      "shutdown_date": "2026-12-03",
+      "replacement": [
+        "rime-mistv3"
+      ],
+      "source": "https://docs.rime.ai/docs/migrate-legacy-mist"
+    }
+  },
+  "providers": [
+    {
+      "id": "rime",
+      "model": "mist",
+      "base_url": "https://users.rime.ai",
+      "endpoints": {
+        "audio": "POST /v1/rime-tts"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "rime",
+      "model": "mist",
+      "base_url": "wss://users-ws.rime.ai",
+      "endpoints": {
+        "realtime": "WS /ws2"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "今天，Rime 全新的下一代对话语音模型 Mist 正式发布。随着此次发布，真正的对话式合成语音已触手可及，并可供企业使用。\nRime 发布 Mist，这是首个能够再现不同语体语音特征的 TTS 模型，通过 API 提供服务，对大多数输入序列的延迟低于 200 毫秒。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Introducing Mist: Next-gen Conversational Voice Synthesis | Rime",
+      "url": "https://www.rime.ai/resources/introducing-mist-next-gen-conversational-voice-synthesis",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models - Rime Docs",
+      "url": "https://docs.rime.ai/docs/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Move from Mist v1 or Mist v2 to Mist v3 - Rime Docs",
+      "url": "https://docs.rime.ai/docs/migrate-legacy-mist",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog - Rime Docs",
+      "url": "https://docs.rime.ai/docs/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Mist v2 Streaming HTTP - Rime Docs（存档 2026-06-06）",
+      "url": "https://web.archive.org/web/20260606132348/https://docs.rime.ai/api-reference/mistv2/http.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Mist v2 Websockets JSON - Rime Docs（存档 2026-06-06）",
+      "url": "https://web.archive.org/web/20260606131400/https://docs.rime.ai/api-reference/mistv2/websockets-json.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models - Rime Docs（存档 2026-06-06：production models 为 coda、arcanav3、arcanav2、mistv3、mistv2）",
+      "url": "https://web.archive.org/web/20260606141108/https://docs.rime.ai/docs/models.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Rime（存档 2026-06-12：Arcana $0.04、Mist $0.03 / 1k characters）",
+      "url": "https://web.archive.org/web/20260612051822/https://rime.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Websockets JSON - Rime Docs",
+      "url": "https://web.archive.org/web/20250218063310/https://docs.rime.ai/api-reference/endpoint/websockets-json",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "topaz-wonder-3",
+  "object": "model",
+  "created": 1777334400,
+  "owned_by": "topaz",
+  "name": "Wonder 3",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2026-04-28",
+    "knowledge_cutoff": null,
+    "description": "Wonder 3 is a generative upscaling model designed to deliver high-fidelity, natural and realistic details across a wide range of image types. It supports both high-quality inputs and heavily degraded or compressed images, with selectable Low, Medium, and High enhancement levels for greater control across varying input conditions.\nWonder 3 performs across all resolution levels and is well suited for portraits, landscapes, wildlife, and complex textures such as fabrics, metallics, feathers, and skin. It also improves on Wonder 2 by resolving challenging edge cases and reducing the plasticky appearance and artifacts seen in earlier versions.",
+    "docs": "https://developer.topazlabs.com/image-models/upscaling-and-enhancement/generative/wonder-3",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-10-29",
+      "replacement": [
+        "topaz-wonder-3.5"
+      ],
+      "source": "https://developer.topazlabs.com/resources/model-deprecations"
+    }
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "Wonder 3",
+      "base_url": "https://api.topazlabs.com/image/v1",
+      "endpoints": {
+        "images": "POST /enhance-gen/async"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Wonder 3 是一款生成式放大模型，旨在为各类图像呈现高保真、自然且真实的细节。它既支持高质量输入，也支持严重退化或压缩的图像，并提供低、中、高三档可选增强级别，便于在不同输入条件下更好地控制效果。\nWonder 3 适用于所有分辨率级别，非常适合人像、风景、野生动物，以及织物、金属、羽毛和皮肤等复杂纹理。它还在 Wonder 2 的基础上做了改进，解决了棘手的边缘情况，并减少了早期版本中的塑料感和伪影。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Wonder 3 | Developer Documentation",
+      "url": "https://developer.topazlabs.com/image-models/upscaling-and-enhancement/generative/wonder-3",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/image",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Topaz Labs | Next-Gen Update",
+      "url": "https://www.topazlabs.com/updates/next-gen",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "The Next-Gen Release - April 2026",
+      "url": "https://www.topazlabs.com/news/the-next-gen-release---april-2026",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

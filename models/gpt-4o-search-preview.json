@@ -44,7 +44,8 @@
   ],
   "features": [
     "structured_output",
-    "streaming"
+    "streaming",
+    "web_search"
   ],
   "info": {
     "status": "retired",
@@ -52,7 +53,15 @@
     "knowledge_cutoff": "2023-10-01",
     "description": "GPT model for web search in Chat Completions\nGPT-4o search preview is a specialized model trained to understand and execute web search queries with the Chat Completions API. In addition to token fees, web search queries have a fee per tool call. Learn more in the pricing page.",
     "docs": "https://developers.openai.com/api/docs/models/gpt-4o-search-preview",
-    "verified_at": "2026-10-15"
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-04-22",
+      "shutdown_date": "2026-07-23",
+      "replacement": [
+        "gpt-5.6-terra"
+      ],
+      "source": "https://developers.openai.com/api/docs/deprecations"
+    }
   },
   "providers": [
     {
@@ -82,12 +91,17 @@
     {
       "title": "Deprecations | OpenAI API",
       "url": "https://developers.openai.com/api/docs/deprecations",
-      "retrieved_at": "2026-10-11"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Official model release / pricing documentation",
       "url": "https://developers.openai.com/api/docs/changelog",
-      "retrieved_at": "2026-10-11"
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Web search | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/guides/tools-web-search",
+      "retrieved_at": "2026-12-23"
     }
   ]
 }

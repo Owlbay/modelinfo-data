@@ -1,0 +1,117 @@
+{
+  "id": "cosyvoice-v1",
+  "object": "model",
+  "created": null,
+  "owned_by": "alibaba",
+  "name": "CosyVoice-V1",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "dashscope-sdk-official"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_characters",
+      "input": 200,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "voice_cloning"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "CosyVoice 是通义实验室依托大规模预训练语言模型，深度融合文本理解和语音生成的新一代生成式语音合成大模型，支持文本至语音的实时流式合成。",
+    "docs": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-07-10",
+      "shutdown_date": "2026-10-10",
+      "replacement": [
+        "cosyvoice-v3.5-plus"
+      ],
+      "source": "https://platform.qianwenai.com/docs/changelog/model-deprecations/old-models.md"
+    }
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "cosyvoice-v1",
+      "base_url": "wss://dashscope.aliyuncs.com",
+      "endpoints": {
+        "audio": "WS /api-ws/v1/inference"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "CosyVoice is a new-generation generative speech synthesis large model from Tongyi Lab that relies on large-scale pretrained language models and deeply integrates text understanding and speech generation, supporting real-time streaming text-to-speech synthesis."
+    }
+  },
+  "sources": [
+    {
+      "title": "模型上架与更新-大模型服务平台百炼-阿里云",
+      "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：CosyVoice WebSocket API（原网址 https://help.aliyun.com/zh/model-studio/cosyvoice-websocket-api）",
+      "url": "https://web.archive.org/web/20250512111738/https://help.aliyun.com/zh/model-studio/cosyvoice-websocket-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：CosyVoice API详情（原网址 https://help.aliyun.com/zh/dashscope/developer-reference/cosyvoice-api-details）",
+      "url": "https://web.archive.org/web/20240803143056/https://help.aliyun.com/zh/dashscope/developer-reference/cosyvoice-api-details",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：模型列表与价格（原网址 https://help.aliyun.com/zh/model-studio/models）",
+      "url": "https://web.archive.org/web/20250707192422/https://help.aliyun.com/zh/model-studio/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "【大模型服务平台百炼】部分老旧模型下线通知-阿里云官网公告",
+      "url": "https://www.aliyun.com/notice/118434",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "部分老旧模型下线通知 - 千问AI平台",
+      "url": "https://platform.qianwenai.com/docs/changelog/model-deprecations/old-models.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型下线机制说明-大模型服务平台百炼(Model Studio)-阿里云帮助中心",
+      "url": "https://help.aliyun.com/zh/model-studio/model-depreciation",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "purplemist-mini-2.0",
+  "object": "model",
+  "created": null,
+  "owned_by": "olaverse",
+  "name": "PurpleMIST-Mini-2.0",
+  "category": "decision",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": [
+      "typesafe-sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": 65536,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.02,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "PurpleMIST-Mini-2.0 is the newest model in our flagship decision line. Give it a message, ticket, record, receipt or screenshot and any number of typed questions about it, and it returns a calibrated probability for every possible answer in a single pass. It is multilingual: evaluated and calibrated in 19 languages, on a base model that covers 201 languages and dialects.",
+    "docs": "https://www.olaverselab.com/PurpleMIST-Mini-2.0",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "olaverse",
+      "model": "purplemist-mini-2.0",
+      "base_url": "https://api.olaverselab.com",
+      "endpoints": {
+        "systemone": "POST /v1/systemone"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "olaverse/purplemist-mini-2.0"
+  ],
+  "translations": {
+    "zh": {
+      "description": "PurpleMIST-Mini-2.0 是我们旗舰决策系列的最新模型。给它一条消息、一张工单、一条记录、一张收据或一张截图，以及任意数量的相关类型化问题，它会在单次推理中为每个可能的答案返回校准后的概率。它支持多语言：在 19 种语言上经过评估与校准，所基于的基座模型覆盖 201 种语言和方言。"
+    }
+  },
+  "sources": [
+    {
+      "title": "PurpleMIST-Mini-2.0, Decision models | Olaverse Lab",
+      "url": "https://www.olaverselab.com/PurpleMIST-Mini-2.0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Decisions | Olaverse Lab Docs",
+      "url": "https://docs.olaverselab.com/api/decisions/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Use with OpenAI and OpenRouter clients | Olaverse Lab Docs（/v1/chat/completions、/v1/systemone、流式）",
+      "url": "https://docs.olaverselab.com/get-started/compatibility/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model catalog | Olaverse Lab Docs",
+      "url": "https://docs.olaverselab.com/reference/models/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Olaverse Lab Docs",
+      "url": "https://docs.olaverselab.com/reference/billing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Inference API | Olaverse Lab Docs（base URL、端点；模型 ID 也可写作 olaverse/<name>）",
+      "url": "https://docs.olaverselab.com/api/overview/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GET /v1/models（官方公开模型列表：ID、端点、状态、价格）| Olaverse API",
+      "url": "https://api.olaverselab.com/v1/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

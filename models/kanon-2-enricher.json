@@ -1,0 +1,96 @@
+{
+  "id": "kanon-2-enricher",
+  "object": "model",
+  "created": 1772496000,
+  "owned_by": "isaacus",
+  "name": "Kanon 2 Enricher",
+  "category": "decision",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": [
+      "isaacus"
+    ]
+  },
+  "limits": {
+    "context": 16384,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 3.5,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-03-03",
+    "knowledge_cutoff": null,
+    "description": "Our flagship document enrichment model.",
+    "docs": "https://isaacus.com/docs/models/introduction#enrichment",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "isaacus",
+      "model": "kanon-2-enricher",
+      "base_url": "https://api.isaacus.com/v1",
+      "endpoints": {
+        "generate": "POST /enrichments"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "我们的旗舰文档增强模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models | Isaacus Docs",
+      "url": "https://isaacus.com/docs/models/introduction#enrichment",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Isaacus",
+      "url": "https://isaacus.com/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Enrichment API reference | Isaacus Docs",
+      "url": "https://isaacus.com/docs/api-reference/enrichments/enrichment",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Making requests（base URL、端点与 SDK） | Isaacus Docs",
+      "url": "https://isaacus.com/docs/api-reference/making-requests",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Kanon 2 Enricher（3 Mar 2026） | Isaacus",
+      "url": "https://isaacus.com/blog/kanon-2-enricher",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

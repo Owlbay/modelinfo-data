@@ -1,0 +1,105 @@
+{
+  "id": "veed-dubbing-pro",
+  "object": "model",
+  "created": 1793145600,
+  "owned_by": "veed",
+  "name": "VEED Dubbing Pro",
+  "category": "translation",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": [
+      "veed",
+      "@veedstudio/sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.18,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "voice_cloning",
+    "diarization"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-28",
+    "knowledge_cutoff": null,
+    "description": "Translate the speech in a video into another language and lip-sync the speakers to it.\n\nTake a finished video into other languages in one API call, where studio dubbing is too slow.\n\nVEED Dubbing takes a video of 8 seconds to 10 minutes and a target language, and returns the dubbed video. It translates the speech, clones each speaker’s voice to say the translation, and lip-syncs their faces to it. Standard and Pro variants. Prices start at $0.11 per second.\n\nMore precise lip sync, a choice of target accent, the original background audio kept, and each speaker detected and cloned separately.",
+    "docs": "https://api.veed.io/models/dubbing",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "veed",
+      "model": "dubbing-pro",
+      "base_url": "https://api.veed.io/v1",
+      "endpoints": {
+        "video": "POST /dubbing-pro"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "将视频中的语音翻译成另一种语言，并让说话者的口型与之同步。\n\n只需一次 API 调用，即可把成片带入其他语言，适用于录音棚配音太慢的场景。\n\nVEED Dubbing 接收一段 8 秒到 10 分钟的视频和一种目标语言，返回配音后的视频。它翻译语音，克隆每位说话者的声音来说出译文，并让他们的面部口型与之同步。提供 Standard 和 Pro 两个版本。价格从每秒 0.11 美元起。\n\n口型同步更精准，可选择目标口音，保留原始背景音频，并分别检测和克隆每位说话者。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Dubbing API · VEED API",
+      "url": "https://api.veed.io/models/dubbing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "POST /v1/dubbing-pro · VEED API",
+      "url": "https://api.veed.io/docs/api/post-v1-dubbing-pro",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing · VEED API",
+      "url": "https://api.veed.io/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "VEED launches Dubbing API with voice clone and lip sync",
+      "url": "https://www.veed.io/newsroom/dubbing-api-video-that-travels",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Getting started with the Python SDK · VEED API",
+      "url": "https://api.veed.io/docs/guides/getting-started-python",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Getting started with the Node SDK · VEED API",
+      "url": "https://api.veed.io/docs/guides/getting-started-node",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

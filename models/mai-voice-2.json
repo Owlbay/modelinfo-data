@@ -1,0 +1,100 @@
+{
+  "id": "mai-voice-2",
+  "object": "model",
+  "created": 1780358400,
+  "owned_by": "microsoft",
+  "name": "MAI-Voice-2",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "microsoft-cognitiveservices-speech-sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 22,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "voice_cloning"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": "2026-06-02",
+    "knowledge_cutoff": null,
+    "description": "The next iteration in our speech synthesis family, MAI-Voice-2 is a prompted text-to-speech (TTS) model that generates high-fidelity, natural, and expressive speech across 10+ languages. It captures human-like intonation, rhythm, and emotional nuance, enabling engaging and lifelike conversational experiences.",
+    "docs": "https://ai.azure.com/catalog/models/MAI-Voice-2",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "microsoft",
+      "model": "MAI-Voice-2",
+      "base_url": "https://<region>.tts.speech.microsoft.com",
+      "endpoints": {
+        "audio": "POST /cognitiveservices/v1"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "MAI-Voice-2"
+  ],
+  "translations": {
+    "zh": {
+      "description": "作为我们语音合成系列的下一代产品，MAI-Voice-2 是一款支持提示的文本转语音（TTS）模型，可在 10 多种语言中生成高保真、自然且富有表现力的语音。它捕捉拟人的语调、节奏和情感细微变化，带来引人入胜、栩栩如生的对话体验。"
+    }
+  },
+  "sources": [
+    {
+      "title": "MAI-Voice-2 — Microsoft Foundry Model Catalog",
+      "url": "https://ai.azure.com/catalog/models/MAI-Voice-2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "MAI-Voice-2 (2026-06-02) | Microsoft AI",
+      "url": "https://microsoft.ai/news/mai-voice-2/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "New MAI models in Microsoft Foundry across text, image, voice, and speech | Microsoft Community Hub",
+      "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/new-mai-models-in-microsoft-foundry-across-text-image-voice-and-speech/4524632",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Language and voice support for Azure Speech (MAI-Voice-2 voices) | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support?tabs=tts",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "MAI-Voice models use the same Azure Speech API and SDK | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

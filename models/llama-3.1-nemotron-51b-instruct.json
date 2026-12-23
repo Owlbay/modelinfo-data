@@ -1,0 +1,87 @@
+{
+  "id": "llama-3.1-nemotron-51b-instruct",
+  "object": "model",
+  "created": 1727049600,
+  "owned_by": "nvidia",
+  "name": "Llama 3.1 Nemotron 51B Instruct",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-09-23",
+    "knowledge_cutoff": null,
+    "description": "Llama-3.1-Nemotron-51B-Instruct is a model which offers a great tradeoff between model accuracy and efficiency. Efficiency (throughput) directly translates to price, providing great ‘quality-per-dollar’. Using a novel Neural Architecture Search (NAS) approach we greatly reduce the model’s memory footprint, enabling larger workloads, as well as fitting the model on a single GPU at high workloads (H100-80GB). This NAS approach enables the selection of a desired point in the accuracy-efficiency tradeoff. This model is ready for commercial use.",
+    "docs": "https://build.nvidia.com/nvidia/llama-3_1-nemotron-51b-instruct",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2025-10-10",
+      "source": "https://build.nvidia.com/nvidia/llama-3_1-nemotron-51b-instruct"
+    }
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/llama-3.1-nemotron-51b-instruct",
+      "base_url": "https://integrate.api.nvidia.com",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/llama-3.1-nemotron-51b-instruct"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Llama-3.1-Nemotron-51B-Instruct 是一款在模型准确度与效率之间提供出色权衡的模型。效率（吞吐量）直接转化为价格，带来出色的“单位美元质量”。通过一种新颖的神经架构搜索（NAS）方法，我们大幅降低了模型的内存占用，支持更大的工作负载，并使模型能够在高负载下装入单个 GPU（H100-80GB）。这种 NAS 方法使得可以在准确度与效率的权衡中选择所需的点。该模型可用于商业用途。"
+    }
+  },
+  "sources": [
+    {
+      "title": "llama-3.1-nemotron-51b-instruct Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/llama-3_1-nemotron-51b-instruct",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "llama-3_1-nemotron-51b-instruct Model Card (Markdown) | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/llama-3_1-nemotron-51b-instruct.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Advancing the Accuracy-Efficiency Frontier with Llama-3.1-Nemotron-51B | NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/advancing-the-accuracy-efficiency-frontier-with-llama-3-1-nemotron-51b/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

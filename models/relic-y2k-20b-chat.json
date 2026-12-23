@@ -1,0 +1,94 @@
+{
+  "id": "relic-y2k-20b-chat",
+  "object": "model",
+  "created": 1797120000,
+  "owned_by": "general-reasoning",
+  "name": "Relic-Y2K-20B-Chat",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 128000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.1,
+      "output": 0.3,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": "2026-12-13",
+    "knowledge_cutoff": "1999-12-31",
+    "description": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999. The 21st century is a future it has never seen. That means everything old is verifiable again.",
+    "docs": "https://www.gr.inc/releases/relic",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "general-reasoning",
+      "model": "relic-y2k-20b-chat",
+      "base_url": "https://api.gr.inc/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Relic-Y2K 是一款新模型，训练知识截止日期为 1999 年 12 月 31 日。21 世纪是它从未见过的未来。这意味着一切旧事物都可以重新验证。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Introducing Relic: point-in-time models for navigating the future | General Reasoning",
+      "url": "https://www.gr.inc/releases/relic",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Docs | General Reasoning Platform",
+      "url": "https://platform.gr.inc/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Coding | General Reasoning Platform",
+      "url": "https://platform.gr.inc/docs/coding",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "News | General Reasoning",
+      "url": "https://www.gr.inc/news",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

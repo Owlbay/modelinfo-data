@@ -1,0 +1,140 @@
+{
+  "id": "mureka-o1",
+  "object": "model",
+  "created": 1753747200,
+  "owned_by": "skywork",
+  "name": "Mureka O1",
+  "category": "music",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 0.15,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 1.25,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "voice_cloning",
+    "timestamps"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-07-29",
+    "knowledge_cutoff": null,
+    "description": "Mureka, a pioneer in AI music generation, proudly announces the groundbreaking O1 Music Generation System, setting a new benchmark for creative expression. With comprehensive multilingual capabilities, scenario-driven background music (BGM) generation, and cutting-edge AI editing features, O1 reshapes the music creation paradigm.",
+    "docs": "https://platform.mureka.ai/docs/en/ai-music-o1-moment.html",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "mureka",
+      "model": "mureka-o1",
+      "base_url": "https://api.mureka.ai",
+      "endpoints": {
+        "audio": "POST /v1/song/generate"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "mureka",
+      "model": "mureka-o1",
+      "base_url": "https://api.mureka.cn",
+      "endpoints": {
+        "audio": "POST /v1/song/generate"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "CNY",
+          "unit": "request",
+          "input": null,
+          "output": 1.25,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "AI 音乐生成领域的先行者 Mureka 自豪地宣布推出突破性的 O1 音乐生成系统，为创意表达树立新标杆。凭借全面的多语言能力、场景驱动的背景音乐（BGM）生成和前沿的 AI 编辑功能，O1 重塑了音乐创作范式。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Global Premiere: Mureka O1 Ushers in the AI Music Revolution | Mureka API Platform",
+      "url": "https://platform.mureka.ai/docs/en/ai-music-o1-moment.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Mureka API Platform",
+      "url": "https://platform.mureka.ai/docs/en/changelog.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档 Lyrics to song | Mureka API Platform（原网址 https://platform.mureka.ai/docs/api/operations/post-v1-song-generate.html，2025-09-27，model 枚举含 mureka-6、mureka-7.5、mureka-o1）",
+      "url": "https://web.archive.org/web/20250927072308/https://platform.mureka.ai/docs/api/operations/post-v1-song-generate.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档 Mureka API 定价页数据（原网址 https://platform.mureka.ai/static/js/pricing-Cy864B8n.js，2025-09-24，含 V6、V7、O1 的美元与人民币单价）",
+      "url": "https://web.archive.org/web/20250924062416/https://platform.mureka.ai/static/js/pricing-Cy864B8n.js",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Lyrics to song | Mureka API Platform（API 参考，现行 model 枚举已不含该模型）",
+      "url": "https://platform.mureka.ai/docs/api/operations/post-v1-song-generate.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Quickstart | Mureka API Platform",
+      "url": "https://platform.mureka.ai/docs/en/quickstart.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "快速入门 | Mureka API Platform（国内站）",
+      "url": "https://platform.mureka.cn/docs/cn/quickstart.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "更新日志 | Mureka API Platform（国内站）",
+      "url": "https://platform.mureka.cn/docs/cn/changelog.html",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

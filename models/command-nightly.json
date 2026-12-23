@@ -1,0 +1,92 @@
+{
+  "id": "command-nightly",
+  "object": "model",
+  "created": 1673913600,
+  "owned_by": "cohere",
+  "name": "Command Nightly",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "cohere-ai"
+    ]
+  },
+  "limits": {
+    "context": 128000,
+    "input": null,
+    "output": 4000
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "structured_output"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2023-01-17",
+    "knowledge_cutoff": null,
+    "description": "To reduce the time between major releases, we put out nightly versions of command models. For command, that is command-nightly.\nBe advised that command-nightly is the latest, most experimental, and (possibly) unstable version of its default counterpart. Nightly releases are updated regularly, without warning, and are not recommended for production use.",
+    "docs": "https://web.archive.org/web/20250805024737/https://docs.cohere.com/docs/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "cohere",
+      "model": "command-nightly",
+      "base_url": "https://api.cohere.ai",
+      "endpoints": {
+        "chat": "POST /v1/chat"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "command-xlarge-nightly",
+    "command-xlarge-20221108"
+  ],
+  "translations": {
+    "zh": {
+      "description": "为了缩短大版本之间的间隔，我们会推出 command 模型的每夜版。对 command 而言，就是 command-nightly。\n请注意，command-nightly 是其默认对应版本的最新、最具实验性且（可能）不稳定的版本。每夜版会定期更新，恕不另行通知，不建议用于生产环境。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：An Overview of Cohere's Models | Cohere Docs（2025-08-05）",
+      "url": "https://web.archive.org/web/20250805024737/https://docs.cohere.com/docs/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Command Model Nightly Available! | Cohere Release Notes",
+      "url": "https://docs.cohere.com/changelog/command-model-nightly-available",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Cohere Model Names Are Changing! | Cohere Release Notes",
+      "url": "https://docs.cohere.com/changelog/model-names-are-changing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Force JSON object response format | Cohere Release Notes",
+      "url": "https://docs.cohere.com/changelog/force-json-object-response-format",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：An Overview of Cohere's Models | Cohere Docs（2026-03-24）",
+      "url": "https://web.archive.org/web/20260324095635/https://docs.cohere.com/docs/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

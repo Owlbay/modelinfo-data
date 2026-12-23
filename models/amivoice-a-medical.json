@@ -1,0 +1,168 @@
+{
+  "id": "amivoice-a-medical",
+  "object": "model",
+  "created": 1730419200,
+  "owned_by": "amivoice",
+  "name": "会話_医療",
+  "category": "speech",
+  "api": {
+    "types": [
+      "batch",
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "amivoice-api-client"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "JPY",
+      "unit": "second",
+      "input": 0.061875,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "batch",
+    "diarization",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2024-11-01",
+    "knowledge_cutoff": null,
+    "description": "「汎用」言語モデルに加えて、様々な診療科目、医療関係の用語、医療業界の会議での言い回しなどが追加されています。多くの病名、薬品名、病院名、手術名、地名などに対応しています。 「会話」 専用です\n会話_医療(-a-medical ): 医療業界の会議、診察の患者と医者の会話、医療関連の動画の文字起こし、対面営業の会話の文字起こし、MRの営業日報、など\n電話でよく使われる 8kHz のサンプリングレートにも対応しており、医療機関や薬局などの予約受付や問い合わせ、医療関連企業のコンタクトセンターなど、電話での応対の文字起こしにも使えます",
+    "docs": "https://docs.amivoice.com/amivoice-api/manual/engines",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "amivoice",
+      "model": "-a-medical",
+      "base_url": "https://acp-api-async.amivoice.com",
+      "endpoints": {
+        "batch": "POST /v2/batch-recognitions",
+        "audio": "POST /v2/recognitions"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "amivoice",
+      "model": "-a-medical",
+      "base_url": "https://acp-api.amivoice.com",
+      "endpoints": {
+        "audio": "POST /v1/nolog/recognize"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "amivoice",
+      "model": "-a-medical",
+      "base_url": "wss://acp-api.amivoice.com",
+      "endpoints": {
+        "realtime": "WS /v1/nolog/"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "-a-medgeneral",
+    "-a-bizmrreport"
+  ],
+  "translations": {
+    "zh": {
+      "description": "在“通用”语言模型的基础上，增加了各种诊疗科目、医疗相关术语、医疗行业会议中的表达方式等。支持大量病名、药品名、医院名、手术名、地名等。“会话”专用\n会话_医疗（-a-medical）：医疗行业会议、诊察时患者与医生的对话、医疗相关视频的文字转写、面对面销售对话的文字转写、MR 的销售日报等\n也支持电话中常用的 8kHz 采样率，也可用于医疗机构、药房等的预约受理与咨询，以及医疗相关企业的联络中心等电话应对的文字转写"
+    },
+    "en": {
+      "description": "In addition to the \"General\" language model, terminology for various clinical departments, medical terms, and expressions used in medical industry meetings have been added. It covers many names of diseases, drugs, hospitals, surgical procedures, places, and more. For \"Conversation\" only\nConversation_Medical (-a-medical): medical industry meetings, conversations between patients and doctors during consultations, transcription of medical videos, transcription of face-to-face sales conversations, daily sales reports by MRs, etc.\nIt also supports the 8 kHz sampling rate commonly used in telephony, and can also be used to transcribe telephone interactions such as appointment booking and inquiries at medical institutions and pharmacies, and contact centers of healthcare-related companies"
+    }
+  },
+  "sources": [
+    {
+      "title": "音声認識エンジン | AmiVoice API マニュアル",
+      "url": "https://docs.amivoice.com/amivoice-api/manual/engines",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "AmiVoice API 価格（税込、ログ保存なし）",
+      "url": "https://acp.amivoice.com/amivoice_api/price/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "非同期 HTTP インタフェース | AmiVoice API リファレンス",
+      "url": "https://docs.amivoice.com/amivoice-api/reference/async-http",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "非同期 HTTP インタフェース（URL 指定） | AmiVoice API リファレンス",
+      "url": "https://docs.amivoice.com/amivoice-api/reference/async-http-url",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "同期 HTTP インタフェース | AmiVoice API リファレンス",
+      "url": "https://docs.amivoice.com/amivoice-api/reference/sync-http",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "WebSocket インタフェース | AmiVoice API リファレンス",
+      "url": "https://docs.amivoice.com/amivoice-api/reference/websocket",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "インタフェースの種類と使い方 | AmiVoice API マニュアル",
+      "url": "https://docs.amivoice.com/amivoice-api/manual/interfaces",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "URL 指定音声認識機能 | AmiVoice API マニュアル",
+      "url": "https://docs.amivoice.com/amivoice-api/manual/async-http-interface-url",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python 向けクライアントライブラリ | AmiVoice API マニュアル",
+      "url": "https://docs.amivoice.com/amivoice-api/manual/python-client-library",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ログ保存 | AmiVoice API マニュアル",
+      "url": "https://docs.amivoice.com/amivoice-api/manual/log-retention",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "【AmiVoice API】医療業界向けの音声認識エンジンの統廃合の予定のお知らせ（2）（2024.11.01）",
+      "url": "https://acp.amivoice.com/news/update/2024/11/01/6414/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "【AmiVoice API】医療業界向けの音声認識エンジンの統廃合の完了のお知らせ（2025.02.03）",
+      "url": "https://acp.amivoice.com/news/update/2025/02/03/6571/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "話者ダイアライゼーション | AmiVoice API マニュアル",
+      "url": "https://docs.amivoice.com/amivoice-api/manual/speaker-diarization",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

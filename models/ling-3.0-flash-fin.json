@@ -1,0 +1,151 @@
+{
+  "id": "ling-3.0-flash-fin",
+  "object": "model",
+  "created": 1787875200,
+  "owned_by": "ant",
+  "name": "Ling-3.0-flash-Fin",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat",
+      "messages",
+      "responses"
+    ],
+    "sdk": [
+      "openai",
+      "anthropic"
+    ]
+  },
+  "limits": {
+    "context": 256000,
+    "input": null,
+    "output": 256000
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.075,
+      "output": 0.22,
+      "cache_read": 0.015,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 0.5,
+      "output": 1.5,
+      "cache_read": 0.1,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2026-08-28",
+    "knowledge_cutoff": "2025-10",
+    "description": "Ling-3.0-flash-Fin是基于 Ling-3.0-Flash 打造的金融领域增强型 MoE 模型，总参数量为 1240 亿，激活参数量约 51 亿。模型面向真实金融行研业务场景的日常工作任务，重点强化复杂多步任务处理、长程规划与执行能力，以较小的激活参数规模展现出具有竞争力的金融专业性能，同时兼具优秀的推理、代码和数学等通用能力。",
+    "docs": "https://maas.antdigital.com/models/modelservice-1787725633593001818",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-12-10",
+      "shutdown_date": "2026-12-25",
+      "replacement": [
+        "ling-3.2-air"
+      ],
+      "source": "https://maas.antdigital.com/dt-maas-docs/updates/ling-3-0-sante-fin-retirement"
+    }
+  },
+  "providers": [
+    {
+      "id": "computrix",
+      "model": "ling-3.0-flash-fin",
+      "base_url": "https://maas-api.computrix.ai",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "messages": "POST /v1/messages"
+      },
+      "reasoning_param": "enable_thinking",
+      "limits": {
+        "context": 262000,
+        "input": null,
+        "output": null
+      }
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Ling-3.0-flash-Fin is a finance-enhanced MoE model built on Ling-3.0-Flash, with 124 billion total parameters and approximately 5.1 billion activated parameters. Designed for everyday tasks in real-world financial industry research scenarios, the model focuses on strengthening complex multi-step task handling and long-horizon planning and execution. With a relatively small activated parameter footprint, it delivers competitive professional financial performance while also offering excellent general capabilities in reasoning, coding, and mathematics."
+    }
+  },
+  "sources": [
+    {
+      "title": "Ling-3.0-flash-Fin | 蚂蚁数科大模型服务平台（DTMaaS）模型详情页",
+      "url": "https://maas.antdigital.com/models/modelservice-1787725633593001818",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Ling-3.0-flash-Fin | DTMaaS 模型信息接口（调用 ID、模态、协议、参数、价格）",
+      "url": "https://maas.antdigital.com/api/v1/model-service/public/get/modelservice-1787725633593001818",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Ling-3.0-flash-Fin | Computrix 模型页",
+      "url": "https://computrix.ai/sg/models/modelservice-1787902912570001594",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Ling-3.0-flash-Fin | Computrix 模型信息接口（调用地址、示例代码、协议）",
+      "url": "https://computrix.ai/api/v1/model-service/public/get/modelservice-1787902912570001594",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Ling 3.0 Sante、Fin 模型下线公告 | DTMaaS 文档",
+      "url": "https://maas.antdigital.com/dt-maas-docs/updates/ling-3-0-sante-fin-retirement",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型按量计费 | DTMaaS 文档（按量调用原价）",
+      "url": "https://maas.antdigital.com/dt-maas-docs/billing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Ling-3.0-flash-Fin 免费期结束公告 | DTMaaS 文档（原价与官网优惠价）",
+      "url": "https://maas.antdigital.com/dt-maas-docs/updates/ling-3-0-flash-fin-free-ending",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Ling-3.0-flash-Fin：面向真实金融工作流的开放模型 | 蚂蚁百灵博客（2026年8月28日）",
+      "url": "https://developer.ant-ling.com/zh-CN/blogs/ling-3.0-flash-fin",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Ling-3.0-flash-Fin model card | inclusionAI（Thinking mode 默认开启）",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.0-flash-Fin",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Public Summary of Training Content — Ling-3.0 LLM（inclusionAI/AI-Transparency）",
+      "url": "https://huggingface.co/inclusionAI/AI-Transparency/resolve/main/Ling-3.0-LLM_TDS-Summary.pdf",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

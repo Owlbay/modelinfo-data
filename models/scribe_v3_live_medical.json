@@ -1,0 +1,82 @@
+{
+  "id": "scribe_v3_live_medical",
+  "object": "model",
+  "created": 1794873600,
+  "owned_by": "elevenlabs",
+  "name": "Scribe v3 Live Medical",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-17",
+    "knowledge_cutoff": null,
+    "description": "Scribe v3 Live Medical is a real-time speech recognition model for healthcare voice agents in ElevenAgents. It transcribes patient, member and provider calls so that an agent can act on what it hears, such as a medication, dosage or diagnosis, while the caller is still on the line.",
+    "docs": "https://elevenlabs.io/docs/overview/models#scribe-v3-live-medical",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "elevenlabs",
+      "model": "scribe_v3_live_medical",
+      "base_url": "wss://api.elevenlabs.io",
+      "endpoints": {
+        "audio": "WS /v1/translation/realtime"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Scribe v3 Live Medical 是面向 ElevenAgents 中医疗语音智能体的实时语音识别模型。它转写患者、会员和医疗服务提供方的通话，使智能体能够在来电者仍在线时，根据所听到的内容（例如药物、剂量或诊断）采取行动。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models | ElevenLabs Documentation（在 ElevenAgents 中提供，不支持通用 Speech to Text API）",
+      "url": "https://elevenlabs.io/docs/overview/models#scribe-v3-live-medical",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "December 7, 2026 | ElevenLabs Changelog（实时翻译 WebSocket 的 stt_model_id 可设为 scribe_v3_live_medical）",
+      "url": "https://elevenlabs.io/docs/changelog/2026/12/7",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Realtime Translation WebSocket | ElevenLabs API Reference",
+      "url": "https://elevenlabs.io/docs/api-reference/realtime-translation/v-1-translation-realtime",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Scribe v3 Live Medical helps conversational agents get clinical details right | ElevenLabs Blog",
+      "url": "https://elevenlabs.io/blog/scribe-v3-live-medical",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

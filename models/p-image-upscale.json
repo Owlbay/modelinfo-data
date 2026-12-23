@@ -1,0 +1,79 @@
+{
+  "id": "p-image-upscale",
+  "object": "model",
+  "created": null,
+  "owned_by": "pruna",
+  "name": "P-Image-Upscale",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.005,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "p-image-upscale is Pruna's image upscaling model that increases image resolution using AI. Specify a target resolution in megapixels (1-128 MP) and the model will upscale accordingly. Optional detail and realism enhancement improve output quality, especially for AI-generated images.",
+    "docs": "https://docs.api.pruna.ai/guides/models/p-image-upscale",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pruna",
+      "model": "p-image-upscale",
+      "base_url": "https://api.pruna.ai/v1",
+      "endpoints": {
+        "images": "POST /predictions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "p-image-upscale 是 Pruna 的图像放大模型，利用 AI 提高图像分辨率。以百万像素为单位指定目标分辨率（1-128 MP），模型会相应地进行放大。可选的细节与真实感增强可提升输出质量，尤其是对 AI 生成的图像。"
+    }
+  },
+  "sources": [
+    {
+      "title": "p-image-upscale | Developer Portal — USD 0.005 per image (1-4 MP) to USD 0.12 (65-128 MP)",
+      "url": "https://docs.api.pruna.ai/guides/models/p-image-upscale",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "P-Image-Upscale Model - Pruna AI",
+      "url": "https://www.pruna.ai/p-image-upscale",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "phi4-mm-realtime",
+  "object": "model",
+  "created": null,
+  "owned_by": "microsoft",
+  "name": "phi4-mm-realtime",
+  "category": "speech",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "azure-ai-voicelive",
+      "@azure/ai-voicelive"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "text",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.11,
+      "output": 0.44,
+      "cache_read": 0.04,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "caching"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Phi4-mm + audio output through Azure text to speech voices including custom voice.",
+    "docs": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "microsoft",
+      "model": "phi4-mm-realtime",
+      "base_url": "wss://<your-ai-foundry-resource-name>.services.ai.azure.com",
+      "endpoints": {
+        "realtime": "WS /voice-live/realtime?api-version=2026-04-10"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Phi4-mm + 通过 Azure 文本转语音声音（包括自定义声音）输出音频。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Voice Live API overview（phi4-mm-realtime (preview)，Lite 档；缓存输入计费）| Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "How to use the Voice Live API（WebSocket 端点）| Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-how-to",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Voice Live API supported languages（phi4-mm-realtime 直接处理语音输入）| Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-language-support",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Azure Speech pricing（Voice Live Lite：文本输入 $0.11、缓存 $0.04、输出 $0.44；原生音频输入 $4；标准语音输出 $25 / 1M tokens）| Microsoft Azure",
+      "url": "https://azure.microsoft.com/en-us/pricing/details/speech/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Quickstart: Create a Voice Live real-time voice agent（api.sdk）| Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/voice-live-quickstart",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

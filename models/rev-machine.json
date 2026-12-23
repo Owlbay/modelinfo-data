@@ -1,0 +1,138 @@
+{
+  "id": "rev-machine",
+  "object": "model",
+  "created": null,
+  "owned_by": "rev",
+  "name": "Reverb ASR",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "rev_ai",
+      "revai-node-sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "hour",
+      "input": 0.2,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "diarization",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "The Reverb ASR model is our latest, most advanced ASR model. It supports English only and has full feature parity with our older v1 ASR model. It is our default model for all ASR transcription requests.\n\nWhen no `transcriber` option is provided, or if the `transcriber` option is set to `machine`, transcription will be performed by the Reverb ASR model.\n\nThe `transcriber` option is ignored for non-English transcription requests.\n\nThe Reverb ASR model represents an entirely new architecture that promises 25-30% relative improvement in accuracy. Read more in our blog post describing the new Reverb ASR model.",
+    "docs": "https://docs.rev.ai/api/asynchronous/transcribers#default-model",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "rev",
+      "model": "machine",
+      "base_url": "https://api.rev.ai/speechtotext/v1",
+      "endpoints": {
+        "audio": "POST /jobs"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "rev",
+      "model": "machine",
+      "base_url": "wss://api.rev.ai/speechtotext/v1",
+      "endpoints": {
+        "realtime": "WS /stream"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "machine_v2"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Reverb ASR 模型是我们最新、最先进的 ASR 模型。它仅支持英语，功能与我们较旧的 v1 ASR 模型完全对等。它是我们处理所有 ASR 转写请求的默认模型。\n\n未提供 `transcriber` 选项，或将 `transcriber` 选项设为 `machine` 时，转写将由 Reverb ASR 模型执行。\n\n对于非英语转写请求，`transcriber` 选项会被忽略。\n\nReverb ASR 模型采用全新架构，有望将准确率相对提升 25-30%。更多内容请阅读我们介绍新 Reverb ASR 模型的博客文章。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Transcription Options | Rev AI Documentation",
+      "url": "https://docs.rev.ai/api/asynchronous/transcribers#default-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Submit Transcription Job | Rev AI Documentation",
+      "url": "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Asynchronous Speech-to-Text API Overview | Rev AI Documentation",
+      "url": "https://docs.rev.ai/api/asynchronous",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Streaming Transcription Options | Rev AI Documentation",
+      "url": "https://docs.rev.ai/api/streaming/transcribers",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Streaming Speech-to-Text API Overview | Rev AI Documentation",
+      "url": "https://docs.rev.ai/api/streaming",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing: Pay-Go + Enterprise Options | Rev AI",
+      "url": "https://www.rev.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Asynchronous Speech-to-Text API Changelog | Rev AI Documentation",
+      "url": "https://docs.rev.ai/api/asynchronous/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK Get Started | Rev AI Documentation",
+      "url": "https://docs.rev.ai/sdk/python/get-started",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Node SDK Get Started | Rev AI Documentation",
+      "url": "https://docs.rev.ai/sdk/node/get-started",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Features",
+      "url": "https://docs.rev.ai/api/features",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

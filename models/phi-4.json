@@ -1,0 +1,127 @@
+{
+  "id": "phi-4",
+  "object": "model",
+  "created": 1733961600,
+  "owned_by": "microsoft",
+  "name": "Phi-4",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 16384,
+    "input": 16384,
+    "output": 16384
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.125,
+      "output": 0.5,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "fine_tuning"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2024-12-12",
+    "knowledge_cutoff": "2024-06",
+    "description": "Phi-4 is a state-of-the-art open model built upon a blend of synthetic datasets, data from filtered public domain websites, and acquired academic books and Q&A datasets. The goal of this approach was to ensure that small capable models were trained with data focused on high quality and advanced reasoning.\nPhi-4 underwent a rigorous enhancement and alignment process, incorporating both supervised fine-tuning and direct preference optimization to ensure precise instruction adherence and robust safety measures.",
+    "docs": "https://ai.azure.com/catalog/models/Phi-4",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2027-01-17",
+      "replacement": [
+        "microsoft--phi-4 (Foundry Managed Compute)"
+      ],
+      "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
+    }
+  },
+  "providers": [
+    {
+      "id": "microsoft",
+      "model": "Phi-4",
+      "base_url": "https://<resource>.openai.azure.com/openai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "Phi-4"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Phi-4 是一款最先进的开放模型，基于合成数据集、经过筛选的公共领域网站数据，以及购入的学术书籍和问答数据集的混合数据构建。这种方法的目标是确保小型高能力模型使用专注于高质量和高级推理的数据进行训练。\nPhi-4 经历了严格的增强与对齐过程，结合监督微调和直接偏好优化，以确保精确的指令遵循和稳健的安全措施。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Phi-4 — Microsoft Foundry Model Catalog",
+      "url": "https://ai.azure.com/catalog/models/Phi-4",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Phi-4: Microsoft’s Newest Small Language Model Specializing in Complex Reasoning (2024-12-12, available on Azure AI Foundry) | Microsoft Community Hub",
+      "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/introducing-phi-4-microsoft%E2%80%99s-newest-small-language-model-specializing-in-comple/4357090",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Foundry Models from partners and community (Microsoft) | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-from-partners",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Endpoints for Microsoft Foundry Models | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/endpoints",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Foundry Models pricing — Microsoft | Microsoft Azure",
+      "url": "https://azure.microsoft.com/en-us/pricing/details/ai-foundry-models/microsoft/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Azure Retail Prices API（Azure Phi Models）| Microsoft",
+      "url": "https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20%27Azure%20Phi%20Models%27",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model retirement schedule - Microsoft Foundry | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "microsoft/phi-4 model card | Hugging Face",
+      "url": "https://huggingface.co/microsoft/phi-4",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Fine-tune models with Microsoft Foundry (classic) | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry-classic/concepts/fine-tuning-overview",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

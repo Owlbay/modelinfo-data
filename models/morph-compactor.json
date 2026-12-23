@@ -1,0 +1,101 @@
+{
+  "id": "morph-compactor",
+  "object": "model",
+  "created": null,
+  "owned_by": "morph",
+  "name": "Morph Compact",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat",
+      "responses"
+    ],
+    "sdk": [
+      "@morphllm/morphsdk",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 1048576,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.2,
+      "output": 0.5,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Drop filler from chat history at 33,000 tok/s. No rewriting, no paraphrasing.\nDrop filler from chat history and code context at 33,000 tok/s. 50-70% reduction, every surviving line byte-for-byte identical to input.",
+    "docs": "https://docs.morphllm.com/sdk/components/compact",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "morph",
+      "model": "morph-compactor",
+      "base_url": "https://api.morphllm.com/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "以 33,000 tok/s 的速度去除聊天记录中的冗余内容。不重写，不转述。\n以 33,000 tok/s 的速度去除聊天记录与代码上下文中的冗余内容。缩减 50-70%，保留下来的每一行都与输入逐字节一致。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Compact | Morph Docs",
+      "url": "https://docs.morphllm.com/sdk/components/compact",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Compact API（可用端点）| Morph Docs",
+      "url": "https://docs.morphllm.com/api-reference/endpoint/compact",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Morph Pricing（官方 Markdown 版）",
+      "url": "https://www.morphllm.com/pricing.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Morph（官方 Markdown 版，专用模型的价格与上下文）",
+      "url": "https://www.morphllm.com/models.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Morph 官方实时模型清单（该厂商 1M 上下文口径为 1,048,576，据此换算 Compact 页面的 “1M tokens”）",
+      "url": "https://www.morphllm.com/api/models/json?prices=list",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

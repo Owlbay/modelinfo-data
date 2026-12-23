@@ -1,0 +1,87 @@
+{
+  "id": "heygen-decision-1-turbo",
+  "object": "model",
+  "created": 1795046400,
+  "owned_by": "heygen",
+  "name": "HeyGen Decision 1 Turbo",
+  "category": "decision",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 262144,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.042,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-19",
+    "knowledge_cutoff": null,
+    "description": "HeyGen Decision 1 turns text, images, video, and audio into decisions your application can use. Supply text or JSON in `state`, add optional media in `assets`, and ask named questions about them. The API returns an answer for each question, with probabilities you can use to route a request, rank a result, or decide when a person should review it.",
+    "docs": "https://developers.heygen.com/docs/models/heygen-decision",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "heygen",
+      "model": "heygen-decision-1-turbo",
+      "base_url": "https://api.heygen.com",
+      "endpoints": {
+        "systemone": "POST /v3/models/decisions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "HeyGen Decision 1 把文本、图像、视频和音频转化为应用可以使用的决策。在 `state` 中提供文本或 JSON，在 `assets` 中添加可选的媒体，并就它们提出命名问题。API 会为每个问题返回一个答案及概率，你可以用这些概率来路由请求、对结果排序，或决定何时应由人工复核。"
+    }
+  },
+  "sources": [
+    {
+      "title": "HeyGen Decision | HeyGen Developers",
+      "url": "https://developers.heygen.com/docs/models/heygen-decision",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "HeyGen API Pricing & Credits Explained — HeyGen Decision 1（Turbo，输出免费）",
+      "url": "https://help.heygen.com/en/articles/10060327-heygen-api-pricing-credits-explained",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "HeyGen Decision 1: Fast, Calibrated Judgments for all Your Decisions（Nov 19, 2026）",
+      "url": "https://www.heygen.com/research/heygen-decision-1",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

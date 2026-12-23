@@ -1,0 +1,99 @@
+{
+  "id": "pegasus1",
+  "object": "model",
+  "created": 1698624000,
+  "owned_by": "twelvelabs",
+  "name": "Pegasus 1.0",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2023-10-30",
+    "knowledge_cutoff": null,
+    "description": "Twelve Labs is launching Pegasus-1, an 80 billion parameter video-language foundation model trained on over 300 million video-text pairs, along with a new suite of Video-to-Text APIs that outperform the previous state-of-the-art by up to 61% on video summarization benchmarks.",
+    "docs": "https://www.twelvelabs.io/research/introducing-pegasus-1",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2024-07-07",
+      "shutdown_date": "2024-07-08",
+      "replacement": [
+        "pegasus1.1"
+      ],
+      "source": "https://docs.twelvelabs.io/docs/get-started/release-notes/2024/7/7"
+    }
+  },
+  "providers": [
+    {
+      "id": "twelvelabs",
+      "model": "pegasus1",
+      "base_url": "https://api.twelvelabs.io/v1.2",
+      "endpoints": {
+        "generate": "POST /generate"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Twelve Labs 推出 Pegasus-1，这是一个拥有 800 亿参数、在超过 3 亿个视频-文本对上训练的视频语言基础模型；同时推出一套全新的视频转文本 API，在视频摘要基准上比此前的最先进水平最多高出 61%。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Introducing Video-To-Text and Pegasus-1 (80B) | TwelveLabs",
+      "url": "https://www.twelvelabs.io/research/introducing-pegasus-1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "October 30, 2023 | TwelveLabs",
+      "url": "https://docs.twelvelabs.io/docs/get-started/release-notes/2023/10/30",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "March 12, 2024 | TwelveLabs（Pegasus 1.0 beta）",
+      "url": "https://docs.twelvelabs.io/docs/get-started/release-notes/2024/3/12",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "July 7, 2024 | TwelveLabs（Pegasus 1.0 is no longer supported）",
+      "url": "https://docs.twelvelabs.io/docs/get-started/release-notes/2024/7/7",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create an index | Twelve Labs API Reference v1.2（存档，docs.twelvelabs.io/reference/create-index）",
+      "url": "https://web.archive.org/web/20240415060256/https://docs.twelvelabs.io/reference/create-index",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video understanding engines | Twelve Labs Docs（存档，docs.twelvelabs.io/docs/video-understanding-engines）",
+      "url": "https://web.archive.org/web/20241105060017/https://docs.twelvelabs.io/docs/video-understanding-engines",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

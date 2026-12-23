@@ -1,0 +1,104 @@
+{
+  "id": "moss-tts-2.0-flash-preview",
+  "object": "model",
+  "created": null,
+  "owned_by": "mosi",
+  "name": "MOSS-TTS-2.0-Flash-Preview",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 32768,
+    "input": null,
+    "output": 7500
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_characters",
+      "input": 20,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "voice_cloning"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "MOSS-TTS-2.0-Flash-Preview 支持流式语音生成，音色克隆相似度高、音色稳定，多语种发音准确，并支持通过英文 IPA、中文拼音及停顿、时长设置控制语音。",
+    "docs": "https://platform.moss.cn/docs/models/moss-tts-2.0-flash-preview",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "mosi",
+      "model": "moss-tts-2.0-flash-preview",
+      "base_url": "https://api.mosi.cn",
+      "endpoints": {
+        "audio": "POST /v1/audio/speech"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "moss-tts-2.0-flash-preview-2026-11-04"
+  ],
+  "translations": {
+    "en": {
+      "description": "MOSS-TTS-2.0-Flash-Preview supports streaming speech generation with high voice cloning similarity, stable voice timbre, and accurate pronunciation across languages. It also supports speech control with English IPA, Chinese pinyin, and pause and duration settings."
+    }
+  },
+  "sources": [
+    {
+      "title": "MOSS-TTS-2.0-Flash-Preview - MOSS API",
+      "url": "https://platform.moss.cn/docs/models/moss-tts-2.0-flash-preview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "单人语音生成 - MOSS API",
+      "url": "https://platform.moss.cn/docs/reference/speech",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "价格 - MOSS API",
+      "url": "https://platform.moss.cn/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API 概览 - MOSS API",
+      "url": "https://platform.moss.cn/docs/reference",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型 - MOSS API",
+      "url": "https://platform.moss.cn/docs/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "MOSS-TTS-2.0-Flash-Preview - MOSS API（英文版）",
+      "url": "https://platform.moss.cn/en/docs/models/moss-tts-2.0-flash-preview",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

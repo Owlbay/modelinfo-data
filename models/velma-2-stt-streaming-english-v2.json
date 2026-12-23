@@ -1,0 +1,95 @@
+{
+  "id": "velma-2-stt-streaming-english-v2",
+  "object": "model",
+  "created": null,
+  "owned_by": "modulate",
+  "name": "English Fast Transcription Streaming",
+  "category": "speech",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "hour",
+      "input": 0.05,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "diarization",
+    "timestamps"
+  ],
+  "info": {
+    "status": "deprecated",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Low-latency English speech-to-text over WebSocket. Emits rolling partial transcripts during streaming, with optional utterance segmentation at pauses (endpointing), optional speaker labels (diarize), and optional word timings (time_stamps). No other enrichments.\nLow-latency English speech-to-text over WebSocket. Emits a rolling partial transcript every ~1.5 seconds while audio streams in, then delivers one complete final transcript at end-of-stream — or, with endpointing enabled, a final transcript for each utterance as the speaker pauses. With diarize=true, each final utterance also carries a speaker label, and with time_stamps=true, the timing of every word. No emotion detection, accent detection, or PII/PHI tagging.",
+    "docs": "https://docs.modulate.ai/api-reference/stt/streaming-vfast",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2027-05-24",
+      "replacement": [
+        "velma-2-stt-streaming"
+      ],
+      "source": "https://docs.modulate.ai/guides/migrate-from-fast-stt"
+    }
+  },
+  "providers": [
+    {
+      "id": "modulate",
+      "model": "velma-2-stt-streaming-english-v2",
+      "base_url": "wss://platform.modulate.ai",
+      "endpoints": {
+        "realtime": "WS /api/velma-2-stt-streaming-english-v2"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "通过 WebSocket 进行低延迟英语语音转文字。流式传输期间输出滚动更新的部分转写结果，可选在停顿处切分话语（endpointing）、可选说话人标签（diarize）、可选词级时间信息（time_stamps）。没有其他增强功能。\n通过 WebSocket 进行低延迟英语语音转文字。音频流式传入期间，约每 1.5 秒输出一次滚动更新的部分转写结果，然后在流结束时给出一份完整的最终转写；若启用 endpointing，则在说话人停顿时为每条话语给出最终转写。设置 diarize=true 时，每条最终话语还带有说话人标签；设置 time_stamps=true 时，还带有每个词的时间信息。不提供情绪检测、口音检测或 PII/PHI 标注。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Speech-to-Text Streaming English - Modulate",
+      "url": "https://docs.modulate.ai/api-reference/stt/streaming-vfast",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Migrate from the Fast transcription endpoints - Modulate",
+      "url": "https://docs.modulate.ai/guides/migrate-from-fast-stt",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FAQ - Modulate",
+      "url": "https://docs.modulate.ai/faq",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

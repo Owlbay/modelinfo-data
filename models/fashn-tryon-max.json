@@ -1,0 +1,104 @@
+{
+  "id": "fashn-tryon-max",
+  "object": "model",
+  "created": 1769385600,
+  "owned_by": "fashn",
+  "name": "Try-On Max",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": [
+      "fashn"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.075,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "editing"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": "2026-01-26",
+    "knowledge_cutoff": null,
+    "description": "For new projects, including try-on in your app, FASHN recommends the FASHN Agent API: send the shopper's photo and the product, and the Agent does the try-on (example). Try-On Max is the single-task try-on model, built for AI fashion photoshoots and publishable e-commerce content. It places products onto model images with enhanced fidelity, producing images suitable for PDPs, catalogs, and marketing assets.\nThis endpoint supports clothing, shoes, hats, jewelry, bags, and other wearable fashion items.",
+    "docs": "https://docs.fashn.ai/api-reference/tryon-max",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "fashn",
+      "model": "tryon-max",
+      "base_url": "https://api.fashn.ai",
+      "endpoints": {
+        "images": "POST /v1/run"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "对于新项目（包括在你的应用中加入试穿），FASHN 推荐使用 FASHN Agent API：发送购物者的照片和商品，由 Agent 完成试穿（示例）。Try-On Max 是单任务试穿模型，专为 AI 时尚摄影和可直接发布的电商内容打造。它以更高的保真度把商品放到模特图片上，生成适用于商品详情页、商品目录和营销素材的图片。\n该端点支持服装、鞋履、帽子、珠宝、包袋以及其他可穿戴时尚单品。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Try-On Max | FASHN Documentation",
+      "url": "https://docs.fashn.ai/api-reference/tryon-max",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Lifecycle | FASHN Documentation",
+      "url": "https://docs.fashn.ai/api-overview/model-lifecycle",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FASHN API Pricing: Pay-As-You-Go Credits（1 credit = $0.075；Fast / 1K 每张 1 credit）| FASHN Help",
+      "url": "https://help.fashn.ai/plans-and-pricing/api-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Fundamentals | FASHN Documentation",
+      "url": "https://docs.fashn.ai/api-overview/api-fundamentals",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "TypeScript | FASHN Documentation",
+      "url": "https://docs.fashn.ai/sdk/typescript",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python | FASHN Documentation",
+      "url": "https://docs.fashn.ai/sdk/python",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

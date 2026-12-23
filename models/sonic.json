@@ -10,7 +10,6 @@
       "audio"
     ],
     "sdk": [
-      "@ai-sdk/cartesia",
       "@cartesia/cartesia-js"
     ]
   },
@@ -32,14 +31,22 @@
     "efforts": []
   },
   "prices": [],
-  "features": [],
+  "features": [
+    "streaming",
+    "voice_cloning",
+    "timestamps"
+  ],
   "info": {
     "status": "retired",
     "release_date": "2024-10-19",
     "knowledge_cutoff": null,
     "description": "First-generation Cartesia text-to-speech model; sunsetted.",
     "docs": "https://docs.cartesia.ai/build-with-cartesia/tts-models/older-models",
-    "verified_at": "2026-11-07"
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-06-01",
+      "source": "https://docs.cartesia.ai/build-with-cartesia/tts-models/api-changes.md"
+    }
   },
   "providers": [
     {
@@ -65,6 +72,31 @@
     {
       "title": "Older Models | Cartesia Docs（sonic (sunsetted)）",
       "url": "https://docs.cartesia.ai/build-with-cartesia/tts-models/older-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deprecated Models | Cartesia Docs",
+      "url": "https://docs.cartesia.ai/build-with-cartesia/tts-models/api-changes.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Client Libraries | Cartesia Docs",
+      "url": "https://docs.cartesia.ai/tools/client-libraries",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Compare TTS Endpoints | Cartesia Docs（2025-04-23 存档，写明 sonic 模型的时间戳支持 en、de、es、fr）",
+      "url": "https://web.archive.org/web/20250423200912/https://docs.cartesia.ai/2024-11-13/api-reference/tts/compare-tts-endpoints",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Sonic | Cartesia（2025-03-03 存档，Sonic 2 发布前的产品页：流式、即时声音克隆）",
+      "url": "https://web.archive.org/web/20250303044841/https://cartesia.ai/sonic",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Announcing Sonic: a low-latency voice model for lifelike speech | Cartesia（支持经 API 做即时声音克隆）",
+      "url": "https://www.cartesia.ai/blog/sonic",
       "retrieved_at": "2026-12-23"
     }
   ]

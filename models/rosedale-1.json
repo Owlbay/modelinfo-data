@@ -1,0 +1,115 @@
+{
+  "id": "rosedale-1",
+  "object": "model",
+  "created": null,
+  "owned_by": "augure",
+  "name": "Rosedale One",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 1048576,
+    "input": null,
+    "output": 49152
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "document"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "none",
+      "minimal",
+      "low",
+      "medium",
+      "high"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "CAD",
+      "unit": "1M_tokens",
+      "input": 2.5,
+      "output": 6,
+      "cache_read": 2.5,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Rosedale One is Augure's frontier reasoning model — long-horizon thinking for the hardest legal, policy, engineering, and coding work. It powers Augure Code, leads the model picker on paid plans, and is available pay-per-use through the Developer API.",
+    "docs": "https://augureai.ca/models/rosedale-one",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "augure",
+      "model": "rosedale-1",
+      "base_url": "https://api.augureai.ca/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": "reasoning_effort"
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Rosedale One 是 Augure 的前沿推理模型，以长程思考应对最困难的法律、政策、工程和编程工作。它为 Augure Code 提供支持，在付费套餐的模型选择器中位居首位，并可通过 Developer API 按用量付费使用。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Rosedale One | Augure",
+      "url": "https://augureai.ca/models/rosedale-one",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models and lifecycle | Augure Docs",
+      "url": "https://augureai.ca/docs/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Augure API reference | Augure Docs",
+      "url": "https://augureai.ca/docs/api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI-compatible API hosted in Canada | Augure Docs",
+      "url": "https://augureai.ca/docs/openai-compatible",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Developer API（含价格） | Augure",
+      "url": "https://augureai.ca/developers",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Use Augure with the Vercel AI SDK | Augure Docs",
+      "url": "https://augureai.ca/docs/integrations/vercel-ai-sdk",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

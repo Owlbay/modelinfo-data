@@ -1,0 +1,82 @@
+{
+  "id": "topaz-apo-8",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Apollo",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Apollo produces smooth slow motion and frame rate conversions while handling non-linear or slightly blurry motion reliably. It excels at structured retiming workflows, especially when precise frame multiples such as 2×, 4×, or 8× are required.\nApollo Fast variant is available for quicker processing on simpler motion, making this model a flexible choice for both precision retiming and faster turnaround workflows.",
+    "docs": "https://developer.topazlabs.com/video-models/frame-interpolation/apollo",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "apo-8",
+      "base_url": "https://api.topazlabs.com",
+      "endpoints": {
+        "video": "POST /video/"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "apo-8"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Apollo 可生成流畅的慢动作和帧率转换，同时能可靠地处理非线性或略带模糊的运动。它擅长结构化的变速工作流，尤其是在需要 2×、4× 或 8× 等精确帧倍数时。\nApollo Fast 版本可用于更快地处理较简单的运动，使该模型成为兼顾精确变速和更快周转工作流的灵活选择。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Apollo | Developer Documentation",
+      "url": "https://developer.topazlabs.com/video-models/frame-interpolation/apollo",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

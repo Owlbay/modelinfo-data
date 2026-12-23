@@ -1,0 +1,92 @@
+{
+  "id": "qwen-mt-uni",
+  "object": "model",
+  "created": 1789516800,
+  "owned_by": "alibaba",
+  "name": "Qwen-MT-Uni",
+  "category": "translation",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio",
+      "document"
+    ],
+    "output": [
+      "text",
+      "image",
+      "audio",
+      "document"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 65,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-09-16",
+    "knowledge_cutoff": null,
+    "description": "Qwen-MT-Uni 是一款面向图片、文本、音频及各类文档的全模态翻译模型，通过统一的格式识别、智能路由、内容抽取、跨模态翻译与原格式重构链路，实现多类型输入的一体化高保真翻译。",
+    "docs": "https://docs.bailian.console.aliyun.com/zh/model-studio/qwen-mt-uni",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "qwen-mt-uni",
+      "base_url": "https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com",
+      "endpoints": {
+        "generate": "POST /api/v1/services/aigc/multimodal-generation/generation"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Qwen-MT-Uni is an omni-modal translation model for images, text, audio, and various documents. Through a unified pipeline of format recognition, intelligent routing, content extraction, cross-modal translation, and original-format reconstruction, it delivers integrated, high-fidelity translation of multiple input types."
+    }
+  },
+  "sources": [
+    {
+      "title": "qwen-mt-uni | 阿里云百炼",
+      "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/qwen-mt-uni",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Qwen-MT-Uni API 参考 | 阿里云百炼",
+      "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/qwen-mt-uni-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型上架与更新 | 阿里云百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

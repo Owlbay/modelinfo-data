@@ -1,0 +1,125 @@
+{
+  "id": "vidu-s2",
+  "object": "model",
+  "created": 1789430400,
+  "owned_by": "shengshu",
+  "name": "Vidu S2-Avatar",
+  "category": "video",
+  "api": {
+    "types": [
+      "realtime",
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "output": [
+      "video",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.005,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "input": null,
+      "output": 0.03125,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "voice_cloning"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": "2026-09-15",
+    "knowledge_cutoff": null,
+    "description": "Vidu S2-Avatar: Supports spoken conversation and lets users direct complex avatar actions—including dance—through voice commands.\nReference-guided live interaction: Uses instructions and reference images to let a character interact with objects in real time—for example, picking up and presenting a specified item, putting on a referenced garment, or moving into a referenced environment.\n720P+ output: Generates real-time avatar video at 720P and above.\nOffline avatar generation: Produces high-quality, pre-rendered avatar videos that deliver scripted speech or perform predefined actions.",
+    "docs": "https://www.genspi.com/en/vidu-s2/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "shengshu",
+      "model": "vidu-s2",
+      "base_url": "https://api.vidu.com",
+      "endpoints": {
+        "realtime": "POST /live/s_avatar/realtime",
+        "video": "POST /ent/s_avatar/offline"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Vidu S2-Avatar：支持语音对话，用户可通过语音指令指挥数字人完成包括舞蹈在内的复杂动作。\n参考图引导的实时互动：利用指令和参考图，让角色实时与物体互动——例如拿起并展示指定物品、穿上参考服装或进入参考环境。\n720P 以上输出：生成 720P 及以上的实时数字人视频。\n离线数字人生成：制作高质量的预渲染数字人视频，可播报脚本内容或执行预设动作。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Vidu S2: The World's Leading Real-Time Interactive and Real-Time Editing Model",
+      "url": "https://www.genspi.com/en/vidu-s2/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Detailed Parameters（Vidu S2-Avatar Real-time Edition）· Vidu Live",
+      "url": "https://platform.vidu.com/vidu-stream/doc/s2-avatar/realtime/parameters",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Detailed Parameters（Vidu S2-Avatar Component Edition）· Vidu Live",
+      "url": "https://platform.vidu.com/vidu-stream/doc/s2-avatar/component/parameters",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Detailed Parameters（Vidu S2-Avatar Offline Edition）· Vidu Live",
+      "url": "https://platform.vidu.com/vidu-stream/doc/s2-avatar/async/parameters",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Overall Introduction（Vidu S2-Avatar Real-time Edition）· Vidu Live",
+      "url": "https://platform.vidu.com/vidu-stream/doc/s2-avatar/realtime/introduction",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Update Notice | Vidu API",
+      "url": "https://platform.vidu.com/docs/api-reference/updates.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing · Vidu Live",
+      "url": "https://platform.vidu.com/vidu-stream/doc/s3-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "计费说明 · Vidu Live",
+      "url": "https://platform.vidu.cn/vidu-stream/doc/s3-pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

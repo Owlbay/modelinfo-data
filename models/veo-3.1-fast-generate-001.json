@@ -1,0 +1,118 @@
+{
+  "id": "veo-3.1-fast-generate-001",
+  "object": "model",
+  "created": 1763337600,
+  "owned_by": "google",
+  "name": "Veo 3.1 Fast",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": [
+      "@google/genai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.1,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2025-11-17",
+    "knowledge_cutoff": null,
+    "description": "Veo 3.1 is our latest line of video generation models. This page documents the capabilities and features of Veo 3.1.",
+    "docs": "https://docs.cloud.google.com/gemini/platform/models/veo/3-1-generate#3.1-fast-generate-001",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "gemini-omni-1.2-flash"
+      ],
+      "source": "https://docs.cloud.google.com/gemini/platform/models/model-versions"
+    }
+  },
+  "providers": [
+    {
+      "id": "vertex-ai",
+      "model": "veo-3.1-fast-generate-001",
+      "base_url": "https://us-central1-aiplatform.googleapis.com",
+      "endpoints": {
+        "video": "POST /v1/projects/{PROJECT_ID}/locations/us-central1/publishers/google/models/veo-3.1-fast-generate-001:predictLongRunning"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Veo 3.1 是我们最新的视频生成模型系列。本页介绍 Veo 3.1 的能力与功能。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Veo 3.1（veo-3.1-fast-generate-001）| Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/veo/3-1-generate#3.1-fast-generate-001",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model versions and lifecycle | Gemini platform | Google Cloud Documentation（veo-3.1-fast-generate-001，November 17, 2025）",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/model-versions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Gemini platform pricing | Google Cloud（Veo 3.1 Fast：720p 带音频 $0.10）",
+      "url": "https://cloud.google.com/model-garden/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Generate videos from text（generateVideos；npm install @google/genai）| Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/video/generate-videos-from-text",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Generate videos from an image（支持的模型含 veo-3.1-fast-generate-001；POST …/models/MODEL_ID:predictLongRunning）| Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/video/generate-videos-from-an-image",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "VideoGenerationModelParams（generateAudio 默认 true）| Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/reference/rest/Shared.Types/VideoGenerationModelParams",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Vertex AI release notes",
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Supported models（Provisioned Throughput：veo-3.1-fast-generate-001 按输出视频秒数计量） | Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/consumption-options/provisioned-throughput/supported-models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

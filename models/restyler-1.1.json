@@ -1,0 +1,102 @@
+{
+  "id": "restyler-1.1",
+  "object": "model",
+  "created": 1794441600,
+  "owned_by": "meragpt",
+  "name": "Restyler 1.1",
+  "category": "text",
+  "api": {
+    "types": [
+      "generate",
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.04,
+      "output": 0.16,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-12",
+    "knowledge_cutoff": null,
+    "description": "Rewrites text that reads as machine-written so it reads the way a person writes, a paragraph or a whole page in one request, while keeping its numbers, names and links. On four public AI-text benchmarks it matches or beats Hemmingway-1.5 on Pangram on three, keeps 86% to 98% of the facts, and invents a number or link in under 1% of rewrites. Add \"mode\": \"strict\" for text you wrote yourself: it removes only the tells of machine writing (em dashes, \"!\", filler openers) and keeps every other word.",
+    "docs": "https://meragpt.com/models/restyler-1",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "meragpt",
+      "model": "restyler-1.1",
+      "base_url": "https://meragpt.com/v1",
+      "endpoints": {
+        "generate": "POST /restyle",
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "restyler-1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "改写读起来像机器写的文本，使其读起来像人写的，一次请求可处理一个段落或一整页，同时保留其中的数字、名称和链接。在四个公开的 AI 文本基准上，它在其中三个的 Pangram 检测上与 Hemmingway-1.5 持平或更优，保留 86% 到 98% 的事实，并且只有不到 1% 的改写会编造数字或链接。对于你自己写的文本，可添加 \"mode\": \"strict\"：它只去除机器写作的痕迹（破折号、“!”、填充式开场白），并保留其他每一个词。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Restyler 1.1（restyler-1：规格与价格）| meraGPT",
+      "url": "https://meragpt.com/models/restyler-1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models（上下文、价格、单次请求上限）| meraGPT Docs",
+      "url": "https://meragpt.com/docs/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "POST /v1/restyle（restyler-1 指向最新 1.x，restyler-1.1 指定版本）| meraGPT Docs",
+      "url": "https://meragpt.com/docs/restyle",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Restyler 1.1: reads as human, keeps your facts, and has a strict mode（November 12, 2026）| meraGPT Blog",
+      "url": "https://meragpt.com/blog/introducing-restyler-1-1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat completions（POST /v1/chat/completions）| meraGPT Docs",
+      "url": "https://meragpt.com/docs/chat-completions",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

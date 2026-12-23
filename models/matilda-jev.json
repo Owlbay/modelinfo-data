@@ -1,0 +1,71 @@
+{
+  "id": "matilda-jev",
+  "object": "model",
+  "created": null,
+  "owned_by": "maincode",
+  "name": "matilda-jev",
+  "category": "decision",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": [
+      "matilda-client",
+      "@maincode-ai/matilda-client-sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "System One is Matilda's structured-decision service, powered by the matilda-jev model. You send a state object plus a map of typed questions; the API returns an answer for each question. Schema validation lives in jev itself, so new question shapes arrive without an SDK release.",
+    "docs": "https://help.maincode.com/products/matilda/v1/en/sdks/python-client",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "maincode",
+      "model": "matilda-jev",
+      "base_url": "https://matilda.com/api",
+      "endpoints": {},
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "System One 是 Matilda 的结构化决策服务，由 matilda-jev 模型驱动。你发送一个 state 对象以及一组类型化的 questions 映射；API 为每个问题返回一个答案。模式校验由 jev 自身完成，因此新的问题形态无需发布 SDK 新版本即可使用。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Matilda Python client SDK（System One (matilda-jev)）| Matilda Help",
+      "url": "https://help.maincode.com/products/matilda/v1/en/sdks/python-client",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Matilda TypeScript client SDK（System One (matilda-jev)）| Matilda Help",
+      "url": "https://help.maincode.com/products/matilda/v1/en/sdks/typescript-client",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "topaz-sharpen-motion-blur",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Sharpen Motion Blur",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Sharpen Motion Blur is optimized to correct directional streaking and smearing caused by camera shake or subject movement during exposure.",
+    "docs": "https://developer.topazlabs.com/image-models/sharpening/sharpen-motion-blur",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "Motion Blur",
+      "base_url": "https://api.topazlabs.com/image/v1",
+      "endpoints": {
+        "images": "POST /sharpen/async"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Sharpen Motion Blur 针对曝光期间相机抖动或主体移动造成的方向性拖影和涂抹进行了优化，用于校正这类问题。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Sharpen Motion Blur | Developer Documentation",
+      "url": "https://developer.topazlabs.com/image-models/sharpening/sharpen-motion-blur",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/image",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

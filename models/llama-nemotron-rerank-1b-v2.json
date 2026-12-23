@@ -1,0 +1,79 @@
+{
+  "id": "llama-nemotron-rerank-1b-v2",
+  "object": "model",
+  "created": 1772150400,
+  "owned_by": "nvidia",
+  "name": "Llama Nemotron Rerank 1B v2",
+  "category": "rerank",
+  "api": {
+    "types": [
+      "rerank"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 8192,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-02-27",
+    "knowledge_cutoff": null,
+    "description": "llama-nemotron-rerank-1b-v2 is optimized to produce a logit score representing how relevant a document (or passage) is to a given query. It is fine-tuned for multilingual and cross-lingual text question-answering retrieval, with support for long documents (up to 8192 tokens). The model was evaluated across 26 languages: English, Arabic, Bengali, Chinese, Czech, Danish, Dutch, Finnish, French, German, Hebrew, Hindi, Hungarian, Indonesian, Italian, Japanese, Korean, Norwegian, Persian, Polish, Portuguese, Russian, Spanish, Swedish, Thai, and Turkish.\nThis model is intended to be used as a component of a retrieval system to improve overall accuracy. A text retrieval system typically uses an embedding model (dense) or lexical search (sparse) index to retrieve candidate passages for a query. A reranking model then reranks those candidates into a final order; because it consumes query–passage pairs, it can use cross-attention between tokens. Ranking models are typically deployed in combination with embedding models rather than applied to an entire corpus.\nThis model is ready for commercial/non-commercial use.",
+    "docs": "https://build.nvidia.com/nvidia/llama-nemotron-rerank-1b-v2",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-08-24",
+      "replacement": [
+        "nemotron-3.5-rerank-8b"
+      ],
+      "source": "https://build.nvidia.com/nvidia/llama-nemotron-rerank-1b-v2"
+    }
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/llama-nemotron-rerank-1b-v2",
+      "base_url": "https://ai.api.nvidia.com",
+      "endpoints": {
+        "rerank": "POST /v1/retrieval/nvidia/llama-nemotron-rerank-1b-v2/reranking"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/llama-nemotron-rerank-1b-v2"
+  ],
+  "translations": {
+    "zh": {
+      "description": "llama-nemotron-rerank-1b-v2 经过优化，生成一个 logit 分数，表示文档（或段落）与给定查询的相关程度。它针对多语言和跨语言文本问答检索进行了微调，支持长文档（最多 8192 个 token）。该模型在 26 种语言上进行了评估：英语、阿拉伯语、孟加拉语、中文、捷克语、丹麦语、荷兰语、芬兰语、法语、德语、希伯来语、印地语、匈牙利语、印尼语、意大利语、日语、韩语、挪威语、波斯语、波兰语、葡萄牙语、俄语、西班牙语、瑞典语、泰语和土耳其语。\n该模型旨在作为检索系统的组件使用，以提升整体准确度。文本检索系统通常使用嵌入模型（稠密）或词法搜索（稀疏）索引，为查询检索候选段落。随后，重排序模型将这些候选重新排列为最终顺序；由于它以查询-段落对作为输入，因此可以使用 token 之间的交叉注意力。排序模型通常与嵌入模型结合部署，而不是应用于整个语料库。\n该模型可用于商业/非商业用途。"
+    }
+  },
+  "sources": [
+    {
+      "title": "llama-nemotron-rerank-1b-v2 Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/llama-nemotron-rerank-1b-v2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "llama-nemotron-rerank-1b-v2 Model Card（Markdown）| NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/llama-nemotron-rerank-1b-v2.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

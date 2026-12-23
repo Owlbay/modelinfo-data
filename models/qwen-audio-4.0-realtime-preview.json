@@ -1,0 +1,75 @@
+{
+  "id": "qwen-audio-4.0-realtime-preview",
+  "object": "model",
+  "created": null,
+  "owned_by": "alibaba",
+  "name": "Qwen-Audio-4.0-Realtime-Preview",
+  "category": "speech",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "text",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen-audio-live",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "qwen-audio-4.0-realtime-preview",
+      "base_url": "wss://{WorkspaceId}.ap-southeast-1.maas.aliyuncs.com",
+      "endpoints": {
+        "realtime": "WS /api-ws/v1/live?model=qwen-audio-3.1-live"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {},
+  "sources": [
+    {
+      "title": "Qwen-Audio-Live | Alibaba Cloud Model Studio",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen-audio-live",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Qwen-Audio-Live client events | Qwen Cloud",
+      "url": "https://docs.qwencloud.com/api-reference/qwen-audio-live/client-events.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Qwen-Audio-Live | Qwen Cloud",
+      "url": "https://docs.qwencloud.com/developer-guides/speech/qwen-audio-live.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

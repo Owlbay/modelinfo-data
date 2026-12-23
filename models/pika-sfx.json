@@ -1,0 +1,96 @@
+{
+  "id": "pika-sfx",
+  "object": "model",
+  "created": 1786665600,
+  "owned_by": "pika",
+  "name": "Pika SFX",
+  "category": "music",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.0002,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-08-14",
+    "knowledge_cutoff": null,
+    "description": "Generate any sound effect from a text prompt.",
+    "docs": "https://dev.pika.art/models/pika/pika-audio/pika-sfx",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pika",
+      "model": "pika/pika-audio/pika-sfx",
+      "base_url": "https://api.dev.pika.art",
+      "endpoints": {
+        "audio": "POST /v1/media/pika/pika-audio/pika-sfx"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "pika/pika-audio/pika-sfx"
+  ],
+  "translations": {
+    "zh": {
+      "description": "根据文本提示词生成任意音效。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Pika SFX | Pika API",
+      "url": "https://dev.pika.art/models/pika/pika-audio/pika-sfx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pika SFX | Pika API（接口说明）",
+      "url": "https://dev.pika.art/llms/pika/pika-audio/pika-sfx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Everything You Want to Hear — Pika Blog",
+      "url": "https://pika.art/blog/pika-audio-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Now Hear This: Pika SFX — Pika Blog",
+      "url": "https://pika.art/blog/pika-sfx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Pika API",
+      "url": "https://dev.pika.art/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

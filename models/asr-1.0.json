@@ -1,0 +1,106 @@
+{
+  "id": "asr-1.0",
+  "object": "model",
+  "created": null,
+  "owned_by": "minimax",
+  "name": "asr-1.0",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "hour",
+      "input": 0.38,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "hour",
+      "input": 2.5,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "diarization",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "MiniMax ASR transcribes audio to text, with streaming, speaker diarization and subtitle export — ready for meeting minutes, podcast/video transcription, content moderation and call QA.",
+    "docs": "https://platform.minimax.io/docs/guides/speech-to-text",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "minimax",
+      "model": "asr-1.0",
+      "base_url": "https://api.minimax.io",
+      "endpoints": {
+        "audio": "POST /v1/speech_to_text"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "MiniMax ASR 将音频转写为文本，支持流式返回、说话人分离与字幕导出，可直接用于会议纪要、播客/视频转写、内容审核、通话质检等场景。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Speech-to-Text | MiniMax API Docs",
+      "url": "https://platform.minimax.io/docs/guides/speech-to-text",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech to Text | MiniMax API Docs",
+      "url": "https://platform.minimax.io/docs/api-reference/speech-to-text",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing Overview | MiniMax API Docs",
+      "url": "https://platform.minimax.io/docs/pricing/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "定价概览 | MiniMax 开放平台文档",
+      "url": "https://platform.minimax.cn/docs/pricing/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "语音识别 | MiniMax 开放平台文档",
+      "url": "https://platform.minimax.cn/docs/guides/speech-to-text",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "flux-video-upscale-v2",
+  "object": "model",
+  "created": null,
+  "owned_by": "black-forest-labs",
+  "name": "FLUX Video Upscale v2",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Submits a video upscaling task: 1x-5x super-resolution of the source clip, up to 3x in precise mode (up to 2560x1440 in, 13.75 MP output frames), at its own frame rate up to 30 fps, for clips up to 60 seconds; clips well past 60 seconds are rejected. Choose between creative detail enhancement (1) and precise, source-faithful upscaling (0).",
+    "docs": "https://api.bfl.ai/openapi.json",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "black-forest-labs",
+      "model": "flux-tools/video-upscale-v2",
+      "base_url": "https://api.bfl.ai",
+      "endpoints": {
+        "video": "POST /v1/flux-tools/video-upscale-v2"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "flux-tools/video-upscale-v2"
+  ],
+  "translations": {
+    "zh": {
+      "description": "提交视频放大任务：对源片段进行 1x-5x 超分辨率处理，精确模式下最高 3x（输入最高 2560x1440，输出帧最高 13.75 MP），保持片段自身帧率，最高 30 fps，支持最长 60 秒的片段；明显超过 60 秒的片段会被拒绝。可在创意细节增强（1）和忠于源片段的精确放大（0）之间选择。"
+    }
+  },
+  "sources": [
+    {
+      "title": "FLUX API OpenAPI specification",
+      "url": "https://api.bfl.ai/openapi.json",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

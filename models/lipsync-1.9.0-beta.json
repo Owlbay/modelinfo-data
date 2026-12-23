@@ -1,0 +1,119 @@
+{
+  "id": "lipsync-1.9.0-beta",
+  "object": "model",
+  "created": 1736899200,
+  "owned_by": "sync",
+  "name": "lipsync-1.9.0-beta",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": [
+      "@sync.so/sdk",
+      "syncsdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "video",
+      "audio"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.025,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "batch"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": "2025-01-15",
+    "knowledge_cutoff": null,
+    "description": "lipsync-1.9.0-beta is our fast legacy lipsync model for simple videos. It uses standard generic lip movements and is the fastest option available at $0.02 — $0.025/sec at 25 fps. While still supported, we recommend lipsync-2 or newer models for better accuracy and style preservation.",
+    "docs": "https://sync.so/docs/models/lipsync",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "sync",
+      "model": "lipsync-1.9.0-beta",
+      "base_url": "https://api.sync.so/v2",
+      "endpoints": {
+        "video": "POST /generate"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "lipsync-1.9.0",
+    "lipsync-1.9-beta"
+  ],
+  "translations": {
+    "zh": {
+      "description": "lipsync-1.9.0-beta 是我们面向简单视频的快速旧版口型同步模型。它使用标准的通用口型动作，是现有最快的选项，25 fps 下价格为每秒 $0.02 — $0.025。虽然仍受支持，但我们建议使用 lipsync-2 或更新的模型，以获得更好的准确度和风格保留效果。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Lipsync models | sync. labs",
+      "url": "https://sync.so/docs/models/lipsync",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "List Models | sync. labs",
+      "url": "https://sync.so/docs/api-reference/api/models-api/list",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create Generation | sync. labs",
+      "url": "https://sync.so/docs/api-reference/api/generate-api/create",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Overview | sync. labs",
+      "url": "https://sync.so/docs/api-reference/api-overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Batch Processing | sync. labs",
+      "url": "https://sync.so/docs/api-reference/guides/batch-processing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SDKs | sync. labs",
+      "url": "https://sync.so/docs/developer-guides/sdk",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "pricing | sync. labs（按输出帧计费，取 Hobbyist/Creator 无折扣档在 25 fps 下的官方每秒价）",
+      "url": "https://sync.so/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "lipsync-1.9 beta: a new quality standard | sync. labs blog (January 15, 2025)",
+      "url": "https://sync.so/blog/lipsync-1-9-beta-new-standard-for-lipsync",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

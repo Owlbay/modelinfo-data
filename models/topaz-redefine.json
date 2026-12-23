@@ -1,0 +1,81 @@
+{
+  "id": "topaz-redefine",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Redefine",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Redefine is a generative image enhancement model designed to add new detail and rebuild structure when original image information is missing or degraded. Unlike precision upscaling models, Redefine can generate photorealistic detail to restore clarity in blurry, low-resolution, or damaged images.\nUsers can guide results using image prompts, creativity controls, and texture settings, making Redefine especially valuable for CGI, VFX, and creative workflows that require generative flexibility while working entirely on local hardware.",
+    "docs": "https://developer.topazlabs.com/image-models/upscaling-and-enhancement/generative/redefine",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "Redefine",
+      "base_url": "https://api.topazlabs.com/image/v1",
+      "endpoints": {
+        "images": "POST /enhance-gen/async"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Redefine 是一款生成式图像增强模型，旨在原始图像信息缺失或受损时添加新细节并重建结构。与精准放大模型不同，Redefine 可以生成照片级真实的细节，让模糊、低分辨率或受损的图像恢复清晰。\n用户可以通过图像提示词、创意度控制和纹理设置来引导结果，这使 Redefine 对于需要生成灵活性、同时完全在本地硬件上工作的 CGI、VFX 和创意工作流尤其有价值。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Redefine | Developer Documentation",
+      "url": "https://developer.topazlabs.com/image-models/upscaling-and-enhancement/generative/redefine",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/image",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

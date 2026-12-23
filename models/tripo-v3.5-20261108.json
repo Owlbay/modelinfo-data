@@ -1,0 +1,130 @@
+{
+  "id": "tripo-v3.5-20261108",
+  "object": "model",
+  "created": 1797811200,
+  "owned_by": "tripo",
+  "name": "Tripo H3.5",
+  "category": "3d",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": [
+      "@vastai/tripo-sdk",
+      "tripo3d"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 0.3,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 2.1,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-21",
+    "knowledge_cutoff": null,
+    "description": "Tripo H3.5 is our newest flagship model for the most complex 3D generation work. It delivers top-tier geometry with PBR textures, with face counts reaching up to 2 million, or 5 million with detailed geometry, and can upscale low-resolution inputs before generation. It supports text prompts, single images, and multiview inputs natively.\n- Best-in-class geometry and PBR textures\n- Up to 2,000,000 faces, or 5,000,000 with detailed geometry\n- Upscales low-resolution inputs before generation",
+    "docs": "https://developers.tripo3d.ai/en/models/v3-5",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tripo",
+      "model": "v3.5-20261108",
+      "base_url": "https://openapi.tripo3d.ai/v3",
+      "endpoints": {
+        "3d": "POST /generation/text-to-model"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "tripo",
+      "model": "v3.5-20261108",
+      "base_url": "https://openapi.tripo3d.com/v3",
+      "endpoints": {
+        "3d": "POST /generation/text-to-model"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Tripo H3.5 是我们最新的旗舰模型，面向最复杂的 3D 生成工作。它提供顶级几何与 PBR 贴图，面数最高可达 200 万，使用高精度几何时可达 500 万，并可在生成前对低分辨率输入做超分。它原生支持文本提示词、单张图片和多视图输入。\n- 同类最佳的几何与 PBR 贴图\n- 最高 2,000,000 面，使用高精度几何时最高 5,000,000 面\n- 生成前对低分辨率输入做超分"
+    }
+  },
+  "sources": [
+    {
+      "title": "Tripo H3.5 — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/models/v3-5",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Tripo H3.5 Official Release — Tripo Developers（2026-12-21）",
+      "url": "https://developers.tripo3d.ai/en/blog/h35-official-release",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text to 3D Model — H Series — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/generation-text-to-model/standard",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image to 3D Model — H Series — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/generation-image-to-model/standard",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing — Tripo Developers（国际站：H3.5 无贴图 $0.30/次，标准贴图 $0.40/次）",
+      "url": "https://developers.tripo3d.ai/en/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing — Tripo Developers（中国站：H3.5 无贴图 ¥2.10/次，标准贴图 ¥2.80/次）",
+      "url": "https://developers.tripo3d.com/en/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SDK Integration — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/sdk",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introduction — Tripo Developers（中国站，Base URL https://openapi.tripo3d.com/v3）",
+      "url": "https://developers.tripo3d.com/en/docs/introduction",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

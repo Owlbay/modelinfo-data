@@ -1,0 +1,94 @@
+{
+  "id": "p-video-replace",
+  "object": "model",
+  "created": null,
+  "owned_by": "pruna",
+  "name": "P-Video-Replace",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "video",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.03,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "editing"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "p-video-replace takes a source RGB video and one or more identity reference images, then places the referenced person or people into the video while preserving the source motion and audio.",
+    "docs": "https://docs.api.pruna.ai/guides/models/p-video-replace",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pruna",
+      "model": "p-video-replace",
+      "base_url": "https://api.pruna.ai/v1",
+      "endpoints": {
+        "video": "POST /predictions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "p-video-replace 接收一段源 RGB 视频和一张或多张身份参考图像，然后将所参考的一个或多个人物放入视频，同时保留源视频的动作和音频。"
+    }
+  },
+  "sources": [
+    {
+      "title": "p-video-replace | Developer Portal",
+      "url": "https://docs.api.pruna.ai/guides/models/p-video-replace",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Available Models | Developer Portal",
+      "url": "https://docs.api.pruna.ai/guides/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "P-Video-Replace Model - Pruna AI",
+      "url": "https://www.pruna.ai/p-video-replace",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing - Pruna AI",
+      "url": "https://www.pruna.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

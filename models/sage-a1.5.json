@@ -1,0 +1,109 @@
+{
+  "id": "sage-a1.5",
+  "object": "model",
+  "created": null,
+  "owned_by": "shlab",
+  "name": "书生-A1.5",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "chat",
+      "responses",
+      "messages"
+    ],
+    "sdk": [
+      "anthropic",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 524288,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "近日，上海AI实验室推出通专融合智能体书生-A1.5（Sage-A1.5），将递归自我改进（RSI）研究又往前推进一步。\n相较于1.0版本，Sage-A1.5进一步提升智能体编排、自主验证与复杂任务解决能力。它以先导模型Agents-A1的长程任务能力为底座，依托书生·端砚科学发现平台，在神经科学、电化学等场景中验证了RSI飞轮——率先验证由真实科学场景牵引基模自进化技术路径的可行性。\n这一路径正是周伯文主任提出的“环境即数据”理念的落地实践——智能体在真实科研进程中持续沉淀领域知识、修正推理偏差，推动通用基础能力与专业科学能力同步迭代，打通科学智能自主探索与能力升级的内在闭环。",
+    "docs": "https://www.shlab.org.cn/news/5444309",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "shlab",
+      "model": "Sage-A1.5",
+      "base_url": "https://discovery-api.intern-ai.org.cn",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "responses": "POST /v1/responses",
+        "messages": "POST /v1/messages"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "Sage-A1.5",
+    "Sage-A1.5-1124"
+  ],
+  "translations": {
+    "en": {
+      "description": "Shanghai AI Laboratory recently launched Sage-A1.5 (书生-A1.5), an agent that fuses general and specialized capabilities, taking its research on recursive self-improvement (RSI) another step forward.\nCompared with version 1.0, Sage-A1.5 further improves agent orchestration, autonomous verification and complex task solving. Built on the long-horizon task capability of its precursor model Agents-A1 and relying on the Intern InkStone (书生·端砚) scientific discovery platform, it has validated the RSI flywheel in scenarios such as neuroscience and electrochemistry, being the first to verify the feasibility of a technical path in which real scientific scenarios drive the self-evolution of the base model.\nThis path puts into practice the idea of \"environment as data\" proposed by Director Zhou Bowen: agents continuously accumulate domain knowledge and correct reasoning biases in real research processes, driving general foundational capabilities and specialized scientific capabilities to iterate in step, and closing the internal loop between autonomous exploration and capability upgrades in scientific intelligence."
+    }
+  },
+  "sources": [
+    {
+      "title": "递归自我改进（RSI）新进展！通专融合智能体书生-A1.5上线，验证真实科学场景驱动模型自进化新路径 | 上海人工智能实验室",
+      "url": "https://www.shlab.org.cn/news/5444309",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "书生·端砚 Token Plan 可用模型接口",
+      "url": "https://discovery.intern-ai.org.cn/api/tokenplan/v1/public/models?page=1&page_size=100",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型限额与计费 | 端砚 Token Plan 文档",
+      "url": "https://cdn.opencompass.org.cn/assets/TokenPlanDoc/tokenplan-doc/quick-start/04-model-limits-and-pricing.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat Completions API | 端砚 Token Plan 文档",
+      "url": "https://cdn.opencompass.org.cn/assets/TokenPlanDoc/tokenplan-doc/api-reference/03-chat-completions.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Responses API | 端砚 Token Plan 文档",
+      "url": "https://cdn.opencompass.org.cn/assets/TokenPlanDoc/tokenplan-doc/api-reference/04-responses.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Anthropic Messages API | 端砚 Token Plan 文档",
+      "url": "https://cdn.opencompass.org.cn/assets/TokenPlanDoc/tokenplan-doc/api-reference/05-anthropic-messages.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "InternScience/Sage-A1.5 模型卡 | Hugging Face",
+      "url": "https://huggingface.co/InternScience/Sage-A1.5",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

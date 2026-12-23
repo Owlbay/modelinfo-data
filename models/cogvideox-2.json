@@ -1,0 +1,96 @@
+{
+  "id": "cogvideox-2",
+  "object": "model",
+  "created": null,
+  "owned_by": "zhipu",
+  "name": "CogVideoX-2",
+  "category": "video",
+  "api": {
+    "types": [
+      "video",
+      "batch"
+    ],
+    "sdk": [
+      "zai-sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 0.5,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "batch"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "CogVideoX-2 是智谱新一代视频生成大模型，图生视频能力大幅提升38%，在大幅度运动、画面稳定性、指令遵从、艺术风格与画面美感方面实现了显著优化。",
+    "docs": "https://docs.bigmodel.cn/cn/guide/models/video-generation/cogvideox-2",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "zhipu",
+      "model": "cogvideox-2",
+      "base_url": "https://open.bigmodel.cn/api/paas/v4",
+      "endpoints": {
+        "video": "POST /videos/generations",
+        "batch": "POST /batches"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "CogVideoX-2 is Zhipu's new-generation large video generation model. Its image-to-video capability has improved substantially by 38%, with significant optimization in large-amplitude motion, picture stability, instruction following, artistic style and visual aesthetics."
+    }
+  },
+  "sources": [
+    {
+      "title": "CogVideoX-2 | 智谱 AI 开放文档",
+      "url": "https://docs.bigmodel.cn/cn/guide/models/video-generation/cogvideox-2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API 定价 | 智谱 AI 开放文档",
+      "url": "https://docs.bigmodel.cn/cn/guide/start/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "视频生成(异步) | 智谱 AI 开放文档",
+      "url": "https://docs.bigmodel.cn/api-reference/模型-api/视频生成异步",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "批量处理（Batch API 支持的模型与队列限制） | 智谱 AI 开放文档",
+      "url": "https://docs.bigmodel.cn/cn/guide/tools/batch",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

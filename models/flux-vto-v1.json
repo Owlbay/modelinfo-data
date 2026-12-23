@@ -1,0 +1,99 @@
+{
+  "id": "flux-vto-v1",
+  "object": "model",
+  "created": 1779926400,
+  "owned_by": "black-forest-labs",
+  "name": "FLUX Virtual Try-On v1",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.0375,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "editing"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-05-28",
+    "knowledge_cutoff": null,
+    "description": "Generate virtual try-on results from a person image plus one or more garment references.\nFLUX VTO enables you and your customers to generate virtual try-on for any person on any garment! The endpoint is optimized for low latency, making it ideal for interactive applications like virtual fitting rooms and social media filters.",
+    "docs": "https://docs.bfl.ml/flux_tools/flux_vto",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "black-forest-labs",
+      "model": "flux-tools/vto-v1",
+      "base_url": "https://api.bfl.ai",
+      "endpoints": {
+        "images": "POST /v1/flux-tools/vto-v1"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "flux-tools/vto-v1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "根据一张人物图像和一个或多个服装参考图生成虚拟试穿结果。\nFLUX VTO 让你和你的客户能够为任何人生成任何服装的虚拟试穿效果！该端点针对低延迟进行了优化，非常适合虚拟试衣间和社交媒体滤镜等交互式应用。"
+    }
+  },
+  "sources": [
+    {
+      "title": "FLUX Virtual Try-On (VTO) | Black Forest Labs Docs",
+      "url": "https://docs.bfl.ml/flux_tools/flux_vto",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Virtual try-on | Black Forest Labs Docs",
+      "url": "https://docs.bfl.ml/api-reference/models/virtual-try-on",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Release Notes | Black Forest Labs Docs",
+      "url": "https://docs.bfl.ml/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Black Forest Labs",
+      "url": "https://bfl.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FLUX API OpenAPI specification",
+      "url": "https://api.bfl.ai/openapi.json",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

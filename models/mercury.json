@@ -1,0 +1,115 @@
+{
+  "id": "mercury",
+  "object": "model",
+  "created": 1749254400,
+  "owned_by": "inception",
+  "name": "Mercury",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 128000,
+    "input": null,
+    "output": 16384
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.25,
+      "output": 1,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-06-07",
+    "knowledge_cutoff": null,
+    "description": "In February, we announced Mercury Coder, the first commercial-scale diffusion large language model (dLLM), which provides developers with ultra-fast code generation. Today, we’re excited to announce that Mercury, our first general chat model, is available to support a wider range of text generation applications.\nWhen benchmarked by Artificial Analysis, a leading third-party model evaluator, Mercury matches the performance of speed-optimized frontier models like GPT-4.1 Nano and Claude 3.5 Haiku while running over 7x faster.",
+    "docs": "https://www.inceptionlabs.ai/blog/introducing-mercury-our-general-chat-model",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "inception",
+      "model": "mercury",
+      "base_url": "https://api.inceptionlabs.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "今年 2 月，我们发布了 Mercury Coder，这是首个商业规模的扩散大语言模型（dLLM），为开发者提供超快速的代码生成。今天，我们很高兴地宣布，我们的首个通用聊天模型 Mercury 现已推出，可支持更广泛的文本生成应用。\n在领先的第三方模型评测机构 Artificial Analysis 的基准测试中，Mercury 的性能与 GPT-4.1 Nano 和 Claude 3.5 Haiku 等速度优化的前沿模型相当，而运行速度快 7 倍以上。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Introducing Mercury, our General Chat Diffusion Large Language Model | Inception",
+      "url": "https://www.inceptionlabs.ai/blog/introducing-mercury-our-general-chat-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Introducing Mercury, our General Chat Diffusion Large Language Model | Inception（2025-10-12，页面标注 Jun 7, 2025）",
+      "url": "https://web.archive.org/web/20251012174202id_/https://www.inceptionlabs.ai/blog/introducing-mercury-our-general-chat-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Models, Endpoints, and Pricing | Inception Platform（2026-01-16）",
+      "url": "https://web.archive.org/web/20260116115743id_/https://docs.inceptionlabs.ai/get-started/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Models, Endpoints, and Pricing | Inception Platform（2025-11-03，Tool Calling、Structured Outputs）",
+      "url": "https://web.archive.org/web/20251103234632id_/https://docs.inceptionlabs.ai/get-started/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "A Midsummer Day's Update | Inception（128K 上下文、tool calling、structured output）",
+      "url": "https://www.inceptionlabs.ai/blog/midsummer-update",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Documentation | Inception Platform（2025-08-03，OpenAI Client，示例模型 mercury、mercury-coder，Structured Outputs）",
+      "url": "https://web.archive.org/web/20250803090822id_/https://platform.inceptionlabs.ai/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Inception Docs（现行列表已无该模型）",
+      "url": "https://docs.inceptionlabs.ai/get-started/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "List available models | Inception API（现行列表已无该模型）",
+      "url": "https://api.inceptionlabs.ai/v1/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

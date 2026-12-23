@@ -1,0 +1,205 @@
+{
+  "id": "claude-mythos-preview",
+  "object": "model",
+  "created": 1775520000,
+  "owned_by": "anthropic",
+  "name": "Claude Mythos Preview",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "messages",
+      "batch"
+    ],
+    "sdk": [
+      "@anthropic-ai/sdk"
+    ]
+  },
+  "limits": {
+    "context": 1000000,
+    "input": null,
+    "output": 128000
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "document"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 25,
+      "output": 125,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching",
+    "batch",
+    "web_search",
+    "code_execution"
+  ],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2026-04-07",
+    "knowledge_cutoff": null,
+    "description": "Claude Mythos Preview is a general-purpose, unreleased frontier model that reveals a stark fact: AI models have reached a level of coding capability where they can surpass all but the most skilled humans at finding and exploiting software vulnerabilities.",
+    "docs": "https://www.anthropic.com/glasswing",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-06-09",
+      "source": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+    }
+  },
+  "providers": [
+    {
+      "id": "anthropic",
+      "model": "claude-mythos-preview",
+      "base_url": "https://api.anthropic.com",
+      "endpoints": {
+        "messages": "POST /v1/messages",
+        "batch": "POST /v1/messages/batches"
+      },
+      "reasoning_param": "output_config.effort"
+    },
+    {
+      "id": "amazon-bedrock",
+      "model": "anthropic.claude-mythos-preview",
+      "base_url": "https://bedrock-mantle.{region}.api.aws",
+      "endpoints": {
+        "messages": "POST /anthropic/v1/messages"
+      },
+      "reasoning_param": "output_config.effort"
+    },
+    {
+      "id": "microsoft-foundry",
+      "model": "claude-mythos-preview",
+      "base_url": "https://{resource}.services.ai.azure.com",
+      "endpoints": {
+        "messages": "POST /anthropic/v1/messages"
+      },
+      "reasoning_param": "output_config.effort"
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Claude Mythos Preview 是一款通用的、未公开发布的前沿模型，它揭示了一个严峻的事实：AI 模型的编码能力已达到这样的水平——在发现和利用软件漏洞方面，除最顶尖的人类专家外，它们可以超越所有人。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Project Glasswing: Securing critical software for the AI era | Anthropic（$25/$125 per million input/output tokens）",
+      "url": "https://www.anthropic.com/glasswing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model deprecations | Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Claude Platform release notes（April 7, 2026）| Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Claude Platform Docs（1M token context window）",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Thinking configuration reference | Claude Platform Docs（Max output tokens 128K）",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/reference/configuration",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Effort | Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/effort",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Structured outputs | Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Define tools | Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Streaming | Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/streaming",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Prompt caching | Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Batch processing | Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/batch-processing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Vision | Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/vision",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "PDF support | Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/pdf-support",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Claude Mythos Preview - Amazon Bedrock（模型卡：bedrock-mantle 端点，模型 ID anthropic.claude-mythos-preview；2026-09-11 存档，原网址 https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-mythos-preview.html）",
+      "url": "https://web.archive.org/web/20260911174238/https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-mythos-preview.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Claude in Amazon Bedrock | Claude Platform Docs（/anthropic/v1/messages 端点格式）",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/claude-in-amazon-bedrock",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Claude in Microsoft Foundry | Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/claude-in-microsoft-foundry",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Claude models in Microsoft Foundry | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Web search tool | Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Code execution tool | Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

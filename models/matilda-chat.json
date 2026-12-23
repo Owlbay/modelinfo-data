@@ -1,0 +1,108 @@
+{
+  "id": "matilda-chat",
+  "object": "model",
+  "created": null,
+  "owned_by": "maincode",
+  "name": "matilda-chat",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai",
+      "@maincode-ai/matilda-client-sdk",
+      "@maincode-ai/matilda-agent-sdk",
+      "matilda-client",
+      "matilda-agent-sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "AUD",
+      "unit": "1M_tokens",
+      "input": 1,
+      "output": 5,
+      "cache_read": 0.05,
+      "cache_write": 1.25
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching",
+    "web_search",
+    "code_execution"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://maincode.com/matilda/api",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "maincode",
+      "model": "matilda-chat",
+      "base_url": "https://matilda.com/api",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {},
+  "sources": [
+    {
+      "title": "Matilda API | Maincode（matilda-chat 标准价，AUD，不含 GST）",
+      "url": "https://maincode.com/matilda/api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Maincode（matilda-chat 缓存写入 5 分钟 $1.25、1 小时 $2，AUD，不含 GST）",
+      "url": "https://maincode.com/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Matilda Python client SDK | Matilda Help（POST /api/v1/chat/completions、response_format）",
+      "url": "https://help.maincode.com/products/matilda/v1/en/sdks/python-client",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Matilda TypeScript client SDK | Matilda Help",
+      "url": "https://help.maincode.com/products/matilda/v1/en/sdks/typescript-client",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Matilda Python agent SDK | Matilda Help（client_tools）",
+      "url": "https://help.maincode.com/products/matilda/v1/en/sdks/python-agent",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Matilda TypeScript agent SDK | Matilda Help",
+      "url": "https://help.maincode.com/products/matilda/v1/en/sdks/typescript-agent",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "id": "amazon-rerank-v1",
+  "object": "model",
+  "created": 1733011200,
+  "owned_by": "amazon",
+  "name": "Amazon Rerank 1.0",
+  "category": "rerank",
+  "api": {
+    "types": [
+      "rerank"
+    ],
+    "sdk": [
+      "@aws-sdk/client-bedrock-agent-runtime",
+      "@aws-sdk/client-bedrock-runtime"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": 0.001,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2024-12-01",
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://docs.aws.amazon.com/bedrock/latest/userguide/rerank-supported.html",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "amazon-bedrock",
+      "model": "amazon.rerank-v1:0",
+      "base_url": "https://bedrock-runtime.us-west-2.amazonaws.com",
+      "endpoints": {
+        "rerank": "POST /model/{modelId}/invoke"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "amazon-bedrock",
+      "model": "arn:aws:bedrock:us-west-2::foundation-model/amazon.rerank-v1:0",
+      "base_url": "https://bedrock-agent-runtime.us-west-2.amazonaws.com",
+      "endpoints": {
+        "rerank": "POST /rerank"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "amazon.rerank-v1:0"
+  ],
+  "translations": {},
+  "sources": [
+    {
+      "title": "Supported Regions and models for reranking in Amazon Bedrock",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/rerank-supported.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Improve the relevance of query responses with a reranker model in Amazon Bedrock (textual data only)",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/rerank.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Use a reranker model in Amazon Bedrock",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/rerank-use.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Rerank - Amazon Bedrock API Reference (POST /rerank)",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/APIReference/API_agent-runtime_Rerank.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "InvokeModel - Amazon Bedrock API Reference (POST /model/{modelId}/invoke)",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/APIReference/API_runtime_InvokeModel.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Amazon Bedrock endpoints and quotas - AWS General Reference",
+      "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Amazon Bedrock now supports Rerank API to improve accuracy of RAG applications - AWS",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2024/12/amazon-bedrock-rerank-api-accuracy-rag-applications/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Amazon Bedrock Pricing",
+      "url": "https://aws.amazon.com/bedrock/pricing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SDK support — @aws-sdk/client-bedrock-runtime (api.sdk only)",
+      "url": "https://docs.aws.amazon.com/AWSJavaScriptSDK/v3/latest/client/bedrock-runtime/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

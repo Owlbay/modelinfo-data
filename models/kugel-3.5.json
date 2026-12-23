@@ -1,0 +1,122 @@
+{
+  "id": "kugel-3.5",
+  "object": "model",
+  "created": null,
+  "owned_by": "kugelaudio",
+  "name": "Kugel 3.5",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "kugelaudio",
+      "elevenlabs",
+      "@elevenlabs/elevenlabs-js"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "EUR",
+      "unit": "minute",
+      "input": null,
+      "output": 0.0525,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "voice_cloning",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Choose Kugel 3.5 for new text-to-speech integrations. Send the text of a booking confirmation and use pronunciation or spelling controls for names and reference codes.",
+    "docs": "https://elbic.com/models/kugel-3-5/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "kugelaudio",
+      "model": "kugel-3.5",
+      "base_url": "https://api.elbic.com",
+      "endpoints": {
+        "audio": "POST /v1/tts/generate"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "kugelaudio",
+      "model": "kugel-3.5",
+      "base_url": "wss://api.elbic.com",
+      "endpoints": {
+        "realtime": "WS /ws/tts"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "新的文本转语音集成请选择 Kugel 3.5。发送一份预订确认的文本，并用发音或拼读控制来处理姓名和参考编号。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Kugel 3.5 | Text to speech | elbic by KugelAudio",
+      "url": "https://elbic.com/models/kugel-3-5/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | elbic Docs",
+      "url": "https://docs.elbic.com/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | elbic by KugelAudio",
+      "url": "https://elbic.com/pricing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Generate Speech API | elbic Docs",
+      "url": "https://docs.elbic.com/api-reference/tts/generate",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Stream Speech | elbic Docs",
+      "url": "https://docs.elbic.com/api-reference/tts/stream",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Quickstart | elbic Docs",
+      "url": "https://docs.elbic.com/sdks/quickstart",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ElevenLabs API Compatibility | elbic Docs",
+      "url": "https://docs.elbic.com/integrations/elevenlabs-proxy",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

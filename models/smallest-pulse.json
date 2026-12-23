@@ -1,0 +1,131 @@
+{
+  "id": "smallest-pulse",
+  "object": "model",
+  "created": null,
+  "owned_by": "smallest",
+  "name": "Pulse",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "smallestai",
+      "smallestai-vercel-provider"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "input": 0.003,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "diarization",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Real-time and batch speech to text across Indic, European and East Asian languages, with diarization (enterprise-only on streaming STT; included on pre-recorded), redaction and word timestamps.",
+    "docs": "https://docs.smallest.ai/model-cards/speech-to-text/pulse",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "smallest",
+      "model": "pulse",
+      "base_url": "https://api.smallest.ai/waves/v1",
+      "endpoints": {
+        "audio": "POST /stt/"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "smallest",
+      "model": "pulse",
+      "base_url": "wss://api.smallest.ai/waves/v1",
+      "endpoints": {
+        "realtime": "WS /stt/live"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "USD",
+          "unit": "minute",
+          "input": 0.004,
+          "output": null,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "实时与批量语音转文字，覆盖印度语系、欧洲和东亚语言，支持说话人分离（流式 STT 仅限企业版；预录音频已包含）、脱敏和词级时间戳。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Pulse | Smallest AI Docs",
+      "url": "https://docs.smallest.ai/model-cards/speech-to-text/pulse",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing · Smallest",
+      "url": "https://smallest.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog: Unified Speech-to-Text endpoint, Pulse Pro model",
+      "url": "https://docs.smallest.ai/changelog/pulse-stt/2026/5/28",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speaker Diarization API: Label Who Said What | Smallest AI Docs",
+      "url": "https://docs.smallest.ai/models/speech-to-text/features/diarization",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Word timestamps | Smallest AI Docs",
+      "url": "https://docs.smallest.ai/models/speech-to-text/features/word-timestamps",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Get Started with the Speech APIs: Auth, Base URL, SDKs | Smallest AI Docs",
+      "url": "https://docs.smallest.ai/models/getting-started",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Vercel AI SDK | Smallest AI Docs",
+      "url": "https://docs.smallest.ai/integrations/sdks-libraries/vercel-ai-sdk",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

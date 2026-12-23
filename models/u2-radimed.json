@@ -1,0 +1,119 @@
+{
+  "id": "u2-radimed",
+  "object": "model",
+  "created": 1786579200,
+  "owned_by": "unisound",
+  "name": "U2-RadiMed",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "chat",
+      "responses",
+      "messages"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 40960,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 15,
+      "output": 20,
+      "cache_read": 4,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-08-13",
+    "knowledge_cutoff": null,
+    "description": "U2-RadiMed 是云知声面向医学影像场景打造的专业多模态大模型，支持多张医学影像与文本联合输入，可完成影像检测与定位、医学影像问答、影像报告生成、多影像联合分析及临床推理等任务，为医学影像分析与临床诊疗提供辅助支持。",
+    "docs": "https://maas.unisound.com/models/radi-med",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "unisound",
+      "model": "u2-radimed",
+      "base_url": "https://maas-api.unisound.com",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "responses": "POST /v1/responses",
+        "messages": "POST /anthropic/v1/messages"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "U2-RadiMed is a professional multimodal large model built by Unisound for medical imaging scenarios. It supports joint input of multiple medical images and text, and can perform tasks such as image detection and localization, medical image Q&A, imaging report generation, joint multi-image analysis, and clinical reasoning, providing assistance for medical image analysis and clinical diagnosis and treatment."
+    }
+  },
+  "sources": [
+    {
+      "title": "U2-RadiMed | 云知声 Token Hub 模型介绍",
+      "url": "https://maas.unisound.com/models/radi-med",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型发布 | 云知声MaaS 文档中心（发布日期）",
+      "url": "https://maas.unisound.com/docs/release",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "U2-RadiMed | 云知声模型广场（上下文 40K）",
+      "url": "https://maas.unisound.com/model-hub/u2-radimed",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型价格（按量计费）| 云知声MaaS 文档中心",
+      "url": "https://maas.unisound.com/docs/price/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI兼容-Chat | 云知声Maas平台 API 参考（可传模型、流式；写明 u2-radimed 默认关闭思考，不支持开启）",
+      "url": "https://maas.unisound.com/docs/api/text/openai-compatible",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI兼容-Responses | 云知声Maas平台 API 参考",
+      "url": "https://maas.unisound.com/docs/api/text/responses-compatible",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Anthropic API兼容 | 云知声Maas平台 API 参考",
+      "url": "https://maas.unisound.com/docs/api/text/anthropic-compatible",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "文本生成 | 云知声MaaS 文档中心（base_url、OpenAI SDK 调用示例）",
+      "url": "https://maas.unisound.com/docs/guide/text/text-generation",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

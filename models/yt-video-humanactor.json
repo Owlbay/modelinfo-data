@@ -1,0 +1,96 @@
+{
+  "id": "yt-video-humanactor",
+  "object": "model",
+  "created": null,
+  "owned_by": "tencent",
+  "name": "YT-Video-HumanActor",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "input": null,
+      "output": 1,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "单张参考照片即可驱动生成动态人像视频，精准还原表情、姿态，支持写实、二次元等多风格切换。",
+    "docs": "https://cloud.tencent.com/document/product/1823/135716",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tencent",
+      "model": "yt-video-humanactor",
+      "base_url": "https://tokenhub.tencentmaas.com",
+      "endpoints": {
+        "video": "POST /v1/api/video/submit"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "A single reference photo is enough to drive the generation of a dynamic portrait video, accurately reproducing expressions and poses, with switching among multiple styles such as realistic and anime."
+    }
+  },
+  "sources": [
+    {
+      "title": "YT 调用指南 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/135716",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型列表 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/130051",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "视频生成模型调用概览 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/135738",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "提交人像驱动任务 | 腾讯混元生视频",
+      "url": "https://cloud.tencent.com/document/api/1616/125458",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型价格 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/130055",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

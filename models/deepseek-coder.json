@@ -1,0 +1,128 @@
+{
+  "id": "deepseek-coder",
+  "object": "model",
+  "created": null,
+  "owned_by": "deepseek",
+  "name": "DeepSeek Coder",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat",
+      "completions"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": 8192
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.14,
+      "output": 0.28,
+      "cache_read": 0.014,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 1,
+      "output": 2,
+      "cache_read": 0.1,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "caching"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "The deepseek-coder model has been upgraded to DeepSeek-Coder-V2-0614, significantly enhancing its coding capabilities. It has reached the level of GPT-4-Turbo-0409 in code generation, code understanding, code debugging, and code completion. Additionally, it possesses excellent mathematical and reasoning abilities, and its general capabilities are on par with DeepSeek-V2-0517.",
+    "docs": "https://api-docs.deepseek.com/updates/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "deepseek",
+      "model": "deepseek-coder",
+      "base_url": "https://api.deepseek.com",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "deepseek",
+      "model": "deepseek-coder",
+      "base_url": "https://api.deepseek.com/beta",
+      "endpoints": {
+        "completions": "POST /completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "deepseek-coder 模型已升级为 DeepSeek-Coder-V2-0614，编码能力显著增强，在代码生成、代码理解、代码调试和代码补全上达到了 GPT-4-Turbo-0409 的水平。此外，它还拥有出色的数学和推理能力，其通用能力与 DeepSeek-V2-0517 持平。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Change Log | DeepSeek API Docs",
+      "url": "https://api-docs.deepseek.com/updates/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "DeepSeek API Upgrade（2024-07-25：JSON Output、Function Calling、FIM、8K max_tokens，对 deepseek-chat 与 deepseek-coder 开放）| DeepSeek API Docs",
+      "url": "https://api-docs.deepseek.com/news/news0725/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "DeepSeek API introduces Context Caching on Disk | DeepSeek API Docs",
+      "url": "https://api-docs.deepseek.com/news/news0802/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "DeepSeek-V2.5 | DeepSeek API Docs",
+      "url": "https://api-docs.deepseek.com/news/news0905/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models & Pricing | DeepSeek API Docs（deepseek-coder：128K 上下文；每百万 tokens 缓存命中 $0.014／¥0.1、未命中 $0.14／¥1、输出 $0.28／¥2；2024-09-11 存档，原网址 https://platform.deepseek.com/api-docs/pricing/）",
+      "url": "https://web.archive.org/web/20240911172527/https://platform.deepseek.com/api-docs/pricing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models & Pricing | DeepSeek API Docs（现行模型表已不含 deepseek-coder）",
+      "url": "https://api-docs.deepseek.com/quick_start/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Your First API Call | DeepSeek API Docs（base_url）",
+      "url": "https://api-docs.deepseek.com/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

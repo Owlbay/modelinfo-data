@@ -1,0 +1,92 @@
+{
+  "id": "morph-warp-grep-v2.1",
+  "object": "model",
+  "created": null,
+  "owned_by": "morph",
+  "name": "WarpGrep",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@morphllm/morphsdk",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.8,
+      "output": 0.8,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Agentic code search subagent that explores repositories in ~6 seconds\nWarpGrep is a code search agent that uses a multi-turn conversation to explore repositories. The model has its tools (grep_search, read, list_directory, glob, finish) built in, so you do not pass a tools array. The model returns tool_calls.",
+    "docs": "https://docs.morphllm.com/api-reference/endpoint/warpgrep",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "morph",
+      "model": "morph-warp-grep-v2.1",
+      "base_url": "https://api.morphllm.com/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "智能体式代码搜索子智能体，约 6 秒即可探索代码仓库\nWarpGrep 是一个代码搜索智能体，通过多轮对话探索代码仓库。该模型内置了工具（grep_search、read、list_directory、glob、finish），因此无需传入 tools 数组。模型返回 tool_calls。"
+    }
+  },
+  "sources": [
+    {
+      "title": "WarpGrep API | Morph Docs",
+      "url": "https://docs.morphllm.com/api-reference/endpoint/warpgrep",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "WarpGrep（SDK 与价格）| Morph Docs",
+      "url": "https://docs.morphllm.com/sdk/components/warp-grep",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "WarpGrep 产品页（官方 Markdown 版，SDK 与 morph-warp-grep-v2.1）| Morph",
+      "url": "https://www.morphllm.com/products/warpgrep.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Morph Pricing（官方 Markdown 版）",
+      "url": "https://www.morphllm.com/pricing.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": "interfaze-1.1-lite",
+  "object": "model",
+  "created": 1791849600,
+  "owned_by": "interfaze",
+  "name": "Interfaze 1.1 Lite",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@interfaze-ai/ai-sdk",
+      "@interfaze-ai/langchain",
+      "interfaze",
+      "interfaze-langchain",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 128000,
+    "input": null,
+    "output": 32000
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio",
+      "document"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.85,
+      "output": 1.5,
+      "cache_read": 0,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching",
+    "web_search",
+    "code_execution",
+    "computer_use",
+    "diarization",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-13",
+    "knowledge_cutoff": null,
+    "description": "Smaller open weight model. Available for self-hosting.\ninterfaze-1.1-lite is a smaller any-to-text open-weight model. It takes text, images, audio and files, runs on a single 80 GB GPU, and is available for self-hosting.",
+    "docs": "https://interfaze.ai/docs/models/interfaze-1.1-lite",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "interfaze",
+      "model": "interfaze-1.1-lite",
+      "base_url": "https://api.interfaze.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": "reasoning_effort"
+    }
+  ],
+  "aliases": [
+    "interfaze-1-lite"
+  ],
+  "translations": {
+    "zh": {
+      "description": "较小的开放权重模型，可自行托管。\ninterfaze-1.1-lite 是一款较小的任意模态到文本的开放权重模型。它接收文本、图像、音频和文件，可在单块 80 GB GPU 上运行，并可自行托管。"
+    }
+  },
+  "sources": [
+    {
+      "title": "interfaze-1.1-lite model card - Interfaze",
+      "url": "https://interfaze.ai/docs/models/interfaze-1.1-lite",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing - Interfaze",
+      "url": "https://interfaze.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Limits - Interfaze",
+      "url": "https://interfaze.ai/docs/limits",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat Completion API - Interfaze",
+      "url": "https://interfaze.ai/docs/api/chat-completion",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Structured Outputs - Interfaze",
+      "url": "https://interfaze.ai/docs/structured-output",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Function / Tool Calling - Interfaze",
+      "url": "https://interfaze.ai/docs/function-calling",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Streaming - Interfaze",
+      "url": "https://interfaze.ai/docs/streaming",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Caching - Interfaze",
+      "url": "https://interfaze.ai/docs/caching",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Interfaze 文档首页（SDK、模型对照）",
+      "url": "https://interfaze.ai/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Interfaze 1.1 Lite 发布博文",
+      "url": "https://interfaze.ai/blog/introducing-interfaze-1-1-lite",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Interfaze Blog（1.1 Lite，13 Oct 2026）",
+      "url": "https://interfaze.ai/blog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Interfaze 1 Lite 发布博文（旧 ID interfaze-1-lite）",
+      "url": "https://interfaze.ai/blog/the-first-open-weight-model-for-deterministic-work-interfaze-1-lite",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Web search - Interfaze",
+      "url": "https://interfaze.ai/docs/web/web-search.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing - Interfaze",
+      "url": "https://interfaze.ai/pricing.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GUI Detection - Interfaze",
+      "url": "https://interfaze.ai/docs/vision/gui-detection.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

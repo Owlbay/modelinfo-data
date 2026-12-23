@@ -1,0 +1,132 @@
+{
+  "id": "nemotron-3-nano-30b-a3b",
+  "object": "model",
+  "created": 1765756800,
+  "owned_by": "nvidia",
+  "name": "Nemotron 3 Nano 30B A3B",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 262144,
+    "input": null,
+    "output": 32768
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2025-12-15",
+    "knowledge_cutoff": "2025-06-25",
+    "description": "Nemotron-3-Nano-30B-A3B is a large language model (LLM) trained from scratch by NVIDIA, and designed as a unified model for both reasoning and non-reasoning tasks. It responds to user queries and tasks by first generating a reasoning trace and then concluding with a final response. The model's reasoning capabilities can be configured through a flag in the chat template. If the user prefers the model to provide its final answer without intermediate reasoning traces, it can be configured to do so, albeit with a slight decrease in accuracy for harder prompts that require reasoning. Conversely, allowing the model to generate reasoning traces first generally results in higher-quality final solutions to queries and tasks.\nThe model employs a hybrid Mixture-of-Experts (MoE) architecture, consisting of 23 Mamba-2 and MoE layers, along with 6 Attention layers. Each MoE layer includes 128 experts plus 1 shared expert, with 5 experts activated per token. The model has 3.5B active parameters and 30B parameters in total.\nThe supported languages include: English, German, Spanish, French, Italian, and Japanese. Improved using Qwen.\nThis model is ready for commercial use.",
+    "docs": "https://build.nvidia.com/nvidia/nemotron-3-nano-30b-a3b",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-08-31",
+      "source": "https://build.nvidia.com/nvidia/nemotron-3-nano-30b-a3b"
+    }
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/nemotron-3-nano-30b-a3b",
+      "base_url": "https://integrate.api.nvidia.com",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": "reasoning_budget"
+    },
+    {
+      "id": "amazon-bedrock",
+      "model": "nvidia.nemotron-nano-3-30b",
+      "base_url": "https://bedrock-mantle.{region}.api.aws",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_efforts": [
+        "none",
+        "low",
+        "medium",
+        "high"
+      ],
+      "limits": {
+        "context": 262144,
+        "input": null,
+        "output": 8192
+      }
+    },
+    {
+      "id": "amazon-bedrock",
+      "model": "nvidia.nemotron-nano-3-30b",
+      "base_url": "https://bedrock-runtime.{region}.amazonaws.com",
+      "endpoints": {
+        "chat": "POST /model/{modelId}/converse"
+      },
+      "reasoning_param": null,
+      "limits": {
+        "context": 262144,
+        "input": null,
+        "output": 8192
+      }
+    }
+  ],
+  "aliases": [
+    "nvidia/nemotron-3-nano-30b-a3b"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Nemotron-3-Nano-30B-A3B 是由 NVIDIA 从头训练的大语言模型（LLM），设计为同时适用于推理和非推理任务的统一模型。它在响应用户查询和任务时先生成推理轨迹，再给出最终回复。模型的推理能力可通过聊天模板中的一个标志进行配置。如果用户希望模型直接给出最终答案而不包含中间推理轨迹，可以进行相应配置，不过对于需要推理的较难提示，准确度会略有下降。相反，允许模型先生成推理轨迹，通常能为查询和任务带来更高质量的最终解答。\n该模型采用混合式的专家混合（MoE）架构，由 23 个 Mamba-2 和 MoE 层以及 6 个注意力层组成。每个 MoE 层包含 128 个专家外加 1 个共享专家，每个 token 激活 5 个专家。该模型有 3.5B 激活参数、总计 30B 参数。\n支持的语言包括：英语、德语、西班牙语、法语、意大利语和日语。使用 Qwen 进行了改进。\n该模型可用于商业用途。"
+    }
+  },
+  "sources": [
+    {
+      "title": "nemotron-3-nano-30b-a3b Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/nemotron-3-nano-30b-a3b",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "nemotron-3-nano-30b-a3b Model Card (Markdown) | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/nemotron-3-nano-30b-a3b.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Nemotron Nano 3 30B - Amazon Bedrock",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-nvidia-nemotron-nano-3-30b.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat Completions API - Amazon Bedrock",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/inference-chat-completions.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Converse - Amazon Bedrock",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/APIReference/API_runtime_Converse.html",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

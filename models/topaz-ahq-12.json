@@ -1,0 +1,82 @@
+{
+  "id": "topaz-ahq-12",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Artemis High Quality",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Artemis High Quality balances denoising and sharpening for footage that is already in good shape, adding clarity without introducing artifacts.\nArtemis models share the Precision filter parameters, so you can let them estimate settings automatically or tune them manually. For general-purpose enhancement, start with Proteus.",
+    "docs": "https://developer.topazlabs.com/video-models/upscaling-and-enhancement/precision/artemis-high-quality",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "ahq-12",
+      "base_url": "https://api.topazlabs.com",
+      "endpoints": {
+        "video": "POST /video/"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "ahq-12"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Artemis High Quality 为本身状态已经良好的素材平衡降噪与锐化，在不引入伪影的情况下提升清晰度。\nArtemis 系列模型共用 Precision 滤镜参数，因此你可以让它们自动估算设置，也可以手动调节。如需通用增强，请先从 Proteus 开始。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Artemis High Quality | Developer Documentation",
+      "url": "https://developer.topazlabs.com/video-models/upscaling-and-enhancement/precision/artemis-high-quality",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

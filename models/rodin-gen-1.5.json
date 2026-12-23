@@ -1,0 +1,104 @@
+{
+  "id": "rodin-gen-1.5",
+  "object": "model",
+  "created": null,
+  "owned_by": "hyper3d",
+  "name": "Rodin Gen-1/1.5",
+  "category": "3d",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Generate a 3D asset with the Rodin Gen-1/1.5 tiers.",
+    "docs": "https://docs.hyper3d.ai/en/api-specification/rodin-gen1-1-5",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-11-23",
+      "shutdown_date": "2026-12-23",
+      "replacement": [
+        "rodin-gen-2.5"
+      ],
+      "source": "https://hyper3d.ai/blog/its-leaving-us-rodin-gen-1-5-farewell"
+    }
+  },
+  "providers": [
+    {
+      "id": "hyper3d",
+      "model": "Regular",
+      "base_url": "https://api.hyper3d.com",
+      "endpoints": {
+        "3d": "POST /api/v2/rodin"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "Sketch",
+    "Regular",
+    "Detail",
+    "Smooth"
+  ],
+  "translations": {
+    "zh": {
+      "description": "使用 Rodin Gen-1/1.5 档位生成 3D 资产。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Rodin Gen-1/1.5 | Hyper3D Docs（归入 Legacy；tier 取值、端点；0.5 积分/次）",
+      "url": "https://docs.hyper3d.ai/en/api-specification/rodin-gen1-1-5",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "It's Leaving Us — Rodin Gen-1.5 Farewell | Hyper3D（2026-11-23 公告，2026-12-23 从 Hyper3D 平台退役，未单独说明 API）",
+      "url": "https://hyper3d.ai/blog/its-leaving-us-rodin-gen-1-5-farewell",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "New models — Changelog | Hyper3D（Gen-1 为 2024-06-01，Gen-1.5 为 2025-01-01）",
+      "url": "https://hyper3d.ai/changelog/type/model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Hyper3D Rodin AI 3D Asset Generator Gen 1.5 Officially Launches | Hyper3D（写 2025-04-29 发布，与更新日志不一致，发布日期留空）",
+      "url": "https://hyper3d.ai/blog/deemos-tech-launches-hyper3d-rodin",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "3D Model Generation API | Hyper3D Rodin（API 按积分计费，从套餐扣除，未给出 API 积分的固定单价）",
+      "url": "https://hyper3d.ai/features/api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Hyper3D（直购积分 1.50 美元/积分只列在不含 API 的免费版；含 API 的套餐未标固定单价）",
+      "url": "https://hyper3d.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

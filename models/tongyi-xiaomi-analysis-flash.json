@@ -1,0 +1,90 @@
+{
+  "id": "tongyi-xiaomi-analysis-flash",
+  "object": "model",
+  "created": 1767916800,
+  "owned_by": "alibaba",
+  "name": "Tongyi-Xiaomi-Analysis-Flash",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "dashscope-sdk-official",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 32768,
+    "input": 28672,
+    "output": 4096
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 0.2,
+      "output": 0.4,
+      "cache_read": 0.04,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-01-09",
+    "knowledge_cutoff": null,
+    "description": "伶鹊-对话分析-flash是专注于日常任务，如对话信息抽取、场景分类等分析类需求的模型，自定义分析标准遵循与对话语义理解能力显著提升，适用于低时延的离线在线分析任务。",
+    "docs": "https://docs.bailian.console.aliyun.com/zh/model-studio/tongyi-xiaomi-analysis-flash",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "tongyi-xiaomi-analysis-flash",
+      "base_url": "https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com",
+      "endpoints": {
+        "chat": "POST /compatible-mode/v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Lingque Dialogue Analysis Flash focuses on everyday analysis tasks such as dialogue information extraction and scenario classification. It offers markedly improved adherence to custom analysis criteria and dialogue semantic understanding, and suits low-latency offline and online analysis tasks."
+    }
+  },
+  "sources": [
+    {
+      "title": "tongyi-xiaomi-analysis-flash | 阿里云百炼",
+      "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/tongyi-xiaomi-analysis-flash",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "通义晓蜜对话分析（Tongyi-Xiaomi-Analysis） | 阿里云百炼",
+      "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/dialogue-analysis",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型上架与更新 | 阿里云百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

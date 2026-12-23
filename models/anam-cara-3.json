@@ -1,0 +1,125 @@
+{
+  "id": "anam-cara-3",
+  "object": "model",
+  "created": 1766275200,
+  "owned_by": "anam",
+  "name": "Cara 3",
+  "category": "video",
+  "api": {
+    "types": [
+      "realtime",
+      "video"
+    ],
+    "sdk": [
+      "@anam-ai/js-sdk",
+      "anam"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "video",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2025-12-21",
+    "knowledge_cutoff": null,
+    "description": "Cara 3 adds realistic eye movement, livelier head motion and better lip sync, for existing avatars or integrations that need it. Anam recommends Cara-4.1 Express for new ones.\n\nAvatars on Cara 3 look around naturally as they talk and move their heads more. Cara 3 streams landscape video at 720 × 480 and is for existing avatars or integrations that need it. For new projects, Anam recommends Cara-4.1 Express, which adds portrait video and Director Notes.",
+    "docs": "https://anam.ai/changelog/introducing-cara-3-our-most-expressive-model-yet",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-12-10",
+      "shutdown_date": "2027-02-10",
+      "replacement": [
+        "anam-cara-4.1-express"
+      ],
+      "source": "https://anam.ai/changelog/cara-3-retirement"
+    }
+  },
+  "providers": [
+    {
+      "id": "anam",
+      "model": "cara-3",
+      "base_url": "https://api.anam.ai/v1",
+      "endpoints": {
+        "realtime": "POST /auth/session-token",
+        "video": "POST /avatar-videos"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Cara 3 带来逼真的眼部运动、更生动的头部动作和更好的口型同步，供有需要的现有形象或集成使用。对于新的形象或集成，Anam 推荐 Cara-4.1 Express。\n\n使用 Cara 3 的数字人在说话时会自然地环顾四周，头部动作也更多。Cara 3 以 720 × 480 传输横屏视频，供有需要的现有形象或集成使用。对于新项目，Anam 推荐 Cara-4.1 Express，它增加了竖屏视频和 Director Notes。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Cara 3 avatar model: realistic eye movement and livelier head motion | Anam",
+      "url": "https://anam.ai/changelog/introducing-cara-3-our-most-expressive-model-yet",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Cara 3 retires on 10 February 2027: move your personas to Cara-4.1 Express | Anam",
+      "url": "https://anam.ai/changelog/cara-3-retirement",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Choose an Anam Avatar Model | Anam Docs",
+      "url": "https://anam.ai/docs/introduction/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "create session token | Anam API reference",
+      "url": "https://anam.ai/docs/api-reference/sessions/create-session-token",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Anam Documentation",
+      "url": "https://anam.ai/docs/introduction/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Install the Anam Python SDK",
+      "url": "https://anam.ai/docs/python-sdk/installation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Cara-4.1 Express | Anam",
+      "url": "https://anam.ai/cara-4-1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Anam Pricing - Real-Time AI Avatar API Plans",
+      "url": "https://anam.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Generate avatar videos | Anam Docs",
+      "url": "https://anam.ai/docs/avatar-videos/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "create avatar video | Anam API reference",
+      "url": "https://anam.ai/docs/api-reference/avatar-videos/create-an-avatar-video",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

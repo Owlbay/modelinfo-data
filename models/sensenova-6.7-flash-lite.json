@@ -1,0 +1,131 @@
+{
+  "id": "sensenova-6.7-flash-lite",
+  "object": "model",
+  "created": 1778284800,
+  "owned_by": "sensetime",
+  "name": "SenseNova 6.7 Flash-Lite",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "chat",
+      "messages",
+      "responses"
+    ],
+    "sdk": [
+      "@anthropic-ai/sdk",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 262144,
+    "input": 258048,
+    "output": 65536
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 15,
+      "output": 90,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-05-09",
+    "knowledge_cutoff": null,
+    "description": "传统智能体模型采用“语言+视觉”拼接设计，通常将视觉只作为文本的补充，无法深度参与核心决策与推理循环。这导致信息在“转译”过程中受损，且伴随着高昂的 Token 消耗。\nSenseNova 6.7 Flash-Lite彻底改变了这一链路，它专为“真实世界工作流”而生，采用原生多模态架构，能够像人类一样，能直接“看懂”复杂的网页布局、文档结构与财务图表，实现“看、想、做”一体化，可大幅提升数据分析、深度调研、PPT生成等长链路复杂任务的成功率。\n同时在取消了视觉转文本中间层后，它能以更小的参数量，实现智能体能力的跨越式提升，在权威智能体基准测试中取得同级别多项SOTA。它还可大幅降低推理过程中的Token消耗，在信息搜索等场景中Token消耗对比纯文本智能体直降60%。并可实现毫秒级反馈，更符合高频互动的生产环境需求。",
+    "docs": "https://www.sensetime.com/cn/news/51170639",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "senseaudio",
+      "model": "sensenova-6.7-flash-lite",
+      "base_url": "https://api.senseaudio.cn",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "messages": "POST /v1/messages",
+        "responses": "POST /v1/responses"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Traditional agent models use a stitched \"language + vision\" design that usually treats vision only as a supplement to text, unable to participate deeply in the core decision-making and reasoning loop. As a result, information is damaged in the process of \"translation\", accompanied by high Token consumption.\nSenseNova 6.7 Flash-Lite completely changes this chain. Built specifically for \"real-world workflows\", it adopts a native multimodal architecture and, like a human, can directly \"understand\" complex web page layouts, document structures, and financial charts, integrating \"seeing, thinking, and doing\", and can greatly improve the success rate of long-chain complex tasks such as data analysis, deep research, and PPT generation.\nAt the same time, with the visual-to-text intermediate layer removed, it achieves a leap in agent capabilities with fewer parameters, reaching multiple SOTA results among models of its class in authoritative agent benchmarks. It can also substantially reduce Token consumption during reasoning, with Token consumption in scenarios such as information search down 60% compared with text-only agents. It can also deliver millisecond-level feedback, better meeting the needs of production environments with high-frequency interaction."
+    }
+  },
+  "sources": [
+    {
+      "title": "商汤发布日日新SenseNova 6.7 Flash-Lite，Token消耗直降 60%，Token Plan同步开放（2026/05/09）| 商汤科技",
+      "url": "https://www.sensetime.com/cn/news/51170639",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档 模型列表 | SenseAudio 开放平台（原网址 https://docs.senseaudio.cn/guides/account/model-list，2026-07-10）",
+      "url": "https://web.archive.org/web/20260710081501/https://docs.senseaudio.cn/guides/account/model-list",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档 Token Plan 概览 | SenseAudio 开放平台（原网址 https://docs.senseaudio.cn/guides/token-plan/overview，2026-07-10）",
+      "url": "https://web.archive.org/web/20260710080943/https://docs.senseaudio.cn/guides/token-plan/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SenseNova AI API 文档（现行模型总览已不含该模型）",
+      "url": "https://platform.sensenova.cn/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档 文本生成介绍 | SenseAudio 开放平台（原网址 https://docs.senseaudio.cn/guides/llm/overview，2026-07-10；函数调用、流式输出）",
+      "url": "https://web.archive.org/web/20260710080912/https://docs.senseaudio.cn/guides/llm/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档 对话 (Chat) API | SenseAudio 开放平台（原网址 https://docs.senseaudio.cn/api-reference/endpoint/llm/chat，2026-07-10）",
+      "url": "https://web.archive.org/web/20260710082945/https://docs.senseaudio.cn/api-reference/endpoint/llm/chat",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档 消息 (Messages) | SenseAudio 开放平台（原网址 https://docs.senseaudio.cn/api-reference/endpoint/llm/messages，2026-07-10）",
+      "url": "https://web.archive.org/web/20260710073748/https://docs.senseaudio.cn/api-reference/endpoint/llm/messages",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档 模型响应 (Responses) API | SenseAudio 开放平台（原网址 https://docs.senseaudio.cn/api-reference/endpoint/llm/responses，2026-07-10）",
+      "url": "https://web.archive.org/web/20260710080805/https://docs.senseaudio.cn/api-reference/endpoint/llm/responses",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档 模型列表与计费说明 | SenseAudio 开放平台（原网址 https://docs.senseaudio.cn/guides/account/model-list-billing，2026-07-10；优惠价为限时促销价格）",
+      "url": "https://web.archive.org/web/20260710074729/https://docs.senseaudio.cn/guides/account/model-list-billing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档 模型列表 | SenseAudio 开放平台（原网址 https://docs.senseaudio.cn/guides/account/model-list，2026-10-06；可调用模型列表已不含该模型）",
+      "url": "https://web.archive.org/web/20261006231733/https://docs.senseaudio.cn/guides/account/model-list",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "ray-2",
+  "object": "model",
+  "created": 1736899200,
+  "owned_by": "luma",
+  "name": "Ray 2",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": [
+      "lumaai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 0.4,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "editing"
+  ],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2025-01-15",
+    "knowledge_cutoff": null,
+    "description": "Ray2 is a large–scale video generative model capable of creating realistic visuals with natural, coherent motion. It has strong understanding of text instructions and can take image and video as input.",
+    "docs": "https://lumalabs.ai/ray2",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "ray-3.2"
+      ],
+      "source": "https://docs.agents.lumalabs.ai/guides/videos/migration/"
+    }
+  },
+  "providers": [
+    {
+      "id": "luma",
+      "model": "ray-2",
+      "base_url": "https://api.lumalabs.ai",
+      "endpoints": {
+        "video": "POST /dream-machine/v1/generations/video"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Ray2 是一款大规模视频生成模型，能够创造具有自然、连贯运动的逼真画面。它对文本指令有很强的理解能力，并可接受图像和视频作为输入。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Luma Ray2",
+      "url": "https://lumalabs.ai/ray2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video Generation | Luma APIs",
+      "url": "https://docs.lumalabs.ai/docs/video-generation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create a generation | Luma Dream Machine API Reference",
+      "url": "https://docs.lumalabs.ai/reference/creategeneration",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Modify Video | Luma APIs",
+      "url": "https://docs.lumalabs.ai/docs/modify-video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video Generation（Python SDK：lumaai）| Luma APIs",
+      "url": "https://docs.lumalabs.ai/docs/python-video-generation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Luma API Pricing（按每百万像素 0.0064 美元计费；16:9、540p、5 秒约 0.40 美元/条；原网址 https://lumalabs.ai/api/pricing）",
+      "url": "https://web.archive.org/web/20260219004826/https://lumalabs.ai/api/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Ray2 | Luma Changelog",
+      "url": "https://lumalabs.ai/changelog/introducing-ray2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Migrate legacy Ray models | Luma Agents（Ray 3、Ray 2、Ray 2 Flash 等列为 retiring models，迁移到 ray-3.2；停用日以各账户收到的通知为准）",
+      "url": "https://docs.agents.lumalabs.ai/guides/videos/migration/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

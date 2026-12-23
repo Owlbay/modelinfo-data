@@ -1,0 +1,96 @@
+{
+  "id": "meshy-n1",
+  "object": "model",
+  "created": 1793577600,
+  "owned_by": "meshy",
+  "name": "Meshy N1",
+  "category": "3d",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image",
+      "3d"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-02",
+    "knowledge_cutoff": null,
+    "description": "Meshy's first native texturing model generates texture directly in 3D, with no projection seams. It scores 77% on the new Texture Cleanliness benchmark versus 47-59% for Hi3D, Tripo and Rodin, and is the fastest texturer tested at a 14 s median.",
+    "docs": "https://www.meshy.ai/blog/meshy-n1-texture",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "meshy",
+      "model": "meshy-n1",
+      "base_url": "https://api.meshy.ai",
+      "endpoints": {
+        "3d": "POST /openapi/v2/retexture"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Meshy 首个原生贴图模型，直接在 3D 中生成贴图，没有投影接缝。它在新的 Texture Cleanliness（贴图洁净度）基准上得分 77%，而 Hi3D、Tripo 和 Rodin 为 47-59%；它也是受测贴图模型中最快的，中位耗时 14 秒。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Meshy N1: Cleanest and Fastest Texturing",
+      "url": "https://www.meshy.ai/blog/meshy-n1-texture",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Meshy llms.txt（官网产品与博客说明）",
+      "url": "https://www.meshy.ai/llms.txt",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models (API v2) | Meshy Docs",
+      "url": "https://docs.meshy.ai/en/api/v2/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Retexture API (v2) | Meshy Docs",
+      "url": "https://docs.meshy.ai/en/api/v2/retexture",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Meshy Docs",
+      "url": "https://docs.meshy.ai/en/api/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deprecations | Meshy Docs",
+      "url": "https://docs.meshy.ai/en/api/deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Meshy Docs（按积分计费，未公布积分单价）",
+      "url": "https://docs.meshy.ai/en/api/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

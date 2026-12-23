@@ -1,0 +1,97 @@
+{
+  "id": "topaz-wonder-2",
+  "object": "model",
+  "created": 1768867200,
+  "owned_by": "topaz",
+  "name": "Wonder 2",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2026-01-20",
+    "knowledge_cutoff": null,
+    "description": "Wonder 2 is the second-generation Wonder model and the most advanced realism-focused image enhancement model in the family. It is designed to handle extremely challenging, low-resolution images and produce outputs that look clean, natural, and professional.\nWonder 2 restores sharper, more natural detail across the image, resolving plasticky or airbrushed artifacts to produce clean, realistic results. It recovers skin texture, facial features, hair, fabric, and environmental detail while minimizing artifacts and avoiding unnecessary changes to the source during upscaling.",
+    "docs": "https://developer.topazlabs.com/image-models/upscaling-and-enhancement/generative/wonder-2",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-10-29",
+      "replacement": [
+        "topaz-wonder-3.5"
+      ],
+      "source": "https://developer.topazlabs.com/resources/model-deprecations"
+    }
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "Wonder 2",
+      "base_url": "https://api.topazlabs.com/image/v1",
+      "endpoints": {
+        "images": "POST /enhance-gen/async"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Wonder 2 是第二代 Wonder 模型，也是该系列中最先进的、注重真实感的图像增强模型。它专为处理极具挑战性的低分辨率图像而设计，输出的画面干净、自然、专业。\nWonder 2 能在整幅图像中恢复更锐利、更自然的细节，消除塑料感或过度磨皮的伪影，得到干净、真实的结果。它可恢复皮肤纹理、面部特征、头发、织物和环境细节，同时在放大过程中尽量减少伪影，并避免对源图像做不必要的改动。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Wonder 2 | Developer Documentation",
+      "url": "https://developer.topazlabs.com/image-models/upscaling-and-enhancement/generative/wonder-2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/image",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Topaz Labs | Updates",
+      "url": "https://www.topazlabs.com/updates",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Topaz Labs | Fidelity Update",
+      "url": "https://www.topazlabs.com/updates/fidelity",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

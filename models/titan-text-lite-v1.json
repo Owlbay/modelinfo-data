@@ -1,0 +1,141 @@
+{
+  "id": "titan-text-lite-v1",
+  "object": "model",
+  "created": 1701216000,
+  "owned_by": "amazon",
+  "name": "Amazon Titan Text G1 - Lite",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat",
+      "completions"
+    ],
+    "sdk": [
+      "@aws-sdk/client-bedrock-runtime"
+    ]
+  },
+  "limits": {
+    "context": 4096,
+    "input": null,
+    "output": 4096
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.15,
+      "output": 0.2,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "fine_tuning"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2023-11-29",
+    "knowledge_cutoff": null,
+    "description": "Amazon Titan Text G1 - Lite is a light weight efficient model, ideal for fine-tuning of English-language tasks, including like summarizations and copy writing, where customers want a smaller, more cost-effective model that is also highly customizable.",
+    "docs": "https://web.archive.org/web/20250219100112/https://docs.aws.amazon.com/bedrock/latest/userguide/titan-text-models.html",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2025-01-31",
+      "shutdown_date": "2025-08-15",
+      "replacement": [
+        "nova-lite"
+      ],
+      "source": "https://web.archive.org/web/20251129123040/https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle.html"
+    }
+  },
+  "providers": [
+    {
+      "id": "amazon-bedrock",
+      "model": "amazon.titan-text-lite-v1",
+      "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com",
+      "endpoints": {
+        "chat": "POST /model/{modelId}/converse",
+        "completions": "POST /model/{modelId}/invoke"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "amazon.titan-text-lite-v1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Amazon Titan Text G1 - Lite 是一款轻量高效的模型，非常适合针对英语任务（包括摘要和文案撰写等）进行微调，面向希望使用更小、更具成本效益且高度可定制的模型的客户。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Amazon Titan Text models - Amazon Bedrock（原网址 https://docs.aws.amazon.com/bedrock/latest/userguide/titan-text-models.html）",
+      "url": "https://web.archive.org/web/20250219100112/https://docs.aws.amazon.com/bedrock/latest/userguide/titan-text-models.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Additional resources: AWS Foundation Model Catalog - Amazon Nova User Guide",
+      "url": "https://docs.aws.amazon.com/nova/latest/userguide/additional-resources.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Amazon Titan Text models (request parameters, maxTokenCount limits) - Amazon Bedrock",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-parameters-titan-text.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Amazon Titan Image Generator, Multimodal Embeddings, and Text models are now available in Amazon Bedrock | AWS News Blog",
+      "url": "https://aws.amazon.com/blogs/aws/amazon-titan-image-generator-multimodal-embeddings-and-text-models-are-now-available-in-amazon-bedrock/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Amazon Bedrock Pricing",
+      "url": "https://aws.amazon.com/bedrock/pricing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Model lifecycle - Amazon Bedrock（原网址 https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle.html）",
+      "url": "https://web.archive.org/web/20251129123040/https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "InvokeModel - Amazon Bedrock API Reference (POST /model/{modelId}/invoke)",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/APIReference/API_runtime_InvokeModel.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SDK support — @aws-sdk/client-bedrock-runtime (api.sdk only)",
+      "url": "https://docs.aws.amazon.com/AWSJavaScriptSDK/v3/latest/client/bedrock-runtime/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Supported models and model features (Converse API) - Amazon Bedrock（原网址 https://docs.aws.amazon.com/bedrock/latest/userguide/conversation-inference-supported-models-features.html）",
+      "url": "https://web.archive.org/web/20250117195726/https://docs.aws.amazon.com/bedrock/latest/userguide/conversation-inference-supported-models-features.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Converse - Amazon Bedrock API Reference (POST /model/{modelId}/converse)",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/APIReference/API_runtime_Converse.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Prepare data for fine-tuning your models - Amazon Bedrock",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-customization-prepare.html",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

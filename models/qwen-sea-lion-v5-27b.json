@@ -1,0 +1,94 @@
+{
+  "id": "qwen-sea-lion-v5-27b",
+  "object": "model",
+  "created": 1794960000,
+  "owned_by": "aisingapore",
+  "name": "Qwen-SEA-LION-v5-27B",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 262144,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "medium",
+      "xhigh"
+    ]
+  },
+  "prices": [],
+  "features": [
+    "tools"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-18",
+    "knowledge_cutoff": null,
+    "description": "Qwen-SEA-LION-v5-27B is based on Qwen/Qwen3.8-27B, the Qwen team's post-trained 27B model in the Qwen3.8 family. Qwen3.8-27B is a multimodal model with 27B parameters. It takes text, image and video input, generates text output, and has a 262,144-token context window.\nFrom Qwen/Qwen3.8-27B, Qwen-SEA-LION-v5-27B inherits:\n- Thinking mode by default, with per-request control: turn it off, tune reasoning depth with `reasoning_effort`, and keep earlier reasoning in context with `preserve_thinking` (also on by default)\n- Comprehensive improvements across coding, professional work, research and long-horizon agentic tasks\n- Stronger autonomous planning and better handling of environment feedback, for more reliable end-to-end task completion\n- Broader support for popular harnesses and development tools, for easier integration into existing stacks\n- Native image and video understanding, from STEM diagrams and documents to hour-scale videos\n- Native multi-token prediction (MTP) for faster inference with speculative decoding\n- A native context of 262,144 tokens, extensible to about 1M tokens with YaRN",
+    "docs": "https://docs.sea-lion.ai/models/sea-lion-v5/qwen-sea-lion-v5",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "aisingapore",
+      "model": "aisingapore/Qwen-SEA-LION-v5-27B",
+      "base_url": "https://api.sea-lion.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": "chat_template_kwargs.enable_thinking"
+    }
+  ],
+  "aliases": [
+    "aisingapore/Qwen-SEA-LION-v5-27B"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Qwen-SEA-LION-v5-27B 基于 Qwen/Qwen3.8-27B，即 Qwen 团队 Qwen3.8 系列中经过后训练的 27B 模型。Qwen3.8-27B 是拥有 270 亿参数的多模态模型，接受文本、图像和视频输入，生成文本输出，上下文窗口为 262,144 tokens。\nQwen-SEA-LION-v5-27B 从 Qwen/Qwen3.8-27B 继承了：\n- 默认开启思考模式，并可按请求控制：可关闭思考、用 `reasoning_effort` 调节推理深度，并用 `preserve_thinking` 将先前的推理保留在上下文中（同样默认开启）\n- 在编程、专业工作、研究和长周期智能体任务上的全面改进\n- 更强的自主规划能力，以及对环境反馈更好的处理，端到端任务完成更可靠\n- 更广泛地支持流行的运行框架和开发工具，更易集成到现有技术栈\n- 原生图像与视频理解，涵盖 STEM 图表、文档直至数小时的视频\n- 原生多 token 预测（MTP），配合推测解码加快推理\n- 原生上下文为 262,144 tokens，使用 YaRN 可扩展至约 1M tokens"
+    }
+  },
+  "sources": [
+    {
+      "title": "Qwen-SEA-LION-v5 | SEA-LION Documentation",
+      "url": "https://docs.sea-lion.ai/models/sea-lion-v5/qwen-sea-lion-v5",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SEA-LION API | SEA-LION Documentation",
+      "url": "https://docs.sea-lion.ai/guides/inferencing/api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Announcing SEA-LION v5: Our Largest Model & Frontier Level Performance – and Open! | SEA-LION",
+      "url": "https://sea-lion.ai/blog/announcing-sea-lion-v5-our-largest-model-frontier-level-performance-and-open/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Hugging Face aisingapore/Qwen-SEA-LION-v5-27B chat_template.jinja (official org)",
+      "url": "https://huggingface.co/aisingapore/Qwen-SEA-LION-v5-27B/blob/main/chat_template.jinja",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

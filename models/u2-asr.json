@@ -1,0 +1,113 @@
+{
+  "id": "u2-asr",
+  "object": "model",
+  "created": 1778630400,
+  "owned_by": "unisound",
+  "name": "U2-ASR",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "hour",
+      "input": 1,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "diarization",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-05-13",
+    "knowledge_cutoff": null,
+    "description": "U2-ASR 是云知声自研的通用语音识别大模型，融合上下文理解与领域词汇增强，将识别范式由逐字转写拓展至语义级理解。模型覆盖 24 种语种与上百种方言及地方口音，输入端支持一句话识别、实时流式转写与长音频异步转写，输出端提供说话人分离、时间戳标注、智能断句与标点预测，转写结果以规整化文本直接对接字幕、质检、检索、归档等下游环节。",
+    "docs": "https://maas.unisound.com/models/asr",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "unisound",
+      "model": "u2-asr",
+      "base_url": "https://maas-api.unisound.com",
+      "endpoints": {
+        "audio": "POST /v1/audio/asr/tasks"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "unisound",
+      "model": "u2-asr",
+      "base_url": "wss://maas-api.unisound.com",
+      "endpoints": {
+        "realtime": "WS /v2/audio/asr/realtime"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "U2-ASR is a general-purpose speech recognition large model developed in-house by Unisound. It combines contextual understanding with domain vocabulary enhancement, extending the recognition paradigm from word-by-word transcription to semantic-level understanding. The model covers 24 languages and over a hundred dialects and regional accents. On the input side it supports single-utterance recognition, real-time streaming transcription, and asynchronous transcription of long audio; on the output side it provides speaker diarization, timestamp annotation, intelligent sentence segmentation, and punctuation prediction. The transcripts are normalized text that connects directly to downstream steps such as subtitling, quality inspection, retrieval, and archiving."
+    }
+  },
+  "sources": [
+    {
+      "title": "U2-ASR 语音识别 | 云知声 Token Hub 模型介绍",
+      "url": "https://maas.unisound.com/models/asr",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型发布 | 云知声MaaS 文档中心（发布日期）",
+      "url": "https://maas.unisound.com/docs/release",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "U2-ASR | 云知声模型广场",
+      "url": "https://maas.unisound.com/model-hub/u2-asr",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型价格（按量计费）| 云知声MaaS 文档中心",
+      "url": "https://maas.unisound.com/docs/price/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "创建异步语音转写任务 | 云知声Maas平台 API 参考",
+      "url": "https://maas.unisound.com/docs/api/transcribe/start",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "实时语音转写 | 云知声Maas平台 API 参考（WebSocket）",
+      "url": "https://maas.unisound.com/docs/api/transcribe/realtime",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "async_flash_v1.5",
+  "object": "model",
+  "created": null,
+  "owned_by": "async",
+  "name": "Async Flash v1.5",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "hour",
+      "input": null,
+      "output": 0.5,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "voice_cloning",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "A latency-optimized streaming TTS model with strong built-in handling of non-standard text such as dates, currencies, numbers, and abbreviations.",
+    "docs": "https://docs.async.com/models-2161359m0",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "async",
+      "model": "async_flash_v1.5",
+      "base_url": "https://api.async.com",
+      "endpoints": {
+        "audio": "POST /text_to_speech"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "async",
+      "model": "async_flash_v1.5",
+      "base_url": "wss://api.async.com",
+      "endpoints": {
+        "realtime": "WS /text_to_speech/websocket/ws"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "针对延迟优化的流式 TTS 模型，内置强大的非标准文本处理能力，如日期、货币、数字和缩写。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models | Async Voice API Docs",
+      "url": "https://docs.async.com/models-2161359m0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Billing & Pricing | Async Voice API Docs",
+      "url": "https://docs.async.com/billing-pricing-2243956m0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Getting Started with the Async Voice API（API 地址）| Async Voice API Docs",
+      "url": "https://docs.async.com/getting-started-with-the-async-voice-api-990331m0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text to Speech | Async Voice API Docs",
+      "url": "https://docs.async.com/text-to-speech-18760785e0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text to Speech (Stream) | Async Voice API Docs",
+      "url": "https://docs.async.com/text-to-speech-stream-16699696e0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text to Speech with Word Timestamps | Async Voice API Docs",
+      "url": "https://docs.async.com/text-to-speech-with-word-timestamps-18761064e0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text to Speech (WebSocket) | Async Voice API Docs",
+      "url": "https://docs.async.com/text-to-speech-websocket-3477526w0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Clone Voice | Async Voice API Docs",
+      "url": "https://docs.async.com/clone-voice-16699697e0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Welcome to Async Voice API",
+      "url": "https://docs.async.com/welcome-to-async-voice-api-990330m0",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

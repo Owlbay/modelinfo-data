@@ -1,0 +1,120 @@
+{
+  "id": "gigachat-embeddings",
+  "object": "model",
+  "created": null,
+  "owned_by": "sber",
+  "name": "Embeddings",
+  "category": "embedding",
+  "api": {
+    "types": [
+      "embeddings",
+      "batch"
+    ],
+    "sdk": [
+      "gigachat",
+      "langchain-gigachat",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 512,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "RUB",
+      "unit": "1M_tokens",
+      "input": 14,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "batch"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Базовая модель для векторного представления текстов",
+    "docs": "https://developers.sber.ru/docs/ru/gigachat/models/embeddings",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "sber",
+      "model": "Embeddings",
+      "base_url": "https://api.giga.chat/v1",
+      "endpoints": {
+        "embeddings": "POST /embeddings",
+        "batch": "POST /batches"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "用于文本向量表示的基础模型"
+    },
+    "en": {
+      "description": "Base model for vector representation of texts"
+    }
+  },
+  "sources": [
+    {
+      "title": "Embeddings | Документация для разработчиков",
+      "url": "https://developers.sber.ru/docs/ru/gigachat/models/embeddings",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Модели GigaChat | Документация для разработчиков",
+      "url": "https://developers.sber.ru/docs/ru/gigachat/models/main",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Векторное представление текста | Документация для разработчиков",
+      "url": "https://developers.sber.ru/docs/ru/gigachat/guides/embeddings",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Создать эмбеддинг (POST /v1/embeddings) | Документация для разработчиков",
+      "url": "https://developers.sber.ru/docs/ru/gigachat/api/reference/rest/post-embeddings",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Тарифы GigaChat API для юрлиц | Документация для разработчиков",
+      "url": "https://developers.sber.ru/docs/ru/gigachat/tariffs/legal-tariffs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Обработка задач в пакетном режиме | Документация для разработчиков",
+      "url": "https://developers.sber.ru/docs/ru/gigachat/guides/batches",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Пакет запросов (POST /v1/batches) | Документация для разработчиков",
+      "url": "https://developers.sber.ru/docs/ru/gigachat/api/reference/rest/post-batches",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Совместимость с OpenAI | Документация для разработчиков",
+      "url": "https://developers.sber.ru/docs/ru/gigachat/guides/compatible-openai",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "topaz-image-hdr",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Image HDR",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Image HDR automatically transforms standard dynamic range (SDR) images into HDR images with brighter highlights, expanded dynamic range, and more lifelike contrast. Designed for modern HDR-capable displays, the model enhances the visual impact of everyday photos without changing their original content.\nUsing AI, Image HDR predicts how an SDR photograph would appear in HDR and generates a gain map to expand its dynamic range. Unlike traditional image adjustments, this non-destructive approach preserves the original photograph while adding HDR information for greater brightness and tonal depth. The entire process is automatic, with no parameters or manual adjustments.",
+    "docs": "https://developer.topazlabs.com/image-models/color-and-lighting/image-hdr",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "ImageHDR",
+      "base_url": "https://api.topazlabs.com/image/v1",
+      "endpoints": {
+        "images": "POST /lighting/async"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Image HDR 可自动将标准动态范围（SDR）图像转换为 HDR 图像，带来更明亮的高光、更宽的动态范围和更逼真的对比度。该模型专为支持 HDR 的现代显示设备设计，在不改变原始内容的情况下增强日常照片的视觉冲击力。\nImage HDR 利用 AI 预测 SDR 照片在 HDR 下的样子，并生成增益图来扩展其动态范围。与传统的图像调整不同，这种非破坏性的方法会保留原始照片，同时添加 HDR 信息，以获得更高的亮度和更丰富的影调层次。整个过程自动完成，没有参数，也无需手动调整。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Image HDR | Developer Documentation",
+      "url": "https://developer.topazlabs.com/image-models/color-and-lighting/image-hdr",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/image",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

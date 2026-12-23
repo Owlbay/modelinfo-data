@@ -1,0 +1,85 @@
+{
+  "id": "hy-3d-texture-3.6-flash",
+  "object": "model",
+  "created": null,
+  "owned_by": "tencent",
+  "name": "Hy3D Texture 3.6 flash",
+  "category": "3d",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image",
+      "3d"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 1.8,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "支持根据输入的3D 几何模型结合参考图片，快速生成纹理贴图，兼顾纹理细节、材质质感及视觉表现，适用于对贴图生成效率有较高要求的应用场景。",
+    "docs": "https://cloud.tencent.com/document/product/1823/142352",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tencent",
+      "model": "hy-3d-texture-3.6-flash",
+      "base_url": "https://tokenhub.tencentmaas.com",
+      "endpoints": {
+        "3d": "POST /v1/api/3d/submit"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Quickly generates texture maps from an input 3D geometry model combined with reference images, balancing texture detail, material feel and visual expressiveness; suited to application scenarios with high requirements for texture generation efficiency."
+    }
+  },
+  "sources": [
+    {
+      "title": "大模型服务平台 TokenHub Hy3D Texture 3.6 flash 调用指南",
+      "url": "https://cloud.tencent.com/document/product/1823/142352",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "大模型服务平台 TokenHub 模型列表",
+      "url": "https://cloud.tencent.com/document/product/1823/130051",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "大模型服务平台 TokenHub 模型价格",
+      "url": "https://cloud.tencent.com/document/product/1823/130055",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

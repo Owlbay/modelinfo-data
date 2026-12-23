@@ -1,0 +1,94 @@
+{
+  "id": "velma-2-ai-music-detection-batch",
+  "object": "model",
+  "created": 1782259200,
+  "owned_by": "modulate",
+  "name": "AI Music Detection Batch",
+  "category": "moderation",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "hour",
+      "input": 0.07,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-06-24",
+    "knowledge_cutoff": null,
+    "description": "Detect AI-generated music in an audio file. Returns a clip-level verdict plus a per-window breakdown of vocal and instrumental AI content.",
+    "docs": "https://docs.modulate.ai/api-reference/ai-music-detection/batch",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "modulate",
+      "model": "velma-2-ai-music-detection-batch",
+      "base_url": "https://platform.modulate.ai",
+      "endpoints": {
+        "audio": "POST /api/velma-2-ai-music-detection-batch"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "检测音频文件中的 AI 生成音乐。返回片段级判定，以及按窗口细分的人声与器乐 AI 内容。"
+    }
+  },
+  "sources": [
+    {
+      "title": "AI Music Detection Batch - Modulate",
+      "url": "https://docs.modulate.ai/api-reference/ai-music-detection/batch",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech to Text API Pricing & Voice AI Rates | Modulate",
+      "url": "https://www.modulate.ai/api-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Modulate Launches AI Music Detection API for Platforms | Modulate",
+      "url": "https://www.modulate.ai/press-releases/modulate-launches-ai-music-detection-api-to-help-platforms-verify-ai-generated-music-at-scale",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "AI Music Detector: Spot AI-Generated Music by API | Modulate",
+      "url": "https://www.modulate.ai/blog/how-to-detect-ai-generated-music-modulate-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FAQ - Modulate",
+      "url": "https://docs.modulate.ai/faq",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

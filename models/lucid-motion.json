@@ -1,0 +1,76 @@
+{
+  "id": "lucid-motion",
+  "object": "model",
+  "created": null,
+  "owned_by": "leonardo",
+  "name": "Lucid Motion",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "3d"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "editing"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Lucid Motion turns a written brief into a 5 to 30 second motion graphics video at 30 fps: animated text, shapes and 3D. It can show your own images, video clips, songs and 3D models. It makes only what the brief spells out, so write every scene, on-screen word and timing in the prompt.\nBeta. Lucid Motion is in beta. Its output and options may change.",
+    "docs": "https://docs.leonardo.ai/docs/lucid-motion",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "leonardo",
+      "model": "leonardo/lucid-motion",
+      "base_url": "https://cloud.leonardo.ai",
+      "endpoints": {
+        "video": "POST /api/rest/v2/generations"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Lucid Motion 可将一份文字简报转化为 5 到 30 秒、30 fps 的动态图形视频，包含动画文字、形状和 3D。它可以展示你自己的图像、视频片段、歌曲和 3D 模型。它只制作简报中明确写出的内容，因此请在提示词中写明每个场景、屏幕上的每个文字和时间安排。\nBeta。Lucid Motion 处于 Beta 阶段，其输出和选项可能会变化。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Lucid Motion | Leonardo.Ai API Docs",
+      "url": "https://docs.leonardo.ai/docs/lucid-motion",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create Async Generation | Leonardo.Ai API Reference v2",
+      "url": "https://docs.leonardo.ai/reference/creategeneration",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

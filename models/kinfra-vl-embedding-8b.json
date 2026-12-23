@@ -1,0 +1,154 @@
+{
+  "id": "kinfra-vl-embedding-8b",
+  "object": "model",
+  "created": 1783296000,
+  "owned_by": "tencent",
+  "name": "Kinfra-VL-Embedding-8b",
+  "category": "embedding",
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 32768,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.084,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 0.6,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "price_details": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "amount": 0.084,
+      "charge": "input",
+      "modality": "text",
+      "billing_granularity": "token"
+    },
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "amount": 0.126,
+      "charge": "input",
+      "modality": "image",
+      "billing_granularity": "token"
+    },
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "amount": 0.252,
+      "charge": "input",
+      "modality": "video",
+      "billing_granularity": "token"
+    },
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "amount": 0.6,
+      "charge": "input",
+      "modality": "text",
+      "billing_granularity": "token"
+    },
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "amount": 0.9,
+      "charge": "input",
+      "modality": "image",
+      "billing_granularity": "token"
+    },
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "amount": 1.8,
+      "charge": "input",
+      "modality": "video",
+      "billing_granularity": "token"
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-07-06",
+    "knowledge_cutoff": null,
+    "description": "高精度多模态向量模型，支持文本、图片、视频输入，适合高精度多模态检索、精度优先场景。",
+    "docs": "https://cloud.tencent.com/document/product/1823/133515",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tencent",
+      "model": "kinfra-vl-embedding-8b",
+      "base_url": "https://tokenhub.tencentmaas.com/v1",
+      "endpoints": {
+        "embeddings": "POST /embeddings/multimodal"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "A high-precision multimodal embedding model that supports text, image and video input, suitable for high-precision multimodal retrieval and scenarios that prioritize precision."
+    }
+  },
+  "sources": [
+    {
+      "title": "向量模型 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/133515",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型列表 | 腾讯云 TokenHub（向量模型：Kinfra-VL-Embedding-8b，输出维度 4096，上下文窗口 32k）",
+      "url": "https://cloud.tencent.com/document/product/1823/130051",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型价格 | 腾讯云 TokenHub（Kinfra-VL-Embedding-8b：文本输入 0.6、图片输入 0.9、视频输入 1.8 元/百万 tokens）",
+      "url": "https://cloud.tencent.com/document/product/1823/130055",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Model pricing | Tencent Cloud TokenHub（原网址 https://www.tencentcloud.com/document/product/1300/78937，页面更新于 2026-12-21）",
+      "url": "https://web.archive.org/web/20261222014936/https://www.tencentcloud.com/document/product/1300/78937",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "产品动态 | 腾讯云 TokenHub（2026-07-06 新增文本及多模态 embedding 模型）",
+      "url": "https://cloud.tencent.com/document/product/1823/130675",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

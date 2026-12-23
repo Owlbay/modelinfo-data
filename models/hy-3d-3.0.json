@@ -1,0 +1,108 @@
+{
+  "id": "hy-3d-3.0",
+  "object": "model",
+  "created": 1757980800,
+  "owned_by": "tencent",
+  "name": "Hy3D 3.0",
+  "category": "3d",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 1.8,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2025-09-16",
+    "knowledge_cutoff": null,
+    "description": "混元生3d 接口，基于混元大模型，根据输入的文本描述/图片智能生成3d。",
+    "docs": "https://cloud.tencent.com/document/product/1823/137181",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-12-11",
+      "shutdown_date": "2027-01-04",
+      "replacement": [
+        "hy-3d-3.6"
+      ],
+      "source": "https://cloud.tencent.com/announce/detail/2617"
+    }
+  },
+  "providers": [
+    {
+      "id": "tencent",
+      "model": "hy-3d-3.0",
+      "base_url": "https://tokenhub.tencentmaas.com",
+      "endpoints": {
+        "3d": "POST /v1/api/3d/submit"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Hunyuan 3D generation API, based on the Hunyuan large model, which intelligently generates 3D from input text descriptions/images."
+    }
+  },
+  "sources": [
+    {
+      "title": "Hy3D 3.1/3.0 调用指南 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/137181",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型列表 | 腾讯云 TokenHub（3D 生成：Hy3D 3.0，调用参数 hy-3d-3.0）",
+      "url": "https://cloud.tencent.com/document/product/1823/130051",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型价格 | 腾讯云 TokenHub（Hy3D 3.0：15～60 积分/次，最低档 Geometry 白模 15 积分，默认 Normal 20 积分；1 积分对应 0.12 元）",
+      "url": "https://cloud.tencent.com/document/product/1823/130055",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "产品动态 | 腾讯混元生3D（2025-09-16 混元生3D（专业版）上线，采用 3.0 生成模型）",
+      "url": "https://cloud.tencent.com/document/product/1804/120694",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "【大模型服务平台 TokenHub】关于 Hy3D 旧版接口下线的通知（北京时间 2027-01-04 00:00 下线）",
+      "url": "https://cloud.tencent.com/announce/detail/2617",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "产品公告 | 腾讯云 TokenHub（Hy3D 旧版接口下线通知发布于 2026-12-11）",
+      "url": "https://cloud.tencent.com/document/product/1823/130758",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "nemoguard-jailbreak-detect",
+  "object": "model",
+  "created": 1736985600,
+  "owned_by": "nvidia",
+  "name": "NemoGuard JailbreakDetect",
+  "category": "moderation",
+  "api": {
+    "types": [
+      "moderation"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2025-01-16",
+    "knowledge_cutoff": null,
+    "description": "This open Nemotron safety model, NemoGuard JailbreakDetect, was developed to detect attempts to jailbreak large language models.\nThis model is ready for commercial use.\n\nThis model is supported in the open NVIDIA NeMo Guardrails library, designed to simplify scalable AI guardrail orchestration for safeguarding agentic AI applications.",
+    "docs": "https://build.nvidia.com/nvidia/nemoguard-jailbreak-detect",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/nemoguard-jailbreak-detect",
+      "base_url": "https://ai.api.nvidia.com",
+      "endpoints": {
+        "moderation": "POST /v1/security/nvidia/nemoguard-jailbreak-detect"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/nemoguard-jailbreak-detect"
+  ],
+  "translations": {
+    "zh": {
+      "description": "这款开放的 Nemotron 安全模型 NemoGuard JailbreakDetect 旨在检测对大语言模型的越狱尝试。\n该模型可用于商业用途。\n\n该模型在开放的 NVIDIA NeMo Guardrails 库中受支持，该库旨在简化可扩展的 AI 护栏编排，以保护智能体 AI 应用。"
+    }
+  },
+  "sources": [
+    {
+      "title": "nemoguard-jailbreak-detect Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/nemoguard-jailbreak-detect",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Reference | nemoguard-jailbreak-detect Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/nemoguard-jailbreak-detect/apireference",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "nvidia / nemoguard-jailbreak-detect | NVIDIA NIM API Reference",
+      "url": "https://docs.api.nvidia.com/nim/reference/nvidia-nemoguard-jailbreak-detect",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Classify text for jailbreak attempt. | NVIDIA NIM API Reference",
+      "url": "https://docs.api.nvidia.com/nim/reference/nvidia-nemoguard-jailbreak-detect-infer",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "NVIDIA Releases NIM Microservices to Safeguard Applications for Agentic AI | NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/nemo-guardrails-nim-microservices/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

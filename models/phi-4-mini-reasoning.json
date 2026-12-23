@@ -1,0 +1,120 @@
+{
+  "id": "phi-4-mini-reasoning",
+  "object": "model",
+  "created": 1745971200,
+  "owned_by": "microsoft",
+  "name": "Phi-4-mini-reasoning",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 128000,
+    "input": 128000,
+    "output": 128000
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.075,
+      "output": 0.3,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2025-04-30",
+    "knowledge_cutoff": "2025-02",
+    "description": "Built on synthetic and high-quality math datasets, the model leverages advanced fine-tuning techniques such as supervised fine-tuning and preference modeling to enhance reasoning capabilities. Its training incorporates safety and alignment protocols, ensuring robust and reliable performance across supported use cases.",
+    "docs": "https://ai.azure.com/catalog/models/Phi-4-mini-reasoning",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2027-01-17",
+      "replacement": [
+        "microsoft--phi-4 (Foundry Managed Compute)"
+      ],
+      "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
+    }
+  },
+  "providers": [
+    {
+      "id": "microsoft",
+      "model": "Phi-4-mini-reasoning",
+      "base_url": "https://<resource>.openai.azure.com/openai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "Phi-4-mini-reasoning"
+  ],
+  "translations": {
+    "zh": {
+      "description": "该模型基于合成数据和高质量数学数据集构建，利用监督微调和偏好建模等先进微调技术来增强推理能力。其训练纳入了安全与对齐规程，确保在受支持的用例中具备稳健可靠的表现。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Phi-4-mini-reasoning — Microsoft Foundry Model Catalog",
+      "url": "https://ai.azure.com/catalog/models/Phi-4-mini-reasoning",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "One year of Phi: Small language models making big leaps in AI (2025-04-30, Phi-4-mini-reasoning on Azure AI Foundry) | Microsoft Azure Blog",
+      "url": "https://azure.microsoft.com/en-us/blog/one-year-of-phi-small-language-models-making-big-leaps-in-ai/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Foundry Models from partners and community (Microsoft) | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-from-partners",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Endpoints for Microsoft Foundry Models | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/endpoints",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Foundry Models pricing — Microsoft | Microsoft Azure",
+      "url": "https://azure.microsoft.com/en-us/pricing/details/ai-foundry-models/microsoft/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Azure Retail Prices API（Azure Phi Models）| Microsoft",
+      "url": "https://prices.azure.com/api/retail/prices?$filter=productName%20eq%20%27Azure%20Phi%20Models%27",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model retirement schedule - Microsoft Foundry | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "microsoft/Phi-4-mini-reasoning model card | Hugging Face",
+      "url": "https://huggingface.co/microsoft/Phi-4-mini-reasoning",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

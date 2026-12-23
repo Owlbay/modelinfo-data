@@ -1,0 +1,121 @@
+{
+  "id": "maximo-pandora-3.9-nano",
+  "object": "model",
+  "created": 1788825600,
+  "owned_by": "maximo",
+  "name": "Maximo Pandora 3.9 Nano",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "chat",
+      "responses"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 1000000,
+    "input": null,
+    "output": 128000
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.15,
+      "output": 0.5,
+      "cache_read": 0.01,
+      "cache_write": 0.15
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-09-08",
+    "knowledge_cutoff": null,
+    "description": "Maximo Pandora 3.9 Nano is a fast, cost-efficient model for everyday chat, coding, reasoning, visual understanding, document work, and high-volume workloads. It supports the complete Low, Medium, High, XHigh, and Max reasoning range with text and image input and text output. Pricing is $0.15/M input and $0.50/M output with cached input at $0.01/M tokens.",
+    "docs": "https://maximoai.co/platform/models/maximo-pandora-3.9-nano",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "maximo",
+      "model": "maximo-pandora-3.9-nano",
+      "base_url": "https://api.maximoai.co",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "responses": "POST /v1/responses"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "responses": null
+      }
+    }
+  ],
+  "aliases": [
+    "maximo-pandora-3.9-nano-1201"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Maximo Pandora 3.9 Nano 是一款快速、高性价比的模型，适用于日常聊天、编程、推理、视觉理解、文档工作和大批量工作负载。它支持完整的 Low、Medium、High、XHigh 和 Max 推理档位，接受文本与图像输入，输出文本。价格为每百万输入 Token $0.15、每百万输出 Token $0.50，缓存输入为每百万 Token $0.01。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Maximo Pandora 3.9 Nano (maximo-pandora-3.9-nano) Pricing & Specs（简介、价格、规格、端点）| Maximo AI API Platform",
+      "url": "https://maximoai.co/platform/models/maximo-pandora-3.9-nano",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models & Token Pricing | Maximo AI API Platform（价格、上下文、最大输出；缓存写入按输入价计费）",
+      "url": "https://maximoai.co/platform/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Documentation & Developer Reference (v1)（端点、流式、工具调用、JSON 输出、提示缓存、reasoning_effort、OpenAI SDK）| Maximo AI API Platform",
+      "url": "https://maximoai.co/platform/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Maximo AI 官方模型接口 GET /v1/models（精确上下文与最大输出 Token 数、推理强度取值、输入模态）",
+      "url": "https://api.maximoai.co/v1/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "About Maximo AI（Pandora 3.9 Nano 于 2026-09-08 发布）",
+      "url": "https://maximoai.co/about",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Maximo Pandora 3.9 Nano 1201（12 月 1 日检查点，价格与 Nano 相同）| Maximo AI News",
+      "url": "https://maximoai.co/news/introducing-maximo-pandora-3-9-nano-1201",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

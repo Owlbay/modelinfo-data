@@ -1,0 +1,106 @@
+{
+  "id": "llama3.2-ffm-11b-v-32k-chat",
+  "object": "model",
+  "created": null,
+  "owned_by": "twcc",
+  "name": "Llama3.2-FFM-11B-V-32K",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 32768,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "TWD",
+      "unit": "1M_tokens",
+      "input": 10,
+      "output": 10,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Llama3.2-FFM-11B-V-32K 是以 Meta-Llama-3.2-11B-Vision 為基礎進行繁中優化的視覺語言模型，改善了原生模型在繁中表現不佳的問題，是目前唯一支援Meta-Llama3.2 繁中強化的多模態模型。Llama3.2-FFM-11B-V-32K 對於圖片中的繁中文字識別能力與理解能力表現優異，對於中文文檔 OCR 效果提升，回答問題更加精確。",
+    "docs": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/models/Llama3.2-FFM-11B-V-32K",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "twcc",
+      "model": "llama3.2-ffm-11b-v-32k-chat",
+      "base_url": "https://api-ams.twcloud.ai/api/models",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Llama3.2-FFM-11B-V-32K is a vision language model based on Meta-Llama-3.2-11B-Vision and optimized for Traditional Chinese. It addresses the native model's poor performance in Traditional Chinese and is currently the only multimodal model offering Traditional Chinese enhancement of Meta-Llama3.2. Llama3.2-FFM-11B-V-32K excels at recognizing and understanding Traditional Chinese text in images, improves OCR results on Chinese documents, and answers questions more precisely."
+    }
+  },
+  "sources": [
+    {
+      "title": "Llama3.2-FFM-11B-V-32K | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/models/Llama3.2-FFM-11B-V-32K",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "AFS 可用模型列表 | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/available-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FFM 系列模型特性與規格 | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/models/ffm-model-spec",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "視覺語言模型 API 及參數說明 | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/api-and-parameters/vision-language-model-api-and-parameters",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API 取得所需資訊及參數說明 | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/api-and-parameters/api-parameter-information",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "產品價目表 | TWAI（新台幣，未稅，每千 Token × 1000）",
+      "url": "https://docs.twcloud.ai/docs/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

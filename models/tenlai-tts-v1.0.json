@@ -1,0 +1,84 @@
+{
+  "id": "tenlai-tts-v1.0",
+  "object": "model",
+  "created": null,
+  "owned_by": "tencent",
+  "name": "Tenlai-TTS-v1",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_characters",
+      "input": 250,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "天籁语音合成，音质自然流畅，适合内容播报、有声阅读等场景。",
+    "docs": "https://cloud.tencent.com/document/product/1823/140153",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tencent",
+      "model": "tenlai-tts-v1.0",
+      "base_url": "https://tokenhub.tencentmaas.com",
+      "endpoints": {
+        "audio": "POST /v1/tenlai/ttsproxy/text_to_voice"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Tenlai speech synthesis, with natural and smooth audio quality, suitable for scenarios such as content broadcasting and audiobook reading."
+    }
+  },
+  "sources": [
+    {
+      "title": "Tenlai 同步语音合成 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/140153",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型列表 | 腾讯云 TokenHub（语音合成：Tenlai-TTS-v1，调用参数 tenlai-tts-v1.0）",
+      "url": "https://cloud.tencent.com/document/product/1823/130051",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型价格 | 腾讯云 TokenHub（Tenlai-TTS-v1：10 元/百万 tokens，250,000 tokens/每万字符，2.5 元/每万字符）",
+      "url": "https://cloud.tencent.com/document/product/1823/130055",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

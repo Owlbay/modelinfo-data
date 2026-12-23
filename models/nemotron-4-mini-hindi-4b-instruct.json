@@ -1,0 +1,90 @@
+{
+  "id": "nemotron-4-mini-hindi-4b-instruct",
+  "object": "model",
+  "created": 1729641600,
+  "owned_by": "nvidia",
+  "name": "Nemotron-4-Mini-Hindi-4B-Instruct",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 4096,
+    "input": 4096,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-10-23",
+    "knowledge_cutoff": null,
+    "description": "Nemotron-4-Mini-Hindi-4B-Instruct is a chat model for generating responses for chat application and retrieval augmented generation in Hindi. It is a aligned version of Nemotron-4-Mini-Hindi-4B-Base . It is a small language model (SLM) optimized through distillation, pruning, and quantization for speed and on-device deployment. VRAM usage has been minimized to approximately 2 GB, providing significantly faster time to first token compared to LLMs.\n\nThis model is ready for commercial use.",
+    "docs": "https://build.nvidia.com/nvidia/nemotron-4-mini-hindi-4b-instruct",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-04-15",
+      "replacement": [
+        "openai/gpt-oss-120b"
+      ],
+      "source": "https://build.nvidia.com/nvidia/nemotron-4-mini-hindi-4b-instruct"
+    }
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/nemotron-4-mini-hindi-4b-instruct",
+      "base_url": "https://integrate.api.nvidia.com",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/nemotron-4-mini-hindi-4b-instruct"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Nemotron-4-Mini-Hindi-4B-Instruct 是一款对话模型，用于为印地语的聊天应用和检索增强生成产生回复。它是 Nemotron-4-Mini-Hindi-4B-Base 的对齐版本。它是一款小语言模型（SLM），通过蒸馏、剪枝和量化针对速度和端侧部署进行了优化。显存占用已降至约 2 GB，与 LLM 相比，首个 token 的生成时间显著更快。\n\n该模型可用于商业用途。"
+    }
+  },
+  "sources": [
+    {
+      "title": "nemotron-4-mini-hindi-4b-instruct Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/nemotron-4-mini-hindi-4b-instruct",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "India Enterprises Serve Over a Billion Local Language Speakers Using LLMs Built With NVIDIA AI | NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/llms-indian-languages/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "nvidia/Nemotron-4-Mini-Hindi-4B-Instruct · Hugging Face",
+      "url": "https://huggingface.co/nvidia/Nemotron-4-Mini-Hindi-4B-Instruct",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

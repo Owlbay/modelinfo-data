@@ -1,0 +1,127 @@
+{
+  "id": "imagegeneration",
+  "object": "model",
+  "created": 1689552000,
+  "owned_by": "google",
+  "name": "Imagen for Image Generation",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": [
+      "google-cloud-aiplatform"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": 128,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.02,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "editing"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2023-07-17",
+    "knowledge_cutoff": null,
+    "description": "This model supports image generation and editing to create high quality images in seconds.\nThe editing feature supports object removal and insertion, outpainting, and product editing.",
+    "docs": "https://web.archive.org/web/20240902002959/https://cloud.google.com/vertex-ai/generative-ai/docs/learn/models",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-06-30",
+      "replacement": [
+        "gemini-2.5-flash-image"
+      ],
+      "source": "https://docs.cloud.google.com/vertex-ai/docs/release-notes"
+    }
+  },
+  "providers": [
+    {
+      "id": "vertex-ai",
+      "model": "imagegeneration@006",
+      "base_url": "https://{LOCATION}-aiplatform.googleapis.com",
+      "endpoints": {
+        "images": "POST /v1/projects/{PROJECT_ID}/locations/{LOCATION}/publishers/google/models/imagegeneration@006:predict"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "imagegeneration@006",
+    "imagegeneration@005",
+    "imagegeneration@004",
+    "imagegeneration@003",
+    "imagegeneration@002"
+  ],
+  "translations": {
+    "zh": {
+      "description": "该模型支持图像生成与编辑，可在数秒内创建高质量图像。\n编辑功能支持移除和插入对象、图像扩展以及商品编辑。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Google models | Generative AI on Vertex AI（原网址 https://cloud.google.com/vertex-ai/generative-ai/docs/learn/models）",
+      "url": "https://web.archive.org/web/20240902002959/https://cloud.google.com/vertex-ai/generative-ai/docs/learn/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model versions and lifecycle | Gemini platform",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/model-versions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Generate images（Imagen API）| Generative AI on Vertex AI（原网址 https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/imagen-api）",
+      "url": "https://web.archive.org/web/20241212102128/https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/imagen-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Vertex AI release notes",
+      "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Generative AI on Vertex AI deprecations",
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Gemini platform",
+      "url": "https://cloud.google.com/model-garden/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Model versions and lifecycle | Vertex AI（原网址 https://cloud.google.com/vertex-ai/docs/generative-ai/learn/model-versioning）",
+      "url": "https://web.archive.org/web/20230909141408/https://cloud.google.com/vertex-ai/docs/generative-ai/learn/model-versioning",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Available models | Generative AI on Vertex AI（原网址 https://cloud.google.com/vertex-ai/docs/generative-ai/learn/models）",
+      "url": "https://web.archive.org/web/20231204175215/https://cloud.google.com/vertex-ai/docs/generative-ai/learn/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

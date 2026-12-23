@@ -1,0 +1,86 @@
+{
+  "id": "velma-2-music-detection-streaming",
+  "object": "model",
+  "created": null,
+  "owned_by": "modulate",
+  "name": "Music & Speech Detection Streaming",
+  "category": "decision",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "hour",
+      "input": 0.01,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Real-time frame-level music and speech classification over WebSocket. Frames are emitted progressively as audio is streamed.\nReal-time frame-level music and speech classification over WebSocket. Frames are returned progressively as audio is streamed — no need to wait for the full file to upload before results begin arriving.",
+    "docs": "https://docs.modulate.ai/api-reference/music-detection/streaming",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "modulate",
+      "model": "velma-2-music-detection-streaming",
+      "base_url": "wss://platform.modulate.ai",
+      "endpoints": {
+        "realtime": "WS /api/velma-2-music-detection-streaming"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "通过 WebSocket 进行实时帧级音乐与语音分类。随着音频流式传入，逐步输出各帧结果。\n通过 WebSocket 进行实时帧级音乐与语音分类。随着音频流式传入，逐步返回各帧结果，无需等待整个文件上传完毕即可开始收到结果。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Music Detection Streaming - Modulate",
+      "url": "https://docs.modulate.ai/api-reference/music-detection/streaming",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech to Text API Pricing & Voice AI Rates | Modulate",
+      "url": "https://www.modulate.ai/api-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FAQ - Modulate",
+      "url": "https://docs.modulate.ai/faq",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

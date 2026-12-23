@@ -1,0 +1,113 @@
+{
+  "id": "rtzr-whisper",
+  "object": "model",
+  "created": null,
+  "owned_by": "rtzr",
+  "name": "Korean Fine-tuned Whisper",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "KRW",
+      "unit": "hour",
+      "input": 1000,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "diarization",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Fine-tuned for stronger Korean speech recognition while retaining Whisper's multilingual and language detection capabilities.\nlanguage is required. For detection/multi-lingual usage, see Language.",
+    "docs": "https://developers.rtzr.ai/docs/en/stt-file/model/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "rtzr",
+      "model": "whisper",
+      "base_url": "https://openapi.vito.ai",
+      "endpoints": {
+        "audio": "POST /v1/transcribe"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "rtzr",
+      "model": "whisper",
+      "base_url": "wss://openapi.vito.ai",
+      "endpoints": {
+        "realtime": "WS /v1/transcribe:streaming"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "经过微调以增强韩语语音识别，同时保留 Whisper 的多语言和语言检测能力。\nlanguage 为必填参数。语言检测与多语言用法见 Language。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Speech recognition models | RTZR STT OpenAPI",
+      "url": "https://developers.rtzr.ai/docs/en/stt-file/model/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "일반 STT | RTZR STT OpenAPI",
+      "url": "https://developers.rtzr.ai/docs/stt-file/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Streaming STT | RTZR STT OpenAPI",
+      "url": "https://developers.rtzr.ai/docs/en/stt-streaming/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Streaming STT - WebSocket | RTZR STT OpenAPI",
+      "url": "https://developers.rtzr.ai/docs/en/stt-streaming/websocket/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "사용 요금 | RTZR STT OpenAPI（取首档每小时 1,000 韩元，不含税）",
+      "url": "https://developers.rtzr.ai/docs/pricing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Batch STT | RTZR STT OpenAPI",
+      "url": "https://developers.rtzr.ai/docs/en/stt-file/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

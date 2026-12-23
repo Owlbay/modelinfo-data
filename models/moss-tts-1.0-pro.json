@@ -1,0 +1,103 @@
+{
+  "id": "moss-tts-1.0-pro",
+  "object": "model",
+  "created": null,
+  "owned_by": "mosi",
+  "name": "MOSS-TTS-1.0-Pro",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 65536,
+    "input": null,
+    "output": 45000
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_characters",
+      "input": 200,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "voice_cloning"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "MOSS-TTS 系列是我们的旗舰文本转语音模型，MOSS-TTS-1.0-Pro 提供高保真的音色克隆能力，能够精准复现说话人的身份特征、语气与韵律，生成自然、生动且富有表现力的语音。",
+    "docs": "https://platform.moss.cn/docs/models/moss-tts-1.0-pro",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "mosi",
+      "model": "moss-tts-1.0-pro",
+      "base_url": "https://api.mosi.cn",
+      "endpoints": {
+        "audio": "POST /v1/audio/speech"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "moss-tts-1.0-pro-2026-02-07"
+  ],
+  "translations": {
+    "en": {
+      "description": "MOSS-TTS is our flagship text-to-speech model family. MOSS-TTS-1.0-Pro delivers high-fidelity voice cloning that faithfully reproduces a speaker's identity, tone, and prosody, producing natural, vivid, and expressive speech."
+    }
+  },
+  "sources": [
+    {
+      "title": "MOSS-TTS-1.0-Pro - MOSS API",
+      "url": "https://platform.moss.cn/docs/models/moss-tts-1.0-pro",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "单人语音生成 - MOSS API",
+      "url": "https://platform.moss.cn/docs/reference/speech",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "价格 - MOSS API",
+      "url": "https://platform.moss.cn/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API 概览 - MOSS API",
+      "url": "https://platform.moss.cn/docs/reference",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型 - MOSS API",
+      "url": "https://platform.moss.cn/docs/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "MOSS-TTS-1.0-Pro - MOSS API（英文版）",
+      "url": "https://platform.moss.cn/en/docs/models/moss-tts-1.0-pro",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

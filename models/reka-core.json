@@ -1,0 +1,162 @@
+{
+  "id": "reka-core",
+  "object": "model",
+  "created": 1713139200,
+  "owned_by": "reka",
+  "name": "Reka Core",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "reka-api"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "document"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 2,
+      "output": 6,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "price_details": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "amount": 2,
+      "charge": "input",
+      "modality": "text",
+      "billing_granularity": "token"
+    },
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "amount": 6,
+      "charge": "output",
+      "modality": "text",
+      "billing_granularity": "token"
+    },
+    {
+      "currency": "USD",
+      "unit": "image",
+      "amount": 0.02,
+      "charge": "input",
+      "modality": "image",
+      "billing_granularity": "image"
+    },
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "amount": 0.08,
+      "charge": "input",
+      "modality": "video",
+      "billing_granularity": "minute"
+    },
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "amount": 0.02,
+      "charge": "input",
+      "modality": "audio",
+      "billing_granularity": "minute"
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-04-15",
+    "knowledge_cutoff": null,
+    "description": "We are excited to introduce our largest and most capable model yet, Reka Core.\nIt is a frontier-class multimodal language model on par with leading models in the industry today. Core was efficiently trained from scratch on thousands of GPUs over a period of a few months.",
+    "docs": "https://reka.ai/news/reka-core-our-frontier-class-multimodal-language-model",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "reka",
+      "model": "reka-core",
+      "base_url": "https://api.reka.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "reka-core-20240501",
+    "reka-core-20240415"
+  ],
+  "translations": {
+    "zh": {
+      "description": "我们很高兴推出迄今规模最大、能力最强的模型 Reka Core。\n它是一款前沿级多模态语言模型，与当今业界领先的模型相当。Core 在数千块 GPU 上历时数月从零开始高效训练而成。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Reka Core: Our Frontier Class Multimodal Language Model（Apr 15, 2024）",
+      "url": "https://reka.ai/news/reka-core-our-frontier-class-multimodal-language-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Guide: List Available Models - Reka API documentation（v0，模型名与快照对照）",
+      "url": "https://v0.docs.reka.ai/guides/005-listing-models.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Models | Reka API（2026-01-14）",
+      "url": "https://web.archive.org/web/20260114165413id_/https://docs.reka.ai/chat/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：API Pricing | Reka API（2026-07-17）",
+      "url": "https://web.archive.org/web/20260717144639id_/https://docs.reka.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Chat | Reka API Documentation（2025-05-15，Streaming、reka-api SDK）",
+      "url": "https://web.archive.org/web/20250515125911id_/https://docs.reka.ai/chat",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Chat API Reference | Reka API Documentation（POST https://api.reka.ai/v1/chat）",
+      "url": "https://web.archive.org/web/20250106092234id_/https://docs.reka.ai/api-reference/chat/create",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Chat with Image, Video, and Audio | Reka API（2025-08-14，示例模型 reka-core-20240501，image_url、video_url、audio_url、pdf_url）",
+      "url": "https://web.archive.org/web/20250814070514id_/https://docs.reka.ai/chat/chat-with-image-video-and-audio",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Reka API Docs（现行模型列表已无该模型）",
+      "url": "https://docs.reka.ai/chat/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

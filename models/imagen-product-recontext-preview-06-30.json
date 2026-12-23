@@ -1,0 +1,99 @@
+{
+  "id": "imagen-product-recontext-preview-06-30",
+  "object": "model",
+  "created": null,
+  "owned_by": "google",
+  "name": "Imagen product recontext",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.12,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "editing"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Imagen product recontext on Vertex AI lets you generate images of products in different scenes or backgrounds. You provide an image of a product and a prompt, and Imagen product recontext generates images of your product in new scenes or with different backgrounds.",
+    "docs": "https://web.archive.org/web/20250915035748/https://cloud.google.com/vertex-ai/generative-ai/docs/models/imagen/product-recontext-preview-06-30",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-02-17",
+      "replacement": [
+        "gemini-2.5-flash-image"
+      ],
+      "source": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes"
+    }
+  },
+  "providers": [
+    {
+      "id": "vertex-ai",
+      "model": "imagen-product-recontext-preview-06-30",
+      "base_url": "https://{REGION}-aiplatform.googleapis.com",
+      "endpoints": {
+        "images": "POST /v1/projects/{PROJECT_ID}/locations/{REGION}/publishers/google/models/imagen-product-recontext-preview-06-30:predict"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Vertex AI 上的 Imagen product recontext 可让你生成产品处于不同场景或背景中的图片。你提供一张产品图片和一条提示，Imagen product recontext 便会生成该产品处于新场景或具有不同背景的图片。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Imagen product recontext on Vertex AI（原网址 https://cloud.google.com/vertex-ai/generative-ai/docs/models/imagen/product-recontext-preview-06-30）",
+      "url": "https://web.archive.org/web/20250915035748/https://cloud.google.com/vertex-ai/generative-ai/docs/models/imagen/product-recontext-preview-06-30",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Imagen product recontext API（原网址 https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/imagen-product-recontext-api）",
+      "url": "https://web.archive.org/web/20251002222343/https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/imagen-product-recontext-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Gemini platform pricing | Google Cloud（Imagen Product Recontext $0.12 每张图）",
+      "url": "https://cloud.google.com/model-garden/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Generative AI on Vertex AI release notes",
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

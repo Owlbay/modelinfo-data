@@ -1,0 +1,80 @@
+{
+  "id": "fanar-sadiq",
+  "object": "model",
+  "created": null,
+  "owned_by": "fanar",
+  "name": "Fanar-Sadiq",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Answers Islamic questions from authoritative sources, with references. Being replaced by Fanar-Sadiq-2.",
+    "docs": "https://fanar.qa/en/models",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "fanar-sadiq-2"
+      ],
+      "source": "https://fanar.qa/en/models"
+    }
+  },
+  "providers": [
+    {
+      "id": "fanar",
+      "model": "Fanar-Sadiq",
+      "base_url": "https://api.fanar.qa",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "Islamic-RAG"
+  ],
+  "translations": {
+    "zh": {
+      "description": "依据权威来源回答伊斯兰相关问题，并附参考出处。正由 Fanar-Sadiq-2 取代。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Fanar Models",
+      "url": "https://fanar.qa/en/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Fanar API OpenAPI specification",
+      "url": "https://api.fanar.qa/openapi.json",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

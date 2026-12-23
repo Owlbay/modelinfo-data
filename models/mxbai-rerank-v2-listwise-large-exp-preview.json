@@ -1,0 +1,82 @@
+{
+  "id": "mxbai-rerank-v2-listwise-large-exp-preview",
+  "object": "model",
+  "created": 1772064000,
+  "owned_by": "mixedbread",
+  "name": "mxbai-rerank-v2-listwise-large-exp-preview",
+  "category": "rerank",
+  "api": {
+    "types": [
+      "rerank"
+    ],
+    "sdk": [
+      "@mixedbread/sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2026-02-26",
+    "knowledge_cutoff": null,
+    "description": "Listwise reranker preview, now answered by mxbai-rerank-v3.1-listwise.",
+    "docs": "https://www.mixedbread.com/docs/production/model-lifecycle",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-12-21",
+      "shutdown_date": "2027-01-01",
+      "replacement": [
+        "mxbai-rerank-v3.1-listwise"
+      ],
+      "source": "https://www.mixedbread.com/docs/production/model-lifecycle"
+    }
+  },
+  "providers": [
+    {
+      "id": "mixedbread",
+      "model": "mixedbread-ai/mxbai-rerank-v2-listwise-large-exp-preview",
+      "base_url": "https://api.mixedbread.com",
+      "endpoints": {
+        "rerank": "POST /v1/stores/search"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "mixedbread-ai/mxbai-rerank-v2-listwise-large-exp-preview"
+  ],
+  "translations": {
+    "zh": {
+      "description": "列表式重排序器预览版，现由 mxbai-rerank-v3.1-listwise 应答。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Model Lifecycle | Mixedbread Docs",
+      "url": "https://www.mixedbread.com/docs/production/model-lifecycle",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Mixedbread Docs",
+      "url": "https://www.mixedbread.com/docs/changelog",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "lingsante-medguard-4b",
+  "object": "model",
+  "created": null,
+  "owned_by": "ant",
+  "name": "LingSante-MedGuard-4B",
+  "category": "moderation",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 64000,
+    "input": null,
+    "output": 2000
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 0,
+      "output": 0,
+      "cache_read": 0,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "LingSante-MedGuard-4B是一个面向医疗安全风险防控场景的护栏模型。模型重点针对医疗风险（尤其是医疗安全，医疗伦理，医疗合规三大风险场景）防控与识别，对给定的医疗陈述或人机交互过程中的医疗问答安全性做出判断，给出safe/unsafe的风险判断结果。",
+    "docs": "https://maas.antdigital.com/models/modelservice-1794920007808001899",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "computrix",
+      "model": "lingsante-medguard-4b",
+      "base_url": "https://maas-api.computrix.ai",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null,
+      "prices": []
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "LingSante-MedGuard-4B is a guardrail model for medical safety risk prevention and control scenarios. The model focuses on the prevention, control, and identification of medical risks (especially the three major risk scenarios of medical safety, medical ethics, and medical compliance). It judges the safety of given medical statements or of medical Q&A during human-computer interaction, and outputs a safe/unsafe risk verdict."
+    }
+  },
+  "sources": [
+    {
+      "title": "LingSante-MedGuard-4B | 蚂蚁数科大模型服务平台（DTMaaS）模型详情页",
+      "url": "https://maas.antdigital.com/models/modelservice-1794920007808001899",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LingSante-MedGuard-4B | DTMaaS 模型信息接口（调用 ID、模态、协议、参数、价格）",
+      "url": "https://maas.antdigital.com/api/v1/model-service/public/get/modelservice-1794920007808001899",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LingSante-MedGuard-4B | Computrix 模型页",
+      "url": "https://computrix.ai/sg/models/modelservice-1795168023799001647",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LingSante-MedGuard-4B | Computrix 模型信息接口（调用地址、示例代码、协议）",
+      "url": "https://computrix.ai/api/v1/model-service/public/get/modelservice-1795168023799001647",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "velma-2-streaming",
+  "object": "model",
+  "created": 1780444800,
+  "owned_by": "modulate",
+  "name": "Velma Triage Streaming",
+  "category": "speech",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text",
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "hour",
+      "input": 0.75,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "diarization",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-06-03",
+    "knowledge_cutoff": null,
+    "description": "Real-time conversation analysis over WebSocket — stream audio and receive clips, conversation type, participant roles, behaviors, topics, sentiment, a summary, conversation dynamics, assessments, and a synthetic voice summary as they are produced.\nReal-time conversation analysis over WebSocket. Stream audio to the server and receive analysis events as they are produced: transcribed clips, the inferred conversation type, participant roles, behavior detections, topics, per-speaker topic sentiment, and a summary, plus optional conversation dynamics, LLM-judged assessments, and a per-speaker synthetic voice summary. The stream terminates with a final done event.",
+    "docs": "https://docs.modulate.ai/api-reference/velma/streaming",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "modulate",
+      "model": "velma-2-streaming",
+      "base_url": "wss://platform.modulate.ai",
+      "endpoints": {
+        "realtime": "WS /api/velma-2-streaming"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "通过 WebSocket 进行实时对话分析：流式传入音频，并在结果产生时接收片段、对话类型、参与者角色、行为、话题、情感倾向、摘要、对话动态、评估以及关于合成语音的摘要。\n通过 WebSocket 进行实时对话分析。将音频流式传输到服务器，并在分析事件产生时接收它们：已转写的片段、推断出的对话类型、参与者角色、行为检测结果、话题、每位说话人对各话题的情感倾向以及摘要，另可选择返回对话动态、由 LLM 评判的评估以及每位说话人关于合成语音的摘要。该流以最后的 done 事件结束。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Velma Streaming - Modulate",
+      "url": "https://docs.modulate.ai/api-reference/velma/streaming",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech to Text API Pricing & Voice AI Rates | Modulate",
+      "url": "https://www.modulate.ai/api-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Velma API: Real-Time Emotion & Behavior Detection | Modulate",
+      "url": "https://www.modulate.ai/blog/velma-is-now-available-via-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Modulate Expands Velma with Conversation Intelligence | Modulate",
+      "url": "https://www.modulate.ai/press-releases/modulate-expands-velma-platform-with-voice-native-real-time-conversation-intelligence-for-enterprises",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Velma Triage - Modulate",
+      "url": "https://docs.modulate.ai/get-started/velma",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

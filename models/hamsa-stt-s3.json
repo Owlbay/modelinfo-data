@@ -1,0 +1,124 @@
+{
+  "id": "hamsa-stt-s3",
+  "object": "model",
+  "created": null,
+  "owned_by": "hamsa",
+  "name": "Hamsa-STT-S3",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming",
+    "diarization"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "The previous model, for Arabic and English callers.",
+    "docs": "https://docs.tryhamsa.com/agents/settings/voice-and-language",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "hamsa",
+      "model": "s3",
+      "base_url": "https://api.tryhamsa.com",
+      "endpoints": {
+        "audio": "POST /v1/realtime/stt"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "hamsa",
+      "model": "Hamsa-STT-S3",
+      "base_url": "wss://realtime.tryhamsa.com",
+      "endpoints": {
+        "realtime": "WS /v1"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "hamsa",
+      "model": "s3",
+      "base_url": "wss://api.tryhamsa.com",
+      "endpoints": {
+        "realtime": "WS /v1/realtime/ws"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "Hamsa-STT-S3-beta"
+  ],
+  "translations": {
+    "zh": {
+      "description": "上一代模型，适用于说阿拉伯语和英语的来电者。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Voice, language and dialect | Hamsa Docs",
+      "url": "https://docs.tryhamsa.com/agents/settings/voice-and-language",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech to text (Realtime WebSocket) | Hamsa Docs",
+      "url": "https://docs.tryhamsa.com/websocket/realtime/speech-to-text",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Realtime WebSocket | Hamsa Docs",
+      "url": "https://docs.tryhamsa.com/websocket/realtime/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Settings (Realtime WebSocket) | Hamsa Docs（说话人识别）",
+      "url": "https://docs.tryhamsa.com/websocket/realtime/configuration",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Generate Speech to Text Transcription | Hamsa Docs（该接口的取值为 s4、s3）",
+      "url": "https://docs.tryhamsa.com/api-reference/endpoint/rt-generate-stt",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create Voice Agent | Hamsa Docs（S3-beta 归为 Hamsa-STT-S3）",
+      "url": "https://docs.tryhamsa.com/api-reference/endpoint/create-voice-agent-v2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech-to-Text (WebSocket) | Hamsa Docs（model 可选 s4、s3）",
+      "url": "https://docs.tryhamsa.com/websocket/websocket-stt",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Real-time Transcription | Hamsa Docs（WebSocket 地址 /v1/realtime/ws）",
+      "url": "https://docs.tryhamsa.com/speech-to-text/real-time",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

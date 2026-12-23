@@ -1,0 +1,120 @@
+{
+  "id": "finch_global_1.0",
+  "object": "model",
+  "created": 1793577600,
+  "owned_by": "murf",
+  "name": "Finch-Global",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "livekit-murf"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "hour",
+      "input": 0.12,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "diarization",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-02",
+    "knowledge_cutoff": null,
+    "description": "Finch is Murf's speech-to-text model. Finch-Indic transcribes 11 Indian languages plus English (India); Finch-Global transcribes English and six European languages.\nFinch is Murf's speech-to-text model, built for real-time conversational AI. It transcribes a live call over a WebSocket, returning `partial` transcripts while the caller is still speaking and a `final` transcript with word-level timestamps when the turn ends. It also transcribes recordings you upload. Finch takes telephony audio as it comes off the line, so 8 kHz µ-law and A-law need no conversion.\nTogether with Falcon 2.1, Finch covers both ends of a voice agent: hearing the caller and speaking back.\nFinch also runs inside your own AWS account. Subscribe on AWS Marketplace, deploy a SageMaker endpoint, and call it there. Audio and transcripts stay in your account, and AWS bills you.",
+    "docs": "https://murf.ai/api/docs/models/finch",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "murf",
+      "model": "finch_global_1.0",
+      "base_url": "https://us-east.api.murf.ai",
+      "endpoints": {
+        "audio": "POST /v1/transcription/speech-to-text"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "murf",
+      "model": "finch_global_1.0",
+      "base_url": "wss://us-east.api.murf.ai",
+      "endpoints": {
+        "realtime": "WS /v1/transcription/stream-input"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Finch 是 Murf 的语音转文本模型。Finch-Indic 转写 11 种印度语言以及英语（印度）；Finch-Global 转写英语和六种欧洲语言。\nFinch 是 Murf 的语音转文本模型，专为实时对话式 AI 打造。它通过 WebSocket 转写实时通话，在来电者仍在说话时返回 `partial` 转写，并在话轮结束时返回带词级时间戳的 `final` 转写。它也可以转写您上传的录音。Finch 直接接收线路上的原始电话音频，因此 8 kHz µ-law 和 A-law 无需转换。\n与 Falcon 2.1 一起，Finch 覆盖了语音智能体的两端：听取来电者说话，并以语音回应。\nFinch 也可以在您自己的 AWS 账户内运行。在 AWS Marketplace 上订阅，部署一个 SageMaker 端点，然后在那里调用。音频和转写文本留在您的账户中，由 AWS 向您计费。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Finch | Murf API Documentation",
+      "url": "https://murf.ai/api/docs/models/finch",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "November 2, 2026：Speech to Text models: Finch-Indic and Finch-Global | Murf API Changelog",
+      "url": "https://murf.ai/api/docs/changelog/2026/11/2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "November 23, 2026：Speech to Text is generally available | Murf API Changelog",
+      "url": "https://murf.ai/api/docs/changelog/2026/11/23",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Streaming（Speech to Text）| Murf API Documentation",
+      "url": "https://murf.ai/api/docs/speech-to-text/streaming",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "File transcription | Murf API Documentation",
+      "url": "https://murf.ai/api/docs/speech-to-text/file-transcription",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LiveKit & Murf | Murf API Documentation",
+      "url": "https://murf.ai/api/docs/voice-agents/livekit",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Murf AI Pricing & Plans（API）",
+      "url": "https://murf.ai/pricing?product=api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

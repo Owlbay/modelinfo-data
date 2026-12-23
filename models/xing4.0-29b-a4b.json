@@ -7,7 +7,9 @@
   "category": "text",
   "api": {
     "types": [
-      "chat"
+      "chat",
+      "messages",
+      "responses"
     ],
     "sdk": []
   },
@@ -28,9 +30,21 @@
     "supported": true,
     "efforts": []
   },
-  "prices": [],
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 0.5,
+      "output": 2,
+      "cache_read": 0.025,
+      "cache_write": null
+    }
+  ],
   "features": [
-    "tools"
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching"
   ],
   "info": {
     "status": "active",
@@ -38,7 +52,7 @@
     "knowledge_cutoff": null,
     "description": "Xing4.0-29B-A4B 让百亿参数模型从“会写代码”迈向“能干工程”，是行业首款具备中高阶代码与智能体能力的稀疏模型。国产开源，支持 512K 超长上下文，兼具复杂推理、工具调用与长程任务执行。基于昇腾算力训练，支持私有化及消费级单卡部署，以更低成本释放企业智能生产力",
     "docs": "https://www.teleai.com.cn/product/Xing4_29B",
-    "verified_at": "2026-12-22"
+    "verified_at": "2026-12-23"
   },
   "providers": [],
   "aliases": [
@@ -53,6 +67,21 @@
     {
       "title": "Xing4.0-29B-A4B — 天翼AI开放平台",
       "url": "https://www.teleai.com.cn/product/Xing4_29B",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "首次调用 API（模型能力、上下文长度 256K、协议支持）| 天翼AI开放平台",
+      "url": "https://www.teleai.com.cn/doc/gWIMlX7SG3URnprakWGF/zBu7z5IBYuEJwcDsFB8g",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "星辰语义大模型 - 兼容 Chat Completions API | 天翼AI开放平台",
+      "url": "https://www.teleai.com.cn/doc/cQo5DXMRNoHECdaPasOv/hjQ3zhABy0YZFlT3o42b",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Xing/Xing4.1-Preview（同厂商 1M / 896K / 128K 对应 1048576 / 917504 / 131072，用于确认 1K = 1024）| 阿里云百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/xing-4-1-preview-by-xing.md",
       "retrieved_at": "2026-12-23"
     },
     {

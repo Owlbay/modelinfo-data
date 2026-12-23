@@ -1,0 +1,140 @@
+{
+  "id": "audio-realtime",
+  "object": "model",
+  "created": 1752192000,
+  "owned_by": "baidu",
+  "name": "端到端语音语言大模型（Pro）",
+  "category": "speech",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "text",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 8,
+      "output": 64,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "price_details": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "amount": 8,
+      "charge": "input",
+      "modality": "text",
+      "billing_granularity": "token"
+    },
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "amount": 64,
+      "charge": "output",
+      "modality": "text",
+      "billing_granularity": "token"
+    },
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "amount": 64,
+      "charge": "input",
+      "modality": "audio",
+      "billing_granularity": "token"
+    },
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "amount": 240,
+      "charge": "output",
+      "modality": "audio",
+      "billing_granularity": "token"
+    },
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "amount": 0.036,
+      "charge": "request",
+      "condition": "search_enhancement",
+      "billing_granularity": "request",
+      "note": "搜索增强，调用接口时自动开启，按调用次数另计"
+    }
+  ],
+  "features": [
+    "streaming",
+    "web_search"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2025-07-11",
+    "knowledge_cutoff": null,
+    "description": "百度端到端语音语言大模型基于业内首创的Cross-Attention跨模态语音大模型，具备极速响应、拟人音色，实现真人级别语音对话交互。极致共情、超高双商，支持深度需求理解与复杂任务执行。广泛应用于实时语音交互的情感陪伴、社交娱乐以及知识问答等场景。",
+    "docs": "https://cloud.baidu.com/doc/SPEECH/s/nmcytnwei",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "baidu",
+      "model": "audio-realtime-near",
+      "base_url": "wss://aip.baidubce.com",
+      "endpoints": {
+        "realtime": "WS /ws/2.0/speech/v1/realtime"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "audio-realtime-near",
+    "audio-realtime-far"
+  ],
+  "translations": {
+    "en": {
+      "description": "Baidu's end-to-end speech-language model is based on an industry-first Cross-Attention cross-modal speech model, featuring ultra-fast response and human-like voices to deliver spoken conversation at the level of a real person. With exceptional empathy and very high IQ and EQ, it supports deep understanding of needs and execution of complex tasks. It is widely used in real-time voice interaction scenarios such as emotional companionship, social entertainment, and knowledge Q&A."
+    }
+  },
+  "sources": [
+    {
+      "title": "端到端语音语言大模型（Pro、Lite） | 百度智能云语音技术",
+      "url": "https://cloud.baidu.com/doc/SPEECH/s/nmcytnwei",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "实时交互大模型（计费） | 百度智能云语音技术",
+      "url": "https://cloud.baidu.com/doc/SPEECH/s/Tmq8y6vdh",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "产品更新动态 | 百度智能云语音技术",
+      "url": "https://cloud.baidu.com/doc/SPEECH/s/cl9mh25sh",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：端到端语音语言大模型API（2025-08-11） | 百度智能云语音技术",
+      "url": "https://web.archive.org/web/20250811234405/https://cloud.baidu.com/doc/SPEECH/s/nmcytnwei",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "photo-solver",
+  "object": "model",
+  "created": null,
+  "owned_by": "baidu",
+  "name": "拍照解题",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "拍照解题是面向作业辅导、学习答疑等教育场景的图像解题能力。用户上传题目图片后，模型可识别题目内容，结合题干、公式和图示理解题意，并给出解题过程和最终答案，帮助用户理解解题步骤。",
+    "docs": "https://cloud.baidu.com/doc/qianfan-api/s/Dmxyjde29",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "baidu",
+      "model": "photo-solver",
+      "base_url": "https://qianfan.baidubce.com",
+      "endpoints": {
+        "chat": "POST /v2/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Photo Solver is an image-based problem-solving capability for education scenarios such as homework tutoring and answering study questions. After a user uploads an image of a problem, the model recognizes its content, understands the question by combining the problem statement, formulas, and diagrams, and provides the solution process and final answer, helping the user understand the solution steps."
+    }
+  },
+  "sources": [
+    {
+      "title": "拍照解题 | 百度千帆 API 参考",
+      "url": "https://cloud.baidu.com/doc/qianfan-api/s/Dmxyjde29",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

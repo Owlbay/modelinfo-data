@@ -1,0 +1,88 @@
+{
+  "id": "classify-1",
+  "object": "model",
+  "created": null,
+  "owned_by": "scaledown",
+  "name": "Classify-1",
+  "category": "decision",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 1000000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "document"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.05,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Answer typed choice, yes/no and scale questions about a piece of text with calibrated probabilities, through the Decisions API.",
+    "docs": "https://docs.scaledown.ai/api-reference/classify-overview",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "scaledown",
+      "model": "classify-1",
+      "base_url": "https://api.scaledown.ai/v1",
+      "endpoints": {
+        "systemone": "POST /scaledown"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "classify"
+  ],
+  "translations": {
+    "zh": {
+      "description": "通过 Decisions API，以校准后的概率回答关于一段文本的类型化选择题、是非题和量表题。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Classify overview | ScaleDown Docs",
+      "url": "https://docs.scaledown.ai/api-reference/classify-overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Decisions API reference（POST https://api.scaledown.ai/v1/scaledown；文本、JPEG、PNG、TIFF、PDF 输入）| ScaleDown Docs",
+      "url": "https://docs.scaledown.ai/api-reference/decisions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ScaleDown llms.txt（文本输入 $0.05、图片输入 $0.15 / 1M tokens，输出不计费；Classify 上下文 1M tokens）",
+      "url": "https://scaledown.ai/llms.txt",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

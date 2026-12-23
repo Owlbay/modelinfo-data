@@ -1,0 +1,88 @@
+{
+  "id": "stable-point-aware-3d",
+  "object": "model",
+  "created": 1736294400,
+  "owned_by": "stability",
+  "name": "Stable Point Aware 3D",
+  "category": "3d",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 0.04,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-01-08",
+    "knowledge_cutoff": null,
+    "description": "Stable Point Aware 3D (SPAR3D) can make real-time edits and create the complete structure of a 3D object from a single image in a few seconds. SPAR3D combines the strengths of point-cloud diffusion (probabilistic) and mesh regression (deterministic) to have improved details on the unseen back regions in the input image.\n\nCompared to our previous model Stable Fast 3D, this new one allows editing of backside information using the point cloud representation and also leverages a larger Diffusion model to generally improve the depth and backside predictions.",
+    "docs": "https://web.archive.org/web/20261211012856/https://docs.stability.ai/api-reference/3d/stable-point-aware-3d",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-12-10",
+      "source": "https://docs.stability.ai/release-notes"
+    }
+  },
+  "providers": [
+    {
+      "id": "stability",
+      "model": "stable-point-aware-3d",
+      "base_url": "https://api.stability.ai",
+      "endpoints": {
+        "3d": "POST /v2beta/3d/stable-point-aware-3d"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Stable Point Aware 3D（SPAR3D）可以进行实时编辑，并在几秒内根据单张图像创建 3D 物体的完整结构。SPAR3D 结合了点云扩散（概率性）与网格回归（确定性）的优势，改善了输入图像中不可见的背面区域的细节。\n\n与我们之前的模型 Stable Fast 3D 相比，这一新模型允许使用点云表示编辑背面信息，并利用更大的扩散模型，总体上改进了深度和背面预测。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Stable Point Aware 3D - Stability AI API Platform（https://docs.stability.ai/api-reference/3d/stable-point-aware-3d）",
+      "url": "https://web.archive.org/web/20261211012856/https://docs.stability.ai/api-reference/3d/stable-point-aware-3d",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Release Notes - Stability AI API Platform",
+      "url": "https://docs.stability.ai/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing - Stability AI API Platform",
+      "url": "https://docs.stability.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

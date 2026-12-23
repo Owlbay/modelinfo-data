@@ -1,0 +1,82 @@
+{
+  "id": "topaz-hyp-3",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Hyperion 3 HDR",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Hyperion 3 HDR is our newest SDR-to-HDR conversion model, delivering improved color accuracy and significantly faster processing than Hyperion 2.5. It automatically redistributes luminance and color information across highlights, midtones, and shadows while preserving fine detail, producing richer colors, brighter highlights, and greater tonal separation.\nHyperion 3 HDR expands the available color and luminance range to higher nit values, producing HDR content for PQ-based workflows. It is particularly well suited for converting 8-bit GenAI video and traditional SDR footage into professional-quality 10-bit and 16-bit formats for HDR color grading, mastering, distribution, and playback on modern HDR displays.\nBoth Hyperion 3 models output HDR-capable formats. Hyperion 3 HDR also expands brightness to higher nit values for HDR viewing. If you only need more precision without changing the original brightness range, use Hyperion 3 Bit-Depth.",
+    "docs": "https://developer.topazlabs.com/video-models/other-utilities/hyperion-3-hdr-sdr-to-hdr",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "hyp-3",
+      "base_url": "https://api.topazlabs.com",
+      "endpoints": {
+        "video": "POST /video/"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "hyp-3"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Hyperion 3 HDR 是我们最新的 SDR 转 HDR 模型，色彩准确度更高，处理速度也明显快于 Hyperion 2.5。它会自动在高光、中间调和阴影之间重新分配亮度与色彩信息，同时保留精细细节，带来更丰富的色彩、更明亮的高光和更好的影调分离。\nHyperion 3 HDR 将可用的色彩与亮度范围扩展到更高的尼特值，为基于 PQ 的工作流生成 HDR 内容。它尤其适合将 8-bit 生成式 AI 视频和传统 SDR 素材转换为专业品质的 10-bit 和 16-bit 格式，用于 HDR 调色、母版制作、发行以及在现代 HDR 显示设备上播放。\n两个 Hyperion 3 模型都能输出支持 HDR 的格式。Hyperion 3 HDR 还会将亮度扩展到更高的尼特值，以供 HDR 观看。如果你只需要更高的精度而不改变原始亮度范围，请使用 Hyperion 3 Bit-Depth。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Hyperion 3 HDR (SDR to HDR) | Developer Documentation",
+      "url": "https://developer.topazlabs.com/video-models/other-utilities/hyperion-3-hdr-sdr-to-hdr",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

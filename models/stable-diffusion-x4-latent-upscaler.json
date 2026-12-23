@@ -1,0 +1,103 @@
+{
+  "id": "stable-diffusion-x4-latent-upscaler",
+  "object": "model",
+  "created": null,
+  "owned_by": "stability",
+  "name": "Stable Diffusion x4 Latent Upscaler",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.08,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Trained for 1.25M steps on a 10M subset of LAION containing images >2048x2048. The model was trained on crops of size 512x512 and is a text-guided latent upscaling diffusion model. In addition to the textual input, it receives a noise_level as an input parameter, which can be used to add noise to the low-resolution input according to a predefined diffusion schedule.",
+    "docs": "https://web.archive.org/web/20230804081706/https://api.stability.ai/docs",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2023-11-10",
+      "shutdown_date": "2023-11-15",
+      "replacement": [
+        "esrgan-v1-x2plus"
+      ],
+      "source": "https://web.archive.org/web/20231119145348jm_/https://platform.stability.ai/assets/index-4318eb81.js"
+    }
+  },
+  "providers": [
+    {
+      "id": "stability",
+      "model": "stable-diffusion-x4-latent-upscaler",
+      "base_url": "https://api.stability.ai",
+      "endpoints": {
+        "images": "POST /v1/generation/{engine_id}/image-to-image/upscale"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "在包含大于 2048x2048 图像的 LAION 1000 万张子集上训练了 125 万步。该模型在 512x512 大小的裁剪图上训练，是一个文本引导的潜空间放大扩散模型。除文本输入外，它还接收 noise_level 作为输入参数，可用于按照预定义的扩散调度向低分辨率输入添加噪声。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Stability.ai REST API 文档（https://api.stability.ai/docs，2023-08-04）",
+      "url": "https://web.archive.org/web/20230804081706/https://api.stability.ai/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Stability AI Platform 文档与价格页脚本（platform.stability.ai/docs、/pricing，2023-08-08）",
+      "url": "https://web.archive.org/web/20230808044844jm_/https://platform.stability.ai/assets/index-d49059be.js",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Stability AI Platform 文档脚本，API Parameters 引擎清单（platform.stability.ai/docs/features/api-parameters，2023-11-14）",
+      "url": "https://web.archive.org/web/20231114052103jm_/https://platform.stability.ai/assets/index-fa87a487.js",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Stability AI Platform 文档脚本，API Parameters 引擎清单（platform.stability.ai/docs/features/api-parameters，2023-11-19）",
+      "url": "https://web.archive.org/web/20231119145348jm_/https://platform.stability.ai/assets/index-4318eb81.js",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Release Notes - Stability AI API Platform",
+      "url": "https://docs.stability.ai/release-notes",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

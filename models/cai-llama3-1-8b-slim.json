@@ -1,0 +1,104 @@
+{
+  "id": "cai-llama3-1-8b-slim",
+  "object": "model",
+  "created": null,
+  "owned_by": "multiverse-computing",
+  "name": "Llama 3.1 8B Slim",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.01,
+      "output": 0.07,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Introducing Compressed Llama 3.1 8B Slim, the next-generation AI model designed for maximum efficiency. By compressing its size without sacrificing intelligence, we’ve unlocked blazing-fast performance, reduced hardware demands, and lower energy consumption—all while maintaining industry-leading accuracy.",
+    "docs": "https://web.archive.org/web/20250711122253/https://multiversecomputing.com/compactifai/llama-compressed-3.1",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "compactifai",
+      "model": "cai-llama3-1-8b-slim",
+      "base_url": "https://api.compactif.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "cai-llama-3-1-8b-slim"
+  ],
+  "translations": {
+    "zh": {
+      "description": "推出压缩版 Llama 3.1 8B Slim，这是为实现最高效率而设计的下一代 AI 模型。通过在不牺牲智能的前提下压缩体积，我们实现了极速性能，降低了硬件需求和能耗，同时保持业界领先的准确率。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Llama 3.1 8B Slim by CompactifAI - Multiverse Computing（原网址 https://multiversecomputing.com/compactifai/llama-compressed-3.1）",
+      "url": "https://web.archive.org/web/20250711122253/https://multiversecomputing.com/compactifai/llama-compressed-3.1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | CompactifAI API（2026-03-10 条目使用该 ID；2025-08-18 除 mistral 外均支持函数工具）",
+      "url": "https://docs.compactif.ai/changelog/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：CompactifAI API 模型与价格 - Multiverse Computing（原网址 https://multiversecomputing.com/compactifai/api）",
+      "url": "https://web.archive.org/web/20260208210230/https://multiversecomputing.com/compactifai/api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Frequently Asked Questions | CompactifAI API（模型 ID 与流式输出）（原网址 https://docs.compactif.ai/faq/）",
+      "url": "https://web.archive.org/web/20250612160447/https://docs.compactif.ai/faq/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat Completion | CompactifAI API（端点；2026-12-01 可用模型列表已不含该模型）",
+      "url": "https://docs.compactif.ai/features/chat-completion/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models Catalog | CompactifAI API（现行目录已不含该模型）",
+      "url": "https://docs.compactif.ai/models/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

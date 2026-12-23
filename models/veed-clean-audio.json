@@ -1,0 +1,113 @@
+{
+  "id": "veed-clean-audio",
+  "object": "model",
+  "created": null,
+  "owned_by": "veed",
+  "name": "VEED Clean Audio",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio",
+      "video"
+    ],
+    "sdk": [
+      "veed",
+      "@veedstudio/sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio",
+      "video"
+    ],
+    "output": [
+      "audio",
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "input": 0.0125,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Remove background noise from speech, keeping quiet and distant words intact.\n\nSend a recording and get back the speech, without the background noise.\n\nVEED Clean Audio takes speech audio or video of up to 30 minutes and returns it with the background noise removed. It is the model behind Clean Audio in the VEED editor. Audio returns FLAC or WAV; Video returns the video. Prices start at $0.0125 per minute.",
+    "docs": "https://api.veed.io/models/clean-audio",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "veed",
+      "model": "clean-audio",
+      "base_url": "https://api.veed.io/v1",
+      "endpoints": {
+        "audio": "POST /clean-audio",
+        "video": "POST /clean-audio-video"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "clean-audio-video"
+  ],
+  "translations": {
+    "zh": {
+      "description": "去除语音中的背景噪声，同时完整保留轻声和远处的话语。\n\n发送一段录音，即可拿回去掉背景噪声的语音。\n\nVEED Clean Audio 接收最长 30 分钟的语音音频或视频，返回去除背景噪声后的结果。它是 VEED 编辑器中 Clean Audio 背后的模型。Audio 返回 FLAC 或 WAV；Video 返回视频。价格从每分钟 0.0125 美元起。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Clean Audio API · VEED API",
+      "url": "https://api.veed.io/models/clean-audio",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "POST /v1/clean-audio · VEED API",
+      "url": "https://api.veed.io/docs/api/post-v1-clean-audio",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing · VEED API",
+      "url": "https://api.veed.io/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "POST /v1/clean-audio-video · VEED API",
+      "url": "https://api.veed.io/docs/api/post-v1-clean-audio-video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Clean Audio API | VEED Help Center",
+      "url": "https://support.veed.io/en/articles/17229323-clean-audio-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Getting started with the Python SDK · VEED API",
+      "url": "https://api.veed.io/docs/guides/getting-started-python",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Getting started with the Node SDK · VEED API",
+      "url": "https://api.veed.io/docs/guides/getting-started-node",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

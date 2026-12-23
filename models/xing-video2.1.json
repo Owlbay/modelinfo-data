@@ -1,0 +1,95 @@
+{
+  "id": "xing-video2.1",
+  "object": "model",
+  "created": null,
+  "owned_by": "teleai",
+  "name": "Xing-Video2.0",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "video",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "input": null,
+      "output": 0.22,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "price_details": [
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "amount": 0.22,
+      "charge": "output",
+      "modality": "video",
+      "dimensions": {
+        "resolution": "480p"
+      }
+    },
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "amount": 0.48,
+      "charge": "output",
+      "modality": "video",
+      "dimensions": {
+        "resolution": "720p"
+      }
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "支持文生视频、图生视频（首帧生视频）、尾帧生视频、首尾帧生视频多种生成模式，输出 4~15秒720p高清视频，6种画幅比自由选择，内置提示词增强，支持中英文",
+    "docs": "https://www.teleai.com.cn/product/Video-Generation",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [],
+  "aliases": [
+    "Xing-Video2.1"
+  ],
+  "translations": {
+    "en": {
+      "description": "Supports multiple generation modes: text-to-video, image-to-video (first frame to video), last frame to video, and first-and-last-frame to video. Outputs 4-15 second 720p HD videos, with 6 aspect ratios to choose from, built-in prompt enhancement, and support for Chinese and English"
+    }
+  },
+  "sources": [
+    {
+      "title": "视频生成（Xing-Video2.0 与 Xing-Video2.0-Reference；480p 0.22 元/秒，720p 0.48 元/秒）| 天翼AI开放平台",
+      "url": "https://www.teleai.com.cn/product/Video-Generation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Xing-Video2.0（算法编码：8005400045）接口文档（model 必须为 Xing-Video2.1）| 天翼AI开放平台",
+      "url": "https://www.teleai.com.cn/doc/Im4Zp3LRtbMvyY8RiuUY/dRRAI3tnr4szrwlEF3bn",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

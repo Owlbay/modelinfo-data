@@ -1,0 +1,150 @@
+{
+  "id": "hypernova-60b",
+  "object": "model",
+  "created": 1766448000,
+  "owned_by": "multiverse-computing",
+  "name": "Hypernova 60B",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat",
+      "responses"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.04,
+      "output": 0.14,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-12-23",
+    "knowledge_cutoff": null,
+    "description": "Text generation, document retrieval, summarisation and coding.\nBuild retrieval-augmented assistants, summarise source material and generate code with a compressed gpt-oss-120b model.",
+    "docs": "https://multiversecomputing.com/models/hypernova-60b",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-09-09",
+      "replacement": [
+        "carina-60b"
+      ],
+      "source": "https://docs.compactif.ai/deprecations/"
+    }
+  },
+  "providers": [
+    {
+      "id": "compactifai",
+      "model": "hypernova-60b",
+      "base_url": "https://api.compactif.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "responses": "reasoning.effort"
+      }
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "文本生成、文档检索、摘要与编程。\n使用压缩版 gpt-oss-120b 模型构建检索增强助手、总结源材料并生成代码。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Hypernova 60B - Model Library - Multiverse Computing",
+      "url": "https://multiversecomputing.com/models/hypernova-60b",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Hypernova 60b by CompactifAI | CompactifAI API（推理强度）（原网址 https://docs.compactif.ai/models/hypernova_60b/）",
+      "url": "https://web.archive.org/web/20260903102803/https://docs.compactif.ai/models/hypernova_60b/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deprecations | CompactifAI API",
+      "url": "https://docs.compactif.ai/deprecations/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | CompactifAI API",
+      "url": "https://docs.compactif.ai/changelog/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Pricing | CompactifAI API（原网址 https://docs.compactif.ai/pricing/）",
+      "url": "https://web.archive.org/web/20260903102822/https://docs.compactif.ai/pricing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Tool Calling | CompactifAI API（原网址 https://docs.compactif.ai/features/tool-calling/）",
+      "url": "https://web.archive.org/web/20260903102803/https://docs.compactif.ai/features/tool-calling/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Structured Output | CompactifAI API（原网址 https://docs.compactif.ai/features/structured-output）",
+      "url": "https://web.archive.org/web/20260903102803/https://docs.compactif.ai/features/structured-output",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Responses API | CompactifAI API（原网址 https://docs.compactif.ai/features/responses/）",
+      "url": "https://web.archive.org/web/20260903102803/https://docs.compactif.ai/features/responses/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Multi Modality | CompactifAI API（不支持多模态）（原网址 https://docs.compactif.ai/features/multi-modality/）",
+      "url": "https://web.archive.org/web/20260903102803/https://docs.compactif.ai/features/multi-modality/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "HyperNova 60B 2605 官方模型卡配置（max_position_embeddings 131072）",
+      "url": "https://huggingface.co/MultiverseComputingCAI/Hypernova-60B-2605/raw/main/config.json",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models Catalog | CompactifAI API（现行目录已不含该模型）",
+      "url": "https://docs.compactif.ai/models/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat Completion | CompactifAI API（端点；2026-12-01 可用模型列表已不含该模型）",
+      "url": "https://docs.compactif.ai/features/chat-completion/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

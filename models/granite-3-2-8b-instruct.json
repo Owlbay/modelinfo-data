@@ -44,10 +44,18 @@
   "info": {
     "status": "retired",
     "release_date": "2025-02-20",
-    "knowledge_cutoff": null,
+    "knowledge_cutoff": "2024-04",
     "description": "IBM foundation model on watsonx.ai; withdrawn on 2026-02-22.",
     "docs": "https://ibm.com/docs/en/SSYOK8/wsj/analyze-data/fm-model-lifecycle.html",
-    "verified_at": "2026-10-11"
+    "verified_at": "2026-10-11",
+    "lifecycle": {
+      "deprecation_notice_date": "2025-11-24",
+      "shutdown_date": "2026-02-22",
+      "replacement": [
+        "granite-4-h-small"
+      ],
+      "source": "https://dataplatform.cloud.ibm.com/docs/api/content/wsj/analyze-data/fm-model-lifecycle.html?context=wx"
+    }
   },
   "providers": [
     {
@@ -61,7 +69,8 @@
     }
   ],
   "aliases": [
-    "ibm/granite-3-2-8b-instruct"
+    "ibm/granite-3-2-8b-instruct",
+    "ibm/granite-3-2-8b-instruct-curated"
   ],
   "translations": {
     "zh": {
@@ -88,6 +97,16 @@
       "title": "Supported foundation models in watsonx.ai",
       "url": "https://www.ibm.com/docs/SSLSRPV_latest/wsj/analyze-data/fm-models.html",
       "retrieved_at": "2026-10-31"
+    },
+    {
+      "title": "ibm-granite/granite-3.2-8b-instruct tokenizer_config.json",
+      "url": "https://huggingface.co/ibm-granite/granite-3.2-8b-instruct/raw/main/tokenizer_config.json",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Foundation model lifecycle | IBM watsonx",
+      "url": "https://dataplatform.cloud.ibm.com/docs/api/content/wsj/analyze-data/fm-model-lifecycle.html?context=wx",
+      "retrieved_at": "2026-12-23"
     }
   ]
 }

@@ -1,0 +1,88 @@
+{
+  "id": "topaz-slp-2.5",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Starlight Precise 2.5",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Starlight Precise 2.5 is a diffusion video enhancement model designed to improve realism in AI-generated video by reducing plastic or artificial artifacts. Building on Precise 2, it enhances facial detail while improving fabrics, materials, and the clarity of text, labels, and logos.\nPrecise 2.5 is well suited to upscale and enhance AI-generated footage that already has strong composition and structure but appears soft or slightly artificial. It also performs well on archival content where sufficient visual information exists, such as digital video footage from the 2000s onward.",
+    "docs": "https://developer.topazlabs.com/video-models/upscaling-and-enhancement/generative/starlight-precise-2.5",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "topaz-sl-2.7"
+      ],
+      "source": "https://developer.topazlabs.com/resources/model-deprecations"
+    }
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "slp-2.5",
+      "base_url": "https://api.topazlabs.com",
+      "endpoints": {
+        "video": "POST /video/"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "slp-2.5"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Starlight Precise 2.5 是一款扩散式视频增强模型，旨在通过减少塑料感或人工痕迹来提升 AI 生成视频的真实感。它以 Precise 2 为基础，增强面部细节，同时改善织物、材质以及文字、标签和徽标的清晰度。\nPrecise 2.5 非常适合放大和增强构图与结构已经很出色、但看起来偏软或略显不自然的 AI 生成素材。对于存有足够视觉信息的档案内容，例如 2000 年代及以后的数字视频素材，它同样表现良好。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Starlight Precise 2.5 | Developer Documentation",
+      "url": "https://developer.topazlabs.com/video-models/upscaling-and-enhancement/generative/starlight-precise-2.5",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

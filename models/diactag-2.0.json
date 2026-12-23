@@ -1,0 +1,111 @@
+{
+  "id": "diactag-2.0",
+  "object": "model",
+  "created": 1791244800,
+  "owned_by": "olaverse",
+  "name": "diactag-2.0",
+  "category": "text",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 0.2,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-06",
+    "knowledge_cutoff": null,
+    "description": "diactag-2.0 restores marks in the same 11 languages as the rest of the DiacNet line, but it works differently. Instead of rewriting the sentence, it looks at each character and decides which marks belong on it, so the letters you typed always come back untouched.",
+    "docs": "https://www.olaverselab.com/diactag-2.0",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "olaverse",
+      "model": "diactag-2.0",
+      "base_url": "https://api.olaverselab.com",
+      "endpoints": {
+        "generate": "POST /v1/diacritize"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "olaverse/diactag-2.0"
+  ],
+  "translations": {
+    "zh": {
+      "description": "diactag-2.0 可还原附加符号的 11 种语言与 DiacNet 系列其他模型相同，但工作方式不同。它不重写句子，而是查看每个字符并判断它应带哪些符号，因此你输入的字母总会原样返回。"
+    }
+  },
+  "sources": [
+    {
+      "title": "diactag-2.0, Diacritic restoration | Olaverse Lab",
+      "url": "https://www.olaverselab.com/diactag-2.0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Diacritic restoration | Olaverse Lab Docs",
+      "url": "https://docs.olaverselab.com/api/diacritics/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model catalog | Olaverse Lab Docs",
+      "url": "https://docs.olaverselab.com/reference/models/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Olaverse Lab Docs",
+      "url": "https://docs.olaverselab.com/reference/billing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Inference API | Olaverse Lab Docs（base URL、端点；模型 ID 也可写作 olaverse/<name>）",
+      "url": "https://docs.olaverselab.com/api/overview/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GET /v1/models（官方公开模型列表：ID、端点、状态、价格）| Olaverse API",
+      "url": "https://api.olaverselab.com/v1/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "diactag-2.0: Arabic vowel marks from a model that cannot corrupt your text（2026-10-06）| Olaverse Lab",
+      "url": "https://www.olaverselab.com/blog/diactag-2-0-arabic-vowel-marks-from-a-model-that-cannot-corrupt-your-text",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "diacnet-2.0: how we fixed Yorùbá, added Arabic, and removed 90% of our Hausa errors with one function（2026-10-06）| Olaverse Lab",
+      "url": "https://www.olaverselab.com/blog/diacnet-2-0-how-we-fixed-yoruba-added-arabic-and-removed-90-of-our-hausa-errors-with-one-function",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "velma-2-synthetic-voice-detection-streaming",
+  "object": "model",
+  "created": 1774915200,
+  "owned_by": "modulate",
+  "name": "Synthetic Voice Detection Streaming",
+  "category": "moderation",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "hour",
+      "input": 0.25,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-03-31",
+    "knowledge_cutoff": null,
+    "description": "Real-time synthetic voice detection over WebSocket, with per-frame verdicts and confidence scores delivered as analysis windows complete.\nReal-time synthetic voice detection over WebSocket. Streams audio to the server and receives per-frame verdicts (synthetic, non-synthetic, or no-content) with confidence scores as analysis windows complete.",
+    "docs": "https://docs.modulate.ai/api-reference/svd/streaming",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "modulate",
+      "model": "velma-2-synthetic-voice-detection-streaming",
+      "base_url": "wss://platform.modulate.ai",
+      "endpoints": {
+        "realtime": "WS /api/velma-2-synthetic-voice-detection-streaming"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "通过 WebSocket 进行实时合成语音检测，随着各分析窗口完成，返回逐帧判定结果和置信度分数。\n通过 WebSocket 进行实时合成语音检测。将音频流式传输到服务器，并随着各分析窗口完成，接收逐帧判定结果（合成、非合成或无内容）及置信度分数。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Synthetic Voice Detection Streaming - Modulate",
+      "url": "https://docs.modulate.ai/api-reference/svd/streaming",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech to Text API Pricing & Voice AI Rates | Modulate",
+      "url": "https://www.modulate.ai/api-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Modulate Launches Velma Deepfake Detect for Fraud | Modulate",
+      "url": "https://www.modulate.ai/press-releases/modulate-launches-velma-deepfake-detect-a-paradigm-shift-in-the-economics-of-fraud-prevention",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FAQ - Modulate",
+      "url": "https://docs.modulate.ai/faq",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

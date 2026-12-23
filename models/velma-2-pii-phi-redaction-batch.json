@@ -1,0 +1,88 @@
+{
+  "id": "velma-2-pii-phi-redaction-batch",
+  "object": "model",
+  "created": null,
+  "owned_by": "modulate",
+  "name": "PII/PHI Redaction Batch",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "hour",
+      "input": 0.05,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "diarization",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Transcribe a pre-recorded audio file and redact PII/PHI from both the transcript text and the returned audio.",
+    "docs": "https://docs.modulate.ai/api-reference/redaction/batch",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "modulate",
+      "model": "velma-2-pii-phi-redaction-batch",
+      "base_url": "https://platform.modulate.ai",
+      "endpoints": {
+        "audio": "POST /api/velma-2-pii-phi-redaction-batch"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "转写预先录制的音频文件，并对转写文本和返回的音频同时进行 PII/PHI 脱敏。"
+    }
+  },
+  "sources": [
+    {
+      "title": "PII/PHI Redaction Batch - Modulate",
+      "url": "https://docs.modulate.ai/api-reference/redaction/batch",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech to Text API Pricing & Voice AI Rates | Modulate",
+      "url": "https://www.modulate.ai/api-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FAQ - Modulate",
+      "url": "https://docs.modulate.ai/faq",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

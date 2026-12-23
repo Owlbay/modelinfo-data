@@ -1,0 +1,140 @@
+{
+  "id": "rime-arcanav2",
+  "object": "model",
+  "created": 1755475200,
+  "owned_by": "rime",
+  "name": "Arcana v2",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 40,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "voice_cloning"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-08-18",
+    "knowledge_cutoff": null,
+    "description": "Today we’re introducing Arcana v2, our next-generation text-to-speech. It's the most human speech synthesis model yet. Better, faster, and more expressive than the boundary-pushing Arcana v1.",
+    "docs": "https://www.rime.ai/resources/arcana-v2",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-07-29",
+      "shutdown_date": "2026-08-15",
+      "replacement": [
+        "rime-coda"
+      ],
+      "source": "https://docs.rime.ai/docs/migrate-arcana-to-coda"
+    }
+  },
+  "providers": [
+    {
+      "id": "rime",
+      "model": "arcanav2",
+      "base_url": "https://users.rime.ai",
+      "endpoints": {
+        "audio": "POST /v1/rime-tts"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "rime",
+      "model": "arcanav2",
+      "base_url": "wss://users-ws.rime.ai",
+      "endpoints": {
+        "realtime": "WS /ws3"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "今天我们推出新一代文本转语音模型 Arcana v2。它是迄今最像真人的语音合成模型，比突破边界的 Arcana v1 更好、更快、更富表现力。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Launching Arcana v2: Upgraded Vibes with More Languages and On-Prem | Rime",
+      "url": "https://www.rime.ai/resources/arcana-v2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Remove Arcana model IDs - Rime Docs",
+      "url": "https://docs.rime.ai/docs/migrate-arcana-to-coda",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog - Rime Docs",
+      "url": "https://docs.rime.ai/docs/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Arcana Streaming HTTP - Rime Docs（存档 2026-06-06）",
+      "url": "https://web.archive.org/web/20260606140123/https://docs.rime.ai/api-reference/arcana/http.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Arcana Websockets JSON - Rime Docs（存档 2026-06-06）",
+      "url": "https://web.archive.org/web/20260606134656/https://docs.rime.ai/api-reference/arcana/websockets-json.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models - Rime Docs（存档 2026-06-06：production models 为 coda、arcanav3、arcanav2、mistv3、mistv2）",
+      "url": "https://web.archive.org/web/20260606141108/https://docs.rime.ai/docs/models.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Blog | Rime（存档 2025-10-14：Launching Arcana v2，August 18, 2025）",
+      "url": "https://web.archive.org/web/20251014124353/https://www.rime.ai/blog/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Launching Arcana v2 | Rime（存档 2025-08-19：原博客页，早于现网页所标的 August 20, 2025）",
+      "url": "https://web.archive.org/web/20250819161923/https://www.rime.ai/blog/arcana-v2/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Rime（存档 2026-06-12：Arcana $0.04、Mist $0.03 / 1k characters）",
+      "url": "https://web.archive.org/web/20260612051822/https://rime.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Enterprise Voice Cloning - Rime Docs",
+      "url": "https://web.archive.org/web/20251108063536/https://docs.rime.ai/platform/voice-cloning",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

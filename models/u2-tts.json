@@ -1,0 +1,117 @@
+{
+  "id": "u2-tts",
+  "object": "model",
+  "created": 1778630400,
+  "owned_by": "unisound",
+  "name": "U2-TTS",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_characters",
+      "input": 200,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "voice_cloning"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-05-13",
+    "knowledge_cutoff": null,
+    "description": "U2-TTS是云知声自研的语音合成大模型，在保证读音准确的基础上，进一步承载语气、情绪与副语言细节的表达。模型同时提供低延迟流式合成与长文本异步合成两种接入形态；发音语种、方言与音色风格通过参数组合指定，音频输出格式与采样率可按业务需要配置。模型适用于播报、朗读、交互式语音回复与数字人等语音输出场景。",
+    "docs": "https://maas.unisound.com/models/tts",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "unisound",
+      "model": "u2-tts",
+      "base_url": "https://maas-api.unisound.com",
+      "endpoints": {
+        "audio": "POST /v1/audio/speech/tasks"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "unisound",
+      "model": "u2-tts",
+      "base_url": "wss://maas-api.unisound.com",
+      "endpoints": {
+        "realtime": "WS /v1/ws/tts"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "U2-TTS is a speech synthesis large model developed in-house by Unisound. On top of accurate pronunciation, it further conveys tone, emotion, and paralinguistic detail. The model offers two forms of access: low-latency streaming synthesis and asynchronous long-text synthesis. The spoken language, dialect, and voice style are specified through parameter combinations, and the audio output format and sample rate can be configured to business needs. It is suitable for speech output scenarios such as announcements, read-aloud, interactive voice replies, and digital humans."
+    }
+  },
+  "sources": [
+    {
+      "title": "U2-TTS 语音合成 | 云知声 Token Hub 模型介绍",
+      "url": "https://maas.unisound.com/models/tts",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型发布 | 云知声MaaS 文档中心（发布日期）",
+      "url": "https://maas.unisound.com/docs/release",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "U2-TTS | 云知声模型广场（2 元/万字）",
+      "url": "https://maas.unisound.com/model-hub/u2-tts",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型价格（按量计费）| 云知声MaaS 文档中心",
+      "url": "https://maas.unisound.com/docs/price/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "创建异步语音合成任务 | 云知声Maas平台 API 参考（可传 u2-tts、u2-tts-clone、u2-tts-design）",
+      "url": "https://maas.unisound.com/docs/api/speech/t2a-async",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "同步语音合成 | 云知声Maas平台 API 参考（WebSocket，流式返回音频）",
+      "url": "https://maas.unisound.com/docs/api/speech/t2a-sync",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "接口概览 | 云知声Maas平台",
+      "url": "https://maas.unisound.com/docs/api/overview",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

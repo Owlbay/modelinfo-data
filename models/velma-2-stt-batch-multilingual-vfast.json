@@ -1,0 +1,91 @@
+{
+  "id": "velma-2-stt-batch-multilingual-vfast",
+  "object": "model",
+  "created": null,
+  "owned_by": "modulate",
+  "name": "Multilingual Fast Transcription Batch",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "hour",
+      "input": 0.03,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Fast multilingual batch transcription. Optionally declare the spoken language for the fastest path; otherwise the language is detected automatically.",
+    "docs": "https://docs.modulate.ai/api-reference/stt/batch-multilingual-vfast",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2027-05-24",
+      "replacement": [
+        "velma-2-stt-batch"
+      ],
+      "source": "https://docs.modulate.ai/guides/migrate-from-fast-stt"
+    }
+  },
+  "providers": [
+    {
+      "id": "modulate",
+      "model": "velma-2-stt-batch-multilingual-vfast",
+      "base_url": "https://platform.modulate.ai",
+      "endpoints": {
+        "audio": "POST /api/velma-2-stt-batch-multilingual-vfast"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "快速的多语言批量转写。可选择声明所说语言以走最快路径；否则自动检测语言。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Multilingual Fast Transcription Batch - Modulate",
+      "url": "https://docs.modulate.ai/api-reference/stt/batch-multilingual-vfast",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Migrate from the Fast transcription endpoints - Modulate",
+      "url": "https://docs.modulate.ai/guides/migrate-from-fast-stt",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FAQ - Modulate",
+      "url": "https://docs.modulate.ai/faq",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "btts-3",
+  "object": "model",
+  "created": 1785801600,
+  "owned_by": "bland",
+  "name": "BTTS V3",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 40,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "voice_cloning"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-08-04",
+    "knowledge_cutoff": null,
+    "description": "Current-generation TTS. Bland's recommended model for new voices and integrations.",
+    "docs": "https://docs.bland.ai/api-v1/get/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "bland",
+      "model": "btts-3",
+      "base_url": "https://api.bland.ai",
+      "endpoints": {
+        "audio": "POST /v2/audio/speech"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "bland",
+      "model": "btts-3",
+      "base_url": "wss://api.bland.ai",
+      "endpoints": {
+        "realtime": "WS /v2/tts/ws"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "BTTS_V3"
+  ],
+  "translations": {
+    "zh": {
+      "description": "当前一代 TTS。Bland 推荐用于新音色和新集成的模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "List Voice Models (v1) | Bland",
+      "url": "https://docs.bland.ai/api-v1/get/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech (OpenAI-compatible) | Bland",
+      "url": "https://docs.bland.ai/api-v2/post/audio-speech",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Realtime Speech (WebSocket) | Bland",
+      "url": "https://docs.bland.ai/api-v2/post/tts-ws",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Synthesize Speech (HTTP)（标准价 $0.04/千字符；现行 $0.015 为限时首发价） | Bland",
+      "url": "https://docs.bland.ai/api-v2/post/tts",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "List TTS Models | Bland",
+      "url": "https://docs.bland.ai/api-v2/get/tts-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Clone Voice | Bland",
+      "url": "https://docs.bland.ai/api-v1/post/clone",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Bland Speech v3: The first Human Speech Engine | Bland AI",
+      "url": "https://www.bland.ai/blog/bland-speech-v3-audio-realism-bench",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

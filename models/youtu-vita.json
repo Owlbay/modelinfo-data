@@ -1,0 +1,130 @@
+{
+  "id": "youtu-vita",
+  "object": "model",
+  "created": 1776643200,
+  "owned_by": "tencent",
+  "name": "YT-VITA",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 131072,
+    "input": 102400,
+    "output": 15360
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 1.2,
+      "output": 3.5,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-04-20",
+    "knowledge_cutoff": null,
+    "description": "VITA 是一款多模态理解模型，支持对视频和图片内容进行分析，可用于视频结构解析、图像目标检测等场景。",
+    "docs": "https://cloud.tencent.com/document/product/1823/130051",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-08-26",
+      "shutdown_date": "2026-10-15",
+      "replacement": [
+        "hy-vision-2.0-instruct",
+        "hunyuan-t1-vision-20250916",
+        "hunyuan-turbos-vision-video-20250728"
+      ],
+      "source": "https://cloud.tencent.com/announce/detail/2447"
+    }
+  },
+  "providers": [
+    {
+      "id": "tencent",
+      "model": "youtu-vita",
+      "base_url": "https://tokenhub.tencentmaas.com/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "VITA is a multimodal understanding model that supports analyzing video and image content and can be used in scenarios such as video structure parsing and image object detection."
+    }
+  },
+  "sources": [
+    {
+      "title": "模型列表 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/130051",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型价格 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/130055",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "产品动态 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/130675",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "图片理解 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/136956",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "视频理解 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/136957",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API 使用说明 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/130078",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "关于腾讯云 TokenHub 平台 YT-VITA 模型下线及切换升级的通知",
+      "url": "https://cloud.tencent.com/announce/detail/2447",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "大模型服务平台 TokenHub 产品公告",
+      "url": "https://cloud.tencent.com/document/product/1823/130758",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "【大模型服务平台 TokenHub】关于语言模型阶梯区间 K 值计算调整的通知（2026-11-24 前 1K = 1024 token）",
+      "url": "https://cloud.tencent.com/announce/detail/2590",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

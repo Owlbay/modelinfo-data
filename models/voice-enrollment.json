@@ -1,0 +1,85 @@
+{
+  "id": "voice-enrollment",
+  "object": "model",
+  "created": 1726185600,
+  "owned_by": "alibaba",
+  "name": "Voice-Enrollment",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "dashscope-sdk-official"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "voice_cloning"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2024-09-13",
+    "knowledge_cutoff": null,
+    "description": "The voice cloning service is powered by advanced large language model technology for feature extraction, enabling voice cloning without any training process. With only a very short audio sample, it can quickly generate a highly similar, natural-sounding custom voice. Large model voice design uses the FunAudioGen-VD model to create voices through text prompt descriptions. There is no requirement for any specific audio quality; simply describe the requirements for the target scenario in terms of timbre, tone, intonation, speaking rate, emotion, and other aspects of expressiveness to generate high-quality speech that faithfully reproduces the performance level of professional voice actors.",
+    "docs": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/voice-enrollment",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "voice-enrollment",
+      "base_url": "https://{WorkspaceId}.ap-southeast-1.maas.aliyuncs.com",
+      "endpoints": {
+        "audio": "POST /api/v1/services/audio/tts/customization"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "大模型声音复刻服务依托先进的大模型技术进行特征提取，无需训练过程就可以完成声音的复刻。仅需提供极短的音频，即可迅速生成高度相似且听感自然的定制声音。 大模型声音设计使用FunAudioGen-VD模型，支持通过文本Prompt描述，创造声音。无需受限任何音频质量，根据目标场景对音色、语气、语调、语速、情绪等各方面表现力的需求描述，即可生成高质量语音。高度还原专业配音演员的演出水准。"
+    }
+  },
+  "sources": [
+    {
+      "title": "voice-enrollment — Alibaba Cloud Model Studio",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/voice-enrollment",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "voice-enrollment | 阿里云百炼",
+      "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/voice-enrollment",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Qwen-Audio, CosyVoice Voice Cloning HTTP API Reference | Alibaba Cloud Model Studio",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/voice-clone-design-http-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model releases and updates | Alibaba Cloud Model Studio",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

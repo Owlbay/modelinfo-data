@@ -1,0 +1,125 @@
+{
+  "id": "gliner2-privacy-filter-pii-multi",
+  "object": "model",
+  "created": null,
+  "owned_by": "fastino",
+  "name": "GLiNER2 Privacy Filter PII",
+  "category": "decision",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 8192,
+    "input": 8192,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.03,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "fine_tuning"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "A 300M-parameter multilingual model for detecting and redacting personally identifiable information. Built for production privacy workflows.",
+    "docs": "https://fastino.ai/models/gliner2-pii",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-12-04",
+      "replacement": [
+        "GLiNER2",
+        "GLiNER 2.5",
+        "gliner-2.5-decide",
+        "glide"
+      ],
+      "source": "https://docs.fastino.ai/changelog"
+    }
+  },
+  "providers": [
+    {
+      "id": "fastino",
+      "model": "fastino/gliner2-privacy-filter-PII-multi",
+      "base_url": "https://api.fastino.ai",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "fastino/gliner2-privacy-filter-PII-multi"
+  ],
+  "translations": {
+    "zh": {
+      "description": "一款 3 亿参数的多语言模型，用于检测和遮蔽个人身份信息。专为生产环境的隐私工作流打造。"
+    }
+  },
+  "sources": [
+    {
+      "title": "GLiNER2-PII: Open-Source PII Detection Model | Fastino Labs",
+      "url": "https://fastino.ai/models/gliner2-pii",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog（2026-12-04：Base-model inference retired for decoder, GLiGuard and PII models）| Fastino API Docs",
+      "url": "https://docs.fastino.ai/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model catalog（2026-11-16 存档，下线前：8,192 tokens，$0.03 / $0）| Fastino API Docs",
+      "url": "https://web.archive.org/web/20261116035456/https://docs.fastino.ai/concepts/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model catalog（Encoders：仍可训练，full、lora）| Fastino API Docs",
+      "url": "https://docs.fastino.ai/concepts/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Fastino 官方公开接口 GET /v1/base-models（fastino/gliner2-privacy-filter-PII-multi：context_window 8192，is_chat_model true，supports_inference false，training_types full、lora）",
+      "url": "https://api.fastino.ai/v1/base-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Fastino OpenAPI（servers https://api.fastino.ai；POST /v1/chat/completions；is_chat_model 定义；缓存价等于输入价表示未单独定价）",
+      "url": "https://docs.fastino.ai/openapi.json",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Authentication（OpenAI- and Anthropic-compatible SDKs）| Fastino API Docs",
+      "url": "https://docs.fastino.ai/authentication",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GLiNER2-PII 官方模型卡（gliner2-privacy-filter-PII-multi 即 GLiNER2-PII）| Hugging Face",
+      "url": "https://huggingface.co/fastino/gliner2-privacy-filter-PII-multi",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "pinecone-rerank-v0",
+  "object": "model",
+  "created": 1733270400,
+  "owned_by": "pinecone",
+  "name": "pinecone-rerank-v0",
+  "category": "rerank",
+  "api": {
+    "types": [
+      "rerank"
+    ],
+    "sdk": [
+      "pinecone",
+      "@pinecone-database/pinecone"
+    ]
+  },
+  "limits": {
+    "context": 512,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": 0.002,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2024-12-04",
+    "knowledge_cutoff": null,
+    "description": "The model is optimized for precision in RAG reranking tasks It assigns a relevance score from 0 to 1 for each query-document pair, with higher scores indicating a stronger match. To maintain accuracy, we’ve set the model’s maximum context length to 512 tokens — an optimal limit for preserving ranking quality in reranking tasks.",
+    "docs": "https://docs.pinecone.io/models/pinecone-rerank-v0",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pinecone",
+      "model": "pinecone-rerank-v0",
+      "base_url": "https://api.pinecone.io",
+      "endpoints": {
+        "rerank": "POST /rerank"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "该模型针对 RAG 重排任务的精度进行了优化。它为每个查询-文档对给出 0 到 1 的相关性分数，分数越高表示匹配越强。为保持准确性，我们将模型的最大上下文长度设为 512 个 token——这是在重排任务中保持排序质量的最佳上限。"
+    }
+  },
+  "sources": [
+    {
+      "title": "pinecone-rerank-v0 | Pinecone Docs",
+      "url": "https://docs.pinecone.io/models/pinecone-rerank-v0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Rerank results | Pinecone API reference",
+      "url": "https://docs.pinecone.io/reference/api/latest/inference/rerank",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Rerank results（SDK 示例） | Pinecone Docs",
+      "url": "https://docs.pinecone.io/guides/search/rerank-results",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "2024 release notes（2024-12-04） | Pinecone Docs",
+      "url": "https://docs.pinecone.io/release-notes/2024",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Pinecone",
+      "url": "https://www.pinecone.io/pricing/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

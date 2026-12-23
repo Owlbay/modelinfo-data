@@ -1,0 +1,93 @@
+{
+  "id": "tavus-raven-1",
+  "object": "model",
+  "created": 1770681600,
+  "owned_by": "tavus",
+  "name": "Raven-1",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-02-10",
+    "knowledge_cutoff": null,
+    "description": "Introducing Raven-1. A multimodal perception system that captures not just what users say, but how they say it, how they look when they say it, and what that combination actually means. It interprets tone, expression, hesitation, and context in real time, enabling AI that can truly understand intent rather than simply respond to words.",
+    "docs": "https://www.tavus.io/blog/raven-1-bringing-emotional-intelligence-to-artificial-intelligence",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tavus",
+      "model": "raven-1",
+      "base_url": "https://tavusapi.com",
+      "endpoints": {
+        "realtime": "POST /v2/conversations"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "隆重推出 Raven-1。这是一个多模态感知系统，不仅捕捉用户说了什么，还捕捉他们怎么说、说话时的神态，以及这些组合在一起的真正含义。它实时解读语气、表情、犹豫和上下文，使 AI 能够真正理解意图，而不只是对字词作出回应。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Raven-1: Bringing Emotional Intelligence to Artificial Intelligence",
+      "url": "https://www.tavus.io/blog/raven-1-bringing-emotional-intelligence-to-artificial-intelligence",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Tavus Docs",
+      "url": "https://docs.tavus.io/sections/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Perception | Tavus Docs",
+      "url": "https://docs.tavus.io/sections/conversational-video-interface/pal/perception",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Tool Calling for Perception | Tavus Docs",
+      "url": "https://docs.tavus.io/sections/conversational-video-interface/pal/perception-tool",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create PAL | Tavus Docs",
+      "url": "https://docs.tavus.io/api-reference/pals/create-pal",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create Conversation | Tavus Docs",
+      "url": "https://docs.tavus.io/api-reference/conversations/create-conversation",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

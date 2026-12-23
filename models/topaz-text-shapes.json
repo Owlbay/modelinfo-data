@@ -1,0 +1,96 @@
+{
+  "id": "topaz-text-shapes",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Text & Shapes",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Text & Shapes is designed for images dominated by typography, logos, UI elements, and geometric shapes. It prioritizes edge clarity and shape accuracy during upscaling.",
+    "docs": "https://developer.topazlabs.com/image-models/upscaling-and-enhancement/precision/text-and-shapes",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "topaz-wonder-3.5"
+      ],
+      "source": "https://developer.topazlabs.com/image-models/upscaling-and-enhancement/precision/text-and-shapes"
+    }
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "Text Refine",
+      "base_url": "https://api.topazlabs.com/image/v1",
+      "endpoints": {
+        "images": "POST /enhance/async"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Text & Shapes 专为以文字排版、徽标、UI 元素和几何形状为主的图像设计。它在放大过程中优先保证边缘清晰度和形状准确性。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Text & Shapes | Developer Documentation",
+      "url": "https://developer.topazlabs.com/image-models/upscaling-and-enhancement/precision/text-and-shapes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/image",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "All Active Models | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/all-active-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Precision Upscaling | Developer Documentation",
+      "url": "https://developer.topazlabs.com/image-models/upscaling-and-enhancement/precision",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

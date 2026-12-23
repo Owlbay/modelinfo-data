@@ -1,0 +1,104 @@
+{
+  "id": "veed-fabric-h3",
+  "object": "model",
+  "created": 1796083200,
+  "owned_by": "veed",
+  "name": "VEED Fabric H3",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": [
+      "veed",
+      "@veedstudio/sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.125,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-01",
+    "knowledge_cutoff": null,
+    "description": "Turn an image and a speech recording into a talking video, guided by a text prompt.\n\nFor the first time on the VEED API, direct the performance with a text prompt: the emotion, the gestures, the objects and the camera.\n\nVEED Fabric H3 turns one image and up to 14 seconds of speech audio into a talking video. A text prompt directs the emotion, gestures, objects and camera move. The output is an MP4 at 24 fps, at 768p, 1080p or 2K. It costs $0.125–$0.25 per second.",
+    "docs": "https://api.veed.io/models/fabric-h3",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "veed",
+      "model": "fabric-h3",
+      "base_url": "https://api.veed.io/v1",
+      "endpoints": {
+        "video": "POST /fabric-h3"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "将一张图像和一段语音录音变成说话视频，并由文本提示词引导。\n\n在 VEED API 上首次可以用文本提示词指导表演：情绪、手势、物体和镜头。\n\nVEED Fabric H3 将一张图像和最长 14 秒的语音音频变成说话视频。文本提示词指导情绪、手势、物体和镜头运动。输出为 24 fps 的 MP4，分辨率为 768p、1080p 或 2K。费用为每秒 0.125–0.25 美元。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Fabric H3 API · VEED API",
+      "url": "https://api.veed.io/models/fabric-h3",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "POST /v1/fabric-h3 · VEED API",
+      "url": "https://api.veed.io/docs/api/post-v1-fabric-h3",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing · VEED API",
+      "url": "https://api.veed.io/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Fabric H3 is now live on the VEED API",
+      "url": "https://www.veed.io/newsroom/fabric-h3-is-now-live-veed-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Getting started with the Python SDK · VEED API",
+      "url": "https://api.veed.io/docs/guides/getting-started-python",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Getting started with the Node SDK · VEED API",
+      "url": "https://api.veed.io/docs/guides/getting-started-node",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

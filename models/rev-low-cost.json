@@ -1,0 +1,109 @@
+{
+  "id": "rev-low-cost",
+  "object": "model",
+  "created": 1727827200,
+  "owned_by": "rev",
+  "name": "Reverb Turbo",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "hour",
+      "input": 0.1,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "diarization",
+    "timestamps"
+  ],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2024-10-02",
+    "knowledge_cutoff": null,
+    "description": "Updated US deployment of the Asynchronous Speech-to-Text API to support new low-cost transcription using Reverb Turbo model.\n\nIt can be used by specifying `\"transcriber\": \"low_cost\"` in the request.",
+    "docs": "https://docs.rev.ai/api/asynchronous/changelogs/2024-10-02-low_cost_support",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-07-28",
+      "replacement": [
+        "rev-machine"
+      ],
+      "source": "https://docs.rev.ai/api/asynchronous/changelogs/2026-07-28-low-cost-deprecation"
+    }
+  },
+  "providers": [
+    {
+      "id": "rev",
+      "model": "low_cost",
+      "base_url": "https://api.rev.ai/speechtotext/v1",
+      "endpoints": {
+        "audio": "POST /jobs"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "更新了异步语音转文本 API 的美国部署，以支持使用 Reverb Turbo 模型的全新低成本转写。\n\n在请求中指定 `\"transcriber\": \"low_cost\"` 即可使用。"
+    }
+  },
+  "sources": [
+    {
+      "title": "2024-10-02 Low-cost transcription | Rev AI Changelog",
+      "url": "https://docs.rev.ai/api/asynchronous/changelogs/2024-10-02-low_cost_support",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "2026-07-28 low_cost deprecation | Rev AI Changelog",
+      "url": "https://docs.rev.ai/api/asynchronous/changelogs/2026-07-28-low-cost-deprecation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Asynchronous Speech-to-Text API Changelog | Rev AI Documentation",
+      "url": "https://docs.rev.ai/api/asynchronous/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Asynchronous Speech-to-Text API Overview | Rev AI Documentation",
+      "url": "https://docs.rev.ai/api/asynchronous",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Rev AI（存档 2026-07-12，原网址 https://www.rev.ai/pricing）",
+      "url": "https://web.archive.org/web/20260712124924/https://www.rev.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Features",
+      "url": "https://docs.rev.ai/api/features",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

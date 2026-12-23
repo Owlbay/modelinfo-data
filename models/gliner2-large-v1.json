@@ -1,0 +1,120 @@
+{
+  "id": "gliner2-large-v1",
+  "object": "model",
+  "created": null,
+  "owned_by": "fastino",
+  "name": "GLiNER2 Large",
+  "category": "decision",
+  "api": {
+    "types": [
+      "chat",
+      "messages",
+      "responses"
+    ],
+    "sdk": [
+      "@anthropic-ai/sdk",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 8192,
+    "input": 8192,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.03,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "fine_tuning"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Extract entities, classify text, and generate JSON from any document in real time.\nEntity extraction. Identify people, companies, products, locations, and any custom entity types.\nText classification. Classify inputs for tool calling, model routing, or complex intent and sentiment classification\nStructured parsing. Convert messy text into clean JSON or database-ready fields.",
+    "docs": "https://fastino.ai/models/gliner2",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "fastino",
+      "model": "fastino/gliner2-large-v1",
+      "base_url": "https://api.fastino.ai",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "messages": "POST /v1/messages",
+        "responses": "POST /v1/responses"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "fastino/gliner2-large-v1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "从任何文档中实时抽取实体、分类文本并生成 JSON。\n实体抽取。识别人物、公司、产品、地点以及任何自定义实体类型。\n文本分类。为工具调用、模型路由或复杂的意图与情感分类对输入进行分类\n结构化解析。将杂乱文本转换为干净的 JSON 或可直接入库的字段。"
+    }
+  },
+  "sources": [
+    {
+      "title": "GLiNER2: Open-Source Entity Extraction Model（GLiNER2 系列页）",
+      "url": "https://fastino.ai/models/gliner2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model catalog - Fastino API Docs（模型 ID、上下文、价格、微调方式）",
+      "url": "https://docs.fastino.ai/concepts/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing - Fastino API Docs",
+      "url": "https://docs.fastino.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GLiNER inference with /v1/chat/completions - Fastino API Docs",
+      "url": "https://docs.fastino.ai/inference/chat-completions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Fastino OpenAPI（/v1/chat/completions、/v1/messages、/v1/responses 接口定义）",
+      "url": "https://docs.fastino.ai/openapi.json",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Fastino API authentication: generate and use API keys - Fastino API Docs（OpenAI、Anthropic 兼容 SDK）",
+      "url": "https://docs.fastino.ai/authentication",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GET /v1/base-models（官方实时模型目录：上下文、输入上限、价格、微调）",
+      "url": "https://api.fastino.ai/v1/base-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GET /v1/models（官方兼容接口模型列表：能力）",
+      "url": "https://api.fastino.ai/v1/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

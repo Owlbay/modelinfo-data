@@ -1,0 +1,155 @@
+{
+  "id": "step-tts-vivid",
+  "object": "model",
+  "created": null,
+  "owned_by": "stepfun",
+  "name": "Step TTS Vivid",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_characters",
+      "input": 190,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "voice_cloning",
+    "timestamps"
+  ],
+  "info": {
+    "status": "deprecated",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "音色极具真人感，在外呼场景下，几乎难以与真人区分。\n核心优势\n真人拟真度：音色质感与细节刻画逼真，适合对“听起来像真人”有硬性要求的业务；\n6 种情绪、4种风格、3种语言可控：内置 6 种情绪 与 4 种风格 控制；支持粤语、四川话、日语。",
+    "docs": "https://web.archive.org/web/20251217154837/https://platform.stepfun.com/docs/llm/audio",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-12-24",
+      "replacement": [
+        "stepaudio-3-tts",
+        "stepaudio-2.5-tts"
+      ],
+      "source": "https://platform.stepfun.com/docs/zh/guides/models/deprecations"
+    }
+  },
+  "providers": [
+    {
+      "id": "stepfun",
+      "model": "step-tts-vivid",
+      "base_url": "https://api.stepfun.com/v1",
+      "endpoints": {
+        "audio": "POST /audio/speech"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "stepfun",
+      "model": "step-tts-vivid",
+      "base_url": "wss://api.stepfun.com/v1",
+      "endpoints": {
+        "audio": "WS /realtime/audio"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "stepfun",
+      "model": "step-tts-vivid",
+      "base_url": "https://api.stepfun.ai/v1",
+      "endpoints": {
+        "audio": "POST /audio/speech"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "stepfun",
+      "model": "step-tts-vivid",
+      "base_url": "wss://api.stepfun.ai/v1",
+      "endpoints": {
+        "audio": "WS /realtime/audio"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "The voices feel extremely human; in outbound-call scenarios they are almost indistinguishable from real people.\nCore strengths\nHuman likeness: voice texture and detail are rendered realistically, suitable for businesses with a hard requirement of \"sounding like a real person\";\nControllable across 6 emotions, 4 styles and 3 languages: built-in control of 6 emotions and 4 styles; supports Cantonese, Sichuanese and Japanese."
+    }
+  },
+  "sources": [
+    {
+      "title": "语音大模型 | 阶跃星辰开放平台（存档，原网址 https://platform.stepfun.com/docs/llm/audio）",
+      "url": "https://web.archive.org/web/20251217154837/https://platform.stepfun.com/docs/llm/audio",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "定价与限速 | 阶跃星辰开放平台（存档，原网址 https://platform.stepfun.com/docs/pricing/details）",
+      "url": "https://web.archive.org/web/20260316152315/https://platform.stepfun.com/docs/pricing/details",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "语音合成 | StepFun 开放平台文档",
+      "url": "https://platform.stepfun.com/docs/zh/api-reference/audio/create-audio",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "流式语音合成 | StepFun 开放平台文档",
+      "url": "https://platform.stepfun.com/docs/zh/api-reference/audio/ws-audio",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text-to-Speech | StepFun API reference",
+      "url": "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Streaming Text-to-Speech | StepFun API reference",
+      "url": "https://platform.stepfun.ai/docs/en/api-reference/audio/ws-audio",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "语音合成 | 阶跃星辰开放平台（存档，原网址 https://platform.stepfun.com/docs/api-reference/audio/create_audio）",
+      "url": "https://web.archive.org/web/20251217230017/https://platform.stepfun.com/docs/api-reference/audio/create_audio",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型下线与迁移 - StepFun 开放平台文档中心",
+      "url": "https://platform.stepfun.com/docs/zh/guides/models/deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "定价与限速 – Step API（存档，原网址 https://platform.stepfun.com/docs/pricing/details）",
+      "url": "https://web.archive.org/web/20250512183459/https://platform.stepfun.com/docs/pricing/details",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

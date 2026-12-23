@@ -1,0 +1,112 @@
+{
+  "id": "ssfm-v30",
+  "object": "model",
+  "created": null,
+  "owned_by": "typecast",
+  "name": "SSFM 3.0",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "@neosapience/typecast-js",
+      "typecast-python"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming",
+    "voice_cloning",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Natural prosody; 35+ languages; 7 emotion presets and Smart Emotion\nSmart Emotion: Automatically detects the appropriate emotion from the text context and applies it to the voice.\nEmotion Presets: normal, happy, sad, angry, whisper, toneup, tonedown (available across all voices)\nLanguages Supported: English, Korean, Arabic, Bengali, Bulgarian, Cantonese, Chinese (Mandarin), Croatian, Czech, Danish, Dutch, Finnish, French, German, Greek, Hindi, Hungarian, Indonesian, Italian, Japanese, Malay, Min Nan, Norwegian, Polish, Portuguese, Punjabi, Romanian, Russian, Slovak, Spanish, Swedish, Tagalog, Tamil, Thai, Turkish, Ukrainian, Vietnamese",
+    "docs": "https://typecast.ai/docs/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "typecast",
+      "model": "ssfm-v30",
+      "base_url": "https://api.typecast.ai",
+      "endpoints": {
+        "audio": "POST /v1/text-to-speech"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "韵律自然；35+ 种语言；7 种情感预设与 Smart Emotion\nSmart Emotion：根据文本语境自动识别合适的情感并应用到语音中。\n情感预设：normal、happy、sad、angry、whisper、toneup、tonedown（所有音色均可用）\n支持语言：英语、韩语、阿拉伯语、孟加拉语、保加利亚语、粤语、中文（普通话）、克罗地亚语、捷克语、丹麦语、荷兰语、芬兰语、法语、德语、希腊语、印地语、匈牙利语、印度尼西亚语、意大利语、日语、马来语、闽南语、挪威语、波兰语、葡萄牙语、旁遮普语、罗马尼亚语、俄语、斯洛伐克语、西班牙语、瑞典语、他加禄语、泰米尔语、泰语、土耳其语、乌克兰语、越南语"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models | Typecast",
+      "url": "https://typecast.ai/docs/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Typecast",
+      "url": "https://typecast.ai/docs/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text To Speech | Typecast",
+      "url": "https://typecast.ai/docs/api-reference/text-to-speech/text-to-speech",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Streaming Text To Speech | Typecast",
+      "url": "https://typecast.ai/docs/api-reference/text-to-speech/streaming-text-to-speech",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text To Speech with Timestamps | Typecast",
+      "url": "https://typecast.ai/docs/api-reference/text-to-speech/text-to-speech-with-timestamps",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create Instant Clone | Typecast",
+      "url": "https://typecast.ai/docs/api-reference/custom-voices/create-instant-clone",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK | Typecast",
+      "url": "https://typecast.ai/docs/sdk/python",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "JavaScript/TypeScript SDK | Typecast",
+      "url": "https://typecast.ai/docs/sdk/javascript",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text-to-Speech API Pricing & Plans | Typecast API",
+      "url": "https://typecast.ai/pricing/api/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

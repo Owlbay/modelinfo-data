@@ -1,0 +1,97 @@
+{
+  "id": "pangram-image-flash-1",
+  "object": "model",
+  "created": 1793750400,
+  "owned_by": "pangram",
+  "name": "Pangram Image Flash 1",
+  "category": "moderation",
+  "api": {
+    "types": [
+      "moderation"
+    ],
+    "sdk": [
+      "pangram-sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image",
+      "video"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": 0.05,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-04",
+    "knowledge_cutoff": null,
+    "description": "A smaller, faster model, Pangram Image Flash 1.0, with:\nState-of-the-art performance at detecting frontier AI video generators\nFrame by frame analysis of AI edited videos",
+    "docs": "https://www.pangram.com/blog/introducing-pangram-image-1-0",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pangram",
+      "model": "pangram-image-flash-1",
+      "base_url": "https://image.external-api.pangram.com",
+      "endpoints": {
+        "moderation": "POST /v1/tasks"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "更小、更快的模型 Pangram Image Flash 1.0，具备：\n检测前沿 AI 视频生成器的业界领先性能\n对 AI 编辑视频的逐帧分析"
+    }
+  },
+  "sources": [
+    {
+      "title": "Introducing Pangram Image 1.0 | Pangram",
+      "url": "https://www.pangram.com/blog/introducing-pangram-image-1-0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image Detection - Pangram Labs",
+      "url": "https://docs.pangram.com/api-reference/image-detection",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video Detection - Pangram Labs（POST https://video.external-api.pangram.com/v1/video/tasks，返回 version 为 image-flash-1）",
+      "url": "https://docs.pangram.com/api-reference/video-detection",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK - Pangram Labs",
+      "url": "https://docs.pangram.com/sdk/python",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Pangram（图像每张 $0.05，视频每秒 $0.05）",
+      "url": "https://www.pangram.com/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

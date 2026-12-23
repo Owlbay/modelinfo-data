@@ -1,0 +1,109 @@
+{
+  "id": "pplx-70b-chat",
+  "object": "model",
+  "created": 1701216000,
+  "owned_by": "perplexity",
+  "name": "pplx-70b-chat",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 4096,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 1,
+      "output": 1,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2023-11-29",
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://web.archive.org/web/20240202213304id_/https://docs.perplexity.ai/docs/model-cards",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2024-02-23",
+      "shutdown_date": "2024-03-15",
+      "source": "https://web.archive.org/web/20240224154334id_/https://docs.perplexity.ai/changelog/api-updates-february-2024"
+    }
+  },
+  "providers": [
+    {
+      "id": "perplexity",
+      "model": "pplx-70b-chat",
+      "base_url": "https://api.perplexity.ai",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {},
+  "sources": [
+    {
+      "title": "存档：Supported Models | Perplexity Docs（2024-02-02，上下文 4096）",
+      "url": "https://web.archive.org/web/20240202213304id_/https://docs.perplexity.ai/docs/model-cards",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing PPLX online LLMs | Perplexity Blog（Nov 29, 2023：pplx-70b-chat are out of alpha, and are now accessible with our general release）",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-pplx-online-llms",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：API Updates February 2024 | Perplexity Docs（as of March 15 不再提供）",
+      "url": "https://web.archive.org/web/20240224154334id_/https://docs.perplexity.ai/changelog/api-updates-february-2024",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Model Deprecation Notice | Perplexity Docs（该名称又列入 5 月 14 日停用名单）",
+      "url": "https://web.archive.org/web/20240513183305id_/https://docs.perplexity.ai/changelog/new-models-llama-3-sonar-family",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Pricing | Perplexity Docs（70B 按参数量计价，页面更新于 2024-03-04 前后）",
+      "url": "https://web.archive.org/web/20240320144941id_/https://docs.perplexity.ai/docs/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Chat Completions | Perplexity API Reference（POST /chat/completions，model 取值含该 ID，支持 stream）",
+      "url": "https://web.archive.org/web/20240201144226id_/https://docs.perplexity.ai/reference/post_chat_completions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Getting Started with pplx-api（OpenAI client-compatible）",
+      "url": "https://web.archive.org/web/20240301095240id_/https://docs.perplexity.ai/docs/getting-started",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

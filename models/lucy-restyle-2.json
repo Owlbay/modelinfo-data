@@ -1,0 +1,135 @@
+{
+  "id": "lucy-restyle-2",
+  "object": "model",
+  "created": null,
+  "owned_by": "decart",
+  "name": "Lucy Restyle 2",
+  "category": "video",
+  "api": {
+    "types": [
+      "realtime",
+      "video"
+    ],
+    "sdk": [
+      "@decartai/sdk",
+      "decart"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.01,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "editing"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "With the Decart API, you can restyle entire videos using text prompts. Simply upload a video and describe the style you want to apply, and Lucy Restyle will transform your video while maintaining temporal consistency and motion throughout.\nLucy Restyle excels at applying artistic styles, aesthetic transformations, and visual filters to videos of any length up to 30 minutes. It supports long-form content, making it perfect for restyling full videos from start to finish in a single workflow.",
+    "docs": "https://docs.platform.decart.ai/models/video/video-restyling",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "decart",
+      "model": "lucy-restyle-2",
+      "base_url": "wss://api.decart.ai",
+      "endpoints": {
+        "realtime": "WS /v1/stream"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "decart",
+      "model": "lucy-restyle-2",
+      "base_url": "https://api.decart.ai",
+      "endpoints": {
+        "video": "POST /v1/jobs/lucy-restyle-2"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "lucy-restyle-latest",
+    "lucy-restyle-v2v",
+    "mirage_v2"
+  ],
+  "translations": {
+    "zh": {
+      "description": "借助 Decart API，你可以使用文本提示词为整段视频重塑风格。只需上传视频并描述想要应用的风格，Lucy Restyle 就会转换你的视频，并始终保持时间一致性和动作连贯。\nLucy Restyle 擅长为时长不超过 30 分钟的任意长度视频应用艺术风格、美学转换和视觉滤镜。它支持长篇内容，非常适合在单一工作流中从头到尾为完整视频重塑风格。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Video Restyling | Decart Platform",
+      "url": "https://docs.platform.decart.ai/models/video/video-restyling",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Lucy Restyle 2 API Reference | Decart Platform",
+      "url": "https://docs.platform.decart.ai/api-reference/lucy-restyle-2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Decart Platform",
+      "url": "https://docs.platform.decart.ai/getting-started/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Decart Platform",
+      "url": "https://docs.platform.decart.ai/getting-started/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video Restyling（Realtime） | Decart Platform",
+      "url": "https://docs.platform.decart.ai/models/realtime/video-restyling",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Decart Platform（存档，原网址 https://docs.platform.decart.ai/getting-started/models，旧 ID mirage_v2、lucy-restyle-v2v）",
+      "url": "https://web.archive.org/web/20260330025135/https://docs.platform.decart.ai/getting-started/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Resolve Model Aliases | Decart Platform（2026-12-23 调用该接口，旧 ID 均解析到 lucy-restyle-2）",
+      "url": "https://docs.platform.decart.ai/api-reference/resolve-model-aliases",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "JavaScript SDK | Decart Platform",
+      "url": "https://docs.platform.decart.ai/sdks/javascript",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK | Decart Platform",
+      "url": "https://docs.platform.decart.ai/sdks/python",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

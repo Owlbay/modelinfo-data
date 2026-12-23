@@ -1,0 +1,104 @@
+{
+  "id": "meshy-7",
+  "object": "model",
+  "created": 1786492800,
+  "owned_by": "meshy",
+  "name": "Meshy 7",
+  "category": "3d",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "3d"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2026-08-12",
+    "knowledge_cutoff": null,
+    "description": "Meshy 7 makes 8K textures natively, not by upscaling. Use 8K for close-up cinematics and hero assets. For assets in a real-time engine, 2K or 4K is usually enough.",
+    "docs": "https://www.meshy.ai/blog/meshy-7-image-to-3d-geometry-alignment",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-09-18",
+      "replacement": [
+        "meshy-7.1"
+      ],
+      "source": "https://docs.meshy.ai/en/api/deprecations"
+    }
+  },
+  "providers": [
+    {
+      "id": "meshy",
+      "model": "meshy-7",
+      "base_url": "https://api.meshy.ai",
+      "endpoints": {
+        "3d": "POST /openapi/v2/retexture"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Meshy 7 原生生成 8K 贴图，而非通过放大得到。特写过场动画和主角级资产请使用 8K。对于实时引擎中的资产，2K 或 4K 通常已足够。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Meshy 7: Pushing the frontier of 3D alignment",
+      "url": "https://www.meshy.ai/blog/meshy-7-image-to-3d-geometry-alignment",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models (API v2) | Meshy Docs",
+      "url": "https://docs.meshy.ai/en/api/v2/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Retexture API (v2) | Meshy Docs",
+      "url": "https://docs.meshy.ai/en/api/v2/retexture",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image to 3D API | Meshy Docs",
+      "url": "https://docs.meshy.ai/en/api/image-to-3d",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Meshy Docs",
+      "url": "https://docs.meshy.ai/en/api/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deprecations | Meshy Docs",
+      "url": "https://docs.meshy.ai/en/api/deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Meshy Docs（按积分计费，未公布积分单价）",
+      "url": "https://docs.meshy.ai/en/api/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

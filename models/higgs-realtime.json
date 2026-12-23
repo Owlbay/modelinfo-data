@@ -1,0 +1,124 @@
+{
+  "id": "higgs-realtime",
+  "object": "model",
+  "created": 1785801600,
+  "owned_by": "boson",
+  "name": "Higgs Realtime",
+  "category": "speech",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "text",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.75,
+      "output": 4.5,
+      "cache_read": 0.25,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming",
+    "caching",
+    "web_search",
+    "voice_cloning"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-08-04",
+    "knowledge_cutoff": null,
+    "description": "Real conversations are fluid, and real work rarely fits into a single request. Higgs Realtime is a real-time, audio-native model and API built for the way people actually talk—following the conversation, handling interruptions, adapting mid-sentence as tasks change, and carrying workflows through to completion. Trained across multiple stages on 10M+ audio hours, it leads major deployed voice models with public APIs on real-time audio benchmarks and is compatible with the OpenAI Realtime API.",
+    "docs": "https://docs.boson.ai/models/higgs-realtime/overview",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "boson",
+      "model": "higgs-realtime",
+      "base_url": "wss://api.boson.ai",
+      "endpoints": {
+        "realtime": "WS /v1/realtime"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "真实的对话是流动的，真实的工作也很少能装进单次请求。Higgs Realtime 是一款实时、音频原生的模型与 API，为人们实际的说话方式而打造：跟随对话、处理打断、在任务变化时于句中调整，并将工作流推进到完成。它经过多个阶段、超过 1000 万小时音频的训练，在实时音频基准测试中领先于已部署且提供公开 API 的主要语音模型，并兼容 OpenAI Realtime API。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Overview - Boson",
+      "url": "https://docs.boson.ai/models/higgs-realtime/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Higgs Realtime: cost-efficient, real-time speech-to-speech model – Boson AI",
+      "url": "https://www.boson.ai/blog/higgs-realtime",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Connections and sessions - Boson",
+      "url": "https://docs.boson.ai/models/higgs-realtime/guides/connections-and-sessions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Reasoning - Boson",
+      "url": "https://docs.boson.ai/models/higgs-realtime/guides/reasoning",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image input - Boson",
+      "url": "https://docs.boson.ai/models/higgs-realtime/guides/image-input",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Tool use - Boson",
+      "url": "https://docs.boson.ai/models/higgs-realtime/guides/tool-calling",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Migrate an existing integration - Boson",
+      "url": "https://docs.boson.ai/models/higgs-realtime/migrate-an-existing-integration",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Server events - Boson",
+      "url": "https://docs.boson.ai/api-reference/realtime/server-events",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing - Boson",
+      "url": "https://docs.boson.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

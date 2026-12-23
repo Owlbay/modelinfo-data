@@ -1,0 +1,98 @@
+{
+  "id": "ideogram-1",
+  "object": "model",
+  "created": 1709078400,
+  "owned_by": "ideogram",
+  "name": "Ideogram 1.0",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.02,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2024-02-28",
+    "knowledge_cutoff": null,
+    "description": "We’re excited to release Ideogram 1.0, our most advanced text-to-image model to date. Trained from scratch like all Ideogram models, Ideogram 1.0 offers state-of-the-art text rendering, unprecedented photorealism and prompt adherence, and a new feature called Magic Prompt that helps you write detailed prompts for beautiful, creative images.",
+    "docs": "https://web.archive.org/web/20240301204631/https://about.ideogram.ai/1.0",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "ideogram",
+      "model": "V_1",
+      "base_url": "https://api.ideogram.ai",
+      "endpoints": {
+        "images": "POST /generate"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "V_1",
+    "V_1_TURBO"
+  ],
+  "translations": {
+    "zh": {
+      "description": "我们很高兴发布 Ideogram 1.0，这是我们迄今最先进的文生图模型。与所有 Ideogram 模型一样，Ideogram 1.0 从零开始训练，提供最先进的文字渲染、前所未有的照片级真实感和提示词遵循能力，以及一项名为 Magic Prompt 的新功能，帮助你撰写详细的提示词，生成精美而富有创意的图像。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Ideogram 1.0（Feb 28, 2024 发布公告，存档；原网址 https://about.ideogram.ai/1.0）",
+      "url": "https://web.archive.org/web/20240301204631/https://about.ideogram.ai/1.0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Generate (legacy)（model 取值 V_1、V_1_TURBO、V_2、V_2_TURBO）| Ideogram API Docs",
+      "url": "https://developer.ideogram.ai/v1/api-reference/legacy-endpoints/generate",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Remix (legacy)（image_file 输入；/generate 与 /remix 支持全部模型取值）| Ideogram API Docs",
+      "url": "https://developer.ideogram.ai/v1/api-reference/legacy-endpoints/remix",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Lifecycle and Deprecations（2.0 仍可用；旧版 v1 端点继续可用，均无下线日期）| Ideogram API Docs",
+      "url": "https://developer.ideogram.ai/v2/ideogram-api/deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Ideogram API Pricing（Ideogram 2.0：Turbo $0.05、Default $0.08、Quality $0.12；Ideogram 1.0：Turbo $0.02、Default $0.06 每张）",
+      "url": "https://ideogram.ai/pricing/?pricing_tab=api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

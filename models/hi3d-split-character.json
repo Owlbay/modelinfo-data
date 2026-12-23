@@ -1,0 +1,121 @@
+{
+  "id": "hi3d-split-character",
+  "object": "model",
+  "created": 1780963200,
+  "owned_by": "hi3d",
+  "name": "Split_character",
+  "category": "3d",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "3d"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 0.4,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 2.8,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-06-09",
+    "knowledge_cutoff": null,
+    "description": "character: character splitting with templates and joints.",
+    "docs": "https://docs.hi3d.ai/en/api/api-reference/list/split-create-task",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "hi3d",
+      "model": "character",
+      "base_url": "https://api.hitem3d.ai",
+      "endpoints": {
+        "3d": "POST /open-api/v1/split/create-task"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "hi3d",
+      "model": "character",
+      "base_url": "https://api.hitem3d.cn",
+      "endpoints": {
+        "3d": "POST /open-api/v1/split/create-task"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "CNY",
+          "unit": "request",
+          "input": null,
+          "output": 2.8,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "character：角色拆件，支持模板和连接件。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Model Splitting | Hi3D Docs",
+      "url": "https://docs.hi3d.ai/en/api/api-reference/list/split-create-task",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "拆件 | Hi3D Docs（国内站，api.hitem3d.cn）",
+      "url": "https://docs.hi3d.cn/zh/api/api-reference/list/split-create-task",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model pricing | Hi3D Docs（Split_character 20 积分/次，刊例价 $0.40）",
+      "url": "https://docs.hi3d.ai/en/api/getting-started/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型定价 | Hi3D Docs（国内站，Split_character 20 积分/次，刊例价 ￥2.80）",
+      "url": "https://docs.hi3d.cn/zh/api/getting-started/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Hi3D Docs",
+      "url": "https://docs.hi3d.ai/en/api/api-reference/changelog",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

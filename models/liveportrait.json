@@ -1,0 +1,121 @@
+{
+  "id": "liveportrait",
+  "object": "model",
+  "created": 1730937600,
+  "owned_by": "alibaba",
+  "name": "LivePortrait",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image",
+      "audio"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.002868,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "input": null,
+      "output": 0.02,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-11-07",
+    "knowledge_cutoff": null,
+    "description": "liveportrait是一个人物视频生成模型，可基于人物肖像图片和人声音频文件，快速、轻量化地生成人物肖像动态视频。",
+    "docs": "https://web.archive.org/web/20250421220519/https://help.aliyun.com/zh/model-studio/liveportrait-api",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-07-10",
+      "shutdown_date": "2026-10-10",
+      "replacement": [
+        "wan2.7-r2v"
+      ],
+      "source": "https://platform.qianwenai.com/docs/changelog/model-deprecations/old-models.md"
+    }
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "liveportrait",
+      "base_url": "https://dashscope.aliyuncs.com",
+      "endpoints": {
+        "video": "POST /api/v1/services/aigc/image2video/video-synthesis/"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "liveportrait is a character video generation model that quickly and in a lightweight manner generates dynamic portrait videos from a character portrait image and a human voice audio file."
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：LivePortrait 视频生成 API详情（原网址 https://help.aliyun.com/zh/model-studio/liveportrait-api）",
+      "url": "https://web.archive.org/web/20250421220519/https://help.aliyun.com/zh/model-studio/liveportrait-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：图生播报视频-灵动人像LivePortrait（原网址 https://help.aliyun.com/zh/model-studio/liveportrait-quick-start/）",
+      "url": "https://web.archive.org/web/20250624042830/https://help.aliyun.com/zh/model-studio/liveportrait-quick-start/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Alibaba Cloud model list and pricing（原网址 https://www.alibabacloud.com/help/en/model-studio/models）",
+      "url": "https://web.archive.org/web/20260304021333/https://www.alibabacloud.com/help/en/model-studio/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型上架与更新-大模型服务平台百炼-阿里云",
+      "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "【大模型服务平台百炼】部分老旧模型下线通知-阿里云官网公告",
+      "url": "https://www.aliyun.com/notice/118434",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "部分老旧模型下线通知 - 千问AI平台",
+      "url": "https://platform.qianwenai.com/docs/changelog/model-deprecations/old-models.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型下线机制说明-大模型服务平台百炼(Model Studio)-阿里云帮助中心",
+      "url": "https://help.aliyun.com/zh/model-studio/model-depreciation",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "wand-vega-previs-1.0-flash",
+  "object": "model",
+  "created": null,
+  "owned_by": "tencent",
+  "name": "WAND-Vega-Previs-1.0-flash",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "3d"
+    ],
+    "output": [
+      "video",
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 14,
+      "output": 70,
+      "cache_read": 0.7,
+      "cache_write": 28
+    }
+  ],
+  "price_details": [
+    {
+      "currency": "CNY",
+      "unit": "minute",
+      "amount": 0.21,
+      "charge": "session",
+      "condition": "cloud_rendering",
+      "note": "云端建模渲染耗时另计（21000 tokens/分钟，10 元/百万 tokens），按小数点后两位计数"
+    }
+  ],
+  "features": [
+    "caching",
+    "editing"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "适合短视频、短剧等简单场景生成，主打快速与空间/角色定位的3D 白模预演视频制作。提供剧本或分镜后，生成纯几何体搭建的真实 3D 白模预演视频，用于确定视频场景、人物站位、景别、结构比例与物体大小、运镜走向。",
+    "docs": "https://cloud.tencent.com/document/product/1823/141292",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tencent",
+      "model": "wand-vega-previs-1.0-flash",
+      "base_url": "https://tokenhub.tencentmaas.com",
+      "endpoints": {
+        "video": "POST /v1/wand/videos/previs"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Suited to generating simple scenes for short videos and short dramas, producing 3D white-model previs videos with a focus on speed and spatial/character positioning. Given a script or storyboard, it generates a true 3D white-model previs video built purely from geometric shapes, used to settle the scene, character positions, shot scale, structural proportions and object sizes, and camera movement."
+    }
+  },
+  "sources": [
+    {
+      "title": "WAND 白模视频调用指南 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/141292",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型列表 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/130051",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型价格 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/130055",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "视频生成模型调用概览 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/135738",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

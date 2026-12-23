@@ -1,0 +1,82 @@
+{
+  "id": "topaz-thm-2",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Themis 2",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Themis 2 reduces blur caused by rapid camera movement or fast-moving subjects. It recovers clarity and sharpness while avoiding the harsh edges and artifacts aggressive sharpening introduces.\nIt is best suited to action footage, handheld shots, and fast motion where traditional sharpening can't recover lost detail.",
+    "docs": "https://developer.topazlabs.com/video-models/other-utilities/themis-2-motion-deblur",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "thm-2",
+      "base_url": "https://api.topazlabs.com",
+      "endpoints": {
+        "video": "POST /video/"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "thm-2"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Themis 2 可减少由镜头快速移动或主体快速运动造成的模糊。它能恢复清晰度和锐度，同时避免激进锐化带来的生硬边缘和伪影。\n它最适合动作画面、手持拍摄的镜头，以及传统锐化无法恢复丢失细节的快速运动画面。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Themis 2 (Motion Deblur) | Developer Documentation",
+      "url": "https://developer.topazlabs.com/video-models/other-utilities/themis-2-motion-deblur",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

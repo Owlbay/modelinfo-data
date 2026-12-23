@@ -1,0 +1,97 @@
+{
+  "id": "xing-video2.0-reference",
+  "object": "model",
+  "created": null,
+  "owned_by": "teleai",
+  "name": "Xing-Video2.0-Reference",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "output": [
+      "video",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "input": null,
+      "output": 0.22,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "price_details": [
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "amount": 0.22,
+      "charge": "output",
+      "modality": "video",
+      "dimensions": {
+        "resolution": "480p"
+      }
+    },
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "amount": 0.48,
+      "charge": "output",
+      "modality": "video",
+      "dimensions": {
+        "resolution": "720p"
+      }
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "全模态参考视频生成，支持文本提示词+参考图/参考视频/参考音频输入，生成与参考内容在形象、服装、声音上保持一致的视频，覆盖主体复现、音画同步等能力",
+    "docs": "https://www.teleai.com.cn/product/Video-Generation",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [],
+  "aliases": [
+    "Xing-Video2.0-Reference"
+  ],
+  "translations": {
+    "en": {
+      "description": "Omni-modal reference video generation. Supports text prompt + reference image / reference video / reference audio input, and generates videos that stay consistent with the reference content in appearance, clothing, and voice, covering capabilities such as subject reproduction and audio-visual synchronization"
+    }
+  },
+  "sources": [
+    {
+      "title": "视频生成（Xing-Video2.0 与 Xing-Video2.0-Reference；480p 0.22 元/秒，720p 0.48 元/秒）| 天翼AI开放平台",
+      "url": "https://www.teleai.com.cn/product/Video-Generation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Xing-Video2.0-Reference（算法编码：8005400063）接口文档 | 天翼AI开放平台",
+      "url": "https://www.teleai.com.cn/doc/uLnGkMitBGtSSH0Fqg8M/TiIKLjeeKFdhxEGwDgsM",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

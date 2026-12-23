@@ -1,0 +1,115 @@
+{
+  "id": "imagetext",
+  "object": "model",
+  "created": null,
+  "owned_by": "google",
+  "name": "Imagen for Captioning & VQA",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": [
+      "google-cloud-aiplatform"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": 80,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": 0.0015,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "imagetext is the name of the model that supports image captioning. imagetext generates a caption from an image you provide based on the language that you specify. The model supports the following languages: English (en), German (de), French (fr), Spanish (es) and Italian (it).\n\nImagen for Captioning & VQA (imagetext) is the name of the model that supports image question and answering. Imagen for Captioning & VQA answers a question provided for a given image, even if it hasn't been seen before by the model.",
+    "docs": "https://web.archive.org/web/20240806221649/https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/image-captioning",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "gemini-2.5-flash-image"
+      ],
+      "source": "https://docs.cloud.google.com/gemini/platform/models/model-versions"
+    }
+  },
+  "providers": [
+    {
+      "id": "vertex-ai",
+      "model": "imagetext",
+      "base_url": "https://{LOCATION}-aiplatform.googleapis.com",
+      "endpoints": {
+        "generate": "POST /v1/projects/{PROJECT_ID}/locations/{LOCATION}/publishers/google/models/imagetext:predict"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "imagetext@001"
+  ],
+  "translations": {
+    "zh": {
+      "description": "imagetext 是支持图像描述生成的模型名称。imagetext 会根据你指定的语言，为你提供的图像生成描述文字。该模型支持以下语言：英语（en）、德语（de）、法语（fr）、西班牙语（es）和意大利语（it）。\n\nImagen for Captioning & VQA（imagetext）是支持图像问答的模型名称。Imagen for Captioning & VQA 可针对给定图像回答所提的问题，即使模型此前从未见过该图像。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Image captions | Generative AI on Vertex AI（原网址 https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/image-captioning）",
+      "url": "https://web.archive.org/web/20240806221649/https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/image-captioning",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model versions and lifecycle | Gemini platform",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/model-versions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Visual question and answering (VQA) | Generative AI on Vertex AI（原网址 https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/visual-question-answering）",
+      "url": "https://web.archive.org/web/20240814183519/https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/visual-question-answering",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Class ImageTextModel | Vertex AI SDK for Python",
+      "url": "https://docs.cloud.google.com/python/docs/reference/vertexai/latest/vertexai.vision_models.ImageTextModel",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Vertex AI release notes",
+      "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Generative AI on Vertex AI deprecations",
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Pricing | Generative AI on Vertex AI（原网址 https://cloud.google.com/vertex-ai/generative-ai/pricing）",
+      "url": "https://web.archive.org/web/20250115042548/https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

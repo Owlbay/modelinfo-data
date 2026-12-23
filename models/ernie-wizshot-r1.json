@@ -1,0 +1,112 @@
+{
+  "id": "ernie-wizshot-r1",
+  "object": "model",
+  "created": null,
+  "owned_by": "baidu",
+  "name": "ERNIE-Wizshot-R1",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "input": null,
+      "output": 0.157,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "price_details": [
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "amount": 0.157,
+      "charge": "output",
+      "modality": "video",
+      "condition": "without_video_input",
+      "dimensions": {
+        "resolution": "720p"
+      }
+    },
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "amount": 0.24,
+      "charge": "output",
+      "modality": "video",
+      "condition": "with_video_input",
+      "dimensions": {
+        "resolution": "720p"
+      },
+      "note": "含视频输入时，按输入与输出视频的总时长计费"
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "面向高质量、规模化视频创作场景，支持基于文本及图片、音频、视频等多模态参考输入",
+    "docs": "https://cloud.baidu.com/doc/qianfan-api/s/gmx2xotv0",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "baidu",
+      "model": "ernie-wizshot-r1",
+      "base_url": "https://qianfan.baidubce.com",
+      "endpoints": {
+        "video": "POST /v2/mm/ernie"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Designed for high-quality, large-scale video creation, with support for text as well as multimodal reference inputs such as images, audio, and video"
+    }
+  },
+  "sources": [
+    {
+      "title": "创建视频生成任务（ERNIE-Wizshot-R1） | 百度千帆 API 参考",
+      "url": "https://cloud.baidu.com/doc/qianfan-api/s/gmx2xotv0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "百度千帆产品页",
+      "url": "https://cloud.baidu.com/product/qianfan.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型服务计费 | 百度千帆",
+      "url": "https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

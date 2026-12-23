@@ -1,0 +1,92 @@
+{
+  "id": "flux-outpainting-v1",
+  "object": "model",
+  "created": 1778716800,
+  "owned_by": "black-forest-labs",
+  "name": "FLUX Outpainting",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.1,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-05-14",
+    "knowledge_cutoff": null,
+    "description": "Expand any image beyond its borders in a single call.\nFLUX Outpainting extends an image naturally in any direction, filling new regions with contextually coherent content in a single call. Useful for aspect-ratio changes, banner generation, social media reformatting, or giving a composition more room to breathe.",
+    "docs": "https://docs.bfl.ml/flux_tools/flux_outpainting",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "black-forest-labs",
+      "model": "flux-tools/outpainting-v1",
+      "base_url": "https://api.bfl.ai",
+      "endpoints": {
+        "images": "POST /v1/flux-tools/outpainting-v1"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "flux-tools/outpainting-v1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "只需一次调用，即可将任意图像扩展到其边界之外。\nFLUX Outpainting 可在任意方向上自然地扩展图像，一次调用即可用上下文连贯的内容填充新区域。适用于更改宽高比、生成横幅、调整社交媒体版式，或为构图留出更多空间。"
+    }
+  },
+  "sources": [
+    {
+      "title": "FLUX Outpainting | Black Forest Labs Docs",
+      "url": "https://docs.bfl.ml/flux_tools/flux_outpainting",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Release Notes | Black Forest Labs Docs",
+      "url": "https://docs.bfl.ml/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Black Forest Labs",
+      "url": "https://bfl.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FLUX API OpenAPI specification",
+      "url": "https://api.bfl.ai/openapi.json",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "id": "hunyuan-vision",
+  "object": "model",
+  "created": 1720051200,
+  "owned_by": "tencent",
+  "name": "hunyuan-vision",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": 6144,
+    "output": 16384
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 18,
+      "output": 18,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-07-04",
+    "knowledge_cutoff": null,
+    "description": "混元最新多模态模型，支持图片+文本输入生成文本内容。\n图片基础识别：对图片中主体、元素、场景等进行识别\n图片内容创作：对图片进行概述、创作广告文案、朋友圈、诗词等\n图片多轮对话：输出单张图片进行多轮交互问答\n图片分析推理：对图片中逻辑关系、数学题、代码、图表进行统计分析\n图片知识问答：对图片包含的知识点进行问答，例如历史事件、电影海报\n图片 OCR：对自然生活场景、非自然场景的图片识别文字。",
+    "docs": "https://web.archive.org/web/20251204203358/https://cloud.tencent.com/document/product/1729/104753",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tencent",
+      "model": "hunyuan-vision",
+      "base_url": "https://api.hunyuan.cloud.tencent.com/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Hunyuan's latest multimodal model, which takes image + text input and generates text.\nBasic image recognition: recognizes the subjects, elements and scenes in an image\nImage-based content creation: summarizes images and writes ad copy, social media posts, poems and more\nMulti-turn image conversation: outputs multi-turn interactive Q&A about a single image\nImage analysis and reasoning: performs statistical analysis of logical relationships, math problems, code and charts in images\nImage knowledge Q&A: answers questions about knowledge contained in an image, such as historical events and movie posters\nImage OCR: recognizes text in images of natural everyday scenes and non-natural scenes."
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：产品概述 | 腾讯混元大模型（原网址 https://cloud.tencent.com/document/product/1729/104753）",
+      "url": "https://web.archive.org/web/20251204203358/https://cloud.tencent.com/document/product/1729/104753",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：产品动态 | 腾讯混元大模型（原网址 https://cloud.tencent.com/document/product/1729/97765）",
+      "url": "https://web.archive.org/web/20260623023700/https://cloud.tencent.com/document/product/1729/97765",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：混元生文计费概述 | 腾讯混元大模型（原网址 https://cloud.tencent.com/document/product/1729/97731）",
+      "url": "https://web.archive.org/web/20260110102408/https://cloud.tencent.com/document/product/1729/97731",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "对话 ChatCompletions 接口 | 腾讯混元大模型",
+      "url": "https://cloud.tencent.com/document/product/1729/105701",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：混元 OpenAI 兼容接口相关调用示例 | 腾讯混元大模型（原网址 https://cloud.tencent.com/document/product/1729/111007）",
+      "url": "https://web.archive.org/web/20250827113300/https://cloud.tencent.com/document/product/1729/111007",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "【TokenHub】腾讯云大模型旧平台下线及 TokenHub 迁移公告",
+      "url": "https://cloud.tencent.com/announce/detail/2287",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "【大模型服务平台 TokenHub】关于语言模型阶梯区间 K 值计算调整的通知（2026-11-24 前 1K = 1024 token）",
+      "url": "https://cloud.tencent.com/announce/detail/2590",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

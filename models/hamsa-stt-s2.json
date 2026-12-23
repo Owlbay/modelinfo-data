@@ -1,0 +1,86 @@
+{
+  "id": "hamsa-stt-s2",
+  "object": "model",
+  "created": null,
+  "owned_by": "hamsa",
+  "name": "Hamsa-STT-S2",
+  "category": "speech",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://docs.tryhamsa.com/agents/settings/voice-and-language",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-09-24",
+      "shutdown_date": "2026-11-18",
+      "replacement": [
+        "hamsa-stt-s4"
+      ],
+      "source": "https://docs.tryhamsa.com/changelog/main"
+    }
+  },
+  "providers": [
+    {
+      "id": "hamsa",
+      "model": "s2",
+      "base_url": "wss://api.tryhamsa.com",
+      "endpoints": {
+        "realtime": "WS /v1/realtime/ws"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "Hamsa-STT-S2-deprecated"
+  ],
+  "translations": {},
+  "sources": [
+    {
+      "title": "Voice, language and dialect | Hamsa Docs",
+      "url": "https://docs.tryhamsa.com/agents/settings/voice-and-language",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Hamsa Docs（2026-09-24 弃用，2026-11-18 下线）",
+      "url": "https://docs.tryhamsa.com/changelog/main",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech to text (Realtime WebSocket) | Hamsa Docs",
+      "url": "https://docs.tryhamsa.com/websocket/realtime/speech-to-text",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech-to-Text (WebSocket) | Hamsa Docs（存档，2026-09-04，下线前 model 可选 s2、s3）",
+      "url": "https://web.archive.org/web/20260904141450/https://docs.tryhamsa.com/websocket/websocket-stt",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

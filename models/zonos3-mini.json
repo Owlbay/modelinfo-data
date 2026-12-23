@@ -1,0 +1,103 @@
+{
+  "id": "zonos3-mini",
+  "object": "model",
+  "created": 1794182400,
+  "owned_by": "zyphra",
+  "name": "ZONOS3-Mini",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 32768,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_bytes",
+      "input": 10,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "voice_cloning"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-09",
+    "knowledge_cutoff": null,
+    "description": "ZONOS3-Mini is Zyphra’s compact, open-source text-to-speech model, delivering natural reliable speech and high-fidelity voice cloning with just 100 million active parameters. It runs in real time on phones and laptops, including directly in the browser.\nClone a voice from an audio sample, or design a character by shaping age, accent and vocal texture. Steer emotion, pace and delivery down to individual words for games, narration and voice assistants.\nRun ZONOS3-Mini locally with our browser and native runtimes, or access it through Zyphra Inference. Model weights are released under Apache 2.0.",
+    "docs": "https://www.zyphra.com/models/zonos3-mini",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "zyphra",
+      "model": "zyphra/ZONOS3-Mini",
+      "base_url": "https://api.zyphracloud.com/api/v1",
+      "endpoints": {
+        "audio": "POST /audio/speech"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "zyphra/ZONOS3-Mini",
+    "zyphra/zonos3-mini"
+  ],
+  "translations": {
+    "zh": {
+      "description": "ZONOS3-Mini 是 Zyphra 的紧凑型开源文本转语音模型，仅用 1 亿激活参数就能提供自然可靠的语音和高保真声音克隆。它可在手机和笔记本电脑上实时运行，包括直接在浏览器中运行。\n可从音频样本克隆声音，或通过塑造年龄、口音和嗓音质感来设计角色。可将情绪、语速和表达方式的控制细化到单个词，适用于游戏、旁白和语音助手。\n可使用我们的浏览器运行时和原生运行时在本地运行 ZONOS3-Mini，或通过 Zyphra Inference 访问。模型权重以 Apache 2.0 许可发布。"
+    }
+  },
+  "sources": [
+    {
+      "title": "ZONOS3-Mini | Zyphra",
+      "url": "https://www.zyphra.com/models/zonos3-mini",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ZONOS3-Mini (release post, November 9, 2026) | Zyphra",
+      "url": "https://www.zyphra.com/our-work/zonos3-mini",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Open Intelligence | Zyphra (pricing)",
+      "url": "https://www.zyphra.com/open-intelligence",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Zyphra Platform models list",
+      "url": "https://api.zyphracloud.com/api/v1/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Zyphra Platform OpenAPI",
+      "url": "https://api.zyphracloud.com/api/openapi.json",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

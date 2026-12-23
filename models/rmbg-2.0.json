@@ -1,0 +1,105 @@
+{
+  "id": "rmbg-2.0",
+  "object": "model",
+  "created": 1731456000,
+  "owned_by": "bria",
+  "name": "RMBG 2.0",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": [
+      "bria-client",
+      "@bria-ai/client"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.018,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2024-11-13",
+    "knowledge_cutoff": null,
+    "description": "If you’re looking for the most precise and advanced solution for background removal, RMBG v2.0 by BRIA AI is precisely what you need. Based on the innovative BiRefNet architecture, this model is designed to deliver outstanding results even in the most challenging environments and highly detailed images. RMBG v2.0 is a product of meticulous scientific work and training on diverse and complex datasets, ensuring high accuracy, flexibility, and adaptability to meet various commercial needs.",
+    "docs": "https://bria.ai/introducing-the-rmbg-v2-0-model-the-next-generation-in-background-removal-from-images",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "bria",
+      "model": "RMBG2",
+      "base_url": "https://engine.prod.bria-api.com",
+      "endpoints": {
+        "images": "POST /v2/image/edit/remove_background"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "bria-rmbg2"
+  ],
+  "translations": {
+    "zh": {
+      "description": "如果你正在寻找最精准、最先进的背景移除解决方案，BRIA AI 的 RMBG v2.0 正是你所需要的。该模型基于创新的 BiRefNet 架构，旨在即使在最具挑战性的环境和细节极其丰富的图像中也能提供出色的效果。RMBG v2.0 是严谨科学工作以及在多样而复杂的数据集上训练的成果，确保高准确性、灵活性和适应性，以满足各种商业需求。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Introducing the RMBG v2.0 Model – The Next Generation in Background Removal from Images | Bria",
+      "url": "https://bria.ai/introducing-the-rmbg-v2-0-model-the-next-generation-in-background-removal-from-images",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Remove Background",
+      "url": "https://docs.bria.ai/image-editing/editing/background-remove",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Bria Docs: RMBG 3.0 is live",
+      "url": "https://docs.bria.ai/whats-new/rmbg-3",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Bria",
+      "url": "https://bria.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK (bria-client)",
+      "url": "https://docs.bria.ai/integration-methods/python-sdk",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "TypeScript SDK (@bria-ai/client)",
+      "url": "https://docs.bria.ai/integration-methods/typescript-sdk",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

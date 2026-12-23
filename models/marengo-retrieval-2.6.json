@@ -1,0 +1,100 @@
+{
+  "id": "marengo-retrieval-2.6",
+  "object": "model",
+  "created": null,
+  "owned_by": "twelvelabs",
+  "name": "Marengo-retrieval-2.6",
+  "category": "embedding",
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": [
+      "twelvelabs",
+      "twelvelabs-js"
+    ]
+  },
+  "limits": {
+    "context": 77,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "This version of the Marengo video understanding engine creates embeddings that you can use in various downstream tasks. For details, see the Create embeddings section.",
+    "docs": "https://web.archive.org/web/20241105060017/https://docs.twelvelabs.io/docs/video-understanding-engines",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2025-06-13",
+      "replacement": [
+        "marengo2.7"
+      ],
+      "source": "https://docs.twelvelabs.io/docs/get-started/release-notes/2025/6/13"
+    }
+  },
+  "providers": [
+    {
+      "id": "twelvelabs",
+      "model": "Marengo-retrieval-2.6",
+      "base_url": "https://api.twelvelabs.io/v1.2",
+      "endpoints": {
+        "embeddings": "POST /embed"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "Marengo-retrieval-2.6"
+  ],
+  "translations": {
+    "zh": {
+      "description": "这一版本的 Marengo 视频理解引擎用于创建嵌入，可用于各种下游任务。详情请参阅“创建嵌入”一节。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Video understanding engines | Twelve Labs Docs（2024-11-05，原网址 https://docs.twelvelabs.io/docs/video-understanding-engines）",
+      "url": "https://web.archive.org/web/20241105060017/https://docs.twelvelabs.io/docs/video-understanding-engines",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Create text embeddings | Twelve Labs Docs（2024-11-05，1024 维、最多 77 token，Python / Node.js SDK 示例）",
+      "url": "https://web.archive.org/web/20241105072612/https://docs.twelvelabs.io/docs/create-text-embeddings",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Create text embeddings | Twelve Labs Docs（2024-05-18，POST https://api.twelvelabs.io/v1.2/embed）",
+      "url": "https://web.archive.org/web/20240518044411id_/https://docs.twelvelabs.io/docs/create-text-embeddings",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "TwelveLabs Embed API Beta（Nov 13, 2024：Marengo-retrieval-2.6，Video, Audio, Image, Text）| TwelveLabs",
+      "url": "https://www.twelvelabs.io/blog/introducing-twelve-labs-embed-api-open-beta",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "June 13, 2025 | TwelveLabs（Marengo 2.6 and API v1.2 have been deprecated）",
+      "url": "https://docs.twelvelabs.io/docs/get-started/release-notes/2025/6/13",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

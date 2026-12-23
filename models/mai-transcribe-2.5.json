@@ -1,0 +1,96 @@
+{
+  "id": "mai-transcribe-2.5",
+  "object": "model",
+  "created": 1796256000,
+  "owned_by": "microsoft",
+  "name": "MAI-Transcribe-2.5",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "azure-ai-transcription"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "hour",
+      "input": 0.1,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "diarization",
+    "timestamps"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": "2026-12-03",
+    "knowledge_cutoff": null,
+    "description": "MAI-Transcribe-2.5 is a speech-to-text model built in-house by the Microsoft AI team, delivering reliable transcription across 65 languages. It powers video captions, meeting transcription, accessibility tools, call analysis, content creation workflows, and voice agents. Beyond raw transcription, this generation adds speaker diarization to separate and label multiple speakers in a single recording, and word-level timestamps that pinpoint exactly who spoke and when. Keyword biasing makes transcription domain-aware, improving recognition of industry and scientific terms, proper names, and other specialized vocabulary.",
+    "docs": "https://ai.azure.com/catalog/models/MAI-Transcribe-2.5",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "microsoft",
+      "model": "MAI-Transcribe-2.5",
+      "base_url": "https://<resource-name>.cognitiveservices.azure.com",
+      "endpoints": {
+        "audio": "POST /speechtotext/transcriptions:transcribe?api-version=2025-10-15"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "MAI-Transcribe-2.5"
+  ],
+  "translations": {
+    "zh": {
+      "description": "MAI-Transcribe-2.5 是由 Microsoft AI 团队自研的语音转文本模型，可在 65 种语言中提供可靠的转写。它为视频字幕、会议转写、无障碍工具、通话分析、内容创作工作流和语音智能体提供支持。除原始转写之外，这一代还新增了说话人分离，可在单段录音中区分并标注多位说话人，并新增词级时间戳，可精确定位谁在何时说话。关键词偏置使转写具备领域感知能力，提升对行业与科学术语、专有名称及其他专业词汇的识别。"
+    }
+  },
+  "sources": [
+    {
+      "title": "MAI-Transcribe-2.5 — Microsoft Foundry Model Catalog",
+      "url": "https://ai.azure.com/catalog/models/MAI-Transcribe-2.5",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "MAI-Transcribe-2.5 (2026-12-03) | Microsoft AI",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "MAI-Transcribe - Speech service | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LLM Speech API - Speech service (Python) | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech?tabs=new-foundry%2Cwindows&pivots=programming-language-python",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

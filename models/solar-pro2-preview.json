@@ -1,0 +1,98 @@
+{
+  "id": "solar-pro2-preview",
+  "object": "model",
+  "created": 1747699200,
+  "owned_by": "upstage",
+  "name": "Solar Pro 2 Preview",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 65536,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-05-20",
+    "knowledge_cutoff": "2025-03",
+    "description": "A high-performance model from Upstage that supports both Chat and Reasoning modes, allowing users to tailor performance based on task complexity. Reasoning mode provides structured, multi-step thinking for complex tasks, while Chat mode delivers fast, direct responses for simpler queries. By supporting both modes in a single model, this design achieves an optimal balance of speed, accuracy, and resource efficiency for diverse use cases.",
+    "docs": "https://console.upstage.ai/docs/models/history",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2025-07-15",
+      "replacement": [
+        "solar-pro-4"
+      ],
+      "source": "https://console.upstage.ai/docs/models/history"
+    }
+  },
+  "providers": [
+    {
+      "id": "upstage",
+      "model": "solar-pro2-preview",
+      "base_url": "https://api.upstage.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": "reasoning_effort"
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Upstage 推出的高性能模型，同时支持聊天和推理模式，让用户可以根据任务复杂度调整性能。推理模式为复杂任务提供结构化的多步思考，聊天模式则为较简单的查询提供快速、直接的回复。通过在单个模型中支持两种模式，这一设计为多样化的使用场景实现了速度、准确性和资源效率的最佳平衡。"
+    }
+  },
+  "sources": [
+    {
+      "title": "All Models and Version History | Upstage Model Catalog",
+      "url": "https://console.upstage.ai/docs/models/history",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Solar Pro 2 Preview: Small. Powerful. Now with reasoning.（May 20, 2025）| Upstage Blog",
+      "url": "https://www.upstage.ai/blog/en/solar-pro-2-preview-small-powerful-now-with-reasoning",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat completions API | Upstage Docs",
+      "url": "https://console.upstage.ai/api/chat",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": "sabia-4",
+  "object": "model",
+  "created": 1768780800,
+  "owned_by": "maritaca",
+  "name": "Sabiá 4",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat",
+      "responses",
+      "batch"
+    ],
+    "sdk": [
+      "openai",
+      "maritalk"
+    ]
+  },
+  "limits": {
+    "context": 128000,
+    "input": null,
+    "output": 32768
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "BRL",
+      "unit": "1M_tokens",
+      "input": 5,
+      "output": 20,
+      "cache_read": 1.25,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching",
+    "batch",
+    "web_search",
+    "code_execution"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-01-19",
+    "knowledge_cutoff": "2024-08",
+    "description": "General-purpose model focused on agentic capability and Brazilian context, recommended for uses that need accuracy with cost efficiency. Read the technical paper (arXiv) for more details.\nExample use cases: Drafting and reviewing briefs and opinions, tutoring for exams, analyzing and synthesizing long documents, and orchestrating multi-step agentic workflows.",
+    "docs": "https://docs.maritaca.ai/en/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "maritaca",
+      "model": "sabia-4",
+      "base_url": "https://chat.maritaca.ai/api",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /v1/responses",
+        "batch": "POST /batches"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "maritaca",
+      "model": "sabia-4-br-sp",
+      "base_url": "https://chat.maritaca.ai/api",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /v1/responses",
+        "batch": "POST /batches"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "BRL",
+          "unit": "1M_tokens",
+          "input": 6.5,
+          "output": 26,
+          "cache_read": 1.63,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [
+    "sabia-4-2026-01-06",
+    "sabia-4-br-sp"
+  ],
+  "translations": {
+    "zh": {
+      "description": "通用模型，侧重智能体能力和巴西语境，推荐用于既需要准确性又要兼顾成本效率的场景。更多细节请阅读技术论文（arXiv）。\n用例示例：起草和审阅诉讼文书与法律意见书、考试辅导、分析和综合长文档，以及编排多步骤智能体工作流。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/precos",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Sabiá-4 — Maritaca AI",
+      "url": "https://www.maritaca.ai/en/blog/sabia-4/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "List Models Response | Maritaca API Documentation（128K = 128000、1M = 1000000、32K = 32768 的依据）",
+      "url": "https://docs.maritaca.ai/api/en/list-models-response",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Modelos | Maritaca API Documentation（2026-05-19 存档，训练数据截止）",
+      "url": "https://web.archive.org/web/20260519074746/https://docs.maritaca.ai/pt/modelos",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/api/pt/completion",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Responses API | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/responses-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Prompt Caching | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/prompt-caching",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Function Calls | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/function-call",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Structured Outputs | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/structured-outputs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Batch API | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/batch-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Document & PDF Processing | Maritaca API Documentation（图片与文档先经 OCR 转成文本再交给模型）",
+      "url": "https://docs.maritaca.ai/en/files",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Library | Maritaca API Documentation（maritalk 包）",
+      "url": "https://docs.maritaca.ai/en/library",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Built-in Tools | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/tools",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

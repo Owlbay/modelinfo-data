@@ -1,0 +1,106 @@
+{
+  "id": "relace-embed-v1",
+  "object": "model",
+  "created": 1747180800,
+  "owned_by": "relace",
+  "name": "Relace Embed v1",
+  "category": "embedding",
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.18,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-05-14",
+    "knowledge_cutoff": null,
+    "description": "Embed code snippets into a vector database for semantic search.",
+    "docs": "https://web.archive.org/web/20260514220032/https://docs.relace.ai/api-reference/embed-code/embed.md",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "relace",
+      "model": "relace-embed-v1",
+      "base_url": "https://embeddings.endpoint.relace.run",
+      "endpoints": {
+        "embeddings": "POST /v1/code/embed"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "relace-embed"
+  ],
+  "translations": {
+    "zh": {
+      "description": "将代码片段嵌入向量数据库，用于语义搜索。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Embed Code | Relace Docs（2026-05-14，原网址 https://docs.relace.ai/api-reference/embed-code/embed.md；model 示例值 relace-embed-v1）",
+      "url": "https://web.archive.org/web/20260514220032/https://docs.relace.ai/api-reference/embed-code/embed.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Embeddings Quickstart | Relace Docs（2026-05-14，原网址 https://docs.relace.ai/docs/embeddings/quickstart.md）",
+      "url": "https://web.archive.org/web/20260514215458/https://docs.relace.ai/docs/embeddings/quickstart.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Relace Pricing（2026-06-06，原网址 https://relace.ai/pricing；写作 relace-embed，输入 $0.18）",
+      "url": "https://web.archive.org/web/20260606020138/https://relace.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Relace Pricing（2026-07-19，原网址 https://relace.ai/pricing；已不列 relace-embed）",
+      "url": "https://web.archive.org/web/20260719041516/https://relace.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SoTA Code Retrieval with Embeddings + Rerank（2025-05-14，发布 Relace 的代码向量与重排模型，正文未写出模型 ID）| Relace Blog",
+      "url": "https://www.relace.ai/blog/code-retrieval",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introduction | Relace Docs（现行模型接口只列 /v1/code/apply、/v1/code/compact、/v1/search/chat/completions 等，已不含向量接口）",
+      "url": "https://docs.relace.ai/api-reference/introduction",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Relace 文档目录 llms.txt（现行文档已不列 Embed Code 页面）",
+      "url": "https://docs.relace.ai/llms.txt",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

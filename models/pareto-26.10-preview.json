@@ -1,0 +1,108 @@
+{
+  "id": "pareto-26.10-preview",
+  "object": "model",
+  "created": 1790812800,
+  "owned_by": "unbiased",
+  "name": "Pareto 26.10 Preview",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat",
+      "messages"
+    ],
+    "sdk": [
+      "anthropic",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.8,
+      "output": 3.2,
+      "cache_read": 0.03,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-10-01",
+    "knowledge_cutoff": null,
+    "description": "Pareto 26.10 is in preview: lower token prices, preliminary frontier results on four benchmarks, and a zero-data-retention tier.",
+    "docs": "https://web.archive.org/web/20261004114245/https://unbiased.ai/blog/pareto-26-10-preview/",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "pareto-26.10"
+      ],
+      "source": "https://web.archive.org/web/20261031191120/https://unbiased.ai/changelog/"
+    }
+  },
+  "providers": [
+    {
+      "id": "unbiased",
+      "model": "pareto-26.10-preview",
+      "base_url": "https://api.unbiased.ai",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "messages": "POST /v1/messages"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Pareto 26.10 现处于预览阶段：更低的 token 价格、四项基准测试上的初步前沿成绩，以及零数据留存档位。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Pareto 26.10 Preview（October 1, 2026；26.10：$0.80／$0.03／$3.20，26.9：$2.50／$0.25／$7.50 每百万 tokens；2026-10-04 存档）| Unbiased",
+      "url": "https://web.archive.org/web/20261004114245/https://unbiased.ai/blog/pareto-26-10-preview/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog: Pareto 26.10 GA（pareto-26.10-preview 与 pareto-26.9 的模型 ID；2026-10-31 存档）| Unbiased",
+      "url": "https://web.archive.org/web/20261031191120/https://unbiased.ai/changelog/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pareto API docs（/v1/chat/completions、/v1/messages、stream；2026-10-15 存档）| Unbiased",
+      "url": "https://web.archive.org/web/20261015042827/https://unbiased.ai/developers/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Winding down Pareto and Unbiased Chat: Frequently Asked Questions | Unbiased",
+      "url": "https://unbiased.ai/sunsetting/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Unbiased AI · Under construction（Pareto 已停服，Pareto API keys 不再可用）",
+      "url": "https://unbiased.ai/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

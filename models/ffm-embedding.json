@@ -1,0 +1,122 @@
+{
+  "id": "ffm-embedding",
+  "object": "model",
+  "created": null,
+  "owned_by": "twcc",
+  "name": "FFM-embedding",
+  "category": "embedding",
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 2048,
+    "input": 2048,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "TWD",
+      "unit": "1M_tokens",
+      "input": 2,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "FFM-embedding 建立知識庫的向量資料集，將每個字詞轉換成數字序列，並定義向量的每個維度對應到的字詞。兩個向量之間的距離可以衡量字詞之間的關係性，距離近表示高度相關，反之則是低相關，使得電腦能夠理解字詞之間的相關程度，幫助模型進行訓練。",
+    "docs": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/models/embedding",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "source": "https://docs.twcloud.ai/docs/faqs/service-changes/202608-gpu-upgrade"
+    }
+  },
+  "providers": [
+    {
+      "id": "twcc",
+      "model": "ffm-embedding",
+      "base_url": "https://api-ams.twcloud.ai/api/models",
+      "endpoints": {
+        "embeddings": "POST /embeddings"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "FFM-embedding builds vector datasets for knowledge bases, converting each word into a sequence of numbers and defining the word that each dimension of the vector corresponds to. The distance between two vectors measures how related the words are: a short distance means high relevance and a long distance means low relevance. This lets computers understand the degree of relatedness between words and helps models train."
+    }
+  },
+  "sources": [
+    {
+      "title": "FFM-embedding-v2(含 v2.1)、FFM-embedding | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/models/embedding",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "AFS 可用模型列表 | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/available-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FFM 系列模型特性與規格 | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/models/ffm-model-spec",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Embedding API 及參數說明 | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/api-and-parameters/embedding-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Compatible with Open AI | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/api-and-parameters/api-compatible-with-openai",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：TWSC 產品企業促銷價（版次 20250203v1.0，新台幣，未稅，每千 Token × 1000；原网址 docs.twcc.ai/docs/pricing）",
+      "url": "https://web.archive.org/web/20250215162800/https://docs.twcc.ai/docs/pricing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "202608台智雲部分舊世代 GPU 資源型號服務升級與汰換公告 | TWAI",
+      "url": "https://docs.twcloud.ai/docs/faqs/service-changes/202608-gpu-upgrade",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "產品價目表 | TWAI（现行版，已无私有模式）",
+      "url": "https://docs.twcloud.ai/docs/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：產品價目表（2026-07-21，仍列私有模式；原网址 docs.twcloud.ai/docs/pricing）",
+      "url": "https://web.archive.org/web/20260721201737/https://docs.twcloud.ai/docs/pricing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "AFS ModelSpace - 台智雲",
+      "url": "https://www.twcloud.ai/ai-cloud/afs-model/afs-modelspace/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

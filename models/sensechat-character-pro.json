@@ -1,0 +1,96 @@
+{
+  "id": "sensechat-character-pro",
+  "object": "model",
+  "created": 1716940800,
+  "owned_by": "sensetime",
+  "name": "SenseChat-Character-Pro",
+  "category": "text",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": [
+      "sensenova"
+    ]
+  },
+  "limits": {
+    "context": 32768,
+    "input": null,
+    "output": 4096
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 15,
+      "output": 15,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2024-05-29",
+    "knowledge_cutoff": null,
+    "description": "日日新-商量大语言模型-拟人对话-高级版\n能力提升：在标准版的基础上，角色对话、人设、及剧情推动能力全面提升\n更长记忆：支持32K上下文长度，使AI角色可精准记忆百轮以上历史对话内容\n中英适配：支持中/英文对话，赋能海外拟人对话场景",
+    "docs": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/model/llm/CharacterLLM",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "sensenova",
+      "model": "SenseChat-Character-Pro",
+      "base_url": "https://api.sensenova.cn",
+      "endpoints": {
+        "generate": "POST /v1/llm/character/chat-completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "SenseNova SenseChat large language model - character dialogue - advanced edition\nEnhanced capabilities: building on the standard edition, role dialogue, persona and plot advancement are improved across the board\nLonger memory: supports a 32K context length, allowing AI characters to accurately remember more than a hundred rounds of dialogue history\nChinese and English: supports dialogue in Chinese and English, empowering overseas character dialogue scenarios"
+    }
+  },
+  "sources": [
+    {
+      "title": "拟人对话（SenseChat-Character-Pro、SenseChat-Character） | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/model/llm/CharacterLLM",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "发布动态 | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/release",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Tokens按量后付费 | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/pricing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "拟人对话生成 | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/chat/CharacterChat/ChatCompletions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "官方库（Python 库 sensenova） | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/chat/GetStarted/Library",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

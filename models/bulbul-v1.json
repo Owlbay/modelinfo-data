@@ -1,0 +1,102 @@
+{
+  "id": "bulbul-v1",
+  "object": "model",
+  "created": 1724371200,
+  "owned_by": "sarvam",
+  "name": "Bulbul v1",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "INR",
+      "unit": "1M_characters",
+      "input": 1500,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-08-23",
+    "knowledge_cutoff": null,
+    "description": "Announcing the launch of Bulbul v1 - our best-in-class code-mixed, multi-lingual text-to-speech model. Now available in 10+ languages!",
+    "docs": "https://www.sarvam.ai/blogs/blog-bulbul",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "bulbul-v2"
+      ],
+      "source": "https://docs.sarvam.ai/changelog/2025/4/1"
+    }
+  },
+  "providers": [
+    {
+      "id": "sarvam",
+      "model": "bulbul:v1",
+      "base_url": "https://api.sarvam.ai",
+      "endpoints": {
+        "audio": "POST /text-to-speech"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "bulbul:v1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "宣布推出 Bulbul v1——我们同类最佳的语码混合、多语言文本转语音模型。现已支持 10 多种语言！"
+    }
+  },
+  "sources": [
+    {
+      "title": "Giving voice to India's linguistic diversity with Bulbul | Sarvam AI",
+      "url": "https://www.sarvam.ai/blogs/blog-bulbul",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "April 1, 2025 | Sarvam Change Log",
+      "url": "https://docs.sarvam.ai/changelog/2025/4/1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Introduction | Sarvam API Docs（2025-02-11）",
+      "url": "https://web.archive.org/web/20250211043837/https://docs.sarvam.ai/api-reference-docs/introduction",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Text to Speech | Sarvam AI（2025-03-19）",
+      "url": "https://web.archive.org/web/20250319023005/https://www.sarvam.ai/apis/text-to-speech",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text to Speech REST | Sarvam API Docs（现行接口的 model 可选值）",
+      "url": "https://docs.sarvam.ai/api-reference/text-to-speech/convert",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

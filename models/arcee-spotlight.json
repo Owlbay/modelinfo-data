@@ -1,0 +1,87 @@
+{
+  "id": "arcee-spotlight",
+  "object": "model",
+  "created": 1733097600,
+  "owned_by": "arcee",
+  "name": "Spotlight",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.29,
+      "output": 0.4,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-12-02",
+    "knowledge_cutoff": null,
+    "description": "A wickedly fast vision-language model optimized for interpreting and generating multimodal outputs.",
+    "docs": "https://web.archive.org/web/20241227065859/https://www.arcee.ai/blog/announcing-the-arcee-model-engine-public-beta",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "arcee",
+      "model": "spotlight",
+      "base_url": "https://models.apps.arcee.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "一款速度极快的视觉语言模型，针对解读和生成多模态输出进行了优化。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Announcing the Arcee Model Engine Public Beta | Arcee AI Blog（2024-12-27，价格见页内图片，原网址 https://www.arcee.ai/blog/announcing-the-arcee-model-engine-public-beta）",
+      "url": "https://web.archive.org/web/20241227065859/https://www.arcee.ai/blog/announcing-the-arcee-model-engine-public-beta",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Models | Arcee Engine（2025-01-22，模型列表已不含 Spotlight，原网址 https://models.arcee.ai/）",
+      "url": "https://web.archive.org/web/20250122043710/https://models.arcee.ai/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Direct Model Invocation | Arcee AI Documentation（后续 Conductor 可直接调用的模型不含 Spotlight）",
+      "url": "https://docs.arcee.ai/arcee-conductor/features-and-functionality/direct-model-invocation",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

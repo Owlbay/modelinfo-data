@@ -1,0 +1,85 @@
+{
+  "id": "nv-embedqa-mistral-7b-v2",
+  "object": "model",
+  "created": null,
+  "owned_by": "nvidia",
+  "name": "NV-EmbedQA-Mistral-7B-v2",
+  "category": "embedding",
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 512,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "The NVIDIA Retrieval QA Mistral 7B Embedding model is an embedding model optimized for text question-answering retrieval.\nAn embedding model is a crucial component of a text retrieval system, as it transforms textual information into dense vector representations. They are typically transformer encoders that process tokens of input text (for example, question, passage) to output an embedding.\nThis model is ready for commercial use.\nNVIDIA Retrieval QA Mistral 7B Embedding model is part of the NVIDIA NeMo Retriever, which provides state-of-the-art, commercially-ready models and microservices, optimized for the lowest latency and highest throughput. It features a production-ready information retrieval pipeline with enterprise support. The models that form the core of this solution have been trained using responsibly selected, auditable data sources. With multiple pre-trained models available as starting points, developers can also readily customize them for their domain-specific use cases, such as Information Technology, Human Resource help assistants, and Research & Development research assistants.",
+    "docs": "https://build.nvidia.com/nvidia/nv-embedqa-mistral-7b-v2",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2025-12-19",
+      "source": "https://build.nvidia.com/nvidia/nv-embedqa-mistral-7b-v2"
+    }
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/nv-embedqa-mistral-7b-v2",
+      "base_url": "https://integrate.api.nvidia.com",
+      "endpoints": {
+        "embeddings": "POST /v1/embeddings"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/nv-embedqa-mistral-7b-v2"
+  ],
+  "translations": {
+    "zh": {
+      "description": "NVIDIA Retrieval QA Mistral 7B Embedding 模型是一款针对文本问答检索优化的嵌入模型。\n嵌入模型是文本检索系统的关键组件，因为它将文本信息转换为稠密向量表示。它们通常是 Transformer 编码器，处理输入文本（例如：问题、段落）的 token 并输出嵌入向量。\n该模型可用于商业用途。\nNVIDIA Retrieval QA Mistral 7B Embedding 模型是 NVIDIA NeMo Retriever 的一部分，提供先进的、可商用的模型和微服务，并针对最低延迟和最高吞吐量进行了优化。它具有可用于生产环境的信息检索流水线，并提供企业级支持。构成该解决方案核心的模型使用负责任地挑选的、可审计的数据源训练。由于有多个预训练模型可作为起点，开发者还可以轻松地针对特定领域的用例进行定制，例如信息技术、人力资源帮助助手以及研发研究助手。"
+    }
+  },
+  "sources": [
+    {
+      "title": "nv-embedqa-mistral-7b-v2 Model by NVIDIA | NVIDIA NIM（含弃用公告与 API 参数）",
+      "url": "https://build.nvidia.com/nvidia/nv-embedqa-mistral-7b-v2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "nv-embedqa-mistral-7b-v2 模型卡（官方 Markdown 版）",
+      "url": "https://build.nvidia.com/nvidia/nv-embedqa-mistral-7b-v2.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Support Matrix for NVIDIA NeMo Retriever Embedding NIM（1.12.0，该模型 Max Tokens 512；详情页 API 参数的 8192 与只支持 512 的 nv-embedqa-e5-v5 相同，属通用文字，不采用）",
+      "url": "https://docs.nvidia.com/nim/nemo-retriever/text-embedding/1.12.0/support-matrix.html",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -37,10 +37,17 @@
   "info": {
     "status": "retired",
     "release_date": "2025-10-09",
-    "knowledge_cutoff": null,
+    "knowledge_cutoff": "2025-04",
     "description": "Ling-1T, retired. Official shutdown: 2026-06-15 00:00 (UTC+8).",
     "docs": "https://developer.ant-ling.com/en/docs/models/deprecation/",
-    "verified_at": "2026-10-11"
+    "verified_at": "2026-10-11",
+    "lifecycle": {
+      "shutdown_date": "2026-06-15",
+      "replacement": [
+        "ling-3.1-flash"
+      ],
+      "source": "https://developer.ant-ling.com/zh-CN/docs/models/deprecation/"
+    }
   },
   "providers": [
     {
@@ -77,6 +84,16 @@
       "title": "SDK support — openai (api.sdk only)",
       "url": "https://developer.ant-ling.com/en/docs/getting-started/quickstart/",
       "retrieved_at": "2026-10-13"
+    },
+    {
+      "title": "Public Summary of Training Content — Ling-2.0（inclusionAI/AI-Transparency）",
+      "url": "https://huggingface.co/inclusionAI/AI-Transparency/resolve/main/Ling-2.0_TDS-Summary.pdf",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "下架",
+      "url": "https://developer.ant-ling.com/zh-CN/docs/models/deprecation/",
+      "retrieved_at": "2026-12-23"
     }
   ]
 }

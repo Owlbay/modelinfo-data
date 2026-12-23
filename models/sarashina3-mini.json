@@ -1,0 +1,119 @@
+{
+  "id": "sarashina3-mini",
+  "object": "model",
+  "created": 1782777600,
+  "owned_by": "sb-intuitions",
+  "name": "Sarashina3 mini",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 128000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "JPY",
+      "unit": "1M_tokens",
+      "input": 0,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-06-30",
+    "knowledge_cutoff": null,
+    "description": "事前学習において、日本語や英語を中心に約30Tトークン以上の大規模かつ高品質なデータを用いた学習を行いました。また、事後学習では最新の蒸留技術と多段階の強化学習を組み合わせ、実際のビジネスシーンで重要となる能力を向上しています。\n「Sarashina3 mini」は、性能とスピードを両立したバランス型モデルです。外部APIを自律的に呼び出すエージェント機能や高度な数理的理解力やコード生成能力を備え、ビジネスに適した簡潔な回答を行います。",
+    "docs": "https://www.sbintuitions.co.jp/news/press/20260630_01/",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-11-27",
+      "replacement": [
+        "sarashina3.2-mini-thinking"
+      ],
+      "source": "https://docs.sarashina.ai/models"
+    }
+  },
+  "providers": [
+    {
+      "id": "sb-intuitions",
+      "model": "sarashina3-mini",
+      "base_url": "https://api.sarashina.ai",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "在预训练中，使用了以日语和英语为中心、约 30T token 以上的大规模高质量数据进行训练。此外，在后训练中结合了最新的蒸馏技术与多阶段强化学习，提升了实际业务场景中重要的能力。\n“Sarashina3 mini”是兼顾性能与速度的均衡型模型。它具备自主调用外部 API 的智能体功能、高水平的数理理解能力和代码生成能力，能给出适合商务场景的简洁回答。"
+    },
+    "en": {
+      "description": "In pre-training, it was trained on large-scale, high-quality data of more than approximately 30T tokens, centered on Japanese and English. In post-training, the latest distillation techniques were combined with multi-stage reinforcement learning to improve the abilities that matter in real business settings.\n\"Sarashina3 mini\" is a balanced model that combines performance and speed. It offers agent functionality that autonomously calls external APIs, advanced mathematical understanding, and code generation capabilities, and gives concise answers suited to business."
+    }
+  },
+  "sources": [
+    {
+      "title": "ソフトバンクのクラウドサービス「Cloud PF Type A」で国産生成AIの最新モデル「Sarashina3 シリーズ」を提供開始（2026.6.30，首发日期与介绍）",
+      "url": "https://www.sbintuitions.co.jp/news/press/20260630_01/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "モデル一覧 – Sarashina API Docs（提供終了モデル：2026年11月27日 Sarashina3 mini 提供終了）",
+      "url": "https://docs.sarashina.ai/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Sarashina3のAPIを、6モデル全部呼んでみた（2026-10-23，调用 ID sarashina3-mini、接口地址、最大长度 128k）",
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/10/23/170000",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Sarashina3 mini / Sarashina3 nano: フルスクラッチで開発した最新の国産LLM（工具调用、非思考型 Instruct 模型）",
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/06/30/100000",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "国産LLM Sarashina3.2 mini thinking の紹介（写明 Sarashina3 mini 不进行思考）",
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/10/29/133000",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "国産生成AI「Sarashina」を利用できる「Sarashinaサービス」の無償ベータ版を提供開始（2026.10.13，利用料金 無料）",
+      "url": "https://www.sbintuitions.co.jp/news/press/20261013_01/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Sarashina をコーディングエージェントで使う（OpenAI 互換接続；128k = 128000）",
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/11/06/100000",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

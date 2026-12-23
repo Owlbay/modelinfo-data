@@ -1,0 +1,109 @@
+{
+  "id": "step-1-128k",
+  "object": "model",
+  "created": null,
+  "owned_by": "stepfun",
+  "name": "Step-1 128K",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 128000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 40,
+      "output": 200,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "web_search"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "step-1系列千亿参数经典架构大模型，能够处理各种复杂的语言任务。无论是文本创作、跨语种交流，还是解答问题、逻辑推理等，它都能提高使用者工作效率。此外，该系列模型还具备出色的数学和代码能力，在科学计算、程序开发等领域也能发挥重要作用。",
+    "docs": "https://web.archive.org/web/20250203053316/https://platform.stepfun.com/docs/llm/text",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2025-04-30",
+      "source": "https://web.archive.org/web/20250330000638/https://platform.stepfun.com/docs/pricing/details"
+    }
+  },
+  "providers": [
+    {
+      "id": "stepfun",
+      "model": "step-1-128k",
+      "base_url": "https://api.stepfun.com/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "The step-1 series are classic-architecture large models with hundreds of billions of parameters, able to handle all kinds of complex language tasks. Whether for text creation, cross-language communication, question answering or logical reasoning, it can improve users' productivity. In addition, this series of models has outstanding math and coding abilities and can also play an important role in fields such as scientific computing and software development."
+    }
+  },
+  "sources": [
+    {
+      "title": "文本大模型 – Step API（存档，原网址 https://platform.stepfun.com/docs/llm/text）",
+      "url": "https://web.archive.org/web/20250203053316/https://platform.stepfun.com/docs/llm/text",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "定价与限速 – Step API，写明 step-1-flash 和 step-1-128k 将在 2025 年 4 月 30 日下线（存档，原网址 https://platform.stepfun.com/docs/pricing/details）",
+      "url": "https://web.archive.org/web/20250330000638/https://platform.stepfun.com/docs/pricing/details",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型能力总览 – Step API（存档，原网址 https://platform.stepfun.com/docs/llm/modeloverview）",
+      "url": "https://web.archive.org/web/20250123094038/https://platform.stepfun.com/docs/llm/modeloverview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat Completions API | StepFun 开放平台文档",
+      "url": "https://platform.stepfun.com/docs/zh/api-reference/chat/chat-completion-create",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "从 OpenAI 迁移至阶跃星辰 | StepFun 开放平台文档",
+      "url": "https://platform.stepfun.com/docs/zh/guides/developer/openai",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型列表 | StepFun 开放平台文档（现行列表已不含该模型）",
+      "url": "https://platform.stepfun.com/docs/zh/guides/models/list",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

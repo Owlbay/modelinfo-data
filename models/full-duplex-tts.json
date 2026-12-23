@@ -1,0 +1,89 @@
+{
+  "id": "full-duplex-tts",
+  "object": "model",
+  "created": 1797465600,
+  "owned_by": "gradium",
+  "name": "Full-Duplex TTS",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming",
+    "voice_cloning",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-17",
+    "knowledge_cutoff": null,
+    "description": "Full-Duplex Text-to-Speech turns a script into a natural spoken conversation between two or three voices. You send the script one line at a time and say who speaks each line. You get back the audio of the whole conversation.\n\nThe voices are generated together, and each one hears the others. That is why they can answer quickly, talk over each other, and react with a \"yeah\" or \"oh wow\" while someone else is speaking, the way people do.",
+    "docs": "https://docs.gradium.ai/guides/full-duplex-tts",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "gradium",
+      "model": "full-duplex-tts",
+      "base_url": "wss://api.gradium.ai",
+      "endpoints": {
+        "audio": "WS /api/speech/tts"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "全双工文本转语音（Full-Duplex Text-to-Speech）可将脚本转换为两个或三个声音之间自然的口语对话。您逐行发送脚本，并说明每一行由谁来说，随后会收到整段对话的音频。\n\n这些声音是一起生成的，每个声音都能听到其他声音。因此它们可以快速应答、互相抢话，并在别人说话时用“yeah”或“oh wow”作出反应，就像人们平时那样。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Full-Duplex Text-to-Speech | Gradium API",
+      "url": "https://docs.gradium.ai/guides/full-duplex-tts",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "December 2026 | Gradium release notes",
+      "url": "https://docs.gradium.ai/guides/release-notes/2026-12",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "TTS WebSocket Stream | Gradium API Reference",
+      "url": "https://docs.gradium.ai/api-reference/endpoint/tts-websocket",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Credits | Gradium API",
+      "url": "https://docs.gradium.ai/guides/credits",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Gradium",
+      "url": "https://gradium.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

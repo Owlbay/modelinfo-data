@@ -1,0 +1,83 @@
+{
+  "id": "musicgpt-v6-pro",
+  "object": "model",
+  "created": null,
+  "owned_by": "musicgpt",
+  "name": "MusicGPT v6 Pro",
+  "category": "music",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Everything in v6, now with real-time streaming so listeners hear the track as it's composed.",
+    "docs": "https://docs.musicgpt.com/api-documentation/conversions/musicaiv2",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "musicgpt",
+      "model": "v6-pro",
+      "base_url": "https://api.musicgpt.com/api/public",
+      "endpoints": {
+        "audio": "POST /v2/MusicAI"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "具备 v6 的全部能力，并新增实时流式输出，听众可以在曲目创作的同时听到它。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Music AI V2 - MusicGPT API Documentation",
+      "url": "https://docs.musicgpt.com/api-documentation/conversions/musicaiv2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing Plans - MusicGPT API Documentation",
+      "url": "https://docs.musicgpt.com/api-documentation/index/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog - MusicGPT API Documentation",
+      "url": "https://docs.musicgpt.com/api-documentation/index/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "AI Music API for Developers | MusicGPT",
+      "url": "https://musicgpt.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

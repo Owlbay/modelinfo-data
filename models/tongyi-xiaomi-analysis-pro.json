@@ -1,0 +1,90 @@
+{
+  "id": "tongyi-xiaomi-analysis-pro",
+  "object": "model",
+  "created": 1767916800,
+  "owned_by": "alibaba",
+  "name": "Tongyi-Xiaomi-Analysis-Pro",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "dashscope-sdk-official",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 32768,
+    "input": 28672,
+    "output": 4096
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 1,
+      "output": 2.7,
+      "cache_read": 0.2,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-01-09",
+    "knowledge_cutoff": null,
+    "description": "伶鹊-对话分析-pro是专注于高阶复杂分析，如针对具备复杂业务逻辑的复杂质检规则等分析需求的模型，支持自定义更细粒度的分析标准，具备更强的多轮上下文建模、深层语义理解与推理能力。",
+    "docs": "https://docs.bailian.console.aliyun.com/zh/model-studio/tongyi-xiaomi-analysis-pro",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "tongyi-xiaomi-analysis-pro",
+      "base_url": "https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com",
+      "endpoints": {
+        "chat": "POST /compatible-mode/v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Lingque Dialogue Analysis Pro focuses on advanced, complex analysis, such as complex quality inspection rules with intricate business logic. It supports finer-grained custom analysis criteria and offers stronger multi-turn context modeling, deep semantic understanding, and reasoning."
+    }
+  },
+  "sources": [
+    {
+      "title": "tongyi-xiaomi-analysis-pro | 阿里云百炼",
+      "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/tongyi-xiaomi-analysis-pro",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "通义晓蜜对话分析（Tongyi-Xiaomi-Analysis） | 阿里云百炼",
+      "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/dialogue-analysis",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型上架与更新 | 阿里云百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

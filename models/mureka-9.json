@@ -1,0 +1,158 @@
+{
+  "id": "mureka-9",
+  "object": "model",
+  "created": 1774569600,
+  "owned_by": "skywork",
+  "name": "Mureka V9",
+  "category": "music",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 0.045,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 0.33,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "voice_cloning",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-03-27",
+    "knowledge_cutoff": null,
+    "description": "V9 pushed the upgrade focus toward controllable creative intent. The materials say V9 strengthened text control within sections, so the model could better understand the expressive focus, semantic center, and singing intent of lyrics in different parts of the song. At the same time, mixing quality, generation efficiency, overall listening quality, and generation diversity all improved.\nFor creators, this means the lyrics are not just being sung out; they have a better chance to be expressed accurately in the matching section. The vocal is not just sitting on top of the backing track; it is closer to the emotion and meaning the song is moving through.",
+    "docs": "https://www.mureka.ai/blog_en/what-is-mureka.html",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "mureka",
+      "model": "mureka-9",
+      "base_url": "https://api.mureka.ai",
+      "endpoints": {
+        "audio": "POST /v1/song/generate"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "mureka",
+      "model": "mureka-9",
+      "base_url": "https://api.mureka.cn",
+      "endpoints": {
+        "audio": "POST /v1/song/generate"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "CNY",
+          "unit": "request",
+          "input": null,
+          "output": 0.33,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "V9 把升级重点推向可控的创作意图。资料称，V9 加强了段落内的文本控制，让模型能更好地理解歌词在歌曲不同部分的表达重点、语义重心和演唱意图。同时，混音质量、生成效率、整体听感和生成多样性都有所提升。\n对创作者来说，这意味着歌词不只是被唱出来，而是更有机会在对应的段落中得到准确表达；人声也不只是浮在伴奏之上，而是更贴近歌曲正在推进的情绪与含义。"
+    }
+  },
+  "sources": [
+    {
+      "title": "What is Mureka? | Mureka",
+      "url": "https://www.mureka.ai/blog_en/what-is-mureka.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "昆仑万维携AIGC全家桶亮相2026中关村论坛，三大世界第一梯队模型正式发布 | 昆仑万维集团官方公众号（kunlun.com 新闻动态链接；3 月 27 日发布 Mureka V9）",
+      "url": "https://mp.weixin.qq.com/s/iKL2qnxrl9X3rXn9HhOHaA",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Mureka API Platform",
+      "url": "https://platform.mureka.ai/docs/en/changelog.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Lyrics to song | Mureka API Platform（API 参考，model 枚举）",
+      "url": "https://platform.mureka.ai/docs/api/operations/post-v1-song-generate.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Generate instrumental | Mureka API Platform（API 参考，model 枚举）",
+      "url": "https://platform.mureka.ai/docs/api/operations/post-v1-instrumental-generate.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Generate soundtrack | Mureka API Platform（API 参考，图片/视频配乐，model 枚举）",
+      "url": "https://platform.mureka.ai/docs/api/operations/post-v1-soundtrack-generate.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "APIs & Pricing | Mureka API Platform（Lyrics to song，美元/首）",
+      "url": "https://platform.mureka.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API 定价 | Mureka API Platform（国内站，歌词生曲，元/首）",
+      "url": "https://platform.mureka.cn/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Quickstart | Mureka API Platform",
+      "url": "https://platform.mureka.ai/docs/en/quickstart.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "快速入门 | Mureka API Platform（国内站）",
+      "url": "https://platform.mureka.cn/docs/cn/quickstart.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "歌词生成歌曲 | Mureka API Platform（国内站 API 参考，model 枚举）",
+      "url": "https://platform.mureka.cn/docs/api/operations/post-v1-song-generate.html",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "cosmos-predict1-7b",
+  "object": "model",
+  "created": null,
+  "owned_by": "nvidia",
+  "name": "Cosmos-Predict1-7B",
+  "category": "world",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Cosmos World Foundation Models: A family of highly performant pre-trained world foundation models purpose-built for accelerating synthetic data generation.\nCosmos world foundation models include:\n1. Cosmos Predict: Generalist model for predictive video generation from text, image, or video prompts that produces future frame sequences based on input context. Trained on 20M hours of physical AI data, the model serves as a strong foundation for post-training into specialized models for autonomous systems.\n2. Cosmos Transfer: Multicontrol model to generate videos conditioned on ground-truth simulations or structured video inputs for physical accuracy, enabling amplification to diverse environments and lighting conditions.\n3. Cosmos Reason: Multimodal reasoning model for planning text response based on spatial and temporal understanding from input video.",
+    "docs": "https://build.nvidia.com/nvidia/cosmos-predict1-7b",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2025-10-11",
+      "source": "https://build.nvidia.com/nvidia/cosmos-predict1-7b"
+    }
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/cosmos-predict1-7b",
+      "base_url": "https://ai.api.nvidia.com",
+      "endpoints": {
+        "video": "POST /v1/cosmos/nvidia/cosmos-predict1-7b"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/cosmos-predict1-7b"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Cosmos 世界基础模型：一系列高性能的预训练世界基础模型，专为加速合成数据生成而打造。\nCosmos 世界基础模型包括：\n1. Cosmos Predict：通用模型，可根据文本、图像或视频提示进行预测性视频生成，基于输入上下文生成未来的帧序列。该模型在 2000 万小时的物理 AI 数据上训练，是后训练为自主系统专用模型的坚实基础。\n2. Cosmos Transfer：多控制模型，以真值仿真或结构化视频输入为条件生成视频，以实现物理准确性，并可扩增到多样的环境和光照条件。\n3. Cosmos Reason：多模态推理模型，基于对输入视频的空间和时间理解来规划文本回复。"
+    }
+  },
+  "sources": [
+    {
+      "title": "cosmos-predict1-7b Model by NVIDIA | NVIDIA NIM（含弃用公告与 API 参数）",
+      "url": "https://build.nvidia.com/nvidia/cosmos-predict1-7b",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "cosmos-predict1-7b 模型卡（官方 Markdown 版）",
+      "url": "https://build.nvidia.com/nvidia/cosmos-predict1-7b.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

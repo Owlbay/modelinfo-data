@@ -1,0 +1,86 @@
+{
+  "id": "clir-sts-dolphin",
+  "object": "model",
+  "created": null,
+  "owned_by": "naver",
+  "name": "clir-sts-dolphin",
+  "category": "embedding",
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": 500,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "KRW",
+      "unit": "1M_tokens",
+      "input": 100,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "model specialized for precisely measuring the meaning of sentences",
+    "docs": "https://api.ncloud-docs.com/docs/en/clovastudio-embedding",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "naver",
+      "model": "clir-sts-dolphin",
+      "base_url": "https://clovastudio.stream.ntruss.com/v1/openai",
+      "endpoints": {
+        "embeddings": "POST /embeddings"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "专门用于精确衡量句子含义的模型"
+    }
+  },
+  "sources": [
+    {
+      "title": "Embedding | CLOVA Studio API Guide (NAVER Cloud)",
+      "url": "https://api.ncloud-docs.com/docs/en/clovastudio-embedding",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI compatibility | CLOVA Studio API Guide (NAVER Cloud)",
+      "url": "https://api.ncloud-docs.com/docs/en/clovastudio-openaicompatibility",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "CLOVA Studio inference pricing — KRW per 1,000 tokens (excluding VAT)",
+      "url": "https://www.ncloud.com/product/aiService/clovaStudio#pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

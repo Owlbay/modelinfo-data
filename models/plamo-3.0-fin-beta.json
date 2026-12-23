@@ -1,0 +1,98 @@
+{
+  "id": "plamo-3.0-fin-beta",
+  "object": "model",
+  "created": 1794182400,
+  "owned_by": "pfn",
+  "name": "PLaMo 3.0 Fin Beta",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 256000,
+    "input": null,
+    "output": 20480
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "none",
+      "medium"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "JPY",
+      "unit": "1M_tokens",
+      "input": 0,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": "2026-11-09",
+    "knowledge_cutoff": null,
+    "description": "PLaMo 3.0 Finは、金融機関における業務プロセスの一部を担うAIエージェントの中核モデルとしての利用を想定して、日本の金融知識の強化に加え、複雑な指示に対応するReasoning機能、最新情報のWeb検索や計算、社内データベースの参照といった外部ツールの呼び出し機能を備えています。また、少ない計算資源で高速に動作する小型モデルとして、クラウド閉域環境やオンプレミス環境に導入でき、大量の処理を低コストで実行することが可能です。",
+    "docs": "https://www.preferred.jp/ja/news/pr20261109",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pfn",
+      "model": "plamo-3.0-fin-beta",
+      "base_url": "https://api.platform.preferredai.jp",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": "reasoning_effort"
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "PLaMo 3.0 Fin 设想用作承担金融机构部分业务流程的 AI 智能体的核心模型，除强化日本金融知识外，还具备应对复杂指令的推理（Reasoning）功能，以及调用外部工具的功能，例如搜索最新信息、计算、查询公司内部数据库。此外，作为以较少计算资源高速运行的小型模型，它可以部署到云端封闭环境或本地环境，以低成本执行大量处理。"
+    },
+    "en": {
+      "description": "PLaMo 3.0 Fin is intended to serve as the core model of AI agents that handle part of the business processes at financial institutions. In addition to strengthened knowledge of Japanese finance, it offers a reasoning capability for handling complex instructions and the ability to call external tools, such as web search for the latest information, calculation, and lookups in internal databases. As a small model that runs fast with few computing resources, it can also be deployed in closed cloud environments and on-premises environments, and can carry out large volumes of processing at low cost."
+    }
+  },
+  "sources": [
+    {
+      "title": "国産の金融特化型小規模言語モデルPLaMo 3.0 Finをオープンウェイトで公開（2026.11.09）",
+      "url": "https://www.preferred.jp/ja/news/pr20261109",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Reference | PLaMo",
+      "url": "https://docs.plamo.preferredai.jp/en/api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing and Data Handling | PLaMo",
+      "url": "https://docs.plamo.preferredai.jp/en/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

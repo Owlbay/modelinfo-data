@@ -1,0 +1,87 @@
+{
+  "id": "glm-4-assistant",
+  "object": "model",
+  "created": null,
+  "owned_by": "zhipu",
+  "name": "GLM-4-Assistant",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": [
+      "zhipuai"
+    ]
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "document"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 5,
+      "output": 5,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "web_search",
+    "code_execution"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Assistant API 提供了开箱即用的智能体应用，开发者只需要接入 API 并指定智能体 id，就能够将智能体应用于各种业务场景中，而不需要再手动搭建智能体。\n- 能够实现智谱清言智能体同等能力，支持文档和图片等多模态的对话\n- 支持多种工具，包括联网搜索、文档解析、代码执行和外部函数调用等\n- 能够会话保持，开发者只需要对话，而不需要再维护上下文\n- 提供智能体的开始话题和推荐问题，让用户的使用体验更加流畅",
+    "docs": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=270",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "zhipu",
+      "model": "glm-4-assistant",
+      "base_url": "https://open.bigmodel.cn/api/paas/v4",
+      "endpoints": {
+        "generate": "POST /assistant"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "The Assistant API provides out-of-the-box agent applications. Developers only need to connect to the API and specify an agent ID to apply agents to all kinds of business scenarios, without having to build agents manually.\n- Delivers the same capabilities as Zhipu Qingyan agents, supporting multimodal conversations with documents, images and more\n- Supports multiple tools, including web search, document parsing, code execution and external function calling\n- Maintains conversation sessions, so developers only need to converse and no longer have to maintain context\n- Provides opening topics and recommended questions for agents, making the user experience smoother"
+    }
+  },
+  "sources": [
+    {
+      "title": "GLM-4-Assistant 接口文档（旧版文档数据接口）| 智谱 AI 开放平台",
+      "url": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=270",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API 定价 | 智谱 AI 开放文档",
+      "url": "https://docs.bigmodel.cn/cn/guide/start/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "stable-diffusion-xl-1024-v1-0",
+  "object": "model",
+  "created": 1690329600,
+  "owned_by": "stability",
+  "name": "Stable Diffusion XL 1.0",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.009,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "fine_tuning",
+    "editing"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2023-07-26",
+    "knowledge_cutoff": null,
+    "description": "The Stability AI team is proud to release as an open model SDXL 1.0, the next iteration in the evolution of text-to-image generation models. Following the limited, research-only release of SDXL 0.9, the full version of SDXL has been improved to be the world's best open image generation model.",
+    "docs": "https://stability.ai/news-updates/stable-diffusion-sdxl-1-announcement",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-12-10",
+      "source": "https://docs.stability.ai/release-notes"
+    }
+  },
+  "providers": [
+    {
+      "id": "stability",
+      "model": "stable-diffusion-xl-1024-v1-0",
+      "base_url": "https://api.stability.ai",
+      "endpoints": {
+        "images": "POST /v1/generation/{engine_id}/text-to-image"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Stability AI 团队自豪地以开放模型的形式发布 SDXL 1.0，这是文生图模型演进中的新一代版本。继 SDXL 0.9 有限的、仅供研究的发布之后，完整版 SDXL 经过改进，成为全球最佳的开放图像生成模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Announcing SDXL 1.0 — Stability AI",
+      "url": "https://stability.ai/news-updates/stable-diffusion-sdxl-1-announcement",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Release Notes - Stability AI API Platform",
+      "url": "https://docs.stability.ai/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Stable Point Aware 3D - Stability AI API Platform（https://docs.stability.ai/api-reference/3d/stable-point-aware-3d）",
+      "url": "https://web.archive.org/web/20261211012856/https://docs.stability.ai/api-reference/3d/stable-point-aware-3d",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing - Stability AI API Platform",
+      "url": "https://docs.stability.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Inpainting + Masking (Stability AI Platform docs)",
+      "url": "https://web.archive.org/web/20230808044844jm_/https://platform.stability.ai/assets/index-d49059be.js",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Fine-tuning (Stability AI Platform docs)",
+      "url": "https://web.archive.org/web/20231114052103jm_/https://platform.stability.ai/assets/index-fa87a487.js",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

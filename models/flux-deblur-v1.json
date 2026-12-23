@@ -1,0 +1,91 @@
+{
+  "id": "flux-deblur-v1",
+  "object": "model",
+  "created": 1782345600,
+  "owned_by": "black-forest-labs",
+  "name": "FLUX Deblur",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.03,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-06-25",
+    "knowledge_cutoff": null,
+    "description": "Sharpen blurry images via API while preserving the original scene, character identity, colors, and composition.\nFLUX Deblur takes a single blurry image and returns a sharper version of the same scene. It is designed to restore detail while staying faithful to the input image, with no prompt and no mask required.",
+    "docs": "https://docs.bfl.ml/flux_tools/flux_deblur",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "black-forest-labs",
+      "model": "flux-tools/deblur-v1",
+      "base_url": "https://api.bfl.ai",
+      "endpoints": {
+        "images": "POST /v1/flux-tools/deblur-v1"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "flux-tools/deblur-v1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "通过 API 锐化模糊图像，同时保留原始场景、人物身份、色彩和构图。\nFLUX Deblur 接收一张模糊图像，并返回同一场景的更清晰版本。它旨在恢复细节的同时忠于输入图像，无需提示词，也无需蒙版。"
+    }
+  },
+  "sources": [
+    {
+      "title": "FLUX Deblur | Black Forest Labs Docs",
+      "url": "https://docs.bfl.ml/flux_tools/flux_deblur",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Release Notes | Black Forest Labs Docs",
+      "url": "https://docs.bfl.ml/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Black Forest Labs",
+      "url": "https://bfl.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FLUX API OpenAPI specification",
+      "url": "https://api.bfl.ai/openapi.json",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

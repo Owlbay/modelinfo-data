@@ -1,0 +1,124 @@
+{
+  "id": "tripo-rig-v2.5-20260210",
+  "object": "model",
+  "created": null,
+  "owned_by": "tripo",
+  "name": "Tripo Rigging v2.5",
+  "category": "3d",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": [
+      "@vastai/tripo-sdk",
+      "tripo3d"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "3d"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 0.25,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 1.75,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "non-humanoid creatures (quadruped, hexapod, octopod, serpentine, aquatic, avian). A biped rig_type, including when it is omitted, is rigged as v3.0-20260909.",
+    "docs": "https://developers.tripo3d.ai/en/docs/animations-rig",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tripo",
+      "model": "v2.5-20260210",
+      "base_url": "https://openapi.tripo3d.ai/v3",
+      "endpoints": {
+        "3d": "POST /animations/rig"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "tripo",
+      "model": "v2.5-20260210",
+      "base_url": "https://openapi.tripo3d.com/v3",
+      "endpoints": {
+        "3d": "POST /animations/rig"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "非人形生物（四足、六足、八足、蛇形、水生、鸟类）。双足 rig_type（包括省略该参数时）按 v3.0-20260909 绑骨。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Auto Rig — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/animations-rig",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Tripo Rigging — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/models/rig",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing — Tripo Developers（国际站：Auto Rig $0.25/次）",
+      "url": "https://developers.tripo3d.ai/en/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing — Tripo Developers（中国站：Auto Rig ¥1.75/次）",
+      "url": "https://developers.tripo3d.com/en/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SDK Integration — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/sdk",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introduction — Tripo Developers（中国站，Base URL https://openapi.tripo3d.com/v3）",
+      "url": "https://developers.tripo3d.com/en/docs/introduction",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

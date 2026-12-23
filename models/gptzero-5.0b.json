@@ -1,0 +1,88 @@
+{
+  "id": "gptzero-5.0b",
+  "object": "model",
+  "created": 1793750400,
+  "owned_by": "gptzero",
+  "name": "GPTZero 5.0b",
+  "category": "moderation",
+  "api": {
+    "types": [
+      "moderation"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "document"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-04",
+    "knowledge_cutoff": null,
+    "description": "The GPTZero machine learning research team is proud to announce GPTZero 5.0, setting a new standard for AI detection accuracy on third-party benchmarks. This release continues GPTZero’s long history of innovation in AI detection.",
+    "docs": "https://gptzero.me/research/gptzero-5",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "gptzero",
+      "model": "2026-11-04-base",
+      "base_url": "https://api.gptzero.me",
+      "endpoints": {
+        "moderation": "POST /v2/predict/text"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "2026-11-04-base"
+  ],
+  "translations": {
+    "zh": {
+      "description": "GPTZero 机器学习研究团队自豪地宣布推出 GPTZero 5.0，它在第三方基准上为 AI 检测准确率树立了新标准。此次发布延续了 GPTZero 在 AI 检测领域长期的创新历史。"
+    }
+  },
+  "sources": [
+    {
+      "title": "GPTZero 5.0: our most accurate AI detector | GPTZero Research",
+      "url": "https://gptzero.me/research/gptzero-5",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GPTZero Release Notes: AI Detection Model & API Updates",
+      "url": "https://gptzero.me/news/ai-detection-model-api-updates",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Detect AI in text | GPTZero API Docs",
+      "url": "https://docs.gptzero.me/api-reference/POST/v2/predict/text.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Detect AI in files | GPTZero API Docs",
+      "url": "https://docs.gptzero.me/api-reference/POST/v2/predict/files.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "How are credits used calculated? | GPTZero Support Center（按积分计费：每词 1 credit）",
+      "url": "https://support.gptzero.me/articles/8011707113-how-are-credits-used-calculated",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

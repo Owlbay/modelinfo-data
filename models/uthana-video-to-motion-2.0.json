@@ -1,0 +1,110 @@
+{
+  "id": "uthana-video-to-motion-2.0",
+  "object": "model",
+  "created": 1776297600,
+  "owned_by": "uthana",
+  "name": "Video-to-Motion 2.0",
+  "category": "3d",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": [
+      "@uthana/client",
+      "@uthana/react",
+      "uthana"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.05,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-04-16",
+    "knowledge_cutoff": null,
+    "description": "Returns a single base motion.",
+    "docs": "https://uthana.com/docs/api/capabilities/video-to-motion",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "uthana",
+      "model": "video-to-motion-2.0",
+      "base_url": "https://uthana.com",
+      "endpoints": {
+        "3d": "POST /graphql"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "video-to-motion-v2"
+  ],
+  "translations": {
+    "zh": {
+      "description": "返回单个基础动作。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Video to motion | Uthana API Docs",
+      "url": "https://uthana.com/docs/api/capabilities/video-to-motion",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GraphQL API | Uthana API Docs",
+      "url": "https://uthana.com/docs/api/graphql",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Uthana API Docs",
+      "url": "https://uthana.com/docs/api/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Pay-as-you-go motion models | Uthana",
+      "url": "https://uthana.com/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Download a motion | Uthana API Docs",
+      "url": "https://uthana.com/docs/api/capabilities/downloading-motion",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Uthana Video-to-Motion 2.0 | Uthana",
+      "url": "https://uthana.com/blog/introducing-video-to-motion-2-0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Uthana Blog: Human Motion AI, Models & Product Updates（文章列表，写明发布日期）",
+      "url": "https://uthana.com/blog",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "id": "imagen-3.0-generate-001",
+  "object": "model",
+  "created": 1722384000,
+  "owned_by": "google",
+  "name": "Imagen 3",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": [
+      "google-cloud-aiplatform"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": 480,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.04,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-07-31",
+    "knowledge_cutoff": null,
+    "description": "Imagen 3 is our highest quality text-to-image model. It generates an incredible level of detail, producing photorealistic, lifelike images, with far fewer distracting visual artifacts than our prior models.",
+    "docs": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/models/imagen/3-0-generate",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-03-24",
+      "shutdown_date": "2026-06-30",
+      "replacement": [
+        "gemini-2.5-flash-image"
+      ],
+      "source": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/deprecations"
+    }
+  },
+  "providers": [
+    {
+      "id": "vertex-ai",
+      "model": "imagen-3.0-generate-001",
+      "base_url": "https://{REGION}-aiplatform.googleapis.com",
+      "endpoints": {
+        "images": "POST /v1/projects/{PROJECT_ID}/locations/{REGION}/publishers/google/models/imagen-3.0-generate-001:predict"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Imagen 3 是我们质量最高的文生图模型。它能生成极其丰富的细节，产出照片级真实、栩栩如生的图像，干扰观感的视觉瑕疵也远少于我们以往的模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Imagen 3 | Generative AI on Vertex AI",
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/models/imagen/3-0-generate",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Generate images using text prompts with Imagen on Vertex AI",
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/generate-images",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Generate images（Imagen API）| Generative AI on Vertex AI（原网址 https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/imagen-api）",
+      "url": "https://web.archive.org/web/20241212102128/https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/imagen-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Generative AI on Vertex AI deprecations",
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Generative AI on Vertex AI release notes",
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model versions and lifecycle | Gemini platform",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/model-versions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Supported models | Firebase AI Logic",
+      "url": "https://firebase.google.com/docs/ai-logic/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Veo and Imagen 3: Announcing new video and image generation models on Vertex AI | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/introducing-veo-and-imagen-3-on-vertex-ai",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Gemini platform",
+      "url": "https://cloud.google.com/model-garden/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

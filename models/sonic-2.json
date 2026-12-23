@@ -32,14 +32,26 @@
     "efforts": []
   },
   "prices": [],
-  "features": [],
+  "features": [
+    "streaming",
+    "fine_tuning",
+    "voice_cloning",
+    "timestamps"
+  ],
   "info": {
     "status": "retired",
     "release_date": "2025-03-07",
     "knowledge_cutoff": null,
     "description": "Cartesia text-to-speech model for 8 languages; stopped working after 2026-10-20 per the official sunset notice; migrate to Sonic 3.6.",
     "docs": "https://docs.cartesia.ai/build-with-cartesia/tts-models/older-models",
-    "verified_at": "2026-11-07"
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-10-20",
+      "replacement": [
+        "sonic-3.6"
+      ],
+      "source": "https://docs.cartesia.ai/build-with-cartesia/tts-models/older-models.md"
+    }
   },
   "providers": [
     {
@@ -55,7 +67,8 @@
   "aliases": [
     "sonic-2-2025-06-11",
     "sonic-2-2025-05-08",
-    "sonic-2-2025-04-16"
+    "sonic-2-2025-04-16",
+    "sonic-2-2025-03-07"
   ],
   "translations": {
     "zh": {
@@ -72,6 +85,31 @@
       "title": "Pricing | Cartesia Docs",
       "url": "https://docs.cartesia.ai/pricing",
       "retrieved_at": "2026-10-11"
+    },
+    {
+      "title": "Older Models | Cartesia Docs",
+      "url": "https://docs.cartesia.ai/build-with-cartesia/tts-models/older-models.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Cartesia Docs（2025-05-16 存档，sonic-2：Higher fidelity voice cloning、Timestamps for all 15 languages）",
+      "url": "https://web.archive.org/web/20250516141933/https://docs.cartesia.ai/2025-04-16/build-with-cartesia/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text to Speech (WebSocket) | Cartesia Docs（2025-08-11 存档，以 sonic-2 流式返回音频块与词级时间戳的示例）",
+      "url": "https://web.archive.org/web/20250811005531/https://docs.cartesia.ai/api-reference/tts/tts",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog 2025 | Cartesia Docs（sonic-2 的声音克隆只支持 similarity 模式）",
+      "url": "https://docs.cartesia.ai/changelog/2025",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pro Voice Cloning (API) | Cartesia Docs（2025-06-19 存档，以 model_id=\"sonic-2\" 创建微调的示例）",
+      "url": "https://web.archive.org/web/20250619103049/https://docs.cartesia.ai/2025-04-16/build-with-cartesia/capability-guides/clone-voices-pro/api",
+      "retrieved_at": "2026-12-23"
     }
   ]
 }

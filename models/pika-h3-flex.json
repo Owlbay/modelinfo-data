@@ -1,0 +1,119 @@
+{
+  "id": "pika-h3-flex",
+  "object": "model",
+  "created": 1793232000,
+  "owned_by": "pika",
+  "name": "Pika H3 Flex",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.01,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "editing"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-29",
+    "knowledge_cutoff": null,
+    "description": "Pika H3 Flex Text to Video: generate a 3 to 15 second video with synchronized audio from a text prompt, at 480p or 768p, or upscaled to 1080p, 2K or 4K. Billed per output second.",
+    "docs": "https://dev.pika.art/models/pika/pika-h3-flex/text-to-video",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pika",
+      "model": "pika/pika-h3-flex/text-to-video",
+      "base_url": "https://api.dev.pika.art",
+      "endpoints": {
+        "video": "POST /v1/media/pika/pika-h3-flex/text-to-video"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "pika/pika-h3-flex/text-to-video",
+    "pika/pika-h3-flex/image-to-video",
+    "pika/pika-h3-flex/reference-to-video",
+    "pika/pika-h3-flex/draft-to-video"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Pika H3 Flex 文生视频：根据文本提示词生成 3 至 15 秒、带同步音频的视频，分辨率为 480p 或 768p，也可放大到 1080p、2K 或 4K。按输出秒数计费。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Pika H3 Flex | Pika API",
+      "url": "https://dev.pika.art/models/pika/pika-h3-flex/text-to-video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pika H3 Flex | Pika API（接口说明）",
+      "url": "https://dev.pika.art/llms/pika/pika-h3-flex/text-to-video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pika H3 Flex Image to Video | Pika API（接口说明）",
+      "url": "https://dev.pika.art/llms/pika/pika-h3-flex/image-to-video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pika H3 Flex Reference to Video | Pika API（接口说明）",
+      "url": "https://dev.pika.art/llms/pika/pika-h3-flex/reference-to-video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pika H3 Flex Draft to Video | Pika API（接口说明）",
+      "url": "https://dev.pika.art/llms/pika/pika-h3-flex/draft-to-video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Pika H3 Flex — Pika Blog",
+      "url": "https://pika.art/blog/pika-h3-flex",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Pika API",
+      "url": "https://dev.pika.art/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pika H3 Flex Technical Deep Dive — Pika Blog",
+      "url": "https://pika.art/blog/pika-h3-flex-research",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

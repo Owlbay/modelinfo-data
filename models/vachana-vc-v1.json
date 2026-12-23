@@ -1,0 +1,114 @@
+{
+  "id": "vachana-vc-v1",
+  "object": "model",
+  "created": null,
+  "owned_by": "gnani",
+  "name": "vachana-vc-v1",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "gnani-vachana"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "INR",
+      "unit": "1M_characters",
+      "input": 1800,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "voice_cloning"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Speak text in a cloned voice and get the whole audio file back in one HTTP response.",
+    "docs": "https://docs.gnani.ai/api/VC/vc-inference",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "gnani",
+      "model": "vachana-vc-v1",
+      "base_url": "https://api.vachana.ai",
+      "endpoints": {
+        "audio": "POST /api/v1/tts/inference"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "gnani",
+      "model": "vachana-vc-v1",
+      "base_url": "wss://api.vachana.ai",
+      "endpoints": {
+        "realtime": "WS /api/v1/tts"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "用克隆音色朗读文本，并在一次 HTTP 响应中取回完整的音频文件。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Voice Cloned TTS (REST) | Gnani AI Docs",
+      "url": "https://docs.gnani.ai/api/VC/vc-inference",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Voice Cloned TTS (Streaming) | Gnani AI Docs",
+      "url": "https://docs.gnani.ai/api/VC/vc-sse",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Voice Cloned TTS (Realtime) | Gnani AI Docs",
+      "url": "https://docs.gnani.ai/api/VC/vc-websocket",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Capability matrix | Gnani AI Docs（发送 speaker_embedding 时自动选用 vachana-vc-v1）",
+      "url": "https://docs.gnani.ai/api/introduction/capability-matrix",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK — Text-to-Speech | Gnani AI Docs（SDK 传 SpeakerEmbedding 使用克隆音色）",
+      "url": "https://docs.gnani.ai/python-sdk/text-to-speech",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Limits and billing | Gnani AI Docs（用克隆音色合成 ₹18/1 万字符，不含 GST；创建 embedding 的价格未公布）",
+      "url": "https://docs.gnani.ai/resources/limits-and-billing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

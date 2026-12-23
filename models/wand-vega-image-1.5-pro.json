@@ -1,0 +1,66 @@
+{
+  "id": "wand-vega-image-1.5-pro",
+  "object": "model",
+  "created": null,
+  "owned_by": "tencent",
+  "name": "WAND-Vega-Image-1.5-Pro",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "WAND-Vega-Image 是高性价比多模态图像生成模型，提供 Lite、Flash、Pro 三档能力。无论是对效率优先的大批量内容生产，还是对画面质量要求更高的专业创作，均可按需选择合适档位，在可控成本下获得稳定、高效的图像生成效果。",
+    "docs": "https://cloud.tencent.com/document/product/1823/137203",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tencent",
+      "model": "wand-vega-image-1.5-pro",
+      "base_url": "https://tokenhub.tencentmaas.com",
+      "endpoints": {
+        "images": "POST /v1/wand/vega-images/generations"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "WAND-Vega-Image is a cost-effective multimodal image generation model offered in three tiers: Lite, Flash and Pro. Whether for high-volume content production that prioritizes efficiency or professional creation with higher demands on image quality, you can choose the right tier as needed and get stable, efficient image generation at a controllable cost."
+    }
+  },
+  "sources": [
+    {
+      "title": "WAND 生图调用指南 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/137203",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

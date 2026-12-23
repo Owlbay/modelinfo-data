@@ -1,0 +1,91 @@
+{
+  "id": "topaz-bloom-2",
+  "object": "model",
+  "created": 1785801600,
+  "owned_by": "topaz",
+  "name": "Bloom 2",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-08-04",
+    "knowledge_cutoff": null,
+    "description": "Bloom 2 is our creative upscaler for native GenAI content: AI artwork, illustrations, and CG renders. It enhances quality while introducing new detail, texture, and visual elements, with the range to subtly refine the source or substantially reimagine it.\nCompared to earlier creative upscaling, it significantly reduces hallucinations like extra fingers and distorted anatomy, and improves skin and facial detail. Lower creativity stays closer to the source; higher creativity takes more liberty.",
+    "docs": "https://developer.topazlabs.com/image-models/upscaling-and-enhancement/creative/bloom-2",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "Bloom 2",
+      "base_url": "https://api.topazlabs.com/image/v1",
+      "endpoints": {
+        "images": "POST /enhance-gen/async"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Bloom 2 是我们面向原生 GenAI 内容（AI 艺术作品、插画和 CG 渲染图）的创意放大模型。它在提升质量的同时引入新的细节、纹理和视觉元素，既能细微地优化原图，也能对其进行大幅重新想象。\n与早期的创意放大相比，它显著减少了多余手指和人体结构扭曲等幻觉，并改善了皮肤和面部细节。较低的创意度更贴近原图；较高的创意度则发挥更自由。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Bloom 2 | Developer Documentation",
+      "url": "https://developer.topazlabs.com/image-models/upscaling-and-enhancement/creative/bloom-2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/image",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Topaz Labs | Definition Update",
+      "url": "https://www.topazlabs.com/updates/definition",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Topaz Labs | Updates",
+      "url": "https://www.topazlabs.com/updates",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

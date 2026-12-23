@@ -1,0 +1,82 @@
+{
+  "id": "topaz-nyx-3",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Nyx",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Nyx is a high-quality video denoising model designed to reduce noise and grain while preserving fine detail and natural texture. It is optimized for camera-based footage, especially content affected by sensor noise, low-light conditions, or heavy compression.\nNyx focuses exclusively on noise reduction without sharpening or creative modification, making it ideal for clean preprocessing or standalone denoising workflows.",
+    "docs": "https://developer.topazlabs.com/video-models/denoising/nyx",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "nyx-3",
+      "base_url": "https://api.topazlabs.com",
+      "endpoints": {
+        "video": "POST /video/"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nyx-3"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Nyx 是一款高质量视频降噪模型，旨在减少噪点和颗粒，同时保留精细细节和自然纹理。它针对相机拍摄的素材进行了优化，尤其是受传感器噪点、弱光条件或重度压缩影响的内容。\nNyx 只专注于降噪，不做锐化或创意性修改，因此非常适合用于干净的预处理或独立的降噪工作流。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Nyx | Developer Documentation",
+      "url": "https://developer.topazlabs.com/video-models/denoising/nyx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "echo-lite",
+  "object": "model",
+  "created": null,
+  "owned_by": "tracer",
+  "name": "Echo Lite",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 3,
+      "output": 15,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Efficient coding, text tasks and native tool use through Echo.",
+    "docs": "https://app.tracerml.ai/models/echo-lite",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tracer",
+      "model": "echo-lite",
+      "base_url": "https://app.tracerml.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "通过 Echo 高效完成编程、文本任务和原生工具调用。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Echo Lite · Tracer（模型详情页：模型 ID echo-lite、价格；注明 API 目前只接受文本消息，工具调用尚未在接口开放）",
+      "url": "https://app.tracerml.ai/models/echo-lite",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API documentation（Echo pricing、Chat Completions、流式；注明 Echo 走 Tracer 自有服务链路）· Tracer",
+      "url": "https://app.tracerml.ai/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Tracer model API OpenAPI schema",
+      "url": "https://app.tracerml.ai/docs/openapi.json",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Tracer model library — echo-lite 官方模型记录",
+      "url": "https://app.tracerml.ai/v1/sbrain/public/model-library/detail?model=echo-lite",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Terms of Use | Tracer（称 Echo 为 Tracer 的 proprietary model）",
+      "url": "https://app.tracerml.ai/terms",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

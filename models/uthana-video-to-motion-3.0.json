@@ -1,0 +1,98 @@
+{
+  "id": "uthana-video-to-motion-3.0",
+  "object": "model",
+  "created": 1794268800,
+  "owned_by": "uthana",
+  "name": "Video-to-Motion 3.0",
+  "category": "3d",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": [
+      "@uthana/client",
+      "@uthana/react",
+      "uthana"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.06,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-10",
+    "knowledge_cutoff": null,
+    "description": "Uthana's flagship video-to-motion model. Reduces foot sliding and improves hand and finger quality.",
+    "docs": "https://uthana.com/docs/api/capabilities/video-to-motion",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "uthana",
+      "model": "video-to-motion-3.0",
+      "base_url": "https://uthana.com",
+      "endpoints": {
+        "3d": "POST /graphql"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Uthana 的旗舰视频转动作模型。减少脚部滑动，并提升手部和手指的质量。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Video to motion | Uthana API Docs",
+      "url": "https://uthana.com/docs/api/capabilities/video-to-motion",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GraphQL API | Uthana API Docs",
+      "url": "https://uthana.com/docs/api/graphql",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Uthana API Docs",
+      "url": "https://uthana.com/docs/api/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Pay-as-you-go motion models | Uthana",
+      "url": "https://uthana.com/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Download a motion | Uthana API Docs",
+      "url": "https://uthana.com/docs/api/capabilities/downloading-motion",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -50,7 +50,15 @@
     "knowledge_cutoff": null,
     "description": "Our moderation service that enables our users to detect harmful text content",
     "docs": "https://docs.mistral.ai/models/mistral-moderation-24-11",
-    "verified_at": "2026-11-04"
+    "verified_at": "2026-11-04",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-03-31",
+      "shutdown_date": "2026-06-30",
+      "replacement": [
+        "mistral-moderation-2603"
+      ],
+      "source": "https://docs.mistral.ai/models"
+    }
   },
   "providers": [
     {
@@ -63,7 +71,9 @@
       "reasoning_param": null
     }
   ],
-  "aliases": [],
+  "aliases": [
+    "mistral-moderation-latest"
+  ],
   "translations": {
     "zh": {
       "description": "我们的内容审核服务，可帮助用户检测有害文本内容。"
@@ -94,6 +104,11 @@
       "title": "Batch | Mistral Docs",
       "url": "https://docs.mistral.ai/api/endpoint/batch",
       "retrieved_at": "2026-11-04"
+    },
+    {
+      "title": "Models | Mistral documentation",
+      "url": "https://docs.mistral.ai/models",
+      "retrieved_at": "2026-12-23"
     }
   ]
 }

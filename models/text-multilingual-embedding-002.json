@@ -1,0 +1,116 @@
+{
+  "id": "text-multilingual-embedding-002",
+  "object": "model",
+  "created": 1715644800,
+  "owned_by": "google",
+  "name": "Text Multilingual Embedding 002",
+  "category": "embedding",
+  "api": {
+    "types": [
+      "embeddings",
+      "batch"
+    ],
+    "sdk": [
+      "@google-cloud/aiplatform",
+      "google-cloud-aiplatform"
+    ]
+  },
+  "limits": {
+    "context": 2048,
+    "input": 2048,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 0.025,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "batch",
+    "fine_tuning"
+  ],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2024-05-14",
+    "knowledge_cutoff": null,
+    "description": "Specialized in multilingual tasks.",
+    "docs": "https://docs.cloud.google.com/gemini/platform/models/embeddings/get-text-embeddings",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2027-04-01",
+      "source": "https://docs.cloud.google.com/gemini/platform/models/model-versions"
+    }
+  },
+  "providers": [
+    {
+      "id": "vertex-ai",
+      "model": "text-multilingual-embedding-002",
+      "base_url": "https://{LOCATION}-aiplatform.googleapis.com",
+      "endpoints": {
+        "embeddings": "POST /v1/projects/{PROJECT_ID}/locations/{LOCATION}/publishers/google/models/text-multilingual-embedding-002:predict",
+        "batch": "POST /v1/projects/{PROJECT_ID}/locations/{LOCATION}/batchPredictionJobs"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "专精多语言任务。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Get text embeddings | Gemini platform",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/embeddings/get-text-embeddings",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text embeddings API | Gemini platform",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/reference/models/text-embeddings-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Get batch embeddings inferences | Gemini platform",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/embeddings/batch-prediction-genai-embeddings",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model versions and lifecycle | Gemini platform",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/model-versions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Gemini platform",
+      "url": "https://cloud.google.com/model-garden/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Vertex AI release notes",
+      "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Tune text embeddings",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/capabilities/tuning/embeddings",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

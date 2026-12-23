@@ -1,0 +1,125 @@
+{
+  "id": "qwen-mt-image",
+  "object": "model",
+  "created": 1755820800,
+  "owned_by": "alibaba",
+  "name": "Qwen-MT-Image",
+  "category": "translation",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.000431,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "image",
+      "input": null,
+      "output": 0.003,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2025-08-22",
+    "knowledge_cutoff": null,
+    "description": "Qwen-MT-Image specializes in image translation, converting images across 11 languages (Chinese, English, Japanese, etc.) to target languages. It accurately preserves layout and content, supporting custom features like terminology definitions, sensitive word filtering, and product detection for flexible, accurate image localization.",
+    "docs": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen-mt-image",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-11-30",
+      "shutdown_date": "2027-03-01",
+      "replacement": [
+        "qwen-mt-image-2.0"
+      ],
+      "source": "https://platform.qianwenai.com/docs/changelog/model-deprecations/118917.md"
+    }
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "qwen-mt-image",
+      "base_url": "https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com",
+      "endpoints": {
+        "images": "POST /api/v1/services/aigc/image2image/image-synthesis"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Qwen-MT-Image 专注于图片翻译，可将 11 个语种（中文、英文、日文等）的图片翻译为目标语言，准确保留排版和内容，支持术语定义、敏感词过滤、商品检测等自定义功能，实现灵活、准确的图像本地化。"
+    }
+  },
+  "sources": [
+    {
+      "title": "qwen-mt-image — Alibaba Cloud Model Studio",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen-mt-image",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "qwen-mt-image | 阿里云百炼",
+      "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/qwen-mt-image",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Qwen-Image Translation API Reference | Alibaba Cloud Model Studio",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen-mt-image-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model invocation price | Alibaba Cloud Model Studio",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/model-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型调用价格 | 阿里云百炼",
+      "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/model-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model releases and updates | Alibaba Cloud Model Studio",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "【大模型服务平台百炼】部分历史老旧模型下线通知-阿里云官网公告",
+      "url": "https://www.aliyun.com/notice/118917",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "部分历史老旧模型下线通知 - 千问AI平台",
+      "url": "https://platform.qianwenai.com/docs/changelog/model-deprecations/118917.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

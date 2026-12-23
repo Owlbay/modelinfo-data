@@ -1,0 +1,91 @@
+{
+  "id": "sarvam-prism",
+  "object": "model",
+  "created": 1793664000,
+  "owned_by": "sarvam",
+  "name": "Sarvam Prism",
+  "category": "decision",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": [
+      "sarvamai"
+    ]
+  },
+  "limits": {
+    "context": 32768,
+    "input": 32768,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "INR",
+      "unit": "1M_tokens",
+      "input": 4,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-03",
+    "knowledge_cutoff": null,
+    "description": "Sarvam Prism is a System-1 decision model built on Sarvam 105B: a model for the fast, intuitive judgements that make up most of an enterprise's daily work, where each decision is a choice among a known set of options. You send it a state (the input to decide on) and a set of typed questions, and it returns a calibrated probability for every option of every question in one call. It does not generate text, so there is nothing to parse and no output format to enforce: every answer is already a typed value.\nUse it where you would otherwise prompt a chat model to \"answer yes or no\" or \"reply with one of these labels\" and then parse the reply: routing, triage, moderation, judging agent runs, security checks, and scoring.",
+    "docs": "https://docs.sarvam.ai/api/token-factory/models/sarvam-prism",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "sarvam",
+      "model": "sarvam-prism",
+      "base_url": "https://api.sarvam.ai",
+      "endpoints": {
+        "systemone": "POST /v2/systemone"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Sarvam Prism 是基于 Sarvam 105B 构建的系统 1（System-1）决策模型：它面向构成企业日常工作大部分的快速、直觉式判断，每个决策都是在一组已知选项中做选择。你向它发送一个 state（待决策的输入）和一组类型化的 questions（问题），它在一次调用中返回每个问题每个选项的校准概率。它不生成文本，因此没有需要解析的内容，也不需要强制输出格式：每个答案本身就是类型化的值。\n凡是原本要提示聊天模型“回答是或否”或“从这些标签中选一个回复”再解析回复的场景，都可以使用它：路由、分诊、内容审核、评判智能体运行、安全检查和评分。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Sarvam Prism | Sarvam API Docs",
+      "url": "https://docs.sarvam.ai/api/token-factory/models/sarvam-prism",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Sarvam API Docs",
+      "url": "https://docs.sarvam.ai/api/getting-started/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing & Credits | Sarvam API Docs",
+      "url": "https://docs.sarvam.ai/api/getting-started/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Sarvam Prism | Sarvam AI",
+      "url": "https://www.sarvam.ai/blogs/sarvam-prism",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

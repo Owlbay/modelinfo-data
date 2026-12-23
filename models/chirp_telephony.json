@@ -1,0 +1,82 @@
+{
+  "id": "chirp_telephony",
+  "object": "model",
+  "created": 1704672000,
+  "owned_by": "google",
+  "name": "Chirp Telephony",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "google-cloud-speech",
+      "@google-cloud/speech"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "input": 0.016,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2024-01-08",
+    "knowledge_cutoff": null,
+    "description": "Speech-to-Text has launched a new model, named chirp_telephony to bring the accuracy gains of our chirp model to telephony-specific use cases. The new model is a fine-tuned version of our very successful chirp model, based on the Universal large Speech Model(USM) architecture, on audio that originated from a phone call typically recorded at an 8 kHz sampling rate.",
+    "docs": "https://docs.cloud.google.com/speech-to-text/docs/speech-to-text-supported-languages",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Speech-to-Text 推出了一款名为 chirp_telephony 的新模型，将 chirp 模型的准确率提升带到电话场景。新模型是我们非常成功的 chirp 模型的微调版本，基于通用大型语音模型（USM）架构，使用源自电话通话、通常以 8 kHz 采样率录制的音频进行微调。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Speech-to-Text supported languages | Cloud Speech-to-Text",
+      "url": "https://docs.cloud.google.com/speech-to-text/docs/speech-to-text-supported-languages",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Cloud Speech-to-Text release notes",
+      "url": "https://docs.cloud.google.com/speech-to-text/docs/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech-to-Text pricing（V2 API Standard recognition，0–500,000 分钟档 $0.016 / 分钟）| Google Cloud",
+      "url": "https://cloud.google.com/speech-to-text/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Cloud Speech-to-Text client libraries（npm install @google-cloud/speech；pip install --upgrade google-cloud-speech）",
+      "url": "https://docs.cloud.google.com/speech-to-text/docs/libraries",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

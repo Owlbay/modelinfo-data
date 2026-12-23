@@ -1,0 +1,83 @@
+{
+  "id": "nemotron-mini-4b-instruct",
+  "object": "model",
+  "created": null,
+  "owned_by": "nvidia",
+  "name": "Nemotron Mini 4B Instruct",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 4096,
+    "input": 4096,
+    "output": 2048
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Nemotron-Mini-4B Instruct is a model for generating responses for roleplaying, retrieval augmented generation, and function calling. It is a small language model (SLM) optimized through distillation, pruning and quantization for speed and on-device deployment. VRAM usage has been minimized to approximately 2 GB, providing significantly faster time to first token compared to LLMs.\nThis model is ready for commercial use.",
+    "docs": "https://build.nvidia.com/nvidia/nemotron-mini-4b-instruct",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-08-25",
+      "source": "https://build.nvidia.com/nvidia/nemotron-mini-4b-instruct"
+    }
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/nemotron-mini-4b-instruct",
+      "base_url": "https://integrate.api.nvidia.com",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/nemotron-mini-4b-instruct"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Nemotron-Mini-4B Instruct 是一款为角色扮演、检索增强生成和函数调用生成回复的模型。它是一款小语言模型（SLM），通过蒸馏、剪枝和量化针对速度和端侧部署进行了优化。显存占用已降至约 2 GB，与 LLM 相比，首 token 时间显著更快。\n该模型可用于商业用途。"
+    }
+  },
+  "sources": [
+    {
+      "title": "nemotron-mini-4b-instruct Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/nemotron-mini-4b-instruct",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "nemotron-mini-4b-instruct Model Card (Markdown) | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/nemotron-mini-4b-instruct.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

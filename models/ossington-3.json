@@ -1,0 +1,107 @@
+{
+  "id": "ossington-3",
+  "object": "model",
+  "created": null,
+  "owned_by": "augure",
+  "name": "Ossington 3",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 256000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CAD",
+      "unit": "1M_tokens",
+      "input": 1,
+      "output": 3,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Advanced reasoning. Always available.",
+    "docs": "https://augureai.ca/docs/models",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-09-15",
+      "shutdown_date": "2026-10-15",
+      "replacement": [
+        "rosedale-1"
+      ],
+      "source": "https://augureai.ca/docs/models"
+    }
+  },
+  "providers": [
+    {
+      "id": "augure",
+      "model": "ossington-3",
+      "base_url": "https://api.augureai.ca/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "高级推理。始终可用。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models and lifecycle | Augure Docs",
+      "url": "https://augureai.ca/docs/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Developer API | Augure（2026-04-12 存档，原网址 https://augureai.ca/developers）",
+      "url": "https://web.archive.org/web/20260412030547/https://augureai.ca/developers",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Developer API | Augure（2026-09-16 存档，原网址 https://augureai.ca/developers）",
+      "url": "https://web.archive.org/web/20260916121458/https://augureai.ca/developers",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Augure Docs",
+      "url": "https://augureai.ca/docs/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Use Augure with LlamaIndex（写明 256K 对应 context_window 256000） | Augure Docs",
+      "url": "https://augureai.ca/docs/integrations/llamaindex",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

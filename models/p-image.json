@@ -1,0 +1,84 @@
+{
+  "id": "p-image",
+  "object": "model",
+  "created": null,
+  "owned_by": "pruna",
+  "name": "P-Image",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.005,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "P-Image is Pruna's ultra-fast text-to-image model with automatic prompt enhancement and 2-stage refinement. It combines exceptional speed with high-quality output, supporting custom aspect ratios and flexible dimensions. Perfect for high-volume production or when you need both speed and quality.",
+    "docs": "https://docs.api.pruna.ai/guides/models/p-image",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pruna",
+      "model": "p-image",
+      "base_url": "https://api.pruna.ai/v1",
+      "endpoints": {
+        "images": "POST /predictions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "P-Image 是 Pruna 的超快速文生图模型，具备自动提示词增强和两阶段精修。它将出色的速度与高质量输出相结合，支持自定义宽高比和灵活的尺寸。非常适合大批量生产，或同时需要速度与质量的场景。"
+    }
+  },
+  "sources": [
+    {
+      "title": "p-image | Developer Portal — USD 0.005 per image",
+      "url": "https://docs.api.pruna.ai/guides/models/p-image",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "P-Image Model - Pruna AI",
+      "url": "https://www.pruna.ai/p-image",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing - Pruna AI",
+      "url": "https://www.pruna.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

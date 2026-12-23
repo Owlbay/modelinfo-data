@@ -1,0 +1,90 @@
+{
+  "id": "nemotron-4-340b-instruct",
+  "object": "model",
+  "created": 1718323200,
+  "owned_by": "nvidia",
+  "name": "Nemotron-4 340B Instruct",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 4096,
+    "input": null,
+    "output": 2048
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-06-14",
+    "knowledge_cutoff": "2023-06",
+    "description": "Nemotron-4-340B-Instruct is a large language model (LLM) that can be used as part of a synthetic data generation pipeline to create training data that helps researchers and developers build their own LLMs. It is a fine-tuned version of the Nemotron-4-340B-Base model, optimized for English-based single and multi-turn chat use-cases. It supports a context length of 4,096 tokens.\nThe base model was pre-trained on a corpus of 9 trillion tokens consisting of a diverse assortment of English based texts, 50+ natural languages, and 40+ coding languages. Subsequently the Nemotron-4-340B-Instruct model went through additional alignment steps including:\n- Supervised Fine-tuning (SFT)\n- Direct Preference Optimization (DPO)\n- Reward-aware Preference Optimization (RPO) (Additional in-house alignment technique)\nThroughout the alignment process, we relied on only approximately 20K human-annotated data while our data generation pipeline synthesized over 98% of the data used for supervised fine-tuning and preference fine-tuning (DPO & RPO). We provide comprehensive details about our synthetic data generation pipeline in the technical report.\nThis results in a model that is aligned for human chat preferences, improvements in mathematical reasoning, coding and instruction-following, and is capable of generating high quality synthetic data for a variety of use cases.\nUnder the NVIDIA Open Model License, NVIDIA confirms:\n- Models are commercially usable.\n- You are free to create and distribute Derivative Models.\n- NVIDIA does not claim ownership to any outputs generated using the Models or Derivative Models.",
+    "docs": "https://build.nvidia.com/nvidia/nemotron-4-340b-instruct",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2025-04-02",
+      "replacement": [
+        "llama-3_1-405b-instruct"
+      ],
+      "source": "https://build.nvidia.com/nvidia/nemotron-4-340b-instruct"
+    }
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/nemotron-4-340b-instruct",
+      "base_url": "https://integrate.api.nvidia.com",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/nemotron-4-340b-instruct"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Nemotron-4-340B-Instruct 是一款大语言模型（LLM），可作为合成数据生成流水线的一部分，用于创建训练数据，帮助研究人员和开发者构建自己的 LLM。它是 Nemotron-4-340B-Base 模型的微调版本，针对英语单轮和多轮对话场景进行了优化。它支持 4,096 token 的上下文长度。\n基础模型在由 9 万亿 token 组成的语料上进行预训练，语料包括各类英语文本、50 多种自然语言和 40 多种编程语言。随后，Nemotron-4-340B-Instruct 模型又经过了额外的对齐步骤，包括：\n- 监督微调（SFT）\n- 直接偏好优化（DPO）\n- 奖励感知偏好优化（RPO）（额外的自研对齐技术）\n在整个对齐过程中，我们仅依赖约 2 万条人工标注数据，而用于监督微调和偏好微调（DPO 与 RPO）的数据中有超过 98% 由我们的数据生成流水线合成。我们在技术报告中提供了合成数据生成流水线的全面细节。\n由此得到的模型与人类对话偏好对齐，在数学推理、编码和指令遵循方面有所提升，并能够为多种用例生成高质量的合成数据。\n根据 NVIDIA Open Model License，NVIDIA 确认：\n- 模型可用于商业用途。\n- 你可以自由创建和分发衍生模型。\n- NVIDIA 不对使用这些模型或衍生模型生成的任何输出主张所有权。"
+    }
+  },
+  "sources": [
+    {
+      "title": "nemotron-4-340b-instruct Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/nemotron-4-340b-instruct",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "nemotron-4-340b-instruct Model Card (Markdown) | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/nemotron-4-340b-instruct.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "NVIDIA Releases Open Synthetic Data Generation Pipeline for Training Large Language Models | NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/nemotron-4-synthetic-data-generation-llm-training/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

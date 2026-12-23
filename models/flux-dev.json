@@ -1,0 +1,76 @@
+{
+  "id": "flux-dev",
+  "object": "model",
+  "created": 1722470400,
+  "owned_by": "black-forest-labs",
+  "name": "FLUX.1 [dev]",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2024-08-01",
+    "knowledge_cutoff": null,
+    "description": "FLUX.1 [dev] is an open-weight, guidance-distilled model for non-commercial applications. Directly distilled from FLUX.1 [pro], FLUX.1 [dev] obtains similar quality and prompt adherence capabilities, while being more efficient than a standard model of the same size. FLUX.1 [dev] weights are available on HuggingFace and can be directly tried out on Replicate or fal.ai. For applications in commercial contexts, get in touch out via flux@blackforestlabs.ai.",
+    "docs": "https://docs.bfl.ml/api-reference/models/generate-an-image-with-flux1-%5Bdev%5D",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "black-forest-labs",
+      "model": "flux-dev",
+      "base_url": "https://api.bfl.ai",
+      "endpoints": {
+        "images": "POST /v1/flux-dev"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "FLUX.1 [dev] 是一款面向非商业应用的开放权重、引导蒸馏模型。FLUX.1 [dev] 直接由 FLUX.1 [pro] 蒸馏而来，具有相近的质量和提示词遵循能力，同时比同等规模的标准模型更高效。FLUX.1 [dev] 的权重可在 HuggingFace 获取，也可直接在 Replicate 或 fal.ai 上试用。如需用于商业场景，请通过 flux@blackforestlabs.ai 联系我们。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Generate an image with FLUX.1 [dev] | Black Forest Labs Docs",
+      "url": "https://docs.bfl.ml/api-reference/models/generate-an-image-with-flux1-%5Bdev%5D",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Announcing Black Forest Labs",
+      "url": "https://bfl.ai/blog/24-08-01-bfl",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FLUX API OpenAPI specification",
+      "url": "https://api.bfl.ai/openapi.json",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "sensenova-audio-clone-0901",
+  "object": "model",
+  "created": null,
+  "owned_by": "sensetime",
+  "name": "SenseNova-Audio-Clone-0901",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio",
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "voice_cloning"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "该接口功能为 根据用户输入的语音数据及文本，clone生成对应的音色。",
+    "docs": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/audio/TTS/Speech_clone_new",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "sensenova",
+      "model": "SenseNova-Audio-Clone-0901",
+      "base_url": "wss://api.sensenova.cn",
+      "endpoints": {
+        "audio": "WS /v2/audio/speech_clone"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "This interface clones and generates the corresponding voice from the speech data and text entered by the user."
+    }
+  },
+  "sources": [
+    {
+      "title": "语音快速复刻 | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/audio/TTS/Speech_clone_new",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

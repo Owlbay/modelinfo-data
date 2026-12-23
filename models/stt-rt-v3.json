@@ -38,14 +38,26 @@
       "cache_write": null
     }
   ],
-  "features": [],
+  "features": [
+    "streaming",
+    "diarization",
+    "timestamps"
+  ],
   "info": {
     "status": "retired",
     "release_date": "2025-10-21",
     "knowledge_cutoff": null,
     "description": "The v3 models introduce major improvements across recognition, translation, and reasoning. These models power real-time and asynchronous speech processing in 60+ languages. Replaced by stt-rt-v4 (February 5, 2026); the stt-rt-v3 model was removed on February 28, 2026, after which requests automatically route to stt-rt-v4.",
     "docs": "https://soniox.com/docs/stt/models",
-    "verified_at": "2026-11-07"
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-02-05",
+      "shutdown_date": "2026-02-28",
+      "replacement": [
+        "stt-rt-v4"
+      ],
+      "source": "https://docs.soniox.com/stt/models.md"
+    }
   },
   "providers": [
     {
@@ -68,12 +80,37 @@
     {
       "title": "Models | Soniox Docs（The stt-rt-v3 model will be removed on February 28, 2026）",
       "url": "https://soniox.com/docs/stt/models",
-      "retrieved_at": "2026-11-07"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "存档：Pricing | Soniox（2026-01-14，原网址 https://soniox.com/pricing）",
       "url": "https://web.archive.org/web/20260114005557/https://soniox.com/pricing",
-      "retrieved_at": "2026-11-03"
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Soniox STT models",
+      "url": "https://docs.soniox.com/stt/models.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Real-time transcription | Soniox Docs（2026-01-17，原网址 https://soniox.com/docs/stt/rt/real-time-transcription）",
+      "url": "https://web.archive.org/web/20260117132903/https://soniox.com/docs/stt/rt/real-time-transcription",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：WebSocket API | Soniox Docs（2026-01-17，原网址 https://soniox.com/docs/stt/api-reference/websocket-api）",
+      "url": "https://web.archive.org/web/20260117140355/https://soniox.com/docs/stt/api-reference/websocket-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Speaker diarization | Soniox Docs（2026-01-17，原网址 https://soniox.com/docs/stt/concepts/speaker-diarization）",
+      "url": "https://web.archive.org/web/20260117125609/https://soniox.com/docs/stt/concepts/speaker-diarization",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Timestamps | Soniox Docs（2026-01-17，原网址 https://soniox.com/docs/stt/concepts/timestamps）",
+      "url": "https://web.archive.org/web/20260117125844/https://soniox.com/docs/stt/concepts/timestamps",
+      "retrieved_at": "2026-12-23"
     }
   ]
 }

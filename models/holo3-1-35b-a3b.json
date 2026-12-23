@@ -1,0 +1,117 @@
+{
+  "id": "holo3-1-35b-a3b",
+  "object": "model",
+  "created": 1780272000,
+  "owned_by": "h-company",
+  "name": "Holo3.1 35B-A3B",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 65536,
+    "input": null,
+    "output": 8192
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "none"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.25,
+      "output": 1.8,
+      "cache_read": 0.025,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching",
+    "computer_use"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-06-01",
+    "knowledge_cutoff": null,
+    "description": "Previous-generation MoE with native function calling, on the free and paid tiers.",
+    "docs": "https://hcompany.ai/research/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "h-company",
+      "model": "holo3-1-35b-a3b",
+      "base_url": "https://api.hcompany.ai",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": "reasoning_effort"
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "上一代 MoE 模型，支持原生函数调用，免费层与付费层均可使用。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models | Research | H",
+      "url": "https://hcompany.ai/research/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models API - H API Documentation",
+      "url": "https://hub.hcompany.ai/models-api/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create a chat completion - H API Documentation",
+      "url": "https://hub.hcompany.ai/models-api/chat-completions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "List models - H API Documentation",
+      "url": "https://hub.hcompany.ai/models-api/list-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Core concepts - H API Documentation",
+      "url": "https://hub.hcompany.ai/models-api/build-an-agent/core-concepts",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | H",
+      "url": "https://hcompany.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Holo3.1: Fast & Local Computer-use Agents | H",
+      "url": "https://hcompany.ai/blog/holo3.1",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

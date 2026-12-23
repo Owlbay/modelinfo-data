@@ -1,0 +1,167 @@
+{
+  "id": "inkling",
+  "object": "model",
+  "created": 1784073600,
+  "owned_by": "thinking-machines",
+  "name": "Inkling",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "chat",
+      "messages"
+    ],
+    "sdk": [
+      "@anthropic-ai/sdk",
+      "anthropic",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 65536,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "none",
+      "minimal",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 1.87,
+      "output": 4.68,
+      "cache_read": 0.374,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming",
+    "caching",
+    "fine_tuning"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-07-15",
+    "knowledge_cutoff": "2026-04",
+    "description": "Inkling is a general-purpose multimodal model that accepts text, image and audio inputs and generates text outputs. It is intended for use in English and other languages, and across multiple coding languages. The model is designed to be used by developers building AI-powered applications, including agentic and tool-use systems, coding assistants, chatbots, and retrieval-augmented generation systems, and is suitable for general-purpose conversational use, instruction-following, and other natural language and multimodal tasks. It is released with open weights to support research, fine-tuning and integration into third-party products by downstream developers.",
+    "docs": "https://thinkingmachines.ai/model-card/inkling/",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-12-14",
+      "source": "https://tinker-docs.thinkingmachines.ai/tinker/model-deprecations/"
+    }
+  },
+  "providers": [
+    {
+      "id": "tinker",
+      "model": "thinkingmachines/Inkling",
+      "base_url": "https://tinker.thinkingmachines.dev",
+      "endpoints": {
+        "chat": "POST /services/tinker-prod/oai/api/v1/chat/completions"
+      },
+      "reasoning_param": "reasoning_effort",
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      }
+    },
+    {
+      "id": "tinker",
+      "model": "thinkingmachines/Inkling",
+      "base_url": "https://tinker.thinkingmachines.dev",
+      "endpoints": {
+        "messages": "POST /services/tinker-prod/anthropic/api/v1/messages"
+      },
+      "reasoning_param": "output_config.effort",
+      "reasoning_efforts": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      }
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Inkling 是一款通用多模态模型，接受文本、图像和音频输入，生成文本输出。它适用于英语及其他语言，以及多种编程语言。该模型面向开发 AI 应用的开发者，包括智能体和工具使用系统、编程助手、聊天机器人和检索增强生成系统，适用于通用对话、指令遵循以及其他自然语言和多模态任务。它以开放权重发布，以支持下游开发者进行研究、微调并集成到第三方产品中。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Inkling Model Card - Thinking Machines Lab",
+      "url": "https://thinkingmachines.ai/model-card/inkling/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Inkling: Our Open-Weights Model | Thinking Machines Lab",
+      "url": "https://thinkingmachines.ai/news/introducing-inkling/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations（Inkling (first generation)：December 14, 2026）| Tinker Documentation",
+      "url": "https://tinker-docs.thinkingmachines.ai/tinker/model-deprecations/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "models.json（thinkingmachines/Inkling：context 64K，prefill $1.87、cached $0.374、sample $4.68，retirement_date 2026-12-14；2026-12-05 存档）| Tinker Documentation",
+      "url": "https://web.archive.org/web/20261205233047/https://tinker-docs.thinkingmachines.ai/tinker/models.json",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models & Pricing（Retired Models：Inkling (first generation)，December 14, 2026）| Tinker Documentation",
+      "url": "https://tinker-docs.thinkingmachines.ai/tinker/models/models_and_pricing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Anthropic API Compatible Inference（模型名 thinkingmachines/Inkling 或其他基座模型名；effort low/medium/high/xhigh/max；工具、流式、图像输入，不支持音频输入；2026-11-18 存档）| Tinker Documentation",
+      "url": "https://web.archive.org/web/20261118032557/https://tinker-docs.thinkingmachines.ai/inference/anthropic/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI-Compatible API（任一 Tinker 基座模型可作 model；base URL …/oai/api/v1；openai SDK；2026-11-18 存档）| Tinker Documentation",
+      "url": "https://web.archive.org/web/20261118032557/https://tinker-docs.thinkingmachines.ai/inference/openai/overview/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat Completions（Thinking Machines 模型的 reasoning_effort：none/minimal/low/medium/high/xhigh/max；流式、工具、Inkling 模型图像输入；2026-11-18 存档）| Tinker Documentation",
+      "url": "https://web.archive.org/web/20261118032557/https://tinker-docs.thinkingmachines.ai/inference/openai/chat-completions/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "lemonslice-cwm-1-lite",
+  "object": "model",
+  "created": 1790899200,
+  "owned_by": "lemonslice",
+  "name": "CWM-1 Lite",
+  "category": "video",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "livekit-agents",
+      "@livekit/agents-plugin-lemonslice",
+      "pipecat-ai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image",
+      "audio"
+    ],
+    "output": [
+      "video",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-02",
+    "knowledge_cutoff": null,
+    "description": "CWM-1 Lite is a low-cost real-time avatar model for high-volume consumer apps such as AI companions: as low as $0.048/min, with a built-in emotion engine and programmable actions.\nCWM-1 Lite is specifically designed for the needs of consumer apps:\n- Low-cost\n- High volume\n- Ultra-low latency\n- Instant character creation from 1 photo\n- Built-in emotion engine\n- Programmable actions\nCWM-1 Lite is a less powerful avatar model. In exchange, it offers a significantly lower price per minute (as low as $0.048/min), making it a strong fit for high-volume consumer products where at-scale costs matter most.",
+    "docs": "https://lemonslice.com/docs/reference/lite-model",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "lemonslice",
+      "model": "cwm-1-lite",
+      "base_url": "https://lemonslice.com/api",
+      "endpoints": {
+        "realtime": "POST /liveai/sessions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "CWM-1 Lite 是一款低成本实时数字人模型，面向 AI 伴侣等高用量消费级应用：低至 $0.048/分钟，内置情绪引擎，支持可编程动作。\nCWM-1 Lite 专为消费级应用的需求设计：\n- 低成本\n- 高用量\n- 超低延迟\n- 一张照片即时创建角色\n- 内置情绪引擎\n- 可编程动作\nCWM-1 Lite 是一款能力较弱的数字人模型。作为交换，它的每分钟价格显著更低（低至 $0.048/分钟），非常适合规模化成本最为关键的高用量消费级产品。"
+    }
+  },
+  "sources": [
+    {
+      "title": "CWM-1 Lite - LemonSlice",
+      "url": "https://lemonslice.com/docs/reference/lite-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Emotion Engine - LemonSlice",
+      "url": "https://lemonslice.com/docs/reference/cwm-1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create session - LemonSlice",
+      "url": "https://lemonslice.com/docs/api-reference/create-session",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LiveKit Integration - LemonSlice",
+      "url": "https://lemonslice.com/docs/livekit",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pipecat Integration - LemonSlice",
+      "url": "https://lemonslice.com/docs/pipecat",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Character World Model 1 Lite",
+      "url": "https://lemonslice.com/blog/cwm-1-lite",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LemonSlice Blog: Avatar Research & Product Updates",
+      "url": "https://lemonslice.com/blog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog: What We Shipped | LemonSlice",
+      "url": "https://lemonslice.com/changelog",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

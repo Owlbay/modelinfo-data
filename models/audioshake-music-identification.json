@@ -1,0 +1,98 @@
+{
+  "id": "audioshake-music-identification",
+  "object": "model",
+  "created": null,
+  "owned_by": "audioshake",
+  "name": "Music Identification",
+  "category": "decision",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "audioshake"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "The music_identification model analyzes audio or video content to determine when music is present and whether that music can be identified. It is designed for short-form content, automated highlights, and cue sheet workflows, with a focus on copyright compliance and music clearance.",
+    "docs": "https://developer.audioshake.ai/music-identification",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "audioshake",
+      "model": "music_identification",
+      "base_url": "https://api.audioshake.ai",
+      "endpoints": {
+        "audio": "POST /tasks"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "music_identification 模型分析音频或视频内容，判断何时出现音乐，以及该音乐能否被识别。它面向短内容、自动集锦和音乐使用清单（cue sheet）工作流，侧重版权合规与音乐使用授权。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Music Identification - AudioShake Developers",
+      "url": "https://developer.audioshake.ai/music-identification",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models - AudioShake Developers",
+      "url": "https://developer.audioshake.ai/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create Task - AudioShake Developers",
+      "url": "https://developer.audioshake.ai/api-reference/tasks/create",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "List Models（GET /models 接口返回）",
+      "url": "https://api.audioshake.ai/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Formats - AudioShake Developers",
+      "url": "https://developer.audioshake.ai/api-reference/formats",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python Library & CLI - AudioShake Developers",
+      "url": "https://developer.audioshake.ai/tools/python",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Billing & Credits - AudioShake Developers",
+      "url": "https://developer.audioshake.ai/billing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

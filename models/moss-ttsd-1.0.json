@@ -1,0 +1,103 @@
+{
+  "id": "moss-ttsd-1.0",
+  "object": "model",
+  "created": null,
+  "owned_by": "mosi",
+  "name": "MOSS-TTSD-1.0",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_characters",
+      "input": 200,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "voice_cloning"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "MOSS-TTSD-1.0（text to spoken dialogue）是一个开源的口语对话合成模型，可以将包含两位说话人的对话脚本转换为自然、富有表现力的对话语音。MOSS-TTSD-1.0 支持双说话人零样本音色克隆与长时间单段语音生成，非常适合播客，访谈，聊天等对话场景。",
+    "docs": "https://platform.moss.cn/docs/models/moss-ttsd-1.0",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "mosi",
+      "model": "moss-ttsd-1.0",
+      "base_url": "https://api.mosi.cn",
+      "endpoints": {
+        "audio": "POST /v1/audio/speech/speakers"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "moss-ttsd-1.0-2026-03-20"
+  ],
+  "translations": {
+    "en": {
+      "description": "MOSS-TTSD-1.0 (text to spoken dialogue) is an open-source spoken dialogue synthesis model that turns a two-speaker dialogue script into natural, expressive conversational speech. MOSS-TTSD-1.0 supports zero-shot two-speaker voice cloning and long single-pass speech generation, making it ideal for podcasts, interviews, chat, and other dialogue scenarios."
+    }
+  },
+  "sources": [
+    {
+      "title": "MOSS-TTSD-1.0 - MOSS API",
+      "url": "https://platform.moss.cn/docs/models/moss-ttsd-1.0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "MOSS-TTSD-1.0 - MOSS API (English)",
+      "url": "https://platform.moss.cn/en/docs/models/moss-ttsd-1.0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "多人语音生成 - MOSS API",
+      "url": "https://platform.moss.cn/docs/reference/speakers",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "价格 - MOSS API",
+      "url": "https://platform.moss.cn/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型 - MOSS API",
+      "url": "https://platform.moss.cn/docs/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API 概览 - MOSS API",
+      "url": "https://platform.moss.cn/docs/reference",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

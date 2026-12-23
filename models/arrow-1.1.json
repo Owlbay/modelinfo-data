@@ -1,0 +1,112 @@
+{
+  "id": "arrow-1.1",
+  "object": "model",
+  "created": 1776297600,
+  "owned_by": "quiverai",
+  "name": "Arrow 1.1",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": [
+      "@quiverai/sdk"
+    ]
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": 65536
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.2,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-04-16",
+    "knowledge_cutoff": null,
+    "description": "Building on Arrow 1.0’s foundation, Arrow 1.1 delivers significantly enhanced performance across the entire pipeline, with improvements in design and aesthetic quality, prompt and instruction following, and overall SVG precision, especially in finer details.",
+    "docs": "https://quiver.ai/blog/introducing-arrow-1-1/",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-09-19",
+      "shutdown_date": "2026-10-16",
+      "replacement": [
+        "arrow-2"
+      ],
+      "source": "https://quiver.ai/changelog/"
+    }
+  },
+  "providers": [
+    {
+      "id": "quiverai",
+      "model": "arrow-1.1",
+      "base_url": "https://api.quiver.ai",
+      "endpoints": {
+        "images": "POST /v1/svgs/generations"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Arrow 1.1 以 Arrow 1.0 为基础，在整个流程中显著提升性能，改进了设计与审美质量、对提示词和指令的遵循，以及 SVG 的整体精度，在细节处尤为明显。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Introducing Arrow 1.1, a step forward in SVG generation（April 16, 2026）– QuiverAI",
+      "url": "https://quiver.ai/blog/introducing-arrow-1-1/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog（Sep 19, 2026：Arrow 1.x retires October 16）– QuiverAI",
+      "url": "https://quiver.ai/changelog/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Models - QuiverAI Docs（2026-09-21，原网址 https://docs.quiver.ai/developers/models）",
+      "url": "https://web.archive.org/web/20260921213442/https://docs.quiver.ai/developers/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Pricing - QuiverAI Docs（2026-09-21，Fixed-price SVG models，原网址 https://docs.quiver.ai/developers/pricing）",
+      "url": "https://web.archive.org/web/20260921213453/https://docs.quiver.ai/developers/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Introduction - QuiverAI Docs（2026-07-12，原网址 https://docs.quiver.ai/api-reference/introduction）",
+      "url": "https://web.archive.org/web/20260712053453/https://docs.quiver.ai/api-reference/introduction",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：QuiverAI Docs llms-full.txt（2026-09-08，Text to SVG / Image to SVG 参数，原网址 https://docs.quiver.ai/llms-full.txt）",
+      "url": "https://web.archive.org/web/20260908074919/https://docs.quiver.ai/llms-full.txt",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

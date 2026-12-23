@@ -1,0 +1,105 @@
+{
+  "id": "lingdt-decision-1.1-4b",
+  "object": "model",
+  "created": null,
+  "owned_by": "ant",
+  "name": "LingDT-Decision-1.1-4B",
+  "category": "decision",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 64000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 0.2,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "蚂蚁数科自研System One 模型LingDT-Decision（4B版本）， 主要用于各种软件研发过程的决策类型任务。基于mid-train技术，模型能更好的对各场景或领域进行适配，从而解决传统大语言模型（LLM）在效率、可靠性和成本上存在的根本性错配问题。除了支持choice（单选）、noul（判断）、score（打分）三种常见决策模式，LingDT-Decision还原生支持multi-choice (多选)。此外，基于强化学习技术，模型在返回的置信度方面实现深度对齐，使得模型更加可靠、可信。模型支持单请求最大64K上下文，单问题最大32K上下文，单次请求最多32个问题，DAG深度为5， 最大支持255个选项。接入指南：maas.antdigital.com/docs/lingdt-decision-api-guide",
+    "docs": "https://maas.antdigital.com/models/modelservice-1793604168840001989",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "computrix",
+      "model": "lingdt-decision-1.1-4b",
+      "base_url": "https://maas-api.computrix.ai",
+      "endpoints": {
+        "systemone": "POST /v1/systemone"
+      },
+      "reasoning_param": null,
+      "prices": []
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "LingDT-Decision (4B version) is a System One model developed in-house by Ant Digital Technologies, mainly used for decision-type tasks in various software development processes. Based on mid-train technology, the model adapts better to different scenarios and domains, thereby resolving the fundamental mismatch of traditional large language models (LLMs) in efficiency, reliability, and cost. In addition to the three common decision modes of choice (single-select), noul (judgment), and score (scoring), LingDT-Decision also natively supports multi-choice (multi-select). Furthermore, based on reinforcement learning technology, the model achieves deep alignment in the confidence it returns, making it more reliable and trustworthy. The model supports up to 64K context per request, up to 32K context per question, up to 32 questions per request, a DAG depth of 5, and up to 255 options. Integration guide: maas.antdigital.com/docs/lingdt-decision-api-guide"
+    }
+  },
+  "sources": [
+    {
+      "title": "LingDT-Decision-1.1-4B | 蚂蚁数科大模型服务平台（DTMaaS）模型详情页",
+      "url": "https://maas.antdigital.com/models/modelservice-1793604168840001989",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LingDT-Decision-1.1-4B | DTMaaS 模型信息接口（调用 ID、模态、协议、参数、价格）",
+      "url": "https://maas.antdigital.com/api/v1/model-service/public/get/modelservice-1793604168840001989",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LingDT-Decision-1.1-4B | Computrix 模型页",
+      "url": "https://computrix.ai/sg/models/modelservice-1794216791632001507",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LingDT-Decision-1.1-4B | Computrix 模型信息接口（调用地址、示例代码、协议）",
+      "url": "https://computrix.ai/api/v1/model-service/public/get/modelservice-1794216791632001507",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LingDT-Decision 调用指南 | DTMaaS 文档",
+      "url": "https://maas.antdigital.com/dt-maas-docs/lingdt-decision-api-guide",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LingDT-Decision 升级及免费版调整公告 | DTMaaS 文档",
+      "url": "https://maas.antdigital.com/dt-maas-docs/updates/lingdt-decision-1-1-upgrade",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Ling 及 Ming 部分模型恢复原价公告 | DTMaaS 文档（限时折扣与刊例价原价）",
+      "url": "https://maas.antdigital.com/dt-maas-docs/updates/ling-ming-list-price-restoration",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

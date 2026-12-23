@@ -1,0 +1,90 @@
+{
+  "id": "doubao-clasi-s2t",
+  "object": "model",
+  "created": null,
+  "owned_by": "bytedance",
+  "name": "Doubao-同声传译",
+  "category": "translation",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming",
+    "timestamps"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "同声传译大模型服务接收待翻译内容的语音输入，经智能处理与分析，实时精准翻译，输出对应目标语言文本或语音。在会议、媒体活动等场景中，突破语言障碍，帮助您以及您的用户顺畅进行跨国交流、信息传递与知识共享。",
+    "docs": "https://docs.volcengine.com/docs/ark/simultaneous-interpretation?lang=zh",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2025-12-19",
+      "shutdown_date": "2026-03-31",
+      "source": "https://ark.volcengine.com/region:cn-beijing/docs/model-deprecation-notice"
+    }
+  },
+  "providers": [
+    {
+      "id": "bytedance",
+      "model": "doubao-clasi-s2t-241215",
+      "base_url": "wss://ark-beta.cn-beijing.volces.com/api/v3",
+      "endpoints": {
+        "realtime": "WS /realtime?service=clasi"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "doubao-clasi-s2t-241215"
+  ],
+  "translations": {
+    "en": {
+      "description": "The simultaneous interpretation large model service receives speech input of the content to be translated and, after intelligent processing and analysis, translates it accurately in real time and outputs text or speech in the corresponding target language. In scenarios such as conferences and media events, it breaks down language barriers and helps you and your users carry out cross-border communication, information delivery and knowledge sharing smoothly."
+    }
+  },
+  "sources": [
+    {
+      "title": "同声传译 | 火山方舟",
+      "url": "https://docs.volcengine.com/docs/ark/simultaneous-interpretation?lang=zh",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "同声传译 API | 火山方舟",
+      "url": "https://docs.volcengine.com/docs/ark/simultaneous-interpretation-api?lang=zh",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型下线公告 | 火山方舟（第六批：doubao-clasi-s2t-241215 关停）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/model-deprecation-notice",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档 模型列表 | 火山方舟（原网址 https://www.volcengine.com/docs/82379/1330310）",
+      "url": "https://web.archive.org/web/20250604074021/https://www.volcengine.com/docs/82379/1330310",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

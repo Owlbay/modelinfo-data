@@ -1,0 +1,94 @@
+{
+  "id": "saaras-v2.5",
+  "object": "model",
+  "created": null,
+  "owned_by": "sarvam",
+  "name": "Saaras v2.5",
+  "category": "translation",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "sarvamai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "batch",
+    "diarization",
+    "timestamps"
+  ],
+  "info": {
+    "status": "deprecated",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Saaras-v2.5 is our flagship domain-aware speech recognition model, designed for production environments requiring high accuracy and robust performance. It specializes in speech-to-text translation, converting spoken content directly into English text while preserving context and meaning.",
+    "docs": "https://web.archive.org/web/20250802224715/https://docs.sarvam.ai/api-reference-docs/getting-started/models/saaras",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "saaras-v4"
+      ],
+      "source": "https://docs.sarvam.ai/api/getting-started/deprecations"
+    }
+  },
+  "providers": [
+    {
+      "id": "sarvam",
+      "model": "saaras:v2.5",
+      "base_url": "https://api.sarvam.ai",
+      "endpoints": {
+        "audio": "POST /speech-to-text-translate"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "saaras:v2.5"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Saaras-v2.5 是我们的旗舰级领域感知语音识别模型，专为要求高准确率和稳健性能的生产环境设计。它专长于语音到文本翻译，将口语内容直接转换为英文文本，同时保留上下文和含义。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Saaras | Sarvam API Docs（2025-08-02）",
+      "url": "https://web.archive.org/web/20250802224715/https://docs.sarvam.ai/api-reference-docs/getting-started/models/saaras",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deprecations and legacy APIs | Sarvam API Docs",
+      "url": "https://docs.sarvam.ai/api/getting-started/deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "June 29, 2026 | Sarvam Change Log",
+      "url": "https://docs.sarvam.ai/changelog/2026/6/29",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Speech To Text Translate | Sarvam API Docs（2025-12-07）",
+      "url": "https://web.archive.org/web/20251207043022/https://docs.sarvam.ai/api-reference-docs/speech-to-text-translate/translate",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

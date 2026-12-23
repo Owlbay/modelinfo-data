@@ -1,0 +1,80 @@
+{
+  "id": "topaz-image-colorization",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Image Colorization",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Image Colorization automatically transforms black-and-white and faded images into natural, full-color results using context-aware color mapping.\nIt intelligently assigns realistic hues based on scene content, restoring life to historical photos and grayscale imagery while maintaining a natural, balanced appearance.",
+    "docs": "https://developer.topazlabs.com/image-models/color-and-lighting/image-colorization",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "Colorize",
+      "base_url": "https://api.topazlabs.com/image/v1",
+      "endpoints": {
+        "images": "POST /lighting/async"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Image Colorization 利用上下文感知的色彩映射，自动将黑白图像和褪色图像转换为自然的全彩效果。\n它会根据场景内容智能分配逼真的色调，让历史照片和灰度图像重现生机，同时保持自然、均衡的外观。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Image Colorization | Developer Documentation",
+      "url": "https://developer.topazlabs.com/image-models/color-and-lighting/image-colorization",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/image",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "uthana-video-to-motion-v1",
+  "object": "model",
+  "created": null,
+  "owned_by": "uthana",
+  "name": "Video-to-Motion 1.0",
+  "category": "3d",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://uthana.com/docs/api/capabilities/video-to-motion",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-04-30",
+      "replacement": [
+        "uthana-video-to-motion-2.0"
+      ],
+      "source": "https://uthana.com/docs/api/changelog"
+    }
+  },
+  "providers": [
+    {
+      "id": "uthana",
+      "model": "video-to-motion-v1",
+      "base_url": "https://uthana.com",
+      "endpoints": {
+        "3d": "POST /graphql"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {},
+  "sources": [
+    {
+      "title": "Video to motion | Uthana API Docs",
+      "url": "https://uthana.com/docs/api/capabilities/video-to-motion",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GraphQL API | Uthana API Docs",
+      "url": "https://uthana.com/docs/api/graphql",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Uthana API Docs",
+      "url": "https://uthana.com/docs/api/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Uthana Video-to-Motion 2.0 | Uthana",
+      "url": "https://uthana.com/blog/introducing-video-to-motion-2-0",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

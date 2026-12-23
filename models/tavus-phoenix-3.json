@@ -1,0 +1,102 @@
+{
+  "id": "tavus-phoenix-3",
+  "object": "model",
+  "created": 1741219200,
+  "owned_by": "tavus",
+  "name": "Phoenix-3",
+  "category": "video",
+  "api": {
+    "types": [
+      "video",
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio",
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2025-03-06",
+    "knowledge_cutoff": null,
+    "description": "Phoenix-3 is our groundbreaking Gaussian-diffusion rendering model that brings human-like expressiveness to digital interactions. Unlike traditional systems that focus solely on lip movements, Phoenix-3 animates the entire face, eyebrows, cheeks, eyes, and mouth, capturing the full range of human expressions.",
+    "docs": "https://www.tavus.io/blog/introducing-the-evolution-of-conversational-video-interface-now-with-emotional-intelligence",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-11-19",
+      "replacement": [
+        "tavus-phoenix-4.5",
+        "tavus-phoenix-4"
+      ],
+      "source": "https://docs.tavus.io/sections/changelog/changelog"
+    }
+  },
+  "providers": [
+    {
+      "id": "tavus",
+      "model": "phoenix-3",
+      "base_url": "https://tavusapi.com",
+      "endpoints": {
+        "video": "POST /v2/videos",
+        "realtime": "POST /v2/conversations"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Phoenix-3 是我们突破性的高斯扩散渲染模型，为数字交互带来如真人般的表现力。与只关注嘴唇动作的传统系统不同，Phoenix-3 让整张脸、眉毛、脸颊、眼睛和嘴巴都动起来，捕捉人类表情的完整范围。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Introducing the evolution of Conversational Video Interface – now with Emotional Intelligence",
+      "url": "https://www.tavus.io/blog/introducing-the-evolution-of-conversational-video-interface-now-with-emotional-intelligence",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create Face | Tavus Docs",
+      "url": "https://docs.tavus.io/api-reference/faces/create-face",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Choose a Model and Training Path | Tavus Docs",
+      "url": "https://docs.tavus.io/sections/faces/which-training-path",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Generate Video | Tavus Docs",
+      "url": "https://docs.tavus.io/api-reference/video-request/create-video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create Conversation | Tavus Docs",
+      "url": "https://docs.tavus.io/api-reference/conversations/create-conversation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Tavus Docs",
+      "url": "https://docs.tavus.io/sections/changelog/changelog",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

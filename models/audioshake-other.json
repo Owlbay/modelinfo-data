@@ -1,0 +1,98 @@
+{
+  "id": "audioshake-other",
+  "object": "model",
+  "created": null,
+  "owned_by": "audioshake",
+  "name": "Other",
+  "category": "music",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "audioshake"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio",
+      "video"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Pull every instrument except vocals, drums, and bass out of a song with AudioShake's AI. The other model puts guitar, keys, strings, winds, and everything else together on one stem.\nRunning the guitar model as well? The other without guitar option leaves the guitar off this stem, so the two don't overlap.",
+    "docs": "https://www.audioshake.ai/stems/other",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "audioshake",
+      "model": "other",
+      "base_url": "https://api.audioshake.ai",
+      "endpoints": {
+        "audio": "POST /tasks"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "用 AudioShake 的 AI 从歌曲中提取除人声、鼓和贝斯之外的所有乐器。other 模型把吉他、键盘、弦乐、管乐以及其他所有声音一起放在一条分轨上。\n同时还要运行吉他模型？“不含吉他的 other”选项会把吉他排除在这条分轨之外，使两者不重叠。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Other Instruments Separator: Isolate the Rest | AudioShake",
+      "url": "https://www.audioshake.ai/stems/other",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models - AudioShake Developers",
+      "url": "https://developer.audioshake.ai/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create Task - AudioShake Developers",
+      "url": "https://developer.audioshake.ai/api-reference/tasks/create",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "List Models（GET /models 接口返回）",
+      "url": "https://api.audioshake.ai/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Formats - AudioShake Developers",
+      "url": "https://developer.audioshake.ai/api-reference/formats",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python Library & CLI - AudioShake Developers",
+      "url": "https://developer.audioshake.ai/tools/python",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Billing & Credits - AudioShake Developers",
+      "url": "https://developer.audioshake.ai/billing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "id": "lightning_v3.1_pro",
+  "object": "model",
+  "created": 1778803200,
+  "owned_by": "smallest",
+  "name": "Lightning v3.1 Pro",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "smallestai",
+      "smallestai-vercel-provider"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 19.5,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "voice_cloning",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-05-15",
+    "knowledge_cutoff": null,
+    "description": "Premium 44.1 kHz text to speech on dedicated capacity: curated Indian, British and American voices, Hindi code-switching, 31 languages.",
+    "docs": "https://docs.smallest.ai/model-cards/text-to-speech/lightning-v-3-1-pro",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "smallest",
+      "model": "lightning_v3.1_pro",
+      "base_url": "https://api.smallest.ai/waves/v1",
+      "endpoints": {
+        "audio": "POST /tts"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "smallest",
+      "model": "lightning_v3.1_pro",
+      "base_url": "wss://api.smallest.ai/waves/v1",
+      "endpoints": {
+        "realtime": "WS /tts/live"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "lightning-v3.1-pro",
+    "lightning_v3.1_pro_10_26"
+  ],
+  "translations": {
+    "zh": {
+      "description": "运行在专用算力上的高品质 44.1 kHz 文字转语音：精选印度、英国和美国音色，支持印地语语码转换，31 种语言。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Lightning v3.1 Pro | Smallest AI Docs",
+      "url": "https://docs.smallest.ai/model-cards/text-to-speech/lightning-v-3-1-pro",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing · Smallest",
+      "url": "https://smallest.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog: Lightning v3.1 Pro - premium voice catalog across American, British, and Indian accents",
+      "url": "https://docs.smallest.ai/changelog/lightning-v-3-1/2026/5/15",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Voice Cloning API: Clone a Voice in One HTTP Call | Smallest AI Docs",
+      "url": "https://docs.smallest.ai/models/voice-cloning/instant-clone-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog: Voice cloning: Lightning v3.1 Pro support",
+      "url": "https://docs.smallest.ai/changelog/lightning-v-3-1/2026/8/10",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Word-Level Timestamps from Text to Speech | Smallest AI Docs",
+      "url": "https://docs.smallest.ai/models/text-to-speech/word-timestamps",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Get Started with the Speech APIs: Auth, Base URL, SDKs | Smallest AI Docs",
+      "url": "https://docs.smallest.ai/models/getting-started",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Vercel AI SDK | Smallest AI Docs",
+      "url": "https://docs.smallest.ai/integrations/sdks-libraries/vercel-ai-sdk",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

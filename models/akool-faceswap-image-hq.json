@@ -1,0 +1,82 @@
+{
+  "id": "akool-faceswap-image-hq",
+  "object": "model",
+  "created": null,
+  "owned_by": "akool",
+  "name": "Face Swap Pro",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Highest quality face swap for images\nFace Swap Pro delivers the highest quality face swap results for images:\n- More Realistic: Advanced algorithm produces natural and lifelike face swaps\n- More Similar: Enhanced matching ensures high similarity to the source face\n- Simplified Integration: opts parameter is optional, no face detection step required\n- Batch Support: Supports up to 50 sourceImage / targetImage pairs per request\n- Optional Face Landmarks: Provide opts from the Face Detection API for improved accuracy",
+    "docs": "https://docs.akool.com/ai-tools-suite/faceswap/image-faceswap-v4",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "akool",
+      "model": "akool_faceswap_image_hq",
+      "base_url": "https://openapi.akool.com",
+      "endpoints": {
+        "images": "POST /api/open/v4/faceswap/faceswapByImage"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "akool_faceswap_image_hq"
+  ],
+  "translations": {
+    "zh": {
+      "description": "最高质量的图像换脸\nFace Swap Pro 为图像提供最高质量的换脸效果：\n- 更真实：先进算法带来自然、逼真的换脸效果\n- 更相似：增强的匹配确保与源人脸高度相似\n- 集成更简单：opts 参数可选，无需人脸检测步骤\n- 批量支持：每次请求最多支持 50 组 sourceImage / targetImage\n- 可选人脸关键点：传入 Face Detection API 返回的 opts 可提高准确度"
+    }
+  },
+  "sources": [
+    {
+      "title": "Face Swap Pro | Akool open api documents",
+      "url": "https://docs.akool.com/ai-tools-suite/faceswap/image-faceswap-v4",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Face Swap API Overview | Akool open api documents",
+      "url": "https://docs.akool.com/ai-tools-suite/faceswap.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Akool's API Pricing（Face Swap 图像按积分计费，未公布积分的固定单价）",
+      "url": "https://akool.com/api-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Change Logs | Akool open api documents（2025 年 9 月新增 Image Face Swap V4 API）",
+      "url": "https://docs.akool.com/changelog.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

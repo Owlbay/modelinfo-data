@@ -1,0 +1,146 @@
+{
+  "id": "lightning_v3.1",
+  "object": "model",
+  "created": null,
+  "owned_by": "smallest",
+  "name": "Lightning v3.1",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": [
+      "smallestai",
+      "smallestai-vercel-provider"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 17.5,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "voice_cloning",
+    "timestamps"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Lightning V3.1 is our most natural-sounding TTS model to date, based on neutral third-party and customer evaluation. It supports 15 languages: English, Spanish, French, Italian, Dutch, Swedish, Portuguese, German, Hindi, Tamil, Kannada, Telugu, Malayalam, Marathi, and Gujarati, with automatic language detection and mid-sentence language switching.",
+    "docs": "https://smallest.ai/blog/introducing-lightning-v3",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-11-02",
+      "shutdown_date": "2026-12-17",
+      "replacement": [
+        "lightning_v3.1_pro"
+      ],
+      "source": "https://docs.smallest.ai/changelog/lightning-v-3-1/2026/12/17"
+    }
+  },
+  "providers": [
+    {
+      "id": "smallest",
+      "model": "lightning_v3.1",
+      "base_url": "https://api.smallest.ai/waves/v1",
+      "endpoints": {
+        "audio": "POST /tts"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "smallest",
+      "model": "lightning_v3.1",
+      "base_url": "wss://api.smallest.ai/waves/v1",
+      "endpoints": {
+        "realtime": "WS /tts/live"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "lightning-v3.1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "根据中立第三方和客户的评估，Lightning V3.1 是我们迄今为止听感最自然的 TTS 模型。它支持 15 种语言：英语、西班牙语、法语、意大利语、荷兰语、瑞典语、葡萄牙语、德语、印地语、泰米尔语、卡纳达语、泰卢固语、马拉雅拉姆语、马拉地语和古吉拉特语，并支持自动语言检测和句中语言切换。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Lightning V3 TTS: Next-Gen Conversational AI Voice Model",
+      "url": "https://smallest.ai/blog/introducing-lightning-v3",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing · Smallest",
+      "url": "https://smallest.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog: Lightning v3.1 requests are served and billed as Pro, and Hebrew is no longer supported",
+      "url": "https://docs.smallest.ai/changelog/lightning-v-3-1/2026/12/17",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deprecation Notices | Smallest AI Docs",
+      "url": "https://docs.smallest.ai/api-reference/deprecations/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog: Lightning v3.1 (lightning_v3.1) will be retired on Nov 30, 2026",
+      "url": "https://docs.smallest.ai/changelog/lightning-v-3-1/2026/11/2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog: Lightning v3.1 Pro - premium voice catalog across American, British, and Indian accents",
+      "url": "https://docs.smallest.ai/changelog/lightning-v-3-1/2026/5/15",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog: Lightning v3.1 - per-word timestamps on WebSocket streaming",
+      "url": "https://docs.smallest.ai/changelog/lightning-v-3-1/2026/6/1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog: Voice cloning: Lightning v3.1 Pro support",
+      "url": "https://docs.smallest.ai/changelog/lightning-v-3-1/2026/8/10",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Get Started with the Speech APIs: Auth, Base URL, SDKs | Smallest AI Docs",
+      "url": "https://docs.smallest.ai/models/getting-started",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Vercel AI SDK | Smallest AI Docs",
+      "url": "https://docs.smallest.ai/integrations/sdks-libraries/vercel-ai-sdk",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

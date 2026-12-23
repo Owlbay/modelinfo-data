@@ -1,0 +1,83 @@
+{
+  "id": "hamsa-stt-english",
+  "object": "model",
+  "created": null,
+  "owned_by": "hamsa",
+  "name": "Hamsa-STT-English",
+  "category": "speech",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming",
+    "diarization"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Agents whose callers speak English only.",
+    "docs": "https://docs.tryhamsa.com/agents/settings/voice-and-language",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "hamsa",
+      "model": "Hamsa-STT-English",
+      "base_url": "wss://realtime.tryhamsa.com",
+      "endpoints": {
+        "realtime": "WS /v1"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "来电者只说英语的智能体。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Voice, language and dialect | Hamsa Docs",
+      "url": "https://docs.tryhamsa.com/agents/settings/voice-and-language",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech to text (Realtime WebSocket) | Hamsa Docs",
+      "url": "https://docs.tryhamsa.com/websocket/realtime/speech-to-text",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Realtime WebSocket | Hamsa Docs",
+      "url": "https://docs.tryhamsa.com/websocket/realtime/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Settings (Realtime WebSocket) | Hamsa Docs（说话人识别）",
+      "url": "https://docs.tryhamsa.com/websocket/realtime/configuration",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

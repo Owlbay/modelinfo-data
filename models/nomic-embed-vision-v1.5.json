@@ -1,0 +1,77 @@
+{
+  "id": "nomic-embed-vision-v1.5",
+  "object": "model",
+  "created": 1717545600,
+  "owned_by": "nomic",
+  "name": "Nomic Embed Vision v1.5",
+  "category": "embedding",
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": [
+      "nomic"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2024-06-05",
+    "knowledge_cutoff": null,
+    "description": "Vision embedding model aligned to Nomic Embed Text v1.5.",
+    "docs": "https://docs.nomic.ai/atlas/embeddings-and-retrieval/image-embedding",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "nomic",
+      "model": "nomic-embed-vision-v1.5",
+      "base_url": "https://api-atlas.nomic.ai",
+      "endpoints": {
+        "embeddings": "POST /v1/embedding/image"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "与 Nomic Embed Text v1.5 对齐的视觉嵌入模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Image Embedding | Nomic Platform Documentation",
+      "url": "https://docs.nomic.ai/atlas/embeddings-and-retrieval/image-embedding",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Embed Image（POST /v1/embedding/image；model 取值 nomic-embed-vision-v1、nomic-embed-vision-v1.5）| Nomic Platform Documentation",
+      "url": "https://docs.nomic.ai/reference/api/embed-image-v-1-embedding-image-post",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Nomic Embed Vision: Expanding The Nomic Latent Space（June 5, 2024）| Nomic News",
+      "url": "https://www.nomic.ai/news/nomic-embed-vision",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "id": "drex-max-v1.2",
+  "object": "model",
+  "created": 1795564800,
+  "owned_by": "nace-ai",
+  "name": "Drex Max v1.2",
+  "category": "decision",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": [
+      "nace-sdk"
+    ]
+  },
+  "limits": {
+    "context": 262144,
+    "input": 262144,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.04,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "computer_use"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-11-25",
+    "knowledge_cutoff": null,
+    "description": "Today we're releasing Drex Max v1.2, our most accurate decision model. It scores higher than Drex Max v1.1 on 11 of the 18 benchmarks we track and answers just as fast: a median of 171 ms per decision, against 172 ms for v1.1.\nWe also merged the training for Drex Max and Drex for Finance into one checkpoint. The model that picks your agent's next tool call is now the same one that reads an invoice or flags a transaction.",
+    "docs": "https://www.nace.ai/blog/introducing-drex-max-v1-2",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-12-19",
+      "replacement": [
+        "drex-max-v2"
+      ],
+      "source": "https://console.nace.ai/docs/drex/reference/models"
+    }
+  },
+  "providers": [
+    {
+      "id": "nace-ai",
+      "model": "drex-max-v1.2",
+      "base_url": "https://console.nace.ai",
+      "endpoints": {
+        "systemone": "POST /v1/systemone"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "今天我们发布 Drex Max v1.2，这是我们最准确的决策模型。在我们跟踪的 18 项基准中，它有 11 项得分高于 Drex Max v1.1，而且回答速度同样快：每次决策的中位耗时为 171 毫秒，v1.1 为 172 毫秒。\n我们还将 Drex Max 与 Drex for Finance 的训练合并到了一个检查点中。为你的智能体选择下一次工具调用的模型，现在也就是读取发票或标记交易的同一个模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Introducing Drex Max v1.2（2026-11-25 发布，每百万输入 token $0.04，请求上限 262,144 token）",
+      "url": "https://www.nace.ai/blog/introducing-drex-max-v1-2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Drex Docs（模型 ID、发布日、价格、输入上限，以及已停用模型的停用日期与接替模型 drex-max-v2）",
+      "url": "https://console.nace.ai/docs/drex/reference/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "List models | Drex API Reference（各模型 ID 的 release_date 与停用日期）",
+      "url": "https://console.nace.ai/docs/drex/api-reference/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Drex Docs（存档 2026-12-11：drex-max-v1.2 $0.04、drex-max-finance $0.03；原网址 https://console.nace.ai/docs/drex/reference/pricing）",
+      "url": "https://web.archive.org/web/20261211073749/https://console.nace.ai/docs/drex/reference/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Evaluate questions | Drex API Reference（POST /v1/systemone）",
+      "url": "https://console.nace.ai/docs/drex/api-reference/systemone",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK | Nace Docs（nace-sdk）",
+      "url": "https://console.nace.ai/docs/developer-tools/python",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

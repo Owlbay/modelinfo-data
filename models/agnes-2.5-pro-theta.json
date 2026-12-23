@@ -1,0 +1,161 @@
+{
+  "id": "agnes-2.5-pro-theta",
+  "object": "model",
+  "created": null,
+  "owned_by": "agnes",
+  "name": "Agnes 2.5 Pro Theta",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "chat",
+      "messages",
+      "responses"
+    ],
+    "sdk": [
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.1,
+      "output": 0.3,
+      "cache_read": 0.01,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 0.7,
+      "output": 2,
+      "cache_read": 0.07,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Agnes 2.5 Pro Theta is a text model from Agnes AI. This guide covers API parameters, request examples, response formats, streaming, and image URL inputs for integrating it into assistants and developer workflows.",
+    "docs": "https://agnes-ai.com/en/docs/agnes-25-pro-theta",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "agnes",
+      "model": "agnes-2.5-pro-theta",
+      "base_url": "https://apihub.agnes-ai.com/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "messages": "POST /messages",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": "thinking",
+      "reasoning_params": {
+        "messages": "thinking"
+      }
+    },
+    {
+      "id": "agnes",
+      "model": "agnes-2.5-pro-theta",
+      "base_url": "https://api.agnes-ai.cn/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "messages": "POST /messages",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": "thinking",
+      "reasoning_params": {
+        "messages": "thinking"
+      },
+      "prices": [
+        {
+          "currency": "CNY",
+          "unit": "1M_tokens",
+          "input": 0.7,
+          "output": 2,
+          "cache_read": 0.07,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Agnes 2.5 Pro Theta 是 Agnes AI 推出的文本模型。本指南介绍 API 参数、请求示例、响应格式、流式输出和图像 URL 输入，便于将其接入助手和开发者工作流。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Agnes 2.5 Pro Theta - Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/agnes-25-pro-theta",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Agnes 2.5 Pro Theta（中国站）- Agnes-Ai Docs",
+      "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/agnes-25-pro-theta",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Pricing（取刊例价 List price，不取天使用户体验价）- Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型定价（中国站人民币刊例价）- Agnes-Ai Docs",
+      "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FAQs（国际站 Base URL）- Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/faqs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "常见问题（中国站 Base URL）- Agnes-Ai Docs",
+      "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/faqs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Overview（API Compatibility：OpenAI 兼容）- Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Opencode Integration Guide（@ai-sdk/openai-compatible）- Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/cid7",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Prompt caching - Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/prompt-caching",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "wan2.2-s2v",
+  "object": "model",
+  "created": 1756080000,
+  "owned_by": "alibaba",
+  "name": "Wan2.2-S2V",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": [
+      "dashscope-sdk-official"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image",
+      "audio"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.071677,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "input": null,
+      "output": 0.5,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2025-08-25",
+    "knowledge_cutoff": null,
+    "description": "High-quality Video Generation model that creates dynamic character videos (speaking/singing/performing) from input character images and voice audio files.",
+    "docs": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/wan2-2-s2v",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-11-30",
+      "shutdown_date": "2027-03-01",
+      "replacement": [
+        "wan3.0-video"
+      ],
+      "source": "https://www.aliyun.com/notice/118917"
+    }
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "wan2.2-s2v",
+      "base_url": "https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com",
+      "endpoints": {
+        "video": "POST /api/v1/services/aigc/image2video/video-synthesis"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "高质量视频生成模型，可基于输入的人物图片和人声音频文件，生成人物动态视频（说话/唱歌/表演）。"
+    }
+  },
+  "sources": [
+    {
+      "title": "wan2.2-s2v — Alibaba Cloud Model Studio",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/wan2-2-s2v",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Digital human wan2.2-s2v video generation API reference — Alibaba Cloud Model Studio",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/wan-s2v-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Alibaba Cloud Model Studio model prices - Alibaba Cloud Model Studio - Alibaba Cloud Documentation Center",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "阿里云百炼模型价格-大模型服务平台百炼(Model Studio)-阿里云帮助中心",
+      "url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型上架与更新-大模型服务平台百炼-阿里云",
+      "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "【大模型服务平台百炼】部分历史老旧模型下线通知-阿里云官网公告",
+      "url": "https://www.aliyun.com/notice/118917",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "部分历史老旧模型下线通知 - 千问AI平台",
+      "url": "https://platform.qianwenai.com/docs/changelog/model-deprecations/118917.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

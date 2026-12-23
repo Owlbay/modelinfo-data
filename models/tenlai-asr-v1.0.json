@@ -1,0 +1,87 @@
+{
+  "id": "tenlai-asr-v1.0",
+  "object": "model",
+  "created": null,
+  "owned_by": "tencent",
+  "name": "Tenlai-ASR-v1",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "input": 0.00022,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "中文普通话、英语及多种方言的混合引擎，可适用于中英文识别、普通话与方言识别等场景。\n除普通话和英语外，还支持以下31种方言：\n粤语、武汉话、贵阳话、西安话、郑州话、太原话、兰州话、银川话、西宁话、南京话、合肥话、南昌话、长沙话、苏州话、杭州话、济南话、天津话、石家庄话、黑龙江话、吉林话、辽宁话、闽南语、客家话、南宁话、潮汕话、宁波话、无锡话、吴语、上海话、四川话、昆明话。",
+    "docs": "https://cloud.tencent.com/document/product/1823/140154",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tencent",
+      "model": "tenlai-asr-v1.0",
+      "base_url": "https://tokenhub.tencentmaas.com",
+      "endpoints": {
+        "audio": "POST /v1/tenlai/asrproxy/create_rec_task"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "A hybrid engine for Mandarin Chinese, English and multiple dialects, suitable for scenarios such as Chinese and English recognition and Mandarin and dialect recognition.\nIn addition to Mandarin and English, the following 31 dialects are supported:\nCantonese, Wuhan, Guiyang, Xi'an, Zhengzhou, Taiyuan, Lanzhou, Yinchuan, Xining, Nanjing, Hefei, Nanchang, Changsha, Suzhou, Hangzhou, Jinan, Tianjin, Shijiazhuang, Heilongjiang, Jilin, Liaoning, Hokkien (Minnan), Hakka, Nanning, Teochew (Chaoshan), Ningbo, Wuxi, Wu, Shanghainese, Sichuanese and Kunming."
+    }
+  },
+  "sources": [
+    {
+      "title": "Tenlai 异步语音识别 | 腾讯云 TokenHub",
+      "url": "https://cloud.tencent.com/document/product/1823/140154",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型列表 | 腾讯云 TokenHub（语音识别：Tenlai-ASR-v1，调用参数 tenlai-asr-v1.0）",
+      "url": "https://cloud.tencent.com/document/product/1823/130051",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型价格 | 腾讯云 TokenHub（Tenlai-ASR-v1：10 元/百万 tokens，22 tokens/秒，0.00022 元/秒）",
+      "url": "https://cloud.tencent.com/document/product/1823/130055",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

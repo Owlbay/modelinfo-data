@@ -1,0 +1,112 @@
+{
+  "id": "lid-neural-608",
+  "object": "model",
+  "created": 1791244800,
+  "owned_by": "olaverse",
+  "name": "lid-neural-608",
+  "category": "decision",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": 512,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text",
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": 0.0003,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-06",
+    "knowledge_cutoff": null,
+    "description": "lid-neural-608 tells you which of 608 languages a piece of text is written in. We built it African-first and trained it on the messy input real products receive: chat messages, typos, missing accents, emoji and stray URLs.",
+    "docs": "https://www.olaverselab.com/lid-neural-608",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "olaverse",
+      "model": "lid-neural-608",
+      "base_url": "https://api.olaverselab.com",
+      "endpoints": {
+        "generate": "POST /v1/language-id"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "olaverse/lid-neural-608"
+  ],
+  "translations": {
+    "zh": {
+      "description": "lid-neural-608 告诉你一段文本是用 608 种语言中的哪一种写成的。我们以非洲语言优先的思路构建它，并用真实产品会收到的杂乱输入进行训练：聊天消息、错别字、缺失的重音符号、表情符号和零散的网址。"
+    }
+  },
+  "sources": [
+    {
+      "title": "lid-neural-608, Language identification | Olaverse Lab",
+      "url": "https://www.olaverselab.com/lid-neural-608",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Language identification | Olaverse Lab Docs",
+      "url": "https://docs.olaverselab.com/api/language-id/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model catalog | Olaverse Lab Docs",
+      "url": "https://docs.olaverselab.com/reference/models/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Olaverse Lab Docs",
+      "url": "https://docs.olaverselab.com/reference/billing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Inference API | Olaverse Lab Docs（base URL、端点；模型 ID 也可写作 olaverse/<name>）",
+      "url": "https://docs.olaverselab.com/api/overview/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GET /v1/models（官方公开模型列表：ID、端点、状态、价格）| Olaverse API",
+      "url": "https://api.olaverselab.com/v1/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "608 languages in 37 MB: building African-first language identification（2026-10-06）| Olaverse Lab",
+      "url": "https://www.olaverselab.com/blog/608-languages-in-37-mb-building-african-first-language-identification",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "olaverse/lid-neural-608 官方 Hugging Face 模型卡（Input: up to 512 tokens）",
+      "url": "https://huggingface.co/olaverse/lid-neural-608",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "id": "blackstar-10b",
+  "object": "model",
+  "created": 1766707200,
+  "owned_by": "multiverse-computing",
+  "name": "BlackStar 10B",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.02,
+      "output": 0.07,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-12-26",
+    "knowledge_cutoff": null,
+    "description": "A compressed gpt-oss-20b model for reasoning, writing and document-grounded tasks.\nBlackStar combines reasoning, text generation, summarisation, retrieval and tool use in 10.69B total parameters.",
+    "docs": "https://multiversecomputing.com/models/blackstar-10b",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-07-15",
+      "source": "https://docs.compactif.ai/deprecations/"
+    }
+  },
+  "providers": [
+    {
+      "id": "compactifai",
+      "model": "blackstar-10b",
+      "base_url": "https://api.compactif.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "压缩版 gpt-oss-20b 模型，面向推理、写作和基于文档的任务。\nBlackStar 以总计 106.9 亿参数，集推理、文本生成、摘要、检索和工具使用于一体。"
+    }
+  },
+  "sources": [
+    {
+      "title": "BlackStar 10B - Model Library - Multiverse Computing",
+      "url": "https://multiversecomputing.com/models/blackstar-10b",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deprecations | CompactifAI API",
+      "url": "https://docs.compactif.ai/deprecations/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | CompactifAI API",
+      "url": "https://docs.compactif.ai/changelog/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：CompactifAI API 模型与价格 - Multiverse Computing（原网址 https://multiversecomputing.com/compactifai/api）",
+      "url": "https://web.archive.org/web/20260208210230/https://multiversecomputing.com/compactifai/api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat Completion | CompactifAI API（端点；2026-12-01 可用模型列表已不含该模型）",
+      "url": "https://docs.compactif.ai/features/chat-completion/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Frequently Asked Questions | CompactifAI API（流式输出）",
+      "url": "https://docs.compactif.ai/faq/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models Catalog | CompactifAI API（现行目录已不含该模型）",
+      "url": "https://docs.compactif.ai/models/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

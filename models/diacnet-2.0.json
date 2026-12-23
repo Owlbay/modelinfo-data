@@ -1,0 +1,106 @@
+{
+  "id": "diacnet-2.0",
+  "object": "model",
+  "created": 1791244800,
+  "owned_by": "olaverse",
+  "name": "diacnet-2.0",
+  "category": "text",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 1,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-06",
+    "knowledge_cutoff": null,
+    "description": "diacnet-2.0 takes text typed without its marks and returns it written properly: Yorùbá tone marks, Vietnamese accents, Polish and Turkish letters, Arabic vowels. It is the most accurate model in the DiacNet line and our first to handle Arabic.",
+    "docs": "https://www.olaverselab.com/diacnet-2.0",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "olaverse",
+      "model": "diacnet-2.0",
+      "base_url": "https://api.olaverselab.com",
+      "endpoints": {
+        "generate": "POST /v1/diacritize"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "olaverse/diacnet-2.0"
+  ],
+  "translations": {
+    "zh": {
+      "description": "diacnet-2.0 接收输入时缺少附加符号的文本，并返回书写规范的文本：约鲁巴语声调符号、越南语重音符号、波兰语和土耳其语字母、阿拉伯语元音符号。它是 DiacNet 系列中最准确的模型，也是我们首个能处理阿拉伯语的模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "diacnet-2.0, Diacritic restoration | Olaverse Lab",
+      "url": "https://www.olaverselab.com/diacnet-2.0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Diacritic restoration | Olaverse Lab Docs",
+      "url": "https://docs.olaverselab.com/api/diacritics/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model catalog | Olaverse Lab Docs",
+      "url": "https://docs.olaverselab.com/reference/models/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Olaverse Lab Docs",
+      "url": "https://docs.olaverselab.com/reference/billing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Inference API | Olaverse Lab Docs（base URL、端点；模型 ID 也可写作 olaverse/<name>）",
+      "url": "https://docs.olaverselab.com/api/overview/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GET /v1/models（官方公开模型列表：ID、端点、状态、价格）| Olaverse API",
+      "url": "https://api.olaverselab.com/v1/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "diacnet-2.0: how we fixed Yorùbá, added Arabic, and removed 90% of our Hausa errors with one function（2026-10-06）| Olaverse Lab",
+      "url": "https://www.olaverselab.com/blog/diacnet-2-0-how-we-fixed-yoruba-added-arabic-and-removed-90-of-our-hausa-errors-with-one-function",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

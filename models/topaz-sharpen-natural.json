@@ -1,0 +1,80 @@
+{
+  "id": "topaz-sharpen-natural",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Sharpen Natural",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Sharpen Natural is designed for texture-sensitive images where realism is prioritized over maximum sharpness, preserving organic surfaces without introducing artifacts.",
+    "docs": "https://developer.topazlabs.com/image-models/sharpening/sharpen-natural",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "Natural",
+      "base_url": "https://api.topazlabs.com/image/v1",
+      "endpoints": {
+        "images": "POST /sharpen/async"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Sharpen Natural 专为对纹理敏感、真实感优先于最大锐度的图像设计，可保留有机表面而不引入伪影。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Sharpen Natural | Developer Documentation",
+      "url": "https://developer.topazlabs.com/image-models/sharpening/sharpen-natural",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/image",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

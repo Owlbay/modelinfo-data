@@ -1,0 +1,143 @@
+{
+  "id": "ffm-mistral-7b-32k-instruct",
+  "object": "model",
+  "created": null,
+  "owned_by": "twcc",
+  "name": "FFM-Mistral-7B",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat",
+      "completions",
+      "generate"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 32768,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "TWD",
+      "unit": "1M_tokens",
+      "input": 5,
+      "output": 5,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "FFM-Mistral-7B 以高品質繁中語料訓練 Mistral AI 開源模型 Mistral-7B，原生 32K Context Length 可處理大量文字，且模型 Coding 能力接近 Meta-CodeLlama-7B，滿足長文本處理及 Coding 等多方面需求。",
+    "docs": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/models/ffm-mistral-mixtral",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "source": "https://docs.twcloud.ai/docs/faqs/service-changes/202608-gpu-upgrade"
+    }
+  },
+  "providers": [
+    {
+      "id": "twcc",
+      "model": "ffm-mistral-7b-32k-instruct",
+      "base_url": "https://api-ams.twcloud.ai/api/models",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "completions": "POST /completions",
+        "generate": "POST /conversation"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "FFM-Mistral-7B is trained from Mistral AI's open-source model Mistral-7B on high-quality Traditional Chinese corpora. Its native 32K context length can handle large amounts of text, and its coding ability is close to that of Meta-CodeLlama-7B, meeting a range of needs such as long-text processing and coding."
+    }
+  },
+  "sources": [
+    {
+      "title": "FFM-Mistral-7B、FFM-Mistral-7B-4K、FFM-Mixtral-8x7B | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/models/ffm-mistral-mixtral",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "AFS 可用模型列表 | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/available-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FFM 系列模型特性與規格 | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/models/ffm-model-spec",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Conversation API 及參數說明 | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/api-and-parameters/conversation-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Compatible with Open AI | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/api-and-parameters/api-compatible-with-openai",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Tool Call (Function Call) | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/api-and-parameters/function-calling",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API 取得所需資訊及參數說明 | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/api-and-parameters/api-parameter-information",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "TWSC 產品企業促銷價 | TWS（版次 20240712v1.0；新台幣，未稅，每千 Token × 1000；存档，原网址 docs.twcc.ai/docs/pricing）",
+      "url": "https://web.archive.org/web/20240723051316/https://docs.twcc.ai/docs/pricing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "202608台智雲部分舊世代 GPU 資源型號服務升級與汰換公告 | TWAI",
+      "url": "https://docs.twcloud.ai/docs/faqs/service-changes/202608-gpu-upgrade",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "產品價目表 | TWAI（現行版，已無私有模式與本模型）",
+      "url": "https://docs.twcloud.ai/docs/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "產品價目表 | TWAI（2026-07-21 存档，仍列私有模式小時價，原网址 docs.twcloud.ai/docs/pricing）",
+      "url": "https://web.archive.org/web/20260721201737/https://docs.twcloud.ai/docs/pricing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "AFS ModelSpace - 台智雲",
+      "url": "https://www.twcloud.ai/ai-cloud/afs-model/afs-modelspace/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

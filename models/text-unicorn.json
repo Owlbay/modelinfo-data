@@ -1,0 +1,99 @@
+{
+  "id": "text-unicorn",
+  "object": "model",
+  "created": 1701302400,
+  "owned_by": "google",
+  "name": "PaLM 2 for Text (text-unicorn)",
+  "category": "text",
+  "api": {
+    "types": [
+      "completions",
+      "batch"
+    ],
+    "sdk": [
+      "@google-cloud/aiplatform",
+      "google-cloud-aiplatform"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": 8192,
+    "output": 1024
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 2.5,
+      "output": 7.5,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "batch"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2023-11-30",
+    "knowledge_cutoff": "2023-02",
+    "description": "The most advanced text model in the PaLM family of models for use with complex natural language tasks.",
+    "docs": "https://web.archive.org/web/20240310091608/https://cloud.google.com/vertex-ai/generative-ai/docs/learn/models",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2025-04-09",
+      "source": "https://web.archive.org/web/20241114220602/https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/text"
+    }
+  },
+  "providers": [
+    {
+      "id": "vertex-ai",
+      "model": "text-unicorn",
+      "base_url": "https://us-central1-aiplatform.googleapis.com",
+      "endpoints": {},
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "text-unicorn@001"
+  ],
+  "translations": {
+    "zh": {
+      "description": "PaLM 模型系列中最先进的文本模型，用于复杂的自然语言任务。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Model information | Generative AI on Vertex AI（原网址 https://cloud.google.com/vertex-ai/generative-ai/docs/learn/models）",
+      "url": "https://web.archive.org/web/20240310091608/https://cloud.google.com/vertex-ai/generative-ai/docs/learn/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Text generation | Generative AI on Vertex AI（原网址 https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/text）",
+      "url": "https://web.archive.org/web/20241114220602/https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/text",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Vertex AI release notes",
+      "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Pricing | Generative AI on Vertex AI（原网址 https://cloud.google.com/vertex-ai/generative-ai/pricing）",
+      "url": "https://web.archive.org/web/20240601112854/https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

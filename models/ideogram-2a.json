@@ -39,16 +39,14 @@
       "cache_write": null
     }
   ],
-  "features": [
-    "editing"
-  ],
+  "features": [],
   "info": {
     "status": "active",
     "release_date": "2025-02-27",
     "knowledge_cutoff": null,
-    "description": "Generate images from a text prompt with Ideogram 2a, a fast, lower-cost model.",
+    "description": "Generate images from a text prompt with Ideogram 2a, a fast, lower-cost model. Returns results directly by default; set async or supply a webhook_url to get a generation_id and poll GET /v2/generations/{generation_id}.",
     "docs": "https://developer.ideogram.ai/api-reference/images/generate/ideogram-2a",
-    "verified_at": "2026-10-20"
+    "verified_at": "2026-12-23"
   },
   "providers": [
     {
@@ -61,10 +59,13 @@
       "reasoning_param": null
     }
   ],
-  "aliases": [],
+  "aliases": [
+    "V_2A",
+    "V_2A_TURBO"
+  ],
   "translations": {
     "zh": {
-      "description": "使用 Ideogram 2a（一款快速、低成本的模型）根据文本提示生成图像。"
+      "description": "使用 Ideogram 2a（一款快速、低成本的模型）根据文本提示生成图像。默认直接返回结果；设置 async 或提供 webhook_url 可获得 generation_id，并轮询 GET /v2/generations/{generation_id}。"
     }
   },
   "sources": [
@@ -74,9 +75,14 @@
       "retrieved_at": "2026-12-23"
     },
     {
+      "title": "Remix with Ideogram 2a（输入图像 + 提示词）| Ideogram API Docs",
+      "url": "https://developer.ideogram.ai/api-reference/images/remix/ideogram-2a",
+      "retrieved_at": "2026-12-23"
+    },
+    {
       "title": "Ideogram API documentation index",
       "url": "https://developer.ideogram.ai/v2/llms.txt",
-      "retrieved_at": "2026-10-11"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "API Setup | Ideogram API Docs",
@@ -91,6 +97,16 @@
     {
       "title": "Remix with Ideogram 2a | Ideogram API Docs",
       "url": "https://developer.ideogram.ai/v2/api-reference/images/remix/ideogram-2a",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Remix（用源图加提示词生成新图；局部修改须用 Precise Edit 或 Inpaint）| Ideogram API Docs",
+      "url": "https://developer.ideogram.ai/v2/api-reference/images/remix",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Edit (legacy)（/edit 只支持 V_2 与 V_2_TURBO）| Ideogram API Docs",
+      "url": "https://developer.ideogram.ai/v1/api-reference/legacy-endpoints/edit",
       "retrieved_at": "2026-12-23"
     }
   ]

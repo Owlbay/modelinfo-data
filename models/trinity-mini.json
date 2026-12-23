@@ -1,0 +1,125 @@
+{
+  "id": "trinity-mini",
+  "object": "model",
+  "created": 1764547200,
+  "owned_by": "arcee",
+  "name": "Trinity-Mini",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.045,
+      "output": 0.15,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-12-01",
+    "knowledge_cutoff": "2024",
+    "description": "Trinity Mini is a 26B-parameter (3B active) sparse mixture-of-experts language model, engineered for efficient inference over long contexts with robust function calling and multi-step agent workflows.",
+    "docs": "https://docs.arcee.ai/arcee-language-models/trinity-family/trinity-mini-26b",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "arcee",
+      "model": "trinity-mini",
+      "base_url": "https://api.arcee.ai/api/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Trinity Mini 是一款拥有 260 亿参数（激活 30 亿）的稀疏混合专家语言模型，专为长上下文下的高效推理而设计，具备稳健的函数调用能力，并支持多步骤智能体工作流。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Trinity-Mini (26B) | Arcee AI Documentation",
+      "url": "https://docs.arcee.ai/arcee-language-models/trinity-family/trinity-mini-26b",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Trinity Family | Arcee AI Documentation（API Model Name 现为 Not Hosted）",
+      "url": "https://docs.arcee.ai/arcee-language-models/trinity-family",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Models Overview | Arcee AI Documentation（2026-07-15，写明 API 调用名、上下文与知识截止，原网址 https://docs.arcee.ai/get-started/models-overview.md）",
+      "url": "https://web.archive.org/web/20260715194210/https://docs.arcee.ai/get-started/models-overview.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Pricing | Arcee AI Documentation（2026-07-15，原网址 https://docs.arcee.ai/get-started/pricing.md）",
+      "url": "https://web.archive.org/web/20260715195321/https://docs.arcee.ai/get-started/pricing.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Arcee Model Overview | Arcee AI Documentation（2026-10-01，写明自家模型只剩 Trinity-Large-Thinking 可通过 API 调用，原网址 https://docs.arcee.ai/arcee-language-models/arcee-model-overview）",
+      "url": "https://web.archive.org/web/20261001034147/https://docs.arcee.ai/arcee-language-models/arcee-model-overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Arcee AI Documentation（现已不列自家模型）",
+      "url": "https://docs.arcee.ai/get-started/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "The Trinity Manifesto: Introducing Trinity Mini and Nano | Arcee AI Blog（2025-12-01）",
+      "url": "https://www.arcee.ai/blog/the-trinity-manifesto",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Trinity Models | Arcee AI",
+      "url": "https://www.arcee.ai/trinity",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Streaming Messages | Arcee AI Documentation",
+      "url": "https://docs.arcee.ai/capabilities/streaming-messages",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "arcee-ai/Trinity-Mini config.json | Hugging Face（max_position_embeddings 131072）",
+      "url": "https://huggingface.co/arcee-ai/Trinity-Mini/raw/main/config.json",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

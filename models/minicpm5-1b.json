@@ -1,0 +1,97 @@
+{
+  "id": "minicpm5-1b",
+  "object": "model",
+  "created": 1779148800,
+  "owned_by": "openbmb",
+  "name": "MiniCPM5-1B",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat",
+      "messages",
+      "responses"
+    ],
+    "sdk": [
+      "@anthropic-ai/sdk",
+      "anthropic",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 128000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-05-19",
+    "knowledge_cutoff": null,
+    "description": "MiniCPM5-1B is the first model in the MiniCPM5 series, built for local assistants, coding agents, tool-calling workflows and inference scenarios that need a compact model. It offers native long-context capability at a low deployment cost and supports both Think and No Think chat modes from the same weights.",
+    "docs": "https://openbmb.cn/docs/en/models/minicpm-text/minicpm5-1b",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "modelbest",
+      "model": "MiniCPM5-1B",
+      "base_url": "https://api.modelbest.cn/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "messages": "POST /messages",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "openbmb/MiniCPM5-1B"
+  ],
+  "translations": {
+    "zh": {
+      "description": "MiniCPM5-1B 是 MiniCPM5 系列的首个模型，面向本地助手、编程智能体、工具调用工作流以及需要紧凑模型的推理场景而打造。它以较低的部署成本提供原生长上下文能力，并用同一份权重支持 Think 和 No Think 两种对话模式。"
+    }
+  },
+  "sources": [
+    {
+      "title": "MiniCPM5-1B | OpenBMB Docs",
+      "url": "https://openbmb.cn/docs/en/models/minicpm-text/minicpm5-1b",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ModelBest 开放平台模型接口",
+      "url": "https://platform.modelbest.cn/api/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型列表及价格 — ModelBest 开放平台文档",
+      "url": "https://platform.modelbest.cn/docs/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "文本对话 — ModelBest 开放平台文档",
+      "url": "https://platform.modelbest.cn/docs/api/chat",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | OpenBMB Docs",
+      "url": "https://openbmb.cn/docs/en/changelog",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

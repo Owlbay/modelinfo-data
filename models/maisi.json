@@ -1,0 +1,74 @@
+{
+  "id": "maisi",
+  "object": "model",
+  "created": null,
+  "owned_by": "nvidia",
+  "name": "MAISI",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "NVIDIA MAISI (Medical AI for Synthetic Imaging) is a state-of-the-art three-dimensional (3D) Latent Diffusion Model designed for generating high-quality synthetic CT images with or without anatomical annotations. This AI model excels in data augmentation and creating realistic medical imaging data to supplement limited datasets due to privacy concerns or rare conditions. It can also significantly enhance the performance of other medical imaging AI models by generating diverse and realistic training data.\n\nMAISI offers several key features:\n\n- Generates high-resolution 3D CT images up to 512 × 512 × 768 voxels\n- Supports variable voxel sizes ranging from 0.5mm to 5.0mm\n- Capable of annotating up to 127 anatomical classes, including organs and tumors\n- Allows controllable anatomy size for 10 specific classes\n- Produces paired segmentation masks\n\nBy providing these capabilities, MAISI is a valuable tool for researchers advancing AI applications in healthcare. However, it is important to note that this model is intended for research purposes only and not for clinical usage.",
+    "docs": "https://build.nvidia.com/nvidia/maisi",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-04-15",
+      "replacement": [
+        "openai/gpt-oss-120b"
+      ],
+      "source": "https://build.nvidia.com/nvidia/maisi"
+    }
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/maisi",
+      "base_url": "https://health.api.nvidia.com",
+      "endpoints": {
+        "images": "POST /v1/medicalimaging/nvidia/maisi"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/maisi"
+  ],
+  "translations": {
+    "zh": {
+      "description": "NVIDIA MAISI（Medical AI for Synthetic Imaging）是一款最先进的三维（3D）潜在扩散模型，旨在生成带有或不带解剖标注的高质量合成 CT 图像。该 AI 模型擅长数据增强，并能创建逼真的医学影像数据，以补充因隐私顾虑或罕见病症而受限的数据集。它还可以通过生成多样且逼真的训练数据，显著提升其他医学影像 AI 模型的性能。\n\nMAISI 提供以下几项关键特性：\n\n- 生成高达 512 × 512 × 768 体素的高分辨率 3D CT 图像\n- 支持 0.5mm 至 5.0mm 的可变体素尺寸\n- 能够标注多达 127 个解剖类别，包括器官和肿瘤\n- 允许对 10 个特定类别控制解剖结构大小\n- 生成配对的分割掩码\n\n凭借这些能力，MAISI 是研究人员推进医疗健康领域 AI 应用的宝贵工具。但需要注意的是，该模型仅供研究用途，不用于临床。"
+    }
+  },
+  "sources": [
+    {
+      "title": "maisi Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/maisi",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

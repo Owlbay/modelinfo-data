@@ -1,0 +1,88 @@
+{
+  "id": "vivix-w1.2",
+  "object": "model",
+  "created": 1795478400,
+  "owned_by": "vivix",
+  "name": "Vivix W1.2",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "output": [
+      "video",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "voice_cloning"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-24",
+    "knowledge_cutoff": null,
+    "description": "Generate a video asynchronously with Vivix W1.2 (latest version — see the W1.2 changelog). One request carries a prompt, the requested duration and aspect ratio, and optionally reference images, audio and video.",
+    "docs": "https://docs.vivix.ai/video-generation/w-video-generation",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "vivix",
+      "model": "vivix-w1.2",
+      "base_url": "https://api.vivix.ai",
+      "endpoints": {
+        "video": "POST /v1/videos/jobs"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "vivix-w1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "使用 Vivix W1.2（最新版本，见 W1.2 更新日志）异步生成视频。一次请求包含提示词、所需时长与宽高比，并可选择附带参考图像、音频和视频。"
+    }
+  },
+  "sources": [
+    {
+      "title": "W1.2: Video Generation - Vivix API Platform",
+      "url": "https://docs.vivix.ai/video-generation/w-video-generation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models - Vivix API Platform",
+      "url": "https://docs.vivix.ai/overview/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog - Vivix API Platform",
+      "url": "https://docs.vivix.ai/overview/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Vivix W1 Technical Report — Streaming Multimodal Generation",
+      "url": "https://vivix.ai/research/tech-report-vivix-w1",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

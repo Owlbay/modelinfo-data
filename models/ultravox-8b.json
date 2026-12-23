@@ -1,0 +1,93 @@
+{
+  "id": "ultravox-8b",
+  "object": "model",
+  "created": null,
+  "owned_by": "ultravox",
+  "name": "Ultravox 8B",
+  "category": "speech",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "ultravox-client"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "text",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "input": 0.05,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://docs.ultravox.ai/changelog/news",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "ultravox",
+      "model": "fixie-ai/ultravox-8B",
+      "base_url": "https://api.ultravox.ai",
+      "endpoints": {
+        "realtime": "POST /api/calls"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "fixie-ai/ultravox-8B"
+  ],
+  "translations": {},
+  "sources": [
+    {
+      "title": "News & Updates - Ultravox Docs（2024-09-30 条目给出调用名 fixie-ai/ultravox-8B，注明不支持工具、每分钟 $0.05；2025-12-03 的现行支持模型表已不含它）",
+      "url": "https://docs.ultravox.ai/changelog/news",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create Call - Ultravox Docs",
+      "url": "https://docs.ultravox.ai/api-reference/calls/calls-post",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Protocol & Data Messages - Ultravox Docs",
+      "url": "https://docs.ultravox.ai/apps/datamessages",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SDKs - Ultravox Docs",
+      "url": "https://docs.ultravox.ai/apps/sdks",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

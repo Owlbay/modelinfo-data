@@ -1,0 +1,111 @@
+{
+  "id": "ultravox-v0.7",
+  "object": "model",
+  "created": 1764720000,
+  "owned_by": "ultravox",
+  "name": "Ultravox v0.7",
+  "category": "speech",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "ultravox-client",
+      "ultravox-react-native"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "text",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "input": 0.05,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2025-12-03",
+    "knowledge_cutoff": null,
+    "description": "Today we’re excited to release the newest version of the Ultravox speech model, Ultravox v0.7. Trained for fast-paced, real-world conversation, this is the smartest, most capable speech model that we’ve ever built. It’s the leading speech model available today, capable of understanding real-world speech (background noise and all!) without the need for a separate transcription process.",
+    "docs": "https://www.ultravox.ai/blog/introducing-ultravox-v0-7-the-world-s-smartest-speech-understanding-model",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "ultravox",
+      "model": "ultravox-v0.7",
+      "base_url": "https://api.ultravox.ai",
+      "endpoints": {
+        "realtime": "POST /api/calls"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "fixie-ai/ultravox",
+    "fixie-ai/ultravox-v0.7",
+    "fixie-ai/ultravox-glm4.6-355b-preview"
+  ],
+  "translations": {
+    "zh": {
+      "description": "今天，我们很高兴发布 Ultravox 语音模型的最新版本 Ultravox v0.7。它针对快节奏的真实对话训练，是我们迄今构建的最聪明、能力最强的语音模型。它是当今领先的语音模型，能够理解真实世界的语音（包括背景噪声！），无需单独的转写过程。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Introducing Ultravox v0.7, the world’s smartest speech understanding model",
+      "url": "https://www.ultravox.ai/blog/introducing-ultravox-v0-7-the-world-s-smartest-speech-understanding-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "News & Updates - Ultravox Docs",
+      "url": "https://docs.ultravox.ai/changelog/news",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create Call - Ultravox Docs",
+      "url": "https://docs.ultravox.ai/api-reference/calls/calls-post",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Protocol & Data Messages - Ultravox Docs",
+      "url": "https://docs.ultravox.ai/apps/datamessages",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SDKs - Ultravox Docs",
+      "url": "https://docs.ultravox.ai/apps/sdks",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing Plans | Ultravox.ai — Real-time, speech native voice AI",
+      "url": "https://www.ultravox.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

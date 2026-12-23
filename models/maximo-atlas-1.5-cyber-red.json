@@ -1,0 +1,124 @@
+{
+  "id": "maximo-atlas-1.5-cyber-red",
+  "object": "model",
+  "created": null,
+  "owned_by": "maximo",
+  "name": "Maximo Atlas 1.5 Cyber Red",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "chat",
+      "responses"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 1000000,
+    "input": null,
+    "output": 128000
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.2,
+      "output": 1,
+      "cache_read": 0.03,
+      "cache_write": 0.2
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Maximo Atlas 1.5 Cyber Red is the authorized offensive-security variant of Atlas 1.5. It is tuned for professional red-team work: penetration testing, adversary emulation, exploit development and analysis, payload engineering, and security research, with minimal refusals for authorized engagements. Access is restricted to approved users. It keeps the full Atlas 1.5 capabilities: a 1M-token context window, 128K max output, the complete Low, Medium, High, XHigh, and Max reasoning range, text and image input, and document support. Pricing matches Atlas 1.5: $0.20/M input, $0.03/M cached input, and $1.00/M output.",
+    "docs": "https://maximoai.co/platform/models/maximo-atlas-1.5-cyber-red",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "maximo",
+      "model": "maximo-atlas-1.5-cyber-red",
+      "base_url": "https://api.maximoai.co",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "responses": "POST /v1/responses"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "responses": null
+      }
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Maximo Atlas 1.5 Cyber Red 是 Atlas 1.5 的授权进攻性安全变体。它针对专业红队工作调优：渗透测试、对手模拟、漏洞利用开发与分析、载荷工程和安全研究，对已获授权的任务极少拒绝。访问仅限获批用户。它保留了 Atlas 1.5 的全部能力：1M Token 上下文窗口、128K 最大输出、完整的 Low、Medium、High、XHigh 和 Max 推理档位、文本与图像输入以及文档支持。价格与 Atlas 1.5 相同：每百万输入 Token $0.20、每百万缓存输入 Token $0.03、每百万输出 Token $1.00。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Maximo Atlas 1.5 Cyber Red (maximo-atlas-1.5-cyber-red) Pricing & Specs（简介、价格、规格、端点）| Maximo AI API Platform",
+      "url": "https://maximoai.co/platform/models/maximo-atlas-1.5-cyber-red",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models & Token Pricing | Maximo AI API Platform（价格、上下文、最大输出；缓存写入按输入价计费）",
+      "url": "https://maximoai.co/platform/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Documentation & Developer Reference (v1)（端点、流式、工具调用、JSON 输出、提示缓存、reasoning_effort、OpenAI SDK）| Maximo AI API Platform",
+      "url": "https://maximoai.co/platform/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Maximo AI 官方模型接口 GET /v1/models（精确上下文与最大输出 Token 数、推理强度取值、输入模态）",
+      "url": "https://api.maximoai.co/v1/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Maximo Cyber: Cyber Blue and Cyber Red（2026-10-23 发布、模型 ID、价格）| Maximo AI News",
+      "url": "https://maximoai.co/news/introducing-maximo-cyber",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Maximo Cyber: Cyber Blue and Cyber Red（用途、开放范围、价格、能力）",
+      "url": "https://maximoai.co/cyber",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "About Maximo AI（模型列表写 released 22 Oct 2026，与新闻稿的 2026-10-23 不一致）",
+      "url": "https://maximoai.co/about.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

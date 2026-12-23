@@ -1,0 +1,111 @@
+{
+  "id": "multimodalembedding",
+  "object": "model",
+  "created": 1691539200,
+  "owned_by": "google",
+  "name": "Multimodal Embeddings",
+  "category": "embedding",
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": [
+      "@google-cloud/aiplatform",
+      "google-cloud-aiplatform"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": 32,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2023-08-09",
+    "knowledge_cutoff": null,
+    "description": "The multimodal embeddings model generates multi-dimensional vectors based on the input you provide, which can include a combination of image, text, and video data. The embedding vectors can then be used for subsequent tasks like image classification or video content moderation.\n\nImage and text embedding vectors are in the same semantic space with the same dimensionality. Consequently, these vectors can be used interchangeably for use cases like searching for images by text or searching for video by image.",
+    "docs": "https://docs.cloud.google.com/gemini/platform/models/embeddings/get-multimodal-embeddings",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2027-04-01",
+      "source": "https://docs.cloud.google.com/gemini/platform/models/model-versions"
+    }
+  },
+  "providers": [
+    {
+      "id": "vertex-ai",
+      "model": "multimodalembedding@001",
+      "base_url": "https://{LOCATION}-aiplatform.googleapis.com",
+      "endpoints": {
+        "embeddings": "POST /v1/projects/{PROJECT_ID}/locations/{LOCATION}/publishers/google/models/multimodalembedding@001:predict"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "multimodalembedding@001"
+  ],
+  "translations": {
+    "zh": {
+      "description": "多模态嵌入模型根据你提供的输入生成多维向量，输入可以是图像、文本和视频数据的组合。生成的嵌入向量随后可用于图像分类或视频内容审核等后续任务。\n\n图像与文本嵌入向量处于同一语义空间，维度相同。因此，这些向量可以互换使用，例如以文搜图或以图搜视频。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Get multimodal embeddings | Gemini platform",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/embeddings/get-multimodal-embeddings",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Multimodal embeddings API | Gemini platform",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/reference/models/multimodal-embeddings-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model versions and lifecycle | Gemini platform",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/model-versions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Google models | Generative AI on Vertex AI（原网址 https://cloud.google.com/vertex-ai/generative-ai/docs/learn/models）",
+      "url": "https://web.archive.org/web/20240902002959/https://cloud.google.com/vertex-ai/generative-ai/docs/learn/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Gemini platform",
+      "url": "https://cloud.google.com/model-garden/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Model versions and lifecycle | Vertex AI（原网址 https://cloud.google.com/vertex-ai/docs/generative-ai/learn/model-versioning）",
+      "url": "https://web.archive.org/web/20230909141408/https://cloud.google.com/vertex-ai/docs/generative-ai/learn/model-versioning",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Vertex AI release notes",
+      "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Class MultiModalEmbeddingModel | Vertex AI SDK for Python",
+      "url": "https://docs.cloud.google.com/python/docs/reference/vertexai/latest/vertexai.vision_models.MultiModalEmbeddingModel",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

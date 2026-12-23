@@ -1,7 +1,7 @@
 {
   "id": "mammoth-1",
   "object": "model",
-  "created": null,
+  "created": 1792540800,
   "owned_by": "baseten",
   "name": "mammoth-1",
   "category": "decision",
@@ -45,7 +45,7 @@
   "features": [],
   "info": {
     "status": "active",
-    "release_date": null,
+    "release_date": "2026-10-21",
     "knowledge_cutoff": null,
     "description": "mammoth-1 is a 27B decision model from Base Labs, fine-tuned from Qwen3.5-27B to return probabilities over predefined answers rather than generate text. Given an input and a set of questions, it produces structured decisions for tasks such as classification, routing, and scoring without requiring applications to parse a generated response.\nmammoth-1 supports multiple-choice, yes/no, and ordinal scoring questions. Its block-bidirectional attention lets each question incorporate its available options, while shared-prefix caching reuses the input across questions. Per-option probabilities let applications set thresholds for accepting a decision or escalating it for further review.",
     "docs": "https://www.baseten.co/library/mammoth-1/",
@@ -105,6 +105,11 @@
       "title": "Official Hugging Face model card — baselabs/mammoth-1",
       "url": "https://huggingface.co/baselabs/mammoth-1",
       "retrieved_at": "2026-11-27"
+    },
+    {
+      "title": "elephant-1 and mammoth-1 available on Baseten",
+      "url": "https://www.baseten.co/resources/changelog/elephant-1-and-mammoth-1-available-on-baseten/",
+      "retrieved_at": "2026-12-23"
     }
   ]
 }

@@ -1,0 +1,80 @@
+{
+  "id": "topaz-adjust-lighting-2",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Adjust Lighting 2",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Adjust Lighting 2 is a second-generation lighting correction model that automatically improves exposure, contrast, and tonal balance while keeping the image looking natural. It lifts shadow detail and tames highlights without the harsh transitions or HDR look of heavy-handed tone mapping.\nIt replaces Adjust Lighting 1 with more consistent results and better tonal handling. Leave the parameters unset for a fully automatic correction, or nudge lighting, shadow, and highlight to taste.",
+    "docs": "https://developer.topazlabs.com/image-models/color-and-lighting/adjust-lighting-2",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "Adjust V2",
+      "base_url": "https://api.topazlabs.com/image/v1",
+      "endpoints": {
+        "images": "POST /lighting/async"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Adjust Lighting 2 是第二代光照校正模型，可自动改善曝光、对比度和影调平衡，同时让图像看起来自然。它能提亮阴影细节、压制高光，而不会出现用力过猛的色调映射所带来的生硬过渡或 HDR 观感。\n它取代了 Adjust Lighting 1，结果更一致，影调处理更好。不设置参数即可进行全自动校正，也可以按喜好微调 lighting、shadow 和 highlight。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Adjust Lighting 2 | Developer Documentation",
+      "url": "https://developer.topazlabs.com/image-models/color-and-lighting/adjust-lighting-2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/image",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

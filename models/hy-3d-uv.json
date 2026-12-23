@@ -1,0 +1,115 @@
+{
+  "id": "hy-3d-uv",
+  "object": "model",
+  "created": 1765324800,
+  "owned_by": "tencent",
+  "name": "Hy3D UV",
+  "category": "3d",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "3d"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 0.2,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 1.2,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2025-12-10",
+    "knowledge_cutoff": null,
+    "description": "UV 展开接口，输入3D 模型后，可自动化生成高质量 UV 切线模型。",
+    "docs": "https://cloud.tencent.com/document/product/1823/137777",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-12-11",
+      "shutdown_date": "2027-01-04",
+      "replacement": [
+        "hy-3d-uv-3.0"
+      ],
+      "source": "https://cloud.tencent.com/announce/detail/2617"
+    }
+  },
+  "providers": [
+    {
+      "id": "tencent",
+      "model": "hy-3d-uv",
+      "base_url": "https://tokenhub.tencentmaas.com",
+      "endpoints": {
+        "3d": "POST /v1/api/3d/submit"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "UV unwrapping interface. Given a 3D model as input, it automatically generates a high-quality model with UV seams."
+    }
+  },
+  "sources": [
+    {
+      "title": "大模型服务平台 TokenHub Hy3D UV 调用指南",
+      "url": "https://cloud.tencent.com/document/product/1823/137777",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "大模型服务平台 TokenHub 模型列表",
+      "url": "https://cloud.tencent.com/document/product/1823/130051",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "大模型服务平台 TokenHub 模型价格",
+      "url": "https://cloud.tencent.com/document/product/1823/130055",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Model pricing | Tencent Cloud TokenHub（原网址 https://www.tencentcloud.com/document/product/1300/78937，页面更新于 2026-12-21）",
+      "url": "https://web.archive.org/web/20261222014936/https://www.tencentcloud.com/document/product/1300/78937",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "腾讯混元生3D 产品动态",
+      "url": "https://cloud.tencent.com/document/product/1804/120694",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "【大模型服务平台 TokenHub】关于 Hy3D 旧版接口下线的通知",
+      "url": "https://cloud.tencent.com/announce/detail/2617",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

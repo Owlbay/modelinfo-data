@@ -1,0 +1,95 @@
+{
+  "id": "copyleaks-ai-image-1-ultra",
+  "object": "model",
+  "created": 1756598400,
+  "owned_by": "copyleaks",
+  "name": "AI Image 1 Ultra",
+  "category": "moderation",
+  "api": {
+    "types": [
+      "moderation"
+    ],
+    "sdk": [
+      "copyleaks"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image",
+      "document"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2025-08-31",
+    "knowledge_cutoff": null,
+    "description": "Detect whether an image is AI-generated or partially AI-generated. Returns a detailed analysis with a detection mask indicating AI-generated regions. Optionally, pass objectDetection to also locate specific objects in the image (for example a face or a hand) and receive a segmentation mask for each one in the same response.",
+    "docs": "https://docs.copyleaks.com/reference/actions/ai-image-detector/check",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "copyleaks",
+      "model": "ai-image-1-ultra",
+      "base_url": "https://api.copyleaks.com",
+      "endpoints": {
+        "moderation": "POST /v1/ai-image-detector/{scanId}/check"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "ai-image-1-ultra"
+  ],
+  "translations": {
+    "zh": {
+      "description": "检测图像是否由 AI 生成或部分由 AI 生成。返回详细分析，并附带标示 AI 生成区域的检测掩码。也可以传入 objectDetection，在同一响应中定位图像里的特定对象（例如人脸或手），并获得每个对象的分割掩码。"
+    }
+  },
+  "sources": [
+    {
+      "title": "AI Image Detector - Copyleaks API Docs（每张图 1 credit）",
+      "url": "https://docs.copyleaks.com/reference/actions/ai-image-detector/check",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "What's New - Copyleaks API Docs（2025-08-31 AI Image Detection API Launch）",
+      "url": "https://docs.copyleaks.com/resources/updates/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：AI Image Detector（2025-10-13 快照，唯一模型为 ai-image-1-ultra）| https://docs.copyleaks.com/reference/actions/ai-image-detector/check",
+      "url": "https://web.archive.org/web/20251013113202/https://docs.copyleaks.com/reference/actions/ai-image-detector/check",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "AI Image Detector v2 async submit - Copyleaks API Docs（支持 PDF）",
+      "url": "https://docs.copyleaks.com/reference/actions/ai-image-detector/submit-v2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK Quickstart - Copyleaks API Docs",
+      "url": "https://docs.copyleaks.com/resources/sdks/python",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "JavaScript SDK Quickstart - Copyleaks API Docs",
+      "url": "https://docs.copyleaks.com/resources/sdks/javascript",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "id": "step-audio-r1.1",
+  "object": "model",
+  "created": 1768435200,
+  "owned_by": "stepfun",
+  "name": "Step-Audio-R1.1",
+  "category": "speech",
+  "api": {
+    "types": [
+      "chat",
+      "realtime"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio",
+      "text"
+    ],
+    "output": [
+      "audio",
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-01-15",
+    "knowledge_cutoff": null,
+    "description": "具备强大的声音细节分析与逻辑推理能力。支持语音推理，能听懂语气背后的深意。通过推理思考，大幅提高对声音和情绪的理解。\n推理和说话并发进行，在保证高质量回复的同时实现更快响应。",
+    "docs": "https://web.archive.org/web/20260424053037/https://platform.stepfun.com/docs/zh/guides/models/realtime",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "stepfun",
+      "model": "step-audio-r1.1",
+      "base_url": "https://api.stepfun.com/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "stepfun",
+      "model": "step-audio-r1.1",
+      "base_url": "wss://api.stepfun.com/v1",
+      "endpoints": {
+        "realtime": "WS /realtime"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "It has powerful sound detail analysis and logical reasoning capabilities. It supports speech reasoning and can grasp the deeper meaning behind tone of voice. Through reasoning and thinking, it greatly improves understanding of sound and emotion.\nReasoning and speaking proceed concurrently, delivering faster responses while ensuring high-quality replies."
+    }
+  },
+  "sources": [
+    {
+      "title": "实时语音互动模型 - StepFun 开放平台文档中心（存档，原网址 https://platform.stepfun.com/docs/zh/guides/models/realtime）",
+      "url": "https://web.archive.org/web/20260424053037/https://platform.stepfun.com/docs/zh/guides/models/realtime",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "语音对话开发指南 - StepFun 开放平台文档中心（存档，原网址 https://platform.stepfun.com/docs/zh/guides/developer/audio-chat）",
+      "url": "https://web.archive.org/web/20260616054326/https://platform.stepfun.com/docs/zh/guides/developer/audio-chat",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "双向实时语音 - StepFun 开放平台文档中心（存档，原网址 https://platform.stepfun.com/docs/zh/api-reference/realtime/chat）",
+      "url": "https://web.archive.org/web/20260616061729/https://platform.stepfun.com/docs/zh/api-reference/realtime/chat",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "阶跃星辰语音模型登顶全球第一！开源！| 阶跃星辰新闻",
+      "url": "https://www.stepfun.com/news/audio-r1-1-global-first",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "定价与限速 - StepFun 开放平台文档中心（存档，原网址 https://platform.stepfun.com/docs/zh/guides/pricing/details）",
+      "url": "https://web.archive.org/web/20260416070313/https://platform.stepfun.com/docs/zh/guides/pricing/details",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Public Summary of Training Content for the Step-Audio R1 Model Family",
+      "url": "https://swift-otter-04be.page.stepcloud.com/step-audio-r1-family.pdf",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型列表 | StepFun 开放平台文档（现行列表已不含该模型）",
+      "url": "https://platform.stepfun.com/docs/zh/guides/models/list",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

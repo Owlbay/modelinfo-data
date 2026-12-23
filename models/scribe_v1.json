@@ -31,7 +31,16 @@
     "supported": null,
     "efforts": []
   },
-  "prices": [],
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "hour",
+      "input": 0.2,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
   "features": [
     "diarization",
     "timestamps"
@@ -42,7 +51,14 @@
     "knowledge_cutoff": null,
     "description": "First generation speech recognition (outclassed by v2 models)",
     "docs": "https://elevenlabs.io/docs/overview/models#deprecated-models",
-    "verified_at": "2026-11-07"
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-06-08",
+      "replacement": [
+        "scribe_v2"
+      ],
+      "source": "https://elevenlabs.io/docs/changelog/2026/6/8"
+    }
   },
   "providers": [
     {
@@ -68,9 +84,9 @@
       "retrieved_at": "2026-12-23"
     },
     {
-      "title": "API pricing | ElevenLabs",
+      "title": "API pricing | ElevenLabs（Scribe v3 每小时 0.20 美元）",
       "url": "https://elevenlabs.io/pricing/api",
-      "retrieved_at": "2026-11-03"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Create transcript | ElevenLabs API Reference",
@@ -81,6 +97,21 @@
       "title": "Meet Scribe | ElevenLabs Blog",
       "url": "https://elevenlabs.io/blog/meet-scribe",
       "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "June 8, 2026 | ElevenLabs Changelog",
+      "url": "https://elevenlabs.io/docs/changelog/2026/6/8",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | ElevenLabs Documentation",
+      "url": "https://elevenlabs.io/docs/overview/models.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "November 30, 2026 | ElevenLabs Changelog（对 scribe_v1 的请求改由 scribe_v3 处理并按其计费）",
+      "url": "https://elevenlabs.io/docs/changelog/2026/11/30",
+      "retrieved_at": "2026-12-23"
     }
   ]
 }

@@ -1,0 +1,98 @@
+{
+  "id": "tavus-raven-2",
+  "object": "model",
+  "created": 1792713600,
+  "owned_by": "tavus",
+  "name": "Raven-2",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-23",
+    "knowledge_cutoff": null,
+    "description": "Raven is the perception system behind every Tavus PAL. It captures not just what people say, but how they say it, how they look when they say it, and what that combination means. Raven-2 upgrades the visual side of that system: it processes camera and screen about 3x faster, keeps a working history of what it has seen throughout the interaction, and can follow along when you share your screen.",
+    "docs": "https://www.tavus.io/raven",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tavus",
+      "model": "raven-2",
+      "base_url": "https://tavusapi.com",
+      "endpoints": {
+        "realtime": "POST /v2/conversations"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Raven 是每个 Tavus PAL 背后的感知系统。它不仅捕捉人们说了什么，还捕捉他们怎么说、说话时的神态，以及这些组合在一起的含义。Raven-2 升级了该系统的视觉部分：处理摄像头和屏幕画面的速度提高约 3 倍，在整个交互过程中持续保留所见内容的工作历史，并能在你共享屏幕时跟上你的操作。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Raven-2: Perception That Keeps Up and Keeps Track | Tavus",
+      "url": "https://www.tavus.io/raven",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Tavus Docs",
+      "url": "https://docs.tavus.io/sections/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Perception | Tavus Docs",
+      "url": "https://docs.tavus.io/sections/conversational-video-interface/pal/perception",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Tool Calling for Perception | Tavus Docs",
+      "url": "https://docs.tavus.io/sections/conversational-video-interface/pal/perception-tool",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create PAL | Tavus Docs",
+      "url": "https://docs.tavus.io/api-reference/pals/create-pal",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create Conversation | Tavus Docs",
+      "url": "https://docs.tavus.io/api-reference/conversations/create-conversation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Tavus Docs",
+      "url": "https://docs.tavus.io/sections/changelog/changelog",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "subq-snap-1.1",
+  "object": "model",
+  "created": 1792627200,
+  "owned_by": "subquadratic",
+  "name": "SubQ Snap 1.1",
+  "category": "decision",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 393216,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.04,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-10-22",
+    "knowledge_cutoff": null,
+    "description": "Last week, we released SubQ Snap, a frontier decision model built to handle real enterprise work. Today, we are releasing SubQ Snap v1.1, the smartest, most capable decision model in production, specifically built for long-context reasoning and agentic decisions. SubQ Snap is the only model on the market with constant compute per token, thanks to Subquadratic Sparse Attention, enabling fast long-context answers and larger-scale long-context training.",
+    "docs": "https://subq.ai/subq-snap-1-1",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-11-11",
+      "replacement": [
+        "subq-snap-1.3"
+      ],
+      "source": "https://docs.subq.ai/using-the-api/models/"
+    }
+  },
+  "providers": [
+    {
+      "id": "subquadratic",
+      "model": "subq-snap-1.1",
+      "base_url": "https://api.subq.ai/v1",
+      "endpoints": {
+        "systemone": "POST /systemone"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "上周，我们发布了 SubQ Snap，这是一款为处理真实企业工作而打造的前沿决策模型。今天，我们发布 SubQ Snap v1.1，这是投入生产的最智能、能力最强的决策模型，专为长上下文推理和智能体决策打造。得益于 Subquadratic Sparse Attention（次二次稀疏注意力），SubQ Snap 是市场上唯一每 token 计算量恒定的模型，能够实现快速的长上下文回答和更大规模的长上下文训练。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Introducing SubQ Snap 1.1: The Smartest, Enterprise-Ready Decision Model | Subquadratic",
+      "url": "https://subq.ai/subq-snap-1-1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Release notes | SubQ",
+      "url": "https://docs.subq.ai/using-the-api/release-notes/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models & pricing | SubQ (deprecated models, shutdown dates, replacements)",
+      "url": "https://docs.subq.ai/using-the-api/models/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Decisions API | SubQ (POST /v1/systemone, 384K-token (393,216) context window)",
+      "url": "https://docs.subq.ai/endpoints/decisions-api/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

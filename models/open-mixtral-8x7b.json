@@ -51,7 +51,15 @@
     "knowledge_cutoff": null,
     "description": "A 7B sparse Mixture-of-Experts (SMoE). Uses 12.9B active parameters out of 45B total.",
     "docs": "https://docs.mistral.ai/models/mixtral-8x7b-0-1",
-    "verified_at": "2026-10-11"
+    "verified_at": "2026-10-11",
+    "lifecycle": {
+      "deprecation_notice_date": "2024-11-30",
+      "shutdown_date": "2025-03-30",
+      "replacement": [
+        "mistral-small-2603"
+      ],
+      "source": "https://docs.mistral.ai/models"
+    }
   },
   "providers": [
     {
@@ -64,7 +72,9 @@
       "reasoning_param": null
     }
   ],
-  "aliases": [],
+  "aliases": [
+    "mistral-small-2312"
+  ],
   "translations": {
     "zh": {
       "description": "7B 稀疏混合专家（SMoE）模型。在总计 45B 参数中使用 12.9B 激活参数。"
@@ -90,6 +100,11 @@
       "title": "存档：Mistral API pricing（原网址 https://mistral.ai/pricing/api/）",
       "url": "https://web.archive.org/web/20260701172032/https://mistral.ai/pricing/api/",
       "retrieved_at": "2026-10-11"
+    },
+    {
+      "title": "Models | Mistral documentation",
+      "url": "https://docs.mistral.ai/models",
+      "retrieved_at": "2026-12-23"
     }
   ]
 }

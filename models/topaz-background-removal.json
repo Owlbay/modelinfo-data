@@ -1,0 +1,80 @@
+{
+  "id": "topaz-background-removal",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Background Removal",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Background Removal is a high-quality image segmentation model designed to isolate subjects from their background with precise, production-ready edge handling.\nIt delivers clean extractions across a wide range of photography scenarios, preserving fine details such as hair, soft edges, and semi-transparent elements. Well suited for both creative and high-volume image workflows, including product photography and e-commerce, flexible mask parameters enable further refinement for compositing, design, or downstream use.",
+    "docs": "https://developer.topazlabs.com/image-models/removal-and-cleanup/background-removal",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "RemoveBG",
+      "base_url": "https://api.topazlabs.com/image/v1",
+      "endpoints": {
+        "images": "POST /matting/async"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Background Removal 是一款高质量图像分割模型，旨在以精确、可直接用于生产的边缘处理，将主体与背景分离。\n它能在各种摄影场景中实现干净的提取，保留头发、柔和边缘和半透明元素等精细细节。它既适合创意图像工作流，也适合大批量图像工作流，包括产品摄影和电子商务；灵活的蒙版参数还支持进一步精修，以用于合成、设计或下游用途。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Background Removal | Developer Documentation",
+      "url": "https://developer.topazlabs.com/image-models/removal-and-cleanup/background-removal",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/image",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

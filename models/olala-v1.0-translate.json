@@ -1,0 +1,88 @@
+{
+  "id": "olala-v1.0-translate",
+  "object": "model",
+  "created": 1794960000,
+  "owned_by": "ovhcloud",
+  "name": "Olala-v1.0-translate",
+  "category": "translation",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 8192,
+    "input": null,
+    "output": 8192
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-18",
+    "knowledge_cutoff": null,
+    "description": "Olala v1.0 Translate 7A1B is a translation-only Mixture-of-Experts model from OVHcloud, with 6.8B total parameters and 1.5B active parameters. The text to translate is sent as the user message, and the source and target languages are given in English (for example \"French\").",
+    "docs": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/olala-v1-0-translate/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "ovhcloud",
+      "model": "Olala-v1.0-translate",
+      "base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Olala v1.0 Translate 7A1B 是 OVHcloud 推出的仅用于翻译的混合专家（MoE）模型，总参数 68 亿，激活参数 15 亿。待翻译文本作为用户消息发送，源语言和目标语言用英文给出（例如“French”）。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Olala-v1.0-translate | OVHcloud AI Endpoints（Release date Nov 18, 2026；Free；Context 8k）",
+      "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/olala-v1-0-translate/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "AI Endpoints catalogue | OVHcloud（Olala 系列标注 Free）",
+      "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models endpoint | OVHcloud AI Endpoints（context_length 与 max_completion_tokens 的精确值）",
+      "url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

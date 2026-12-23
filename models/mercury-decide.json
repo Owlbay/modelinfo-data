@@ -1,0 +1,105 @@
+{
+  "id": "mercury-decide",
+  "object": "model",
+  "created": null,
+  "owned_by": "inception",
+  "name": "Mercury Decide",
+  "category": "decision",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 65536,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text",
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.04,
+      "output": 0,
+      "cache_read": 0,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Mercury Decide evaluates named questions against a shared state and returns typed answers with probabilities. Use it for routing, classification, scoring, and extraction with POST /v1/decisions and the model mercury-decide.",
+    "docs": "https://docs.inceptionlabs.ai/capabilities/decisions",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-12-28",
+      "source": "https://docs.inceptionlabs.ai/support/wind-down"
+    }
+  },
+  "providers": [
+    {
+      "id": "inception",
+      "model": "mercury-decide",
+      "base_url": "https://api.inceptionlabs.ai/v1",
+      "endpoints": {
+        "systemone": "POST /decisions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Mercury Decide 针对共享的 state 评估具名问题，并返回带概率的类型化答案。可通过 POST /v1/decisions 和模型 mercury-decide 将其用于路由、分类、评分和抽取。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Decisions | Inception Docs",
+      "url": "https://docs.inceptionlabs.ai/capabilities/decisions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Extract | Inception Docs",
+      "url": "https://docs.inceptionlabs.ai/capabilities/extract",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Inception Docs",
+      "url": "https://docs.inceptionlabs.ai/get-started/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "List available models | Inception API",
+      "url": "https://api.inceptionlabs.ai/v1/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create a decision | Inception API Reference",
+      "url": "https://docs.inceptionlabs.ai/api-reference/decisions/create-a-decision",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Mercury API wind-down | Inception Docs",
+      "url": "https://docs.inceptionlabs.ai/support/wind-down",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

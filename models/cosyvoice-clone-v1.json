@@ -1,0 +1,102 @@
+{
+  "id": "cosyvoice-clone-v1",
+  "object": "model",
+  "created": 1726185600,
+  "owned_by": "alibaba",
+  "name": "CosyVoice-Clone-V1",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_characters",
+      "input": 200,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "voice_cloning"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-09-13",
+    "knowledge_cutoff": null,
+    "description": "A voice cloning model leveraging advanced large model technology for feature extraction without training. Generates highly similar, natural-sounding custom voices from short audio samples.",
+    "docs": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/newly-released-models",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-07-10",
+      "shutdown_date": "2026-10-10",
+      "replacement": [
+        "voice-enrollment"
+      ],
+      "source": "https://platform.qianwenai.com/docs/changelog/model-deprecations/old-models.md"
+    }
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "cosyvoice-clone-v1",
+      "base_url": "https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com",
+      "endpoints": {},
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "一款声音复刻模型，依托先进的大模型技术进行特征提取，无需训练。仅凭较短的音频样本，即可生成高度相似、听感自然的定制声音。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Model releases and updates | Alibaba Cloud Model Studio",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型上架与更新 | 阿里云百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "【大模型服务平台百炼】部分老旧模型下线通知-阿里云官网公告",
+      "url": "https://www.aliyun.com/notice/118434",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "部分老旧模型下线通知 - 千问AI平台",
+      "url": "https://platform.qianwenai.com/docs/changelog/model-deprecations/old-models.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型下线机制说明 | 阿里云百炼",
+      "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/model-depreciation",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

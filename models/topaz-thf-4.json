@@ -1,0 +1,82 @@
+{
+  "id": "topaz-thf-4",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Theia Fine Tune Fidelity",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Theia Fine Tune Fidelity enhances detail while keeping results stable across frames, with fewer artifacts than Theia Fine Tune Detail.\nUse it when temporal consistency matters, such as footage with motion or long shots. For maximum per-frame detail, use Theia Fine Tune Detail.",
+    "docs": "https://developer.topazlabs.com/video-models/upscaling-and-enhancement/precision/theia-fine-tune-fidelity",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "thf-4",
+      "base_url": "https://api.topazlabs.com",
+      "endpoints": {
+        "video": "POST /video/"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "thf-4"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Theia Fine Tune Fidelity 在增强细节的同时保持各帧之间结果稳定，伪影比 Theia Fine Tune Detail 更少。\n当时间一致性很重要时使用它，例如含有运动的素材或长镜头。如需最大的逐帧细节，请使用 Theia Fine Tune Detail。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Theia Fine Tune Fidelity | Developer Documentation",
+      "url": "https://developer.topazlabs.com/video-models/upscaling-and-enhancement/precision/theia-fine-tune-fidelity",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

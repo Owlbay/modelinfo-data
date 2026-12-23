@@ -1,0 +1,125 @@
+{
+  "id": "phonic-1.1",
+  "object": "model",
+  "created": 1795392000,
+  "owned_by": "phonic",
+  "name": "Phonic-1.1",
+  "category": "speech",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "phonic"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio",
+      "text"
+    ],
+    "output": [
+      "audio",
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "input": 0.07,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming",
+    "web_search"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-23",
+    "knowledge_cutoff": null,
+    "description": "Phonic-1.1 is our latest speech-to-speech model for agentic tasks, with more natural turn-taking, stronger intelligence and improved speech naturalness. It leads Artificial Analysis's Speech to Speech Index.",
+    "docs": "https://phonic.ai/blog/phonic-1-1",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "phonic",
+      "model": "phonic-1.1",
+      "base_url": "wss://api.phonic.ai",
+      "endpoints": {
+        "realtime": "WS /v1/sts/ws"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "phonic-latest",
+    "phonic-1-latest"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Phonic-1.1 是我们面向智能体任务的最新语音到语音模型，具有更自然的话轮转换、更强的智能和更好的语音自然度。它在 Artificial Analysis 的 Speech to Speech Index 上领先。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Introducing Phonic-1.1 | Phonic Blog",
+      "url": "https://phonic.ai/blog/phonic-1-1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introduction | Phonic Docs",
+      "url": "https://docs.phonic.ai/docs/get-started/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Phonic Docs",
+      "url": "https://docs.phonic.ai/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "conversations（WebSocket API 参考）| Phonic Docs",
+      "url": "https://docs.phonic.ai/api-reference/conversations/conversations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create agent（model 取值与自动更新别名）| Phonic Docs",
+      "url": "https://docs.phonic.ai/api-reference/agents/create",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Phonic",
+      "url": "https://phonic.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "TypeScript SDK | Phonic Docs",
+      "url": "https://docs.phonic.ai/docs/get-started/installation/typescript_sdk",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK | Phonic Docs",
+      "url": "https://docs.phonic.ai/docs/get-started/installation/python_sdk",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create | Phonic",
+      "url": "https://docs.phonic.ai/api-reference/agents/create.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

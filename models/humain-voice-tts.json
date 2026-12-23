@@ -1,0 +1,68 @@
+{
+  "id": "humain-voice-tts",
+  "object": "model",
+  "created": null,
+  "owned_by": "humain",
+  "name": "HUMAIN Voice TTS",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://node.humain.com/llms.txt",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "humain",
+      "model": "humain-voice-tts",
+      "base_url": "https://api.node.humain.com/v1",
+      "endpoints": {
+        "audio": "POST /audio/speech"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {},
+  "sources": [
+    {
+      "title": "HUMAIN Node llms.txt",
+      "url": "https://node.humain.com/llms.txt",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "HUMAIN Node — HUMAIN M3",
+      "url": "https://node.humain.com/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

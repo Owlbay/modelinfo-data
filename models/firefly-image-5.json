@@ -1,0 +1,91 @@
+{
+  "id": "firefly-image-5",
+  "object": "model",
+  "created": 1761609600,
+  "owned_by": "adobe",
+  "name": "Firefly Image Model 5",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "editing"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2025-10-28",
+    "knowledge_cutoff": null,
+    "description": "The Image5 model is a new model that is available with the Generate Image API. It is a more advanced model that is designed to generate more realistic images.\nThis endpoint supports two operations, Text‑to‑Image generation and Image‑to‑Image instruct edit, through the same request payload. The mode is determined by content in the referenceBlobs field.",
+    "docs": "https://developer.adobe.com/firefly-services/docs/firefly-api/guides/how-tos/cm-generate-image/feature-guide",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "adobe",
+      "model": "image5",
+      "base_url": "https://firefly-api.adobe.io",
+      "endpoints": {
+        "images": "POST /v4/images/generate-async"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "firefly_image",
+    "image5"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Image5 是可通过 Generate Image API 使用的新模型。它是一款更先进的模型，旨在生成更逼真的图像。\n该端点通过同一请求负载支持两种操作：文生图，以及图生图指令编辑。具体模式由 referenceBlobs 字段中的内容决定。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Using the Generate Image API with Image5 | Adobe Firefly API",
+      "url": "https://developer.adobe.com/firefly-services/docs/firefly-api/guides/how-tos/cm-generate-image/feature-guide",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Firefly API Reference (Generate images with Image5: x-model-version image5, modelId firefly_image)",
+      "url": "https://developer.adobe.com/firefly-services/docs/firefly-api/api/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Technical Usage Notes | Adobe Firefly API",
+      "url": "https://developer.adobe.com/firefly-services/docs/firefly-api/getting-started/usage-notes/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Using Asynchronous APIs (base URL) | Adobe Firefly API",
+      "url": "https://developer.adobe.com/firefly-services/docs/firefly-api/guides/how-tos/using-async-apis",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Adobe Firefly at Adobe MAX 2025 | Adobe News",
+      "url": "https://news.adobe.com/news/2025/10/adobe-max-2025-firefly",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

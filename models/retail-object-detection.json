@@ -1,0 +1,84 @@
+{
+  "id": "retail-object-detection",
+  "object": "model",
+  "created": null,
+  "owned_by": "nvidia",
+  "name": "Retail Object Detection",
+  "category": "decision",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "RetailObjectDetection detects retail items within an image; it classifies objects as retail or not.\n\nThis model is ready for commercial use.",
+    "docs": "https://build.nvidia.com/nvidia/retail-object-detection",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-04-15",
+      "replacement": [
+        "qwen/qwen3.5-122b-a10b"
+      ],
+      "source": "https://build.nvidia.com/nvidia/retail-object-detection"
+    }
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/retail-object-detection",
+      "base_url": "https://ai.api.nvidia.com",
+      "endpoints": {
+        "generate": "POST /v1/cv/nvidia/retail-object-detection"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/retail-object-detection"
+  ],
+  "translations": {
+    "zh": {
+      "description": "RetailObjectDetection 检测图像中的零售商品；它将目标分类为零售商品或非零售商品。\n\n该模型可用于商业用途。"
+    }
+  },
+  "sources": [
+    {
+      "title": "retail-object-detection Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/retail-object-detection",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "nvidia / retail-object-detection | NVIDIA NIM API Reference",
+      "url": "https://docs.api.nvidia.com/nim/reference/nvidia-retail-object-detection",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Request response from the model | NVIDIA NIM API Reference",
+      "url": "https://docs.api.nvidia.com/nim/reference/nvidia-retail-object-detection-infer",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

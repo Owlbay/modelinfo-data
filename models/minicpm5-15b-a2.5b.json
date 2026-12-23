@@ -1,0 +1,108 @@
+{
+  "id": "minicpm5-15b-a2.5b",
+  "object": "model",
+  "created": 1796342400,
+  "owned_by": "openbmb",
+  "name": "MiniCPM5-15B-A2.5B",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat",
+      "messages",
+      "responses"
+    ],
+    "sdk": [
+      "@anthropic-ai/sdk",
+      "anthropic",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 524288,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-04",
+    "knowledge_cutoff": null,
+    "description": "MiniCPM5-15B-A2.5B is the sparse Mixture-of-Experts (MoE) model in the MiniCPM5 series, with 15B total parameters and 2.5B activated parameters, designed as an on-device native agent. It runs locally on phones, PCs and other edge devices, delivering general work, coding, tool calling and complex reasoning under tight resource budgets. It supports hybrid thinking and a 512K context window, and works with agent harnesses such as Codex, Claude Code, DeepSeek Harness and WorkBuddy, so data and execution stay on the user's device.\nStrongest model under 20B: With less than half the parameters of Qwen3.6-35B-A3B, it surpasses it overall, and scores 11 on the AA-Index leaderboard, ranking first among models under 20B.\nOn-device inference speed: Decodes at up to 52 tokens/s on an iPhone 18 Pro Max without memory limits; with native prefetch-routing training, it still reaches 30 tokens/s at about 3 GB of memory.\nIMO / CMO gold-medal reasoning: Scored 123/126 in the CMO 2026 final with an official gold medal, and 32 points on a self-evaluated IMO 2026, above the 29-point gold line — the first on-device model to reach IMO gold level.",
+    "docs": "https://openbmb.cn/docs/en/models/minicpm-text/minicpm5-15b-a2.5b",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "modelbest",
+      "model": "MiniCPM5-15B-A2.5B",
+      "base_url": "https://api.modelbest.cn/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "messages": "POST /messages",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": "chat_template_kwargs.enable_thinking",
+      "reasoning_params": {
+        "messages": "thinking",
+        "responses": "reasoning.effort"
+      },
+      "limits": {
+        "context": 512000,
+        "input": null,
+        "output": null
+      }
+    }
+  ],
+  "aliases": [
+    "openbmb/MiniCPM5-15B-A2.5B"
+  ],
+  "translations": {
+    "zh": {
+      "description": "MiniCPM5-15B-A2.5B 是 MiniCPM5 系列中的稀疏混合专家（MoE）模型，总参数量 15B、激活参数量 2.5B，定位为端侧原生智能体。它可在手机、PC 等边缘设备上本地运行，在有限的资源预算下提供通用工作、编程、工具调用和复杂推理能力。它支持混合思考和 512K 上下文窗口，可与 Codex、Claude Code、DeepSeek Harness、WorkBuddy 等智能体框架配合使用，让数据和执行都留在用户的设备上。\n20B 以下最强模型：参数量不到 Qwen3.6-35B-A3B 的一半，整体表现却超过它；在 AA-Index 榜单上得分 11，位列 20B 以下模型第一。\n端侧推理速度：在 iPhone 18 Pro Max 上，不限内存时解码速度最高可达 52 tokens/s；借助原生的预取路由训练，在约 3 GB 内存下仍可达到 30 tokens/s。\nIMO / CMO 金牌级推理：在 CMO 2026 决赛中获得 123/126 分并取得官方金牌，在自测的 IMO 2026 中获得 32 分，超过 29 分的金牌线——是首个达到 IMO 金牌水平的端侧模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "MiniCPM5-15B-A2.5B | OpenBMB Docs",
+      "url": "https://openbmb.cn/docs/en/models/minicpm-text/minicpm5-15b-a2.5b",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "MiniCPM5-15B-A2.5B Tool Usage Guide | OpenBMB Docs",
+      "url": "https://openbmb.cn/docs/en/models/minicpm-text/minicpm5-15b-a2.5b/tool-usage",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ModelBest 开放平台模型接口",
+      "url": "https://platform.modelbest.cn/api/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "文本对话 — ModelBest 开放平台文档",
+      "url": "https://platform.modelbest.cn/docs/api/chat",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | OpenBMB Docs",
+      "url": "https://openbmb.cn/docs/en/changelog",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

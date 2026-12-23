@@ -1,0 +1,121 @@
+{
+  "id": "kugel-fluid-1",
+  "object": "model",
+  "created": 1794355200,
+  "owned_by": "kugelaudio",
+  "name": "Kugel Fluid 1",
+  "category": "speech",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "kugelaudio",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "audio",
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "EUR",
+      "unit": "minute",
+      "input": 0.05,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-11",
+    "knowledge_cutoff": null,
+    "description": "Build a phone or web agent that listens and speaks with Fluid 1. If a caller asks to move an appointment, Fluid can ask your backend for available times and relay the answer in the same voice.",
+    "docs": "https://elbic.com/models/fluid-1/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "kugelaudio",
+      "model": "fluid-1",
+      "base_url": "wss://api.elbic.com",
+      "endpoints": {
+        "realtime": "WS /v1/live/sessions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "用 Fluid 1 构建能听会说的电话或网页智能体。如果来电者要求更改预约，Fluid 可以向你的后端查询可用时间，并用同一个声音转达答复。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Fluid 1 | Speech to speech | elbic by KugelAudio",
+      "url": "https://elbic.com/models/fluid-1/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | elbic Docs",
+      "url": "https://docs.elbic.com/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | elbic Docs",
+      "url": "https://docs.elbic.com/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | elbic by KugelAudio",
+      "url": "https://elbic.com/pricing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech to speech | elbic Docs",
+      "url": "https://docs.elbic.com/speech-to-speech/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech to Speech API | elbic Docs",
+      "url": "https://docs.elbic.com/speech-to-speech/api-reference",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Let KugelAudio run the back office | elbic Docs",
+      "url": "https://docs.elbic.com/speech-to-speech/back-office",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LiveKit Integration | elbic Docs",
+      "url": "https://docs.elbic.com/integrations/livekit",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Coming from OpenAI Live | elbic Docs",
+      "url": "https://docs.elbic.com/speech-to-speech/openai-compatibility",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

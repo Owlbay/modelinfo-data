@@ -1,0 +1,126 @@
+{
+  "id": "ossington-5",
+  "object": "model",
+  "created": 1786579200,
+  "owned_by": "augure",
+  "name": "Ossington 5",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 256000,
+    "input": null,
+    "output": 32768
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "document"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "none",
+      "minimal",
+      "low",
+      "medium",
+      "high"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "CAD",
+      "unit": "1M_tokens",
+      "input": 1.5,
+      "output": 3,
+      "cache_read": 0.6,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-08-13",
+    "knowledge_cutoff": null,
+    "description": "Our flagship reasoning model. Trained on Canadian law, tax, Quebec French, civic values, and graduate-level reasoning and code. Built for contract analysis, policy work, technical problems, and anything that needs careful thinking.",
+    "docs": "https://augureai.ca/models/ossington-5",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "augure",
+      "model": "ossington-5",
+      "base_url": "https://api.augureai.ca/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": "reasoning_effort"
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "我们的旗舰推理模型。基于加拿大法律、税务、魁北克法语、公民价值观，以及研究生水平的推理与代码训练而成。专为合同分析、政策工作、技术问题以及任何需要缜密思考的任务打造。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Ossington 5 | Augure",
+      "url": "https://augureai.ca/models/ossington-5",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models and lifecycle | Augure Docs",
+      "url": "https://augureai.ca/docs/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Augure API reference | Augure Docs",
+      "url": "https://augureai.ca/docs/api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI-compatible API hosted in Canada | Augure Docs",
+      "url": "https://augureai.ca/docs/openai-compatible",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Developer API（含价格） | Augure",
+      "url": "https://augureai.ca/developers",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Augure Docs",
+      "url": "https://augureai.ca/docs/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Use Augure with LlamaIndex（写明 256K 对应 context_window 256000） | Augure Docs",
+      "url": "https://augureai.ca/docs/integrations/llamaindex",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Use Augure with the Vercel AI SDK | Augure Docs",
+      "url": "https://augureai.ca/docs/integrations/vercel-ai-sdk",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

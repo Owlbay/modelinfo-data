@@ -7,7 +7,8 @@
   "category": "speech",
   "api": {
     "types": [
-      "audio"
+      "audio",
+      "realtime"
     ],
     "sdk": [
       "@ai-sdk/deepgram",
@@ -43,7 +44,7 @@
     "knowledge_cutoff": null,
     "description": "Deepgram Nova-2 speech-to-text model tuned for automotive audio (English).",
     "docs": "https://developers.deepgram.com/docs/models-languages-overview#nova-2",
-    "verified_at": "2026-10-11"
+    "verified_at": "2026-12-23"
   },
   "providers": [
     {
@@ -52,6 +53,15 @@
       "base_url": "https://api.deepgram.com",
       "endpoints": {
         "audio": "POST /v1/listen"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "deepgram",
+      "model": "nova-2-automotive",
+      "base_url": "wss://api.deepgram.com",
+      "endpoints": {
+        "realtime": "WS /v1/listen"
       },
       "reasoning_param": null
     }
@@ -71,12 +81,17 @@
     {
       "title": "Pricing | Deepgram",
       "url": "https://deepgram.com/pricing",
-      "retrieved_at": "2026-10-11"
+      "retrieved_at": "2026-12-23"
     },
     {
-      "title": "Live audio",
+      "title": "Pre-recorded audio | Deepgram Docs",
+      "url": "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Live audio | Deepgram Docs",
       "url": "https://developers.deepgram.com/reference/speech-to-text/listen-streaming",
-      "retrieved_at": "2026-12-22"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Speaker Diarization",

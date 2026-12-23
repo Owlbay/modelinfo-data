@@ -1,0 +1,82 @@
+{
+  "id": "mistral-nemo-minitron-8b-8k-instruct",
+  "object": "model",
+  "created": null,
+  "owned_by": "nvidia",
+  "name": "Mistral-NeMo-Minitron 8B 8K Instruct",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 8192,
+    "input": 8192,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Mistral-NeMo-Minitron-8B-Instruct is a model for generating responses for various text-generation tasks including roleplaying, retrieval augmented generation, and function calling. It is a fine-tuned version of nvidia/Mistral-NeMo-Minitron-8B-Base, which was pruned and distilled from Mistral-NeMo 12B using our LLM compression technique. The model was trained using a multi-stage SFT and preference-based alignment technique with NeMo Aligner. For details on the alignment technique, please refer to the Nemotron-4 340B Technical Report. The model supports a context length of 8,192 tokens.",
+    "docs": "https://build.nvidia.com/nvidia/mistral-nemo-minitron-8b-8k-instruct",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2025-07-24",
+      "source": "https://build.nvidia.com/nvidia/mistral-nemo-minitron-8b-8k-instruct"
+    }
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/mistral-nemo-minitron-8b-8k-instruct",
+      "base_url": "https://integrate.api.nvidia.com",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/mistral-nemo-minitron-8b-8k-instruct"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Mistral-NeMo-Minitron-8B-Instruct 是一款为各种文本生成任务生成回复的模型，这些任务包括角色扮演、检索增强生成和函数调用。它是 nvidia/Mistral-NeMo-Minitron-8B-Base 的微调版本，后者使用我们的 LLM 压缩技术从 Mistral-NeMo 12B 剪枝并蒸馏而来。该模型使用 NeMo Aligner，通过多阶段 SFT 和基于偏好的对齐技术进行训练。有关对齐技术的详细信息，请参阅 Nemotron-4 340B 技术报告。该模型支持 8,192 token 的上下文长度。"
+    }
+  },
+  "sources": [
+    {
+      "title": "mistral-nemo-minitron-8b-8k-instruct Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/mistral-nemo-minitron-8b-8k-instruct",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "mistral-nemo-minitron-8b-8k-instruct Model Card (Markdown) | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/mistral-nemo-minitron-8b-8k-instruct.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

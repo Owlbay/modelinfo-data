@@ -1,0 +1,118 @@
+{
+  "id": "vidu-s1",
+  "object": "model",
+  "created": 1783036800,
+  "owned_by": "shengshu",
+  "name": "Vidu S1",
+  "category": "video",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "output": [
+      "video",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.005,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "input": null,
+      "output": 0.03125,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "voice_cloning"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-07-03",
+    "knowledge_cutoff": null,
+    "description": "Rather than treating video generation as a one-time creation task, Vidu S1 is designed for continuous, real-time interaction. The model can listen, understand, and respond while video is being generated, enabling AI avatars to engage in natural conversations that evolve dynamically with user input.",
+    "docs": "https://www.genspi.com/en/vidu-s1/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "shengshu",
+      "model": "vidu-s1",
+      "base_url": "https://api.vidu.com",
+      "endpoints": {
+        "realtime": "POST /live/s_avatar/realtime"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Vidu S1 并不把视频生成视为一次性的创作任务，而是为持续的实时交互而设计。模型可以在视频生成过程中倾听、理解并回应，使 AI 数字人能够进行随用户输入动态变化的自然对话。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Vidu S1 | World-Leading Real-Time Interactive Model",
+      "url": "https://www.genspi.com/en/vidu-s1/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Shengshu Technology Releases Vidu S1（2026.07.03）",
+      "url": "https://www.genspi.com/en/news/vidu-s1-realtime-interactive-model/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Detailed Parameters（Vidu S2-Avatar Real-time Edition）· Vidu Live",
+      "url": "https://platform.vidu.com/vidu-stream/doc/s2-avatar/realtime/parameters",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Detailed Parameters（Vidu S2-Avatar Component Edition）· Vidu Live",
+      "url": "https://platform.vidu.com/vidu-stream/doc/s2-avatar/component/parameters",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Overall Introduction（Vidu S2-Avatar Real-time Edition）· Vidu Live",
+      "url": "https://platform.vidu.com/vidu-stream/doc/s2-avatar/realtime/introduction",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing · Vidu Live",
+      "url": "https://platform.vidu.com/vidu-stream/doc/s3-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "计费说明 · Vidu Live",
+      "url": "https://platform.vidu.cn/vidu-stream/doc/s3-pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

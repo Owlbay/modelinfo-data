@@ -1,0 +1,99 @@
+{
+  "id": "gemini-2.5-pro-tts",
+  "object": "model",
+  "created": 1759190400,
+  "owned_by": "google",
+  "name": "Gemini 2.5 Pro TTS",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "@google/genai",
+      "google-cloud-texttospeech"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": 8192,
+    "output": 16384
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 1,
+      "output": 20,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2025-09-30",
+    "knowledge_cutoff": null,
+    "description": "High control for structured workflows like podcast generation, audiobooks, customer support, and more",
+    "docs": "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts#gemini-2-5-pro-tts",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "vertex-ai",
+      "model": "gemini-2.5-pro-tts",
+      "base_url": "https://aiplatform.googleapis.com",
+      "endpoints": {
+        "audio": "POST /v1beta1/projects/{PROJECT_ID}/locations/global/publishers/google/models/gemini-2.5-pro-tts:generateContent"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "为播客生成、有声书、客户支持等结构化工作流提供高度可控性"
+    }
+  },
+  "sources": [
+    {
+      "title": "Gemini-TTS（Gemini 2.5 Pro TTS：gemini-2.5-pro-tts；Input 8,192，Output 16,384；Cloud Text-to-Speech API 与 Vertex AI API 均可调用）| Cloud Text-to-Speech",
+      "url": "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts#gemini-2-5-pro-tts",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text-to-Speech pricing | Google Cloud",
+      "url": "https://cloud.google.com/text-to-speech/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Cloud Text-to-Speech release notes",
+      "url": "https://docs.cloud.google.com/text-to-speech/docs/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Cloud Text-to-Speech client libraries（pip install --upgrade google-cloud-texttospeech）",
+      "url": "https://docs.cloud.google.com/text-to-speech/docs/libraries",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Get started with the Gemini platform（API_ENDPOINT https://aiplatform.googleapis.com；npm install @google/genai）| Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/start",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "id": "code-bison",
+  "object": "model",
+  "created": 1687996800,
+  "owned_by": "google",
+  "name": "Codey for Code Generation",
+  "category": "text",
+  "api": {
+    "types": [
+      "completions",
+      "batch"
+    ],
+    "sdk": [
+      "@google-cloud/aiplatform",
+      "google-cloud-aiplatform"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": 6144,
+    "output": 2048
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 0.25,
+      "output": 0.5,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "batch",
+    "fine_tuning"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2023-06-29",
+    "knowledge_cutoff": null,
+    "description": "Codey for Code Generation (code-bison) is the name of the model that supports code generation. It's a foundation model that generates code based on a natural language description. The type of content that Codey for Code Generation can create includes functions, web pages, and unit tests. Codey for Code Generation is supported by the code generation Codey APIs. Codey APIs are in the PaLM API family.",
+    "docs": "https://web.archive.org/web/20240901150133/https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/code-generation",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2025-04-09",
+      "source": "https://web.archive.org/web/20250120234238/https://cloud.google.com/vertex-ai/generative-ai/docs/legacy/legacy-models"
+    }
+  },
+  "providers": [
+    {
+      "id": "vertex-ai",
+      "model": "code-bison",
+      "base_url": "https://us-central1-aiplatform.googleapis.com",
+      "endpoints": {
+        "completions": "POST /v1/projects/{PROJECT_ID}/locations/us-central1/publishers/google/models/code-bison:predict"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "code-bison@002",
+    "code-bison@001"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Codey for Code Generation（code-bison）是支持代码生成的模型名称。它是一个基础模型，根据自然语言描述生成代码。Codey for Code Generation 可创建的内容类型包括函数、网页和单元测试。Codey for Code Generation 由代码生成 Codey API 提供支持。Codey API 属于 PaLM API 系列。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Code generation | Generative AI on Vertex AI（原网址 https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/code-generation）",
+      "url": "https://web.archive.org/web/20240901150133/https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/code-generation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Vertex AI release notes",
+      "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Pricing | Generative AI on Vertex AI（原网址 https://cloud.google.com/vertex-ai/generative-ai/pricing）",
+      "url": "https://web.archive.org/web/20240601112854/https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Code chat | Generative AI on Vertex AI（原网址 https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/code-chat）",
+      "url": "https://web.archive.org/web/20240928151354/https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/code-chat",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Model versions and lifecycle | Vertex AI（原网址 https://cloud.google.com/vertex-ai/docs/generative-ai/learn/model-versioning）",
+      "url": "https://web.archive.org/web/20230909141408/https://cloud.google.com/vertex-ai/docs/generative-ai/learn/model-versioning",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Legacy model information | Generative AI on Vertex AI（原网址 https://cloud.google.com/vertex-ai/generative-ai/docs/legacy/legacy-models）",
+      "url": "https://web.archive.org/web/20250120234238/https://cloud.google.com/vertex-ai/generative-ai/docs/legacy/legacy-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Model information | Generative AI on Vertex AI",
+      "url": "https://web.archive.org/web/20240310091608/https://cloud.google.com/vertex-ai/generative-ai/docs/learn/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "drex-max",
+  "object": "model",
+  "created": null,
+  "owned_by": "nace-ai",
+  "name": "Drex Max",
+  "category": "decision",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": [
+      "nace-sdk"
+    ]
+  },
+  "limits": {
+    "context": 262144,
+    "input": 262144,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.03,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "computer_use"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Today we are releasing Drex Max. It is our most capable decision model, and the first one that sees. You give it a screenshot, a screencast, a scanned document, a chart or a photo, along with a set of typed questions, and one forward pass returns a probability for every option you supplied. Drex Max is built to sit inside that loop and make each of those small decisions in milliseconds, at a fraction of what a frontier model costs.",
+    "docs": "https://www.nace.ai/blog/introducing-drex-max",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-11-08",
+      "replacement": [
+        "drex-max-v2"
+      ],
+      "source": "https://console.nace.ai/docs/drex/reference/models"
+    }
+  },
+  "providers": [
+    {
+      "id": "nace-ai",
+      "model": "drex-max",
+      "base_url": "https://console.nace.ai",
+      "endpoints": {
+        "systemone": "POST /v1/systemone"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "今天我们发布 Drex Max。它是我们能力最强的决策模型，也是第一个能“看”的模型。你给它一张屏幕截图、一段屏幕录像、一份扫描文档、一张图表或一张照片，并附上一组带类型的问题，一次前向传播就会为你提供的每个选项返回概率。Drex Max 专为置身于这一循环之中而构建，在数毫秒内做出其中的每一个小决策，而成本只是前沿模型的一小部分。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Introducing Drex Max, a multimodal decision model for computer use（Drex Max 的介绍，262K token 上下文窗口）",
+      "url": "https://www.nace.ai/blog/introducing-drex-max",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Drex Docs（模型 ID、发布日、价格、输入上限，以及已停用模型的停用日期与接替模型 drex-max-v2）",
+      "url": "https://console.nace.ai/docs/drex/reference/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "List models | Drex API Reference（各模型 ID 的 release_date 与停用日期）",
+      "url": "https://console.nace.ai/docs/drex/api-reference/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Drex Docs（存档 2026-11-02：drex-max $0.03、drex-max-v1.1 $0.03、drex-v1.5 $0.05，发布日与输入上限；原网址 https://console.nace.ai/docs/drex/reference/models）",
+      "url": "https://web.archive.org/web/20261102102341/https://console.nace.ai/docs/drex/reference/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Drex Max | Drex Docs（存档 2026-10-19：当时只有 Drex Max 能读取图像；原网址 https://console.nace.ai/docs/drex/guides/drex-max）",
+      "url": "https://web.archive.org/web/20261019182625/https://console.nace.ai/docs/drex/guides/drex-max",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Evaluate questions | Drex API Reference（POST /v1/systemone）",
+      "url": "https://console.nace.ai/docs/drex/api-reference/systemone",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK | Nace Docs（nace-sdk）",
+      "url": "https://console.nace.ai/docs/developer-tools/python",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Drex for browser use: every click is one decision | Nace.AI",
+      "url": "https://web.archive.org/web/20261112075037/https://www.nace.ai/drex/browser-use",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

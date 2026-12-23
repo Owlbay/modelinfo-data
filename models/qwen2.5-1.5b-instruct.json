@@ -1,0 +1,114 @@
+{
+  "id": "qwen2.5-1.5b-instruct",
+  "object": "model",
+  "created": 1726704000,
+  "owned_by": "alibaba",
+  "name": "Qwen2.5-1.5B-Instruct",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "dashscope",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 32768,
+    "input": 30720,
+    "output": 8192
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools",
+    "structured_output"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-09-19",
+    "knowledge_cutoff": null,
+    "description": "Qwen2.5是Qwen大型语言模型的最新系列。针对Qwen2.5，我们发布了一系列基础语言模型和指令调优语言模型，参数规模从5亿到720亿不等。Qwen2.5在Qwen2基础上进行了以下改进：\n在我们最新的大规模数据集上进行预训练，包含多达18万亿个Token。\n由于我们在这些领域的专业专家模型，模型的知识显著增多，编码和数学能力也大幅提高。\n在遵循指令、生成长文本（超过8K个标记）、理解结构化数据（例如表格）和生成结构化输出（尤其是JSON）方面有显著改进。对系统提示的多样性更具弹性，增强了聊天机器人的角色扮演实现和条件设置。\n支持超过29种语言，包括中文、英语、法语、西班牙语、葡萄牙语、德语、意大利语、俄语、日语、韩语、越南语、泰语、阿拉伯语等。",
+    "docs": "https://web.archive.org/web/20250405164059/https://help.aliyun.com/zh/model-studio/models",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-04-13",
+      "shutdown_date": "2026-05-13",
+      "replacement": [
+        "Qwen3.6 系列最新模型"
+      ],
+      "source": "https://www.aliyun.com/notice/118178"
+    }
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "qwen2.5-1.5b-instruct",
+      "base_url": "https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com",
+      "endpoints": {
+        "chat": "POST /compatible-mode/v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Qwen2.5 is the latest series of Qwen large language models. For Qwen2.5, we have released a range of base language models and instruction-tuned language models, with parameter sizes ranging from 500 million to 72 billion. Qwen2.5 brings the following improvements over Qwen2:\nPre-trained on our latest large-scale dataset, containing up to 18 trillion tokens.\nThanks to our specialized expert models in these domains, the model's knowledge has increased significantly, and its coding and math capabilities have greatly improved.\nSignificant improvements in following instructions, generating long text (over 8K tokens), understanding structured data (such as tables), and generating structured output (especially JSON). More resilient to the diversity of system prompts, enhancing role-play implementation and condition setting for chatbots.\nSupports more than 29 languages, including Chinese, English, French, Spanish, Portuguese, German, Italian, Russian, Japanese, Korean, Vietnamese, Thai, and Arabic."
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：模型列表_大模型服务平台百炼(Model Studio)-阿里云帮助中心（原网址 https://help.aliyun.com/zh/model-studio/models）",
+      "url": "https://web.archive.org/web/20250405164059/https://help.aliyun.com/zh/model-studio/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Models | Alibaba Cloud Model Studio（原网址 https://www.alibabacloud.com/help/en/model-studio/models）",
+      "url": "https://web.archive.org/web/20250908201053/https://www.alibabacloud.com/help/en/model-studio/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "文本生成与视觉理解 - 千问AI平台（Qwen2.5 开源模型能力表）",
+      "url": "https://platform.qianwenai.com/docs/developer-guides/getting-started/text-generation-models.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI兼容-Chat（支持的模型：Qwen 大语言模型商业版、开源版）-大模型服务平台百炼-阿里云帮助中心",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-api-via-openai-chat-completions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Qwen2.5: A Party of Foundation Models! | Qwen",
+      "url": "https://qwenlm.github.io/blog/qwen2.5/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "【大模型服务平台百炼】部分历史快照模型下线通知-阿里云官网公告",
+      "url": "https://www.aliyun.com/notice/118178",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "部分历史快照模型下线通知 - 千问AI平台（含推荐替换方案）",
+      "url": "https://platform.qianwenai.com/docs/changelog/model-deprecations/legacy-snapshot-models.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型下线机制说明-大模型服务平台百炼-阿里云",
+      "url": "https://help.aliyun.com/zh/model-studio/model-depreciation",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

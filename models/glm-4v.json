@@ -1,0 +1,126 @@
+{
+  "id": "glm-4v",
+  "object": "model",
+  "created": null,
+  "owned_by": "zhipu",
+  "name": "GLM-4V",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "chat",
+      "batch"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "@ai-sdk/zai",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 8192,
+    "input": null,
+    "output": 1024
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 50,
+      "output": 50,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "batch",
+    "fine_tuning"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "GLM-4V 在不牺牲任何NLP任务性能的情况下，实现了视觉语言特征的深度融合；支持视觉问答、图像字幕、视觉定位、复杂目标检测等各类图像/视频理解任务。",
+    "docs": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=143",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "zhipu",
+      "model": "glm-4v",
+      "base_url": "https://open.bigmodel.cn/api/paas/v4",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "batch": "POST /batches"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "GLM-4V achieves deep fusion of visual and language features without sacrificing performance on any NLP task; it supports various image/video understanding tasks such as visual question answering, image captioning, visual grounding and complex object detection."
+    }
+  },
+  "sources": [
+    {
+      "title": "GLM-4V系列 接口文档 | 智谱旧版文档（文档站数据接口）",
+      "url": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=143",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "产品定价 | 智谱AI开放平台（2025-06-02 存档，原网址 https://open.bigmodel.cn/pricing）",
+      "url": "https://web.archive.org/web/20250602234601/https://open.bigmodel.cn/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "产品定价页的内容脚本（2025-06-02 存档，含价格、上下文与预计下线时间，原网址 https://open.bigmodel.cn/js/app.86a8b001.js）",
+      "url": "https://web.archive.org/web/20250602234601js_/https://open.bigmodel.cn/js/app.86a8b001.js",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "智谱AI开放平台网站内容脚本（2024-08-24 存档，含 glm-4v 接口参数，最大输出 1024，原网址 https://open.bigmodel.cn/js/app.d4288431.js）",
+      "url": "https://web.archive.org/web/20240824071207js_/https://open.bigmodel.cn/js/app.d4288431.js",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GLM-4V（GLM-4V 只支持图片理解） | 智谱旧版文档（文档站数据接口）",
+      "url": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=28",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Batch API | 智谱旧版文档（文档站数据接口）",
+      "url": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=45",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Batch（创建任务接口） | 智谱旧版文档（文档站数据接口）",
+      "url": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=120",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型概览 | 智谱AI开放文档（现已不列 GLM-4V）",
+      "url": "https://docs.bigmodel.cn/cn/guide/start/model-overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型微调 | 智谱旧版文档",
+      "url": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=100",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

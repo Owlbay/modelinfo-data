@@ -1,0 +1,111 @@
+{
+  "id": "moss-image-sft-1.0",
+  "object": "model",
+  "created": 1792108800,
+  "owned_by": "mosi",
+  "name": "MOSS-Image-SFT-1.0",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "image",
+      "input": null,
+      "output": 0.2,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-16",
+    "knowledge_cutoff": null,
+    "description": "MOSS-Image-SFT-1.0 是 MOSS-Image-Base-1.0 的 SFT（监督微调）版本，使用相同的图像生成接口与参数，支持长文本和文字渲染，也可同一次请求内先增强提示词再生成图片。",
+    "docs": "https://platform.moss.cn/docs/models/moss-image-sft-1.0",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "mosi",
+      "model": "moss-image-sft-1.0",
+      "base_url": "https://api.mosi.cn",
+      "endpoints": {
+        "images": "POST /v1/images/generations"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "moss-image-sft-1.0-2026-10-09"
+  ],
+  "translations": {
+    "en": {
+      "description": "MOSS-Image-SFT-1.0 is the SFT (supervised fine-tuned) version of MOSS-Image-Base-1.0. It uses the same image generation endpoint and parameters, supports long text and text rendering, and can also enhance the prompt first and then generate the image within the same request."
+    }
+  },
+  "sources": [
+    {
+      "title": "MOSS-Image-SFT-1.0 - MOSS API",
+      "url": "https://platform.moss.cn/docs/models/moss-image-sft-1.0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "MOSS-Image-SFT-1.0 - MOSS API (English)",
+      "url": "https://platform.moss.cn/en/docs/models/moss-image-sft-1.0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "文生图 - MOSS API",
+      "url": "https://platform.moss.cn/docs/reference/images-generations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "价格 - MOSS API",
+      "url": "https://platform.moss.cn/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型 - MOSS API",
+      "url": "https://platform.moss.cn/docs/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API 概览 - MOSS API",
+      "url": "https://platform.moss.cn/docs/reference",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "MOSS-Image：支持长文本渲染和布局控制的开源文生图模型",
+      "url": "https://www.moss.cn/models/moss-image",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模思智能携手平头哥，基于真武 AI 芯片完成 MOSS-Image 从零预训练 - 模思智能",
+      "url": "https://www.moss.cn/news/moss-image-pretraining-t-head-zhenwu",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

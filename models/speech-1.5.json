@@ -1,0 +1,113 @@
+{
+  "id": "speech-1.5",
+  "object": "model",
+  "created": null,
+  "owned_by": "fishaudio",
+  "name": "Fish Speech v1.5",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "fish-audio-sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_bytes",
+      "input": 15,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "voice_cloning"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Fish Speech 1.5 - Earlier generation model\nReliable performance\nLimited to basic emotions\nLower resource requirements",
+    "docs": "https://web.archive.org/web/20251213173158/https://docs.fish.audio/developer-guide/models-pricing/models-overview",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-02-28",
+      "source": "https://docs.fish.audio/developer-guide/models-pricing/deprecations"
+    }
+  },
+  "providers": [
+    {
+      "id": "fishaudio",
+      "model": "speech-1.5",
+      "base_url": "https://api.fish.audio",
+      "endpoints": {
+        "audio": "POST /v1/tts"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Fish Speech 1.5 - 更早一代模型\n性能可靠\n仅限基础情感\n资源需求较低"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models Overview（Legacy Models：speech-1.5；2025-12-13 存档，原网址 https://docs.fish.audio/developer-guide/models-pricing/models-overview）| Fish Audio",
+      "url": "https://web.archive.org/web/20251213173158/https://docs.fish.audio/developer-guide/models-pricing/models-overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations（speech-1.5 deprecated on February 28, 2026）| Fish Audio Docs",
+      "url": "https://docs.fish.audio/developer-guide/models-pricing/deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog（March 10, 2026：speech-1.5 与 speech-1.6 deprecated and re-routed；fish-audio-sdk）| Fish Audio Docs",
+      "url": "https://docs.fish.audio/developer-guide/getting-started/changelog.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing & Rate Limits（speech-1.5 $15.00 / M UTF-8 bytes；2025-12-16 存档）| Fish Audio",
+      "url": "https://web.archive.org/web/20251216091522/https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text to Speech（POST /v1/tts，model 取值 speech-1.5、speech-1.6；2025-05-19 存档）| Fish Audio",
+      "url": "https://web.archive.org/web/20250519022117/https://docs.fish.audio/text-to-speech/text-to-speech",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text to Speech (WebSocket)（实时流式合成，model 取值 speech-1.5、speech-1.6；2025-06-13 存档）| Fish Audio",
+      "url": "https://web.archive.org/web/20250613183138/https://docs.fish.audio/text-to-speech/text-to-speech-ws",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text to Speech（model 可选 s1、speech-1.6、speech-1.5；2026-01-16 存档）| Fish Audio",
+      "url": "https://web.archive.org/web/20260116143129/https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

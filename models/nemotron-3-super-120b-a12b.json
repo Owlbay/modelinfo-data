@@ -43,12 +43,12 @@
     "streaming"
   ],
   "info": {
-    "status": "retired",
+    "status": "deprecated",
     "release_date": "2026-03-11",
     "knowledge_cutoff": "2025-06",
     "description": "Nemotron-3-Super-120B-A12B-BF16 is a large language model (LLM) trained by NVIDIA, designed to deliver strong agentic, reasoning, and conversational capabilities. It is optimized for collaborative agents and high-volume workloads such as IT ticket automation. Like other models in the family, it responds to user queries and tasks by first generating a reasoning trace and then concluding with a final response. The model's reasoning capabilities can be configured through a flag in the chat template.\nThe model employs a hybrid Latent Mixture-of-Experts (LatentMoE) architecture, utilizing interleaved Mamba-2 and MoE layers, along with select Attention layers. Distinct from the Nano model, the Super model incorporates Multi-Token Prediction (MTP) layers for faster text generation and improved quality, and it is trained using NVFP4 quantization to maximize compute efficiency. The model has 12B active parameters and 120B parameters in total.",
     "docs": "https://build.nvidia.com/nvidia/nemotron-3-super-120b-a12b",
-    "verified_at": "2026-12-22",
+    "verified_at": "2026-12-23",
     "lifecycle": {
       "shutdown_date": "2026-10-19",
       "source": "https://build.nvidia.com/nvidia/nemotron-3-super-120b-a12b"
@@ -133,6 +133,11 @@
       "title": "Create chat completion (nvidia/nemotron-3-super-120b-a12b) | NVIDIA NIM API Reference",
       "url": "https://docs.api.nvidia.com/nim/reference/nvidia-nemotron-3-super-120b-a12b-infer",
       "retrieved_at": "2026-11-05"
+    },
+    {
+      "title": "NVIDIA Nemotron 3 Super 120B - Amazon Bedrock",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-nvidia-nemotron-super-3-120b.html",
+      "retrieved_at": "2026-12-23"
     }
   ]
 }

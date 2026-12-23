@@ -1,0 +1,102 @@
+{
+  "id": "mist-qg-1.5b",
+  "object": "model",
+  "created": 1784160000,
+  "owned_by": "olaverse",
+  "name": "mist-qg-1.5b",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat",
+      "generate"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-07-16",
+    "knowledge_cutoff": null,
+    "description": "mist-qg-1.5b reads a passage and writes the search queries it answers. Run a corpus through it to get (query, passage) pairs for fine-tuning retrievers and rerankers, or a test set that checks your search finds the right passage. It also builds FAQs and quizzes. Ready in 17 languages, with 8 African languages in beta.",
+    "docs": "https://www.olaverselab.com/mist-qg-1.5b",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "mist-qg-1.1"
+      ],
+      "source": "https://docs.olaverselab.com/api/questions/"
+    }
+  },
+  "providers": [
+    {
+      "id": "olaverse",
+      "model": "mist-qg-1.5b",
+      "base_url": "https://api.olaverselab.com",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "generate": "POST /v1/questions/generate"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "olaverse/mist-qg-1.5b"
+  ],
+  "translations": {
+    "zh": {
+      "description": "mist-qg-1.5b 阅读一段文字，并写出这段文字能回答的搜索查询。用它处理一个语料库，即可得到用于微调检索模型和重排模型的（查询，段落）对，或得到一个检验搜索能否找到正确段落的测试集。它还可以生成常见问题解答和测验。17 种语言已可用，另有 8 种非洲语言处于测试阶段。"
+    }
+  },
+  "sources": [
+    {
+      "title": "mist-qg-1.5b, Question generation | Olaverse Lab",
+      "url": "https://www.olaverselab.com/mist-qg-1.5b",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Question generation | Olaverse Lab Docs（mist-qg-1.5b 为该端点上一代模型，请求改由 MIST-QG-1.1 应答）",
+      "url": "https://docs.olaverselab.com/api/questions/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model catalog | Olaverse Lab Docs（mist-qg-1.1 替代 mist-qg-1.5b）",
+      "url": "https://docs.olaverselab.com/reference/models/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Olaverse API agent skill（端点表仍列 mist-qg-1.5b；问题生成模型可用 /v1/chat/completions）",
+      "url": "https://docs.olaverselab.com/.well-known/agent-skills/olaverse-api/SKILL.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Inference API | Olaverse Lab Docs（base URL、端点；模型 ID 也可写作 olaverse/<name>）",
+      "url": "https://docs.olaverselab.com/api/overview/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "One Passage In, Real Questions Out: Introducing mist-qg-1.5b（2026-07-16）| Olaverse Lab",
+      "url": "https://www.olaverselab.com/blog/one-passage-in-real-questions-out-introducing-mist-qg-1-5b",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

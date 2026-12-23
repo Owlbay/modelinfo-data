@@ -1,0 +1,81 @@
+{
+  "id": "boli-v5",
+  "object": "model",
+  "created": null,
+  "owned_by": "camb-ai",
+  "name": "boli-v5",
+  "category": "speech",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "@camb-ai/sdk",
+      "camb-sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming",
+    "timestamps"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Stream raw audio to CAMB over a single WebSocket and receive cumulative interim transcripts, word-level timing, and typed events.",
+    "docs": "https://docs.camb.ai/api-reference/websockets/listen",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "camb-ai",
+      "model": "boli-v5",
+      "base_url": "wss://realtime.camb.ai",
+      "endpoints": {
+        "realtime": "WS /streaming-transcription/listen"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "通过单个 WebSocket 将原始音频流式传输到 CAMB，并接收累积的中间转写结果、词级时间信息和类型化事件。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Live Transcription (Websocket) - CAMB.AI",
+      "url": "https://docs.camb.ai/api-reference/websockets/listen",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Live Transcription - CAMB.AI",
+      "url": "https://docs.camb.ai/tutorials/live-transcription-with-sdk",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | CAMB.AI（按积分套餐计费，无固定单价）",
+      "url": "https://www.camb.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

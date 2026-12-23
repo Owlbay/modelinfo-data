@@ -1,0 +1,89 @@
+{
+  "id": "topaz-slhq-1",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Starlight HQ",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Starlight HQ is a high quality enhancement model designed for modern, high resolution video sources. It delivers a strong balance of detail and sharpness while preserving the visual intent of the original footage.\nUnlike restoration focused models such as Starlight Mini, HQ is optimized for clean progressive video and larger source resolutions. It supports inputs from 480p through 4K and can render native 4K outputs, making it well suited for digital camera footage and high resolution finishing.\nStarlight HQ can run locally in Topaz Video or in the cloud via API. For local processing, the model uses a larger architecture that prioritizes visual fidelity over speed and requires an NVIDIA GPU with at least 10GB of VRAM, with 12GB or more recommended.",
+    "docs": "https://developer.topazlabs.com/video-models/upscaling-and-enhancement/generative/starlight-hq",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-10-29",
+      "replacement": [
+        "topaz-sl-2.7"
+      ],
+      "source": "https://developer.topazlabs.com/resources/model-deprecations"
+    }
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "slhq-1",
+      "base_url": "https://api.topazlabs.com",
+      "endpoints": {
+        "video": "POST /video/"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "slhq-1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Starlight HQ 是一款高质量增强模型，专为现代高分辨率视频源设计。它在细节与锐度之间取得出色平衡，同时保留原始素材的视觉意图。\n与 Starlight Mini 等侧重修复的模型不同，HQ 针对干净的逐行扫描视频和更大的源分辨率进行了优化。它支持 480p 至 4K 的输入，并可渲染原生 4K 输出，因此非常适合数码相机素材和高分辨率成片制作。\nStarlight HQ 可以在 Topaz Video 中本地运行，也可以通过 API 在云端运行。进行本地处理时，该模型使用更大的架构，优先考虑视觉保真度而非速度，需要至少配备 10GB 显存的 NVIDIA GPU，建议 12GB 或以上。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Starlight HQ | Developer Documentation",
+      "url": "https://developer.topazlabs.com/video-models/upscaling-and-enhancement/generative/starlight-hq",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "id": "veed-reframe",
+  "object": "model",
+  "created": 1796169600,
+  "owned_by": "veed",
+  "name": "VEED Reframe",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": [
+      "veed",
+      "@veedstudio/sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "input": 0.5,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-02",
+    "knowledge_cutoff": null,
+    "description": "Turn a landscape video into a vertical 9:16 video that follows the action shot by shot, with optional captions.\n\nMost professional video is shot in 16:9, and most of it is watched in 9:16.\n\nVEED Reframe takes a landscape video of up to 10 minutes and returns a vertical 9:16 MP4. Shot by shot, it follows the speaker, tracks a moving subject, fits a wide view or stacks two panels. Captions can be burned in. It costs $0.50 per minute.",
+    "docs": "https://api.veed.io/models/reframe",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "veed",
+      "model": "reframe",
+      "base_url": "https://api.veed.io/v1",
+      "endpoints": {
+        "video": "POST /reframe"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "将横屏视频变成 9:16 竖屏视频，逐镜头跟随画面动作，并可选配字幕。\n\n大多数专业视频以 16:9 拍摄，而其中大部分以 9:16 观看。\n\nVEED Reframe 接收最长 10 分钟的横屏视频，返回 9:16 的竖屏 MP4。它逐镜头跟随说话者、追踪移动的主体、适配宽画面或堆叠两个画面。字幕可以烧录进画面。费用为每分钟 0.50 美元。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Reframe API · VEED API",
+      "url": "https://api.veed.io/models/reframe",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "POST /v1/reframe · VEED API",
+      "url": "https://api.veed.io/docs/api/post-v1-reframe",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing · VEED API",
+      "url": "https://api.veed.io/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "VEED Reframe is now live on the VEED API",
+      "url": "https://www.veed.io/newsroom/veed-reframe-is-now-live",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Getting started with the Python SDK · VEED API",
+      "url": "https://api.veed.io/docs/guides/getting-started-python",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Getting started with the Node SDK · VEED API",
+      "url": "https://api.veed.io/docs/guides/getting-started-node",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

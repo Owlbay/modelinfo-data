@@ -1,0 +1,124 @@
+{
+  "id": "tripo-rig-v3.0-20260909",
+  "object": "model",
+  "created": null,
+  "owned_by": "tripo",
+  "name": "Tripo Rigging v3.0",
+  "category": "3d",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": [
+      "@vastai/tripo-sdk",
+      "tripo3d"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "3d"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 0.25,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 1.75,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Automatically add a skeleton rig to a 3D model (up to 100,000 faces, 150 MB) with one API call. Supports 7 creature types with accurate joint placement and weight painting, preparing static meshes for instant animation; v3.0, recommended for humanoids, rigs them faster and better and adds an others type for any other skeleton. Run a free Rig Check first to verify model compatibility and get the recommended rig type before submitting the task.\n- Biped, quadruped, hexapod, octopod, avian, serpentine, aquatic; others with v3.0\n- Tripo or Mixamo bone naming; v3.0 adds ActorCore, Unity, Unreal and VRM\n- Exports to rigged GLB or FBX",
+    "docs": "https://developers.tripo3d.ai/en/models/rig",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tripo",
+      "model": "v3.0-20260909",
+      "base_url": "https://openapi.tripo3d.ai/v3",
+      "endpoints": {
+        "3d": "POST /animations/rig"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "tripo",
+      "model": "v3.0-20260909",
+      "base_url": "https://openapi.tripo3d.com/v3",
+      "endpoints": {
+        "3d": "POST /animations/rig"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "一次 API 调用即可为 3D 模型（最多 100,000 面、150 MB）自动添加骨骼绑定。支持 7 种生物类型，关节定位与权重绘制准确，让静态网格可立即用于动画；推荐用于人形的 v3.0 绑定人形更快更好，并新增 others 类型以适配任何其他骨架。提交任务前，请先运行免费的 Rig Check 验证模型兼容性并获取推荐的绑骨类型。\n- 双足、四足、六足、八足、鸟类、蛇形、水生；v3.0 另有 others\n- Tripo 或 Mixamo 骨骼命名；v3.0 新增 ActorCore、Unity、Unreal 和 VRM\n- 导出为已绑骨的 GLB 或 FBX"
+    }
+  },
+  "sources": [
+    {
+      "title": "Tripo Rigging — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/models/rig",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Auto Rig — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/animations-rig",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing — Tripo Developers（国际站：Auto Rig $0.25/次）",
+      "url": "https://developers.tripo3d.ai/en/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing — Tripo Developers（中国站：Auto Rig ¥1.75/次）",
+      "url": "https://developers.tripo3d.com/en/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SDK Integration — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/sdk",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introduction — Tripo Developers（中国站，Base URL https://openapi.tripo3d.com/v3）",
+      "url": "https://developers.tripo3d.com/en/docs/introduction",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

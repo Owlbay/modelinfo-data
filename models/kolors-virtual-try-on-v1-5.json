@@ -1,0 +1,97 @@
+{
+  "id": "kolors-virtual-try-on-v1-5",
+  "object": "model",
+  "created": 1735516800,
+  "owned_by": "kuaishou",
+  "name": "Kolors Virtual Try-On V1.5",
+  "category": "image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.07,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-12-30",
+    "knowledge_cutoff": null,
+    "description": "V1.5 model is a comprehensive upgrade of V1.0 model\nV1.5 model supports single clothing (upper, lower, and dress dress) try-on, as well as \"upper + lower\" combination try-on",
+    "docs": "https://kling.ai/document-api/updates/api",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-09-15",
+      "replacement": [
+        "kling-image-3.0",
+        "kling-image-3.0-omni"
+      ],
+      "source": "https://s15-kling.klingai.com/kos/s101/nlav112918/api-doc/assets/en-BHaeXlti.js"
+    }
+  },
+  "providers": [
+    {
+      "id": "kling",
+      "model": "kolors-virtual-try-on-v1-5",
+      "base_url": "https://api-singapore.klingai.com",
+      "endpoints": {
+        "images": "POST /v1/images/kolors-virtual-try-on"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "V1.5 模型是 V1.0 模型的全面升级\nV1.5 模型支持单件服装（上装、下装和连体装）试穿，也支持“上装 + 下装”组合试穿"
+    }
+  },
+  "sources": [
+    {
+      "title": "API Updates | Kling API Docs",
+      "url": "https://kling.ai/document-api/updates/api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Kling API 接口定义：Virtual Try-On（含 model_name 取值与接口路径）",
+      "url": "https://s15-kling.klingai.com/kos/s101/nlav112918/api-doc/assets/api-Ch74TyGA.js",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Kling API Docs: image/virtual-try-on（下线说明）",
+      "url": "https://s15-kling.klingai.com/kos/s101/nlav112918/api-doc/assets/en-BHaeXlti.js",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档 Kling AI API Pricing（Virtual Try-On API：$0.07 / image）",
+      "url": "https://web.archive.org/web/20260315122449/https://klingai.com/global/dev/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

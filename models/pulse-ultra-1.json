@@ -1,0 +1,93 @@
+{
+  "id": "pulse-ultra-1",
+  "object": "model",
+  "created": null,
+  "owned_by": "pulse",
+  "name": "Pulse Ultra 1",
+  "category": "ocr",
+  "api": {
+    "types": [
+      "ocr",
+      "batch"
+    ],
+    "sdk": [
+      "pulse-python-sdk",
+      "pulse-ts-sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image",
+      "document"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "batch"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "pulse-ultra-1 keeps the request on the previous-generation engine; its responses carry average_word_confidence instead of confidence and no reading_order.",
+    "docs": "https://docs.runpulse.com/api-reference/endpoint/extract",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pulse",
+      "model": "pulse-ultra-1",
+      "base_url": "https://api.runpulse.com",
+      "endpoints": {
+        "ocr": "POST /extract",
+        "batch": "POST /batch/extract"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "pulse-ultra-1 让请求继续使用上一代引擎；其响应携带 average_word_confidence 而不是 confidence，并且没有 reading_order。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Extract File - Pulse API（model 参数说明）",
+      "url": "https://docs.runpulse.com/api-reference/endpoint/extract",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Extract File - Pulse API v1（model 枚举：pulse-ultra-1）",
+      "url": "https://docs.runpulse.com/v1/api-reference/endpoint/extract",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Batch Processing - Pulse API v1（extract_options 转发给每次 /extract 调用）",
+      "url": "https://docs.runpulse.com/v1/api-reference/endpoint/batch-overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Supported File Types - Pulse API v1",
+      "url": "https://docs.runpulse.com/v1/api-reference/supported-file-types",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SDKs - Pulse API v1",
+      "url": "https://docs.runpulse.com/v1/api-reference/sdks",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

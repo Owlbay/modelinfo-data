@@ -1,0 +1,114 @@
+{
+  "id": "rev-fusion",
+  "object": "model",
+  "created": 1736121600,
+  "owned_by": "rev",
+  "name": "Whisper Fusion",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "input": 0.005,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "diarization",
+    "timestamps"
+  ],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2025-01-06",
+    "knowledge_cutoff": null,
+    "description": "Added Whisper Fusion transcriber support that has better support for rare words. See Submit Transcription Job for more details",
+    "docs": "https://docs.rev.ai/api/asynchronous/changelogs/2025-01-06-whisper-fusion",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-08-20",
+      "replacement": [
+        "rev-machine"
+      ],
+      "source": "https://docs.rev.ai/api/asynchronous/changelogs/2026-08-20-fusion-deprecation"
+    }
+  },
+  "providers": [
+    {
+      "id": "rev",
+      "model": "fusion",
+      "base_url": "https://api.rev.ai/speechtotext/v1",
+      "endpoints": {
+        "audio": "POST /jobs"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "新增 Whisper Fusion 转写器支持，对罕见词的支持更好。 更多详情请参阅 Submit Transcription Job"
+    }
+  },
+  "sources": [
+    {
+      "title": "Whisper Fusion | Rev AI Changelog",
+      "url": "https://docs.rev.ai/api/asynchronous/changelogs/2025-01-06-whisper-fusion",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "2026-08-20 fusion deprecation | Rev AI Changelog",
+      "url": "https://docs.rev.ai/api/asynchronous/changelogs/2026-08-20-fusion-deprecation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Asynchronous Speech-to-Text API Changelog | Rev AI Documentation",
+      "url": "https://docs.rev.ai/api/asynchronous/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog（全部产品，Whisper Fusion 条目日期 2025-01-06）| Rev AI Documentation",
+      "url": "https://docs.rev.ai/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Asynchronous Speech-to-Text API Overview | Rev AI Documentation",
+      "url": "https://docs.rev.ai/api/asynchronous",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Rev AI（存档 2026-07-12，原网址 https://www.rev.ai/pricing）",
+      "url": "https://web.archive.org/web/20260712124924/https://www.rev.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Features",
+      "url": "https://docs.rev.ai/api/features",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

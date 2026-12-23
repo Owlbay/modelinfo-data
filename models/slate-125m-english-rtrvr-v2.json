@@ -1,0 +1,123 @@
+{
+  "id": "slate-125m-english-rtrvr-v2",
+  "object": "model",
+  "created": 1723680000,
+  "owned_by": "ibm",
+  "name": "slate-125m-english-rtrvr-v2",
+  "category": "embedding",
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": [
+      "@ibm-cloud/watsonx-ai",
+      "ibm-watsonx-ai"
+    ]
+  },
+  "limits": {
+    "context": 512,
+    "input": 512,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.106,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2024-08-15",
+    "knowledge_cutoff": null,
+    "description": "The slate.125m.english.rtrvr model is a standard sentence transformers model based on bi-encoders. The model produces an embedding for a given input e.g. query, passage, document etc. At a high level, our model is trained to maximize the cosine similarity between two input pieces of text e.g. text A (query text) and text B (passage text), which result in the sentence embeddings q and p. These sentence embeddings can then be compared using cosine similarity.",
+    "docs": "https://dataplatform.cloud.ibm.com/docs/api/content/wsj/analyze-data/fm-slate-125m-english-rtrvr-v2-model-card.html?context=wx",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-05-08",
+      "shutdown_date": "2027-01-12",
+      "replacement": [
+        "granite-embedding-278m-multilingual",
+        "multilingual-e5-large"
+      ],
+      "source": "https://dataplatform.cloud.ibm.com/docs/api/content/wsj/analyze-data/fm-model-lifecycle.html?context=wx"
+    }
+  },
+  "providers": [
+    {
+      "id": "ibm",
+      "model": "ibm/slate-125m-english-rtrvr-v2",
+      "base_url": "https://us-south.ml.cloud.ibm.com",
+      "endpoints": {
+        "embeddings": "POST /ml/v1/text/embeddings"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "ibm/slate-125m-english-rtrvr-v2"
+  ],
+  "translations": {
+    "zh": {
+      "description": "slate.125m.english.rtrvr 模型是基于双编码器的标准 sentence transformers 模型。该模型为给定输入（如查询、段落、文档等）生成嵌入向量。概括来说，我们训练该模型，使两段输入文本（如文本 A（查询文本）与文本 B（段落文本））之间的余弦相似度最大化，得到句子嵌入 q 和 p。随后可以用余弦相似度比较这些句子嵌入。"
+    }
+  },
+  "sources": [
+    {
+      "title": "IBM slate-125m-english-rtrvr-v2 model card",
+      "url": "https://dataplatform.cloud.ibm.com/docs/api/content/wsj/analyze-data/fm-slate-125m-english-rtrvr-v2-model-card.html?context=wx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Supported encoder foundation models in watsonx.ai",
+      "url": "https://dataplatform.cloud.ibm.com/docs/api/content/wsj/analyze-data/fm-models-embed.html?context=wx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Foundation model lifecycle | IBM watsonx",
+      "url": "https://dataplatform.cloud.ibm.com/docs/api/content/wsj/analyze-data/fm-model-lifecycle.html?context=wx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "watsonx.ai pricing | IBM",
+      "url": "https://www.ibm.com/products/watsonx-ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Generate text embeddings programmatically",
+      "url": "https://dataplatform.cloud.ibm.com/docs/api/content/wsj/analyze-data/fm-api-embed.html?context=wx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "What's new in IBM watsonx",
+      "url": "https://dataplatform.cloud.ibm.com/docs/api/content/wsj/getting-started/whats-new-wx.html?context=wx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：What's new in IBM watsonx（原网址 https://dataplatform.cloud.ibm.com/docs/content/wsj/getting-started/whats-new-wx.html?context=wx）",
+      "url": "https://web.archive.org/web/20241205074519/https://dataplatform.cloud.ibm.com/docs/content/wsj/getting-started/whats-new-wx.html?context=wx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "watsonx.ai foundation_model_specs（IBM 官方公开接口）",
+      "url": "https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2024-05-01&limit=200",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

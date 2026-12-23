@@ -1,0 +1,88 @@
+{
+  "id": "molmim",
+  "object": "model",
+  "created": 1710720000,
+  "owned_by": "nvidia",
+  "name": "MolMIM",
+  "category": "decision",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": 512,
+    "output": 128
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text",
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2024-03-18",
+    "knowledge_cutoff": null,
+    "description": "MolMIM generates a random sample of new molecules in SMILES format by sampling from the latent space around the point corresponding to the given seed molecule. MolMIM performs optimization with the CMA-ES algorithmin the model’s latent space and sample molecules with improved values of the desired scoring function.\n\nMolMIM is a latent variable model developed by NVIDIA that is trained in an unsupervised manner over a large-scale dataset of molecules in the form of SMILES strings. MolMIM utilizes transformer architecture to learn an informative fixed-size latent space using Mutual Information Machine (MIM) learning. MIM is a learning framework for a latent variable model which promotes informative and clustered latent codes. MolMIM can be used for sampling novel molecules from the model’s latent space.",
+    "docs": "https://build.nvidia.com/nvidia/molmim-generate",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/molmim",
+      "base_url": "https://health.api.nvidia.com",
+      "endpoints": {
+        "generate": "POST /v1/biology/nvidia/molmim/generate"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/molmim"
+  ],
+  "translations": {
+    "zh": {
+      "description": "MolMIM 通过在给定种子分子所对应的点周围的潜在空间中采样，生成 SMILES 格式的新分子随机样本。MolMIM 使用 CMA-ES 算法在模型的潜在空间中进行优化，并采样出所需评分函数取值得到改善的分子。\n\nMolMIM 是 NVIDIA 开发的一款潜变量模型，在以 SMILES 字符串形式表示的大规模分子数据集上以无监督方式训练。MolMIM 采用 Transformer 架构，通过互信息机（Mutual Information Machine，MIM）学习获得信息丰富的固定大小潜在空间。MIM 是一种潜变量模型的学习框架，可促成信息丰富且聚类的潜在编码。MolMIM 可用于从模型的潜在空间中采样新颖分子。"
+    }
+  },
+  "sources": [
+    {
+      "title": "molmim Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/molmim-generate",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Reference | molmim Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/molmim-generate/apireference",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "nvidia / molmim | NVIDIA NIM API Reference",
+      "url": "https://docs.api.nvidia.com/nim/reference/nvidia-molmim",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Perform molecule generation | NVIDIA NIM API Reference",
+      "url": "https://docs.api.nvidia.com/nim/reference/nvidia-molmim-infer",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "NVIDIA Healthcare Launches Generative AI Microservices to Advance Drug Discovery, MedTech and Digital Health | NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/news/healthcare-generative-ai-microservices",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

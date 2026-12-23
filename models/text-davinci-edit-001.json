@@ -1,0 +1,76 @@
+{
+  "id": "text-davinci-edit-001",
+  "object": "model",
+  "created": 1647302400,
+  "owned_by": "openai",
+  "name": "text-davinci-edit-001",
+  "category": "text",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2022-03-15",
+    "knowledge_cutoff": null,
+    "description": "A meaningful part of writing text and code is spent editing existing content. We’ve released a new endpoint in beta called edits that changes existing text via an instruction, instead of completing it.\nEditing works by specifying existing text as a prompt and an instruction on how to modify it. The edits endpoint can be used to change the tone or structure of text, or make targeted changes like fixing spelling. We’ve also observed edits to work well on empty prompts, thus enabling text generation similar to the completions endpoint.\nThe edits endpoint is particularly useful for writing code. It works well for tasks like refactoring, adding documentation, translating between programming languages, and changing coding style.\nEditing is available as a specialized endpoint in the API and through a new interface in Playground. It is supported by models text-davinci-edit-001 and code-davinci-edit-001. The edits endpoint is currently free to use and publicly available as a beta.",
+    "docs": "https://openai.com/index/gpt-3-edit-insert/",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2023-07-06",
+      "shutdown_date": "2024-01-04",
+      "replacement": [
+        "gpt-4o"
+      ],
+      "source": "https://developers.openai.com/api/docs/deprecations"
+    }
+  },
+  "providers": [
+    {
+      "id": "openai",
+      "model": "text-davinci-edit-001",
+      "base_url": "https://api.openai.com",
+      "endpoints": {},
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "编写文本和代码的很大一部分时间都花在编辑现有内容上。我们发布了一个名为 edits 的新端点（测试版），它通过指令修改现有文本，而不是续写文本。\n编辑的方式是：将现有文本指定为提示词，并给出如何修改它的指令。edits 端点可用于改变文本的语气或结构，或进行修正拼写等有针对性的修改。我们还观察到，edits 在提示词为空时也表现良好，因此能够实现类似于 completions 端点的文本生成。\nedits 端点对编写代码特别有用。它适用于重构、添加文档、在编程语言之间转换以及更改编码风格等任务。\n编辑功能以 API 中的专用端点形式提供，也可通过 Playground 中的新界面使用。支持它的模型是 text-davinci-edit-001 和 code-davinci-edit-001。edits 端点目前可免费使用，并以测试版形式公开提供。"
+    }
+  },
+  "sources": [
+    {
+      "title": "New GPT-3 capabilities: Edit & insert | OpenAI",
+      "url": "https://openai.com/index/gpt-3-edit-insert/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deprecations | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/deprecations",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

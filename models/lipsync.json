@@ -1,0 +1,103 @@
+{
+  "id": "lipsync",
+  "object": "model",
+  "created": null,
+  "owned_by": "decart",
+  "name": "LipSync Live",
+  "category": "video",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "decart"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio",
+      "video"
+    ],
+    "output": [
+      "audio",
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.01,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Realtime lip synchronization from live video and audio streams\nSynchronize lip movements with audio in realtime. LipSync Live transforms any video stream by matching lip movements to speech audio with precise synchronization and minimal latency.\nThe LipSync Live realtime API takes a video stream and an audio stream, then generates a modified version of the video where the person’s lip movements are synchronized with the provided audio in realtime.",
+    "docs": "https://web.archive.org/web/20260413023605/https://docs.platform.decart.ai/models/realtime/lip-syncing",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "lucy-2.1",
+        "lucy-restyle-2"
+      ],
+      "source": "https://docs.platform.decart.ai/changelog"
+    }
+  },
+  "providers": [
+    {
+      "id": "decart",
+      "model": "lipsync",
+      "base_url": "wss://api3.decart.ai",
+      "endpoints": {},
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "根据实时视频流和音频流进行实时唇形同步\n实时让唇部动作与音频同步。LipSync Live 以精准的同步和极低的延迟，将唇部动作与语音音频相匹配，从而转换任意视频流。\nLipSync Live 实时 API 接收一路视频流和一路音频流，然后实时生成修改后的视频，其中人物的唇部动作与所提供的音频同步。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：LipSync Live | Decart API Platform（2026-04-13，原网址 https://docs.platform.decart.ai/models/realtime/lip-syncing）",
+      "url": "https://web.archive.org/web/20260413023605/https://docs.platform.decart.ai/models/realtime/lip-syncing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Models | Decart API Platform（2026-03-30，原网址 https://docs.platform.decart.ai/getting-started/models；模型 ID 为 lipsync）",
+      "url": "https://web.archive.org/web/20260330025135/https://docs.platform.decart.ai/getting-started/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Pricing | Decart API Platform（2026-03-30，原网址 https://docs.platform.decart.ai/getting-started/pricing）",
+      "url": "https://web.archive.org/web/20260330083237/https://docs.platform.decart.ai/getting-started/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Decart API Platform（2026 年 5 月：LipSync Live 下线；2026 年 10 月：实时接口域名 api3.decart.ai）",
+      "url": "https://docs.platform.decart.ai/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Resolve Model Aliases | Decart API Platform（2026-12-23 调用该接口，lipsync 返回 404 Unknown model）",
+      "url": "https://docs.platform.decart.ai/api-reference/resolve-model-aliases",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

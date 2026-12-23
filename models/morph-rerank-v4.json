@@ -1,0 +1,81 @@
+{
+  "id": "morph-rerank-v4",
+  "object": "model",
+  "created": null,
+  "owned_by": "morph",
+  "name": "morph-rerank-v4",
+  "category": "rerank",
+  "api": {
+    "types": [
+      "rerank"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Reorder search results by relevance using morph-rerank-v4\nMorph’s Rerank API improves search quality by reordering candidate results based on their relevance to a query. Our latest morph-rerank-v4 model achieves state-of-the-art performance across all coding benchmarks for accuracy:speed ratio - no rerank model comes close. Unlike the Apply and Embedding endpoints, the Rerank API uses a custom endpoint specifically designed for reranking tasks.",
+    "docs": "https://web.archive.org/web/20260721003814/https://docs.morphllm.com/api-reference/endpoint/rerank",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "morph-warp-grep-v2.1"
+      ],
+      "source": "https://web.archive.org/web/20260721003814/https://docs.morphllm.com/api-reference/endpoint/rerank"
+    }
+  },
+  "providers": [
+    {
+      "id": "morph",
+      "model": "morph-rerank-v4",
+      "base_url": "https://api.morphllm.com/v1",
+      "endpoints": {
+        "rerank": "POST /rerank"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "使用 morph-rerank-v4 按相关性对搜索结果重新排序\nMorph 的 Rerank API 根据候选结果与查询的相关性对其重新排序，从而提升搜索质量。我们最新的 morph-rerank-v4 模型在所有编程基准测试的准确率与速度之比上达到业界领先水平——没有任何重排模型能与之接近。与 Apply 和 Embedding 端点不同，Rerank API 使用专为重排任务设计的自定义端点。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Rerank API（2026-07-21，含「Planned for deprecation」公告，原网址 https://docs.morphllm.com/api-reference/endpoint/rerank）",
+      "url": "https://web.archive.org/web/20260721003814/https://docs.morphllm.com/api-reference/endpoint/rerank",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Morph API OpenAPI 规范（2026-05-19，/v1/embeddings、/v1/rerank 及其默认模型，原网址 https://docs.morphllm.com/api-reference/openapi.json）",
+      "url": "https://web.archive.org/web/20260519102819/https://docs.morphllm.com/api-reference/openapi.json",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Skill（现行官方模型 ID 对照表：morph-warp-grep-v1、morph-embedding-v4、morph-rerank-v4）| Morph Docs",
+      "url": "https://docs.morphllm.com/skill",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

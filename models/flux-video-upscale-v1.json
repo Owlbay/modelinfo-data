@@ -1,0 +1,83 @@
+{
+  "id": "flux-video-upscale-v1",
+  "object": "model",
+  "created": 1787184000,
+  "owned_by": "black-forest-labs",
+  "name": "FLUX Video Upscale",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-08-20",
+    "knowledge_cutoff": null,
+    "description": "Upscale videos to 1080p, 2K, or 4K via API. FLUX 3 powered super-resolution with a precise mode and a creative detail-enhancement mode.",
+    "docs": "https://docs.bfl.ml/flux_tools/flux_video_upscale",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "black-forest-labs",
+      "model": "flux-tools/video-upscale-v1",
+      "base_url": "https://api.bfl.ai",
+      "endpoints": {
+        "video": "POST /v1/flux-tools/video-upscale-v1"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "flux-tools/video-upscale-v1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "通过 API 将视频放大至 1080p、2K 或 4K。由 FLUX 3 驱动的超分辨率，提供精确模式和创意细节增强模式。"
+    }
+  },
+  "sources": [
+    {
+      "title": "FLUX Video Upscale | Black Forest Labs Docs",
+      "url": "https://docs.bfl.ml/flux_tools/flux_video_upscale",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Release Notes | Black Forest Labs Docs",
+      "url": "https://docs.bfl.ml/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Black Forest Labs",
+      "url": "https://bfl.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FLUX API OpenAPI specification",
+      "url": "https://api.bfl.ai/openapi.json",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

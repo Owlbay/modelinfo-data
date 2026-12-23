@@ -1,0 +1,103 @@
+{
+  "id": "palmyra-med-32k",
+  "object": "model",
+  "created": 1722384000,
+  "owned_by": "writer",
+  "name": "Palmyra Med 32k",
+  "category": "text",
+  "api": {
+    "types": [
+      "completions"
+    ],
+    "sdk": [
+      "writer-sdk"
+    ]
+  },
+  "limits": {
+    "context": 32000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 5,
+      "output": 12,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-07-31",
+    "knowledge_cutoff": null,
+    "description": "palmyra-med-32k is a state-of-the-art language model tailored for the healthcare industry, offering a large context window of up to 32,000 tokens. This model excels in processing and understanding extensive medical texts, making it ideal for comprehensive medical document analysis, detailed patient record review, and advanced medical research. Its enhanced capability to handle long-form medical content ensures top-tier performance in tasks that demand deep contextual understanding, such as elaborate case study analyses and in-depth medical literature reviews.",
+    "docs": "https://web.archive.org/web/20240803203108id_/https://dev.writer.com/home/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "writer",
+      "model": "palmyra-med-32k",
+      "base_url": "https://api.writer.com/v1",
+      "endpoints": {
+        "completions": "POST /completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "palmyra-med-32k 是为医疗健康行业量身打造的先进语言模型，提供最多 32,000 token 的大上下文窗口。该模型擅长处理和理解大量医学文本，非常适合全面的医学文档分析、详细的患者病历审阅以及高级医学研究。它处理长篇医学内容的能力得到增强，确保在需要深入理解上下文的任务中表现一流，例如详尽的病例研究分析和深入的医学文献综述。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Models | Writer AI Studio（2024-08-03，原网址 https://dev.writer.com/home/models）",
+      "url": "https://web.archive.org/web/20240803203108id_/https://dev.writer.com/home/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Pricing | Writer AI Studio（2024-08-23）",
+      "url": "https://web.archive.org/web/20240823172006id_/https://dev.writer.com/home/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Text generation | Writer AI Studio（2024-09-12，POST /v1/completions，支持 stream）",
+      "url": "https://web.archive.org/web/20240912152325id_/https://dev.writer.com/api-guides/text-generation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Chat completion | Writer API Reference（2025-02-16，The chat model is always palmyra-x-004）",
+      "url": "https://web.archive.org/web/20250216030505id_/https://dev.writer.com/api-guides/api-reference/completion-api/chat-completion",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Palmyra Med and Palmyra Fin | WRITER（July 31, 2024）",
+      "url": "https://writer.com/blog/palmyra-med-fin-models/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Models | Writer AI Studio（2025-01-15，模型表已无 palmyra-med-32k）",
+      "url": "https://web.archive.org/web/20250115132916id_/https://dev.writer.com/home/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

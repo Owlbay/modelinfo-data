@@ -1,0 +1,91 @@
+{
+  "id": "360gpt-pro",
+  "object": "model",
+  "created": null,
+  "owned_by": "qihoo360",
+  "name": "360gpt-pro",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 32192,
+    "input": null,
+    "output": 30000
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 2,
+      "output": 5,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming",
+    "web_search"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://ai.360.com/docs/413291990e0",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "qihoo360",
+      "model": "360gpt-pro",
+      "base_url": "https://api.360.cn/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {},
+  "sources": [
+    {
+      "title": "chat/completions（OpenAI格式）- 360智脑开放平台-官方文档",
+      "url": "https://ai.360.com/docs/413291990e0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型详情 - 360智脑开放平台-官方文档",
+      "url": "https://ai.360.com/docs/model-detail",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "qwen-plus-360gpt-pro_360智脑开放平台（供应商 360智脑 的模型 360gpt-pro：上下文、最大输出与价格）",
+      "url": "https://ai.360.com/open/zh/models/qwen-plus-360gpt-pro",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "搜索增强 - 360智脑开放平台-官方文档",
+      "url": "https://ai.360.com/docs/413292007e0",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

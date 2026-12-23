@@ -1,0 +1,117 @@
+{
+  "id": "react-1",
+  "object": "model",
+  "created": 1765756800,
+  "owned_by": "sync",
+  "name": "react-1",
+  "category": "video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": [
+      "@sync.so/sdk",
+      "syncsdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "video",
+      "audio"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.16675,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "batch",
+    "editing"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2025-12-15",
+    "knowledge_cutoff": null,
+    "description": "react-1 introduces the first performance control primitive for video editing. As an expressive AI talking head model, react-1 can synchronize the lip movements, facial expressions, and head movements to match a target audio, while following an emotional prompt. We describe a couple of workflows below that are only possible using react-1.",
+    "docs": "https://sync.so/docs/models/react",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "sync",
+      "model": "react-1",
+      "base_url": "https://api.sync.so/v2",
+      "endpoints": {
+        "video": "POST /generate"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "react-1 为视频编辑带来了首个表演控制基础能力。作为一款富有表现力的 AI 说话人头模型，react-1 可以让口型、面部表情和头部动作与目标音频同步，同时遵循情绪提示词。下文将介绍几种只有使用 react-1 才能实现的工作流程。"
+    }
+  },
+  "sources": [
+    {
+      "title": "React models | sync. labs",
+      "url": "https://sync.so/docs/models/react",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "List Models | sync. labs",
+      "url": "https://sync.so/docs/api-reference/api/models-api/list",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create Generation | sync. labs",
+      "url": "https://sync.so/docs/api-reference/api/generate-api/create",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Overview | sync. labs",
+      "url": "https://sync.so/docs/api-reference/api-overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Batch Processing | sync. labs",
+      "url": "https://sync.so/docs/api-reference/guides/batch-processing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SDKs | sync. labs",
+      "url": "https://sync.so/docs/developer-guides/sdk",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "pricing | sync. labs（按输出帧计费，取 Hobbyist/Creator 无折扣档在 25 fps 下的官方每秒价）",
+      "url": "https://sync.so/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "what's new in sync.: product updates and fixes | sync. labs changelog",
+      "url": "https://sync.so/changelog",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

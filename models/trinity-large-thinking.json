@@ -1,0 +1,125 @@
+{
+  "id": "trinity-large-thinking",
+  "object": "model",
+  "created": 1775001600,
+  "owned_by": "arcee",
+  "name": "Trinity-Large-Thinking",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.25,
+      "output": 0.8,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-04-01",
+    "knowledge_cutoff": "2024",
+    "description": "Trinity-Large-Thinking is a reasoning-optimized variant of Arcee AI's Trinity-Large family — a 398B-parameter sparse Mixture-of-Experts (MoE) model with approximately 13B active parameters per token. Built on Trinity-Large-Base and post-trained with extended chain-of-thought reasoning and agentic RL, Trinity-Large-Thinking delivers state-of-the-art performance on agentic benchmarks while maintaining strong general capabilities.\n\nTrinity-Large-Thinking generates explicit reasoning traces wrapped in <think>...</think> blocks before producing its final response. This thinking process is critical to the model's performance — thinking tokens must be kept in context for multi-turn conversations and agentic loops to function correctly.",
+    "docs": "https://docs.arcee.ai/arcee-language-models/trinity-family/trinity-large-thinking",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "arcee",
+      "model": "trinity-large-thinking",
+      "base_url": "https://api.arcee.ai/api/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Trinity-Large-Thinking 是 Arcee AI 的 Trinity-Large 系列中针对推理优化的变体，是一款拥有 3980 亿参数的稀疏混合专家（MoE）模型，每个 Token 约激活 130 亿参数。它基于 Trinity-Large-Base 构建，并经过扩展思维链推理和智能体强化学习的后训练，在智能体基准测试中达到最先进的表现，同时保持强大的通用能力。\n\nTrinity-Large-Thinking 在给出最终回复之前，会生成包裹在 <think>...</think> 块中的显式推理过程。这一思考过程对模型的表现至关重要——必须把思考 Token 保留在上下文中，多轮对话和智能体循环才能正常工作。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Trinity-Large-Thinking | Arcee AI Documentation",
+      "url": "https://docs.arcee.ai/arcee-language-models/trinity-family/trinity-large-thinking",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Trinity Family | Arcee AI Documentation（API Model Name 现为 Not Hosted）",
+      "url": "https://docs.arcee.ai/arcee-language-models/trinity-family",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Arcee Model Overview | Arcee AI Documentation（2026-10-01，原网址 https://docs.arcee.ai/arcee-language-models/arcee-model-overview）",
+      "url": "https://web.archive.org/web/20261001034147/https://docs.arcee.ai/arcee-language-models/arcee-model-overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Trinity-Large-Thinking: Open Reasoning Model for Agents | Arcee AI Blog（2026-04-01）",
+      "url": "https://www.arcee.ai/blog/trinity-large-thinking",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Arcee Open Models API: Trinity, DeepSeek, GLM, Kimi and Inkling | Arcee AI Blog（2026-08-13）",
+      "url": "https://www.arcee.ai/blog/open-models-api-beta",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Arcee AI Documentation（现已不列 Trinity）",
+      "url": "https://docs.arcee.ai/get-started/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Quick Start | Arcee AI Documentation",
+      "url": "https://docs.arcee.ai/get-started/quick-start",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Reasoning Traces | Arcee AI Documentation",
+      "url": "https://docs.arcee.ai/capabilities/reasoning-traces",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Streaming Messages | Arcee AI Documentation",
+      "url": "https://docs.arcee.ai/capabilities/streaming-messages",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Trinity Models | Arcee AI",
+      "url": "https://www.arcee.ai/trinity",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

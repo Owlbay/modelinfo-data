@@ -1,0 +1,99 @@
+{
+  "id": "u2-tts-design",
+  "object": "model",
+  "created": 1785196800,
+  "owned_by": "unisound",
+  "name": "U2-TTS-Design",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_characters",
+      "input": 200,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-07-28",
+    "knowledge_cutoff": null,
+    "description": "U2-TTS-Design 是面向定制化音色设计的语音模型，可基于自然语言描述从零生成风格丰富、自然流畅的全新音色。支持通过描述控制性别、年龄、音高、语速、情绪、口音及音色质感等特征，兼顾音色辨识度与发声稳定性，适用于品牌声音、角色配音、内容创作及智能交互等场景。",
+    "docs": "https://maas.unisound.com/models/design",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "unisound",
+      "model": "u2-tts-design",
+      "base_url": "https://maas-api.unisound.com",
+      "endpoints": {
+        "audio": "POST /v1/audio/speech/tasks"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "U2-TTS-Design is a speech model for customized voice design. It can generate brand-new, stylistically rich, natural, and fluent voices from scratch based on natural language descriptions. Characteristics such as gender, age, pitch, speaking rate, emotion, accent, and timbre texture can be controlled through the description, balancing voice distinctiveness with vocal stability. It is suitable for scenarios such as brand voice, character dubbing, content creation, and intelligent interaction."
+    }
+  },
+  "sources": [
+    {
+      "title": "U2-TTS-Design 声音设计 | 云知声 Token Hub 模型介绍",
+      "url": "https://maas.unisound.com/models/design",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型发布 | 云知声MaaS 文档中心（发布日期）",
+      "url": "https://maas.unisound.com/docs/release",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "U2-TTS-Design | 云知声模型广场",
+      "url": "https://maas.unisound.com/model-hub/u2-tts-design",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型价格（按量计费）| 云知声MaaS 文档中心（合成 2 元/万字；音色 10 元/个，首次使用时另收）",
+      "url": "https://maas.unisound.com/docs/price/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "音色设计 | 云知声Maas平台 API 参考",
+      "url": "https://maas.unisound.com/docs/api/voice-design/design",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "创建异步语音合成任务 | 云知声Maas平台 API 参考（可传 u2-tts、u2-tts-clone、u2-tts-design）",
+      "url": "https://maas.unisound.com/docs/api/speech/t2a-async",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}
