@@ -47,8 +47,8 @@
     {
       "currency": "USD",
       "unit": "1M_tokens",
-      "input": 0.25,
-      "output": 1,
+      "input": 0.07,
+      "output": 0.5,
       "cache_read": 0.03,
       "cache_write": null
     }
@@ -64,7 +64,7 @@
     "knowledge_cutoff": null,
     "description": "Particle's software-engineering model, post-trained on DeepSeek V4.1 Flash and available through the Particle API. Requests use particle-1; responses return particle-ai/particle-1. The context window is 1,048,576 tokens for the prompt and completion combined. The output ceiling is 131,072 tokens, and the default cap when no limit is sent is 32,000. Input is text and images, and output is text. Chat reasoning_effort accepts none, minimal, low, medium, high (default), xhigh, max, and ultra; the Responses WebSocket uses reasoning.effort. Tool calling and streaming are supported. Schema-guaranteed structured output is not advertised. The recorded price is the peak standard rate: $0.25 per 1M uncached input tokens, $0.03 per 1M cached input tokens, and $1.00 per 1M output tokens. Off-peak and Flex rates are lower and are not recorded. The launch post's cost footnote instead lists $0.30, $0.006, and $1.20 per 1M tokens for both Particle-1 and DeepSeek V4.1 Flash.",
     "docs": "https://docs.particle.ai/models",
-    "verified_at": "2026-11-04"
+    "verified_at": "2026-12-22"
   },
   "providers": [
     {
@@ -143,6 +143,11 @@
       "title": "LiteLLM | Particle Docs",
       "url": "https://docs.particle.ai/litellm",
       "retrieved_at": "2026-11-04"
+    },
+    {
+      "title": "Pricing — Particle",
+      "url": "https://particle.ai/pricing",
+      "retrieved_at": "2026-12-22"
     }
   ]
 }

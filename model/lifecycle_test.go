@@ -4,6 +4,7 @@ import (
 	"bytes"
 	"os"
 	"path/filepath"
+	"regexp"
 	"strings"
 	"testing"
 )
@@ -77,23 +78,9 @@ func TestLifecycleAndPriceDetailsAccepted(t *testing.T) {
       "condition": "standby"
     }
   ],
-  "features": [
-    "tools",
-    "structured_output",
-    "streaming",
-    "caching",
-    "batch"
-  ],
-  "info": {`
+  "features": [`
 	raw := string(sample(t))
-	doc := strings.Replace(raw, `"features": [
-    "tools",
-    "structured_output",
-    "streaming",
-    "caching",
-    "batch"
-  ],
-  "info": {`, extra, 1)
+	doc := strings.Replace(raw, `"features": [`, extra, 1)
 	if doc == raw {
 		t.Fatal("插入 price_details 没有生效")
 	}
@@ -154,24 +141,7 @@ func TestActiveWithShutdownDateOK(t *testing.T) {
 
 func TestPriceDetailsWhenPricesEmpty(t *testing.T) {
 	raw := string(sample(t))
-	doc := strings.Replace(raw, `"prices": [
-    {
-      "currency": "USD",
-      "unit": "1M_tokens",
-      "input": 2,
-      "output": 6,
-      "cache_read": 0.17,
-      "cache_write": 2.5
-    },
-    {
-      "currency": "CNY",
-      "unit": "1M_tokens",
-      "input": 12,
-      "output": 36,
-      "cache_read": null,
-      "cache_write": null
-    }
-  ],`, `"prices": [],
+	doc := regexp.MustCompile(`(?s)"prices": \[.*?\n  \],`).ReplaceAllString(raw, `"prices": [],
   "price_details": [
     {
       "currency": "USD",
@@ -180,7 +150,7 @@ func TestPriceDetailsWhenPricesEmpty(t *testing.T) {
       "charge": "session",
       "condition": "active"
     }
-  ],`, 1)
+  ],`)
 	if doc == raw {
 		t.Fatal("替换 prices 没有生效")
 	}

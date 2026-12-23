@@ -50,8 +50,8 @@
       "unit": "1M_tokens",
       "input": 0.15,
       "output": 1.5,
-      "cache_read": null,
-      "cache_write": null
+      "cache_read": 0.015,
+      "cache_write": 0.188
     }
   ],
   "features": [
@@ -60,12 +60,20 @@
     "caching"
   ],
   "info": {
-    "status": "active",
+    "status": "deprecated",
     "release_date": "2025-08-01",
     "knowledge_cutoff": null,
     "description": "Qwen3 Flash combining thinking and non-thinking modes with dynamic switching.",
     "docs": "https://www.alibabacloud.com/help/en/model-studio/text-generation-model",
-    "verified_at": "2026-10-11"
+    "verified_at": "2026-12-22",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-11-30",
+      "shutdown_date": "2027-03-01",
+      "replacement": [
+        "qwen3.8-flash"
+      ],
+      "source": "https://www.aliyun.com/notice/118917"
+    }
   },
   "providers": [
     {
@@ -142,6 +150,16 @@
       "title": "SDK support — dashscope-sdk-official (api.sdk only)",
       "url": "https://github.com/dashscope/dashscope-sdk-nodejs",
       "retrieved_at": "2026-10-13"
+    },
+    {
+      "title": "模型调用价格 - 大模型服务平台百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "【大模型服务平台百炼】部分历史老旧模型下线通知-阿里云官网公告",
+      "url": "https://www.aliyun.com/notice/118917",
+      "retrieved_at": "2026-12-22"
     }
   ]
 }

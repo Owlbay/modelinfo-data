@@ -53,8 +53,8 @@
       "unit": "1M_tokens",
       "input": 0.8,
       "output": 4.8,
-      "cache_read": null,
-      "cache_write": null
+      "cache_read": 0.08,
+      "cache_write": 1
     }
   ],
   "features": [
@@ -64,12 +64,20 @@
     "caching"
   ],
   "info": {
-    "status": "active",
+    "status": "deprecated",
     "release_date": "2026-02-15",
     "knowledge_cutoff": null,
     "description": "Native vision-language Plus model with hybrid linear attention and sparse MoE architecture.",
     "docs": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen3-5-plus",
-    "verified_at": "2026-10-30"
+    "verified_at": "2026-12-22",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-10-19",
+      "shutdown_date": "2027-01-19",
+      "replacement": [
+        "qwen3.8-flash"
+      ],
+      "source": "https://www.aliyun.com/notice/118728"
+    }
   },
   "providers": [
     {
@@ -166,6 +174,16 @@
       "title": "SDK support — dashscope-sdk-official (api.sdk only)",
       "url": "https://github.com/dashscope/dashscope-sdk-nodejs",
       "retrieved_at": "2026-10-13"
+    },
+    {
+      "title": "模型调用价格 - 大模型服务平台百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "【大模型服务平台百炼】部分Qwen3.5系列旧版本模型下线通知-阿里云官网公告",
+      "url": "https://www.aliyun.com/notice/118728",
+      "retrieved_at": "2026-12-22"
     }
   ]
 }

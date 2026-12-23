@@ -31,6 +31,10 @@
       "type": "string",
       "pattern": "\\S"
     },
+    "category": {
+      "description": "（可省略）用途分类，一个模型一个；判定规则与模态要求见 docs/fields.md / Optional primary use category.",
+      "$ref": "#/definitions/category"
+    },
     "api": {
       "description": "接口类型与官方 SDK / API types and official SDK packages.",
       "type": "object",
@@ -167,7 +171,10 @@
       "enum": ["text", "image", "audio", "video", "document", "embedding", "score", "3d"]
     },
     "feature": {
-      "enum": ["tools", "structured_output", "streaming", "caching", "batch"]
+      "enum": ["tools", "structured_output", "streaming", "caching", "batch", "web_search", "code_execution", "computer_use", "fine_tuning", "editing", "voice_cloning", "diarization", "timestamps"]
+    },
+    "category": {
+      "enum": ["text", "multimodal", "image", "video", "speech", "music", "ocr", "embedding", "rerank", "translation", "moderation", "decision", "3d", "world", "embodied"]
     },
     "date": {
       "type": "string",

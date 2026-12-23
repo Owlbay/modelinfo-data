@@ -95,7 +95,9 @@ type Model struct {
 	Created *int64 `json:"created"`
 	OwnedBy string `json:"owned_by"`
 	Name    string `json:"name"`
-	API     struct {
+	// Category 是用途分类（取值见 Categories），每个模型至多一个；可省略。
+	Category *string `json:"category,omitempty"`
+	API      struct {
 		Types []string `json:"types"`
 		SDK   []string `json:"sdk"`
 	} `json:"api"`
@@ -135,6 +137,8 @@ type Vendor struct {
 	Name string  `json:"name"`
 	URL  string  `json:"url"`
 	Icon *string `json:"icon,omitempty"`
+	// Country 是开发机构运营总部所在国家/地区的 ISO 3166-1 alpha-2 代码；没有官方依据时省略。
+	Country *string `json:"country,omitempty"`
 }
 
 // ProviderInfo 是供应商目录中的一项（模型 providers[].id 引用它）。

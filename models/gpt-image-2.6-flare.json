@@ -49,7 +49,7 @@
     "knowledge_cutoff": null,
     "description": "Image generation and editing for fast iteration",
     "docs": "https://developers.openai.com/api/docs/models/gpt-image-2.6-flare",
-    "verified_at": "2026-11-05"
+    "verified_at": "2026-12-23"
   },
   "providers": [
     {
@@ -58,6 +58,15 @@
       "base_url": "https://api.openai.com",
       "endpoints": {
         "images": "POST /v1/images/generations"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "microsoft-foundry",
+      "model": "gpt-image-2.6-flare",
+      "base_url": "https://YOUR-RESOURCE-NAME.openai.azure.com/openai/v1",
+      "endpoints": {
+        "images": "POST /images/generations?api-version=preview"
       },
       "reasoning_param": null
     }
@@ -72,12 +81,12 @@
     {
       "title": "GPT-Image-2.6 Flare Model | OpenAI API",
       "url": "https://developers.openai.com/api/docs/models/gpt-image-2.6-flare",
-      "retrieved_at": "2026-11-05"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Pricing | OpenAI API",
       "url": "https://developers.openai.com/api/docs/pricing",
-      "retrieved_at": "2026-11-05"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Models | OpenAI API",
@@ -113,6 +122,51 @@
       "title": "SDK support — @ai-sdk/openai-compatible (api.sdk only)",
       "url": "https://ai-sdk.dev/providers/openai-compatible-providers",
       "retrieved_at": "2026-11-05"
+    },
+    {
+      "title": "Introducing GPT-image-2.6 Flare and Sunburst in Microsoft Foundry | Microsoft Community Hub",
+      "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/introducing-gpt-image-2-6-flare-and-sunburst-in-microsoft-foundry/4582107",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "gpt-image-2.6-flare | Model Catalog | Microsoft Foundry",
+      "url": "https://ai.azure.com/catalog/models/gpt-image-2.6-flare",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model retirement schedule - Microsoft Foundry | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Region availability for Foundry Models sold by Azure - Microsoft Foundry | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Azure OpenAI in Microsoft Foundry Models v1 API - Microsoft Foundry | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/api-version-lifecycle",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "How to Use Image Generation Models from OpenAI - Microsoft Foundry | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/dall-e",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Azure OpenAI image, audio, and video REST API reference (v1 preview) - Microsoft Foundry | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/reference-preview-latest",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create an image | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/reference/rest/images-create-image",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deprecations | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/deprecations",
+      "retrieved_at": "2026-12-23"
     }
   ]
 }

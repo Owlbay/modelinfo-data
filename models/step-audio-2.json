@@ -34,14 +34,6 @@
   },
   "prices": [
     {
-      "currency": "USD",
-      "unit": "1M_tokens",
-      "input": 1.43,
-      "output": 10,
-      "cache_read": 0.29,
-      "cache_write": null
-    },
-    {
       "currency": "CNY",
       "unit": "1M_tokens",
       "input": 10,
@@ -55,12 +47,20 @@
     "streaming"
   ],
   "info": {
-    "status": "active",
+    "status": "deprecated",
     "release_date": null,
     "knowledge_cutoff": null,
     "description": "End-to-end audio model for sound understanding and natural interaction, with native tool calling and web search.",
     "docs": "https://platform.stepfun.com/docs/zh/guides/models/audio",
-    "verified_at": "2026-11-05"
+    "verified_at": "2026-12-22",
+    "lifecycle": {
+      "shutdown_date": "2026-12-24",
+      "replacement": [
+        "stepaudio-3-realtime",
+        "step-audio-r1.5"
+      ],
+      "source": "https://platform.stepfun.com/docs/zh/guides/models/deprecations"
+    }
   },
   "providers": [
     {
@@ -132,6 +132,16 @@
       "title": "Create chat completion | StepFun API Reference",
       "url": "https://platform.stepfun.ai/docs/en/api-reference/chat/chat-completion-create",
       "retrieved_at": "2026-11-05"
+    },
+    {
+      "title": "定价与限速 | 阶跃星辰开放平台",
+      "url": "https://platform.stepfun.com/docs/zh/guides/pricing/details",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "模型下线与迁移",
+      "url": "https://platform.stepfun.com/docs/zh/guides/models/deprecations",
+      "retrieved_at": "2026-12-22"
     }
   ]
 }

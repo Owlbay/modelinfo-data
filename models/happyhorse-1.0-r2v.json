@@ -39,16 +39,32 @@
       "output": 0.14,
       "cache_read": null,
       "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "input": null,
+      "output": 0.9,
+      "cache_read": null,
+      "cache_write": null
     }
   ],
   "features": [],
   "info": {
-    "status": "active",
+    "status": "deprecated",
     "release_date": "2026-04-26",
     "knowledge_cutoff": null,
     "description": "HappyHorse-1.0 reference-to-video generation model that supports up to 9 reference images.",
     "docs": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
-    "verified_at": "2026-10-11"
+    "verified_at": "2026-12-22",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-11-30",
+      "shutdown_date": "2027-03-01",
+      "replacement": [
+        "wan3.0-video"
+      ],
+      "source": "https://www.aliyun.com/notice/118917"
+    }
   },
   "providers": [
     {
@@ -97,6 +113,16 @@
       "title": "SDK support — dashscope-sdk-official (api.sdk only)",
       "url": "https://github.com/dashscope/dashscope-sdk-nodejs",
       "retrieved_at": "2026-10-13"
+    },
+    {
+      "title": "阿里云百炼模型价格-大模型服务平台百炼(Model Studio)-阿里云帮助中心",
+      "url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "官方下线公告",
+      "url": "https://www.aliyun.com/notice/118917",
+      "retrieved_at": "2026-12-22"
     }
   ]
 }

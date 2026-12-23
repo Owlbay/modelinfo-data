@@ -37,16 +37,32 @@
       "output": 0.03,
       "cache_read": null,
       "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "image",
+      "input": null,
+      "output": 0.2,
+      "cache_read": null,
+      "cache_write": null
     }
   ],
   "features": [],
   "info": {
-    "status": "active",
+    "status": "deprecated",
     "release_date": "2025-09-19",
     "knowledge_cutoff": null,
     "description": "Wan 2.5 preview text-to-image model supporting free image sizes within total-pixel and aspect-ratio limits.",
     "docs": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
-    "verified_at": "2026-10-11"
+    "verified_at": "2026-12-22",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-11-30",
+      "shutdown_date": "2027-03-01",
+      "replacement": [
+        "qwen-image-3.0"
+      ],
+      "source": "https://www.aliyun.com/notice/118917"
+    }
   },
   "providers": [
     {
@@ -95,6 +111,16 @@
       "title": "万相-文生图V2版API参考",
       "url": "https://help.aliyun.com/zh/model-studio/text-to-image-v2-api-reference",
       "retrieved_at": "2026-10-31"
+    },
+    {
+      "title": "阿里云百炼模型价格-大模型服务平台百炼(Model Studio)-阿里云帮助中心",
+      "url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "官方下线公告",
+      "url": "https://www.aliyun.com/notice/118917",
+      "retrieved_at": "2026-12-22"
     }
   ]
 }
