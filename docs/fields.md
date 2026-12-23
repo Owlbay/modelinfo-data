@@ -24,7 +24,7 @@
 | `name` | string | 显示名称，按官方写法，不能为空 |
 | `category` | string | 用途分类，一个模型只有一个，见 [Category](#category)。格式上可省略，本仓库的模型都要写；不写 `null` |
 | `api.types` | string[] | 支持的接口类型，至少一项，取值见下表 |
-| `api.sdk` | string[] | 可调用该模型的 SDK 包名（npm 或 PyPI，可含子路径），不重复；没有时 `[]` |
+| `api.sdk` | string[] | 可调用该模型的 SDK 包名（npm 或 PyPI，可含子路径），不重复；没有时 `[]`。同一厂商的 Python 与 Node 包名不同时两个都写，如阿里云百炼的 `dashscope`（PyPI）与 `dashscope-sdk-official`（npm）；某个包不支持该接口时不写 |
 | `limits.context` | integer \| null | 上下文窗口（Token），正整数 |
 | `limits.input` | integer \| null | 最大输入 Token，不能大于 `context` |
 | `limits.output` | integer \| null | 最大输出 Token，不能大于 `context` |
