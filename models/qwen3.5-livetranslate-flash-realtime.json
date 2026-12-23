@@ -1,0 +1,129 @@
+{
+  "id": "qwen3.5-livetranslate-flash-realtime",
+  "object": "model",
+  "created": 1779148800,
+  "owned_by": "alibaba",
+  "name": "Qwen3.5-LiveTranslate-Flash-Realtime",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "dashscope-sdk-official"
+    ]
+  },
+  "limits": {
+    "context": 53248,
+    "input": 49152,
+    "output": 4096
+  },
+  "modalities": {
+    "input": [
+      "audio",
+      "image"
+    ],
+    "output": [
+      "text",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 7.5,
+      "output": 20,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 40,
+      "output": 100,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-05-19",
+    "knowledge_cutoff": null,
+    "description": "The real-time version of Qwen3.5-LiveTranslate-Flash, a multilingual real-time audio and video simultaneous interpretation LLM featuring high accuracy, high responsiveness, and high robustness. Built on the powerful foundation capabilities of Qwen3.5-Omni, massive multimodal data, cross-language and cross-modal alignment, and visual enhancement technologies, Qwen3.5-LiveTranslate-Flash delivers both offline and real-time audio and video translation capabilities, understanding 60 languages and speaking 29.",
+    "docs": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen3-6",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "qwen3.5-livetranslate-flash-realtime",
+      "base_url": "wss://{WorkspaceId}.ap-southeast-1.maas.aliyuncs.com",
+      "endpoints": {
+        "realtime": "WS /api-ws/v1/realtime?model=qwen3.5-livetranslate-flash-realtime"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "qwen3.5-livetranslate-flash-realtime-2026-05-19"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Qwen3.5-LiveTranslate-Flash的实时版本，一款高精度、高响应、高鲁棒性的多语言实时音视频同传大模型。依托Qwen3.5-Omni强大的基座能力、海量多模态数据、跨语言跨模态对齐和视觉增强等技术，通义千问3.5-LiveTranslate-Flash 实现了离线和实时两种音视频翻译能力，能听懂60种语言，会说29种语言。"
+    }
+  },
+  "sources": [
+    {
+      "title": "qwen3.5-livetranslate-flash-realtime — Alibaba Cloud Model Studio",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen3-6",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "qwen3.5-livetranslate-flash-realtime | 阿里云百炼",
+      "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/qwen3-6",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Qwen-LiveTranslate-Realtime WebSocket access | Alibaba Cloud Model Studio",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/livetranslate-realtime-websocket-access",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Real-time speech/audio-video translation-Qwen | Alibaba Cloud Model Studio",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen3-5-livetranslate-flash-realtime",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Qwen-LiveTranslate-Realtime server events | Alibaba Cloud Model Studio",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/live-translator-server-events",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK for Qwen-LiveTranslate-Realtime | Alibaba Cloud Model Studio",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/realtime-websocket-python-sdk-qwen-livetranslate-realtime",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model invocation price | Alibaba Cloud Model Studio",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/model-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型调用价格 | 阿里云百炼",
+      "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/model-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型上架与更新 | 阿里云百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

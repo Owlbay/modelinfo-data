@@ -1,0 +1,83 @@
+{
+  "id": "remove-bg",
+  "object": "model",
+  "created": null,
+  "owned_by": "leonardo",
+  "name": "Remove bg",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.1047,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "This guide shows how to remove image backgrounds using the Remove bg model via the Leonardo.AI REST API.",
+    "docs": "https://docs.leonardo.ai/docs/remove-bg",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "leonardo",
+      "model": "remove-bg",
+      "base_url": "https://cloud.leonardo.ai",
+      "endpoints": {
+        "images": "POST /api/rest/v2/generationssync"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "本指南介绍如何通过 Leonardo.AI REST API 使用 Remove bg 模型移除图像背景。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Remove bg | Leonardo.Ai API Docs",
+      "url": "https://docs.leonardo.ai/docs/remove-bg",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create Async Generation | Leonardo.Ai API Reference v2",
+      "url": "https://docs.leonardo.ai/reference/creategeneration",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Migrate from the remove.bg API to Leonardo.Ai | Leonardo.Ai API Docs",
+      "url": "https://docs.leonardo.ai/docs/migrate-from-the-removebg-api-to-leonardoai",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

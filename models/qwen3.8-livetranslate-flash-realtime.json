@@ -1,0 +1,127 @@
+{
+  "id": "qwen3.8-livetranslate-flash-realtime",
+  "object": "model",
+  "created": 1789084800,
+  "owned_by": "alibaba",
+  "name": "Qwen3.8-LiveTranslate-Flash-Realtime",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "dashscope-sdk-official"
+    ]
+  },
+  "limits": {
+    "context": 53248,
+    "input": 49152,
+    "output": 4096
+  },
+  "modalities": {
+    "input": [
+      "audio",
+      "image"
+    ],
+    "output": [
+      "text",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 7.5,
+      "output": 20,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 40,
+      "output": 100,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-09-11",
+    "knowledge_cutoff": null,
+    "description": "Qwen3.8-LiveTranslate-Flash-Realtime is a multilingual real-time audio and video simultaneous interpretation model. It supports audio and image input, text and audio output, recognizes 60 source languages, and supports speech output in 29 languages.",
+    "docs": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen3-8-livetranslate-flash-realtime",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "qwen3.8-livetranslate-flash-realtime",
+      "base_url": "wss://{WorkspaceId}.ap-southeast-1.maas.aliyuncs.com",
+      "endpoints": {
+        "realtime": "WS /api-ws/v1/realtime?model=qwen3.8-livetranslate-flash-realtime"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Qwen3.8-LiveTranslate-Flash-Realtime 是多语言实时音视频同传模型，支持音频和图像输入、文本和音频输出，可识别 60 种源语言，并支持 29 种语言的语音输出。"
+    }
+  },
+  "sources": [
+    {
+      "title": "qwen3.8-livetranslate-flash-realtime — Alibaba Cloud Model Studio",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen3-8-livetranslate-flash-realtime",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "qwen3.8-livetranslate-flash-realtime | 阿里云百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen3-8-livetranslate-flash-realtime",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Qwen-LiveTranslate-Realtime WebSocket access | Alibaba Cloud Model Studio",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/livetranslate-realtime-websocket-access",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Real-time speech/audio-video translation-Qwen | Alibaba Cloud Model Studio",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen3-5-livetranslate-flash-realtime",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Qwen-LiveTranslate-Realtime server events | Alibaba Cloud Model Studio",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/live-translator-server-events",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK for Qwen-LiveTranslate-Realtime | Alibaba Cloud Model Studio",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/realtime-websocket-python-sdk-qwen-livetranslate-realtime",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model invocation price | Alibaba Cloud Model Studio",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/model-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型调用价格 | 阿里云百炼",
+      "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/model-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型上架与更新 | 阿里云百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

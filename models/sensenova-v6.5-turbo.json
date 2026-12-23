@@ -1,0 +1,101 @@
+{
+  "id": "sensenova-v6.5-turbo",
+  "object": "model",
+  "created": 1753228800,
+  "owned_by": "sensetime",
+  "name": "SenseNova-V6.5-Turbo",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 1.5,
+      "output": 4.5,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2025-07-23",
+    "knowledge_cutoff": null,
+    "description": "日日新-商量融合模态大模型-轻量版",
+    "docs": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/model/fusionllm/FusionLLMs",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "sensenova",
+      "model": "SenseNova-V6.5-Turbo",
+      "base_url": "https://api.sensenova.cn/compatible-mode/v2",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "SenseNova-V6.5-Turbo"
+  ],
+  "translations": {
+    "en": {
+      "description": "SenseNova SenseChat fusion-modality large model - lightweight version"
+    }
+  },
+  "sources": [
+    {
+      "title": "融合模态模型 | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/model/fusionllm/FusionLLMs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "发布动态 | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/release",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型调用计费 | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI 接口兼容模式 | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/overview/compatible-mode",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "图文对话生成 | 大装置帮助中心（stream、thinking 参数，图片与视频输入）",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/vision/ChatCompletions/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

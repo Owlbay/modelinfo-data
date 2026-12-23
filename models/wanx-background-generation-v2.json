@@ -1,0 +1,102 @@
+{
+  "id": "wanx-background-generation-v2",
+  "object": "model",
+  "created": null,
+  "owned_by": "alibaba",
+  "name": "wanx-background-generation-v2",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "image",
+      "input": null,
+      "output": 0.08,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "通义万相-图像背景生成可以基于输入的前景图像素材拓展生成背景信息，实现自然的光影融合效果，与细腻的写实画面生成。支持文本描述、图像引导等多种方式，同时支持对生成的图像智能添加文字内容。支持通用、家居和美妆分场景的多个预设模型。支持边缘引导元素生成，指定背景生成图片里有前景和背景特定内容元素引导生成。",
+    "docs": "https://web.archive.org/web/20240916124953/https://help.aliyun.com/zh/model-studio/developer-reference/wanx-background-generation-api-reference",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-07-10",
+      "shutdown_date": "2026-10-10",
+      "replacement": [
+        "wan2.7-image"
+      ],
+      "source": "https://www.aliyun.com/notice/118434"
+    }
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "wanx-background-generation-v2",
+      "base_url": "https://dashscope.aliyuncs.com",
+      "endpoints": {
+        "images": "POST /api/v1/services/aigc/background-generation/generation/"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Tongyi Wanxiang image background generation extends input foreground image material to generate background content, achieving naturally blended light and shadow and finely detailed, realistic images. It supports multiple methods such as text descriptions and image guidance, and can also intelligently add text to the generated images. It supports multiple preset models for general, home furnishing, and beauty scenarios. It supports generation with edge-guidance elements, guiding generation with specific foreground and background content elements specified for the background image."
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：图像背景生成API详情 | 大模型服务平台百炼（原网址 https://help.aliyun.com/zh/model-studio/developer-reference/wanx-background-generation-api-reference）",
+      "url": "https://web.archive.org/web/20240916124953/https://help.aliyun.com/zh/model-studio/developer-reference/wanx-background-generation-api-reference",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：模型列表 | 大模型服务平台百炼（原网址 https://help.aliyun.com/zh/model-studio/models）",
+      "url": "https://web.archive.org/web/20260309124508/https://help.aliyun.com/zh/model-studio/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "【大模型服务平台百炼】部分老旧模型下线通知-阿里云官网公告",
+      "url": "https://www.aliyun.com/notice/118434",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型下线机制说明-大模型服务平台百炼-阿里云",
+      "url": "https://help.aliyun.com/zh/model-studio/model-depreciation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "部分老旧模型下线通知 - 千问AI平台",
+      "url": "https://platform.qianwenai.com/docs/changelog/model-deprecations/old-models.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

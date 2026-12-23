@@ -1,0 +1,119 @@
+{
+  "id": "aitryon-plus",
+  "object": "model",
+  "created": 1745798400,
+  "owned_by": "alibaba",
+  "name": "aitryon-plus",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.071677,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "image",
+      "input": null,
+      "output": 0.5,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-04-28",
+    "knowledge_cutoff": null,
+    "description": "aitryon-plus是一款效果出众的虚拟试衣图片生成模型，可基于服饰平拍图片以及人物正面全身照，输出服饰的人物试衣效果图片。相较于aitryon模型，aitryon-plus模型在图片清晰度、服饰纹理细节和logo还原效果等方面均有提升，但生成耗时较长，适用于对时效性要求不高的场景。",
+    "docs": "https://web.archive.org/web/20250525000544/https://help.aliyun.com/zh/model-studio/aitryon-plus-api",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-07-10",
+      "shutdown_date": "2026-10-10",
+      "replacement": [
+        "qwen-image-3.0"
+      ],
+      "source": "https://www.aliyun.com/notice/118434"
+    }
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "aitryon-plus",
+      "base_url": "https://dashscope.aliyuncs.com",
+      "endpoints": {
+        "images": "POST /api/v1/services/aigc/image2image/image-synthesis"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "aitryon-plus is a virtual try-on image generation model with outstanding results. Based on flat-lay garment images and a front-facing full-body photo of a person, it outputs images showing the garments worn by the person. Compared with the aitryon model, aitryon-plus improves image clarity, garment texture details, and logo restoration, but takes longer to generate, making it suitable for scenarios that are not time-critical."
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：AI试衣Plus API详情 | 大模型服务平台百炼（原网址 https://help.aliyun.com/zh/model-studio/aitryon-plus-api）",
+      "url": "https://web.archive.org/web/20250525000544/https://help.aliyun.com/zh/model-studio/aitryon-plus-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：模型列表 | 大模型服务平台百炼（原网址 https://help.aliyun.com/zh/model-studio/models）",
+      "url": "https://web.archive.org/web/20260309124508/https://help.aliyun.com/zh/model-studio/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Models | Alibaba Cloud Model Studio（原网址 https://www.alibabacloud.com/help/en/model-studio/models）",
+      "url": "https://web.archive.org/web/20260304021333/https://www.alibabacloud.com/help/en/model-studio/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型上架与更新-大模型服务平台百炼-阿里云",
+      "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "【大模型服务平台百炼】部分老旧模型下线通知-阿里云官网公告",
+      "url": "https://www.aliyun.com/notice/118434",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型下线机制说明-大模型服务平台百炼-阿里云",
+      "url": "https://help.aliyun.com/zh/model-studio/model-depreciation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "部分老旧模型下线通知 - 千问AI平台",
+      "url": "https://platform.qianwenai.com/docs/changelog/model-deprecations/old-models.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

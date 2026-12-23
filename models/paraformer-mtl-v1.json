@@ -1,0 +1,108 @@
+{
+  "id": "paraformer-mtl-v1",
+  "object": "model",
+  "created": null,
+  "owned_by": "alibaba",
+  "name": "Paraformer-MTL-V1",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "dashscope-sdk-official"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "input": 0.00008,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Paraformer多语言语音识别模型，支持16kHz及以上采样率的音频或视频语音识别。 支持的语种/方言包括：中文普通话、中文方言（粤语、吴语、闽南语、东北话、甘肃话、贵州话、河南话、湖北话、湖南话、宁夏话、山西话、陕西话、山东话、四川话、天津话）、英语、日语、韩语、西班牙语、印尼语、法语、德语、意大利语、马来语。",
+    "docs": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-06-05",
+      "shutdown_date": "2026-10-10",
+      "replacement": [
+        "paraformer-v2"
+      ],
+      "source": "https://platform.qianwenai.com/docs/changelog/model-deprecations/speech-mainline-models.md"
+    }
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "paraformer-mtl-v1",
+      "base_url": "https://dashscope.aliyuncs.com",
+      "endpoints": {
+        "audio": "POST /api/v1/services/audio/asr/transcription"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Paraformer multilingual speech recognition model that supports speech recognition for audio or video with a sample rate of 16 kHz or higher. Supported languages and dialects include Mandarin Chinese, Chinese dialects (Cantonese, Wu, Minnan, Northeastern, Gansu, Guizhou, Henan, Hubei, Hunan, Ningxia, Shanxi, Shaanxi, Shandong, Sichuan, and Tianjin dialects), English, Japanese, Korean, Spanish, Indonesian, French, German, Italian, and Malay."
+    }
+  },
+  "sources": [
+    {
+      "title": "模型上架与更新-大模型服务平台百炼-阿里云",
+      "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Paraformer录音文件识别RESTful API-大模型服务平台百炼-阿里云（存档 2025-10-08）",
+      "url": "https://web.archive.org/web/20251008231429/https://help.aliyun.com/zh/model-studio/paraformer-recorded-speech-recognition-restful-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "部分语音系列历史主线模型下线通知 - 千问AI平台",
+      "url": "https://platform.qianwenai.com/docs/changelog/model-deprecations/speech-mainline-models.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "【大模型服务平台百炼】部分语音系列历史主线模型下线通知-阿里云官网公告",
+      "url": "https://www.aliyun.com/notice/118331",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "阿里云百炼模型价格-大模型服务平台百炼-阿里云（存档 2026-06-09）",
+      "url": "https://web.archive.org/web/20260609003441/https://help.aliyun.com/zh/model-studio/model-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型下线机制说明-大模型服务平台百炼-阿里云",
+      "url": "https://help.aliyun.com/zh/model-studio/model-depreciation",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

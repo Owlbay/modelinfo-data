@@ -1,0 +1,92 @@
+{
+  "id": "sensenova-v6-omni",
+  "object": "model",
+  "created": 1744156800,
+  "owned_by": "sensetime",
+  "name": "SenseNova-V6-Omni",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio",
+      "video"
+    ],
+    "output": [
+      "text",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "minute",
+      "input": 0.2,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2025-04-09",
+    "knowledge_cutoff": null,
+    "description": "SenseNova-V6-Omni是商汤“日日新”融合大模型的交互版本，拥有强大的实时交互、视觉识别、记忆思考、持续对话和复杂推理等能力，进一步强化AI的陪伴感、沉浸感，让每次互动更加智能与贴心。\n同时，通过整合大装置基础设施能力，商汤还为SenseNova-V6-Omni提供了配套的Realtime API的服务优化，实现与RTC网络的深度结合。用户在任何环境下都能享受稳定、实时、流畅、无延迟的音视频对话服务。",
+    "docs": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/model/fusionllm/InterFusionLLM",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "sensenova",
+      "model": "SenseNova-V6-Omni",
+      "base_url": "wss://api-gai.sensetime.com",
+      "endpoints": {
+        "realtime": "WS /agent-5o/duplex/ws2"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "SenseNova-V6-Omni is the interactive version of SenseTime's \"SenseNova\" fusion large model. It has strong capabilities in real-time interaction, visual recognition, memory and thinking, continuous dialogue and complex reasoning, further strengthening the sense of companionship and immersion of AI and making every interaction more intelligent and considerate.\nAt the same time, by integrating the infrastructure capabilities of SenseCore, SenseTime also provides SenseNova-V6-Omni with supporting Realtime API service optimization, achieving deep integration with RTC networks. Users can enjoy stable, real-time, smooth and latency-free audio and video dialogue services in any environment."
+    }
+  },
+  "sources": [
+    {
+      "title": "实时交互融合模态模型（SenseNova-V6-Omni） | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/model/fusionllm/InterFusionLLM",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "发布动态 | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/release",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Tokens按量后付费 | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/pricing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "实时交互融合模型（2026-02-18 存档，SenseNova-V6-Omni 接入说明，原网址 https://www.sensecore.cn/help/docs/model-as-a-service/nova/vision/Interfusion）",
+      "url": "https://web.archive.org/web/20260218143126/https://www.sensecore.cn/help/docs/model-as-a-service/nova/vision/Interfusion",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

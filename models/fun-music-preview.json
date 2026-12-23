@@ -1,0 +1,123 @@
+{
+  "id": "fun-music-preview",
+  "object": "model",
+  "created": 1780272000,
+  "owned_by": "alibaba",
+  "name": "fun-music-preview",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.000695,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "input": null,
+      "output": 0.005,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2026-06-01",
+    "knowledge_cutoff": null,
+    "description": "百聆音乐生成preview版大模型（Fun音乐大模型）支持输入开放性歌曲的创作要求或歌词，生成整首男/女声演唱的中文或英文歌曲。歌曲通俗易懂，情绪由浅入深，是人类灵感与大模型能力的完美结合。本次版本为预览快照版",
+    "docs": "https://docs.bailian.console.aliyun.com/zh/model-studio/fun-music",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-11-30",
+      "shutdown_date": "2027-03-01",
+      "source": "https://www.aliyun.com/notice/118917"
+    }
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "fun-music-preview",
+      "base_url": "https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com",
+      "endpoints": {
+        "audio": "POST /api/v1/services/audio/music/generation"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "The preview version of the Bailing music generation large model (Fun Music large model) takes open-ended song creation requirements or lyrics as input and generates complete Chinese or English songs sung by a male or female voice. The songs are easy to follow, with emotion that builds gradually, a perfect combination of human inspiration and large model capabilities. This release is a preview snapshot version."
+    }
+  },
+  "sources": [
+    {
+      "title": "音乐生成 - 阿里云百炼",
+      "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/fun-music",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "音乐生成Fun-Music API参考 - 阿里云百炼",
+      "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/fun-music-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型上架与更新 - 阿里云百炼",
+      "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型调用价格 - 阿里云百炼",
+      "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/model-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model invocation price - Alibaba Cloud Model Studio",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/model-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型下线机制说明-大模型服务平台百炼-阿里云",
+      "url": "https://help.aliyun.com/zh/model-studio/model-depreciation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "【大模型服务平台百炼】部分历史老旧模型下线通知-阿里云官网公告",
+      "url": "https://www.aliyun.com/notice/118917",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "部分历史老旧模型下线通知 - 千问AI平台",
+      "url": "https://platform.qianwenai.com/docs/changelog/model-deprecations/118917.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "sensenova-v6-reasoner",
+  "object": "model",
+  "created": 1744156800,
+  "owned_by": "sensetime",
+  "name": "SenseNova-V6-Reasoner",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 32768,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 4,
+      "output": 16,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2025-04-09",
+    "knowledge_cutoff": null,
+    "description": "日日新-商量融合模态大模型\n兼顾视觉、语言深度推理，实现慢思考和深度推理，呈现完整的思维链过程。",
+    "docs": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/model/fusionllm/FusionLLMs",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "sensenova",
+      "model": "SenseNova-V6-Reasoner",
+      "base_url": "https://api.sensenova.cn/compatible-mode/v2",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "SenseNova-V6-Reasoner"
+  ],
+  "translations": {
+    "en": {
+      "description": "SenseNova SenseChat fusion-modality large model\nCombines deep visual and language reasoning, achieving slow thinking and deep reasoning and presenting the complete chain-of-thought process."
+    }
+  },
+  "sources": [
+    {
+      "title": "融合模态模型 | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/model/fusionllm/FusionLLMs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "发布动态 | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/release",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型调用计费 | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI 接口兼容模式 | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/overview/compatible-mode",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "图文对话生成 | 大装置帮助中心（stream、thinking 参数，图片与视频输入）",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/vision/ChatCompletions/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

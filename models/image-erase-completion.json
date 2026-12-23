@@ -1,0 +1,102 @@
+{
+  "id": "image-erase-completion",
+  "object": "model",
+  "created": 1724025600,
+  "owned_by": "alibaba",
+  "name": "image-erase-completion",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2024-08-19",
+    "knowledge_cutoff": null,
+    "description": "Image erasure and completion tool removing specified elements (people, objects, text, watermarks) while preserving backgrounds using computer vision and AIGC inpainting techniques.",
+    "docs": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/image-erase-completion",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-11-30",
+      "shutdown_date": "2027-03-01",
+      "replacement": [
+        "qwen-image-3.0"
+      ],
+      "source": "https://www.aliyun.com/notice/118917"
+    }
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "image-erase-completion",
+      "base_url": "https://dashscope.aliyuncs.com",
+      "endpoints": {
+        "images": "POST /api/v1/services/aigc/image2image/image-synthesis"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "图像擦除补全工具，利用计算机视觉和AIGC inpainting技术，移除指定元素（人物、物体、文字、水印），同时保留背景。"
+    }
+  },
+  "sources": [
+    {
+      "title": "image-erase-completion — Alibaba Cloud Model Studio",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/image-erase-completion",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image erase completion API reference - Alibaba Cloud Model Studio",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/image-erase-completion-api-reference",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "阿里云百炼模型价格-大模型服务平台百炼(Model Studio)-阿里云帮助中心",
+      "url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型上架与更新-大模型服务平台百炼-阿里云",
+      "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "【大模型服务平台百炼】部分历史老旧模型下线通知-阿里云官网公告",
+      "url": "https://www.aliyun.com/notice/118917",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型下线机制说明-大模型服务平台百炼-阿里云",
+      "url": "https://help.aliyun.com/zh/model-studio/model-depreciation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "部分历史老旧模型下线通知 - 千问AI平台",
+      "url": "https://platform.qianwenai.com/docs/changelog/model-deprecations/118917.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

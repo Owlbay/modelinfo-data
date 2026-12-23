@@ -1,0 +1,109 @@
+{
+  "id": "plamo-1.0-prime",
+  "object": "model",
+  "created": 1733097600,
+  "owned_by": "pfn",
+  "name": "PLaMo 1.0 Prime",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 16384,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "JPY",
+      "unit": "1M_tokens",
+      "input": 60,
+      "output": 250,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-12-02",
+    "knowledge_cutoff": null,
+    "description": "PLaMo Primeは、PLaMo β版トライアルのフィードバックを受けて、PFEが新たに開発したPLaMoのフラッグシップモデルです。文章生成、要約、翻訳、テキスト分析まで、幅広い自然言語タスクを解決するために、高品質な学習データセットを構築し、さらに日本語タスク向けの追加学習を行いました。これにより、モデルサイズを抑えた上で世界トップクラスの日本語性能を実現しています。",
+    "docs": "https://www.preferred.jp/ja/news/pr20241202/",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2025-05-22",
+      "shutdown_date": "2025-06-30",
+      "replacement": [
+        "plamo-2.0-prime"
+      ],
+      "source": "https://plamo.preferredai.jp/news/20250522-plamo-1-0-close"
+    }
+  },
+  "providers": [
+    {
+      "id": "pfn",
+      "model": "plamo-1.0-prime",
+      "base_url": "https://platform.preferredai.jp/api/completion",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "PLaMo Prime 是 PFE 根据 PLaMo β 版试用反馈新开发的 PLaMo 旗舰模型。为解决从文本生成、摘要、翻译到文本分析的广泛自然语言任务，构建了高质量的训练数据集，并针对日语任务进行了追加训练。由此在控制模型规模的同时，实现了世界顶级的日语性能。"
+    },
+    "en": {
+      "description": "PLaMo Prime is the PLaMo flagship model newly developed by PFE in response to feedback from the PLaMo β trial. To solve a wide range of natural language tasks, from text generation, summarization and translation to text analysis, we built a high-quality training dataset and performed additional training for Japanese tasks. As a result, it achieves world-class Japanese performance while keeping the model size down."
+    }
+  },
+  "sources": [
+    {
+      "title": "国産大規模言語モデルPLaMoのフラッグシップモデルPLaMo Primeを新開発（2024.12.02）",
+      "url": "https://www.preferred.jp/ja/news/pr20241202/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "PLaMo 1.0 Prime の提供終了について（2025-05-22）",
+      "url": "https://plamo.preferredai.jp/news/20250522-plamo-1-0-close",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "PLaMo 公式サイト（料金・お知らせ本文，由前端渲染）",
+      "url": "https://plamo.preferredai.jp/assets/index-DoYO6HEt.js",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "PLaMo API 页面正文（存档 2025-07-02，原网址 https://plamo.preferredai.jp/assets/index-Ci9d-Y5a.js）",
+      "url": "https://web.archive.org/web/20250702092003/https://plamo.preferredai.jp/assets/index-Ci9d-Y5a.js",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "事後学習でPLaMoのコンテキスト長を4倍の16kにしました（16384）",
+      "url": "https://www.preferred.jp/ja/blog/tech/extending-plamo-context-length",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

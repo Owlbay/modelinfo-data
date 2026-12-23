@@ -1,0 +1,112 @@
+{
+  "id": "plamo-2.2-prime",
+  "object": "model",
+  "created": 1769558400,
+  "owned_by": "pfn",
+  "name": "PLaMo 2.2 Prime",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 32768,
+    "input": null,
+    "output": 4096
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "JPY",
+      "unit": "1M_tokens",
+      "input": 60,
+      "output": 250,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-01-28",
+    "knowledge_cutoff": null,
+    "description": "本日我々は、純国産生成AI基盤モデルPLaMoの最新バージョンであるPLaMo 2.2 Primeをリリースしました。PLaMo 2.2 Primeでは社内外からのフィードバックをもとに、事後学習データを追加することで性能を向上させています。\n英語指示追従能力を改善しました。最近の主流ベンチマークの1つであるIFBenchにおいてPLaMo 2.1 Primeと比べて10%近い改善を達成しました。\n日本語指示追従能力を改善しました。JFBenchという日本語に特化したベンチマークスイートを開発・公開し、一部の設定ではフロンティアモデルに迫る改善を実現しました。\nMulti-turnロールプレイ能力を改善しました。PFNが開発するAI面接サービスであるTalent Scouterを題材としたデータセットを開発し、PLaMo 2.1 Primeと比べて15%近い改善を達成しました。\n医療分野におけるQA能力を改善しました。PFNが開発するMedRECT-jaデータセットにおいて、一部の指標ではフロンティアモデルに迫る性能を達成しました。また日本医師国家試験においてPLaMo 2.1 Primeと比べて15%近い改善を達成しました。",
+    "docs": "https://www.preferred.jp/ja/blog/tech/plamo-2-2-prime-release",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-06-22",
+      "shutdown_date": "2026-09-30",
+      "replacement": [
+        "plamo-3.0-prime"
+      ],
+      "source": "https://plamo.preferredai.jp/news/20260622-plamo-api-new-plan-migration"
+    }
+  },
+  "providers": [
+    {
+      "id": "pfn",
+      "model": "plamo-2.2-prime",
+      "base_url": "https://api.platform.preferredai.jp",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "今天，我们发布了纯日本国产生成式 AI 基础模型 PLaMo 的最新版本 PLaMo 2.2 Prime。PLaMo 2.2 Prime 根据公司内外的反馈追加了后训练数据，从而提升了性能。\n改进了英语指令遵循能力。在近期主流基准之一 IFBench 上，比 PLaMo 2.1 Prime 提升近 10%。\n改进了日语指令遵循能力。我们开发并公开了专注日语的基准套件 JFBench，在部分设置下实现了接近前沿模型的改进。\n改进了多轮角色扮演能力。我们以 PFN 开发的 AI 面试服务 Talent Scouter 为题材开发了数据集，比 PLaMo 2.1 Prime 提升近 15%。\n改进了医疗领域的问答能力。在 PFN 开发的 MedRECT-ja 数据集上，部分指标达到接近前沿模型的性能；在日本医师国家考试上，也比 PLaMo 2.1 Prime 提升近 15%。"
+    },
+    "en": {
+      "description": "Today we released PLaMo 2.2 Prime, the latest version of PLaMo, the purely Japanese-made generative AI foundation model. PLaMo 2.2 Prime improves performance by adding post-training data based on feedback from inside and outside the company.\nImproved English instruction following. On IFBench, one of the recent mainstream benchmarks, it achieved an improvement of nearly 10% over PLaMo 2.1 Prime.\nImproved Japanese instruction following. We developed and released JFBench, a benchmark suite specialized for Japanese, and achieved improvements approaching frontier models in some settings.\nImproved multi-turn role-play. We developed a dataset based on Talent Scouter, an AI interview service developed by PFN, and achieved an improvement of nearly 15% over PLaMo 2.1 Prime.\nImproved QA in the medical domain. On the MedRECT-ja dataset developed by PFN, it achieved performance approaching frontier models on some metrics. It also achieved an improvement of nearly 15% over PLaMo 2.1 Prime on the Japanese National Medical Licensing Examination."
+    }
+  },
+  "sources": [
+    {
+      "title": "PLaMo 2.2 Primeをリリースしました（2026.01.28）",
+      "url": "https://www.preferred.jp/ja/blog/tech/plamo-2-2-prime-release",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "PLaMo API リファレンス（存档 2026-06-22，原网址 https://docs.plamo.preferredai.jp/ja/api）",
+      "url": "https://web.archive.org/web/20260622201718/https://docs.plamo.preferredai.jp/ja/api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "PLaMo API 新プランへの移行および利用規約改定に関するお知らせ（2026-06-22）",
+      "url": "https://plamo.preferredai.jp/news/20260622-plamo-api-new-plan-migration",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "PLaMo 公式サイト（料金・お知らせ本文，由前端渲染）",
+      "url": "https://plamo.preferredai.jp/assets/index-DoYO6HEt.js",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "PLaMo API 页面正文（存档 2026-02-04，原网址 https://plamo.preferredai.jp/assets/index-NdnbByIw.js）",
+      "url": "https://web.archive.org/web/20260204012052/https://plamo.preferredai.jp/assets/index-NdnbByIw.js",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

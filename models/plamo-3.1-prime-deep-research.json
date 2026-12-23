@@ -1,0 +1,81 @@
+{
+  "id": "plamo-3.1-prime-deep-research",
+  "object": "model",
+  "created": 1793059200,
+  "owned_by": "pfn",
+  "name": "PLaMo 3.1 Prime Deep Research",
+  "api": {
+    "types": [
+      "responses"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-27",
+    "knowledge_cutoff": null,
+    "description": "plamo-3.1-prime-deep-research is a model that searches the web repeatedly for a question and writes a report with citations. Use it through the Responses API with background: true as an asynchronous job. A report takes from a few minutes to tens of minutes. Results are kept for 24 hours after the job finishes.",
+    "docs": "https://docs.plamo.preferredai.jp/en/deep-research",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pfn",
+      "model": "plamo-3.1-prime-deep-research",
+      "base_url": "https://api.platform.preferredai.jp",
+      "endpoints": {
+        "responses": "POST /v1/responses"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "plamo-3.1-prime-deep-research 是一个针对问题反复搜索网络并撰写带引用报告的模型。请通过 Responses API 并设置 background: true，以异步任务方式使用。生成一份报告需要几分钟到几十分钟。结果在任务结束后保留 24 小时。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Deep Research | PLaMo",
+      "url": "https://docs.plamo.preferredai.jp/en/deep-research",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Reference | PLaMo",
+      "url": "https://docs.plamo.preferredai.jp/en/api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing and Data Handling | PLaMo",
+      "url": "https://docs.plamo.preferredai.jp/en/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "国産生成AI基盤モデルPLaMo PrimeにWeb検索・Deep Research搭載（2026.10.27）",
+      "url": "https://www.preferred.jp/ja/news/pr20261027",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

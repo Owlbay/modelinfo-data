@@ -1,0 +1,83 @@
+{
+  "id": "gpt-5-search-api",
+  "object": "model",
+  "created": null,
+  "owned_by": "openai",
+  "name": "GPT-5 Search API",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 200000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 1.25,
+      "output": 10,
+      "cache_read": 0.125,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://developers.openai.com/api/docs/guides/tools-web-search",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "openai",
+      "model": "gpt-5-search-api",
+      "base_url": "https://api.openai.com",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {},
+  "sources": [
+    {
+      "title": "Web search | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/guides/tools-web-search",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing（Specialized models · Search）| OpenAI API",
+      "url": "https://developers.openai.com/api/docs/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create chat completion | OpenAI API Reference",
+      "url": "https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/create",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

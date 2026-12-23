@@ -1,0 +1,98 @@
+{
+  "id": "sensechat-vision",
+  "object": "model",
+  "created": 1718582400,
+  "owned_by": "sensetime",
+  "name": "SenseChat-Vision",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 16384,
+    "input": null,
+    "output": 16384
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 10,
+      "output": 60,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2024-06-17",
+    "knowledge_cutoff": null,
+    "description": "日日新-商量图文多模态大模型\n全面实现模型基础能力优化，在对象属性识别、空间关系、动作事件识别、场景理解、情感识别、逻辑常识推理和文本理解生成上都实现了较大提升。\n多样化图表理解能力提升。带有具体数据的基础统计图表如条形图、折线图、饼图、表格等图表的高精度理解，并在复杂图表的理解上有所提高。\n学科相关解题能力小幅度提升，包括意图理解，过程分析，支持标准LaTeX格式输出。\n中英文OCR能力优化，实现繁体、手写体识别有明显提升，书法、日韩识别能力小幅提升。",
+    "docs": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/model/mllm",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "sensenova",
+      "model": "SenseChat-Vision",
+      "base_url": "https://api.sensenova.cn/compatible-mode/v2",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "SenseNova SenseChat image-text multimodal large model\nThe model's basic capabilities are optimized across the board, with considerable improvements in object attribute recognition, spatial relations, action and event recognition, scene understanding, emotion recognition, logical and common-sense reasoning, and text understanding and generation.\nImproved understanding of diverse charts: high-precision understanding of basic statistical charts with specific data, such as bar charts, line charts, pie charts and tables, along with improvements in understanding complex charts.\nSlight improvement in solving subject-related problems, including intent understanding and process analysis, with support for output in standard LaTeX format.\nOptimized Chinese and English OCR, with clear improvements in recognizing traditional Chinese characters and handwriting, and slight improvements in recognizing calligraphy, Japanese and Korean."
+    }
+  },
+  "sources": [
+    {
+      "title": "日日新-商量图文多模态大模型（SenseChat-Vision） | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/model/mllm",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "发布动态 | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/release",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Tokens按量后付费 | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/pricing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI 接口兼容模式（含模型列表与单价） | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/overview/compatible-mode",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "图文对话生成 | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/vision/ChatCompletions/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "phoenix-v1.0",
+  "object": "model",
+  "created": null,
+  "owned_by": "leonardo",
+  "name": "Phoenix 1.0",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": [
+      "@leonardo-ai/sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Phoenix is Leonardo.Ai's foundational image generation model available in Phoenix 0.9 and Phoenix 1.0.\nHere's what you can expect from Phoenix:\nPrompt adherence, maximized: Expect image outputs that are high on fidelity. Phoenix faithfully follows your prompt, even for long, detailed instructions.\nCoherent text in images: Phoenix is capable of rendering coherent text in a wide variety of contexts - including reasonably long strings of text and even sentences.\nRapidly ideate with Iterate: Edit with short, everyday phrases using our Iterate feature, to achieve perfect image generations, faster.",
+    "docs": "https://docs.leonardo.ai/docs/phoenix",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "leonardo",
+      "model": "phoenix-v1.0",
+      "base_url": "https://cloud.leonardo.ai",
+      "endpoints": {
+        "images": "POST /api/rest/v2/generations"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "de7d3faf-762f-48e0-b3b7-9d0ac3a3fcf3"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Phoenix 是 Leonardo.Ai 的基础图像生成模型，提供 Phoenix 0.9 和 Phoenix 1.0 两个版本。\nPhoenix 能带来以下表现：\n最大限度遵循提示词：图像输出高度还原。即使是冗长、详细的指令，Phoenix 也会忠实遵循你的提示词。\n图像中文字连贯：Phoenix 能在多种场景中渲染连贯的文字，包括相当长的字符串，甚至完整的句子。\n用 Iterate 快速构思：通过我们的 Iterate 功能，用简短的日常用语进行编辑，更快得到理想的图像。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Phoenix | Leonardo.Ai API Docs",
+      "url": "https://docs.leonardo.ai/docs/phoenix",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create Async Generation | Leonardo.Ai API Reference v2",
+      "url": "https://docs.leonardo.ai/reference/creategeneration",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Leonardo Phoenix - Leonardo.Ai's Foundational Model | Leonardo.Ai Help Center",
+      "url": "https://intercom.help/leonardo-ai/en/articles/9698289-leonardo-phoenix-leonardo-ai-s-foundational-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Refer to Commonly Used API Values | Leonardo.Ai API Docs",
+      "url": "https://docs.leonardo.ai/docs/commonly-used-api-values",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Leonardo.Ai Official SDKs",
+      "url": "https://docs.leonardo.ai/docs/leonardoai-official-sdks",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "plamo-3.0-translate",
+  "object": "model",
+  "created": 1796688000,
+  "owned_by": "pfn",
+  "name": "PLaMo 3 Translate",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 32768,
+    "input": null,
+    "output": 32768
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "JPY",
+      "unit": "1M_tokens",
+      "input": 60,
+      "output": 250,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-08",
+    "knowledge_cutoff": null,
+    "description": "The translation models plamo-3.0-translate and plamo-3.0-translate-trial translate without any special prompt. Put the source text in the user message of messages, and the target language in target_lang of chat_template_kwargs. 53 languages including Japanese and English, plus Easy Japanese, are supported (Supported Languages). The other request parameters are the same as for Chat Completions.",
+    "docs": "https://docs.plamo.preferredai.jp/en/translate",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pfn",
+      "model": "plamo-3.0-translate",
+      "base_url": "https://api.platform.preferredai.jp",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "plamo-3.0-translate-trial"
+  ],
+  "translations": {
+    "zh": {
+      "description": "翻译模型 plamo-3.0-translate 和 plamo-3.0-translate-trial 无需任何特殊提示词即可翻译。将原文放在 messages 的 user 消息中，将目标语言放在 chat_template_kwargs 的 target_lang 中。支持包括日语和英语在内的 53 种语言，以及简易日语（见支持的语言）。其他请求参数与 Chat Completions 相同。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Translation | PLaMo",
+      "url": "https://docs.plamo.preferredai.jp/en/translate",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Reference | PLaMo",
+      "url": "https://docs.plamo.preferredai.jp/en/api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing and Data Handling | PLaMo",
+      "url": "https://docs.plamo.preferredai.jp/en/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "PFN、翻訳特化型大規模言語モデル PLaMo 3 Translateを 低価格・高品質なAI翻訳APIとして提供開始（2026.12.08）",
+      "url": "https://www.preferred.jp/ja/news/pr20261208",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "PLaMo 公式サイト（料金・お知らせ本文，由前端渲染）",
+      "url": "https://plamo.preferredai.jp/assets/index-DoYO6HEt.js",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

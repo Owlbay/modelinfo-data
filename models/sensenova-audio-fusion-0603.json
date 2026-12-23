@@ -1,0 +1,109 @@
+{
+  "id": "sensenova-audio-fusion-0603",
+  "object": "model",
+  "created": 1748908800,
+  "owned_by": "sensetime",
+  "name": "SenseNova-Audio-Fusion-0603",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_characters",
+      "input": 350,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2025-06-03",
+    "knowledge_cutoff": null,
+    "description": "日日新-语音大模型-语音合成（音色融合）\n1. 支持丰富音色选择：提供36种系统音色。 2. 支持语音参数调节：可灵活调整音量、音调、语速等语音表现参数。 3. 支持融合音色混音：可通过设定多音色权重，实现按比例混合输出。 4. 支持流式输出：适用于低延迟、边合成边播放的实时语音生成需求。",
+    "docs": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/model/audio",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "sensenova",
+      "model": "SenseNova-Audio-Fusion-0603",
+      "base_url": "https://api.sensenova.cn",
+      "endpoints": {
+        "audio": "POST /v1/audio/speech_fusion"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "sensenova",
+      "model": "SenseNova-Audio-Fusion-0603",
+      "base_url": "wss://api.sensenova.cn",
+      "endpoints": {
+        "audio": "WS /v1/audio/ws/speech_fusion"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "SenseNova speech large model - speech synthesis (voice fusion)\n1. A rich choice of voices: 36 system voices are provided. 2. Adjustable speech parameters: volume, pitch, speed and other speech expression parameters can be flexibly adjusted. 3. Mixing of fused voices: proportional mixed output can be achieved by setting weights for multiple voices. 4. Streaming output: suitable for real-time speech generation needs with low latency and playback during synthesis."
+    }
+  },
+  "sources": [
+    {
+      "title": "日日新-语音大模型（SenseNova-Audio-Fusion-0603） | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/model/audio",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "发布动态 | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/release",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Tokens按量后付费 | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/pricing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "语音合成-音色融合v1 | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/audio/TTS/Speech_Fusion/V1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "语音合成-音色融合v2 | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/audio/TTS/Speech_Fusion/V2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "语音合成-音色融合WebSocket | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/audio/TTS/Speech_Fusion/Speech_Fusion_wss",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "audio1.0",
+  "object": "model",
+  "created": null,
+  "owned_by": "shengshu",
+  "name": "audio1.0",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 0.05,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 0.3125,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Used to generate a segment of audio from an input prompt (supports generating sound effects and background music, BGM)",
+    "docs": "https://platform.vidu.com/docs/api-reference/audio-generation/text-to-audio",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "shengshu",
+      "model": "audio1.0",
+      "base_url": "https://api.vidu.com",
+      "endpoints": {
+        "audio": "POST /ent/v2/text2audio"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "用于根据输入的提示词生成一段音频（支持生成音效和背景音乐 BGM）"
+    }
+  },
+  "sources": [
+    {
+      "title": "Text to Audio | Vidu API",
+      "url": "https://platform.vidu.com/docs/api-reference/audio-generation/text-to-audio",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Controllable Text to Sound | Vidu API",
+      "url": "https://platform.vidu.com/docs/api-reference/audio-generation/timing-to-audio",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Vidu API",
+      "url": "https://platform.vidu.com/docs/overview/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "产品定价 | Vidu API（1 积分 = 0.03125 元）",
+      "url": "https://platform.vidu.cn/docs/overview/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "sensechat-turbo",
+  "object": "model",
+  "created": null,
+  "owned_by": "sensetime",
+  "name": "SenseChat-Turbo",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai",
+      "sensenova"
+    ]
+  },
+  "limits": {
+    "context": 32768,
+    "input": null,
+    "output": 32768
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 0.3,
+      "output": 0.6,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "适用于快速问答、模型微调场景",
+    "docs": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/overview/compatible-mode",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "sensenova",
+      "model": "SenseChat-Turbo",
+      "base_url": "https://api.sensenova.cn/compatible-mode/v2",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "SenseChat-Turbo-1202"
+  ],
+  "translations": {
+    "en": {
+      "description": "Suitable for quick question answering and model fine-tuning scenarios"
+    }
+  },
+  "sources": [
+    {
+      "title": "OpenAI 接口兼容模式（含模型列表与单价） | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/overview/compatible-mode",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "商量大语言模型-通用（2026-02-18 存档，原网址 https://www.sensecore.cn/help/docs/model-as-a-service/nova/model/llm/GeneralLLM）",
+      "url": "https://web.archive.org/web/20260218161648/https://www.sensecore.cn/help/docs/model-as-a-service/nova/model/llm/GeneralLLM",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Tokens按量后付费（2026-01-14 存档，原网址 https://www.sensecore.cn/help/docs/model-as-a-service/nova/pricing）",
+      "url": "https://web.archive.org/web/20260114034653/https://www.sensecore.cn/help/docs/model-as-a-service/nova/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Tokens量包预付费 | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/pricing/pricing_token_quota",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "TPM配额包预付费 | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/pricing/pricing_tpm_quota",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "对话生成（无会话历史） | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/chat/ChatCompletions/ChatCompletion",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "官方库（Python 库 sensenova） | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/chat/GetStarted/Library",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "发布动态 | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/release",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

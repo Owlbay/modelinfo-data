@@ -1,0 +1,94 @@
+{
+  "id": "code-search-ada-code-001",
+  "object": "model",
+  "created": 1643068800,
+  "owned_by": "openai",
+  "name": "code-search-ada-code-001",
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 2048,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 4,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2022-01-25",
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://openai.com/index/introducing-text-and-code-embeddings/",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2023-07-06",
+      "shutdown_date": "2024-01-04",
+      "replacement": [
+        "text-embedding-3-small"
+      ],
+      "source": "https://developers.openai.com/api/docs/deprecations"
+    }
+  },
+  "providers": [
+    {
+      "id": "openai",
+      "model": "code-search-ada-code-001",
+      "base_url": "https://api.openai.com",
+      "endpoints": {
+        "embeddings": "POST /v1/embeddings"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {},
+  "sources": [
+    {
+      "title": "Introducing text and code embeddings | OpenAI",
+      "url": "https://openai.com/index/introducing-text-and-code-embeddings/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deprecations | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "New and improved embedding model（旧向量模型上下文 2048）| OpenAI",
+      "url": "https://openai.com/index/new-and-improved-embedding-model/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create embeddings | OpenAI API Reference",
+      "url": "https://developers.openai.com/api/reference/resources/embeddings/methods/create",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

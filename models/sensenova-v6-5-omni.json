@@ -1,0 +1,73 @@
+{
+  "id": "sensenova-v6-5-omni",
+  "object": "model",
+  "created": null,
+  "owned_by": "sensetime",
+  "name": "SenseNova-V6-5-Omni",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "output": [
+      "text",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "SenseNova-V6-5-Omni接口当前主要提供全双工方案接入（通过RTC频道进行实时交互）；半双工方案目前正在升级整合，后续将会支持在websocket连接内的半双工交互能力。",
+    "docs": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/vision/Interfusion",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "sensenova",
+      "model": "SenseNova-V6-5-Omni",
+      "base_url": "wss://api.sensenova.cn",
+      "endpoints": {
+        "realtime": "WS /agent-5o/duplex/ws2"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "SenseNova-V6.5-Omni-20251205-websearch"
+  ],
+  "translations": {
+    "en": {
+      "description": "The SenseNova-V6-5-Omni interface currently mainly provides full-duplex access (real-time interaction through an RTC channel); the half-duplex solution is being upgraded and integrated, and half-duplex interaction within a WebSocket connection will be supported later."
+    }
+  },
+  "sources": [
+    {
+      "title": "实时交互融合模型（SenseNova-V6-5-Omni 接入说明） | 大装置帮助中心",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/vision/Interfusion",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

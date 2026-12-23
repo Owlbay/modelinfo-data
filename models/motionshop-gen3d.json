@@ -1,0 +1,111 @@
+{
+  "id": "motionshop-gen3d",
+  "object": "model",
+  "created": 1730937600,
+  "owned_by": "alibaba",
+  "name": "motionshop-gen3d",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 1,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-11-07",
+    "knowledge_cutoff": null,
+    "description": "Motionshop-gen3d模型是一款用于辅助Motionshop的图生3D模型，可基于人物图片生成符合Motionshop视频合成要求的3D角色形象。",
+    "docs": "https://web.archive.org/web/20250216095928/https://help.aliyun.com/zh/model-studio/developer-reference/motionshop-gen3d-api",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2025-04-02",
+      "shutdown_date": "2025-05-08",
+      "replacement": [
+        "animate-anyone-gen2"
+      ],
+      "source": "https://help.aliyun.com/zh/model-studio/model-depreciation"
+    }
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "motionshop-gen3d",
+      "base_url": "https://dashscope.aliyuncs.com",
+      "endpoints": {
+        "3d": "POST /api/v1/services/aigc/video-generation/3d-generation"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "The Motionshop-gen3d model is an image-to-3D model that assists Motionshop. It can generate, from a character image, a 3D character model that meets the video synthesis requirements of Motionshop."
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Motionshop3D角色生成API详情（原网址 https://help.aliyun.com/zh/model-studio/developer-reference/motionshop-gen3d-api）",
+      "url": "https://web.archive.org/web/20250216095928/https://help.aliyun.com/zh/model-studio/developer-reference/motionshop-gen3d-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：幻影人像Motionshop 快速开始（原网址 https://help.aliyun.com/zh/model-studio/motionshop-quick-start）",
+      "url": "https://web.archive.org/web/20250615032855/https://help.aliyun.com/zh/model-studio/motionshop-quick-start",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：模型列表与价格（原网址 https://help.aliyun.com/zh/model-studio/models）",
+      "url": "https://web.archive.org/web/20250707192422/https://help.aliyun.com/zh/model-studio/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：百炼产品更新公告（原网址 https://help.aliyun.com/zh/model-studio/getting-started/model-studio-release-notes/）",
+      "url": "https://web.archive.org/web/20250129134320/https://help.aliyun.com/zh/model-studio/getting-started/model-studio-release-notes/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：模型下线机制说明（原网址 https://help.aliyun.com/zh/model-studio/model-depreciation）",
+      "url": "https://web.archive.org/web/20250515011023/https://help.aliyun.com/zh/model-studio/model-depreciation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型下线机制说明-大模型服务平台百炼(Model Studio)-阿里云帮助中心",
+      "url": "https://help.aliyun.com/zh/model-studio/model-depreciation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "大模型服务平台百炼部分历史快照模型下线通知-阿里云官网公告",
+      "url": "https://www.aliyun.com/notice/117139",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "code-search-babbage-text-001",
+  "object": "model",
+  "created": 1643068800,
+  "owned_by": "openai",
+  "name": "code-search-babbage-text-001",
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 2048,
+    "input": 2046,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 5,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2022-01-25",
+    "knowledge_cutoff": "2020-08",
+    "description": "Code search: Find relevant code with a query in natural language.",
+    "docs": "https://openai.com/index/introducing-text-and-code-embeddings/",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2023-07-06",
+      "shutdown_date": "2024-01-04",
+      "replacement": [
+        "text-embedding-3-small"
+      ],
+      "source": "https://developers.openai.com/api/docs/deprecations"
+    }
+  },
+  "providers": [
+    {
+      "id": "openai",
+      "model": "code-search-babbage-text-001",
+      "base_url": "https://api.openai.com",
+      "endpoints": {
+        "embeddings": "POST /v1/embeddings"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "代码搜索：用自然语言查询查找相关代码。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Introducing text and code embeddings | OpenAI",
+      "url": "https://openai.com/index/introducing-text-and-code-embeddings/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deprecations | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GPT-4 API general availability and deprecation of older models in the Completions API | OpenAI",
+      "url": "https://openai.com/index/gpt-4-api-general-availability/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "New and improved embedding model（旧向量模型上下文长度 2048）| OpenAI",
+      "url": "https://openai.com/index/new-and-improved-embedding-model/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "platform.openai.com 文档正文脚本：Embeddings 指南（第一代模型最大输入 2046、知识截止 Aug 2020）| OpenAI API（存档，2023-11-13）",
+      "url": "https://web.archive.org/web/20231113195222id_/https://openaiapi-site.azureedge.net/public-assets/d/c74a6031d2/static/js/913.cb3702d7.chunk.js",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "id": "wan2.1-i2v-plus",
+  "object": "model",
+  "created": 1737331200,
+  "owned_by": "alibaba",
+  "name": "Wan2.1-I2V-Plus",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": [
+      "dashscope-sdk-official"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.1,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "input": null,
+      "output": 0.7,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2025-01-20",
+    "knowledge_cutoff": null,
+    "description": "Wan2.1 image to video Plus version, make the static image generated video. Support for large and complex movements, adherence to physical laws, artistic styles, and visual quality of movies. The ability to follow instructions is further improved, and better video quality.",
+    "docs": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/wan2-1-i2v-plus",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-11-30",
+      "shutdown_date": "2027-03-01",
+      "replacement": [
+        "wan3.0-video"
+      ],
+      "source": "https://www.aliyun.com/notice/118917"
+    }
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "wan2.1-i2v-plus",
+      "base_url": "https://{WorkspaceId}.ap-southeast-1.maas.aliyuncs.com",
+      "endpoints": {
+        "video": "POST /api/v1/services/aigc/video-generation/video-synthesis"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "alibaba",
+      "model": "wanx2.1-i2v-plus",
+      "base_url": "https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com",
+      "endpoints": {
+        "video": "POST /api/v1/services/aigc/video-generation/video-synthesis"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "wanx2.1-i2v-plus"
+  ],
+  "translations": {
+    "zh": {
+      "description": "万相2.1-图生视频Plus版，让静态图片生成视频。支持大幅度复杂运动、遵循物理规律、艺术风格与电影级画面质感，指令遵循能力进一步提升，视频质量更佳。"
+    }
+  },
+  "sources": [
+    {
+      "title": "wan2.1-i2v-plus — Alibaba Cloud Model Studio",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/wan2-1-i2v-plus",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "wanx2.1-i2v-plus — Alibaba Cloud Model Studio",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/wanx2-1-i2v-plus",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Wan - image-to-video - first frame API reference (2.1-2.6) | Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/image-to-video-api-reference",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "阿里云百炼模型价格-大模型服务平台百炼(Model Studio)-阿里云帮助中心",
+      "url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型上架与更新-大模型服务平台百炼-阿里云",
+      "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "【大模型服务平台百炼】部分历史老旧模型下线通知-阿里云官网公告",
+      "url": "https://www.aliyun.com/notice/118917",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "部分历史老旧模型下线通知 - 千问AI平台",
+      "url": "https://platform.qianwenai.com/docs/changelog/model-deprecations/118917.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

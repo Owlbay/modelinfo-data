@@ -1,0 +1,110 @@
+{
+  "id": "plamo-beta",
+  "object": "model",
+  "created": null,
+  "owned_by": "pfn",
+  "name": "PLaMo β版",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 4096,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "JPY",
+      "unit": "1M_tokens",
+      "input": 0,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "今回の無料トライアルでは、PFEがPLaMo-100Bをベースに指示学習やモデルマージを行い、日本語・英語の文章生成能力をさらに強化したPLaMo β版を法人・個人問わず期間限定で提供します。どなたでも簡単に利用できるので、チャット形式による日本語の対話や、アプリ開発のバックエンドへの導入をお試しいただけます。",
+    "docs": "https://www.preferred.jp/ja/news/pr20240807/",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2024-12-02",
+      "source": "https://plamo.preferredai.jp/news/20241202-plamo-trial-close"
+    }
+  },
+  "providers": [
+    {
+      "id": "pfn",
+      "model": "plamo-beta",
+      "base_url": "https://platform.preferredai.jp/api/completion",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "本次免费试用面向法人和个人，限期提供 PLaMo β 版：PFE 以 PLaMo-100B 为基础进行指令训练和模型合并，进一步强化了日语、英语文本生成能力。任何人都可以轻松使用，可以试用聊天形式的日语对话，或将其引入应用开发的后端。"
+    },
+    "en": {
+      "description": "In this free trial, PLaMo β, for which PFE performed instruction tuning and model merging on the basis of PLaMo-100B to further strengthen its Japanese and English text generation, is offered for a limited time to both companies and individuals. Anyone can use it easily, so you can try Japanese conversation in chat form or its integration into the backend of application development."
+    }
+  },
+  "sources": [
+    {
+      "title": "PFEが開発する大規模言語モデルPLaMo β版の無料トライアルの申込受付を開始（2024.08.07）",
+      "url": "https://www.preferred.jp/ja/news/pr20240807/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "PLaMo β版 に Function Calling 機能が具備されました（2024-09-06）",
+      "url": "https://plamo.preferredai.jp/news/20240906-new-function-calling",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "PLaMo β版 トライアルの終了について（2024-12-02）",
+      "url": "https://plamo.preferredai.jp/news/20241202-plamo-trial-close",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "PLaMo β API ガイド（存档 2025-07-02，原网址 https://plamo.preferredai.jp/assets/index-Ci9d-Y5a.js，页面 /docs 由前端渲染）",
+      "url": "https://web.archive.org/web/20250702092003/https://plamo.preferredai.jp/assets/index-Ci9d-Y5a.js",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "PLaMo 公式サイト（料金・お知らせ本文，由前端渲染）",
+      "url": "https://plamo.preferredai.jp/assets/index-DoYO6HEt.js",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "事後学習でPLaMoのコンテキスト長を4倍の16kにしました（16384）",
+      "url": "https://www.preferred.jp/ja/blog/tech/extending-plamo-context-length",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

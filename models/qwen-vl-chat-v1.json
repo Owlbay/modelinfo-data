@@ -1,0 +1,117 @@
+{
+  "id": "qwen-vl-chat-v1",
+  "object": "model",
+  "created": null,
+  "owned_by": "alibaba",
+  "name": "Qwen-VL-Chat",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "dashscope-sdk-official"
+    ]
+  },
+  "limits": {
+    "context": 8000,
+    "input": 6000,
+    "output": 1500
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "通义千问VL支持灵活的交互方式，包括多图、多轮问答、创作等能力的模型。",
+    "docs": "https://web.archive.org/web/20240614215222/https://help.aliyun.com/zh/dashscope/developer-reference/tongyi-qianwen-vl-api",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2025-12-25",
+      "shutdown_date": "2026-03-30",
+      "replacement": [
+        "qwen3.5-flash"
+      ],
+      "source": "https://help.aliyun.com/zh/model-studio/model-depreciation"
+    }
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "qwen-vl-chat-v1",
+      "base_url": "https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com",
+      "endpoints": {
+        "chat": "POST /api/v1/services/aigc/multimodal-generation/generation"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "A Qwen-VL model that supports flexible interaction, including capabilities such as multi-image input, multi-turn Q&A, and creative writing."
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：如何使用通义千问开源多模态模型API_模型服务灵积(DashScope)-阿里云帮助中心（2024-06-14）",
+      "url": "https://web.archive.org/web/20240614215222/https://help.aliyun.com/zh/dashscope/developer-reference/tongyi-qianwen-vl-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：通义千问VL 计量计费_模型服务灵积(DashScope)-阿里云帮助中心（2024-03-05）",
+      "url": "https://web.archive.org/web/20240305081510/https://help.aliyun.com/zh/dashscope/developer-reference/tongyi-qianwen-vl-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：模型列表-大模型服务平台百炼-阿里云（2025-07-07，原网址 https://help.aliyun.com/zh/model-studio/models）",
+      "url": "https://web.archive.org/web/20250707192422/https://help.aliyun.com/zh/model-studio/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：模型列表-大模型服务平台百炼-阿里云（2026-03-09，原网址 https://help.aliyun.com/zh/model-studio/models）",
+      "url": "https://web.archive.org/web/20260309124508/https://help.aliyun.com/zh/model-studio/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：如何使用Qwen-VL模型_大模型服务平台百炼（2025-03-03）",
+      "url": "https://web.archive.org/web/20250303011400/https://help.aliyun.com/zh/model-studio/user-guide/vision/?spm=a2c4g.11186623.help-menu-2400256.d_1_0_1.27205b24fmuSvU",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "DashScope API 参考（北京地域多模态模型调用地址）-大模型服务平台百炼-阿里云帮助中心",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-api-via-dashscope",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "【大模型服务平台百炼】部分历史主线模型下线通知-阿里云官网公告",
+      "url": "https://www.aliyun.com/notice/117824",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：模型下线机制说明-大模型服务平台百炼-阿里云（2026-04-21，列有替代模型）",
+      "url": "https://web.archive.org/web/20260421121634/https://help.aliyun.com/zh/model-studio/model-depreciation?spm=0.0.0.i4",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型下线机制说明-大模型服务平台百炼-阿里云",
+      "url": "https://help.aliyun.com/zh/model-studio/model-depreciation",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

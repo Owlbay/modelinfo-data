@@ -1,0 +1,119 @@
+{
+  "id": "plamo-2.0-prime",
+  "object": "model",
+  "created": 1747872000,
+  "owned_by": "pfn",
+  "name": "PLaMo 2.0 Prime",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 32768,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "JPY",
+      "unit": "1M_tokens",
+      "input": 60,
+      "output": 250,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-05-22",
+    "knowledge_cutoff": null,
+    "description": "PLaMo 2.0 Primeは、このPLaMo 2.0-31Bの指示学習済みモデルを推論向けに最適化したモデルで、独自トークナイザの採用、コンテキスト長の拡大などによって処理の効率化、より複雑な長文への対応を実現しました。なお、PLaMo 2.0 Primeは様々な効率化により、PLaMo 1.0 Primeの4分の1以下となる新価格で提供します。",
+    "docs": "https://www.preferred.jp/ja/news/pr20250522/",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-06-22",
+      "shutdown_date": "2026-09-30",
+      "replacement": [
+        "plamo-3.0-prime"
+      ],
+      "source": "https://plamo.preferredai.jp/news/20260622-plamo-api-new-plan-migration"
+    }
+  },
+  "providers": [
+    {
+      "id": "pfn",
+      "model": "plamo-2.0-prime",
+      "base_url": "https://api.platform.preferredai.jp",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "PLaMo 2.0 Prime 是将 PLaMo 2.0-31B 的指令训练模型针对推理进行优化的模型，通过采用自研分词器、扩大上下文长度等，提高了处理效率，并能应对更复杂的长文本。此外，得益于多项效率改进，PLaMo 2.0 Prime 以不到 PLaMo 1.0 Prime 四分之一的新价格提供。"
+    },
+    "en": {
+      "description": "PLaMo 2.0 Prime is a model that optimizes the instruction-tuned version of PLaMo 2.0-31B for inference. By adopting a proprietary tokenizer, extending the context length and more, it achieves more efficient processing and handles more complex long texts. Thanks to various efficiency improvements, PLaMo 2.0 Prime is offered at a new price that is a quarter or less of that of PLaMo 1.0 Prime."
+    }
+  },
+  "sources": [
+    {
+      "title": "より高性能になったPLaMo Primeを1/4以下の新価格で提供（2025.05.22）",
+      "url": "https://www.preferred.jp/ja/news/pr20250522/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "PLaMo API（存档 2025-07-02，原网址 https://plamo.preferredai.jp/api，页面由前端渲染）",
+      "url": "https://web.archive.org/web/20250702092003/https://plamo.preferredai.jp/api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "PLaMo API 页面正文（存档 2025-07-02，原网址 https://plamo.preferredai.jp/assets/index-Ci9d-Y5a.js）",
+      "url": "https://web.archive.org/web/20250702092003/https://plamo.preferredai.jp/assets/index-Ci9d-Y5a.js",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "PLaMo API リファレンス（存档 2026-06-22，原网址 https://docs.plamo.preferredai.jp/ja/api）",
+      "url": "https://web.archive.org/web/20260622201718/https://docs.plamo.preferredai.jp/ja/api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "PLaMo API 新プランへの移行および利用規約改定に関するお知らせ（2026-06-22）",
+      "url": "https://plamo.preferredai.jp/news/20260622-plamo-api-new-plan-migration",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "PLaMo 公式サイト（料金・お知らせ本文，由前端渲染）",
+      "url": "https://plamo.preferredai.jp/assets/index-DoYO6HEt.js",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "PLaMo 3.0 Prime β版をリリースしました（64K = 65,536 トークン）",
+      "url": "https://www.preferred.jp/ja/blog/tech/plamo-3-prime-beta-release",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

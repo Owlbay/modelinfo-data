@@ -1,0 +1,101 @@
+{
+  "id": "plamo-3.0-prime-beta",
+  "object": "model",
+  "created": 1773878400,
+  "owned_by": "pfn",
+  "name": "PLaMo 3.0 Prime β",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 65536,
+    "input": null,
+    "output": 20000
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "none",
+      "medium"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "JPY",
+      "unit": "1M_tokens",
+      "input": 0,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-03-19",
+    "knowledge_cutoff": null,
+    "description": "PLaMoは今回の世代よりReasoning（推論）能力を中核に据えたモデルへと進化しています。複数条件を論理的に整理し、段階的に結論を導く「信頼できる思考プロセス」を実行できる点が最大の特長です。\nPLaMo 3.0 Prime β版ではReasoning機能の採用により、以下の能力が大幅に向上しています。\n複雑な指示に追従する能力\n情報抽出・ロールプレイなど様々なタスクにおける質問応答・対話能力\n段階的推論を要する数理・アルゴリズム問題への対応力\nエージェント能力の基盤となるツール呼び出し能力",
+    "docs": "https://www.preferred.jp/ja/news/pr20260319",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-07-31",
+      "source": "https://web.archive.org/web/20260622201718/https://docs.plamo.preferredai.jp/ja/api"
+    }
+  },
+  "providers": [
+    {
+      "id": "pfn",
+      "model": "plamo-3.0-prime-beta",
+      "base_url": "https://api.platform.preferredai.jp",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": "reasoning_effort"
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "从这一代起，PLaMo 进化为以 Reasoning（推理）能力为核心的模型。其最大特点是能够执行「可信赖的思考过程」：有逻辑地梳理多个条件，逐步推导出结论。\nPLaMo 3.0 Prime β 版通过采用 Reasoning 功能，大幅提升了以下能力。\n遵循复杂指令的能力\n信息抽取、角色扮演等各类任务中的问答与对话能力\n应对需要逐步推理的数理与算法问题的能力\n作为智能体能力基础的工具调用能力"
+    },
+    "en": {
+      "description": "Starting with this generation, PLaMo has evolved into a model built around reasoning capability. Its greatest feature is the ability to carry out a \"reliable thinking process\" that logically organizes multiple conditions and derives conclusions step by step.\nBy adopting reasoning, PLaMo 3.0 Prime β greatly improves the following capabilities.\nFollowing complex instructions\nQuestion answering and dialogue across various tasks such as information extraction and role-play\nHandling mathematical and algorithmic problems that require step-by-step reasoning\nTool calling, which is the foundation of agent capabilities"
+    }
+  },
+  "sources": [
+    {
+      "title": "生成AI基盤モデルPLaMo 3.0 Primeβ版のモニター企業募集（2026.03.19）",
+      "url": "https://www.preferred.jp/ja/news/pr20260319",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "PLaMo API リファレンス（存档 2026-06-22，原网址 https://docs.plamo.preferredai.jp/ja/api）",
+      "url": "https://web.archive.org/web/20260622201718/https://docs.plamo.preferredai.jp/ja/api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "PLaMo 3.0 Prime β版をリリースしました（無償利用を前提にモニター企業を募集）",
+      "url": "https://www.preferred.jp/ja/blog/tech/plamo-3-prime-beta-release",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "omni-moderation-csam-latest",
+  "object": "model",
+  "created": 1794787200,
+  "owned_by": "openai",
+  "name": "OpenAI CSAM Image Classifier",
+  "api": {
+    "types": [
+      "moderation"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": 0,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-16",
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://developers.openai.com/api/docs/guides/csam-classifier",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "openai",
+      "model": "omni-moderation-csam-latest",
+      "base_url": "https://api.openai.com",
+      "endpoints": {
+        "moderation": "POST /v1/moderations"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {},
+  "sources": [
+    {
+      "title": "CSAM classifier | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/guides/csam-classifier",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create moderation | OpenAI API Reference",
+      "url": "https://developers.openai.com/api/reference/resources/moderations/methods/create",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Batch API（不支持 omni-moderation-csam-latest）| OpenAI API",
+      "url": "https://developers.openai.com/api/docs/guides/batch",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

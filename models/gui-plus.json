@@ -1,0 +1,101 @@
+{
+  "id": "gui-plus",
+  "object": "model",
+  "created": 1762905600,
+  "owned_by": "alibaba",
+  "name": "GUI-Plus",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "dashscope-sdk-official",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 256000,
+    "input": 254976,
+    "output": 32768
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 1.5,
+      "output": 4.5,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2025-11-12",
+    "knowledge_cutoff": null,
+    "description": "GUI系列图形界面交互基础模型，针对手机端与电脑端图形界面理解与交互任务，性能优于开源版同类GUI模型。全面升级跨平台界面理解与多步任务规划，支持跨应用复杂任务；具备精细化动作执行与多角色多智能体协作能力，胜任真实复杂交互场景。",
+    "docs": "https://docs.bailian.console.aliyun.com/zh/model-studio/gui-plus",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "gui-plus",
+      "base_url": "https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com",
+      "endpoints": {
+        "chat": "POST /compatible-mode/v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "gui-plus-2026-02-26"
+  ],
+  "translations": {
+    "en": {
+      "description": "A foundation model of the GUI series for graphical user interface interaction. For GUI understanding and interaction tasks on mobile phones and computers, it outperforms comparable open-source GUI models. It comprehensively upgrades cross-platform interface understanding and multi-step task planning and supports complex cross-application tasks. With fine-grained action execution and multi-role, multi-agent collaboration, it handles real, complex interaction scenarios."
+    }
+  },
+  "sources": [
+    {
+      "title": "gui-plus | 阿里云百炼",
+      "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/gui-plus",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "gui-plus | 阿里云帮助中心",
+      "url": "https://help.aliyun.com/zh/model-studio/gui-plus",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "界面交互专用模型：GUI Plus | 阿里云百炼",
+      "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/gui-automation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GUI-Plus OpenAI 兼容 API | 千问AI平台",
+      "url": "https://platform.qianwenai.com/docs/api-reference/gui-plus/openai.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型上架与更新 | 阿里云百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

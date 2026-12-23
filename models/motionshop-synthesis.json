@@ -1,0 +1,107 @@
+{
+  "id": "motionshop-synthesis",
+  "object": "model",
+  "created": 1730937600,
+  "owned_by": "alibaba",
+  "name": "motionshop-synthesis",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video",
+      "3d"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "input": null,
+      "output": 0.2,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-11-07",
+    "knowledge_cutoff": null,
+    "description": "motionshop-synthesis是一个视频合成模型，可将视频中的人物替换为指定3D角色形象并合成新视频。",
+    "docs": "https://web.archive.org/web/20241207044051/https://help.aliyun.com/zh/model-studio/developer-reference/motionshop-api",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2025-04-02",
+      "shutdown_date": "2025-05-08",
+      "replacement": [
+        "animate-anyone-gen2"
+      ],
+      "source": "https://help.aliyun.com/zh/model-studio/model-depreciation"
+    }
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "motionshop-synthesis",
+      "base_url": "https://dashscope.aliyuncs.com",
+      "endpoints": {
+        "video": "POST /api/v1/services/aigc/video-generation/video-synthesis"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "motionshop-synthesis is a video synthesis model that can replace the characters in a video with specified 3D character models and synthesize a new video."
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Motionshop视频合成API详情（原网址 https://help.aliyun.com/zh/model-studio/developer-reference/motionshop-api）",
+      "url": "https://web.archive.org/web/20241207044051/https://help.aliyun.com/zh/model-studio/developer-reference/motionshop-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：模型列表与价格（原网址 https://help.aliyun.com/zh/model-studio/models）",
+      "url": "https://web.archive.org/web/20250707192422/https://help.aliyun.com/zh/model-studio/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：百炼产品更新公告（原网址 https://help.aliyun.com/zh/model-studio/getting-started/model-studio-release-notes/）",
+      "url": "https://web.archive.org/web/20250129134320/https://help.aliyun.com/zh/model-studio/getting-started/model-studio-release-notes/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：模型下线机制说明（原网址 https://help.aliyun.com/zh/model-studio/model-depreciation）",
+      "url": "https://web.archive.org/web/20250515011023/https://help.aliyun.com/zh/model-studio/model-depreciation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型下线机制说明-大模型服务平台百炼(Model Studio)-阿里云帮助中心",
+      "url": "https://help.aliyun.com/zh/model-studio/model-depreciation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "大模型服务平台百炼部分历史快照模型下线通知-阿里云官网公告",
+      "url": "https://www.aliyun.com/notice/117139",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

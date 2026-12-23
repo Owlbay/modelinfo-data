@@ -1,0 +1,97 @@
+{
+  "id": "facechain-facedetect",
+  "object": "model",
+  "created": null,
+  "owned_by": "alibaba",
+  "name": "facechain-facedetect",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "对用户上传的人物图像进行检测，判断其中所包含的人脸是否符合facechain微调所需的标准，检测维度包括人脸数量、大小、角度、光照、清晰度等多维度，支持图像组输入，并返回每张图像对应的检测结果。",
+    "docs": "https://docs.bailian.console.aliyun.com/zh/model-studio/facechain-facedetect",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-11-30",
+      "shutdown_date": "2027-03-01",
+      "replacement": [
+        "qwen-image-3.0"
+      ],
+      "source": "https://www.aliyun.com/notice/118917"
+    }
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "facechain-facedetect",
+      "base_url": "https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com",
+      "endpoints": {
+        "images": "POST /api/v1/services/vision/facedetection/detect"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Checks portrait images uploaded by users to determine whether the faces they contain meet the standards required for facechain fine-tuning. Detection covers multiple dimensions, including the number, size, angle, lighting, and clarity of faces. It supports input of image groups and returns the detection result for each image."
+    }
+  },
+  "sources": [
+    {
+      "title": "facechain-facedetect - 阿里云百炼",
+      "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/facechain-facedetect",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "人物图像检测API详情 - 阿里云百炼",
+      "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/facechain-face-detection-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "阿里云百炼模型价格-大模型服务平台百炼(Model Studio)-阿里云帮助中心",
+      "url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "【大模型服务平台百炼】部分历史老旧模型下线通知-阿里云官网公告",
+      "url": "https://www.aliyun.com/notice/118917",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型下线机制说明-大模型服务平台百炼-阿里云",
+      "url": "https://help.aliyun.com/zh/model-studio/model-depreciation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "部分历史老旧模型下线通知 - 千问AI平台",
+      "url": "https://platform.qianwenai.com/docs/changelog/model-deprecations/118917.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

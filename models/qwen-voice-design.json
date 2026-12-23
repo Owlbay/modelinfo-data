@@ -1,0 +1,124 @@
+{
+  "id": "qwen-voice-design",
+  "object": "model",
+  "created": 1765497600,
+  "owned_by": "alibaba",
+  "name": "Qwen-Voice-Design",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 0.2,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 0.2,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-12-12",
+    "knowledge_cutoff": null,
+    "description": "Qwen Voice-Design model is a series of voice design models from Qwen Speech Model. It only requires a simple text description to quickly design a suitable voice. When used in conjunction with the qwen3-tts-vd-realtime model, it can design and output speech in 10 languages. Furthermore, the synthesized audio can adaptively adjust its tone based on the text and has good processing capabilities for complex text synthesis.",
+    "docs": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/newly-released-models",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-06-05",
+      "shutdown_date": "2026-10-10",
+      "replacement": [
+        "cosyvoice-v3.5-flash"
+      ],
+      "source": "https://platform.qianwenai.com/docs/changelog/model-deprecations/speech-mainline-models.md"
+    }
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "qwen-voice-design",
+      "base_url": "https://dashscope-intl.aliyuncs.com",
+      "endpoints": {
+        "audio": "POST /api/v1/services/audio/tts/customization"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "千问voice-design模型是千问语音模型的声音设计系列模型，仅需输入简单的文字描述，即可迅速设计出符合要求的相关声音。结合qwen3-tts-vd-realtime模型使用，可设计输出10个语种的语音。且合成音频可以根据文本自适应调节语气，对复杂文本合成也有较好的处理能力。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Model releases and updates | Alibaba Cloud Model Studio",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型上架与更新 | 阿里云百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：声音设计 API 参考 | 阿里云百炼（原网址 https://help.aliyun.com/zh/model-studio/qwen-tts-voice-design）",
+      "url": "https://web.archive.org/web/20260209120233/https://help.aliyun.com/zh/model-studio/qwen-tts-voice-design",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Model list and pricing | Alibaba Cloud Model Studio（原网址 https://www.alibabacloud.com/help/en/model-studio/models）",
+      "url": "https://web.archive.org/web/20260304021333/https://www.alibabacloud.com/help/en/model-studio/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：模型列表与价格 | 阿里云百炼（原网址 https://help.aliyun.com/zh/model-studio/models）",
+      "url": "https://web.archive.org/web/20260309124508/https://help.aliyun.com/zh/model-studio/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "【大模型服务平台百炼】部分语音系列历史主线模型下线通知-阿里云官网公告",
+      "url": "https://www.aliyun.com/notice/118331",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "部分语音系列历史主线模型下线通知 - 千问AI平台",
+      "url": "https://platform.qianwenai.com/docs/changelog/model-deprecations/speech-mainline-models.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型下线机制说明 | 阿里云百炼",
+      "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/model-depreciation",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}
