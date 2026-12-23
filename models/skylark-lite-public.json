@@ -1,0 +1,89 @@
+{
+  "id": "skylark-lite-public",
+  "object": "model",
+  "created": 1691280000,
+  "owned_by": "bytedance",
+  "name": "Skylark-lite-public",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "volcengine"
+    ]
+  },
+  "limits": {
+    "context": 8000,
+    "input": null,
+    "output": 2048
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2023-08-06",
+    "knowledge_cutoff": null,
+    "description": "云雀 (Skylark) 是字节内部团队研发的大规模预训练语言模型系列，本文详细介绍了 Skylark-lite 的 SDK 及 API 使用方法。",
+    "docs": "https://web.archive.org/web/20240430074302id_/https://www.volcengine.com/docs/82379/1133187",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2024-09-30",
+      "shutdown_date": "2025-04-15",
+      "replacement": [
+        "doubao-1-5-lite-32k"
+      ],
+      "source": "https://ark.volcengine.com/region:cn-beijing/docs/model-deprecation-announcement-2024.md"
+    }
+  },
+  "providers": [
+    {
+      "id": "bytedance",
+      "model": "skylark-lite-public",
+      "base_url": "https://maas-api.ml-platform-cn-beijing.volces.com/api/v1",
+      "endpoints": {},
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Skylark (云雀) is a series of large-scale pre-trained language models developed by an internal ByteDance team. This document describes in detail how to use the SDK and API of Skylark-lite."
+    }
+  },
+  "sources": [
+    {
+      "title": "存档 Skylark-lite API调用指南 | 火山方舟（2024-04-30 存档，原网址 https://www.volcengine.com/docs/82379/1133187；调用名 skylark-lite-public）",
+      "url": "https://web.archive.org/web/20240430074302id_/https://www.volcengine.com/docs/82379/1133187",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型发布公告 2024 | 火山方舟",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/model-release-announcement-2024.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型下线公告 2024 | 火山方舟",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/model-deprecation-announcement-2024.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "火山方舟 SDK V1/V2下线公告及迁移指引 | 火山方舟（V1 接口路径 /api/v1/chat）",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/sdk-v1-v2.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

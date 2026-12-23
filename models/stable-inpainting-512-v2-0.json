@@ -1,0 +1,99 @@
+{
+  "id": "stable-inpainting-512-v2-0",
+  "object": "model",
+  "created": 1669334400,
+  "owned_by": "stability",
+  "name": "Stable Inpainting 2.0 (512px)",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2022-11-25",
+    "knowledge_cutoff": null,
+    "description": "We also include a new text-guided inpainting model, fine-tuned on the new Stable Diffusion 2.0 base text-to-image, which makes it super easy to switch out parts of an image intelligently and quickly.",
+    "docs": "https://stability.ai/news-updates/stable-diffusion-v2-release",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2023-11-10",
+      "shutdown_date": "2023-11-15",
+      "replacement": [
+        "stable-diffusion-xl-1024-v0-9",
+        "stable-diffusion-xl-1024-v1-0"
+      ],
+      "source": "https://web.archive.org/web/20231119145348jm_/https://platform.stability.ai/assets/index-4318eb81.js"
+    }
+  },
+  "providers": [
+    {
+      "id": "stability",
+      "model": "stable-inpainting-512-v2-0",
+      "base_url": "https://api.stability.ai",
+      "endpoints": {
+        "images": "POST /v1/generation/{engine_id}/image-to-image/masking"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "我们还加入了一个新的文本引导局部重绘模型，它在新的 Stable Diffusion 2.0 基础文生图模型上微调而成，可以非常轻松地智能、快速替换图像中的部分内容。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Stable Diffusion 2.0 Release — Stability AI",
+      "url": "https://stability.ai/news-updates/stable-diffusion-v2-release",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Release Notes - Stability AI API Platform",
+      "url": "https://docs.stability.ai/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Stability.ai REST API 文档（https://api.stability.ai/docs，2023-08-04）",
+      "url": "https://web.archive.org/web/20230804081706/https://api.stability.ai/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Stability AI Platform 文档与价格页脚本（platform.stability.ai/docs、/pricing，2023-08-08）",
+      "url": "https://web.archive.org/web/20230808044844jm_/https://platform.stability.ai/assets/index-d49059be.js",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Stability AI Platform 文档脚本，API Parameters 引擎清单（platform.stability.ai/docs/features/api-parameters，2023-11-14）",
+      "url": "https://web.archive.org/web/20231114052103jm_/https://platform.stability.ai/assets/index-fa87a487.js",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Stability AI Platform 文档脚本，API Parameters 引擎清单（platform.stability.ai/docs/features/api-parameters，2023-11-19）",
+      "url": "https://web.archive.org/web/20231119145348jm_/https://platform.stability.ai/assets/index-4318eb81.js",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

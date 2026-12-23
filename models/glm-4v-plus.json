@@ -1,0 +1,108 @@
+{
+  "id": "glm-4v-plus",
+  "object": "model",
+  "created": null,
+  "owned_by": "zhipu",
+  "name": "GLM-4V-Plus",
+  "api": {
+    "types": [
+      "chat",
+      "batch"
+    ],
+    "sdk": [
+      "openai",
+      "zhipuai"
+    ]
+  },
+  "limits": {
+    "context": 8192,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 4,
+      "output": 4,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "batch"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Building on the research experience of the CogVLM series models, we have successfully developed GLM-4V-Plus, a multimodal model that integrates image understanding and video understanding capabilities. GLM-4V-Plus demonstrates leading performance in both image and video understanding fields, firmly establishing itself at the forefront of the industry.",
+    "docs": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=29",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "zhipu",
+      "model": "glm-4v-plus",
+      "base_url": "https://open.bigmodel.cn/api/paas/v4",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "batch": "POST /batches"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "基于 CogVLM 系列模型的研究经验，我们成功开发了 GLM-4V-Plus，这是一款融合图像理解与视频理解能力的多模态模型。GLM-4V-Plus 在图像理解和视频理解领域均展现出领先性能，稳居行业前沿。"
+    }
+  },
+  "sources": [
+    {
+      "title": "GLM-4V-Plus | 智谱旧版文档（文档站数据接口）",
+      "url": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=29",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GLM-4V Series 接口文档（英文版，含 glm-4v-plus 的多图与视频输入、流式输出） | 智谱旧版文档（文档站数据接口）",
+      "url": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=144",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "产品定价页的内容脚本（2025-06-02 存档，含价格、上下文与预计下线时间，原网址 https://open.bigmodel.cn/js/app.86a8b001.js）",
+      "url": "https://web.archive.org/web/20250602234601js_/https://open.bigmodel.cn/js/app.86a8b001.js",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "批量处理（以 glm-4v-plus 调用的示例，GLM-4V-Plus 与 GLM-4V-Plus-0111 分行列出队列限制） | 智谱 AI 开放文档",
+      "url": "https://docs.bigmodel.cn/cn/guide/tools/batch",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI API 兼容 | 智谱 AI 开放文档",
+      "url": "https://docs.bigmodel.cn/cn/guide/develop/openai/introduction",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型概览（现已不列 GLM-4V-Plus） | 智谱 AI 开放文档",
+      "url": "https://docs.bigmodel.cn/cn/guide/start/model-overview",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

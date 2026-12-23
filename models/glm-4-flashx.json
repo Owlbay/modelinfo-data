@@ -1,0 +1,95 @@
+{
+  "id": "glm-4-flashx",
+  "object": "model",
+  "created": null,
+  "owned_by": "zhipu",
+  "name": "GLM-4-FlashX",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai",
+      "zhipuai"
+    ]
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": 4095
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 0.1,
+      "output": 0.1,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "GLM-4 系列提供了复杂推理、超长上下文、极快推理速度等多款模型，适用于多种应用场景。",
+    "docs": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=78",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "zhipu",
+      "model": "glm-4-flashx",
+      "base_url": "https://open.bigmodel.cn/api/paas/v4",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "The GLM-4 series provides multiple models offering complex reasoning, ultra-long context and extremely fast inference, suitable for a variety of application scenarios."
+    }
+  },
+  "sources": [
+    {
+      "title": "GLM-4 接口文档（模型编码含 glm-4-flashx） | 智谱旧版文档（文档站数据接口）",
+      "url": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=78",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "核心参数（各模型编码的最大 max_tokens，旧编码与 -250414 分行列出） | 智谱 AI 开放文档",
+      "url": "https://docs.bigmodel.cn/cn/guide/start/concept-param",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "产品定价页的内容脚本（2025-06-02 存档，含价格、上下文与预计下线时间，原网址 https://open.bigmodel.cn/js/app.86a8b001.js）",
+      "url": "https://web.archive.org/web/20250602234601js_/https://open.bigmodel.cn/js/app.86a8b001.js",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI API 兼容 | 智谱 AI 开放文档",
+      "url": "https://docs.bigmodel.cn/cn/guide/develop/openai/introduction",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

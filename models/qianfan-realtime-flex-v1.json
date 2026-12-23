@@ -1,0 +1,74 @@
+{
+  "id": "qianfan-realtime-flex-v1",
+  "object": "model",
+  "created": null,
+  "owned_by": "baidu",
+  "name": "端到端语音语言大模型（Flex）",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "text",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "百度端到端语音语言大模型（Flex）基于语音大模型技术，具备极速响应、自然语音交互能力，支持音色替换、知识库检索增强（RAG）及 Function Call，可结合业务场景灵活配置，满足智能硬件、AI 助手及行业应用等场景的语音交互需求。",
+    "docs": "https://cloud.baidu.com/doc/SPEECH/s/Wmtlcgi7c",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "baidu",
+      "model": "qianfan-realtime-flex-v1",
+      "base_url": "wss://aip.baidubce.com",
+      "endpoints": {
+        "realtime": "WS /ws/2.0/speech/v1/realtime"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Baidu's end-to-end speech-language model (Flex) is based on large speech model technology, featuring ultra-fast response and natural voice interaction. It supports voice replacement, knowledge base retrieval augmentation (RAG), and Function Call, and can be flexibly configured for different business scenarios to meet the voice interaction needs of smart hardware, AI assistants, and industry applications."
+    }
+  },
+  "sources": [
+    {
+      "title": "端到端语音语言大模型（Flex） | 百度智能云语音技术",
+      "url": "https://cloud.baidu.com/doc/SPEECH/s/Wmtlcgi7c",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "产品更新动态 | 百度智能云语音技术",
+      "url": "https://cloud.baidu.com/doc/SPEECH/s/cl9mh25sh",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

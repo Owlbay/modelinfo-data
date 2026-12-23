@@ -1,0 +1,112 @@
+{
+  "id": "glm-4-air",
+  "object": "model",
+  "created": null,
+  "owned_by": "zhipu",
+  "name": "GLM-4-Air",
+  "api": {
+    "types": [
+      "chat",
+      "batch"
+    ],
+    "sdk": [
+      "openai",
+      "zhipuai"
+    ]
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": 4095
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 0.5,
+      "output": 0.5,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming",
+    "batch"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "GLM-4 offers multiple models suitable for various application scenarios.",
+    "docs": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=112",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "zhipu",
+      "model": "glm-4-air",
+      "base_url": "https://open.bigmodel.cn/api/paas/v4",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "batch": "POST /batches"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "GLM-4 提供多款模型，适用于各种应用场景。"
+    }
+  },
+  "sources": [
+    {
+      "title": "GLM-4 接口文档（英文版，模型编码含 glm-4-air、glm-4-flash） | 智谱旧版文档（文档站数据接口）",
+      "url": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=112",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "核心参数（各模型编码的最大 max_tokens，旧编码与 -250414 分行列出） | 智谱 AI 开放文档",
+      "url": "https://docs.bigmodel.cn/cn/guide/start/concept-param",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "产品定价页的内容脚本（2025-06-02 存档，含价格、上下文与预计下线时间，原网址 https://open.bigmodel.cn/js/app.86a8b001.js）",
+      "url": "https://web.archive.org/web/20250602234601js_/https://open.bigmodel.cn/js/app.86a8b001.js",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Batch API 问题（支持的模型） | 智谱旧版文档（文档站数据接口）",
+      "url": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=213",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Batch（创建任务接口） | 智谱旧版文档（文档站数据接口）",
+      "url": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=120",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "搜索工具（以 glm-4-air 调用 Web Search in Chat 的示例，zhipuai SDK） | 智谱旧版文档（文档站数据接口）",
+      "url": "https://open.bigmodel.cn/api/biz/platformDevDoc/markdown/query?id=36",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI API 兼容 | 智谱 AI 开放文档",
+      "url": "https://docs.bigmodel.cn/cn/guide/develop/openai/introduction",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}
