@@ -37,11 +37,19 @@
   },
   "prices": [
     {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 1.13,
+      "output": 3.94,
+      "cache_read": 0.113,
+      "cache_write": null
+    },
+    {
       "currency": "CNY",
       "unit": "1M_tokens",
       "input": 8,
       "output": 28,
-      "cache_read": null,
+      "cache_read": 0.8,
       "cache_write": null
     }
   ],
@@ -56,7 +64,7 @@
     "knowledge_cutoff": null,
     "description": "Baidu lightweight deep-thinking text model on the Qianfan platform, built on Baidu's Lightning model work and Baidu Sparse Attention (BSA) with feedback-driven history compression to cut KV cache cost for long context. Qianfan lists a 1M-token context, 1M max input and 128K (131072) max output. Thinking can be switched on or off (default on); reasoning_effort accepts low, high or max (default max). Pay-as-you-go price is 8 CNY per 1M input tokens and 28 CNY per 1M output tokens. Launched at Baidu World 2026; no exact official release date found.",
     "docs": "https://cloud.baidu.com/doc/qianfan/s/rmh4stp0j",
-    "verified_at": "2026-11-12"
+    "verified_at": "2026-12-22"
   },
   "providers": [
     {
@@ -90,6 +98,11 @@
       "title": "百度千帆产品页（模型价格卡片）",
       "url": "https://cloud.baidu.com/product/qianfan.html",
       "retrieved_at": "2026-11-12"
+    },
+    {
+      "title": "Price - QianfanBaidu | Document - Baidu AI Cloud",
+      "url": "https://intl.cloud.baidu.com/en/doc/qianfan/s/Jm8r1826a-intl-en",
+      "retrieved_at": "2026-12-22"
     }
   ]
 }

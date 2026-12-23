@@ -5,6 +5,7 @@ import (
 	"encoding/json"
 	"os"
 	"path/filepath"
+	"regexp"
 	"strings"
 	"testing"
 )
@@ -36,7 +37,8 @@ func sample(t *testing.T) []byte {
 	if err != nil {
 		t.Fatal(err)
 	}
-	return raw
+	// 核验日期随数据更新，统一成固定值，测试里的文本替换才不受影响
+	return regexp.MustCompile(`"verified_at": "[^"]*"`).ReplaceAll(raw, []byte(`"verified_at": "2026-11-12"`))
 }
 
 func TestValidateRules(t *testing.T) {
