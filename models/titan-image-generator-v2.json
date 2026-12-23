@@ -4,6 +4,7 @@
   "created": 1722902400,
   "owned_by": "amazon",
   "name": "Amazon Titan Image Generator G1 v2",
+  "category": "image",
   "api": {
     "types": [
       "images"
@@ -40,7 +41,10 @@
       "cache_write": null
     }
   ],
-  "features": [],
+  "features": [
+    "fine_tuning",
+    "editing"
+  ],
   "info": {
     "status": "retired",
     "release_date": "2024-08-06",
@@ -116,6 +120,11 @@
     {
       "title": "SDK support — @aws-sdk/client-bedrock-runtime (api.sdk only)",
       "url": "https://docs.aws.amazon.com/AWSJavaScriptSDK/v3/latest/client/bedrock-runtime/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Customize a model with fine-tuning in Amazon Bedrock",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/custom-model-fine-tuning.html",
       "retrieved_at": "2026-12-23"
     }
   ]
