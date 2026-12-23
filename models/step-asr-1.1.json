@@ -4,6 +4,7 @@
   "created": null,
   "owned_by": "stepfun",
   "name": "Step ASR 1.1",
+  "category": "speech",
   "api": {
     "types": [
       "audio"
@@ -37,7 +38,10 @@
       "cache_write": null
     }
   ],
-  "features": [],
+  "features": [
+    "diarization",
+    "timestamps"
+  ],
   "info": {
     "status": "deprecated",
     "release_date": null,
@@ -93,7 +97,7 @@
     {
       "title": "音频文件识别（POST https://api.stepfun.com/v1/audio/asr/file/submit；model 例如 stepaudio-2.5-asr、step-asr-1.1）| 阶跃星辰开放平台",
       "url": "https://platform.stepfun.com/docs/zh/api-reference/audio/asr",
-      "retrieved_at": "2026-11-05"
+      "retrieved_at": "2026-12-22"
     },
     {
       "title": "模型下线与迁移",

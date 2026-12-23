@@ -31,7 +31,7 @@
 
 1. 确认厂商已在 `vendors/`、供应商已在 `providers/` 中；没有就先新建（见[下文](#新增厂商或供应商)）。
 2. 复制同一厂商的一个相近模型文件为 `models/<id>.json`，**文件名与 `id` 一致**。`id` 用厂商的稳定模型 ID；带日期的快照 ID、`-latest` 等放进 `aliases`，不另建文件。
-3. 逐个字段对照官方页面填写；查不到的写 `null` 或 `[]`，不要保留复制来的旧值。`category` 按 [docs/fields.md](docs/fields.md#category) 的「专用优先」顺序选一个；`features` 只标官方文档明确写出的能力（见 [Features](docs/fields.md#features)），依据页面列进 `sources`。`category` 拿不准时省略整个字段，不写 `null`；它与 `web_search` 起的 8 个新标签在应用升级到数据格式 v0.8.0 并发布之前不要使用。
+3. 逐个字段对照官方页面填写；查不到的写 `null` 或 `[]`，不要保留复制来的旧值。`category` 按 [docs/fields.md](docs/fields.md#category) 的「专用优先」顺序选一个；`features` 只标官方文档明确写出的能力（见 [Features](docs/fields.md#features)），依据页面列进 `sources`。`category` 每个模型都要写（测试会检查），拿不准时在 PR 中说明取舍。
 4. `sources` 列出你用到的每个官方页面，`retrieved_at` 与 `info.verified_at` 写今天的日期。
 5. 运行 `go run ./cmd/check --fix`。
 
@@ -54,7 +54,7 @@
 
 ### 新增厂商或供应商
 
-- 厂商：`vendors/<id>.json`，`{id, name, url, icon?, country?}`，`url` 为官网。`country` 是运营总部所在国家/地区的 ISO 3166-1 alpha-2 代码（如 `US`、`CN`），注册地、机房不算；依据网址写在 PR 中，查不到官方依据就省略（应用升级到数据格式 v0.8.0 并发布之前不要使用）。见 [docs/fields.md](docs/fields.md#模型厂商-vendorsidjson)。
+- 厂商：`vendors/<id>.json`，`{id, name, url, icon?, country?}`，`url` 为官网。`country` 是运营总部所在国家/地区的 ISO 3166-1 alpha-2 代码（如 `US`、`CN`），注册地、机房不算；依据网址写在 PR 中，查不到官方依据就省略。见 [docs/fields.md](docs/fields.md#模型厂商-vendorsidjson)。
 - 供应商：`providers/<id>.json`，`{id, name, url, owned_by}`，`owned_by` 为所属厂商 ID（没有写 `null`）。可选 `api_key_url`（获取 API Key 的官方页面）、`docs_url`（官方 API 文档首页）；国内站/国际站入口不同时用 `sites` 按 `base_url` 主机区分，见 [docs/fields.md](docs/fields.md#site)。这些地址同样只用官方页面，并在 PR 中列出。
 - ID 只用小写字母、数字与 `-`，与文件名一致。
 

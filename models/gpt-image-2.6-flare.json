@@ -4,6 +4,7 @@
   "created": 1793750400,
   "owned_by": "openai",
   "name": "GPT-Image-2.6 Flare",
+  "category": "image",
   "api": {
     "types": [
       "images"
@@ -42,7 +43,11 @@
       "cache_write": null
     }
   ],
-  "features": [],
+  "features": [
+    "streaming",
+    "caching",
+    "editing"
+  ],
   "info": {
     "status": "active",
     "release_date": "2026-11-04",
@@ -167,6 +172,11 @@
       "title": "Deprecations | OpenAI API",
       "url": "https://developers.openai.com/api/docs/deprecations",
       "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create image",
+      "url": "https://developers.openai.com/api/reference/resources/images/methods/generate",
+      "retrieved_at": "2026-12-22"
     }
   ]
 }
