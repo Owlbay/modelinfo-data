@@ -96,7 +96,7 @@
 ## 数据约定
 
 - **发布日期**：只用官方明确写出的日期（`info.release_date` 与 `created` 必须一致）；只有月份时都写 `null`。
-- **上下文**：文档写了精确数字就照录；只写 "128K"、"1M" 这类缩写时，按该厂商的口径换算（例如 OpenAI、Anthropic 1K = 1000；Google、DeepSeek、Mistral 1K = 1024），依据页面写进 `sources`。拿不准就写 `null` 并在 PR 中说明。
+- **上下文**：文档写了精确数字就照录；只写 "128K"、"1M" 这类缩写时，按该厂商的口径换算（例如 OpenAI、Anthropic 1K = 1000；Google、DeepSeek、Mistral、百度、字节 1K = 1024；同一条记录里的精确数字表明按 1000 计的按 1000，例如百度 `qianfan-correct` 写「8k … [2，8000]」），依据页面写进 `sources`。拿不准就写 `null` 并在 PR 中说明。
 - **推理**：`reasoning.supported` 只有官方明确说明时才写 `true` / `false`；`reasoning.efforts` 只写 API 可传的确切取值。
 - **功能与协议**：`features` 与 `api.types` 只列文档明确支持的；不能从同系列其他模型外推。
 - **接口地址**：`providers[].endpoints` 只写文档给出的路径；HTTP 用 `https://`，WebSocket 用 `wss://` 与 `WS`，不同协议拆成两个 provider。
