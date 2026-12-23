@@ -1,0 +1,96 @@
+{
+  "id": "pika-soundtrack",
+  "object": "model",
+  "created": 1786665600,
+  "owned_by": "pika",
+  "name": "Pika Soundtrack",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.005,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-08-14",
+    "knowledge_cutoff": null,
+    "description": "Generate a synchronized soundtrack for a video.",
+    "docs": "https://dev.pika.art/models/pika/pika-audio/pika-soundtrack",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pika",
+      "model": "pika/pika-audio/pika-soundtrack",
+      "base_url": "https://api.dev.pika.art",
+      "endpoints": {
+        "audio": "POST /v1/media/pika/pika-audio/pika-soundtrack"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "pika/pika-audio/pika-soundtrack"
+  ],
+  "translations": {
+    "zh": {
+      "description": "为视频生成同步音轨。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Pika Soundtrack | Pika API",
+      "url": "https://dev.pika.art/models/pika/pika-audio/pika-soundtrack",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pika Soundtrack | Pika API（接口说明）",
+      "url": "https://dev.pika.art/llms/pika/pika-audio/pika-soundtrack",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Everything You Want to Hear — Pika Blog",
+      "url": "https://pika.art/blog/pika-audio-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Pika Soundtrack — Pika Blog",
+      "url": "https://pika.art/blog/pika-soundtrack",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Pika API",
+      "url": "https://dev.pika.art/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

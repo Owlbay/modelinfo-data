@@ -1,0 +1,102 @@
+{
+  "id": "veed-fabric-1.0",
+  "object": "model",
+  "created": null,
+  "owned_by": "veed",
+  "name": "VEED Fabric 1.0",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": [
+      "veed",
+      "@veedstudio/sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image",
+      "audio"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.08,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Turn an image and an audio track into a talking, lip-synced video.\n\nNo camera, no studio, no shoot: a photo and a voice track become a talking video.\n\nVEED Fabric 1.0 turns one image with a clear face and an audio track into a talking, lip-synced video. Photos, illustrations, mascots and stylised characters all work. You choose 480p or 720p output, and it takes audio, not text. It costs $0.08–$0.15 per second.",
+    "docs": "https://api.veed.io/models/fabric-1.0",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "veed",
+      "model": "fabric-1.0",
+      "base_url": "https://api.veed.io/v1",
+      "endpoints": {
+        "video": "POST /fabric-1.0"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "将一张图像和一条音轨变成口型同步的说话视频。\n\n无需摄像机，无需影棚，无需拍摄：一张照片和一条语音音轨即可变成说话视频。\n\nVEED Fabric 1.0 将一张面部清晰的图像和一条音轨变成口型同步的说话视频。照片、插画、吉祥物和风格化角色均可使用。你可以选择 480p 或 720p 输出，它接收音频而非文本。费用为每秒 0.08–0.15 美元。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Fabric 1.0 API · VEED API",
+      "url": "https://api.veed.io/models/fabric-1.0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "POST /v1/fabric-1.0 · VEED API",
+      "url": "https://api.veed.io/docs/api/post-v1-fabric-1-0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing · VEED API",
+      "url": "https://api.veed.io/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Getting started with the Python SDK · VEED API",
+      "url": "https://api.veed.io/docs/guides/getting-started-python",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Getting started with the Node SDK · VEED API",
+      "url": "https://api.veed.io/docs/guides/getting-started-node",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "AI Video API | VEED",
+      "url": "https://www.veed.io/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

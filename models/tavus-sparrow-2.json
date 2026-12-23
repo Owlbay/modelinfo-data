@@ -1,0 +1,84 @@
+{
+  "id": "tavus-sparrow-2",
+  "object": "model",
+  "created": 1787270400,
+  "owned_by": "tavus",
+  "name": "Sparrow-2",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-08-21",
+    "knowledge_cutoff": null,
+    "description": "Sparrow-2 is a real-time conversational understanding model that jointly models turn-taking, interruptions, backchannels, and the full acoustic scene as a single, unified system. It is an audio-native, streaming-first engine, rebuilt from the ground up, that goes beyond endpoint detection to transform the entire audio stream into decisions about when to listen, wait, or speak at a native 10 ms frame rate.",
+    "docs": "https://www.tavus.io/sparrow",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tavus",
+      "model": "sparrow-2",
+      "base_url": "https://tavusapi.com",
+      "endpoints": {
+        "realtime": "POST /v2/conversations"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Sparrow-2 是一个实时对话理解模型，将话轮转换、打断、附和反馈和完整声学场景作为单一统一系统进行联合建模。它是一个从零重建的音频原生、流式优先引擎，超越了端点检测，以原生 10 毫秒帧率将整个音频流转化为何时倾听、等待或说话的决策。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Sparrow-2: Beyond Turn-Taking to Whole-Scene Conversational Understanding | Tavus",
+      "url": "https://www.tavus.io/sparrow",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Conversational Flow | Tavus Docs",
+      "url": "https://docs.tavus.io/sections/conversational-video-interface/pal/conversational-flow",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create PAL | Tavus Docs",
+      "url": "https://docs.tavus.io/api-reference/pals/create-pal",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create Conversation | Tavus Docs",
+      "url": "https://docs.tavus.io/api-reference/conversations/create-conversation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Tavus Docs",
+      "url": "https://docs.tavus.io/sections/changelog/changelog",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

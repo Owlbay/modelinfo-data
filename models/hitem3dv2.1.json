@@ -1,0 +1,120 @@
+{
+  "id": "hitem3dv2.1",
+  "object": "model",
+  "created": 1776384000,
+  "owned_by": "hi3d",
+  "name": "Hitem3D v2.1",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 0.2,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 1.4,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-04-17",
+    "knowledge_cutoff": null,
+    "description": "Generate 3D geometry, with optional textures, from one image or multiple views. To add textures to existing geometry, see Texturing.",
+    "docs": "https://docs.hi3d.ai/en/api/api-reference/list/create-task",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "hi3d",
+      "model": "hitem3dv2.1",
+      "base_url": "https://api.hitem3d.ai",
+      "endpoints": {
+        "3d": "POST /open-api/v1/submit-task"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "hi3d",
+      "model": "hitem3dv2.1",
+      "base_url": "https://api.hitem3d.cn",
+      "endpoints": {
+        "3d": "POST /open-api/v1/submit-task"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "CNY",
+          "unit": "request",
+          "input": null,
+          "output": 1.4,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "根据一张图片或多个视图生成 3D 几何，可选择附带纹理。如需为已有几何添加纹理，请参阅“Texturing”。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Image to 3D | Hi3D Docs",
+      "url": "https://docs.hi3d.ai/en/api/api-reference/list/create-task",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "图生3D | Hi3D Docs（国内站，api.hitem3d.cn）",
+      "url": "https://docs.hi3d.cn/zh/api/api-reference/list/create-task",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model pricing | Hi3D Docs（1 积分 = $0.020；最低档 1536fast 仅几何 10 积分/次，纹理与 PBR 另计）",
+      "url": "https://docs.hi3d.ai/en/api/getting-started/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型定价 | Hi3D Docs（国内站，1 积分 = ￥0.140；最低档 1536fast 仅几何 10 积分/次，纹理与 PBR 另计）",
+      "url": "https://docs.hi3d.cn/zh/api/getting-started/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Hi3D Docs",
+      "url": "https://docs.hi3d.ai/en/api/api-reference/changelog",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

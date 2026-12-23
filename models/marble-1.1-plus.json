@@ -1,0 +1,106 @@
+{
+  "id": "marble-1.1-plus",
+  "object": "model",
+  "created": 1775088000,
+  "owned_by": "worldlabs",
+  "name": "Marble 1.1 Plus",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 1.2,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2026-04-02",
+    "knowledge_cutoff": null,
+    "description": "Our latest and most advanced model for creating the largest worlds.\nThis model automatically expands its coverage of 3D space to generate bigger worlds when possible.",
+    "docs": "https://docs.worldlabs.ai/marble/models",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2027-01-08",
+      "source": "https://docs.worldlabs.ai/discontinuation"
+    }
+  },
+  "providers": [
+    {
+      "id": "worldlabs",
+      "model": "marble-1.1-plus",
+      "base_url": "https://api.worldlabs.ai",
+      "endpoints": {
+        "3d": "POST /marble/v1/worlds:generate"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "Marble 1.1-plus"
+  ],
+  "translations": {
+    "zh": {
+      "description": "我们最新、最先进的模型，用于创建最大的世界。\n该模型会在可能时自动扩大其 3D 空间覆盖范围，以生成更大的世界。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models | Marble（各模型介绍）",
+      "url": "https://docs.worldlabs.ai/marble/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | World API（Marble 1.1 Plus 对应 marble-1.1-plus）",
+      "url": "https://docs.worldlabs.ai/api/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Generate a world | World API（端点、输入类型、model 枚举；旧 model 值 Marble 1.1-plus）",
+      "url": "https://docs.worldlabs.ai/api/reference/worlds/generate",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | World API（最低档为全景图输入 1,500 积分/次，较大的世界另加 0～1,500 积分；官方固定价 1,250 积分 = 1.00 美元）",
+      "url": "https://docs.worldlabs.ai/api/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Marble discontinuation（Marble 与 Marble API 于 2027-01-08 停止）",
+      "url": "https://docs.worldlabs.ai/discontinuation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Release notes | Marble（2026-04-02 新增 Marble 1.1 与 Marble 1.1 Plus）",
+      "url": "https://docs.worldlabs.ai/marble/release-notes",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

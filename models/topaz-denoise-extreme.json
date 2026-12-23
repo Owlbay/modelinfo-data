@@ -1,0 +1,86 @@
+{
+  "id": "topaz-denoise-extreme",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Denoise Extreme",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Denoise Extreme prioritizes removing severe noise and heavy compression artifacts, favoring cleanliness over fine detail retention.",
+    "docs": "https://developer.topazlabs.com/image-models/denoising/denoise-extreme",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-10-29",
+      "replacement": [
+        "topaz-denoise-max"
+      ],
+      "source": "https://developer.topazlabs.com/resources/model-deprecations"
+    }
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "Extreme",
+      "base_url": "https://api.topazlabs.com/image/v1",
+      "endpoints": {
+        "images": "POST /denoise/async"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Denoise Extreme 优先去除严重噪点和重度压缩伪影，更看重画面干净，而非保留精细细节。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Denoise Extreme | Developer Documentation",
+      "url": "https://developer.topazlabs.com/image-models/denoising/denoise-extreme",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/image",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

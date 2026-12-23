@@ -1,0 +1,79 @@
+{
+  "id": "topaz-transparent-image-upscale",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Transparent Image Upscale",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "A specialized upscaling model designed specifically for images with transparency, including logos, icons, titles, and graphic overlays. This model enhances resolution while preserving alpha channel integrity, ensuring that edges, cutouts, and semi-transparent regions remain clean and artifact-free without affecting the background.",
+    "docs": "https://developer.topazlabs.com/image-models/upscaling-and-enhancement/precision/transparent-image-upscale",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "Transparency Upscale",
+      "base_url": "https://api.topazlabs.com/image/v1",
+      "endpoints": {
+        "images": "POST /tool/async"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "一款专门为带透明度的图像设计的放大模型，适用于徽标、图标、标题和图形叠加层。该模型在提升分辨率的同时保持 Alpha 通道的完整性，确保边缘、镂空和半透明区域保持干净、无伪影，且不影响背景。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Transparent Image Upscale | Developer Documentation",
+      "url": "https://developer.topazlabs.com/image-models/upscaling-and-enhancement/precision/transparent-image-upscale",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/image",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

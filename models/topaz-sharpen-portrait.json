@@ -1,0 +1,79 @@
+{
+  "id": "topaz-sharpen-portrait",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Sharpen Portrait",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Sharpen Portrait is trained to enhance fine detail in high-resolution images of people, prioritizing natural skin texture and facial structure.",
+    "docs": "https://developer.topazlabs.com/image-models/sharpening/sharpen-portrait",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "Portrait",
+      "base_url": "https://api.topazlabs.com/image/v1",
+      "endpoints": {
+        "images": "POST /sharpen/async"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Sharpen Portrait 经过训练，用于增强高分辨率人物图像中的精细细节，优先保证自然的皮肤纹理和面部结构。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Sharpen Portrait | Developer Documentation",
+      "url": "https://developer.topazlabs.com/image-models/sharpening/sharpen-portrait",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/image",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

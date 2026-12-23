@@ -1,0 +1,92 @@
+{
+  "id": "meshy-t3-preview",
+  "object": "model",
+  "created": 1796601600,
+  "owned_by": "meshy",
+  "name": "Meshy T3 Preview",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "preview",
+    "release_date": "2026-12-07",
+    "knowledge_cutoff": null,
+    "description": "Quads, which are easier than triangles to edit, subdivide, and rig in 3D tools",
+    "docs": "https://www.meshy.ai/blog/meshy-t3-preview",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "meshy",
+      "model": "meshy-t3-preview",
+      "base_url": "https://api.meshy.ai",
+      "endpoints": {
+        "3d": "POST /openapi/v2/image-to-3d"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "meshy-smart-topology-latest"
+  ],
+  "translations": {
+    "zh": {
+      "description": "四边面，在 3D 工具中比三角面更容易编辑、细分和绑定"
+    }
+  },
+  "sources": [
+    {
+      "title": "Meshy T3 Preview: Native Quad Topology",
+      "url": "https://www.meshy.ai/blog/meshy-t3-preview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models (API v2) | Meshy Docs",
+      "url": "https://docs.meshy.ai/en/api/v2/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Meshy Docs",
+      "url": "https://docs.meshy.ai/en/api/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image to 3D API (v2) | Meshy Docs",
+      "url": "https://docs.meshy.ai/en/api/v2/image-to-3d",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text to 3D API (v2) | Meshy Docs",
+      "url": "https://docs.meshy.ai/en/api/v2/text-to-3d",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Meshy Docs（按积分计费，未公布积分单价）",
+      "url": "https://docs.meshy.ai/en/api/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "topaz-hyp-1",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Hyperion 1",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Hyperion converts SDR video into HDR by expanding luminance range, bit depth, and contrast, improving separation across highlights, midtones, and shadows.\nIt outputs PQ for mastering or HLG for broadcast, with manual controls for exposure, saturation, and highlights.",
+    "docs": "https://developer.topazlabs.com/video-models/other-utilities/hyperion-1",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "hyp-1",
+      "base_url": "https://api.topazlabs.com",
+      "endpoints": {
+        "video": "POST /video/"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "hyp-1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Hyperion 通过扩展亮度范围、位深和对比度，将 SDR 视频转换为 HDR，改善高光、中间调和阴影之间的分离。\n它可输出用于母版制作的 PQ 或用于广播的 HLG，并提供曝光、饱和度和高光的手动控制。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Hyperion 1 | Developer Documentation",
+      "url": "https://developer.topazlabs.com/video-models/other-utilities/hyperion-1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

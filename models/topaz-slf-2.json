@@ -1,0 +1,87 @@
+{
+  "id": "topaz-slf-2",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Starlight Fast 2",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Starlight Fast 2 is a second generation diffusion-based video enhancement model designed for improved speed and quality. It delivers significantly faster results than Fast 1 while producing more realistic outputs and sharper details.\nFast 2 balances performance and quality, making it suited for high volume processing, rapid turnaround workflows, and scenarios where speed is critical but visual fidelity still matters.",
+    "docs": "https://developer.topazlabs.com/video-models/upscaling-and-enhancement/generative/starlight-fast-2",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "topaz-slf-3"
+      ],
+      "source": "https://developer.topazlabs.com/resources/model-deprecations"
+    }
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "slf-2",
+      "base_url": "https://api.topazlabs.com",
+      "endpoints": {
+        "video": "POST /video/"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "slf-2"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Starlight Fast 2 是第二代基于扩散的视频增强模型，旨在提升速度与质量。它的出片速度明显快于 Fast 1，同时输出更真实、细节更锐利。\nFast 2 兼顾性能与质量，适合大批量处理、快速交付的工作流，以及速度至关重要但视觉保真度依然重要的场景。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Starlight Fast 2 | Developer Documentation",
+      "url": "https://developer.topazlabs.com/video-models/upscaling-and-enhancement/generative/starlight-fast-2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

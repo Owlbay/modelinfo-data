@@ -1,0 +1,82 @@
+{
+  "id": "rodin-gen-2",
+  "object": "model",
+  "created": 1754352000,
+  "owned_by": "hyper3d",
+  "name": "Rodin Gen-2",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2025-08-05",
+    "knowledge_cutoff": null,
+    "description": "Generate a 3D asset with the Rodin Gen-2 tier.",
+    "docs": "https://docs.hyper3d.ai/en/api-specification/rodin-gen2",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "hyper3d",
+      "model": "Gen-2",
+      "base_url": "https://api.hyper3d.com",
+      "endpoints": {
+        "3d": "POST /api/v2/rodin"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "Gen-2"
+  ],
+  "translations": {
+    "zh": {
+      "description": "使用 Rodin Gen-2 档位生成 3D 资产。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Rodin Gen-2 | Hyper3D Docs（tier 取值、端点；0.5 积分/次）",
+      "url": "https://docs.hyper3d.ai/en/api-specification/rodin-gen2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "New models — Changelog | Hyper3D（Rodin Gen-2，2025-08-05）",
+      "url": "https://hyper3d.ai/changelog/type/model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "3D Model Generation API | Hyper3D Rodin（API 按积分计费，从套餐扣除，未给出 API 积分的固定单价）",
+      "url": "https://hyper3d.ai/features/api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Hyper3D（直购积分 1.50 美元/积分只列在不含 API 的免费版；含 API 的套餐未标固定单价）",
+      "url": "https://hyper3d.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

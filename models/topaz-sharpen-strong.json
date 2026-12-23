@@ -1,0 +1,79 @@
+{
+  "id": "topaz-sharpen-strong",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Sharpen Strong",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Sharpen Strong applies maximum reconstruction strength for severely blurred or out-of-focus images where standard sharpening models are insufficient.",
+    "docs": "https://developer.topazlabs.com/image-models/sharpening/sharpen-strong",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "Strong",
+      "base_url": "https://api.topazlabs.com/image/v1",
+      "endpoints": {
+        "images": "POST /sharpen/async"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Sharpen Strong 以最大重建强度处理标准锐化模型力有不及的严重模糊或失焦图像。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Sharpen Strong | Developer Documentation",
+      "url": "https://developer.topazlabs.com/image-models/sharpening/sharpen-strong",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/image",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

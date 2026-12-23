@@ -1,0 +1,93 @@
+{
+  "id": "pikaffects",
+  "object": "model",
+  "created": null,
+  "owned_by": "pika",
+  "name": "Pikaffects",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 0.05,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Playful physics effects applied to a still image.",
+    "docs": "https://dev.pika.art/models/pika/pikaffects/image-to-video",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pika",
+      "model": "pika/pikaffects/image-to-video",
+      "base_url": "https://api.dev.pika.art",
+      "endpoints": {
+        "video": "POST /v1/media/pika/pikaffects/image-to-video"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "pika/pikaffects/image-to-video",
+    "pika/pikaffects/video-to-video"
+  ],
+  "translations": {
+    "zh": {
+      "description": "为静态图像添加趣味物理特效。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Pikaffects | Pika API",
+      "url": "https://dev.pika.art/models/pika/pikaffects/image-to-video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pikaffects | Pika API（接口说明）",
+      "url": "https://dev.pika.art/llms/pika/pikaffects/image-to-video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pikaffects Video to Video | Pika API（接口说明）",
+      "url": "https://dev.pika.art/llms/pika/pikaffects/video-to-video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Pika API",
+      "url": "https://dev.pika.art/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

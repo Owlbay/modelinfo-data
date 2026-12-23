@@ -1,0 +1,81 @@
+{
+  "id": "topaz-sl-2.7",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Starlight 2.7",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Starlight 2.7 is a diffusion video enhancement model designed to upscale footage up to 4K while improving realism and detail across both AI-generated and archival video. Building on Starlight Precise 2.6, it delivers more natural-looking faces, skin, hair, fabrics, and textures, while maintaining the clarity of text, labels, logos, and other fine details.\nStarlight 2.7 significantly improves temporal consistency, reducing ghosting, frame blending, color bleeding, and distortion in scenes with fast camera or subject movement. The model better respects the original footage’s depth of field and motion blur, preserving the creative intent of the source. It also reduces unwanted patterns in gradients, smooth surfaces, and finely detailed areas such as foliage, producing cleaner, more natural results.",
+    "docs": "https://developer.topazlabs.com/video-models/upscaling-and-enhancement/generative/starlight-2.7",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "sl-2.7",
+      "base_url": "https://api.topazlabs.com",
+      "endpoints": {
+        "video": "POST /video/"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "sl-2.7"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Starlight 2.7 是一款扩散视频增强模型，旨在将影像放大至最高 4K，同时提升 AI 生成视频和档案视频的真实感与细节。它以 Starlight Precise 2.6 为基础，可呈现更自然的面部、皮肤、头发、织物和纹理，同时保持文字、标签、徽标及其他精细细节的清晰度。\nStarlight 2.7 显著提升了时间一致性，减少了镜头或主体快速运动场景中的重影、帧混合、渗色和失真。该模型能更好地尊重原始影像的景深和运动模糊，保留素材的创作意图。它还能减少渐变、平滑表面以及树叶等细节丰富区域中不需要的图案，产生更干净、更自然的结果。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Starlight 2.7 | Developer Documentation",
+      "url": "https://developer.topazlabs.com/video-models/upscaling-and-enhancement/generative/starlight-2.7",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "krea-3",
+  "object": "model",
+  "created": 1792022400,
+  "owned_by": "krea",
+  "name": "Krea 3",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": [
+      "@krea-ai/sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "fast",
+      "high",
+      "ultra"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.03,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-15",
+    "knowledge_cutoff": null,
+    "description": "Krea 3 is a fast image editing model. It follows plain-language instructions: you say what should change and what should stay the same, and Krea 3 produces the edit in seconds. You can also use it for text-to-image generation.",
+    "docs": "https://www.krea.ai/docs/developers/krea-3/overview",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "krea",
+      "model": "krea-3",
+      "base_url": "https://api.krea.ai",
+      "endpoints": {
+        "images": "POST /generate/image/krea/krea-3"
+      },
+      "reasoning_param": "thinking_mode"
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Krea 3 是一款快速的图像编辑模型。它遵循自然语言指令：你说明哪些要改、哪些保持不变，Krea 3 在数秒内完成编辑。你也可以用它进行文生图。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Krea 3 API overview - Krea",
+      "url": "https://www.krea.ai/docs/developers/krea-3/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Krea 3 - Krea",
+      "url": "https://www.krea.ai/docs/api-reference/krea/krea-3",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "KREA API Pricing - Model Costs & Compute Billing",
+      "url": "https://www.krea.ai/app/api/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Krea changelog - Krea",
+      "url": "https://www.krea.ai/docs/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Krea 3 - Krea",
+      "url": "https://www.krea.ai/blog/introducing-krea-3",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

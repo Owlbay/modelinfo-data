@@ -1,0 +1,90 @@
+{
+  "id": "meshy-t2.5",
+  "object": "model",
+  "created": 1792022400,
+  "owned_by": "meshy",
+  "name": "Meshy T2.5",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-15",
+    "knowledge_cutoff": null,
+    "description": "Sharper detail, and a shape closer to the input image than Meshy T2",
+    "docs": "https://docs.meshy.ai/en/api/v2/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "meshy",
+      "model": "meshy-t2.5",
+      "base_url": "https://api.meshy.ai",
+      "endpoints": {
+        "3d": "POST /openapi/v2/image-to-3d"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "细节更锐利，形状比 Meshy T2 更接近输入图像"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models (API v2) | Meshy Docs",
+      "url": "https://docs.meshy.ai/en/api/v2/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Meshy Docs",
+      "url": "https://docs.meshy.ai/en/api/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image to 3D API (v2) | Meshy Docs",
+      "url": "https://docs.meshy.ai/en/api/v2/image-to-3d",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text to 3D API (v2) | Meshy Docs",
+      "url": "https://docs.meshy.ai/en/api/v2/text-to-3d",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deprecations | Meshy Docs",
+      "url": "https://docs.meshy.ai/en/api/deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Meshy Docs（按积分计费，未公布积分单价）",
+      "url": "https://docs.meshy.ai/en/api/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

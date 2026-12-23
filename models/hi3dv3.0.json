@@ -1,0 +1,126 @@
+{
+  "id": "hi3dv3.0",
+  "object": "model",
+  "created": 1787097600,
+  "owned_by": "hi3d",
+  "name": "Hi3D v3.0",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image",
+      "3d"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 0.1,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 0.7,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-08-19",
+    "knowledge_cutoff": null,
+    "description": "A leader in high-fidelity 3D generation, bringing every model closer to reality—from overall form to the finest structural details.",
+    "docs": "https://www.hi3d.ai/hi3d-3-0",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "hi3d",
+      "model": "hi3dv3.0",
+      "base_url": "https://api.hitem3d.ai",
+      "endpoints": {
+        "3d": "POST /open-api/v1/submit-task"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "hi3d",
+      "model": "hi3dv3.0",
+      "base_url": "https://api.hitem3d.cn",
+      "endpoints": {
+        "3d": "POST /open-api/v1/submit-task"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "CNY",
+          "unit": "request",
+          "input": null,
+          "output": 0.7,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "高保真 3D 生成的领先者，让每个模型从整体形态到最精细的结构细节都更接近真实。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Hi3D v3.0: Redefining Fidelity in AI 3D Generation | Hi3D",
+      "url": "https://www.hi3d.ai/hi3d-3-0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image to 3D | Hi3D Docs",
+      "url": "https://docs.hi3d.ai/en/api/api-reference/list/create-task",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "图生3D | Hi3D Docs（国内站，api.hitem3d.cn）",
+      "url": "https://docs.hi3d.cn/zh/api/api-reference/list/create-task",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model pricing | Hi3D Docs（1 积分 = $0.020；最低档 2048flash 仅几何 5 积分/次，纹理与 PBR 另计）",
+      "url": "https://docs.hi3d.ai/en/api/getting-started/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型定价 | Hi3D Docs（国内站，1 积分 = ￥0.140；最低档 2048flash 仅几何 5 积分/次，纹理与 PBR 另计）",
+      "url": "https://docs.hi3d.cn/zh/api/getting-started/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Hi3D Docs",
+      "url": "https://docs.hi3d.ai/en/api/api-reference/changelog",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

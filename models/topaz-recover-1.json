@@ -1,0 +1,86 @@
+{
+  "id": "topaz-recover-1",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Recover 1",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Recover 1 is an earlier version of our upscaling models. It is deprecated and no longer recommended for new integrations.\nUse Recover 3 instead.",
+    "docs": "https://developer.topazlabs.com/image-models/upscaling-and-enhancement/generative/recover-1",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-10-29",
+      "replacement": [
+        "topaz-wonder-3.5"
+      ],
+      "source": "https://developer.topazlabs.com/resources/model-deprecations"
+    }
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "Recover",
+      "base_url": "https://api.topazlabs.com/image/v1",
+      "endpoints": {
+        "images": "POST /enhance-gen/async"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Recover 1 是我们放大模型的早期版本。它已弃用，不再推荐用于新的集成。\n请改用 Recover 3。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Recover 1 | Developer Documentation",
+      "url": "https://developer.topazlabs.com/image-models/upscaling-and-enhancement/generative/recover-1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/image",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

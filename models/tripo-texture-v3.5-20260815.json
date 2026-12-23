@@ -1,0 +1,125 @@
+{
+  "id": "tripo-texture-v3.5-20260815",
+  "object": "model",
+  "created": null,
+  "owned_by": "tripo",
+  "name": "Tripo Texture v3.5",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": [
+      "@vastai/tripo-sdk",
+      "tripo3d"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "3d"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 0.1,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 0.7,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Generate or regenerate PBR textures for an existing 3D model — pass it in as a task_id, an uploaded file or a URL, and guide the result with text, a single image or multi-view images. Texture v3.5 (default) offers lighting control (delight), Fast mode, HD and 8K tiers, and tighter geometry alignment across views: an omitted version, or v3.0, runs as v3.5 with delight off unless you set delight. New texture model S-v1.0-20261209 can be selected explicitly via model on /v3/models/texture or texture_version on text, image and multiview generation endpoints (standard quality only, at the standard price; PBR outputs include base color, metallic-roughness and normal maps; delight is on by default, set delight=false to turn it off).\n- Lighting control (delight; off by default when omitted or v3.0, on by default when v3.5-20260815 or S-v1.0-20261209 is set explicitly): turn it on for realistic games — clean base color under Unity, Unreal or Godot lighting; leave it off for rendering, VFX and CG to preserve stylized lighting\n- Fast mode (v3.5-20260815 only): texture_quality=fast, same price as standard\n- S-v1.0-20261209 explicit option (standard quality only, standard price; PBR base color, metallic-roughness and normal maps) alongside v3.5 tighter geometry alignment across views\n- Guide with text, a style image, a single image or 2–4 views; PBR and per-part retexturing supported (HD and 8K on v3.5 / v3.0)",
+    "docs": "https://developers.tripo3d.ai/en/models/texture",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tripo",
+      "model": "v3.5-20260815",
+      "base_url": "https://openapi.tripo3d.ai/v3",
+      "endpoints": {
+        "3d": "POST /models/texture"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "tripo",
+      "model": "v3.5-20260815",
+      "base_url": "https://openapi.tripo3d.com/v3",
+      "endpoints": {
+        "3d": "POST /models/texture"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "为已有的 3D 模型生成或重新生成 PBR 贴图：以 task_id、上传文件或 URL 传入模型，并用文本、单张图片或多视图图片引导结果。贴图 v3.5（默认）提供光照控制（delight）、Fast 模式、HD 与 8K 档位，以及更紧密的跨视图几何对齐：省略版本或使用 v3.0 时按 v3.5 运行，且除非你设置 delight，否则关闭 delight。新贴图模型 S-v1.0-20261209 可通过 /v3/models/texture 的 model，或文本、图片和多视图生成端点的 texture_version 显式选择（仅支持 standard 质量，按标准价计费；PBR 输出包含基础色、金属度-粗糙度和法线贴图；delight 默认开启，设置 delight=false 可关闭）。\n- 光照控制（delight；省略版本或使用 v3.0 时默认关闭，显式设置 v3.5-20260815 或 S-v1.0-20261209 时默认开启）：写实游戏请开启，在 Unity、Unreal 或 Godot 光照下获得干净的基础色；渲染、特效和 CG 请保持关闭，以保留风格化光照\n- Fast 模式（仅 v3.5-20260815）：texture_quality=fast，与 standard 同价\n- S-v1.0-20261209 显式选项（仅 standard 质量，标准价；PBR 基础色、金属度-粗糙度和法线贴图），与 v3.5 更紧密的跨视图几何对齐并存\n- 可用文本、风格图、单张图片或 2–4 个视图引导；支持 PBR 与按部件重新贴图（HD 与 8K 适用于 v3.5 / v3.0）"
+    }
+  },
+  "sources": [
+    {
+      "title": "Tripo Texture — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/models/texture",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Texture — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/models-texture",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing — Tripo Developers（国际站：Texture (Standard) $0.10/次）",
+      "url": "https://developers.tripo3d.ai/en/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing — Tripo Developers（中国站：Texture (Standard) ¥0.70/次）",
+      "url": "https://developers.tripo3d.com/en/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SDK Integration — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/sdk",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introduction — Tripo Developers（中国站，Base URL https://openapi.tripo3d.com/v3）",
+      "url": "https://developers.tripo3d.com/en/docs/introduction",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

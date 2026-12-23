@@ -1,0 +1,99 @@
+{
+  "id": "heygen-avatar-iv",
+  "object": "model",
+  "created": null,
+  "owned_by": "heygen",
+  "name": "HeyGen Avatar IV",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "input": null,
+      "output": 2.31,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "batch"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Avatar IV is the default HeyGen v3 rendering engine - the broadest avatar support, arbitrary image animation, motion_prompt, and expressiveness control.",
+    "docs": "https://developers.heygen.com/docs/avatar-iv",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "heygen",
+      "model": "avatar_iv",
+      "base_url": "https://api.heygen.com",
+      "endpoints": {
+        "video": "POST /v3/videos"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "avatar_iv"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Avatar IV 是 HeyGen 默认的 v3 渲染引擎——数字人支持范围最广，可驱动任意图像，并支持 motion_prompt 和表现力控制。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Avatar IV | HeyGen Developers",
+      "url": "https://developers.heygen.com/docs/avatar-iv",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models — engine.type 对照表 | HeyGen Developers",
+      "url": "https://developers.heygen.com/docs/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create Video | HeyGen Developers",
+      "url": "https://developers.heygen.com/docs/reference/create-video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "HeyGen API Pricing & Credits Explained — Avatar IV engine（取最低档：Photo Avatar，每分钟）",
+      "url": "https://help.heygen.com/en/articles/10060327-heygen-api-pricing-credits-explained",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create Video Batch | HeyGen Developers",
+      "url": "https://developers.heygen.com/docs/reference/create-video-batch",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

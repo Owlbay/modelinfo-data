@@ -1,0 +1,92 @@
+{
+  "id": "pika-2.5",
+  "object": "model",
+  "created": null,
+  "owned_by": "pika",
+  "name": "Pika 2.5",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.02,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Pika's flagship text-to-video, tuned for crisp 1080p motion.",
+    "docs": "https://dev.pika.art/models/pika/pika-2.5/text-to-video",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pika",
+      "model": "pika/pika-2.5/text-to-video",
+      "base_url": "https://api.dev.pika.art",
+      "endpoints": {
+        "video": "POST /v1/media/pika/pika-2.5/text-to-video"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "pika/pika-2.5/text-to-video",
+    "pika/pika-2.5/image-to-video"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Pika 的旗舰文生视频模型，专为清晰锐利的 1080p 动态画面调校。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Pika 2.5 Text to Video | Pika API",
+      "url": "https://dev.pika.art/models/pika/pika-2.5/text-to-video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pika 2.5 Text to Video | Pika API（接口说明）",
+      "url": "https://dev.pika.art/llms/pika/pika-2.5/text-to-video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pika 2.5 Image to Video | Pika API（接口说明）",
+      "url": "https://dev.pika.art/llms/pika/pika-2.5/image-to-video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Pika API",
+      "url": "https://dev.pika.art/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

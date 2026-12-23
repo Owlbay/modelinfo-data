@@ -1,0 +1,88 @@
+{
+  "id": "topaz-starlight-sharp",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Starlight Sharp",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Starlight Sharp is a diffusion-based video enhancement model optimized for local or cloud processing. It is designed to sharpen low-res blurry videos and improve clarity on small faces.\nStarlight Sharp is used for restoration, detail recovery and compression cleanup. Unlike Mini, Starlight Sharp assumes a progressive input and does not perform automatic deinterlacing.",
+    "docs": "https://developer.topazlabs.com/video-models/upscaling-and-enhancement/generative/starlight-sharp",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-10-29",
+      "replacement": [
+        "topaz-sl-2.7"
+      ],
+      "source": "https://developer.topazlabs.com/resources/model-deprecations"
+    }
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "wonder-1",
+      "base_url": "https://api.topazlabs.com",
+      "endpoints": {
+        "video": "POST /video/"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "wonder-1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Starlight Sharp 是一款基于扩散模型的视频增强模型，针对本地或云端处理进行了优化。它旨在锐化低分辨率的模糊视频，并提升小尺寸人脸的清晰度。\nStarlight Sharp 用于修复、细节恢复和压缩瑕疵清理。与 Mini 不同，Starlight Sharp 假定输入为逐行扫描，不会自动执行去隔行。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Starlight Sharp | Developer Documentation",
+      "url": "https://developer.topazlabs.com/video-models/upscaling-and-enhancement/generative/starlight-sharp",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

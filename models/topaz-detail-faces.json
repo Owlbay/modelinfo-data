@@ -1,0 +1,79 @@
+{
+  "id": "topaz-detail-faces",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Detail Faces",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Detail Faces improves facial detail and realism in AI-generated images. It adds natural detail to skin, hair, and eyes and reduces the plastic, uncanny look common in generated faces.\nIt works best on large images where faces in the input are at least 512 × 512 pixels. For small or degraded faces, use Recover Faces or Face Recovery 3.",
+    "docs": "https://developer.topazlabs.com/image-models/upscaling-and-enhancement/precision/detail-faces",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "Detail",
+      "base_url": "https://api.topazlabs.com/image/v1",
+      "endpoints": {
+        "images": "POST /enhance-gen/async"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Detail Faces 提升 AI 生成图像中的面部细节与真实感。它为皮肤、头发和眼睛添加自然细节，并减少生成人脸中常见的塑料感和怪异感。\n它在大尺寸图像上效果最佳，且输入中的人脸至少为 512 × 512 像素。对于较小或受损的人脸，请使用 Recover Faces 或 Face Recovery 3。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Detail Faces | Developer Documentation",
+      "url": "https://developer.topazlabs.com/image-models/upscaling-and-enhancement/precision/detail-faces",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/image",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

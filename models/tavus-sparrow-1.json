@@ -1,0 +1,85 @@
+{
+  "id": "tavus-sparrow-1",
+  "object": "model",
+  "created": 1768262400,
+  "owned_by": "tavus",
+  "name": "Sparrow-1",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2026-01-13",
+    "knowledge_cutoff": null,
+    "description": "Sparrow-1 is a specialized, multilingual audio model for real-time conversational flow and floor transfer. It predicts when a system should listen, wait, or speak, enabling response timing that mirrors human conversation rather than simply responding as fast as possible.",
+    "docs": "https://www.tavus.io/blog/sparrow-1-human-level-conversational-timing-in-real-time-voice",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "tavus-sparrow-2"
+      ],
+      "source": "https://docs.tavus.io/sections/conversational-video-interface/pal/conversational-flow"
+    }
+  },
+  "providers": [
+    {
+      "id": "tavus",
+      "model": "sparrow-1",
+      "base_url": "https://tavusapi.com",
+      "endpoints": {
+        "realtime": "POST /v2/conversations"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Sparrow-1 是一个专用的多语言音频模型，用于实时对话流和话轮转移。它预测系统应在何时倾听、等待或说话，使回应时机贴近人类对话，而不只是尽可能快地回应。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Sparrow-1: Human-Level Conversational Timing in Real-Time Voice",
+      "url": "https://www.tavus.io/blog/sparrow-1-human-level-conversational-timing-in-real-time-voice",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Conversational Flow | Tavus Docs",
+      "url": "https://docs.tavus.io/sections/conversational-video-interface/pal/conversational-flow",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create PAL | Tavus Docs",
+      "url": "https://docs.tavus.io/api-reference/pals/create-pal",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create Conversation | Tavus Docs",
+      "url": "https://docs.tavus.io/api-reference/conversations/create-conversation",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

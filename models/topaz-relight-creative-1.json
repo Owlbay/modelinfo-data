@@ -1,0 +1,79 @@
+{
+  "id": "topaz-relight-creative-1",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Relight Creative 1",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Relight Creative 1 reworks the lighting of an image with a chosen style, from a clean HDR look to cinematic, clarity, and vibrant treatments. It goes beyond exposure correction: it reshapes how light falls across the scene while keeping the content intact, with optional dehazing and a brightness control.\nIt's the creative counterpart to Adjust Lighting 2. Use Adjust Lighting 2 for faithful correction and Relight Creative 1 when you want a look. Because it's a heavier model, it's priced at 1 credit per 4 MP.",
+    "docs": "https://developer.topazlabs.com/image-models/color-and-lighting/relight-creative-1",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "Relight Creative V1",
+      "base_url": "https://api.topazlabs.com/image/v1",
+      "endpoints": {
+        "images": "POST /lighting/async"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Relight Creative 1 会按所选风格重塑图像的光照，从干净的 HDR 观感到电影感、清晰和鲜艳等处理效果。它不止于曝光校正：在保持内容不变的同时，重塑光线在整个场景中的分布，并提供可选的去雾和亮度控制。\n它是 Adjust Lighting 2 的创意版对应模型。需要忠实校正时使用 Adjust Lighting 2，想要某种风格时使用 Relight Creative 1。由于它是更重的模型，定价为每 4 MP 1 个积分。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Relight Creative 1 | Developer Documentation",
+      "url": "https://developer.topazlabs.com/image-models/color-and-lighting/relight-creative-1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/image",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

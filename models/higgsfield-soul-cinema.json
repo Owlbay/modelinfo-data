@@ -1,0 +1,74 @@
+{
+  "id": "higgsfield-soul-cinema",
+  "object": "model",
+  "created": null,
+  "owned_by": "higgsfield",
+  "name": "SOUL Cinema",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": [
+      "@higgsfield/client/v2",
+      "higgsfield-client"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Generate cinema-inspired still images from text prompts.",
+    "docs": "https://docs.higgsfield.ai/docs/models/soul-cinema",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "higgsfield",
+      "model": "higgsfield-ai/soul/cinema",
+      "base_url": "https://api.higgsfield.ai",
+      "endpoints": {
+        "images": "POST /higgsfield-ai/soul/cinema"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "higgsfield-ai/soul/cinema"
+  ],
+  "translations": {
+    "zh": {
+      "description": "根据文本提示词生成具有电影感的静态图像。"
+    }
+  },
+  "sources": [
+    {
+      "title": "SOUL Cinema API | Higgsfield API Docs",
+      "url": "https://docs.higgsfield.ai/docs/models/soul-cinema",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SOUL Cinema — Text to image API | Higgsfield API Docs",
+      "url": "https://docs.higgsfield.ai/docs/models/soul-cinema/generate",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

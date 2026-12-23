@@ -1,0 +1,96 @@
+{
+  "id": "pika-speech",
+  "object": "model",
+  "created": 1786665600,
+  "owned_by": "pika",
+  "name": "Pika Speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "input": null,
+      "output": 0.01,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-08-14",
+    "knowledge_cutoff": null,
+    "description": "Fast voice-cloning text-to-speech.",
+    "docs": "https://dev.pika.art/models/pika/pika-audio/pika-speech",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pika",
+      "model": "pika/pika-audio/pika-speech",
+      "base_url": "https://api.dev.pika.art",
+      "endpoints": {
+        "audio": "POST /v1/media/pika/pika-audio/pika-speech"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "pika/pika-audio/pika-speech"
+  ],
+  "translations": {
+    "zh": {
+      "description": "快速的声音克隆文本转语音。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Pika Speech | Pika API",
+      "url": "https://dev.pika.art/models/pika/pika-audio/pika-speech",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pika Speech | Pika API（接口说明）",
+      "url": "https://dev.pika.art/llms/pika/pika-audio/pika-speech",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Everything You Want to Hear — Pika Blog",
+      "url": "https://pika.art/blog/pika-audio-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Say Hello to Pika Speech — Pika Blog",
+      "url": "https://pika.art/blog/pika-speech",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Pika API",
+      "url": "https://dev.pika.art/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

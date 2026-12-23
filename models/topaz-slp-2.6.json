@@ -1,0 +1,87 @@
+{
+  "id": "topaz-slp-2.6",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Starlight Precise 2.6",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Starlight Precise 2.6 is a diffusion video enhancement model designed to upscale footage up to 4K while improving realism and detail across both AI-generated and archival video. Building on Precise 2.5, it enhances faces, fabrics, materials, and textures while improving the clarity of text, labels, logos, and other fine details.\nStarlight Precise 2.6 delivers up to 15% faster rendering across both cloud and local processing, with improved temporal consistency that reduces periodic flickering and produces more stable results across longer sequences and multiple clips. A new Sharpen parameter gives the ability to dial back over-sharp details for a smoother, softer look.",
+    "docs": "https://developer.topazlabs.com/video-models/upscaling-and-enhancement/generative/starlight-precise-2.6",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "topaz-sl-2.7"
+      ],
+      "source": "https://developer.topazlabs.com/resources/model-deprecations"
+    }
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "slp-2.6",
+      "base_url": "https://api.topazlabs.com",
+      "endpoints": {
+        "video": "POST /video/"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "slp-2.6"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Starlight Precise 2.6 是一款扩散式视频增强模型，用于将素材放大至最高 4K，同时提升 AI 生成视频和档案视频的真实感与细节。它以 Precise 2.5 为基础，增强人脸、织物、材质和纹理，同时提升文字、标签、徽标及其他精细细节的清晰度。\nStarlight Precise 2.6 在云端和本地处理中的渲染速度最高提升 15%，并改进了时间一致性，可减少周期性闪烁，在较长序列和多个片段中产生更稳定的效果。新增的 Sharpen 参数可以减弱过度锐利的细节，获得更平滑、更柔和的观感。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Starlight Precise 2.6 | Developer Documentation",
+      "url": "https://developer.topazlabs.com/video-models/upscaling-and-enhancement/generative/starlight-precise-2.6",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

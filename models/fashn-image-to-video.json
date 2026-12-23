@@ -1,0 +1,101 @@
+{
+  "id": "fashn-image-to-video",
+  "object": "model",
+  "created": 1760486400,
+  "owned_by": "fashn",
+  "name": "Image to Video",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": [
+      "fashn"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 0.075,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "preview",
+    "release_date": "2025-10-15",
+    "knowledge_cutoff": null,
+    "description": "Image to Video turns a still image into a short motion clip, with tasteful camera work and model movements tailored for fashion. Provide a starting image, add motion guidance if needed, and include an ending image when you want the clip to transition toward a specific final frame.",
+    "docs": "https://docs.fashn.ai/api-reference/image-to-video",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "fashn",
+      "model": "image-to-video",
+      "base_url": "https://api.fashn.ai",
+      "endpoints": {
+        "video": "POST /v1/run"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Image to Video 把静态图片变成一段动态短片，配有为时尚量身定制的考究运镜和模特动作。提供一张起始图片，按需添加动作引导；如果希望短片过渡到特定的最后一帧，可再加入一张结束图片。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Image to Video | FASHN Documentation",
+      "url": "https://docs.fashn.ai/api-reference/image-to-video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Lifecycle | FASHN Documentation",
+      "url": "https://docs.fashn.ai/api-overview/model-lifecycle",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FASHN API Pricing: Pay-As-You-Go Credits（1 credit = $0.075；480p / 5 秒每个视频 1 credit）| FASHN Help",
+      "url": "https://help.fashn.ai/plans-and-pricing/api-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Fundamentals | FASHN Documentation",
+      "url": "https://docs.fashn.ai/api-overview/api-fundamentals",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "TypeScript | FASHN Documentation",
+      "url": "https://docs.fashn.ai/sdk/typescript",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python | FASHN Documentation",
+      "url": "https://docs.fashn.ai/sdk/python",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

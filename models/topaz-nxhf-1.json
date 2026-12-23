@@ -1,0 +1,81 @@
+{
+  "id": "topaz-nxhf-1",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Nyx High Fidelity",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Nyx High Fidelity is a denoise-only model designed to remove grain and noise from high resolution sources while preserving the original image exactly as captured. It performs no sharpening, enhancement, or creative modification, making it ideal for workflows where source fidelity must remain untouched.\nNyx High Fidelity supports advanced finishing pipelines by generating noise passes for external compositing, allowing teams to reintroduce grain or manage noise downstream with full control.",
+    "docs": "https://developer.topazlabs.com/video-models/denoising/nyx-high-fidelity",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "nxhf-1",
+      "base_url": "https://api.topazlabs.com",
+      "endpoints": {
+        "video": "POST /video/"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nxhf-1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Nyx High Fidelity 是一款仅做降噪的模型，旨在去除高分辨率源素材中的颗粒和噪点，同时完全按照拍摄时的样子保留原始图像。它不做任何锐化、增强或创意性修改，因此非常适合必须保持源素材保真度不变的工作流。\nNyx High Fidelity 可生成供外部合成使用的噪点通道，从而支持高级的后期精修流程，让团队能够在下游完全自主地重新加入颗粒或管理噪点。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Nyx High Fidelity | Developer Documentation",
+      "url": "https://developer.topazlabs.com/video-models/denoising/nyx-high-fidelity",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

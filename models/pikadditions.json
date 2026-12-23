@@ -1,0 +1,87 @@
+{
+  "id": "pikadditions",
+  "object": "model",
+  "created": null,
+  "owned_by": "pika",
+  "name": "Pikadditions",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 0.03,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Insert any subject into an existing video.",
+    "docs": "https://dev.pika.art/models/pika/pikadditions/video-to-video",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pika",
+      "model": "pika/pikadditions/video-to-video",
+      "base_url": "https://api.dev.pika.art",
+      "endpoints": {
+        "video": "POST /v1/media/pika/pikadditions/video-to-video"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "pika/pikadditions/video-to-video"
+  ],
+  "translations": {
+    "zh": {
+      "description": "将任意主体插入现有视频。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Pikadditions | Pika API",
+      "url": "https://dev.pika.art/models/pika/pikadditions/video-to-video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pikadditions | Pika API（接口说明）",
+      "url": "https://dev.pika.art/llms/pika/pikadditions/video-to-video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Pika API",
+      "url": "https://dev.pika.art/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

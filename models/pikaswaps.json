@@ -1,0 +1,87 @@
+{
+  "id": "pikaswaps",
+  "object": "model",
+  "created": null,
+  "owned_by": "pika",
+  "name": "Pikaswaps",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 0.03,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Swap subjects or objects in a video while keeping the scene.",
+    "docs": "https://dev.pika.art/models/pika/pikaswaps/video-to-video",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pika",
+      "model": "pika/pikaswaps/video-to-video",
+      "base_url": "https://api.dev.pika.art",
+      "endpoints": {
+        "video": "POST /v1/media/pika/pikaswaps/video-to-video"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "pika/pikaswaps/video-to-video"
+  ],
+  "translations": {
+    "zh": {
+      "description": "替换视频中的主体或物体，同时保持场景不变。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Pikaswaps | Pika API",
+      "url": "https://dev.pika.art/models/pika/pikaswaps/video-to-video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pikaswaps | Pika API（接口说明）",
+      "url": "https://dev.pika.art/llms/pika/pikaswaps/video-to-video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Pika API",
+      "url": "https://dev.pika.art/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

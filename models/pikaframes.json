@@ -1,0 +1,86 @@
+{
+  "id": "pikaframes",
+  "object": "model",
+  "created": null,
+  "owned_by": "pika",
+  "name": "Pika 2.5 Keyframe",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.04,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Animate 1-5 ordered keyframes with individual transition prompts, durations, and optional looping. A single image requires looping.",
+    "docs": "https://dev.pika.art/models/pika/pikaframes/image-to-video",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pika",
+      "model": "pika/pikaframes/image-to-video",
+      "base_url": "https://api.dev.pika.art",
+      "endpoints": {
+        "video": "POST /v1/media/pika/pikaframes/image-to-video"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "pika/pikaframes/image-to-video"
+  ],
+  "translations": {
+    "zh": {
+      "description": "将 1–5 张有序关键帧制作成动画，可分别设置各段过渡的提示词和时长，并可选择循环。只有一张图像时必须启用循环。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Pika 2.5 Keyframe | Pika API",
+      "url": "https://dev.pika.art/models/pika/pikaframes/image-to-video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pika 2.5 Keyframe | Pika API（接口说明）",
+      "url": "https://dev.pika.art/llms/pika/pikaframes/image-to-video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Pika API",
+      "url": "https://dev.pika.art/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

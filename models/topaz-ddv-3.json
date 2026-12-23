@@ -1,0 +1,81 @@
+{
+  "id": "topaz-ddv-3",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Dione DV",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Dione DV deinterlaces and enhances interlaced digital video (DV) sources, producing clean progressive frames.\nDione models expect interlaced input and output progressive frames. For progressive sources, use Proteus or Artemis.",
+    "docs": "https://developer.topazlabs.com/video-models/upscaling-and-enhancement/precision/dione-dv",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "ddv-3",
+      "base_url": "https://api.topazlabs.com",
+      "endpoints": {
+        "video": "POST /video/"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "ddv-3"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Dione DV 对隔行扫描的数字视频（DV）源进行去隔行和增强，生成干净的逐行帧。\nDione 系列模型要求输入为隔行扫描，输出为逐行帧。对于逐行扫描的源，请使用 Proteus 或 Artemis。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Dione DV | Developer Documentation",
+      "url": "https://developer.topazlabs.com/video-models/upscaling-and-enhancement/precision/dione-dv",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

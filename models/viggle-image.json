@@ -1,0 +1,94 @@
+{
+  "id": "viggle-image",
+  "object": "model",
+  "created": null,
+  "owned_by": "viggle",
+  "name": "Viggle Image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.01,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Generate 1–6 PNG images from a text prompt, optionally guided by up to 8 reference images, at 1K or 2K.\nViggle Image generates PNG images from a text prompt. Add reference images to carry a subject, a product or a style into the result. One request makes 1 to 6 images at a fixed size you choose, and returns an img_ job that you poll until the images are ready. Use it for character sheets, first frames for video generation, thumbnails and marketing stills.",
+    "docs": "https://docs.viggle.ai/v1/image/viggle-image",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "viggle",
+      "model": "viggle-image",
+      "base_url": "https://apis.viggle.ai",
+      "endpoints": {
+        "images": "POST /v1/images"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "根据文字提示词生成 1–6 张 PNG 图片，可选用最多 8 张参考图引导，支持 1K 或 2K。\nViggle Image 根据文字提示词生成 PNG 图片。添加参考图可以把某个主体、产品或风格带入结果中。一次请求可按你选定的固定尺寸生成 1 到 6 张图片，并返回一个 img_ 任务，轮询该任务直到图片就绪即可。可用于角色设定图、视频生成的首帧、缩略图和营销用静态图。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Generate images with Viggle Image | Viggle API",
+      "url": "https://docs.viggle.ai/v1/image/viggle-image",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Viggle API（自家微调模型说明）",
+      "url": "https://docs.viggle.ai/v1/models.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Viggle API（1 credit = $0.01；1K 每张 $0.01，2K 每张 $0.02）",
+      "url": "https://docs.viggle.ai/v1/pricing.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Generate images | Viggle API Reference",
+      "url": "https://docs.viggle.ai/v1/api-reference/images/generate-images.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "使用 Viggle Image 生成图片 | Viggle API（中文介绍）",
+      "url": "https://docs.viggle.ai/zh/v1/image/viggle-image.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

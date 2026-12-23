@@ -1,0 +1,130 @@
+{
+  "id": "lucy-vton-3.6",
+  "object": "model",
+  "created": null,
+  "owned_by": "decart",
+  "name": "Lucy VTON 3.6",
+  "api": {
+    "types": [
+      "realtime",
+      "video"
+    ],
+    "sdk": [
+      "@decartai/sdk",
+      "decart"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.02,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Dress people in live or recorded video with text prompts, garment images, or both.\nTry on clothing and accessories in realtime. Stream a live camera feed, describe the outfit or provide a reference image of the garment, and Lucy VTON will realistically dress the subject while preserving motion and body shape — all with minimal latency.",
+    "docs": "https://docs.platform.decart.ai/models/realtime/virtual-try-on",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "decart",
+      "model": "lucy-vton-3.6",
+      "base_url": "wss://api.decart.ai",
+      "endpoints": {
+        "realtime": "WS /v1/stream"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "decart",
+      "model": "lucy-vton-3.6",
+      "base_url": "https://api.decart.ai",
+      "endpoints": {
+        "video": "POST /v1/jobs/lucy-vton-3.6"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "USD",
+          "unit": "second",
+          "input": null,
+          "output": 0.04,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [
+    "lucy-vton-latest"
+  ],
+  "translations": {
+    "zh": {
+      "description": "使用文本提示词、服装图片或两者结合，为实时或录制视频中的人物换装。\n实时试穿服装和配饰。传入实时摄像头画面，描述穿搭或提供服装参考图，Lucy VTON 就会为画面中的人物逼真地换上服装，同时保留其动作和体型，并且延迟极低。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Virtual Try-On | Decart Platform",
+      "url": "https://docs.platform.decart.ai/models/realtime/virtual-try-on",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Lucy VTON 3.6 API Reference | Decart Platform",
+      "url": "https://docs.platform.decart.ai/api-reference/lucy-vton-36",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Decart Platform",
+      "url": "https://docs.platform.decart.ai/getting-started/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Decart Platform",
+      "url": "https://docs.platform.decart.ai/getting-started/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Decart Platform",
+      "url": "https://docs.platform.decart.ai/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "JavaScript SDK | Decart Platform",
+      "url": "https://docs.platform.decart.ai/sdks/javascript",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK | Decart Platform",
+      "url": "https://docs.platform.decart.ai/sdks/python",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

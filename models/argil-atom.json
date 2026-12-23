@@ -1,0 +1,86 @@
+{
+  "id": "argil-atom",
+  "object": "model",
+  "created": null,
+  "owned_by": "argil",
+  "name": "Argil Atom",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "A talking-head video of an avatar image: from a script a voice speaks (`script-to-video`, the voice's TTS model, billed as its characters, free on your own key, plus the lip-sync seconds) or from a speech audio (`audio-to-video`, billed per second of audio). The video comes back with that speech as its own sound: in an edit, play it alone, or mute the take (volume 0) when the same speech already plays on another track, never both.",
+    "docs": "https://docs.argil.ai/v2/models/argil-atom",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "argil",
+      "model": "argil-atom",
+      "base_url": "https://api.argil.ai/v2",
+      "endpoints": {
+        "video": "POST /generations"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "由形象图片生成的口播视频：可由声音朗读脚本生成（`script-to-video`，使用该声音的 TTS 模型，按其字符计费，使用自己的密钥则免费，另加口型同步秒数），也可由语音音频生成（`audio-to-video`，按音频秒数计费）。返回的视频以该语音作为自身声音：在剪辑中，请单独播放它；若同一语音已在另一条音轨上播放，则将该片段静音（音量 0），切勿两者同时播放。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Argil Atom | Argil API",
+      "url": "https://docs.argil.ai/v2/models/argil-atom",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Argil API（按积分计价，积分无固定美元单价）",
+      "url": "https://docs.argil.ai/v2/models/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Generations | Argil API",
+      "url": "https://docs.argil.ai/v2/generate/generations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Argil API OpenAPI（v2）",
+      "url": "https://docs.argil.ai/v2/openapi.json",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Plans | Argil API",
+      "url": "https://docs.argil.ai/v2/account/plans",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

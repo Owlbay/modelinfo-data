@@ -1,0 +1,107 @@
+{
+  "id": "meshy-7.5",
+  "object": "model",
+  "created": 1796342400,
+  "owned_by": "meshy",
+  "name": "Meshy 7.5",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-04",
+    "knowledge_cutoff": null,
+    "description": "Meshy 7.5 (released November 2026) is Meshy's flagship model and the default on the web. It gives the most detail and highest precision, and adds three improvements:\n\n- Add game-friendly Low-Poly — Turn it on and one generation gives you the full-detail high-poly model plus a low-poly version at about 2% of the polygon count. A normal map baked from the high-poly surface keeps it looking nearly identical. Choose More faces for hero and close-up assets, or Fewer faces for background props and tight polygon budgets. Add Low-Poly costs 10 extra credits per generation.\n- Cleaner UVs — A new UV unwrapping method means less texture stretching and better use of texture space.\n- Readable text — Raised and engraved lettering in Latin, Cyrillic, Chinese, Japanese and Korean is modeled into the geometry, so it stays legible.",
+    "docs": "https://www.meshy.ai/blog/meshy-7-5-launch",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "meshy",
+      "model": "meshy-7.5",
+      "base_url": "https://api.meshy.ai",
+      "endpoints": {
+        "3d": "POST /openapi/v2/image-to-3d"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "meshy-standard-latest"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Meshy 7.5（2026 年 11 月发布）是 Meshy 的旗舰模型，也是网页端的默认模型。它的细节最丰富、精度最高，并新增三项改进：\n\n- 添加适合游戏的低多边形模型（Low-Poly）——开启后，一次生成即可得到完整细节的高多边形模型，以及一个多边形数量约为其 2% 的低多边形版本。从高多边形表面烘焙的法线贴图使其外观几乎保持一致。主角级和特写资产可选择 More faces（更多面数），背景道具和多边形预算紧张时可选择 Fewer faces（更少面数）。Add Low-Poly 每次生成额外消耗 10 积分。\n- 更干净的 UV——新的 UV 展开方法减少了贴图拉伸，并更好地利用贴图空间。\n- 可读的文字——拉丁文、西里尔文、中文、日文和韩文的凸起与雕刻文字会直接建模到几何中，因此保持清晰可辨。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Meshy 7.5: High Detail, Built for Real-Time",
+      "url": "https://www.meshy.ai/blog/meshy-7-5-launch",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Meshy 7.5 vs 7.1 vs 6 vs 6 Lite: Which Model to Use? | Meshy Help Center",
+      "url": "https://help.meshy.ai/en/articles/15697060-meshy-7-vs-meshy-6-vs-meshy-6-lite-which-ai-model-should-you-use",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models (API v2) | Meshy Docs",
+      "url": "https://docs.meshy.ai/en/api/v2/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image to 3D API (v2) | Meshy Docs",
+      "url": "https://docs.meshy.ai/en/api/v2/image-to-3d",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text to 3D API (v2) | Meshy Docs",
+      "url": "https://docs.meshy.ai/en/api/v2/text-to-3d",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Multi-Image to 3D API (v2) | Meshy Docs",
+      "url": "https://docs.meshy.ai/en/api/v2/multi-image-to-3d",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Meshy Docs",
+      "url": "https://docs.meshy.ai/en/api/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deprecations | Meshy Docs",
+      "url": "https://docs.meshy.ai/en/api/deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Meshy Docs（按积分计费，未公布积分单价）",
+      "url": "https://docs.meshy.ai/en/api/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

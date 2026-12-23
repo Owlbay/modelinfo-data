@@ -1,0 +1,94 @@
+{
+  "id": "craft_v1_2k",
+  "object": "model",
+  "created": 1792713600,
+  "owned_by": "canva",
+  "name": "CRAFT-1 2K",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.03,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "preview",
+    "release_date": "2026-10-23",
+    "knowledge_cutoff": null,
+    "description": "CRAFT-1 2K, Canva's first-party image generation model. Pick this model for the best image quality for infographics, posters, slides, people and portraits, abstract art, patterns, landscapes, nature, products, and marketing materials. This is the only model that can edit images provided in images.",
+    "docs": "https://www.canva.dev/docs/apps/rest-apis/generate-images-with-craft/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "canva",
+      "model": "craft_v1_2k",
+      "base_url": "https://api.canva.com/rest",
+      "endpoints": {
+        "images": "POST /v1/image-generations"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "CRAFT-1 2K，Canva 自研的图像生成模型。如需为信息图、海报、幻灯片、人物与肖像、抽象艺术、图案、风景、自然、产品和营销物料获得最佳图像质量，请选择此模型。这是唯一能够编辑 images 中所提供图像的模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Generate images with CRAFT | Canva Developers",
+      "url": "https://www.canva.dev/docs/apps/rest-apis/generate-images-with-craft/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create image generation job | Canva REST API reference",
+      "url": "https://www.canva.dev/docs/apps/rest-apis/reference/generations/create-image-generation-job/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Generations (models and status) | Canva REST API reference",
+      "url": "https://www.canva.dev/docs/apps/rest-apis/reference/generations/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Canva REST API credit rates (3 credits per 2K image, US$0.01 per credit)",
+      "url": "https://www.canva.dev/docs/apps/rest-apis/credit-rates/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Canva Craft | Canva Newsroom",
+      "url": "https://www.canva.com/newsroom/news/canva-craft/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "fashn-model-swap",
+  "object": "model",
+  "created": 1755043200,
+  "owned_by": "fashn",
+  "name": "Model Swap",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": [
+      "fashn"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.075,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "preview",
+    "release_date": "2025-08-13",
+    "knowledge_cutoff": null,
+    "description": "Model Swap enables you to change the identity of fashion models in existing images while preserving clothing and outfit details exactly as they appear. Transform skin tone, facial features, and hair while maintaining the garments, pose, and styling perfectly intact.\nFor consistent photoshoots, an optional premium face reference capability lets you swap to a specific identity and achieve repeatable, campaign‑ready results across sets.",
+    "docs": "https://docs.fashn.ai/api-reference/model-swap",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "fashn",
+      "model": "model-swap",
+      "base_url": "https://api.fashn.ai",
+      "endpoints": {
+        "images": "POST /v1/run"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Model Swap 让你更换现有图片中时装模特的身份，同时让服装和穿搭细节与原图完全一致。可改变肤色、面部特征和头发，同时使服装、姿势和造型完好无损。\n为了让拍摄保持一致，可选的高级人脸参考功能让你换成特定身份，并在各组图片之间获得可重复、可直接用于营销活动的效果。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Model Swap | FASHN Documentation",
+      "url": "https://docs.fashn.ai/api-reference/model-swap",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Lifecycle | FASHN Documentation",
+      "url": "https://docs.fashn.ai/api-overview/model-lifecycle",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FASHN API Pricing: Pay-As-You-Go Credits（1 credit = $0.075；Fast / 1K 每张 1 credit）| FASHN Help",
+      "url": "https://help.fashn.ai/plans-and-pricing/api-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Fundamentals | FASHN Documentation",
+      "url": "https://docs.fashn.ai/api-overview/api-fundamentals",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "TypeScript | FASHN Documentation",
+      "url": "https://docs.fashn.ai/sdk/typescript",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python | FASHN Documentation",
+      "url": "https://docs.fashn.ai/sdk/python",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

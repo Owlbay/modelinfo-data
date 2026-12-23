@@ -1,0 +1,129 @@
+{
+  "id": "pika-upsampler",
+  "object": "model",
+  "created": null,
+  "owned_by": "pika",
+  "name": "Pika Upsampler",
+  "api": {
+    "types": [
+      "video",
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image",
+      "video"
+    ],
+    "output": [
+      "image",
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.08,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Upscale any video up to 4× or 1080p, 2K and 4K with optional 2× frame interpolation and preserved audio.",
+    "docs": "https://dev.pika.art/models/pika/pika-upsampler/video-upscale",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "pika",
+      "model": "pika/pika-upsampler/video-upscale",
+      "base_url": "https://api.dev.pika.art",
+      "endpoints": {
+        "video": "POST /v1/media/pika/pika-upsampler/video-upscale"
+      },
+      "reasoning_param": null,
+      "modalities": {
+        "input": [
+          "video"
+        ],
+        "output": [
+          "video"
+        ]
+      }
+    },
+    {
+      "id": "pika",
+      "model": "pika/pika-upsampler/image-upscale",
+      "base_url": "https://api.dev.pika.art",
+      "endpoints": {
+        "images": "POST /v1/media/pika/pika-upsampler/image-upscale"
+      },
+      "reasoning_param": null,
+      "modalities": {
+        "input": [
+          "image"
+        ],
+        "output": [
+          "image"
+        ]
+      },
+      "prices": [
+        {
+          "currency": "USD",
+          "unit": "image",
+          "input": null,
+          "output": 0.08,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [
+    "pika/pika-upsampler/video-upscale",
+    "pika/pika-upsampler/image-upscale"
+  ],
+  "translations": {
+    "zh": {
+      "description": "将任意视频最高放大至 4 倍，或放大到 1080p、2K 和 4K，可选 2 倍插帧，并保留音频。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Pika Upsampler | Pika API",
+      "url": "https://dev.pika.art/models/pika/pika-upsampler/video-upscale",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pika Upsampler | Pika API（接口说明）",
+      "url": "https://dev.pika.art/llms/pika/pika-upsampler/video-upscale",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pika Upsampler Image Upscale | Pika API（接口说明）",
+      "url": "https://dev.pika.art/llms/pika/pika-upsampler/image-upscale",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Pika API",
+      "url": "https://dev.pika.art/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

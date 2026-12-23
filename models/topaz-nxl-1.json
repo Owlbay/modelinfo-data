@@ -1,0 +1,81 @@
+{
+  "id": "topaz-nxl-1",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Nyx XL",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Nyx XL is an intensity-focused denoising model designed for aggressive noise and grain reduction. It applies stronger noise suppression than standard Nyx, making it suitable for severely noisy footage and difficult capture conditions.\nNyx XL should be used selectively, as its aggressive denoising prioritizes noise removal over maximum texture retention.",
+    "docs": "https://developer.topazlabs.com/video-models/denoising/nyx-xl",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "nxl-1",
+      "base_url": "https://api.topazlabs.com",
+      "endpoints": {
+        "video": "POST /video/"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nxl-1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Nyx XL 是一款侧重强度的降噪模型，专为大力度减少噪点和颗粒而设计。它的噪点抑制强于标准版 Nyx，适用于噪点严重的素材和困难的拍摄条件。\nNyx XL 应有选择地使用，因为其激进的降噪方式优先去除噪点，而不是最大限度地保留纹理。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Nyx XL | Developer Documentation",
+      "url": "https://developer.topazlabs.com/video-models/denoising/nyx-xl",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

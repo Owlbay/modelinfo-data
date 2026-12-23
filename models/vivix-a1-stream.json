@@ -1,0 +1,89 @@
+{
+  "id": "vivix-a1-stream",
+  "object": "model",
+  "created": null,
+  "owned_by": "vivix",
+  "name": "Vivix A1 Stream",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "output": [
+      "video",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Create a live character from an image, then shape how it speaks and moves.\nA1 turns a starting image into a live character that listens, talks, and moves. Build a conversational companion, a presenter, or a tutor, then let users influence what happens next.",
+    "docs": "https://docs.vivix.ai/streaming-avatar/overview",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "vivix",
+      "model": "vivix-a1-stream",
+      "base_url": "https://api.vivix.ai",
+      "endpoints": {
+        "realtime": "POST /v1/realtime-avatar/sessions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "用一张图片创建实时角色，再塑造它说话和动作的方式。\nA1 将一张起始图像变成能倾听、说话和活动的实时角色。你可以打造对话伙伴、主持人或导师，再让用户影响接下来发生的事。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Streaming Avatar overview - Vivix API Platform",
+      "url": "https://docs.vivix.ai/streaming-avatar/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models - Vivix API Platform",
+      "url": "https://docs.vivix.ai/overview/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create Session - Vivix API Platform",
+      "url": "https://docs.vivix.ai/streaming-avatar/api-references/sessions/create",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Conversation and interruptions - Vivix API Platform",
+      "url": "https://docs.vivix.ai/streaming-avatar/interaction/conversation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Add tools to the character - Vivix API Platform",
+      "url": "https://docs.vivix.ai/streaming-avatar/character/tools",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

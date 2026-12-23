@@ -1,0 +1,72 @@
+{
+  "id": "vivix-a1",
+  "object": "model",
+  "created": null,
+  "owned_by": "vivix",
+  "name": "Vivix A1",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "output": [
+      "video",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "This page covers asynchronous video generation powered by Vivix-A1: you provide a first-frame image plus either an audio clip, a line of dialogue, or an ordered sequence of segments, and A1 generates a video of the character speaking and performing. From photorealistic portraits to anime characters, A1 is designed to keep expressions, lip sync, and motion working together while preserving the character identity and style throughout the video.",
+    "docs": "https://docs.vivix.ai/video-generation/avatar-video-generation",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "vivix",
+      "model": "vivix-a1",
+      "base_url": "https://api.vivix.ai",
+      "endpoints": {
+        "video": "POST /v1/videos/generations"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "本页介绍由 Vivix-A1 驱动的异步视频生成：你提供一张首帧图像，再加上一段音频、一句台词或一组有序片段，A1 就会生成角色说话和表演的视频。从写实肖像到动漫角色，A1 的设计目标是让表情、口型同步与动作协调配合，同时在整段视频中保持角色的身份与风格。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Avatar Video Generation - Vivix API Platform",
+      "url": "https://docs.vivix.ai/video-generation/avatar-video-generation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models - Vivix API Platform",
+      "url": "https://docs.vivix.ai/overview/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

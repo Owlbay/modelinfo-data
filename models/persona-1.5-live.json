@@ -1,0 +1,108 @@
+{
+  "id": "persona-1.5-live",
+  "object": "model",
+  "created": 1774569600,
+  "owned_by": "keyframe-labs",
+  "name": "Persona-1.5-Live",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "@keyframelabs/sdk",
+      "@keyframelabs/elements",
+      "@keyframelabs/react"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "video",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "input": null,
+      "output": 0.06,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-03-27",
+    "knowledge_cutoff": null,
+    "description": "Today we're sharing the architecture behind our Persona models: photoreal, expressive digital humans that hold a video call in real time. The design follows from one observation. Nearly all of the bits in a video frame describe appearance, which barely changes over a conversation; nearly all of the difficulty is in behavior, which changes every frame. We factor the avatar accordingly: a small behavior model decides what the face does, a generative renderer produces the pixels, and the two communicate through a compact learned representation we call semantic codes.\n\nThis factorization is why our Personas are photoreal, expressive, and fast at the same time. It is also why a single GPU serves many conversations at once, which is what brings the price to $0.06/minute.",
+    "docs": "https://keyframelabs.com/blog/persona-1-5-live",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "keyframe-labs",
+      "model": "persona-1.5-live",
+      "base_url": "https://api.keyframelabs.com/v1",
+      "endpoints": {
+        "realtime": "POST /sessions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "今天我们分享 Persona 模型背后的架构：照片级逼真、富有表现力、能够实时进行视频通话的数字人。这一设计源于一个观察：视频帧中几乎所有的比特都在描述外观，而外观在一次对话中几乎不变；几乎所有的难点都在行为上，而行为每一帧都在变化。我们据此对数字人进行分解：一个小型行为模型决定面部做什么，一个生成式渲染器产出像素，两者通过一种紧凑的习得表示进行通信，我们称之为语义编码。\n\n正是这种分解让我们的 Persona 能够同时做到照片级逼真、富有表现力且快速。这也是单块 GPU 能同时服务多个对话的原因，从而使价格降至每分钟 0.06 美元。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Persona-1.5-Live — Keyframe Labs",
+      "url": "https://keyframelabs.com/blog/persona-1-5-live",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Persona-1.5-Live in early access — Keyframe Labs",
+      "url": "https://keyframelabs.com/changelog/persona-1-5-live",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Persona-1.5-Live generally available — Keyframe Labs",
+      "url": "https://keyframelabs.com/changelog/persona-1-5-live-ga",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing — Keyframe Labs（按量超额 $0.06/分钟，各付费套餐相同）",
+      "url": "https://keyframelabs.com/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create session | Keyframe Labs",
+      "url": "https://docs.keyframelabs.com/api-reference/sessions/create-session",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Choose integration path | Keyframe Labs",
+      "url": "https://docs.keyframelabs.com/guides/getting-started/choose-integration-path",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "JavaScript | Keyframe Labs",
+      "url": "https://docs.keyframelabs.com/sdk-reference/javascript",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "topaz-color-1",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Video Colorization",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Automatically colorize black and white footage with high-fidelity, temporally consistent results. This model applies context-aware color across frames to prevent flicker, using learned tone mapping to deliver natural, seamless color for archival video.",
+    "docs": "https://developer.topazlabs.com/video-models/other-utilities/video-colorization",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "color-1",
+      "base_url": "https://api.topazlabs.com",
+      "endpoints": {
+        "video": "POST /video/"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "color-1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "自动为黑白影像上色，效果高保真且时间上保持一致。该模型跨帧应用上下文感知的色彩以防止闪烁，并利用学习得到的色调映射，为档案视频带来自然、无缝的色彩。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Video Colorization | Developer Documentation",
+      "url": "https://developer.topazlabs.com/video-models/other-utilities/video-colorization",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

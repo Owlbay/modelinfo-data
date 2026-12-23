@@ -1,0 +1,93 @@
+{
+  "id": "oasis-3-preview",
+  "object": "model",
+  "created": 1781049600,
+  "owned_by": "decart",
+  "name": "Oasis 3 Preview",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "decart-oasis"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.02,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "preview",
+    "release_date": "2026-06-10",
+    "knowledge_cutoff": null,
+    "description": "A real-time, promptable world model you can drive: set a scene with text, stream driving actions, and receive generated camera frames over a single gRPC session.\nOasis 3 Preview is a real-time, promptable world model. You set a scene with a text prompt, send it driving actions (throttle and steering), and it generates the next camera frames of that world — actions in, frames out, no model to host. Because it responds to your actions in real time, Oasis 3 Preview is also a learned driving simulator you can run reinforcement learning in.",
+    "docs": "https://docs.platform.decart.ai/models/realtime/oasis-3",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "decart",
+      "model": "oasis-3-preview",
+      "base_url": "https://oasis-grpc.decart.ai",
+      "endpoints": {},
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "一个可以驾驶的实时、可提示世界模型：用文本设定场景，流式发送驾驶动作，并通过单个 gRPC 会话接收生成的摄像头画面帧。\nOasis 3 Preview 是一个实时、可提示的世界模型。你用文本提示词设定场景，向它发送驾驶动作（油门和转向），它就会生成该世界接下来的摄像头画面帧：输入动作，输出画面帧，无需自行托管模型。由于它会实时响应你的动作，Oasis 3 Preview 同时也是一个学习得到的驾驶模拟器，你可以在其中进行强化学习。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Oasis 3 Preview Realtime | Decart Platform",
+      "url": "https://docs.platform.decart.ai/models/realtime/oasis-3",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Decart Platform",
+      "url": "https://docs.platform.decart.ai/getting-started/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Decart Platform",
+      "url": "https://docs.platform.decart.ai/getting-started/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Decart Platform",
+      "url": "https://docs.platform.decart.ai/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Oasis 3: First Interactive World Model for Physical AI | Decart AI",
+      "url": "https://decart.ai/publications/introducing-oasis-3-first-interactive-world-model-for-physical-ai",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

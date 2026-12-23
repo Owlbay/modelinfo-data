@@ -1,0 +1,101 @@
+{
+  "id": "uthana-text-to-motion-3.0",
+  "object": "model",
+  "created": 1781481600,
+  "owned_by": "uthana",
+  "name": "Text-to-Motion 3.0",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": [
+      "@uthana/client",
+      "uthana"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.1,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-06-15",
+    "knowledge_cutoff": null,
+    "description": "The full 3.0 pipeline. Use it for hero actions, cinematics and shots that go through review.",
+    "docs": "https://uthana.com/models/text-to-motion",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "uthana",
+      "model": "text-to-motion-3.0",
+      "base_url": "https://uthana.com",
+      "endpoints": {
+        "3d": "POST /graphql"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "完整的 3.0 流程。适用于主角动作、过场动画以及需要经过审核的镜头。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Text to Motion & 3D Character Animation | Uthana",
+      "url": "https://uthana.com/models/text-to-motion",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text to motion | Uthana API Docs",
+      "url": "https://uthana.com/docs/api/capabilities/text-to-motion",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GraphQL API | Uthana API Docs",
+      "url": "https://uthana.com/docs/api/graphql",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Uthana API Docs",
+      "url": "https://uthana.com/docs/api/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Pay-as-you-go motion models | Uthana",
+      "url": "https://uthana.com/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Download a motion | Uthana API Docs",
+      "url": "https://uthana.com/docs/api/capabilities/downloading-motion",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

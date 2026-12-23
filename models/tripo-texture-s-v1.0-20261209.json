@@ -1,0 +1,125 @@
+{
+  "id": "tripo-texture-s-v1.0-20261209",
+  "object": "model",
+  "created": null,
+  "owned_by": "tripo",
+  "name": "Tripo Texture S-v1.0",
+  "api": {
+    "types": [
+      "3d"
+    ],
+    "sdk": [
+      "@vastai/tripo-sdk",
+      "tripo3d"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "3d"
+    ],
+    "output": [
+      "3d"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 0.1,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 0.7,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "new texture model (explicit opt-in). Supports texture_quality=\"standard\" only (omitting texture_quality uses standard), at the standard price. With pbr=true, GLB outputs include base color, metallic-roughness, and normal maps. Reference-image de-lighting (delight) defaults to true; set delight=false to turn it off.",
+    "docs": "https://developers.tripo3d.ai/en/docs/models-texture",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "tripo",
+      "model": "S-v1.0-20261209",
+      "base_url": "https://openapi.tripo3d.ai/v3",
+      "endpoints": {
+        "3d": "POST /models/texture"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "tripo",
+      "model": "S-v1.0-20261209",
+      "base_url": "https://openapi.tripo3d.com/v3",
+      "endpoints": {
+        "3d": "POST /models/texture"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "新贴图模型（需显式选择）。仅支持 texture_quality=\"standard\"（省略 texture_quality 时使用 standard），按标准价计费。pbr=true 时，GLB 输出包含基础色、金属度-粗糙度和法线贴图。参考图去光照（delight）默认为 true；设置 delight=false 可关闭。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Texture — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/models-texture",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Tripo Texture — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/models/texture",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing — Tripo Developers（国际站：Texture (Standard) $0.10/次）",
+      "url": "https://developers.tripo3d.ai/en/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing — Tripo Developers（中国站：Texture (Standard) ¥0.70/次）",
+      "url": "https://developers.tripo3d.com/en/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SDK Integration — Tripo Developers",
+      "url": "https://developers.tripo3d.ai/en/docs/sdk",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introduction — Tripo Developers（中国站，Base URL https://openapi.tripo3d.com/v3）",
+      "url": "https://developers.tripo3d.com/en/docs/introduction",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

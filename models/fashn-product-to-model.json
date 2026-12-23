@@ -1,0 +1,101 @@
+{
+  "id": "fashn-product-to-model",
+  "object": "model",
+  "created": 1756771200,
+  "owned_by": "fashn",
+  "name": "Product to Model",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": [
+      "fashn"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.075,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "preview",
+    "release_date": "2025-09-02",
+    "knowledge_cutoff": null,
+    "description": "Powered by best-in-class image editing AI, the Product to Model endpoint transforms product images into people wearing those products, with optional guidance from an inspiration image, background, or face reference.\nThis endpoint is designed specifically for wearable fashion items such as clothing, shoes, hats, jewelry, bags, and accessories.",
+    "docs": "https://docs.fashn.ai/api-reference/product-to-model",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "fashn",
+      "model": "product-to-model",
+      "base_url": "https://api.fashn.ai",
+      "endpoints": {
+        "images": "POST /v1/run"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Product to Model 端点由一流的图像编辑 AI 驱动，把商品图片转换为人物穿戴这些商品的图片，并可选用灵感图、背景或人脸参考来引导。\n该端点专为服装、鞋履、帽子、珠宝、包袋和配饰等可穿戴时尚单品设计。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Product to Model | FASHN Documentation",
+      "url": "https://docs.fashn.ai/api-reference/product-to-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Lifecycle | FASHN Documentation",
+      "url": "https://docs.fashn.ai/api-overview/model-lifecycle",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FASHN API Pricing: Pay-As-You-Go Credits（1 credit = $0.075；Fast / 1K 每张 1 credit）| FASHN Help",
+      "url": "https://help.fashn.ai/plans-and-pricing/api-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Fundamentals | FASHN Documentation",
+      "url": "https://docs.fashn.ai/api-overview/api-fundamentals",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "TypeScript | FASHN Documentation",
+      "url": "https://docs.fashn.ai/sdk/typescript",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python | FASHN Documentation",
+      "url": "https://docs.fashn.ai/sdk/python",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

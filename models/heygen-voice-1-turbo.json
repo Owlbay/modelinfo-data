@@ -1,0 +1,107 @@
+{
+  "id": "heygen-voice-1-turbo",
+  "object": "model",
+  "created": 1792540800,
+  "owned_by": "heygen",
+  "name": "HeyGen Voice 1 Turbo",
+  "api": {
+    "types": [
+      "audio",
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 4,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-21",
+    "knowledge_cutoff": null,
+    "description": "HeyGen Voice is HeyGen's in-house voice model. Use a public voice or create a clone from a recording. Public voices and clones use the same speech endpoints. An instant voice can also speak a recording again: the same words and timing, in that voice.",
+    "docs": "https://developers.heygen.com/docs/models/heygen-voice",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "heygen",
+      "model": "heygen-voice-1-turbo",
+      "base_url": "https://api.heygen.com",
+      "endpoints": {
+        "audio": "POST /v3/models/audio/tts"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "heygen",
+      "model": "heygen-voice-1-turbo",
+      "base_url": "wss://api.heygen.com",
+      "endpoints": {
+        "realtime": "WS /v3/models/audio/tts/stream-input"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "heygen-voice-1-turbo-free"
+  ],
+  "translations": {
+    "zh": {
+      "description": "HeyGen Voice 是 HeyGen 自研的语音模型。可以使用公共音色，也可以用一段录音创建克隆音色。公共音色与克隆音色使用相同的语音端点。即时音色还可以把一段录音重新说一遍：词句和时间节奏不变，换成该音色。"
+    }
+  },
+  "sources": [
+    {
+      "title": "HeyGen Voice | HeyGen Developers",
+      "url": "https://developers.heygen.com/docs/models/heygen-voice",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text to Speech | HeyGen Developers",
+      "url": "https://developers.heygen.com/docs/voices/heygen-voice-speech",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "HeyGen API Pricing & Credits Explained — HeyGen Voice Model（HeyGen Voice Turbo）",
+      "url": "https://help.heygen.com/en/articles/10060327-heygen-api-pricing-credits-explained",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "What’s new at HeyGen: October 2026（HeyGen Voice Turbo, announced October 21）",
+      "url": "https://www.heygen.com/blog/heygen-october-2026-release",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "HeyGen Voice Turbo: The #1-ranked voice model, now free in your API",
+      "url": "https://www.heygen.com/blog/heygen-voice-turbo",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

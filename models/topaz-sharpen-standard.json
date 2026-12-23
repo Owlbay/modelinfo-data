@@ -1,0 +1,79 @@
+{
+  "id": "topaz-sharpen-standard",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Sharpen Standard",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Sharpen Standard is the all-purpose sharpening model, built for images with mild lens softness or slight motion blur. It recovers edge definition and fine detail with a balanced touch, so the result looks like a sharper photograph rather than a processed one.\nIt's the recommended starting point for most sharpening workflows. If an image is severely blurred, step up to Sharpen Strong or Super Focus 3; if it's noisy as well as soft, use Noise-Aware Sharpen.",
+    "docs": "https://developer.topazlabs.com/image-models/sharpening/sharpen-standard",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "Standard",
+      "base_url": "https://api.topazlabs.com/image/v1",
+      "endpoints": {
+        "images": "POST /sharpen/async"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Sharpen Standard 是通用锐化模型，专为带有轻度镜头柔化或轻微运动模糊的图像打造。它以均衡的力度恢复边缘清晰度和精细细节，使结果看起来像一张更清晰的照片，而不是经过处理的照片。\n它是大多数锐化工作流的推荐起点。如果图像严重模糊，请升级使用 Sharpen Strong 或 Super Focus 3；如果图像既偏软又有噪点，请使用 Noise-Aware Sharpen。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Sharpen Standard | Developer Documentation",
+      "url": "https://developer.topazlabs.com/image-models/sharpening/sharpen-standard",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/image",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

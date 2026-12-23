@@ -1,0 +1,110 @@
+{
+  "id": "lipsync-2",
+  "object": "model",
+  "created": null,
+  "owned_by": "sync",
+  "name": "lipsync-2",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": [
+      "@sync.so/sdk",
+      "syncsdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "video",
+      "audio"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.05,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "batch"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Preserves each speaker's own speaking style.",
+    "docs": "https://sync.so/docs/models/lipsync",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "sync",
+      "model": "lipsync-2",
+      "base_url": "https://api.sync.so/v2",
+      "endpoints": {
+        "video": "POST /generate"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "保留每位说话者自己的说话风格。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Lipsync models | sync. labs",
+      "url": "https://sync.so/docs/models/lipsync",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "List Models | sync. labs",
+      "url": "https://sync.so/docs/api-reference/api/models-api/list",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create Generation | sync. labs",
+      "url": "https://sync.so/docs/api-reference/api/generate-api/create",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Overview | sync. labs",
+      "url": "https://sync.so/docs/api-reference/api-overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Batch Processing | sync. labs",
+      "url": "https://sync.so/docs/api-reference/guides/batch-processing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SDKs | sync. labs",
+      "url": "https://sync.so/docs/developer-guides/sdk",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "pricing | sync. labs（按输出帧计费，取 Hobbyist/Creator 无折扣档在 25 fps 下的官方每秒价）",
+      "url": "https://sync.so/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

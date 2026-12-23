@@ -1,0 +1,101 @@
+{
+  "id": "lemonslice-flash",
+  "object": "model",
+  "created": 1776384000,
+  "owned_by": "lemonslice",
+  "name": "LemonSlice 2.1 Flash",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "livekit-agents",
+      "@livekit/agents-plugin-lemonslice",
+      "pipecat-ai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "output": [
+      "video",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-04-17",
+    "knowledge_cutoff": null,
+    "description": "LemonSlice Flash is our fastest real-time avatar model, with a 290 ms median time-to-first-byte, for latency-sensitive voice agents. Zero-shot from one image. Ultra and Enterprise plans.\nLemonSlice Flash is our fastest avatar model, optimized for latency-sensitive interactive applications:\n- Lowest time-to-first-byte: a 290 ms median, compared with 400 ms for the default model\n- Same capabilities as the default model: zero-shot from a single image, any character style, gestures and emotion control\n- No per-avatar fine-tuning or training required",
+    "docs": "https://lemonslice.com/docs/reference/flash-model",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "lemonslice",
+      "model": "flash",
+      "base_url": "https://lemonslice.com/api",
+      "endpoints": {
+        "realtime": "POST /liveai/sessions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "LemonSlice Flash 是我们最快的实时数字人模型，首字节时间中位数为 290 毫秒，面向对延迟敏感的语音智能体。单张图片零样本生成。Ultra 与 Enterprise 套餐可用。\nLemonSlice Flash 是我们最快的数字人模型，针对对延迟敏感的交互式应用优化：\n- 首字节时间最低：中位数 290 毫秒，默认模型为 400 毫秒\n- 与默认模型能力相同：单张图片零样本生成、支持任意角色风格、手势与情绪控制\n- 无需针对每个数字人进行微调或训练"
+    }
+  },
+  "sources": [
+    {
+      "title": "LemonSlice Flash - LemonSlice",
+      "url": "https://lemonslice.com/docs/reference/flash-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create session - LemonSlice",
+      "url": "https://lemonslice.com/docs/api-reference/create-session",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LiveKit Integration - LemonSlice",
+      "url": "https://lemonslice.com/docs/livekit",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pipecat Integration - LemonSlice",
+      "url": "https://lemonslice.com/docs/pipecat",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LemonSlice 2.1 Flash | LemonSlice",
+      "url": "https://lemonslice.com/blog/lemonslice-flash",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LemonSlice Blog: Avatar Research & Product Updates",
+      "url": "https://lemonslice.com/blog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog: What We Shipped | LemonSlice",
+      "url": "https://lemonslice.com/changelog",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

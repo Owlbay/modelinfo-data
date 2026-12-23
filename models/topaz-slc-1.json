@@ -1,0 +1,88 @@
+{
+  "id": "topaz-slc-1",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Astra 1",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Astra is a creative diffusion-based upscaling model designed specifically for GenAI video. It transforms AI-generated footage to 4K by adding new, dynamic detail and texture, producing expressive and stylized results beyond traditional enhancement.\nAstra allows creators to control the level of creative transformation, from subtle refinement to bold, highly stylized output. It enhances clarity, richness, and visual complexity by adding new detail and texture to GenAI video. Due to its scale and creative flexibility, Astra is a cloud-only model optimized for high-capacity processing.",
+    "docs": "https://developer.topazlabs.com/video-models/upscaling-and-enhancement/creative/astra-1",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-10-29",
+      "replacement": [
+        "topaz-ast-2"
+      ],
+      "source": "https://developer.topazlabs.com/resources/model-deprecations"
+    }
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "slc-1",
+      "base_url": "https://api.topazlabs.com",
+      "endpoints": {
+        "video": "POST /video/"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "slc-1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Astra 是一款基于扩散模型的创意放大模型，专为生成式 AI 视频设计。它通过添加全新的动态细节和纹理，将 AI 生成的素材转换为 4K，产生超越传统增强的富有表现力和风格化的效果。\nAstra 让创作者可以控制创意转换的程度，从细微的精修到大胆、高度风格化的输出。它通过为生成式 AI 视频添加新的细节和纹理，提升清晰度、丰富度和视觉复杂度。由于其规模和创意灵活性，Astra 是一款仅限云端的模型，针对高容量处理进行了优化。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Astra 1 | Developer Documentation",
+      "url": "https://developer.topazlabs.com/video-models/upscaling-and-enhancement/creative/astra-1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

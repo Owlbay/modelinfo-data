@@ -1,0 +1,88 @@
+{
+  "id": "topaz-slf-1",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Starlight Fast 1",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Starlight Fast 1 is the first generation diffusion video enhancement model optimized for speed. It delivers fast results and is intended for workflows where performance and turnaround time are prioritized over maximum quality.\nFast 1 provides automatic enhancement with sharper detail than traditional upscalers, making it well suited for rapid iteration or time sensitive processing that still require stunning results.",
+    "docs": "https://developer.topazlabs.com/video-models/upscaling-and-enhancement/generative/starlight-fast-1",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-10-29",
+      "replacement": [
+        "topaz-slf-3"
+      ],
+      "source": "https://developer.topazlabs.com/resources/model-deprecations"
+    }
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "slf-1",
+      "base_url": "https://api.topazlabs.com",
+      "endpoints": {
+        "video": "POST /video/"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "slf-1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Starlight Fast 1 是针对速度优化的第一代扩散式视频增强模型。它出片迅速，适用于性能和周转时间优先于最高质量的工作流。\nFast 1 提供自动增强，细节比传统放大工具更锐利，非常适合仍需要惊艳效果的快速迭代或时间敏感的处理。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Starlight Fast 1 | Developer Documentation",
+      "url": "https://developer.topazlabs.com/video-models/upscaling-and-enhancement/generative/starlight-fast-1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

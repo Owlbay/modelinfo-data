@@ -1,0 +1,112 @@
+{
+  "id": "live-avatar",
+  "object": "model",
+  "created": null,
+  "owned_by": "decart",
+  "name": "Avatar Live",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "@decartai/sdk",
+      "decart"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.01,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Animate portrait images in realtime with audio. Transform any static portrait into a lifelike talking avatar that syncs lip movements and expressions to your audio input.\nThe Avatar Live Realtime API takes a portrait image and audio input, then generates an animated video stream where the avatar speaks with synchronized lip movements and natural expressions.",
+    "docs": "https://web.archive.org/web/20260423023156/https://docs.platform.decart.ai/models/realtime/live-avatar",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "lucy-2.1",
+        "lucy-restyle-2"
+      ],
+      "source": "https://docs.platform.decart.ai/changelog"
+    }
+  },
+  "providers": [
+    {
+      "id": "decart",
+      "model": "live-avatar",
+      "base_url": "wss://api3.decart.ai",
+      "endpoints": {
+        "realtime": "WS /v1/stream"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "live_avatar"
+  ],
+  "translations": {
+    "zh": {
+      "description": "用音频实时驱动人像图像。将任何静态人像变成栩栩如生的说话数字人，其唇部动作和表情与你的音频输入同步。\nAvatar Live 实时 API 接收人像图像和音频输入，然后生成动画视频流，其中的数字人以同步的唇部动作和自然的表情说话。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Avatar Live | Decart API Platform（2026-04-23，原网址 https://docs.platform.decart.ai/models/realtime/live-avatar）",
+      "url": "https://web.archive.org/web/20260423023156/https://docs.platform.decart.ai/models/realtime/live-avatar",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Decart API Platform（2026 年 5 月：Live Avatar 下线）",
+      "url": "https://docs.platform.decart.ai/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Models | Decart API Platform（2026-03-30，原网址 https://docs.platform.decart.ai/getting-started/models）",
+      "url": "https://web.archive.org/web/20260330025135/https://docs.platform.decart.ai/getting-started/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Pricing | Decart API Platform（2026-03-30，原网址 https://docs.platform.decart.ai/getting-started/pricing）",
+      "url": "https://web.archive.org/web/20260330083237/https://docs.platform.decart.ai/getting-started/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Python SDK Overview | Decart API Platform（2026-03-27，原网址 https://docs.platform.decart.ai/sdks/python；模型列表含 live_avatar）",
+      "url": "https://web.archive.org/web/20260327092005/https://docs.platform.decart.ai/sdks/python",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Resolve Model Aliases | Decart API Platform（2026-12-23 调用该接口，live-avatar 返回 404 Unknown model）",
+      "url": "https://docs.platform.decart.ai/api-reference/resolve-model-aliases",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

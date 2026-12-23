@@ -1,0 +1,79 @@
+{
+  "id": "topaz-image-object-matting",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Image Object Matting",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Image Object Matting is a precision extraction model that isolates one object from an image while preserving fine, semantically aware edge detail. You point it at the target with a bounding box and it recovers the whole object, including disconnected regions of the same thing, with clean edges on hair, fur, and soft boundaries.\nBecause it works from a box rather than guessing the subject, it outperforms general background removal in crowded frames with several candidate objects. It returns either the cut-out object as an RGBA PNG or a binary alpha mask you can reuse in other tools.",
+    "docs": "https://developer.topazlabs.com/image-models/removal-and-cleanup/image-object-matting",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "Object",
+      "base_url": "https://api.topazlabs.com/image/v1",
+      "endpoints": {
+        "images": "POST /matting/async"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Image Object Matting 是一款精确抠图模型，可从图像中分离出一个对象，同时保留精细且具备语义感知的边缘细节。你用边界框指定目标，它就会还原整个对象，包括同一物体互不相连的区域，并在头发、毛皮和柔和边界处保持干净的边缘。\n由于它依据边界框工作，而不是猜测主体，因此在包含多个候选对象的拥挤画面中，表现优于通用的背景移除。它可以返回 RGBA PNG 格式的抠出对象，也可以返回能在其他工具中复用的二值 alpha 蒙版。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Image Object Matting | Developer Documentation",
+      "url": "https://developer.topazlabs.com/image-models/removal-and-cleanup/image-object-matting",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/image",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

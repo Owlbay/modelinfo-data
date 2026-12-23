@@ -1,0 +1,81 @@
+{
+  "id": "topaz-stab-1",
+  "object": "model",
+  "created": null,
+  "owned_by": "topaz",
+  "name": "Video Stabilization",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "video"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Video Stabilization reduces camera shake and unwanted jitter to produce smoother, more stable motion. It analyzes movement across frames and corrects instability while maintaining natural motion and visual continuity.\nThe model offers two ways to handle the edges of the frame. Full Frame keeps the whole frame by filling the gaps at the edges, and Auto Crop trims the unstable edges for the sharpest result. Choose between them with the fullFrame parameter.",
+    "docs": "https://developer.topazlabs.com/video-models/other-utilities/video-stabilization",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "topaz",
+      "model": "stab-1",
+      "base_url": "https://api.topazlabs.com",
+      "endpoints": {
+        "video": "POST /video/"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "stab-1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Video Stabilization 可减少镜头抖动和不必要的晃动，使运动更平滑、更稳定。它会分析跨帧的运动并校正不稳定之处，同时保持自然的运动和视觉连贯性。\n该模型提供两种处理画面边缘的方式。Full Frame 通过填补边缘空隙来保留完整画面，Auto Crop 则裁掉不稳定的边缘以获得最清晰的结果。可通过 fullFrame 参数在两者之间选择。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Video Stabilization | Developer Documentation",
+      "url": "https://developer.topazlabs.com/video-models/other-utilities/video-stabilization",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Deprecations | Developer Documentation",
+      "url": "https://developer.topazlabs.com/resources/model-deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video | Developer Documentation",
+      "url": "https://developer.topazlabs.com/getting-started/request-parameters/video",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video / Image Upscaling & Enhancement API | Topaz Labs（积分单价随套餐变化）",
+      "url": "https://www.topazlabs.com/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}
