@@ -4,6 +4,7 @@
   "created": 1796860800,
   "owned_by": "google",
   "name": "Gemini Transcribe Live 1",
+  "category": "speech",
   "api": {
     "types": [
       "realtime"
@@ -13,7 +14,7 @@
     ]
   },
   "limits": {
-    "context": null,
+    "context": 32768,
     "input": 32768,
     "output": 8192
   },
@@ -40,7 +41,8 @@
     }
   ],
   "features": [
-    "streaming"
+    "streaming",
+    "timestamps"
   ],
   "info": {
     "status": "active",
@@ -48,7 +50,7 @@
     "knowledge_cutoff": null,
     "description": null,
     "docs": "https://aistudio.google.com/docs/models/gemini-transcribe-live-1",
-    "verified_at": "2026-12-11"
+    "verified_at": "2026-12-22"
   },
   "providers": [
     {
@@ -77,6 +79,16 @@
       "title": "Release notes — December 10, 2026",
       "url": "https://aistudio.google.com/docs/changelog.md",
       "retrieved_at": "2026-12-11"
+    },
+    {
+      "title": "Gemini Transcribe 1 & Gemini Transcribe Live 1 - Model Card",
+      "url": "https://deepmind.google/models/model-cards/gemini-transcribe-1/",
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "Gemini Transcribe 1",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/transcribe-1",
+      "retrieved_at": "2026-12-22"
     }
   ]
 }

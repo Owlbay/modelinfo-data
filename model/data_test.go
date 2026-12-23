@@ -28,6 +28,10 @@ func TestRepoData(t *testing.T) {
 		if err != nil || !bytes.Equal(out, f.Raw) {
 			t.Errorf("%s：不是标准格式", f.Path)
 		}
+		// category 在格式里可省略（兼容旧数据），仓库内的模型都必须有
+		if m, _, err := Decode(f.Raw); err != nil || m.Category == nil {
+			t.Errorf("%s：缺少 category", f.Path)
+		}
 	}
 }
 

@@ -4,6 +4,7 @@
   "created": null,
   "owned_by": "stepfun",
   "name": "Step TTS Mini",
+  "category": "speech",
   "api": {
     "types": [
       "audio"
@@ -39,7 +40,11 @@
       "cache_write": null
     }
   ],
-  "features": [],
+  "features": [
+    "streaming",
+    "voice_cloning",
+    "timestamps"
+  ],
   "info": {
     "status": "active",
     "release_date": null,
@@ -115,12 +120,17 @@
     {
       "title": "语音合成 | 阶跃星辰开放平台文档",
       "url": "https://platform.stepfun.com/docs/zh/api-reference/audio/create-audio",
-      "retrieved_at": "2026-11-04"
+      "retrieved_at": "2026-12-22"
     },
     {
       "title": "流式语音合成（wss://api.stepfun.com/v1/realtime/audio；model 支持 stepaudio-3-tts、stepaudio-2.5-tts、step-tts-2、step-tts-mini）| 阶跃星辰开放平台",
       "url": "https://platform.stepfun.com/docs/zh/api-reference/audio/ws-audio",
-      "retrieved_at": "2026-11-05"
+      "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "复刻音色",
+      "url": "https://platform.stepfun.com/docs/zh/api-reference/audio/create-voice",
+      "retrieved_at": "2026-12-22"
     }
   ]
 }

@@ -4,6 +4,7 @@
   "created": 1797379200,
   "owned_by": "google",
   "name": "Gemini Live Duplex 1",
+  "category": "speech",
   "api": {
     "types": [
       "realtime"
@@ -14,9 +15,9 @@
     ]
   },
   "limits": {
-    "context": null,
+    "context": 65536,
     "input": null,
-    "output": null
+    "output": 65536
   },
   "modalities": {
     "input": [
@@ -40,7 +41,8 @@
   "features": [
     "tools",
     "streaming",
-    "caching"
+    "caching",
+    "web_search"
   ],
   "info": {
     "status": "active",
@@ -48,7 +50,7 @@
     "knowledge_cutoff": null,
     "description": "Full-duplex model for continuous two-way audio and live video on the Live Interactions API.",
     "docs": "https://aistudio.google.com/docs/models/gemini-live-duplex-1.md",
-    "verified_at": "2026-12-17"
+    "verified_at": "2026-12-23"
   },
   "providers": [
     {
@@ -101,6 +103,16 @@
       "title": "Gemini Developer API paid tier: session minutes plus thinking tokens",
       "url": "https://aistudio.google.com/docs/pricing#gemini-live-duplex-1",
       "retrieved_at": "2026-12-17"
+    },
+    {
+      "title": "Gemini Live Duplex 1 - Model Card",
+      "url": "https://deepmind.google/models/model-cards/gemini-live-duplex-1/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Gemini Live Duplex 1",
+      "url": "https://aistudio.google.com/docs/models/gemini-live-duplex-1",
+      "retrieved_at": "2026-12-22"
     }
   ]
 }

@@ -4,6 +4,7 @@
   "created": 1795132800,
   "owned_by": "thinking-machines",
   "name": "Inkling 2 Mini",
+  "category": "multimodal",
   "api": {
     "types": [
       "messages",
@@ -14,7 +15,7 @@
     ]
   },
   "limits": {
-    "context": null,
+    "context": 1048576,
     "input": null,
     "output": null
   },
@@ -49,7 +50,9 @@
   ],
   "features": [
     "tools",
-    "streaming"
+    "streaming",
+    "caching",
+    "fine_tuning"
   ],
   "info": {
     "status": "preview",
@@ -57,7 +60,7 @@
     "knowledge_cutoff": null,
     "description": "Inkling 2 Mini is a general-purpose multimodal model that accepts text and image inputs and generates text outputs.",
     "docs": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-    "verified_at": "2026-12-01"
+    "verified_at": "2026-12-22"
   },
   "providers": [
     {
@@ -94,7 +97,7 @@
     {
       "title": "Official model card: release date, modalities, Tinker access",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-      "retrieved_at": "2026-11-21"
+      "retrieved_at": "2026-12-22"
     },
     {
       "title": "Tinker model pricing; training versus sampling windows",
@@ -115,6 +118,11 @@
       "title": "Fireworks Chat Completions endpoint",
       "url": "https://docs.fireworks.ai/guides/querying-text-models",
       "retrieved_at": "2026-12-01"
+    },
+    {
+      "title": "Models & Pricing - Tinker Documentation",
+      "url": "https://tinker-docs.thinkingmachines.ai/tinker/models/models_and_pricing/",
+      "retrieved_at": "2026-12-22"
     }
   ]
 }

@@ -4,6 +4,7 @@
   "created": 1787702400,
   "owned_by": "google",
   "name": "Gemini 3.5 Transcribe",
+  "category": "speech",
   "api": {
     "types": [
       "audio",
@@ -41,7 +42,10 @@
       "cache_write": null
     }
   ],
-  "features": [],
+  "features": [
+    "diarization",
+    "timestamps"
+  ],
   "info": {
     "status": "active",
     "release_date": "2026-08-26",
@@ -141,6 +145,11 @@
       "title": "Get started with Gemini Enterprise Agent Platform (API_ENDPOINT https://aiplatform.googleapis.com, location global, .../publishers/google/models/{MODEL_ID}:generateContent) | Google Cloud Documentation",
       "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/start",
       "retrieved_at": "2026-11-04"
+    },
+    {
+      "title": "Gemini 3.5 Transcribe",
+      "url": "https://aistudio.google.com/docs/models/gemini-3.5-transcribe",
+      "retrieved_at": "2026-12-22"
     }
   ]
 }
