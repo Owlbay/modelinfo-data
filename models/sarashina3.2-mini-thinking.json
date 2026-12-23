@@ -1,0 +1,117 @@
+{
+  "id": "sarashina3.2-mini-thinking",
+  "object": "model",
+  "created": 1793232000,
+  "owned_by": "sb-intuitions",
+  "name": "Sarashina3.2 mini thinking",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 128000,
+    "input": null,
+    "output": 32768
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "JPY",
+      "unit": "1M_tokens",
+      "input": 0,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-29",
+    "knowledge_cutoff": null,
+    "description": "思考（Thinking）プロセスを経て応答を生成する思考モデルです。思考レベルを reasoning_effort パラメータで制御でき、複雑な推論タスクや多段階の計画を要するタスクに適しています。\n思考レベルの制御 (reasoning_effort): reasoning_effort パラメータにより low / medium / high の思考レベルを指定できます。精度と応答速度・コストのバランスを用途に応じて調整できます。\nTool-calling によるエージェント機能: ユーザーの指示に応じて外部 API を自律的に呼び出すことができます。複数のツールから必要なものを選択したり、連続で実行することが可能です。",
+    "docs": "https://docs.sarashina.ai/models#sarashina32-mini-thinking",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "sb-intuitions",
+      "model": "sarashina3.2-mini-thinking",
+      "base_url": "https://api.sarashina.ai",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": "reasoning_effort"
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "经过思考（Thinking）过程后再生成回答的思考模型。可通过 reasoning_effort 参数控制思考级别，适合复杂的推理任务以及需要多阶段规划的任务。\n思考级别控制（reasoning_effort）：可通过 reasoning_effort 参数指定 low / medium / high 的思考级别。可根据用途调整精度与响应速度、成本之间的平衡。\n基于 Tool-calling 的智能体功能：可根据用户指示自主调用外部 API。可以从多个工具中选择所需的工具，也可以连续执行。"
+    },
+    "en": {
+      "description": "A thinking model that generates its response after going through a thinking process. The thinking level can be controlled with the reasoning_effort parameter, making it suited to complex reasoning tasks and tasks that require multi-stage planning.\nThinking level control (reasoning_effort): The reasoning_effort parameter lets you specify a thinking level of low / medium / high. You can adjust the balance between accuracy and response speed/cost to suit your use case.\nAgent capabilities via tool calling: It can autonomously call external APIs in response to user instructions. It can select the ones it needs from multiple tools and run them in succession."
+    }
+  },
+  "sources": [
+    {
+      "title": "Sarashina3.2 mini thinking · モデル一覧 – Sarashina API Docs",
+      "url": "https://docs.sarashina.ai/models#sarashina32-mini-thinking",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Sarashina API Docs（概要）",
+      "url": "https://docs.sarashina.ai/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat Completions API – Sarashina API Docs",
+      "url": "https://docs.sarashina.ai/api-reference/chat-completions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "国産LLM Sarashina3.2 mini thinking の紹介（2026-10-29）",
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/10/29/133000",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Sarashina をコーディングエージェントで使う（OpenAI 互換接続；128k = 128000）",
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/11/06/100000",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ド忘れ検索と Sarashina3 の活用（openai パッケージでの呼び出し例）",
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/20/161234",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Sarashina｜日本語に強い国産AI（全 9 个 API 模型处于免费 beta「無償ベータ版」，正文由前端渲染）",
+      "url": "https://sarashina.ai/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

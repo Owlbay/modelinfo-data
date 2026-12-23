@@ -1,0 +1,168 @@
+{
+  "id": "agnes-3.0-flash",
+  "object": "model",
+  "created": null,
+  "owned_by": "agnes",
+  "name": "Agnes 3.0 Flash",
+  "api": {
+    "types": [
+      "chat",
+      "messages",
+      "responses"
+    ],
+    "sdk": [
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 524288,
+    "input": null,
+    "output": 65536
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.05,
+      "output": 0.15,
+      "cache_read": 0.005,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 0.35,
+      "output": 1,
+      "cache_read": 0.035,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Agnes 3.0 Flash is designed for real-world agent tasks and development workflows, covering the full execution path from task understanding and planning to tool use and final delivery. It focuses on stability, instruction following, grounded execution, and output integrity in complex tasks, helping developers build more reliable agent applications.",
+    "docs": "https://agnes-ai.com/en/docs/agnes-30-flash",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "agnes",
+      "model": "agnes-3.0-flash",
+      "base_url": "https://apihub.agnes-ai.com/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "messages": "POST /messages",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": "chat_template_kwargs.enable_thinking",
+      "reasoning_params": {
+        "chat": "chat_template_kwargs.enable_thinking",
+        "messages": "thinking"
+      }
+    },
+    {
+      "id": "agnes",
+      "model": "agnes-3.0-flash",
+      "base_url": "https://api.agnes-ai.cn/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "messages": "POST /messages",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": "chat_template_kwargs.enable_thinking",
+      "reasoning_params": {
+        "chat": "chat_template_kwargs.enable_thinking",
+        "messages": "thinking"
+      },
+      "prices": [
+        {
+          "currency": "CNY",
+          "unit": "1M_tokens",
+          "input": 0.35,
+          "output": 1,
+          "cache_read": 0.035,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Agnes 3.0 Flash 面向真实的智能体任务和开发工作流而设计，覆盖从任务理解、规划到工具调用和最终交付的完整执行链路。它注重复杂任务中的稳定性、指令遵循、有事实依据的执行和输出完整性，帮助开发者构建更可靠的智能体应用。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Agnes 3.0 Flash - Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/agnes-30-flash",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Agnes 3.0 Flash（中国站）- Agnes-Ai Docs",
+      "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/agnes-30-flash",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Pricing（取刊例价 List price，不取天使用户体验价）- Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型定价（中国站人民币刊例价）- Agnes-Ai Docs",
+      "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FAQs（国际站 Base URL）- Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/faqs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "常见问题（中国站 Base URL）- Agnes-Ai Docs",
+      "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/faqs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Overview（API Compatibility：OpenAI 兼容）- Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Opencode Integration Guide（@ai-sdk/openai-compatible）- Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/cid7",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Prompt caching - Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/prompt-caching",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Agnes-AI/Agnes-2.5-Pro-Alpha 模型卡（K/M 换算依据：1M = 1,048,576 tokens）| Hugging Face",
+      "url": "https://huggingface.co/Agnes-AI/Agnes-2.5-Pro-Alpha",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

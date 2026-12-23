@@ -1,0 +1,69 @@
+{
+  "id": "fanar-guard-2",
+  "object": "model",
+  "created": null,
+  "owned_by": "fanar",
+  "name": "Fanar-Guard-2",
+  "api": {
+    "types": [
+      "moderation"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Scores prompts and responses for harmlessness and Arabic cultural alignment.",
+    "docs": "https://fanar.qa/en/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "fanar",
+      "model": "Fanar-Guard-2",
+      "base_url": "https://api.fanar.qa",
+      "endpoints": {
+        "moderation": "POST /v1/moderations"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "对提示词和回复的无害性以及与阿拉伯文化的契合度进行评分。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Fanar Models",
+      "url": "https://fanar.qa/en/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Fanar API OpenAPI specification",
+      "url": "https://api.fanar.qa/openapi.json",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

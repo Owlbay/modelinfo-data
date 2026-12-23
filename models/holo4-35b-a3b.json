@@ -1,0 +1,115 @@
+{
+  "id": "holo4-35b-a3b",
+  "object": "model",
+  "created": 1790553600,
+  "owned_by": "h-company",
+  "name": "Holo4 35B-A3B",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 262144,
+    "input": null,
+    "output": 16384
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "none"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.3,
+      "output": 2,
+      "cache_read": 0.03,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-09-28",
+    "knowledge_cutoff": null,
+    "description": "Close to 27B accuracy, cheaper and faster. Open weights under Apache 2.0.",
+    "docs": "https://hcompany.ai/research/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "h-company",
+      "model": "holo4-35b-a3b",
+      "base_url": "https://api.hcompany.ai",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": "reasoning_effort"
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "准确率接近 27B，更便宜、更快。以 Apache 2.0 许可开放权重。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models | Research | H",
+      "url": "https://hcompany.ai/research/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models API - H API Documentation",
+      "url": "https://hub.hcompany.ai/models-api/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create a chat completion - H API Documentation",
+      "url": "https://hub.hcompany.ai/models-api/chat-completions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "List models - H API Documentation",
+      "url": "https://hub.hcompany.ai/models-api/list-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Core concepts - H API Documentation",
+      "url": "https://hub.hcompany.ai/models-api/build-an-agent/core-concepts",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | H",
+      "url": "https://hcompany.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Holo4: powering generalist computer-use agents | H",
+      "url": "https://hcompany.ai/blog/holo4",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "yi-vision-v2",
+  "object": "model",
+  "created": null,
+  "owned_by": "01-ai",
+  "name": "Yi-Vision-V2",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 16384,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 6,
+      "output": 6,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "复杂视觉任务模型，提供基于多张图片的高性能理解、分析能力，会根据用户输入，智能路由到 Qwen2.5-VL-72B-Instruct、Yi-Vision-V2 等，提供更高性价比的服务。\n适合需要分析和解释图像、图表的场景，如图片问答、图表理解、OCR、视觉推理、教育、研究报告理解或多语种文档阅读等。",
+    "docs": "https://platform.lingyiwanwu.com/docs",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "01-ai",
+      "model": "yi-vision-v2",
+      "base_url": "https://api.lingyiwanwu.com/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "A model for complex visual tasks that provides high-performance understanding and analysis capabilities based on multiple images. It intelligently routes to Qwen2.5-VL-72B-Instruct, Yi-Vision-V2, and others based on user input, providing a more cost-effective service.\nSuitable for scenarios that require analyzing and interpreting images and charts, such as image question answering, chart understanding, OCR, visual reasoning, education, research report understanding, or multilingual document reading."
+    }
+  },
+  "sources": [
+    {
+      "title": "文档中心 | 零一万物大模型开放平台",
+      "url": "https://platform.lingyiwanwu.com/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API 参考 | 零一万物大模型开放平台",
+      "url": "https://platform.lingyiwanwu.com/docs/api-reference",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：零一万物大模型 API 文档（2024-04-13，原网址 https://platform.lingyiwanwu.com/docs）",
+      "url": "https://web.archive.org/web/20240413134807/https://platform.lingyiwanwu.com/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models endpoint | 零一万物 API（返回 Model service has been discontinued）",
+      "url": "https://api.lingyiwanwu.com/v1/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

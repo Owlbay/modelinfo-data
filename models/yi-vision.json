@@ -1,0 +1,120 @@
+{
+  "id": "yi-vision",
+  "object": "model",
+  "created": 1715558400,
+  "owned_by": "01-ai",
+  "name": "Yi-Vision",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 16384,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.19,
+      "output": 0.19,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 6,
+      "output": 6,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-05-13",
+    "knowledge_cutoff": null,
+    "description": "复杂视觉任务模型，提供基于多张图片的高性能理解、分析能力。\n适合需要分析和解释图像、图表的场景，如图片问答、图表理解、OCR、视觉推理、教育、研究报告理解或多语种文档阅读等。",
+    "docs": "https://web.archive.org/web/20241203121745/https://platform.lingyiwanwu.com/docs",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "01-ai",
+      "model": "yi-vision",
+      "base_url": "https://api.lingyiwanwu.com/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "01-ai",
+      "model": "yi-vision",
+      "base_url": "https://api.01.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "A model for complex visual tasks, providing high-performance understanding and analysis based on multiple images.\nSuitable for scenarios that require analyzing and interpreting images and charts, such as image question answering, chart understanding, OCR, visual reasoning, education, research report understanding, or multilingual document reading."
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：零一万物大模型开放平台 文档中心（2024-12-03，原网址 https://platform.lingyiwanwu.com/docs）",
+      "url": "https://web.archive.org/web/20241203121745/https://platform.lingyiwanwu.com/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：零一万物大模型开放平台 API Reference（2024-09-09，原网址 https://platform.lingyiwanwu.com/docs/api-reference）",
+      "url": "https://web.archive.org/web/20240909201606/https://platform.lingyiwanwu.com/docs/api-reference",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：01.AI Platform Docs（2026-07-11，原网址 https://platform.01.ai/docs）",
+      "url": "https://web.archive.org/web/20260711221536/https://platform.01.ai/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：零一万物大模型开放平台 文档中心，含更新日志（2024-05-22，原网址 https://platform.lingyiwanwu.com/docs）",
+      "url": "https://web.archive.org/web/20240522041953/https://platform.lingyiwanwu.com/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：零一万物大模型开放平台 文档中心，含 4K 上下文 = 4096 tokens 的说明（2024-04-13，原网址 https://platform.lingyiwanwu.com/docs）",
+      "url": "https://web.archive.org/web/20240413134807/https://platform.lingyiwanwu.com/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models endpoint | 零一万物 API（返回 Model service has been discontinued）",
+      "url": "https://api.lingyiwanwu.com/v1/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

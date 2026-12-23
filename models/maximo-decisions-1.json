@@ -1,0 +1,100 @@
+{
+  "id": "maximo-decisions-1",
+  "object": "model",
+  "created": 1791331200,
+  "owned_by": "maximo",
+  "name": "Maximo Decisions 1",
+  "api": {
+    "types": [
+      "chat",
+      "responses",
+      "systemone"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 1050000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.1,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-07",
+    "knowledge_cutoff": null,
+    "description": "Maximo Decisions 1 evaluates shared text, JSON, and images and returns typed decisions with probabilities. Use yes/no predicates, choices from fixed options, and scores against ordered rubrics for classification, routing, moderation, and grading. Supports up to 200 questions per request through Decisions, Chat Completions, and Responses. $0.10 per million input tokens; output is free.",
+    "docs": "https://maximoai.co/platform/models/maximo-decisions-1",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "maximo",
+      "model": "maximo-decisions-1",
+      "base_url": "https://api.maximoai.co",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "responses": "POST /v1/responses",
+        "systemone": "POST /v1/decisions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Maximo Decisions 1 对共享的文本、JSON 和图像进行评估，并返回带概率的类型化决策。可使用是/否谓词、从固定选项中选择以及按有序评分标准打分，用于分类、路由、审核和评分。通过 Decisions、Chat Completions 和 Responses 接口，每次请求最多支持 200 个问题。每百万输入 Token $0.10；输出免费。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Maximo Decisions 1 (maximo-decisions-1) Pricing & Specs（简介、价格、规格、端点）| Maximo AI API Platform",
+      "url": "https://maximoai.co/platform/models/maximo-decisions-1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models & Token Pricing | Maximo AI API Platform（价格、上下文；输出免费）",
+      "url": "https://maximoai.co/platform/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Documentation & Developer Reference (v1)（Decisions 1 一节：三个端点、问题类型、OpenAI SDK 用法）| Maximo AI API Platform",
+      "url": "https://maximoai.co/platform/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Maximo AI 官方模型接口 GET /v1/models（精确上下文 Token 数、输入模态、支持的端点）",
+      "url": "https://api.maximoai.co/v1/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "About Maximo AI（Decisions 1 于 2026-10-07 发布，输出免费）",
+      "url": "https://maximoai.co/about",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": "sarashina3.2v-nano-thinking",
+  "object": "model",
+  "created": 1796256000,
+  "owned_by": "sb-intuitions",
+  "name": "Sarashina3.2v nano thinking",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 32000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "JPY",
+      "unit": "1M_tokens",
+      "input": 0,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-03",
+    "knowledge_cutoff": null,
+    "description": "画像とテキストを入力として受け取り、テキストを出力するマルチモーダルモデルです。思考（Thinking）プロセスを経て応答を生成する思考モデルでもあり、画像の内容説明、画像に関する質問応答など、画像を踏まえた推論を要するタスクに適しています。本モデルは API でのみ提供しています。\n画像入力: Chat Completions API の messages に、base64 エンコードした画像を OpenAI Messages 形式（image_url）で指定できます。出力はテキストのみです。\n思考レベルの制御 (reasoning_effort): reasoning_effort パラメータにより low / medium / high の思考レベルを指定できます。\n入力画像の制約: 対応する画像フォーマットは PNG / JPEG のみで、1 回の API リクエストに添付できる画像は 1 枚までです。また、入力画像の総ピクセル数（幅 × 高さ）は 50,176 以上 2,304,000 以下、アスペクト比（幅:高さ）は 1:200 〜 200:1 の範囲内である必要があります（動画入力も不可）。",
+    "docs": "https://docs.sarashina.ai/models#sarashina32v-nano-thinking",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "sb-intuitions",
+      "model": "sarashina3.2v-nano-thinking",
+      "base_url": "https://api.sarashina.ai",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": "reasoning_effort"
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "接收图像和文本作为输入并输出文本的多模态模型。它同时也是经过思考（Thinking）过程后再生成回答的思考模型，适合图像内容说明、与图像相关的问答等需要基于图像进行推理的任务。本模型仅通过 API 提供。\n图像输入：可在 Chat Completions API 的 messages 中，以 OpenAI Messages 格式（image_url）指定经 base64 编码的图像。输出仅为文本。\n思考级别控制（reasoning_effort）：可通过 reasoning_effort 参数指定 low / medium / high 的思考级别。\n输入图像的限制：支持的图像格式仅为 PNG / JPEG，每次 API 请求最多可附带 1 张图像。此外，输入图像的总像素数（宽 × 高）须在 50,176 以上、2,304,000 以下，宽高比（宽:高）须在 1:200 〜 200:1 的范围内（也不支持视频输入）。"
+    },
+    "en": {
+      "description": "A multimodal model that takes images and text as input and outputs text. It is also a thinking model that generates its response after going through a thinking process, and is suited to tasks that require reasoning based on images, such as describing image content and answering questions about images. This model is available only through the API.\nImage input: Base64-encoded images can be specified in OpenAI Messages format (image_url) in the messages of the Chat Completions API. Output is text only.\nThinking level control (reasoning_effort): The reasoning_effort parameter lets you specify a thinking level of low / medium / high.\nInput image constraints: The only supported image formats are PNG / JPEG, and up to 1 image can be attached per API request. In addition, the total number of pixels of the input image (width × height) must be between 50,176 and 2,304,000 inclusive, and the aspect ratio (width:height) must be within the range of 1:200 to 200:1 (video input is also not supported)."
+    }
+  },
+  "sources": [
+    {
+      "title": "Sarashina3.2v nano thinking · モデル一覧 – Sarashina API Docs",
+      "url": "https://docs.sarashina.ai/models#sarashina32v-nano-thinking",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Sarashina API Docs（概要）",
+      "url": "https://docs.sarashina.ai/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat Completions API – Sarashina API Docs",
+      "url": "https://docs.sarashina.ai/api-reference/chat-completions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Sarashina3.2v nano thinking: フルスクラッチで開発したNative Multimodal LLM（2026-12-03）",
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/03/123347",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Sarashina をコーディングエージェントで使う（OpenAI 互換接続；128k = 128000）",
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/11/06/100000",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ド忘れ検索と Sarashina3 の活用（openai パッケージでの呼び出し例）",
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/20/161234",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Sarashina｜日本語に強い国産AI（全 9 个 API 模型处于免费 beta「無償ベータ版」，正文由前端渲染）",
+      "url": "https://sarashina.ai/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

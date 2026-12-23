@@ -1,0 +1,77 @@
+{
+  "id": "360asr-bigmodel-utterance-polish",
+  "object": "model",
+  "created": 1792108800,
+  "owned_by": "qihoo360",
+  "name": "360asr-bigmodel-utterance-polish",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": 0,
+      "output": 0.0004,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-16",
+    "knowledge_cutoff": null,
+    "description": "360 自研大模型一句话语音识别与文本润色服务，支持单句音频的高精度语音识别，并结合大模型文本润色能力，对识别结果进行纠错与优化。精准处理口语表达、中英混说、专业术语及标点规范等问题，在保留原始语义的基础上，提升文本的准确性、流畅性与可读性。",
+    "docs": "https://ai.360.com/open/zh/models/360zhinao/360asr-bigmodel-utterance-polish",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "qihoo360",
+      "model": "360zhinao/360asr-bigmodel-utterance-polish",
+      "base_url": "https://api.360.cn/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "360zhinao/360asr-bigmodel-utterance-polish"
+  ],
+  "translations": {
+    "en": {
+      "description": "A single-utterance speech recognition and text polishing service built on 360's self-developed large model. It supports high-accuracy speech recognition of single-sentence audio and combines it with large-model text polishing to correct and refine the recognition results. It accurately handles issues such as colloquial expressions, mixed Chinese-English speech, technical terms and punctuation conventions, improving the accuracy, fluency and readability of the text while preserving the original meaning."
+    }
+  },
+  "sources": [
+    {
+      "title": "360zhinao/360asr-bigmodel-utterance-polish_360智脑开放平台",
+      "url": "https://ai.360.com/open/zh/models/360zhinao/360asr-bigmodel-utterance-polish",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "yi-spark",
+  "object": "model",
+  "created": 1715558400,
+  "owned_by": "01-ai",
+  "name": "Yi-Spark",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 16384,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 1,
+      "output": 1,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-05-13",
+    "knowledge_cutoff": null,
+    "description": "小而精悍，轻量极速模型。提供强化数学运算和代码编写能力。\n适用于轻量化数学分析、代码生成、文本聊天等场景。",
+    "docs": "https://web.archive.org/web/20241203121745/https://platform.lingyiwanwu.com/docs",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "01-ai",
+      "model": "yi-spark",
+      "base_url": "https://api.lingyiwanwu.com/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "A small yet powerful, lightweight and ultra-fast model. Provides enhanced mathematical computation and code-writing capabilities.\nSuitable for scenarios such as lightweight mathematical analysis, code generation, and text chat."
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：零一万物大模型开放平台 文档中心（2024-12-03，原网址 https://platform.lingyiwanwu.com/docs）",
+      "url": "https://web.archive.org/web/20241203121745/https://platform.lingyiwanwu.com/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：零一万物大模型开放平台 文档中心，含版本说明（2024-05-22，原网址 https://platform.lingyiwanwu.com/docs）",
+      "url": "https://web.archive.org/web/20240522041953/https://platform.lingyiwanwu.com/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：零一万物大模型开放平台 API 参考（2024-09-09，原网址 https://platform.lingyiwanwu.com/docs/api-reference）",
+      "url": "https://web.archive.org/web/20240909201606/https://platform.lingyiwanwu.com/docs/api-reference",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：零一万物大模型 API 文档（2024-04-13，原网址 https://platform.lingyiwanwu.com/docs）",
+      "url": "https://web.archive.org/web/20240413134807/https://platform.lingyiwanwu.com/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models endpoint | 零一万物 API（返回 Model service has been discontinued）",
+      "url": "https://api.lingyiwanwu.com/v1/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

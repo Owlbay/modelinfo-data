@@ -1,0 +1,97 @@
+{
+  "id": "yi-large-rag",
+  "object": "model",
+  "created": 1715558400,
+  "owned_by": "01-ai",
+  "name": "Yi-Large-RAG",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 16384,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 25,
+      "output": 25,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-05-13",
+    "knowledge_cutoff": null,
+    "description": "实时全网检索信息服务，模型进阶能力。基于yi-large模型，结合检索与生成技术提供精准答案。\n支持客户私有知识库（请联系客服申请）。\n适用于需要结合实时信息，进行复杂推理、文本生成等场景。\n（私有化知识库，可用于商品推荐、客服问答等特定场景）",
+    "docs": "https://web.archive.org/web/20241203121745/https://platform.lingyiwanwu.com/docs",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "01-ai",
+      "model": "yi-large-rag",
+      "base_url": "https://api.lingyiwanwu.com/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "A service that retrieves information from the entire web in real time; an advanced model capability. Based on the yi-large model, it combines retrieval and generation technologies to provide precise answers.\nSupports customers' private knowledge bases (please contact customer service to apply).\nSuitable for scenarios such as complex reasoning and text generation that need to incorporate real-time information.\n(A private knowledge base can be used in specific scenarios such as product recommendation and customer service Q&A.)"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：零一万物大模型开放平台 文档中心（2024-12-03，原网址 https://platform.lingyiwanwu.com/docs）",
+      "url": "https://web.archive.org/web/20241203121745/https://platform.lingyiwanwu.com/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：零一万物大模型开放平台 API Reference（2024-09-09，原网址 https://platform.lingyiwanwu.com/docs/api-reference）",
+      "url": "https://web.archive.org/web/20240909201606/https://platform.lingyiwanwu.com/docs/api-reference",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：零一万物大模型开放平台 文档中心，含更新日志（2024-05-22，原网址 https://platform.lingyiwanwu.com/docs）",
+      "url": "https://web.archive.org/web/20240522041953/https://platform.lingyiwanwu.com/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：零一万物大模型开放平台 文档中心，含 4K 上下文 = 4096 tokens 的说明（2024-04-13，原网址 https://platform.lingyiwanwu.com/docs）",
+      "url": "https://web.archive.org/web/20240413134807/https://platform.lingyiwanwu.com/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models endpoint | 零一万物 API（返回 Model service has been discontinued）",
+      "url": "https://api.lingyiwanwu.com/v1/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "id": "maritaca-s5-nano",
+  "object": "model",
+  "created": null,
+  "owned_by": "maritaca",
+  "name": "S5 Nano",
+  "api": {
+    "types": [
+      "chat",
+      "responses",
+      "batch"
+    ],
+    "sdk": [
+      "openai",
+      "maritalk"
+    ]
+  },
+  "limits": {
+    "context": 262144,
+    "input": null,
+    "output": 32768
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "none",
+      "minimal",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "BRL",
+      "unit": "1M_tokens",
+      "input": 0.1,
+      "output": 0.6,
+      "cache_read": 0.01,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching",
+    "batch"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "A compact version of S5, with open weights (maritaca-ai/S5-nano on Hugging Face) and the lowest cost in the family: R$ 0.10 per 1M input tokens and R$ 0.60 per 1M output tokens. It has the same native reasoning as S5 and, as an open model, returns its reasoning as plain text, unencrypted (see Reasoning). It supports up to 256K tokens of context, function calling, built-in tools, and the Batch API. Accepted API names: S5-nano or s5-nano.\nUse cases: High-volume classification and information extraction, customer support and chat with fast responses, routing and triage in agentic flows, and simple tasks where cost and latency matter more than peak quality.",
+    "docs": "https://docs.maritaca.ai/en/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "maritaca",
+      "model": "S5-nano",
+      "base_url": "https://chat.maritaca.ai/api",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /v1/responses",
+        "batch": "POST /batches"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "responses": "reasoning.effort"
+      }
+    }
+  ],
+  "aliases": [
+    "s5-nano",
+    "S5-nano"
+  ],
+  "translations": {
+    "zh": {
+      "description": "S5 的紧凑版本，开放权重（Hugging Face 上的 maritaca-ai/S5-nano），是该系列中成本最低的模型：每 100 万输入 Token 0.10 雷亚尔，每 100 万输出 Token 0.60 雷亚尔。它具有与 S5 相同的原生推理能力，并且作为开放模型，以未加密的纯文本返回推理内容（见「推理」）。支持最多 256K Token 的上下文、函数调用、内置工具和 Batch API。API 接受的名称：S5-nano 或 s5-nano。\n用例：大批量分类与信息抽取、需要快速响应的客户支持与聊天、智能体流程中的路由与分流，以及成本和延迟比极致质量更重要的简单任务。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/precos",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Reasoning | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/reasoning",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Getting started with S5 | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/s5-quick-start",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/api/pt/completion",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Responses API | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/responses-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "List Models Response | Maritaca API Documentation（128K = 128000、1M = 1000000、32K = 32768 的依据）",
+      "url": "https://docs.maritaca.ai/api/en/list-models-response",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Prompt Caching | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/prompt-caching",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Structured Outputs | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/structured-outputs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Batch API | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/batch-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Document & PDF Processing | Maritaca API Documentation（图片与文档先经 OCR 转成文本再交给模型）",
+      "url": "https://docs.maritaca.ai/en/files",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Library | Maritaca API Documentation（maritalk 包）",
+      "url": "https://docs.maritaca.ai/en/library",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "maritaca-ai/S5-nano · Hugging Face（上下文 262,144 的精确值）",
+      "url": "https://huggingface.co/maritaca-ai/S5-nano",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

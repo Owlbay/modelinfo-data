@@ -1,0 +1,84 @@
+{
+  "id": "augure-ocr",
+  "object": "model",
+  "created": null,
+  "owned_by": "augure",
+  "name": "Augure OCR",
+  "api": {
+    "types": [
+      "ocr"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image",
+      "document"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CAD",
+      "unit": "page",
+      "input": 0.005,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Turn scanned PDFs and images into Markdown, one page at a time. Send up to 30 pages per request to POST /v1/ocr. Served in Calgary, never outside Canada.",
+    "docs": "https://augureai.ca/docs/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "augure",
+      "model": "augure-ocr",
+      "base_url": "https://api.augureai.ca/v1",
+      "endpoints": {
+        "ocr": "POST /ocr"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "将扫描版 PDF 和图片逐页转换为 Markdown。每次请求最多可向 POST /v1/ocr 发送 30 页。在卡尔加里提供服务，绝不离开加拿大。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models and lifecycle | Augure Docs",
+      "url": "https://augureai.ca/docs/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Augure API reference | Augure Docs",
+      "url": "https://augureai.ca/docs/api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Developer API（含价格） | Augure",
+      "url": "https://augureai.ca/developers",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

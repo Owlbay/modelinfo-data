@@ -1,0 +1,169 @@
+{
+  "id": "sabia-4-thinking",
+  "object": "model",
+  "created": 1782172800,
+  "owned_by": "maritaca",
+  "name": "Sabiá 4 Thinking",
+  "api": {
+    "types": [
+      "chat",
+      "responses",
+      "batch"
+    ],
+    "sdk": [
+      "openai",
+      "maritalk"
+    ]
+  },
+  "limits": {
+    "context": 1000000,
+    "input": null,
+    "output": 32768
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "BRL",
+      "unit": "1M_tokens",
+      "input": 5,
+      "output": 40,
+      "cache_read": 1.25,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching",
+    "batch"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-06-23",
+    "knowledge_cutoff": null,
+    "description": "The reasoning model of the Sabiá family, delivering frontier quality in Portuguese and Brazilian contexts at the lowest cost among the evaluated models. Compared to Sabiá 4, it brings significant gains in tool use, legal tasks, and answer quality. Recommended for complex tasks that benefit from explicit reasoning before answering. Supports up to 1 million tokens of context, so long documents, entire case files or whole knowledge bases fit in a single request (also available through the Batch API).\nExample use cases: Multi-step problem solving, agentic workflows and tool use, legal analysis and drafting, and exam questions and technical reasoning.",
+    "docs": "https://docs.maritaca.ai/en/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "maritaca",
+      "model": "sabia-4-thinking",
+      "base_url": "https://chat.maritaca.ai/api",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /v1/responses",
+        "batch": "POST /batches"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "maritaca",
+      "model": "sabia-4-thinking-br-sp",
+      "base_url": "https://chat.maritaca.ai/api",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /v1/responses",
+        "batch": "POST /batches"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "BRL",
+          "unit": "1M_tokens",
+          "input": 6.5,
+          "output": 52,
+          "cache_read": 1.63,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [
+    "sabia-4-thinking-br-sp"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Sabiá 系列的推理模型，以所评测模型中最低的成本，在葡萄牙语和巴西语境中提供前沿水平的质量。与 Sabiá 4 相比，它在工具使用、法律任务和回答质量上有显著提升。推荐用于受益于「先显式推理再作答」的复杂任务。支持最多 100 万 Token 的上下文，因此长文档、完整案卷或整个知识库都可放入单次请求（也可通过 Batch API 使用）。\n用例示例：多步骤问题求解、智能体工作流与工具使用、法律分析与起草，以及考试题目和技术推理。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/precos",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Sabiá 4 Thinking — Maritaca AI",
+      "url": "https://www.maritaca.ai/en/blog/sabia-4-thinking/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "List Models Response | Maritaca API Documentation（128K = 128000、1M = 1000000、32K = 32768 的依据）",
+      "url": "https://docs.maritaca.ai/api/en/list-models-response",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/api/pt/completion",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Responses API | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/responses-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Prompt Caching | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/prompt-caching",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Built-in Tools | Maritaca API Documentation（Responses API 调用示例）",
+      "url": "https://docs.maritaca.ai/en/tools",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "LangChain | Maritaca API Documentation（工具调用）",
+      "url": "https://docs.maritaca.ai/en/examples/langchain",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Structured Outputs | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/structured-outputs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Batch API | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/batch-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Document & PDF Processing | Maritaca API Documentation（图片与文档先经 OCR 转成文本再交给模型）",
+      "url": "https://docs.maritaca.ai/en/files",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Library | Maritaca API Documentation（maritalk 包）",
+      "url": "https://docs.maritaca.ai/en/library",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

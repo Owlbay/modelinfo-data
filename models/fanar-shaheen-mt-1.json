@@ -1,0 +1,75 @@
+{
+  "id": "fanar-shaheen-mt-1",
+  "object": "model",
+  "created": null,
+  "owned_by": "fanar",
+  "name": "Fanar-Shaheen-MT-1",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "LLM-based Arabic ↔ English translation. Being replaced by Fanar-3.0-Shaheen-Translate.",
+    "docs": "https://fanar.qa/en/models",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "fanar-3.0-shaheen-translate"
+      ],
+      "source": "https://fanar.qa/en/models"
+    }
+  },
+  "providers": [
+    {
+      "id": "fanar",
+      "model": "Fanar-Shaheen-MT-1",
+      "base_url": "https://api.fanar.qa",
+      "endpoints": {
+        "generate": "POST /v1/translations"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "基于大语言模型的阿拉伯语 ↔ 英语翻译。正由 Fanar-3.0-Shaheen-Translate 取代。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Fanar Models",
+      "url": "https://fanar.qa/en/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Fanar API OpenAPI specification",
+      "url": "https://api.fanar.qa/openapi.json",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "ffm-embedding-v2.1",
+  "object": "model",
+  "created": null,
+  "owned_by": "twcc",
+  "name": "FFM-embedding-v2.1",
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 8192,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "TWD",
+      "unit": "1M_tokens",
+      "input": 2,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "FFM-Embedding-v2.1 為 v2 的強化版本，以繁中法律文本加強訓練，在法律情境的問答語意判斷更精確，且在 MTEB 及 DRCD 中英評測分數皆高於 FFM-embedding-v2。",
+    "docs": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/models/embedding",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "twcc",
+      "model": "ffm-embedding-v2.1",
+      "base_url": "https://api-ams.twcloud.ai/api/models",
+      "endpoints": {
+        "embeddings": "POST /embeddings"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "FFM-Embedding-v2.1 is an enhanced version of v2, further trained on Traditional Chinese legal texts. It judges question-answer semantics in legal contexts more accurately, and scores higher than FFM-embedding-v2 on both the MTEB and DRCD Chinese and English benchmarks."
+    }
+  },
+  "sources": [
+    {
+      "title": "FFM-embedding-v2(含 v2.1)、FFM-embedding | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/models/embedding",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "AFS 可用模型列表 | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/available-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FFM 系列模型特性與規格 | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/models/ffm-model-spec",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Embedding API 及參數說明 | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/api-and-parameters/embedding-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Compatible with Open AI | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/api-and-parameters/api-compatible-with-openai",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FFM-Embedding-v2 - 台智雲",
+      "url": "https://www.twcloud.ai/ai-cloud/ffm/embedding/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API 取得所需資訊及參數說明 | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/api-and-parameters/api-parameter-information",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "產品價目表 | TWAI（新台幣，未稅，每千 Token × 1000）",
+      "url": "https://docs.twcloud.ai/docs/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

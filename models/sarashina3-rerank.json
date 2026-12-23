@@ -1,0 +1,101 @@
+{
+  "id": "sarashina3-rerank",
+  "object": "model",
+  "created": 1782777600,
+  "owned_by": "sb-intuitions",
+  "name": "Sarashina3 rerank",
+  "api": {
+    "types": [
+      "rerank"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 8000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "JPY",
+      "unit": "1M_tokens",
+      "input": 0,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-06-30",
+    "knowledge_cutoff": null,
+    "description": "入力されたクエリ（質問・検索ワード）と複数の候補文書を同時に比較し、深い文脈理解に基づいた関連度スコアを計算して、高い順に並べ替えるリランキングモデルです。Embedding モデルなどによる高速な粗検索で絞り込まれた候補に対し、精細な再並べ替えを実施することで、RAGシステムの回答精度向上やハルシネーション抑制に貢献します。\nCross-Encoder 構成による精細な文脈比較: クエリと各文書を同一モデルで直接比較演算するため、「キーワードは一致しているが検索意図や文脈が異なる」といったノイズ文書を正確に識別します。\n5つの Task Type 最適化: GENERAL_RETRIEVAL, GENERAL_QA, NEWS_RETRIEVAL, SEMANTIC_SIMILARITY, CUSTOMIZE から最適なタイプを選択できます。\n日本語指示付きリランキング (CUSTOMIZE モード): query_instruction パラメータを使用することで、「学術論文のタイトルに合った内容を優先する」といった独自のビジネスルールを直接指定できます。",
+    "docs": "https://docs.sarashina.ai/models#sarashina3-rerank",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "sb-intuitions",
+      "model": "sarashina3-rerank",
+      "base_url": "https://api.sarashina.ai",
+      "endpoints": {
+        "rerank": "POST /v1/rerank"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "将输入的查询（问题、搜索词）与多个候选文档同时比较，基于对深层语境的理解计算相关度分数，并按从高到低重新排序的重排模型。对通过 Embedding 模型等进行高速粗检索筛选出的候选进行精细的重新排序，有助于提升 RAG 系统的回答精度并抑制幻觉。\n采用 Cross-Encoder 结构进行精细的语境比较：由同一模型直接对查询与各文档进行比较运算，因此能准确识别「关键词一致但检索意图或语境不同」这类噪声文档。\n针对 5 种 Task Type 优化：可从 GENERAL_RETRIEVAL, GENERAL_QA, NEWS_RETRIEVAL, SEMANTIC_SIMILARITY, CUSTOMIZE 中选择最合适的类型。\n带日语指令的重排（CUSTOMIZE 模式）：使用 query_instruction 参数，可直接指定「优先选择与学术论文标题相符的内容」之类的自定义业务规则。"
+    },
+    "en": {
+      "description": "A reranking model that compares the input query (question or search terms) with multiple candidate documents at the same time, calculates relevance scores based on deep contextual understanding, and reorders them from highest to lowest. By finely re-sorting candidates narrowed down through a fast coarse search with an embedding model or the like, it helps improve the answer accuracy of RAG systems and suppress hallucinations.\nFine-grained contextual comparison with a cross-encoder architecture: Because the query and each document are directly compared by the same model, it accurately identifies noise documents where \"the keywords match but the search intent or context differs\".\nOptimized for 5 task types: You can choose the most suitable type from GENERAL_RETRIEVAL, GENERAL_QA, NEWS_RETRIEVAL, SEMANTIC_SIMILARITY, CUSTOMIZE.\nReranking with Japanese instructions (CUSTOMIZE mode): Using the query_instruction parameter, you can directly specify your own business rules, such as \"prioritize content that matches the title of the academic paper\"."
+    }
+  },
+  "sources": [
+    {
+      "title": "Sarashina3 rerank · モデル一覧 – Sarashina API Docs",
+      "url": "https://docs.sarashina.ai/models#sarashina3-rerank",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Sarashina API Docs（概要）",
+      "url": "https://docs.sarashina.ai/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Rerank API – Sarashina API Docs",
+      "url": "https://docs.sarashina.ai/api-reference/rerank",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ソフトバンクのクラウドサービス「Cloud PF Type A」で国産生成AIの最新モデル「Sarashina3 シリーズ」を提供開始（2026.6.30，首发日期）",
+      "url": "https://www.sbintuitions.co.jp/news/press/20260630_01/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "国産生成AI「Sarashina」を利用できる「Sarashinaサービス」の無償ベータ版を提供開始（2026.10.13，利用料金 無料）",
+      "url": "https://www.sbintuitions.co.jp/news/press/20261013_01/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Sarashina｜日本語に強い国産AI（全 9 个 API 模型处于免费 beta「無償ベータ版」，正文由前端渲染）",
+      "url": "https://sarashina.ai/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

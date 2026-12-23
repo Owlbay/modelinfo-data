@@ -1,0 +1,99 @@
+{
+  "id": "olala-v1.0-mini-7a1b",
+  "object": "model",
+  "created": 1794960000,
+  "owned_by": "ovhcloud",
+  "name": "Olala 1.0 mini",
+  "api": {
+    "types": [
+      "chat",
+      "responses"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 32768,
+    "input": null,
+    "output": 16384
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-18",
+    "knowledge_cutoff": null,
+    "description": "Olala v1.0 mini 7A1B is a hybrid Mamba-3 / attention Mixture-of-Experts reasoning model from OVHcloud, with 6.8B total parameters and 1.5B active parameters. It supports chat and tool calling.",
+    "docs": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/olala-v1-0-mini-7a1b/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "ovhcloud",
+      "model": "Olala-v1.0-mini-7A1B",
+      "base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "responses": "reasoning.effort"
+      }
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Olala v1.0 mini 7A1B 是 OVHcloud 推出的混合 Mamba-3 / 注意力架构的混合专家（MoE）推理模型，总参数 68 亿，激活参数 15 亿。它支持对话和工具调用。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Olala-v1.0-mini-7A1B | OVHcloud AI Endpoints（Release date Nov 18, 2026；Free；Context 32k）",
+      "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/olala-v1-0-mini-7a1b/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "AI Endpoints catalogue | OVHcloud（Olala 系列标注 Free）",
+      "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models endpoint | OVHcloud AI Endpoints（context_length 与 max_completion_tokens 的精确值）",
+      "url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

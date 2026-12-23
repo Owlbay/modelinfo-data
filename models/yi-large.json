@@ -1,0 +1,119 @@
+{
+  "id": "yi-large",
+  "object": "model",
+  "created": 1715558400,
+  "owned_by": "01-ai",
+  "name": "Yi-Large",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 32768,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 3,
+      "output": 3,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 20,
+      "output": 20,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-05-13",
+    "knowledge_cutoff": null,
+    "description": "最新版本的yi-large模型。\n千亿参数大尺寸模型，提供超强问答及文本生成能力，具备极强的推理能力。并且对 System Prompt 做了专属强化。\n适合于复杂语言理解、深度内容创作设计等复杂场景。",
+    "docs": "https://web.archive.org/web/20241203121745/https://platform.lingyiwanwu.com/docs",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "01-ai",
+      "model": "yi-large",
+      "base_url": "https://api.lingyiwanwu.com/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "01-ai",
+      "model": "yi-large",
+      "base_url": "https://api.01.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "The latest version of the yi-large model.\nA large-sized model on the scale of one hundred billion parameters, providing superb question answering and text generation capabilities, with extremely strong reasoning ability. It has also been specially strengthened for System Prompts.\nSuitable for complex scenarios such as complex language understanding and in-depth content creation and design."
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：零一万物大模型开放平台 文档中心（2024-12-03，原网址 https://platform.lingyiwanwu.com/docs）",
+      "url": "https://web.archive.org/web/20241203121745/https://platform.lingyiwanwu.com/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：零一万物大模型开放平台 API Reference（2024-09-09，原网址 https://platform.lingyiwanwu.com/docs/api-reference）",
+      "url": "https://web.archive.org/web/20240909201606/https://platform.lingyiwanwu.com/docs/api-reference",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：01.AI Platform Docs（2026-07-11，原网址 https://platform.01.ai/docs）",
+      "url": "https://web.archive.org/web/20260711221536/https://platform.01.ai/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：零一万物大模型开放平台 文档中心，含更新日志（2024-05-22，原网址 https://platform.lingyiwanwu.com/docs）",
+      "url": "https://web.archive.org/web/20240522041953/https://platform.lingyiwanwu.com/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：零一万物大模型开放平台 文档中心，含 4K 上下文 = 4096 tokens 的说明（2024-04-13，原网址 https://platform.lingyiwanwu.com/docs）",
+      "url": "https://web.archive.org/web/20240413134807/https://platform.lingyiwanwu.com/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models endpoint | 零一万物 API（返回 Model service has been discontinued）",
+      "url": "https://api.lingyiwanwu.com/v1/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

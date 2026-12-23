@@ -1,0 +1,77 @@
+{
+  "id": "taichu_vl_2b",
+  "object": "model",
+  "created": null,
+  "owned_by": "taichu",
+  "name": "Taichu-VL-2B",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 2,
+      "output": 5,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://docs.wair.ac.cn/intelligent/maas/assessment/jiage.html",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "taichu",
+      "model": "taichu_vl_2b",
+      "base_url": "https://cloud.zidongtaichu.com/maas/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {},
+  "sources": [
+    {
+      "title": "模型服务计费 | 紫东太初文档中心",
+      "url": "https://docs.wair.ac.cn/intelligent/maas/assessment/jiage.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "调用说明 | 紫东太初云",
+      "url": "https://docs.zidongtaichu.com/intelligent/maas/use_model",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

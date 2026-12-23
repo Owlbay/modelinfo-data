@@ -1,0 +1,114 @@
+{
+  "id": "holo3-122b-a10b",
+  "object": "model",
+  "created": 1774915200,
+  "owned_by": "h-company",
+  "name": "Holo3 122B-A10B",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 65536,
+    "input": null,
+    "output": 8192
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "none"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.4,
+      "output": 3,
+      "cache_read": 0.04,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "structured_output",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-03-31",
+    "knowledge_cutoff": null,
+    "description": "Previous-generation large MoE for long multi-step tasks across web, desktop, and mobile.",
+    "docs": "https://hcompany.ai/research/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "h-company",
+      "model": "holo3-122b-a10b",
+      "base_url": "https://api.hcompany.ai",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": "reasoning_effort"
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "上一代大型 MoE 模型，适用于跨网页、桌面与移动端的长流程多步骤任务。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models | Research | H",
+      "url": "https://hcompany.ai/research/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models API - H API Documentation",
+      "url": "https://hub.hcompany.ai/models-api/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create a chat completion - H API Documentation",
+      "url": "https://hub.hcompany.ai/models-api/chat-completions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "List models - H API Documentation",
+      "url": "https://hub.hcompany.ai/models-api/list-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Core concepts - H API Documentation",
+      "url": "https://hub.hcompany.ai/models-api/build-an-agent/core-concepts",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | H",
+      "url": "https://hcompany.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Holo3: Breaking the Computer Use Frontier | H",
+      "url": "https://hcompany.ai/blog/holo3",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

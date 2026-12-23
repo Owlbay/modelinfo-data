@@ -1,0 +1,109 @@
+{
+  "id": "maximo-pandora-4",
+  "object": "model",
+  "created": null,
+  "owned_by": "maximo",
+  "name": "Maximo Pandora 4 Preview",
+  "api": {
+    "types": [
+      "chat",
+      "responses"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 1000000,
+    "input": null,
+    "output": 128000
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 2,
+      "output": 7,
+      "cache_read": 0.2,
+      "cache_write": 2
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": null,
+    "knowledge_cutoff": "2026-08",
+    "description": "Maximo Pandora 4 Preview is Maximo AI's flagship and most capable model. It excels at frontend and visual design, creative writing, full-stack and backend engineering, complex agentic coding, hard reasoning, research and everyday work. It understands text, images, video (video_url and input_video URLs or base64 data URLs) and documents, with Low, Medium, High, XHigh and Max reasoning, a 1M-token context window, 128K max output and prompt caching. Pricing is $2.00/M input, $0.20/M cached input and $7.00/M output.",
+    "docs": "https://maximoai.co/platform/models/maximo-pandora-4",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "maximo",
+      "model": "maximo-pandora-4",
+      "base_url": "https://api.maximoai.co",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "responses": "POST /v1/responses"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "responses": null
+      }
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Maximo Pandora 4 Preview 是 Maximo AI 的旗舰模型，也是其能力最强的模型。它擅长前端与视觉设计、创意写作、全栈与后端工程、复杂的智能体编程、高难度推理、研究以及日常工作。它能理解文本、图像、视频（video_url 与 input_video 的 URL 或 base64 data URL）和文档，具备 Low、Medium、High、XHigh 和 Max 推理、1M Token 上下文窗口、128K 最大输出和提示缓存。价格为每百万输入 Token $2.00、每百万缓存输入 Token $0.20、每百万输出 Token $7.00。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Maximo Pandora 4 Preview (maximo-pandora-4) Pricing & Specs（简介、价格、规格、端点）| Maximo AI API Platform",
+      "url": "https://maximoai.co/platform/models/maximo-pandora-4",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models & Token Pricing | Maximo AI API Platform（价格、上下文、最大输出；缓存写入按输入价计费）",
+      "url": "https://maximoai.co/platform/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Documentation & Developer Reference (v1)（端点、流式、工具调用、JSON 输出、提示缓存、reasoning_effort、OpenAI SDK）| Maximo AI API Platform",
+      "url": "https://maximoai.co/platform/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Maximo AI 官方模型接口 GET /v1/models（精确上下文与最大输出 Token 数、推理强度取值、输入模态、知识截止 2026-08）",
+      "url": "https://api.maximoai.co/v1/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

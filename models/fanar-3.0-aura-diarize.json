@@ -1,0 +1,69 @@
+{
+  "id": "fanar-3.0-aura-diarize",
+  "object": "model",
+  "created": null,
+  "owned_by": "fanar",
+  "name": "Fanar-3.0-Aura-Diarize",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Who spoke when in a recording: speaker turns, without a transcript.",
+    "docs": "https://fanar.qa/en/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "fanar",
+      "model": "Fanar-3.0-Aura-Diarize",
+      "base_url": "https://api.fanar.qa",
+      "endpoints": {
+        "audio": "POST /v1/audio/diarizations"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "识别录音中谁在何时说话：给出说话人轮次，不含转写文本。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Fanar Models",
+      "url": "https://fanar.qa/en/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Fanar API OpenAPI specification",
+      "url": "https://api.fanar.qa/openapi.json",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

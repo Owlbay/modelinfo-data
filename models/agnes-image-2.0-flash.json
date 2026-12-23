@@ -1,0 +1,126 @@
+{
+  "id": "agnes-image-2.0-flash",
+  "object": "model",
+  "created": null,
+  "owned_by": "agnes",
+  "name": "Agnes Image 2.0 Flash",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.01,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "image",
+      "input": null,
+      "output": 0.07,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Agnes Image 2.0 Flash is optimized for fast, high-quality, and cost-effective image production workflows.\nThe model has appeared on the Artificial Analysis image editing leaderboard with an ELO score of 1,184, ranking in the Top 20 range and demonstrating strong image editing capability.",
+    "docs": "https://agnes-ai.com/en/docs/agnes-image-20-flash",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "agnes",
+      "model": "agnes-image-2.0-flash",
+      "base_url": "https://apihub.agnes-ai.com/v1",
+      "endpoints": {
+        "images": "POST /images/generations"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "agnes",
+      "model": "agnes-image-2.0-flash",
+      "base_url": "https://api.agnes-ai.cn/v1",
+      "endpoints": {
+        "images": "POST /images/generations"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "CNY",
+          "unit": "image",
+          "input": null,
+          "output": 0.07,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Agnes Image 2.0 Flash 针对快速、高质量、高性价比的图像生产工作流进行了优化。\n该模型已登上 Artificial Analysis 图像编辑排行榜，ELO 评分为 1,184，位列前 20 名区间，展现了强大的图像编辑能力。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Agnes Image 2.0 Flash | Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/agnes-image-20-flash",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Agnes Image 2.0 Flash（中国站）| Agnes-Ai 文档",
+      "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/agnes-image-20-flash",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Pricing（取 List price 的 1K 档 $10 / 1,000 images；2K $18、3K $21、4K $24；第 4 张起的输入参考图 $0.003 / image；体验价 $0 未采用）| Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型定价（中国站，取刊例价的 1K 档 ¥70 / 千张；2K ¥120、3K ¥140、4K ¥160；第 4 张起的输入参考图 ¥0.02 / 张；体验价 ¥0 未采用）| Agnes-Ai 文档",
+      "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FAQs（国际站 Base URL https://apihub.agnes-ai.com/v1 与各端点路径）| Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/faqs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "常见问题（中国站 Base URL https://api.agnes-ai.cn/v1）| Agnes-Ai 文档",
+      "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/faqs",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

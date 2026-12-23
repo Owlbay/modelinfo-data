@@ -1,0 +1,193 @@
+{
+  "id": "maritaca-s5",
+  "object": "model",
+  "created": 1793664000,
+  "owned_by": "maritaca",
+  "name": "S5",
+  "api": {
+    "types": [
+      "chat",
+      "responses",
+      "batch"
+    ],
+    "sdk": [
+      "openai",
+      "maritalk"
+    ]
+  },
+  "limits": {
+    "context": 1000000,
+    "input": null,
+    "output": 65536
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "none",
+      "minimal",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "BRL",
+      "unit": "1M_tokens",
+      "input": 0.5,
+      "output": 2.5,
+      "cache_read": 0.05,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching",
+    "batch"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-03",
+    "knowledge_cutoff": null,
+    "description": "Our most intelligent model, recommended for analyzing documents, working with data, and solving complex problems. Use it to build assistants that look up information and perform tasks with tools.\nExample use cases: Document analysis and summarization, information extraction, task automation with tools, and structured content generation.\nAPI details: The reasoning_effort parameter controls reasoning intensity (none, low or minimal, medium, xhigh or high; default: xhigh). S5 supports up to 1 million tokens of context and 64K output tokens, and is also available through the Batch API. API model names: S5 or s5.",
+    "docs": "https://docs.maritaca.ai/en/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "maritaca",
+      "model": "S5",
+      "base_url": "https://chat.maritaca.ai/api",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /v1/responses",
+        "batch": "POST /batches"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "responses": "reasoning.effort"
+      }
+    },
+    {
+      "id": "maritaca",
+      "model": "S5-br-sp",
+      "base_url": "https://chat.maritaca.ai/api",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /v1/responses",
+        "batch": "POST /batches"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "responses": "reasoning.effort"
+      },
+      "prices": [
+        {
+          "currency": "BRL",
+          "unit": "1M_tokens",
+          "input": 0.65,
+          "output": 3.25,
+          "cache_read": 0.065,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [
+    "s5",
+    "S5",
+    "s5-br-sp",
+    "S5-br-sp"
+  ],
+  "translations": {
+    "zh": {
+      "description": "我们最智能的模型，推荐用于分析文档、处理数据和解决复杂问题。可用它构建能查找信息并借助工具执行任务的助手。\n用例示例：文档分析与摘要、信息抽取、借助工具的任务自动化，以及结构化内容生成。\nAPI 细节：reasoning_effort 参数控制推理强度（none、low 或 minimal、medium、xhigh 或 high；默认 xhigh）。S5 支持最多 100 万 Token 的上下文和 64K 输出 Token，也可通过 Batch API 使用。API 模型名：S5 或 s5。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/precos",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing S5, Maritaca's best model yet — Maritaca AI",
+      "url": "https://www.maritaca.ai/en/blog/S5/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Getting started with S5 | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/s5-quick-start",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Reasoning | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/reasoning",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/api/pt/completion",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Responses API | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/responses-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "List Models Response | Maritaca API Documentation（1M = 1000000、32K = 32768 的口径；64K 按同一口径记 65536）",
+      "url": "https://docs.maritaca.ai/api/en/list-models-response",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Prompt Caching | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/prompt-caching",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Function Calls | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/function-call",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Structured Outputs | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/structured-outputs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Batch API | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/batch-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Document & PDF Processing | Maritaca API Documentation（图片与文档先经 OCR 转成文本再交给模型）",
+      "url": "https://docs.maritaca.ai/en/files",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Library | Maritaca API Documentation（maritalk 包）",
+      "url": "https://docs.maritaca.ai/en/library",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

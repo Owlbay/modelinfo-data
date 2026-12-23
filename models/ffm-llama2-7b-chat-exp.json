@@ -1,0 +1,142 @@
+{
+  "id": "ffm-llama2-7b-chat-exp",
+  "object": "model",
+  "created": null,
+  "owned_by": "twcc",
+  "name": "FFM-Llama2-v2-7B",
+  "api": {
+    "types": [
+      "chat",
+      "completions",
+      "generate"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 4096,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "TWD",
+      "unit": "1M_tokens",
+      "input": 5,
+      "output": 5,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "FFM-Llama2 是以 Meta 所推出的開源大語言模型 Meta Llama 2 為基礎，強化繁體中文版本的大語言模型。FFM-Llama2-v2 新增擴充詞表，大幅提升中文文章閱讀理解能力，加強英文詩詞翻譯的品質，以及增加模型推論效率與回應速度，節省運算資源。在處理相同中文文本時，FFM-Llama2-v2 產生每一字元所需的 Token 數量約為 FFM-Llama2 的 50%，即 Token 計算效率提升約為原先的 2 倍。",
+    "docs": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/models/ffm-llama2-7b-13b-70b",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "source": "https://docs.twcloud.ai/docs/faqs/service-changes/202608-gpu-upgrade"
+    }
+  },
+  "providers": [
+    {
+      "id": "twcc",
+      "model": "ffm-llama2-7b-chat-exp",
+      "base_url": "https://api-ams.twcloud.ai/api/models",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "completions": "POST /completions",
+        "generate": "POST /conversation"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "FFM-Llama2 is a large language model based on Meta Llama 2, the open-source large language model released by Meta, with enhancements for Traditional Chinese. FFM-Llama2-v2 adds an expanded vocabulary, greatly improves reading comprehension of Chinese articles, raises the quality of English poetry translation, and increases inference efficiency and response speed, saving computing resources. When processing the same Chinese text, FFM-Llama2-v2 needs about 50% as many tokens per character as FFM-Llama2, so token efficiency is about twice the original."
+    }
+  },
+  "sources": [
+    {
+      "title": "FFM-Llama2-v2 - 7B、13B、70B (含 FFM-Llama2) | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/models/ffm-llama2-7b-13b-70b",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "AFS 可用模型列表 | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/available-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FFM 系列模型特性與規格 | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/models/ffm-model-spec",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Conversation API 及參數說明 | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/api-and-parameters/conversation-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Compatible with Open AI | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/api-and-parameters/api-compatible-with-openai",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Tool Call (Function Call) | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/api-and-parameters/function-calling",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API 取得所需資訊及參數說明 | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/api-and-parameters/api-parameter-information",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：TWSC 產品企業促銷價（版次 20240712v1.0，新台幣，未稅，每千 Token × 1000；原网址 docs.twcc.ai/docs/pricing）",
+      "url": "https://web.archive.org/web/20240723051316/https://docs.twcc.ai/docs/pricing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "202608台智雲部分舊世代 GPU 資源型號服務升級與汰換公告 | TWAI",
+      "url": "https://docs.twcloud.ai/docs/faqs/service-changes/202608-gpu-upgrade",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "產品價目表 | TWAI（现行版，已无私有模式）",
+      "url": "https://docs.twcloud.ai/docs/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：產品價目表（2026-07-21，仍列私有模式；原网址 docs.twcloud.ai/docs/pricing）",
+      "url": "https://web.archive.org/web/20260721201737/https://docs.twcloud.ai/docs/pricing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "AFS ModelSpace - 台智雲",
+      "url": "https://www.twcloud.ai/ai-cloud/afs-model/afs-modelspace/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

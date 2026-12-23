@@ -1,0 +1,83 @@
+{
+  "id": "taichu_text2image",
+  "object": "model",
+  "created": null,
+  "owned_by": "taichu",
+  "name": "Taichu-Text2Image",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "image",
+      "input": null,
+      "output": 0.14,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "基于紫东太初多模态大模型的先进AI技术，能够根据文本描述生成高质量图像。该模型结合了文本、图像等多模态信息，具备强大的跨模态理解和生成能力。",
+    "docs": "https://docs.wair.ac.cn/intelligent/maas/use_model.html",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "taichu",
+      "model": "taichu_text2image",
+      "base_url": "https://platform.wair.ac.cn",
+      "endpoints": {
+        "images": "POST /maas/v2/api"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Built on the advanced AI technology of the Zidong Taichu multimodal large model, it can generate high-quality images from text descriptions. The model combines multimodal information such as text and images, and has strong cross-modal understanding and generation capabilities."
+    }
+  },
+  "sources": [
+    {
+      "title": "模型调用 | 紫东太初文档中心",
+      "url": "https://docs.wair.ac.cn/intelligent/maas/use_model.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型服务计费 | 紫东太初文档中心",
+      "url": "https://docs.wair.ac.cn/intelligent/maas/assessment/jiage.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "预置文生图模型服务接口说明 | 紫东太初文档中心",
+      "url": "https://docs.wair.ac.cn/intelligent/maas/text2imageIntro.html",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

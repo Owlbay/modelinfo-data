@@ -1,0 +1,90 @@
+{
+  "id": "augure-embed",
+  "object": "model",
+  "created": 1797292800,
+  "owned_by": "augure",
+  "name": "Augure Embed",
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 8192,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CAD",
+      "unit": "1M_tokens",
+      "input": 0.1,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-15",
+    "knowledge_cutoff": null,
+    "description": "Find passages by meaning, even when the wording differs. 768-dimension multilingual dense embeddings (EN/FR and 70+ languages) for semantic search and RAG through POST /v1/embeddings. OpenAI SDK compatible (float and base64), up to 64 inputs per request. Served in Calgary, with a Quebec replica for small queries, never outside Canada.",
+    "docs": "https://augureai.ca/docs/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "augure",
+      "model": "augure-embed",
+      "base_url": "https://api.augureai.ca/v1",
+      "endpoints": {
+        "embeddings": "POST /embeddings"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "按含义查找段落，即使措辞不同也能找到。768 维多语言稠密向量（英语/法语及 70 多种语言），通过 POST /v1/embeddings 用于语义搜索和 RAG。兼容 OpenAI SDK（float 和 base64），每次请求最多 64 条输入。在卡尔加里提供服务，小型查询另有魁北克副本，绝不离开加拿大。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models and lifecycle | Augure Docs",
+      "url": "https://augureai.ca/docs/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Augure API reference | Augure Docs",
+      "url": "https://augureai.ca/docs/api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Developer API（含价格） | Augure",
+      "url": "https://augureai.ca/developers",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Augure Docs",
+      "url": "https://augureai.ca/docs/changelog",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

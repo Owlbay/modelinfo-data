@@ -1,0 +1,118 @@
+{
+  "id": "sarashina3-nano",
+  "object": "model",
+  "created": 1782777600,
+  "owned_by": "sb-intuitions",
+  "name": "Sarashina3 nano",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 128000,
+    "input": null,
+    "output": 8000
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "JPY",
+      "unit": "1M_tokens",
+      "input": 0,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-06-30",
+    "knowledge_cutoff": null,
+    "description": "より高速なレスポンスと高い日本語能力を兼ね備えた軽量モデルです。情報抽出や要約など比較的シンプルなタスクを大量に処理したい場合に適しています。\n大規模データのバッチ処理: EC サイトの口コミ分析、テキストのタグ付け・分類、ドキュメントの自動要約など、シンプルなタスクを大量かつスピーディーに処理できます。",
+    "docs": "https://docs.sarashina.ai/models#sarashina3-nano",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "sb-intuitions",
+      "model": "sarashina3-nano",
+      "base_url": "https://api.sarashina.ai",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "兼具更快响应速度与较高日语能力的轻量模型。适合需要大量处理信息抽取、摘要等相对简单任务的场景。\n大规模数据的批量处理：可大量且快速地处理简单任务，例如电商网站口碑分析、文本打标签与分类、文档自动摘要等。"
+    },
+    "en": {
+      "description": "A lightweight model that combines faster responses with high Japanese language ability. It is suited to processing large volumes of relatively simple tasks such as information extraction and summarization.\nBatch processing of large-scale data: It can process simple tasks in large volumes and at high speed, such as analyzing reviews on e-commerce sites, tagging and classifying text, and automatically summarizing documents."
+    }
+  },
+  "sources": [
+    {
+      "title": "Sarashina3 nano · モデル一覧 – Sarashina API Docs",
+      "url": "https://docs.sarashina.ai/models#sarashina3-nano",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Sarashina API Docs（概要）",
+      "url": "https://docs.sarashina.ai/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat Completions API – Sarashina API Docs",
+      "url": "https://docs.sarashina.ai/api-reference/chat-completions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ソフトバンクのクラウドサービス「Cloud PF Type A」で国産生成AIの最新モデル「Sarashina3 シリーズ」を提供開始（2026.6.30，首发日期）",
+      "url": "https://www.sbintuitions.co.jp/news/press/20260630_01/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "国産生成AI「Sarashina」を利用できる「Sarashinaサービス」の無償ベータ版を提供開始（2026.10.13，利用料金 無料）",
+      "url": "https://www.sbintuitions.co.jp/news/press/20261013_01/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Sarashina をコーディングエージェントで使う（OpenAI 互換接続；128k = 128000）",
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/11/06/100000",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ド忘れ検索と Sarashina3 の活用（openai パッケージでの呼び出し例）",
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/20/161234",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Sarashina｜日本語に強い国産AI（全 9 个 API 模型处于免费 beta「無償ベータ版」，正文由前端渲染）",
+      "url": "https://sarashina.ai/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

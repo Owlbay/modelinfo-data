@@ -1,0 +1,88 @@
+{
+  "id": "relace-search",
+  "object": "model",
+  "created": 1765152000,
+  "owned_by": "relace",
+  "name": "Relace Search",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 1,
+      "output": 3,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2025-12-08",
+    "knowledge_cutoff": null,
+    "description": "Relace Search is the model behind Fast Agentic Search. It explores a codebase in 4-5 turns of parallel tool calls and reports back the relevant files with line ranges.",
+    "docs": "https://docs.relace.ai/api-reference/fast-agentic-search/search",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "relace",
+      "model": "relace-search",
+      "base_url": "https://models.relace.ai",
+      "endpoints": {
+        "chat": "POST /v1/search/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Relace Search 是 Fast Agentic Search 背后的模型。它通过 4-5 轮并行工具调用探索代码库，并返回相关文件及其行范围。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Search Code | Relace Docs",
+      "url": "https://docs.relace.ai/api-reference/fast-agentic-search/search",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Exploiting parallel tool calls to make agentic search 4x faster（2025-12-08；$1/million input、$3/million output tokens）| Relace Blog",
+      "url": "https://www.relace.ai/blog/fast-agentic-search",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Fast Agentic Search Overview | Relace Docs",
+      "url": "https://docs.relace.ai/docs/fast-agentic-search/agent",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

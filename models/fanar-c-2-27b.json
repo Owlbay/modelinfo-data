@@ -1,0 +1,78 @@
+{
+  "id": "fanar-c-2-27b",
+  "object": "model",
+  "created": null,
+  "owned_by": "fanar",
+  "name": "Fanar-C-2-27B",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 32768,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "A 27B model built on Gemma 3 that reasons in Arabic and English, with optional thinking, a 32K context window and tool calling.",
+    "docs": "https://fanar.qa/en/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "fanar",
+      "model": "Fanar-C-2-27B",
+      "base_url": "https://api.fanar.qa",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": "enable_thinking"
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "基于 Gemma 3 构建的 27B 模型，可用阿拉伯语和英语推理，支持可选的思考、32K 上下文窗口和工具调用。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Fanar Models",
+      "url": "https://fanar.qa/en/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Fanar API OpenAPI specification",
+      "url": "https://api.fanar.qa/openapi.json",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "QCRI/Fanar-2-27B-Instruct | Hugging Face",
+      "url": "https://huggingface.co/QCRI/Fanar-2-27B-Instruct",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

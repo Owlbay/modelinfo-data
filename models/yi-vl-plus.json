@@ -1,0 +1,83 @@
+{
+  "id": "yi-vl-plus",
+  "object": "model",
+  "created": 1710374400,
+  "owned_by": "01-ai",
+  "name": "Yi-VL-Plus",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 4096,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 6,
+      "output": 6,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-03-14",
+    "knowledge_cutoff": null,
+    "description": "支持通用图片问答、图表理解、OCR、视觉推理，能处理高分辨率（1024*1024）的图像，能在复杂视觉任务上提供优秀性能，同时支持多种语言。\nyi-vl-plus 在 yi-vl-34b 的基础上：\n增强了中文能力。\n增强了对复杂图表、截图等的识别、提取、理解、推理和 OCR 能力。\n模型输入支持 1024*1024 分辨率，能更完整地看清尺寸更大、内容更丰富和更复杂的图片。例如，能精确地看清曲线波动、小数点和页眉页脚。\n另外，yi-vl-plus 仍具备 Yi 系列模型广受好评的语言、常识推理和指令跟随能力。",
+    "docs": "https://web.archive.org/web/20240413134807/https://platform.lingyiwanwu.com/docs",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "01-ai",
+      "model": "yi-vl-plus",
+      "base_url": "https://api.lingyiwanwu.com/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Supports general image question answering, chart understanding, OCR, and visual reasoning. It can process high-resolution (1024*1024) images and delivers excellent performance on complex visual tasks, while supporting multiple languages.\nBuilding on yi-vl-34b, yi-vl-plus:\nEnhances Chinese-language capabilities.\nEnhances recognition, extraction, understanding, reasoning, and OCR capabilities for complex charts, screenshots, and the like.\nModel input supports 1024*1024 resolution, so it can more completely see images that are larger, richer in content, and more complex. For example, it can precisely make out curve fluctuations, decimal points, and headers and footers.\nIn addition, yi-vl-plus still has the widely acclaimed language, commonsense reasoning, and instruction-following capabilities of the Yi model series."
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：零一万物大模型 API 文档（2024-04-13，原网址 https://platform.lingyiwanwu.com/docs）",
+      "url": "https://web.archive.org/web/20240413134807/https://platform.lingyiwanwu.com/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models endpoint | 零一万物 API（返回 Model service has been discontinued）",
+      "url": "https://api.lingyiwanwu.com/v1/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "yi-lightning",
+  "object": "model",
+  "created": 1729036800,
+  "owned_by": "01-ai",
+  "name": "Yi-Lightning",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 16384,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 0.99,
+      "output": 0.99,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-10-16",
+    "knowledge_cutoff": null,
+    "description": "最新高性能模型，保证高质量输出同时，推理速度大幅提升，会根据用户输入，智能路由到 DeepSeek-V3、Qwen3-30B-A3B、Yi-Lightning 等，提供更高性价比的服务。\n适用于实时交互，高复杂推理场景，极高的性价比能够为商业产品提供极好的产品支撑",
+    "docs": "https://platform.lingyiwanwu.com/docs",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "01-ai",
+      "model": "yi-lightning",
+      "base_url": "https://api.lingyiwanwu.com/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "The latest high-performance model. While ensuring high-quality output, its inference speed is greatly improved. Based on user input, it intelligently routes to DeepSeek-V3, Qwen3-30B-A3B, Yi-Lightning and others, providing a more cost-effective service.\nSuitable for real-time interaction and highly complex reasoning scenarios; its extremely high cost-effectiveness provides excellent product support for commercial products."
+    }
+  },
+  "sources": [
+    {
+      "title": "零一万物大模型开放平台 文档中心",
+      "url": "https://platform.lingyiwanwu.com/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "零一万物大模型开放平台 API Reference",
+      "url": "https://platform.lingyiwanwu.com/docs/api-reference",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：零一万物 Yi-Lightning 实现中国大模型发展里程碑（2025-04-29，原网址 https://www.lingyiwanwu.com/blog/yi-lightning-gpt-4o-2024-05-13）",
+      "url": "https://web.archive.org/web/20250429001656/https://www.lingyiwanwu.com/blog/yi-lightning-gpt-4o-2024-05-13",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：零一万物大模型开放平台 文档中心，含 4K 上下文 = 4096 tokens 的说明（2024-04-13，原网址 https://platform.lingyiwanwu.com/docs）",
+      "url": "https://web.archive.org/web/20240413134807/https://platform.lingyiwanwu.com/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models endpoint | 零一万物 API（返回 Model service has been discontinued）",
+      "url": "https://api.lingyiwanwu.com/v1/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

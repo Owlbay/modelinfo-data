@@ -1,0 +1,157 @@
+{
+  "id": "corti-s1-mini",
+  "object": "model",
+  "created": 1787184000,
+  "owned_by": "corti",
+  "name": "Corti S1 Mini",
+  "api": {
+    "types": [
+      "chat",
+      "messages",
+      "responses",
+      "completions"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 262144,
+    "input": 262144,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "medium",
+      "xhigh"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.5,
+      "output": 2,
+      "cache_read": 0.05,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-08-20",
+    "knowledge_cutoff": null,
+    "description": "corti-s1 and corti-s1-mini are products, not just relabeled models. Corti takes the strongest available open-weight models and turns them into production-grade AI through tuning, inference optimization, and continuous improvement.\nCurrent foundation: Qwen 3.8\nBuilt for: latency-sensitive generation, high-throughput workloads, OCR and image analysis",
+    "docs": "https://docs.corti.ai/models/models#corti-s1-mini-efficient-tier",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "corti",
+      "model": "corti-s1-mini",
+      "base_url": "https://ai.eu.corti.app",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "messages": "POST /anthropic/v1/messages",
+        "responses": "POST /v1/responses",
+        "completions": "POST /v1/completions"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "messages": null,
+        "responses": "reasoning.effort",
+        "completions": null
+      }
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "corti-s1 和 corti-s1-mini 是产品，而不只是换了标签的模型。Corti 选取现有最强的开放权重模型，通过调优、推理优化和持续改进，把它们变成生产级 AI。\n当前底座：Qwen 3.8\n适用于：对延迟敏感的生成、高吞吐工作负载、OCR 与图像分析"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models — Corti API Documentation（价格表数值为 API 模型列表与官网价格页的两倍，未采用）",
+      "url": "https://docs.corti.ai/models/models#corti-s1-mini-efficient-tier",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GET /v1/models — Corti Models API（公开模型列表，EU：max_input_tokens、capabilities、effort.levels、cost）",
+      "url": "https://ai.eu.corti.app/v1/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Corti Models — S1 and open-weight LLMs（价格表，含 -instant 与 embedding）",
+      "url": "https://corti.ai/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing — Corti（Corti Models 价格）",
+      "url": "https://corti.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Corti S1 Mini benchmarks — Corti（价格与上下文窗口）",
+      "url": "https://corti.ai/benchmarks/corti-s1-mini",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Corti Models release notes（2026-08-20 General Availability；底座升级记录）",
+      "url": "https://docs.corti.ai/release-notes/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Regions — Corti API Documentation（EU / US base URL；US 由 Azure 托管的 OpenAI 模型提供）",
+      "url": "https://docs.corti.ai/models/regions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "List available models — Corti API Reference（模型 ID、-instant 不产生推理、推理强度）",
+      "url": "https://docs.corti.ai/api-reference/corti-models/models/list-available-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create chat completion — Corti API Reference（tools、response_format、stream、reasoning_effort）",
+      "url": "https://docs.corti.ai/api-reference/corti-models/chat/create-chat-completion",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create response — Corti API Reference",
+      "url": "https://docs.corti.ai/api-reference/corti-models/responses/create-response",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create message (Anthropic) — Corti API Reference",
+      "url": "https://docs.corti.ai/api-reference/corti-models/anthropic/create-message-anthropic",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create completion — Corti API Reference",
+      "url": "https://docs.corti.ai/api-reference/corti-models/completions/create-completion",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Replace your LLM provider — Corti API Documentation（OpenAI SDK 用法、图像输入）",
+      "url": "https://docs.corti.ai/models/quickstart",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

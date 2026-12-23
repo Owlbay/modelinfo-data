@@ -1,0 +1,95 @@
+{
+  "id": "openthai2.0-legal",
+  "object": "model",
+  "created": 1784851200,
+  "owned_by": "iapp",
+  "name": "OpenThai 2.0 Legal",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 262144,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "THB",
+      "unit": "1M_tokens",
+      "input": 12.5,
+      "output": 25,
+      "cache_read": 12.5,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-07-24",
+    "knowledge_cutoff": null,
+    "description": "Chat completions on OpenThai 2.0 Legal: answers grounded in the 2,065 Thai laws of its retrieval index, returned with the sections they rest on and checked before they reach you; OpenAI-compatible.",
+    "docs": "https://iapp.co.th/en/docs/llm/openthai2p0-legal",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "iapp",
+      "model": "openthai2.0-legal",
+      "base_url": "https://api.iapp.co.th/v3/llm/openthai2p0-legal",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": "chat_template_kwargs.enable_thinking"
+    }
+  ],
+  "aliases": [
+    "openthai2.0-legal-thaillm-nemotron-3-nano-30b-a3b"
+  ],
+  "translations": {
+    "zh": {
+      "description": "在 OpenThai 2.0 Legal 上进行对话补全：回答以其检索索引中的 2,065 部泰国法律为依据，连同所依据的条文一并返回，并在送达您之前经过检查；兼容 OpenAI。"
+    }
+  },
+  "sources": [
+    {
+      "title": "OpenThai 2.0 Legal | iApp Technology",
+      "url": "https://iapp.co.th/en/docs/llm/openthai2p0-legal",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenThai 2.0 Legal — Open-Weight Thai Legal LLM（Released 24 July 2026） | iApp Technology",
+      "url": "https://iapp.co.th/en/openmodels/openthai2p0-legal",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenThai 2.0 Legal — the Thai legal AI that knows the law by heart, and that you can run yourself | iApp Technology",
+      "url": "https://iapp.co.th/en/blog/openthai2p0-legal-launch",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing（官方按积分 IC 计价，页面同时列出泰铢价，基准价 1 IC = 1.25 THB；每百万 Token 输入 12.50、输出 25.00 THB） | iApp Technology",
+      "url": "https://iapp.co.th/en/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

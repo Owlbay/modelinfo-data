@@ -1,0 +1,98 @@
+{
+  "id": "celeris-1.1-decision",
+  "object": "model",
+  "created": 1793836800,
+  "owned_by": "celeris",
+  "name": "Celeris-1.1 Decision",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": [
+      "openai",
+      "typesafe-sdk"
+    ]
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text",
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.004,
+      "output": 0,
+      "cache_read": 0.004,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-05",
+    "knowledge_cutoff": null,
+    "description": "Probabilistic decisions over structured outcomes.\nProvide text, structured data, or images, define the questions to evaluate, and receive structured answers that can be thresholded, ranked, or routed on directly.\nA decision model for bounded questions.\nceleris-1.1-decision evaluates questions about a supplied state. The state can contain text, structured JSON, images, or combinations of these inputs. Each request contains one or more named questions describing what should be evaluated.\nThe model returns structured answers with probabilities that can be consumed directly by application logic. Unlike an open-ended generation request, the possible form of each answer is defined before inference.",
+    "docs": "https://celeris.ai/decisions",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "celeris",
+      "model": "celeris-1.1-decision",
+      "base_url": "https://inference.celeris.ai/celeris-1-decision/v1",
+      "endpoints": {
+        "systemone": "POST /systemone"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "针对结构化结果的概率决策。\n提供文本、结构化数据或图像，定义要评估的问题，即可获得能直接用于设定阈值、排序或路由的结构化答案。\n面向有界问题的决策模型。\nceleris-1.1-decision 针对所提供的状态评估问题。状态可以包含文本、结构化 JSON、图像，或这些输入的组合。每个请求包含一个或多个命名问题，说明应评估的内容。\n该模型返回带概率的结构化答案，可由应用逻辑直接使用。与开放式生成请求不同，每个答案的可能形式在推理之前就已定义。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Celeris-1.1 Decision | Celeris",
+      "url": "https://celeris.ai/decisions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Celeris Docs",
+      "url": "https://docs.celeris.ai/models.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Decisions | Celeris Docs（/v1/systemone 与 /v1/decisions）",
+      "url": "https://docs.celeris.ai/decisions.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Celeris Docs",
+      "url": "https://docs.celeris.ai/pricing.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Celeris-1.1 Decision（2026-11-05）",
+      "url": "https://celeris.ai/celeris-1-1-decision",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

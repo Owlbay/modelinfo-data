@@ -1,0 +1,101 @@
+{
+  "id": "sarashina3-embedding",
+  "object": "model",
+  "created": 1782777600,
+  "owned_by": "sb-intuitions",
+  "name": "Sarashina3 embedding",
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 8000,
+    "input": 8000,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "JPY",
+      "unit": "1M_tokens",
+      "input": 0,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-06-30",
+    "knowledge_cutoff": null,
+    "description": "テキストを入力とし、その意味を高次元な数値ベクトル（1536次元）に変換するモデルです。RAG（検索拡張生成）システムや情報検索パイプラインにおける初期の高速候補抽出に適しています。\n7つの Task Type 最適化: RETRIEVAL_DOCUMENT, RETRIEVAL_QUERY, QUESTION_ANSWERING, FACT_VERIFICATION, SEMANTIC_SIMILARITY, CLASSIFICATION, CLUSTERING から最適なタイプを選択できます。\n高効率な次元削減: 次元数を 256 次元まで削減した場合でも高いベンチマークスコア（JMTEB: 75.72）を維持し、インデックスサイズと検索コストを大幅に抑えられます。",
+    "docs": "https://docs.sarashina.ai/models#sarashina3-embedding",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "sb-intuitions",
+      "model": "sarashina3-embedding",
+      "base_url": "https://api.sarashina.ai",
+      "endpoints": {
+        "embeddings": "POST /v1/embeddings"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "以文本为输入，将其含义转换为高维数值向量（1536 维）的模型。适合用于 RAG（检索增强生成）系统和信息检索流水线初期的高速候选抽取。\n针对 7 种 Task Type 优化：可从 RETRIEVAL_DOCUMENT, RETRIEVAL_QUERY, QUESTION_ANSWERING, FACT_VERIFICATION, SEMANTIC_SIMILARITY, CLASSIFICATION, CLUSTERING 中选择最合适的类型。\n高效的降维：即使将维度削减至 256 维，仍能保持较高的基准分数（JMTEB: 75.72），可大幅降低索引大小和检索成本。"
+    },
+    "en": {
+      "description": "A model that takes text as input and converts its meaning into a high-dimensional numeric vector (1536 dimensions). It is suited to fast initial candidate extraction in RAG (retrieval-augmented generation) systems and information retrieval pipelines.\nOptimized for 7 task types: You can choose the most suitable type from RETRIEVAL_DOCUMENT, RETRIEVAL_QUERY, QUESTION_ANSWERING, FACT_VERIFICATION, SEMANTIC_SIMILARITY, CLASSIFICATION, CLUSTERING.\nHighly efficient dimensionality reduction: Even when reduced to 256 dimensions, it maintains a high benchmark score (JMTEB: 75.72), greatly reducing index size and search cost."
+    }
+  },
+  "sources": [
+    {
+      "title": "Sarashina3 embedding · モデル一覧 – Sarashina API Docs",
+      "url": "https://docs.sarashina.ai/models#sarashina3-embedding",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Sarashina API Docs（概要）",
+      "url": "https://docs.sarashina.ai/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Embeddings API – Sarashina API Docs",
+      "url": "https://docs.sarashina.ai/api-reference/embeddings",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ソフトバンクのクラウドサービス「Cloud PF Type A」で国産生成AIの最新モデル「Sarashina3 シリーズ」を提供開始（2026.6.30，首发日期）",
+      "url": "https://www.sbintuitions.co.jp/news/press/20260630_01/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "国産生成AI「Sarashina」を利用できる「Sarashinaサービス」の無償ベータ版を提供開始（2026.10.13，利用料金 無料）",
+      "url": "https://www.sbintuitions.co.jp/news/press/20261013_01/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Sarashina｜日本語に強い国産AI（全 9 个 API 模型处于免费 beta「無償ベータ版」，正文由前端渲染）",
+      "url": "https://sarashina.ai/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "relace-apply-3",
+  "object": "model",
+  "created": null,
+  "owned_by": "relace",
+  "name": "Relace Apply 3",
+  "api": {
+    "types": [
+      "chat",
+      "generate"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.8,
+      "output": 1.2,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Merge code snippets from an LLM into your existing codebase.\n\nRelace Apply runs at over 10,000 tok/s, making complicated code merges feel instantaneous.",
+    "docs": "https://docs.relace.ai/api-reference/instant-apply/apply",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "relace",
+      "model": "relace-apply-3",
+      "base_url": "https://models.relace.ai",
+      "endpoints": {
+        "chat": "POST /v1/apply/chat/completions",
+        "generate": "POST /v1/code/apply"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "将 LLM 生成的代码片段合并到你现有的代码库中。\n\nRelace Apply 的运行速度超过 10,000 tok/s，让复杂的代码合并感觉瞬间完成。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Apply Code | Relace Docs（Max Input 128k tokens、Max Output 128k tokens，未给出精确值）",
+      "url": "https://docs.relace.ai/api-reference/instant-apply/apply",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "A Year of Fast Apply — The Path to 10k Tokens per Second（介绍 Relace Apply 3；博文日期 2025-10-29 晚于文档已列出该模型的日期，不作发布日）| Relace Blog",
+      "url": "https://www.relace.ai/blog/relace-apply-3",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Errors | Relace Docs（/v1/apply/chat/completions 路径）",
+      "url": "https://docs.relace.ai/api-reference/errors",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Relace Pricing（2026-07-19，原网址 https://relace.ai/pricing；relace-apply-3 输入 $0.80、输出 $1.20，现行价格页已不列）",
+      "url": "https://web.archive.org/web/20260719041516/https://relace.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "fanar-aura-stt-lf-1",
+  "object": "model",
+  "created": null,
+  "owned_by": "fanar",
+  "name": "Fanar-Aura-STT-LF-1",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Long-form Arabic and English transcription of meetings, lectures and podcasts, with optional speaker separation. Being replaced by Fanar-3.0-Aura-Transcribe.",
+    "docs": "https://fanar.qa/en/models",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "fanar-3.0-aura-transcribe"
+      ],
+      "source": "https://fanar.qa/en/models"
+    }
+  },
+  "providers": [
+    {
+      "id": "fanar",
+      "model": "Fanar-Aura-STT-LF-1",
+      "base_url": "https://api.fanar.qa",
+      "endpoints": {
+        "audio": "POST /v1/audio/transcriptions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "对会议、讲座和播客进行阿拉伯语与英语长音频转写，可选说话人分离。正由 Fanar-3.0-Aura-Transcribe 取代。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Fanar Models",
+      "url": "https://fanar.qa/en/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Fanar API OpenAPI specification",
+      "url": "https://api.fanar.qa/openapi.json",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

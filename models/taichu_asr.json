@@ -1,0 +1,85 @@
+{
+  "id": "taichu_asr",
+  "object": "model",
+  "created": null,
+  "owned_by": "taichu",
+  "name": "Taichu-ASR",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "minute",
+      "input": 0.18,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "能够准确识别和理解人类语言，实时将语音转换为文本，支持多种场景下的语音输入和交互，如会议记录、语音搜索等。",
+    "docs": "https://docs.wair.ac.cn/intelligent/maas/use_model.html",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "taichu",
+      "model": "taichu_asr",
+      "base_url": "wss://platform.wair.ac.cn",
+      "endpoints": {
+        "realtime": "WS /maas/ws/taichu_asr"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Accurately recognizes and understands human language and converts speech to text in real time, supporting voice input and interaction in a variety of scenarios, such as meeting notes and voice search."
+    }
+  },
+  "sources": [
+    {
+      "title": "模型调用 | 紫东太初文档中心",
+      "url": "https://docs.wair.ac.cn/intelligent/maas/use_model.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型服务计费 | 紫东太初文档中心",
+      "url": "https://docs.wair.ac.cn/intelligent/maas/assessment/jiage.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "预置语音识别模型服务接口说明 | 紫东太初文档中心",
+      "url": "https://docs.wair.ac.cn/intelligent/maas/ASRIntro.html",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

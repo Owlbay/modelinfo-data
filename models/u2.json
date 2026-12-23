@@ -1,0 +1,131 @@
+{
+  "id": "u2",
+  "object": "model",
+  "created": 1780876800,
+  "owned_by": "unisound",
+  "name": "U2",
+  "api": {
+    "types": [
+      "chat",
+      "responses",
+      "messages"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 163840,
+    "input": null,
+    "output": 65536
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "none",
+      "minimal",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 1,
+      "output": 2,
+      "cache_read": 0.2,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-06-08",
+    "knowledge_cutoff": null,
+    "description": "U2 是云知声自研的原生智能体基座模型，采用 MoE 架构，总参数约 266B、激活参数约 10B。模型面向知识推理、指令遵循、Coding 与 Agent 等复杂任务，通过混合思考机制与 Agent-Harness 协同训练，兼顾模型能力、推理效率与复杂任务执行表现。",
+    "docs": "https://maas.unisound.com/models/u2",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "unisound",
+      "model": "u2",
+      "base_url": "https://maas-api.unisound.com",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "responses": "POST /v1/responses",
+        "messages": "POST /anthropic/v1/messages"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "responses": "reasoning.effort",
+        "messages": "output_config.effort"
+      }
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "U2 is a native agent foundation model developed in-house by Unisound. It uses an MoE architecture with about 266B total parameters and about 10B activated parameters. Built for complex tasks such as knowledge reasoning, instruction following, Coding, and Agent, it balances model capability, inference efficiency, and complex task execution through a hybrid thinking mechanism and Agent-Harness co-training."
+    }
+  },
+  "sources": [
+    {
+      "title": "U2 | 云知声 Token Hub 模型介绍",
+      "url": "https://maas.unisound.com/models/u2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型发布 | 云知声MaaS 文档中心（发布日期）",
+      "url": "https://maas.unisound.com/docs/release",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "U2 | 云知声模型广场（上下文 160K、最大输出 64K，即模型介绍页的 163K、65K）",
+      "url": "https://maas.unisound.com/model-hub/unisound-u2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型价格（按量计费）| 云知声MaaS 文档中心",
+      "url": "https://maas.unisound.com/docs/price/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI兼容-Chat | 云知声Maas平台 API 参考（可传模型、reasoning_effort 档位、流式）",
+      "url": "https://maas.unisound.com/docs/api/text/openai-compatible",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI兼容-Responses | 云知声Maas平台 API 参考",
+      "url": "https://maas.unisound.com/docs/api/text/responses-compatible",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Anthropic API兼容 | 云知声Maas平台 API 参考",
+      "url": "https://maas.unisound.com/docs/api/text/anthropic-compatible",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "文本生成 | 云知声MaaS 文档中心（base_url、OpenAI SDK 调用示例）",
+      "url": "https://maas.unisound.com/docs/guide/text/text-generation",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

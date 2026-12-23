@@ -1,0 +1,111 @@
+{
+  "id": "celeris-1",
+  "object": "model",
+  "created": null,
+  "owned_by": "celeris",
+  "name": "Celeris-1",
+  "api": {
+    "types": [
+      "chat",
+      "responses",
+      "completions"
+    ],
+    "sdk": [
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.2,
+      "output": 0.7,
+      "cache_read": 0.02,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "The fastest LLM on Earth.\nResponses up to 15x faster. Same API shape, same tasks, a fraction of the latency.\nA new architecture for language model inference.\nCurrent autoregressive models generate one token at a time. Every token depends on the one before it, making latency fundamentally sequential. Celeris is a new inference architecture for language models, built on diffusion, that achieves latency and quality previous diffusion systems could not.\nThe result is an OpenAI-compatible API that delivers responses in milliseconds.",
+    "docs": "https://celeris.ai/celeris-1",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "celeris",
+      "model": "celeris-1",
+      "base_url": "https://inference.celeris.ai/celeris-1/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /responses",
+        "completions": "POST /completions"
+      },
+      "reasoning_param": "chat_template_kwargs.enable_thinking"
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "地球上最快的 LLM。\n响应速度最高快 15 倍。相同的 API 形式，相同的任务，延迟只有几分之一。\n一种用于语言模型推理的新架构。\n当前的自回归模型一次生成一个 token。每个 token 都依赖于前一个 token，使延迟从根本上成为顺序性的。Celeris 是一种基于扩散构建的语言模型新推理架构，实现了以往扩散系统无法达到的延迟与质量。\n其成果是一个兼容 OpenAI、在数毫秒内返回响应的 API。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Celeris-1 | The fastest LLM on Earth",
+      "url": "https://celeris.ai/celeris-1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Celeris Docs",
+      "url": "https://docs.celeris.ai/models.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Making requests | Celeris Docs",
+      "url": "https://docs.celeris.ai/making-requests.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image input | Celeris Docs",
+      "url": "https://docs.celeris.ai/images.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API reference | Celeris Docs",
+      "url": "https://docs.celeris.ai/api-reference.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Celeris Docs",
+      "url": "https://docs.celeris.ai/pricing.md",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

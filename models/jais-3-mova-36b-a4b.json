@@ -1,0 +1,110 @@
+{
+  "id": "jais-3-mova-36b-a4b",
+  "object": "model",
+  "created": null,
+  "owned_by": "ifm",
+  "name": "Jais-3-MoVA-36B-A4B",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 524288,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "high"
+    ]
+  },
+  "prices": [],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Jais 3 is built to act, not just chat. Jais 3 is trained to work as an agent: it plans multi-step tasks, calls tools, edits Arabic documents and searches the web, while talking to the user in Arabic. Jais 3 is built on the K2 Horizon architecture and ships in the same six sizes.",
+    "docs": "https://docs.ifm.ai/jais-3/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "ifm",
+      "model": "IFM/Jais-3-MoVA-36B-A4B",
+      "base_url": "https://api.ifm.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": "reasoning_effort"
+    }
+  ],
+  "aliases": [
+    "IFM/Jais-3-MoVA-36B-A4B"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Jais 3 为行动而生，而不只是聊天。Jais 3 被训练为智能体：它规划多步任务、调用工具、编辑阿拉伯语文档并搜索网络，同时用阿拉伯语与用户交谈。Jais 3 基于 K2 Horizon 架构构建，提供同样的六种规格。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Jais 3 — IFM Documentation",
+      "url": "https://docs.ifm.ai/jais-3/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model overview — IFM Documentation（上下文、托管 API 可用性）",
+      "url": "https://docs.ifm.ai/model-catalog/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Reasoning — IFM Documentation",
+      "url": "https://docs.ifm.ai/reasoning/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat completions API — IFM Documentation",
+      "url": "https://docs.ifm.ai/chat-completions/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Custom function calling — IFM Documentation",
+      "url": "https://docs.ifm.ai/custom-function-calling/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Streaming — IFM Documentation",
+      "url": "https://docs.ifm.ai/streaming/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Structured output — IFM Documentation",
+      "url": "https://docs.ifm.ai/structured-output/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "IFM/Jais-3-MoVA-36B-A4B config.json — Hugging Face（max_position_embeddings 524288）",
+      "url": "https://huggingface.co/IFM/Jais-3-MoVA-36B-A4B/blob/main/config.json",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

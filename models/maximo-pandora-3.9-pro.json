@@ -1,0 +1,207 @@
+{
+  "id": "maximo-pandora-3.9-pro",
+  "object": "model",
+  "created": 1794960000,
+  "owned_by": "maximo",
+  "name": "Maximo Pandora 3.9 Pro",
+  "api": {
+    "types": [
+      "chat",
+      "responses"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 1000000,
+    "input": null,
+    "output": 128000
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 2,
+      "output": 10,
+      "cache_read": 0.3,
+      "cache_write": 2
+    }
+  ],
+  "price_details": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "amount": 2,
+      "charge": "input",
+      "dimensions": {
+        "max_input_tokens": 226000
+      },
+      "service_tier": "standard",
+      "billing_granularity": "token"
+    },
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "amount": 10,
+      "charge": "output",
+      "dimensions": {
+        "max_input_tokens": 226000
+      },
+      "service_tier": "standard",
+      "billing_granularity": "token"
+    },
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "amount": 0.3,
+      "charge": "cache_read",
+      "dimensions": {
+        "max_input_tokens": 226000
+      },
+      "service_tier": "standard",
+      "billing_granularity": "token"
+    },
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "amount": 2,
+      "charge": "cache_write",
+      "dimensions": {
+        "max_input_tokens": 226000
+      },
+      "service_tier": "standard",
+      "billing_granularity": "token"
+    },
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "amount": 3,
+      "charge": "input",
+      "condition": "long_context",
+      "dimensions": {
+        "min_input_tokens": 226001
+      },
+      "service_tier": "standard",
+      "billing_granularity": "token"
+    },
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "amount": 15,
+      "charge": "output",
+      "condition": "long_context",
+      "dimensions": {
+        "min_input_tokens": 226001
+      },
+      "service_tier": "standard",
+      "billing_granularity": "token"
+    },
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "amount": 0.3,
+      "charge": "cache_read",
+      "condition": "long_context",
+      "dimensions": {
+        "min_input_tokens": 226001
+      },
+      "service_tier": "standard",
+      "billing_granularity": "token"
+    },
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "amount": 3,
+      "charge": "cache_write",
+      "condition": "long_context",
+      "dimensions": {
+        "min_input_tokens": 226001
+      },
+      "service_tier": "standard",
+      "billing_granularity": "token"
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-18",
+    "knowledge_cutoff": null,
+    "description": "Maximo Pandora 3.9 Pro is our latest flagship and the top of the Pandora lineup, built to rival frontier models like Fable 5.1 and GPT 6 Astra. It is exceptionally strong in motion design, 3D modeling, frontend engineering, research across any field of science or finance, and professional work in general. It supports the complete Low, Medium, High, XHigh, and Max reasoning range with a 1M-token context window and input caching. Pricing is $2.00/M input and $10.00/M output up to 226K input tokens, then $3.00/M input and $15.00/M output above 226K. Cached input is $0.30/M at both tiers.",
+    "docs": "https://maximoai.co/platform/models/maximo-pandora-3.9-pro",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "maximo",
+      "model": "maximo-pandora-3.9-pro",
+      "base_url": "https://api.maximoai.co",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "responses": "POST /v1/responses"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "responses": null
+      }
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Maximo Pandora 3.9 Pro 是我们最新的旗舰模型，位居 Pandora 系列之首，旨在与 Fable 5.1 和 GPT 6 Astra 等前沿模型一较高下。它在动态设计、3D 建模、前端工程、科学或金融任何领域的研究以及一般专业工作方面表现格外出色。它支持完整的 Low、Medium、High、XHigh 和 Max 推理档位，具备 1M Token 上下文窗口和输入缓存。输入不超过 226K Token 时，价格为每百万输入 Token $2.00、每百万输出 Token $10.00；超过 226K 后为每百万输入 Token $3.00、每百万输出 Token $15.00。两档的缓存输入均为每百万 Token $0.30。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Maximo Pandora 3.9 Pro (maximo-pandora-3.9-pro) Pricing & Specs（简介、价格、规格、端点）| Maximo AI API Platform",
+      "url": "https://maximoai.co/platform/models/maximo-pandora-3.9-pro",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models & Token Pricing | Maximo AI API Platform（价格、上下文、最大输出；缓存写入按输入价计费）",
+      "url": "https://maximoai.co/platform/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Documentation & Developer Reference (v1)（端点、流式、工具调用、JSON 输出、提示缓存、reasoning_effort、OpenAI SDK）| Maximo AI API Platform",
+      "url": "https://maximoai.co/platform/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Maximo AI 官方模型接口 GET /v1/models（精确上下文与最大输出 Token 数、推理强度取值、输入模态）",
+      "url": "https://api.maximoai.co/v1/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Maximo Pandora 3.9 Pro（2026-11-18 发布；标准价与 226K 以上分档价）| Maximo AI News",
+      "url": "https://maximoai.co/news/introducing-maximo-pandora-3-9-pro",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

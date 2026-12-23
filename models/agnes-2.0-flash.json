@@ -1,0 +1,167 @@
+{
+  "id": "agnes-2.0-flash",
+  "object": "model",
+  "created": null,
+  "owned_by": "agnes",
+  "name": "Agnes 2.0 Flash",
+  "api": {
+    "types": [
+      "chat",
+      "messages",
+      "responses"
+    ],
+    "sdk": [
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 524288,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.03,
+      "output": 0.15,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 0.2,
+      "output": 1,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "deprecated",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Agnes 2.0 Flash is optimized for fast, reliable, and cost-effective language generation, agent task execution, tool orchestration, and image understanding.\nThe model performs strongly on the Claw-Eval benchmark. It ranks No. 9 on the general leaderboard with a Pass^3 score of 60.9%, demonstrating strong autonomous agent capabilities.",
+    "docs": "https://agnes-ai.com/en/docs/agnes-20-flash",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "agnes-2.5-flash"
+      ],
+      "source": "https://agnes-ai.com/en/docs/agnes-20-flash"
+    }
+  },
+  "providers": [
+    {
+      "id": "agnes",
+      "model": "agnes-2.0-flash",
+      "base_url": "https://apihub.agnes-ai.com/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "messages": "POST /messages",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": "chat_template_kwargs.enable_thinking",
+      "reasoning_params": {
+        "chat": "chat_template_kwargs.enable_thinking",
+        "messages": "thinking"
+      }
+    },
+    {
+      "id": "agnes",
+      "model": "agnes-2.0-flash",
+      "base_url": "https://api.agnes-ai.cn/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "messages": "POST /messages",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": "chat_template_kwargs.enable_thinking",
+      "reasoning_params": {
+        "chat": "chat_template_kwargs.enable_thinking",
+        "messages": "thinking"
+      },
+      "prices": [
+        {
+          "currency": "CNY",
+          "unit": "1M_tokens",
+          "input": 0.2,
+          "output": 1,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Agnes 2.0 Flash 针对快速、可靠、高性价比的语言生成、智能体任务执行、工具编排和图像理解进行了优化。\n该模型在 Claw-Eval 基准测试中表现出色，以 60.9% 的 Pass^3 得分在通用排行榜上排名第 9，展现了强大的自主智能体能力。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Agnes 2.0 Flash (Deprecated)（含历史标准价 $0.03 / $0.15） | Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/agnes-20-flash",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Agnes 2.0 Flash（已废弃）（含历史原价 ¥0.20 / ¥1.00）（中国站）| Agnes-Ai 文档",
+      "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/agnes-20-flash",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Overview（OpenAI 兼容，修改 Base URL、API Key 与模型名即可接入）| Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Opencode Integration Guide（配置使用 @ai-sdk/openai-compatible）| Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/cid7",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FAQs（国际站 Base URL https://apihub.agnes-ai.com/v1 与各端点路径）| Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/faqs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "常见问题（中国站 Base URL https://api.agnes-ai.cn/v1）| Agnes-Ai 文档",
+      "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/faqs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Agnes 2.5 Pro Alpha（上下文写作 1M，K/M 换算依据）| Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/agnes-25-pro-alpha",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Agnes-AI/Agnes-2.5-Pro-Alpha 模型卡（同一模型写作 1,048,576 tokens，K/M 换算依据）| Hugging Face",
+      "url": "https://huggingface.co/Agnes-AI/Agnes-2.5-Pro-Alpha",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Agnes-AI/Agnes-2.5-Flash-Base 模型卡（64K 窗口 × 16 = 1,048,576 tokens，K = 1024 的换算依据）| Hugging Face",
+      "url": "https://huggingface.co/Agnes-AI/Agnes-2.5-Flash-Base",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

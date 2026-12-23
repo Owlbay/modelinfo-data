@@ -1,0 +1,86 @@
+{
+  "id": "k2-think-v2",
+  "object": "model",
+  "created": null,
+  "owned_by": "ifm",
+  "name": "K2 Think V2",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "K2 Think V2 is a 70 billion parameter open-weights general reasoning model with strong performance in competitive mathematical problem solving built on-top of K2-V2-Instruct, comprising a fully sovereign reasoning model.",
+    "docs": "https://docs.ifm.ai/k2-v2/",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-10-03",
+      "replacement": [
+        "k2-horizon-375b-a23b"
+      ],
+      "source": "https://docs.ifm.ai/deprecation/"
+    }
+  },
+  "providers": [
+    {
+      "id": "ifm",
+      "model": "MBZUAI-IFM/K2-Think-V2",
+      "base_url": "https://api.k2think.ai/v1",
+      "endpoints": {},
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "MBZUAI-IFM/K2-Think-V2"
+  ],
+  "translations": {
+    "zh": {
+      "description": "K2 Think V2 是一款 700 亿参数的开放权重通用推理模型，在竞赛数学解题方面表现强劲，构建于 K2-V2-Instruct 之上，是一个完全自主可控的推理模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "K2 V2 — IFM Documentation（K2-Think-V2：Reasoning、70B、128K；API 于 2026-10-03 下线）",
+      "url": "https://docs.ifm.ai/k2-v2/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deprecation — IFM Documentation（MBZUAI-IFM/K2-Think-V2 与 api.k2think.ai/v1 于 3 October 2026 停用）",
+      "url": "https://docs.ifm.ai/deprecation/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Migration to K2 Horizon — IFM Documentation",
+      "url": "https://docs.ifm.ai/migration/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "IFM/K2-Think-V2 model card — Hugging Face（简介；Context Length 131072）",
+      "url": "https://huggingface.co/IFM/K2-Think-V2",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

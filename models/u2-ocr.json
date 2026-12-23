@@ -1,0 +1,100 @@
+{
+  "id": "u2-ocr",
+  "object": "model",
+  "created": 1776729600,
+  "owned_by": "unisound",
+  "name": "U2-OCR",
+  "api": {
+    "types": [
+      "ocr"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 262144,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "document"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 1,
+      "output": 1,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-04-21",
+    "knowledge_cutoff": null,
+    "description": "U2-OCR 是文档解析与信息抽取模型，其解决的问题不止于字符识别，而是在此基础上判定页面各区域的内容类型、保留稳定的版面实例并恢复符合阅读习惯的顺序，把非结构化文档转换为下游可直接消费的 Markdown 正文与版面 JSON。模型同时承载文档分类、通用信息抽取与按 JSON Schema 定制的字段抽取，输入侧支持图像与 PDF，输出侧输出结构化文本与字段级结果。",
+    "docs": "https://maas.unisound.com/models/ocr",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "unisound",
+      "model": "u2-ocr",
+      "base_url": "https://maas-api.unisound.com",
+      "endpoints": {
+        "ocr": "POST /v1/files/parser/tasks"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "U2-OCR is a document parsing and information extraction model. The problem it solves goes beyond character recognition: on that basis it also determines the content type of each page region, preserves stable layout instances, and restores an order that matches reading habits, converting unstructured documents into Markdown body text and layout JSON that downstream systems can consume directly. The model also handles document classification, general information extraction, and customized field extraction by JSON Schema. It supports images and PDF as input, and outputs structured text and field-level results."
+    }
+  },
+  "sources": [
+    {
+      "title": "U2-OCR 文档解析 | 云知声 Token Hub 模型介绍",
+      "url": "https://maas.unisound.com/models/ocr",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型发布 | 云知声MaaS 文档中心（发布日期）",
+      "url": "https://maas.unisound.com/docs/release",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "U2-OCR | 云知声模型广场（上下文 256K）",
+      "url": "https://maas.unisound.com/model-hub/u2-ocr",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型价格（按量计费）| 云知声MaaS 文档中心",
+      "url": "https://maas.unisound.com/docs/price/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "创建异步文档解析任务 | 云知声Maas平台 API 参考",
+      "url": "https://maas.unisound.com/docs/api/ocr-parse/start",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "文档信息抽取与分类 | 云知声Maas平台 API 参考",
+      "url": "https://maas.unisound.com/docs/api/ocr-extract",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

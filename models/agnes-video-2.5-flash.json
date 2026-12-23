@@ -1,0 +1,134 @@
+{
+  "id": "agnes-video-2.5-flash",
+  "object": "model",
+  "created": null,
+  "owned_by": "agnes",
+  "name": "Agnes Video 2.5 Flash",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": null,
+      "output": 0.025,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "input": null,
+      "output": 0.15,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Integrate Agnes Video 2.5 Flash through an OpenAI Videos-compatible API for text-to-video, keyframe control, and image-reference generation.\nAgnes Video 2.5 Flash reuses the model capabilities and asynchronous task API of Agnes Video 2.5. Except for the Flash-specific limits documented on this page, request parameters, response fields, and retrieval behavior are the same as Agnes Video 2.5.",
+    "docs": "https://agnes-ai.com/en/docs/agnes-video-25-flash",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "agnes",
+      "model": "agnes-video-2.5-flash",
+      "base_url": "https://apihub.agnes-ai.com/v1",
+      "endpoints": {
+        "video": "POST /videos"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "agnes",
+      "model": "agnes-video-2.5-flash",
+      "base_url": "https://api.agnes-ai.cn/v1",
+      "endpoints": {
+        "video": "POST /videos"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "CNY",
+          "unit": "second",
+          "input": null,
+          "output": 0.15,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "通过兼容 OpenAI Videos 的 API 接入 Agnes Video 2.5 Flash，用于文生视频、关键帧控制和图像参考生成。\nAgnes Video 2.5 Flash 复用 Agnes Video 2.5 的模型能力和异步任务 API。除本页说明的 Flash 专属限制外，请求参数、响应字段和查询行为均与 Agnes Video 2.5 相同。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Agnes Video 2.5 Flash | Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/agnes-video-25-flash",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Agnes Video 2.5 Flash（中国站）| Agnes-Ai 文档",
+      "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/agnes-video-25-flash",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Pricing（取 List price：720P $0.025 / second；体验价 $0 未采用）| Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型定价（中国站，取刊例价：720P ¥0.15 / 秒；体验价 ¥0 未采用）| Agnes-Ai 文档",
+      "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Agnes Video 2.5（Python SDK Example：from openai import OpenAI，client.videos.create）| Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/agnes-video-25",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FAQs（国际站 Base URL https://apihub.agnes-ai.com/v1 与各端点路径）| Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/faqs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "常见问题（中国站 Base URL https://api.agnes-ai.cn/v1）| Agnes-Ai 文档",
+      "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/faqs",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

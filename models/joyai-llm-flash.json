@@ -1,0 +1,102 @@
+{
+  "id": "joyai-llm-flash",
+  "object": "model",
+  "created": 1771027200,
+  "owned_by": "jd",
+  "name": "JoyAI-LLM-Flash",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 0.75,
+      "output": 3,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-02-14",
+    "knowledge_cutoff": null,
+    "description": "京东集团探索研究院推出了JoyAI Flash模型。该模型基于混合专家系统（MoE）架构，同等参数规模下达到行业一梯队水平，在19个权威基准测试中表现优异",
+    "docs": "https://docs.jdcloud.com/cn/jdaip/model%20update%20announcement",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "jd",
+      "model": "JoyAI-LLM-Flash",
+      "base_url": "https://modelservice.jdcloud.com",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "JoyAI-Flash"
+  ],
+  "translations": {
+    "en": {
+      "description": "The JD Explore Academy of JD.com has launched the JoyAI Flash model. Built on a Mixture-of-Experts (MoE) architecture, it reaches the industry's top tier among models of the same parameter scale and performs excellently across 19 authoritative benchmarks"
+    }
+  },
+  "sources": [
+    {
+      "title": "模型更新公告--JoyBuilder 模型开发平台2.0-帮助文档-京东云",
+      "url": "https://docs.jdcloud.com/cn/jdaip/model%20update%20announcement",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型服务价格及计费规则--JoyBuilder 模型开发平台2.0-帮助文档-京东云",
+      "url": "https://docs.jdcloud.com/cn/jdaip/maas-billing-rules",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "对话（Chat）API--JoyBuilder 模型开发平台2.0-帮助文档-京东云",
+      "url": "https://docs.jdcloud.com/cn/jdaip/chat",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "jdopensource/JoyAI-LLM-Flash · Hugging Face",
+      "url": "https://huggingface.co/jdopensource/JoyAI-LLM-Flash",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "jdopensource/JoyAI-LLM-Flash config.json · Hugging Face",
+      "url": "https://huggingface.co/jdopensource/JoyAI-LLM-Flash/raw/main/config.json",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

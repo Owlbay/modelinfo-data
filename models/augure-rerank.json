@@ -1,0 +1,88 @@
+{
+  "id": "augure-rerank",
+  "object": "model",
+  "created": 1797292800,
+  "owned_by": "augure",
+  "name": "Augure Rerank",
+  "api": {
+    "types": [
+      "rerank"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CAD",
+      "unit": "request",
+      "input": 0.002,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-15",
+    "knowledge_cutoff": null,
+    "description": "Rank the passages you found by relevance to the question. Bilingual FR/EN semantic reranker (Cohere/Jina compatible) for RAG through POST /v1/rerank. Up to 100 documents per search (512,000 total chars). Served in Calgary, never outside Canada.",
+    "docs": "https://augureai.ca/docs/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "augure",
+      "model": "augure-rerank",
+      "base_url": "https://api.augureai.ca/v1",
+      "endpoints": {
+        "rerank": "POST /rerank"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "按与问题的相关性对找到的段落排序。法语/英语双语语义重排模型（兼容 Cohere/Jina），通过 POST /v1/rerank 用于 RAG。每次搜索最多 100 个文档（总计 512,000 个字符）。在卡尔加里提供服务，绝不离开加拿大。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models and lifecycle | Augure Docs",
+      "url": "https://augureai.ca/docs/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Augure API reference | Augure Docs",
+      "url": "https://augureai.ca/docs/api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Developer API（含价格） | Augure",
+      "url": "https://augureai.ca/developers",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Augure Docs",
+      "url": "https://augureai.ca/docs/changelog",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

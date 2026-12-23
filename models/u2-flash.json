@@ -1,0 +1,143 @@
+{
+  "id": "u2-flash",
+  "object": "model",
+  "created": 1789430400,
+  "owned_by": "unisound",
+  "name": "U2-Flash",
+  "api": {
+    "types": [
+      "chat",
+      "responses",
+      "messages"
+    ],
+    "sdk": [
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 1048576,
+    "input": 1048576,
+    "output": 262144
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "none",
+      "minimal",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 1,
+      "output": 2,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-09-15",
+    "knowledge_cutoff": null,
+    "description": "U2-Flash-1118 是面向复杂编程、Agent 自动执行与多模态理解全面升级的高性能模型。总参数规模超过 266B，原生多模态，支持图片理解，支持 1M 长上下文。具备强大的复杂推理、代码生成与任务执行能力，可胜任复杂工程开发、跨文件代码修改、超长文本理解及多步骤 Agent 工作流。",
+    "docs": "https://maas.unisound.com/models/u2-flash",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "unisound",
+      "model": "u2-flash",
+      "base_url": "https://maas-api.unisound.com",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "responses": "POST /v1/responses",
+        "messages": "POST /anthropic/v1/messages"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "responses": "reasoning.effort",
+        "messages": "output_config.effort"
+      }
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "U2-Flash-1118 is a high-performance model comprehensively upgraded for complex coding, automated Agent execution, and multimodal understanding. It has over 266B total parameters, is natively multimodal, supports image understanding, and supports a 1M long context. With strong complex reasoning, code generation, and task execution capabilities, it can handle complex engineering development, cross-file code changes, ultra-long text understanding, and multi-step Agent workflows."
+    }
+  },
+  "sources": [
+    {
+      "title": "U2-Flash-1118 | 云知声 Maas 模型介绍",
+      "url": "https://maas.unisound.com/models/u2-flash",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型发布 | 云知声MaaS 文档中心（发布日期）",
+      "url": "https://maas.unisound.com/docs/release",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "U2-Flash | 云知声模型广场（原价输入 1 元、输出 2 元/百万 tokens，限时 6 折；最大输入 1M、最大输出 256K）",
+      "url": "https://maas.unisound.com/model-hub/u2-flash",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型价格（按量计费）| 云知声MaaS 文档中心（所列为限时6折价；缓存命中原价未公布）",
+      "url": "https://maas.unisound.com/docs/price/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI兼容-Chat | 云知声Maas平台 API 参考（可传模型、reasoning_effort 档位、流式）",
+      "url": "https://maas.unisound.com/docs/api/text/openai-compatible",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI兼容-Responses | 云知声Maas平台 API 参考",
+      "url": "https://maas.unisound.com/docs/api/text/responses-compatible",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Anthropic API兼容 | 云知声Maas平台 API 参考",
+      "url": "https://maas.unisound.com/docs/api/text/anthropic-compatible",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "文本生成 | 云知声MaaS 文档中心（base_url、OpenAI SDK 调用示例）",
+      "url": "https://maas.unisound.com/docs/guide/text/text-generation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "获取模型列表（OpenAI API兼容）| 云知声Maas平台 API 参考（context_window 1048576、max_output 262144）",
+      "url": "https://maas.unisound.com/docs/api/models/openai-compatible",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenCode | 云知声MaaS 文档中心（@ai-sdk/openai-compatible 配置）",
+      "url": "https://maas.unisound.com/docs/toolAI/opencode",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

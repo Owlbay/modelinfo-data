@@ -1,0 +1,94 @@
+{
+  "id": "u2-ocr-med",
+  "object": "model",
+  "created": 1776729600,
+  "owned_by": "unisound",
+  "name": "U2-OCR-Med",
+  "api": {
+    "types": [
+      "ocr"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 262144,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 1,
+      "output": 1,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-04-21",
+    "knowledge_cutoff": null,
+    "description": "U2-OCR-Med是医疗垂直场景专用智能文档解析模型，集成医疗文书自动分类、结构化信息抽取一体化能力，可适配病历、检查报告、处方、收费单据等多类医疗文档。\n模型针对手写潦草、术语缩写、印章遮挡、复杂版式等场景具备高鲁棒识别性能，支持零样本泛化，在保障医疗级识别精度的同时高效支撑医疗文档数字化与业务智能化落地。",
+    "docs": "https://maas.unisound.com/models/ocr-med",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "unisound",
+      "model": "u2-ocr-med",
+      "base_url": "https://maas-api.unisound.com",
+      "endpoints": {
+        "ocr": "POST /v1/ocr/image/extract"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "U2-OCR-Med is an intelligent document parsing model dedicated to vertical healthcare scenarios. It integrates automatic classification of medical documents with structured information extraction, and adapts to many types of medical documents such as medical records, examination reports, prescriptions, and billing documents.\nThe model has highly robust recognition performance in scenarios such as illegible handwriting, terminology abbreviations, seal occlusion, and complex layouts, and supports zero-shot generalization. While ensuring medical-grade recognition accuracy, it efficiently supports the digitization of medical documents and the deployment of intelligent business applications."
+    }
+  },
+  "sources": [
+    {
+      "title": "U2-OCR-Med 信息抽取 | 云知声 Token Hub 模型介绍",
+      "url": "https://maas.unisound.com/models/ocr-med",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型发布 | 云知声MaaS 文档中心（发布日期）",
+      "url": "https://maas.unisound.com/docs/release",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "U2-OCR-Med | 云知声模型广场（上下文 256K）",
+      "url": "https://maas.unisound.com/model-hub/u2-ocr-med",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型价格（按量计费）| 云知声MaaS 文档中心",
+      "url": "https://maas.unisound.com/docs/price/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "文档信息抽取与分类 | 云知声Maas平台 API 参考",
+      "url": "https://maas.unisound.com/docs/api/ocr-extract",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

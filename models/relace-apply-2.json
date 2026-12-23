@@ -1,0 +1,101 @@
+{
+  "id": "relace-apply-2",
+  "object": "model",
+  "created": null,
+  "owned_by": "relace",
+  "name": "Relace Apply 2",
+  "api": {
+    "types": [
+      "chat",
+      "generate"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.8,
+      "output": 1.2,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://web.archive.org/web/20250926153303/https://docs.relace.ai/api-reference/instant-apply/apply",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "replacement": [
+        "relace-apply-3"
+      ],
+      "source": "https://docs.relace.ai/api-reference/instant-apply/apply"
+    }
+  },
+  "providers": [
+    {
+      "id": "relace",
+      "model": "relace-apply-2",
+      "base_url": "https://instantapply.endpoint.relace.run",
+      "endpoints": {
+        "chat": "POST /v1/apply/chat/completions",
+        "generate": "POST /v1/code/apply"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {},
+  "sources": [
+    {
+      "title": "存档：Apply Code | Relace Docs（2025-09-26，原网址 https://docs.relace.ai/api-reference/instant-apply/apply；model 可选值含 relace-apply-2）",
+      "url": "https://web.archive.org/web/20250926153303/https://docs.relace.ai/api-reference/instant-apply/apply",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Apply Code | Relace Docs（已弃用 relace-apply-3 之前的全部 apply 模型）",
+      "url": "https://docs.relace.ai/api-reference/instant-apply/apply",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Errors | Relace Docs（Unsupported model: 'relace-apply-2'）",
+      "url": "https://docs.relace.ai/api-reference/errors",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "A Year of Fast Apply — The Path to 10k Tokens per Second（Relace Apply 2 与 Relace Apply 3 对比）| Relace Blog",
+      "url": "https://www.relace.ai/blog/relace-apply-3",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Pricing | Relace（2025-10-08，原网址 https://www.relace.ai/pricing；Instant Apply 输入 $0.80、输出 $1.20）",
+      "url": "https://web.archive.org/web/20251008185814/https://www.relace.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "sarashina3.2-asr",
+  "object": "model",
+  "created": null,
+  "owned_by": "sb-intuitions",
+  "name": "Sarashina3.2 ASR",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "JPY",
+      "unit": "second",
+      "input": 0,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "日本語音声を入力として、テキストへ変換する音声認識（Automatic Speech Recognition）モデルです。文字起こし、議事録作成、音声入力の後段処理など、音声をテキストとして活用したい用途に適しています。\nキーワード指定: keywords パラメータに固有名詞や専門用語を指定すると、それらの語が認識結果に含まれやすくなります。biasing_threshold パラメータで、キーワードを認識結果に反映する際の信頼度の閾値を調整できます。\n多様な出力形式: json / text / verbose_json から、用途に応じたレスポンス形式を選択できます。verbose_json では、認識結果に加えて言語と音声の長さ duration（秒）も取得できます。\n入力音声: 16kHz・モノラル・16bit PCM の WAV ファイルを、0.1 秒以上 60 秒以下で指定できます。\n詳細は 音声認識（ASR）API リファレンス を参照してください。",
+    "docs": "https://docs.sarashina.ai/models#sarashina3-2-asr",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "sb-intuitions",
+      "model": "sarashina3.2-asr",
+      "base_url": "https://api.sarashina.ai",
+      "endpoints": {
+        "audio": "POST /v1/audio/transcriptions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "以日语语音为输入，将其转换为文本的语音识别（Automatic Speech Recognition）模型。适合转写、制作会议纪要、语音输入的后续处理等希望将语音作为文本加以利用的用途。\n关键词指定：在 keywords 参数中指定专有名词或专业术语后，这些词语会更容易出现在识别结果中。可通过 biasing_threshold 参数调整将关键词反映到识别结果时的置信度阈值。\n多样的输出格式：可根据用途从 json / text / verbose_json 中选择响应格式。使用 verbose_json 时，除识别结果外，还可获取语言和音频长度 duration（秒）。\n输入音频：可指定 16kHz、单声道、16bit PCM 的 WAV 文件，时长在 0.1 秒以上、60 秒以下。\n详情请参阅语音识别（ASR）API 参考。"
+    },
+    "en": {
+      "description": "An automatic speech recognition (ASR) model that takes Japanese speech as input and converts it to text. It is suited to uses where you want to work with speech as text, such as transcription, creating meeting minutes, and downstream processing of voice input.\nKeyword specification: When proper nouns or technical terms are specified in the keywords parameter, those words are more likely to be included in the recognition results. The biasing_threshold parameter lets you adjust the confidence threshold for reflecting keywords in the recognition results.\nVarious output formats: You can choose a response format from json / text / verbose_json to suit your use case. With verbose_json, you can also obtain the language and the audio length duration (seconds) in addition to the recognition results.\nInput audio: You can specify a 16kHz, mono, 16-bit PCM WAV file that is at least 0.1 seconds and at most 60 seconds long.\nFor details, see the Speech Recognition (ASR) API reference."
+    }
+  },
+  "sources": [
+    {
+      "title": "Sarashina3.2 ASR · モデル一覧 – Sarashina API Docs",
+      "url": "https://docs.sarashina.ai/models#sarashina3-2-asr",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Sarashina API Docs（概要）",
+      "url": "https://docs.sarashina.ai/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "音声認識（ASR）API – Sarashina API Docs",
+      "url": "https://docs.sarashina.ai/api-reference/speech-recognition",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Sarashina｜日本語に強い国産AI（全 9 个 API 模型处于免费 beta「無償ベータ版」，正文由前端渲染）",
+      "url": "https://sarashina.ai/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

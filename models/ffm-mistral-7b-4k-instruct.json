@@ -1,0 +1,128 @@
+{
+  "id": "ffm-mistral-7b-4k-instruct",
+  "object": "model",
+  "created": null,
+  "owned_by": "twcc",
+  "name": "FFM-Mistral-7B-4K",
+  "api": {
+    "types": [
+      "chat",
+      "completions",
+      "generate"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 4096,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "FFM-Mistral-7B 另提供 4K 的限制上下文長度版本，讓無需 32K 使用者可以有更符合成本效益的選擇。",
+    "docs": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/models/ffm-mistral-mixtral",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "source": "https://docs.twcloud.ai/docs/faqs/service-changes/202608-gpu-upgrade"
+    }
+  },
+  "providers": [
+    {
+      "id": "twcc",
+      "model": "ffm-mistral-7b-4k-instruct",
+      "base_url": "https://xxxxx.afs.twcc.ai/text-generation/api/v4/models",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "completions": "POST /completions",
+        "generate": "POST /conversation"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "FFM-Mistral-7B is also offered in a version with a restricted 4K context length, giving users who do not need 32K a more cost-effective choice."
+    }
+  },
+  "sources": [
+    {
+      "title": "FFM-Mistral-7B、FFM-Mistral-7B-4K、FFM-Mixtral-8x7B | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/models/ffm-mistral-mixtral",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "AFS 可用模型列表 | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/available-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FFM 系列模型特性與規格 | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/models/ffm-model-spec",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Conversation API 及參數說明 | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/api-and-parameters/conversation-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Compatible with Open AI | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/api-and-parameters/api-compatible-with-openai",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Tool Call (Function Call) | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/api-and-parameters/function-calling",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API 取得所需資訊及參數說明 | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/api-and-parameters/api-parameter-information",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "202608台智雲部分舊世代 GPU 資源型號服務升級與汰換公告 | TWAI",
+      "url": "https://docs.twcloud.ai/docs/faqs/service-changes/202608-gpu-upgrade",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "產品價目表 | TWAI（現行版，已無私有模式與本模型）",
+      "url": "https://docs.twcloud.ai/docs/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "產品價目表 | TWAI（2026-07-21 存档，仍列私有模式小時價，原网址 docs.twcloud.ai/docs/pricing）",
+      "url": "https://web.archive.org/web/20260721201737/https://docs.twcloud.ai/docs/pricing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "AFS ModelSpace - 台智雲",
+      "url": "https://www.twcloud.ai/ai-cloud/afs-model/afs-modelspace/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

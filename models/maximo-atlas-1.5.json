@@ -1,0 +1,118 @@
+{
+  "id": "maximo-atlas-1.5",
+  "object": "model",
+  "created": 1792281600,
+  "owned_by": "maximo",
+  "name": "Maximo Atlas 1.5",
+  "api": {
+    "types": [
+      "chat",
+      "responses"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 1000000,
+    "input": null,
+    "output": 128000
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.2,
+      "output": 1,
+      "cache_read": 0.03,
+      "cache_write": 0.2
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-18",
+    "knowledge_cutoff": null,
+    "description": "Maximo Atlas 1.5 supports agentic coding, reasoning, text and image input, and document uploads converted to text or images. It keeps Atlas's Low, Medium, High, XHigh, and Max reasoning controls, a 1M-token context window, and 128K max output. Pricing matches Atlas 1.4: $0.20/M input, $0.03/M cached input, and $1.00/M output.",
+    "docs": "https://maximoai.co/platform/models/maximo-atlas-1.5",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "maximo",
+      "model": "maximo-atlas-1.5",
+      "base_url": "https://api.maximoai.co",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "responses": "POST /v1/responses"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "responses": null
+      }
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Maximo Atlas 1.5 支持智能体编程、推理、文本与图像输入，以及转换为文本或图像的文档上传。它保留了 Atlas 的 Low、Medium、High、XHigh 和 Max 推理控制、1M Token 上下文窗口和 128K 最大输出。价格与 Atlas 1.4 相同：每百万输入 Token $0.20、每百万缓存输入 Token $0.03、每百万输出 Token $1.00。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Maximo Atlas 1.5 (maximo-atlas-1.5) Pricing & Specs（简介、价格、规格、端点）| Maximo AI API Platform",
+      "url": "https://maximoai.co/platform/models/maximo-atlas-1.5",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models & Token Pricing | Maximo AI API Platform（价格、上下文、最大输出；缓存写入按输入价计费）",
+      "url": "https://maximoai.co/platform/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Documentation & Developer Reference (v1)（端点、流式、工具调用、JSON 输出、提示缓存、reasoning_effort、OpenAI SDK）| Maximo AI API Platform",
+      "url": "https://maximoai.co/platform/docs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Maximo AI 官方模型接口 GET /v1/models（精确上下文与最大输出 Token 数、推理强度取值、输入模态）",
+      "url": "https://api.maximoai.co/v1/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Maximo Atlas 1.5（2026-10-18 发布；规格与价格）| Maximo AI News",
+      "url": "https://maximoai.co/news/introducing-maximo-atlas-1-5",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "How to use Maximo Atlas 1.5（接口地址、流式、推理强度）| Maximo AI News",
+      "url": "https://maximoai.co/news/how-to-use-maximo-atlas-1-5",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

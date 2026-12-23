@@ -1,0 +1,93 @@
+{
+  "id": "morph-reflex",
+  "object": "model",
+  "created": null,
+  "owned_by": "morph",
+  "name": "Reflex",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 65536,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.042,
+      "output": 0,
+      "cache_read": 0.002,
+      "cache_write": 0
+    }
+  ],
+  "features": [
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Get a decision from text, JSON, or an image. Send a state and a question; read the probabilities.\nReflex answers questions about text, JSON, and images with probabilities your code can act on. No output tokens or text parsing.",
+    "docs": "https://docs.morphllm.com/models/reflex",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "morph",
+      "model": "reflex",
+      "base_url": "https://api.morphllm.com",
+      "endpoints": {
+        "systemone": "POST /v1/systemone"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "d3-ultra"
+  ],
+  "translations": {
+    "zh": {
+      "description": "从文本、JSON 或图像中得到决策。发送一个状态和一个问题，读取概率。\nReflex 回答有关文本、JSON 和图像的问题，并给出你的代码可据以行动的概率。没有输出 token，也无需解析文本。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Reflex | Morph Docs",
+      "url": "https://docs.morphllm.com/models/reflex",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Reflex API（POST /v1/systemone；d3-ultra 为发布时名称，仍可用）| Morph Docs",
+      "url": "https://docs.morphllm.com/api-reference/endpoint/systemone",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Morph Pricing（官方 Markdown 版）",
+      "url": "https://www.morphllm.com/pricing.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Morph 官方实时模型清单（上下文 65,536；缓存写入标价为 0；API 文档指定的模型数据来源）",
+      "url": "https://www.morphllm.com/api/models/json?prices=list",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

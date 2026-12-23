@@ -1,0 +1,105 @@
+{
+  "id": "corti-s1-embedding",
+  "object": "model",
+  "created": 1787184000,
+  "owned_by": "corti",
+  "name": "Corti S1 Embedding",
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 16384,
+    "input": 16384,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.03,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-08-20",
+    "knowledge_cutoff": null,
+    "description": "corti-s1-embedding is Corti's dedicated embedding model. Instead of generating text, it converts text into a high-dimensional vector of numbers that represents the text's meaning. Texts with similar meaning produce nearby vectors, so you can compare and retrieve content by meaning (typically with cosine similarity) rather than by keyword matching.",
+    "docs": "https://docs.corti.ai/models/models#embeddings",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "corti",
+      "model": "corti-s1-embedding",
+      "base_url": "https://ai.eu.corti.app",
+      "endpoints": {
+        "embeddings": "POST /v1/embeddings"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "corti-s1-embedding 是 Corti 的专用嵌入模型。它不生成文本，而是把文本转换为代表其含义的高维数值向量。含义相近的文本会产生相近的向量，因此可以按含义（通常使用余弦相似度）而不是按关键词匹配来比较和检索内容。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Models — Corti API Documentation（Embeddings）",
+      "url": "https://docs.corti.ai/models/models#embeddings",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "GET /v1/models — Corti Models API（公开模型列表，EU：max_input_tokens、capabilities、effort.levels、cost）",
+      "url": "https://ai.eu.corti.app/v1/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Corti Models — S1 and open-weight LLMs（价格表，含 -instant 与 embedding）",
+      "url": "https://corti.ai/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing — Corti（Corti Models 价格）",
+      "url": "https://corti.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Corti Models release notes（2026-08-20 General Availability；底座升级记录）",
+      "url": "https://docs.corti.ai/release-notes/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Regions — Corti API Documentation（EU / US base URL；US 由 Azure 托管的 OpenAI 模型提供）",
+      "url": "https://docs.corti.ai/models/regions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Create embeddings — Corti API Reference",
+      "url": "https://docs.corti.ai/api-reference/corti-models/embeddings/create-embeddings",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "id": "gigachat-3-ultra",
+  "object": "model",
+  "created": 1784073600,
+  "owned_by": "sber",
+  "name": "GigaChat 3 Ultra",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "gigachat",
+      "langchain-gigachat",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 128000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "output": [
+      "text",
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-07-15",
+    "knowledge_cutoff": null,
+    "description": "GigaChat-3-Ultra — новая модель, доступная физическим лицам в рамках Freemium-режима.",
+    "docs": "https://developers.sber.ru/docs/ru/gigachat/models/gigachat-3-ultra",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "sber",
+      "model": "GigaChat-3-Ultra",
+      "base_url": "https://api.giga.chat/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "GigaChat-3-Ultra 是一款新模型，个人用户可在 Freemium 模式下使用。"
+    },
+    "en": {
+      "description": "GigaChat-3-Ultra is a new model available to individuals under the Freemium mode."
+    }
+  },
+  "sources": [
+    {
+      "title": "GigaChat 3 Ultra | Документация для разработчиков",
+      "url": "https://developers.sber.ru/docs/ru/gigachat/models/gigachat-3-ultra",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Обновления моделей | Документация для разработчиков",
+      "url": "https://developers.sber.ru/docs/ru/gigachat/models/updates",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Выбор модели для генерации | Документация для разработчиков",
+      "url": "https://developers.sber.ru/docs/ru/gigachat/guides/selecting-a-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Тарифы GigaChat API для физлиц | Документация для разработчиков",
+      "url": "https://developers.sber.ru/docs/ru/gigachat/tariffs/individual-tariffs",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Сгенерировать ответ (POST /v1/chat/completions) | Документация для разработчиков",
+      "url": "https://developers.sber.ru/docs/ru/gigachat/api/reference/rest/post-chat",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Работа с функциями | Документация для разработчиков",
+      "url": "https://developers.sber.ru/docs/ru/gigachat/guides/functions/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Генерация структурированных данных | Документация для разработчиков",
+      "url": "https://developers.sber.ru/docs/ru/gigachat/guides/structured-output",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Потоковая генерация токенов | Документация для разработчиков",
+      "url": "https://developers.sber.ru/docs/ru/gigachat/guides/response-token-streaming",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Подсчет токенов（缓存 Token 不计费） | Документация для разработчиков",
+      "url": "https://developers.sber.ru/docs/ru/gigachat/guides/counting-tokens",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Совместимость с OpenAI | Документация для разработчиков",
+      "url": "https://developers.sber.ru/docs/ru/gigachat/guides/compatible-openai",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

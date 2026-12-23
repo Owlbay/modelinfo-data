@@ -1,0 +1,122 @@
+{
+  "id": "llama3.3-ffm-70b-32k-chat",
+  "object": "model",
+  "created": null,
+  "owned_by": "twcc",
+  "name": "Llama3.3-FFM-70B-32K",
+  "api": {
+    "types": [
+      "chat",
+      "generate"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 32768,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "TWD",
+      "unit": "1M_tokens",
+      "input": 30,
+      "output": 30,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Llama3.3-FFM-70B-32K 是以 Meta-Llama 3.3 為基礎強化 Tool call 功能的大語言模型，繁中表現優異，且大幅提升 Tool call 功能的準確性，BFCL 測評由原生模型的 85.08% 準確性提升至 92.18%，Simple、Parallel tool call 皆有顯著提升。",
+    "docs": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/models/Llama3.3-FFM-70B-32K",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "twcc",
+      "model": "llama3.3-ffm-70b-32k-chat",
+      "base_url": "https://api-ams.twcloud.ai/api/models",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "generate": "POST /conversation"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Llama3.3-FFM-70B-32K is a large language model based on Meta-Llama 3.3 with enhanced tool call capability. It performs excellently in Traditional Chinese and greatly improves the accuracy of tool calls: accuracy on the BFCL evaluation rises from 85.08% for the native model to 92.18%, with significant improvement in both simple and parallel tool calls."
+    }
+  },
+  "sources": [
+    {
+      "title": "Llama3.3-FFM-70B-32K | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/models/Llama3.3-FFM-70B-32K",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "AFS 可用模型列表 | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/available-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FFM 系列模型特性與規格 | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/models/ffm-model-spec",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Conversation API 及參數說明 | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/api-and-parameters/conversation-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API Compatible with Open AI | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/api-and-parameters/api-compatible-with-openai",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Tool Call (Function Call) | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/api-and-parameters/function-calling",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Llama3.3-FFM - 台智雲",
+      "url": "https://www.twcloud.ai/ai-cloud/ffm/llama3-3/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API 取得所需資訊及參數說明 | TWAI",
+      "url": "https://docs.twcloud.ai/docs/user-guides/twcc/afs/api-and-parameters/api-parameter-information",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "產品價目表 | TWAI（新台幣，未稅，每千 Token × 1000）",
+      "url": "https://docs.twcloud.ai/docs/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

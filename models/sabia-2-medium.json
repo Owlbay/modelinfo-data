@@ -1,0 +1,114 @@
+{
+  "id": "sabia-2-medium",
+  "object": "model",
+  "created": 1710288000,
+  "owned_by": "maritaca",
+  "name": "Sabiá-2 Medium",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": [
+      "maritalk"
+    ]
+  },
+  "limits": {
+    "context": 8192,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 1,
+      "output": 3,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "BRL",
+      "unit": "1M_tokens",
+      "input": 5,
+      "output": 15,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-03-13",
+    "knowledge_cutoff": null,
+    "description": "Today we present Sabiá-2, our newest family of language models trained on Portuguese text, especially in the Brazilian domain.\nWe compared Sabiás with commercial and open-source LLMs in several Brazilian exams:\nAdmission to universities (USP, UNICAMP and Enem)\nHigher education (Enade 2022 and 2023),\nLaw (OAB),\nAccounting (CFCES)\nMedicine (Revalida and residency exams at USP and UNICAMP)\nPostgraduate degree in computer engineering (Poscomp)\nDue to specialization in Portuguese, we offer Sabiá-2 at a much more affordable cost.\nOur best model until now, the Sabiá-2 Medium, matches or exceeds the performance of GPT-4 in 23 of 64 exams and surpasses GPT-3.5 in 58 of 64 exams.",
+    "docs": "https://web.archive.org/web/20240425021409/https://www.maritaca.ai/en/sabia-2",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2024-10-01",
+      "replacement": [
+        "sabiazinho-4"
+      ],
+      "source": "https://docs.maritaca.ai/en/models"
+    }
+  },
+  "providers": [
+    {
+      "id": "maritaca",
+      "model": "sabia-2-medium",
+      "base_url": "https://chat.maritaca.ai/api",
+      "endpoints": {
+        "generate": "POST /chat/inference"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "sabia-2-medium-2024-03-13"
+  ],
+  "translations": {
+    "zh": {
+      "description": "今天我们推出 Sabiá-2，这是我们最新的语言模型系列，使用葡萄牙语文本训练，尤其侧重巴西领域。\n我们在多项巴西考试中将 Sabiá 系列与商业及开源大语言模型进行了比较：\n大学入学考试（USP、UNICAMP 和 Enem）\n高等教育（Enade 2022 和 2023）\n法律（OAB）\n会计（CFCES）\n医学（Revalida，以及 USP 和 UNICAMP 的住院医师考试）\n计算机工程研究生考试（Poscomp）\n得益于对葡萄牙语的专门化，我们以低得多的价格提供 Sabiá-2。\nSabiá-2 Medium 是我们迄今最好的模型，在 64 场考试中的 23 场达到或超过 GPT-4 的表现，并在 64 场中的 58 场超过 GPT-3.5。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Sabiá-2 | Maritaca-ai（2024-04-25 存档）",
+      "url": "https://web.archive.org/web/20240425021409/https://www.maritaca.ai/en/sabia-2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Maritaca AI（2024-09-11 存档，美元价格与上下文）",
+      "url": "https://web.archive.org/web/20240911141646/https://www.maritaca.ai/en",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Maritaca AI（2024-06-12 存档，雷亚尔价格与上下文）",
+      "url": "https://web.archive.org/web/20240612140334/https://www.maritaca.ai/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "maritalk API documentation（2024-03-15 存档）",
+      "url": "https://web.archive.org/web/20240315224134/https://maritaca-ai.github.io/maritalk-api/maritalk.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Maritaca API Documentation",
+      "url": "https://docs.maritaca.ai/en/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

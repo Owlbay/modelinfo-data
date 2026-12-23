@@ -1,0 +1,184 @@
+{
+  "id": "talos-1",
+  "object": "model",
+  "created": 1789430400,
+  "owned_by": "ablatic",
+  "name": "Talos-1",
+  "api": {
+    "types": [
+      "chat",
+      "messages",
+      "responses",
+      "batch"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "ablatic",
+      "anthropic",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 200000,
+    "input": null,
+    "output": 200000
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video",
+      "document"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "none",
+      "minimal",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "EUR",
+      "unit": "1M_tokens",
+      "input": 1,
+      "output": 4,
+      "cache_read": 0.1,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching",
+    "batch"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-09-15",
+    "knowledge_cutoff": null,
+    "description": "Talos-1 is our production model for agentic work in European companies: reading contracts, calling internal APIs, filling in forms, finishing a job inside the systems a company already runs. It is built and served inside the EU.",
+    "docs": "https://ablatic.ai/models/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "ablatic",
+      "model": "talos-preview",
+      "base_url": "https://api.ablatic.ai",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "messages": "POST /v1/messages",
+        "responses": "POST /v1/responses",
+        "batch": "POST /v1/messages/batches"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "messages": "thinking",
+        "responses": "reasoning.effort"
+      }
+    }
+  ],
+  "aliases": [
+    "talos",
+    "talos-preview"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Talos-1 是我们面向欧洲企业智能体工作的生产级模型：阅读合同、调用内部 API、填写表单，在企业已在运行的系统中完成工作。它在欧盟境内构建并提供服务。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Talos-1 | Ablatic",
+      "url": "https://ablatic.ai/models/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Talos-1: a production model for agentic work in European companies | Ablatic",
+      "url": "https://ablatic.ai/newsroom/talos-1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Ablatic Docs",
+      "url": "https://docs.ablatic.ai/get-started/models/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat Completions | Ablatic Docs",
+      "url": "https://docs.ablatic.ai/api-reference/chat-completions/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Messages | Ablatic Docs",
+      "url": "https://docs.ablatic.ai/api-reference/messages/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Responses | Ablatic Docs",
+      "url": "https://docs.ablatic.ai/api-reference/responses/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Prompt Caching | Ablatic Docs",
+      "url": "https://docs.ablatic.ai/api-reference/prompt-caching/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Vision | Ablatic Docs",
+      "url": "https://docs.ablatic.ai/capabilities/vision/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Files | Ablatic Docs",
+      "url": "https://docs.ablatic.ai/capabilities/files/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Function calling | Ablatic Docs",
+      "url": "https://docs.ablatic.ai/capabilities/function-calling/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Structured output | Ablatic Docs",
+      "url": "https://docs.ablatic.ai/capabilities/structured-output/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Message Batches | Ablatic Docs",
+      "url": "https://docs.ablatic.ai/capabilities/batch/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Anthropic Compatibility | Ablatic Docs",
+      "url": "https://docs.ablatic.ai/compatibility/anthropic/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Python SDK | Ablatic Docs",
+      "url": "https://docs.ablatic.ai/sdks/python/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Reasoning and thinking | Ablatic Docs",
+      "url": "https://docs.ablatic.ai/get-started/reasoning/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI Compatibility | Ablatic Docs",
+      "url": "https://docs.ablatic.ai/compatibility/openai/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

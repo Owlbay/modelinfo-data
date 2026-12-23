@@ -1,0 +1,128 @@
+{
+  "id": "u2-med",
+  "object": "model",
+  "created": 1784246400,
+  "owned_by": "unisound",
+  "name": "U2-Med",
+  "api": {
+    "types": [
+      "chat",
+      "responses",
+      "messages"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 262144,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "none",
+      "low",
+      "medium",
+      "high"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 8,
+      "output": 28,
+      "cache_read": 2,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-07-17",
+    "knowledge_cutoff": null,
+    "description": "U2-Med 是面向医疗、医保、医药三大领域的专业大模型，可理解病历、检查报告、处方单据、政策条款与医学文献等专业内容，具备医疗专业问答、临床推理、用药分析、病历处理、医保政策理解等能力，为医院、医保机构、医药企业等专业业务及健康咨询场景提供智能支持。",
+    "docs": "https://maas.unisound.com/models/insure-med",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "unisound",
+      "model": "u2-med",
+      "base_url": "https://maas-api.unisound.com",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "responses": "POST /v1/responses",
+        "messages": "POST /anthropic/v1/messages"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "responses": "reasoning.effort",
+        "messages": "output_config.effort"
+      }
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "U2-Med is a professional large model for the three domains of healthcare, medical insurance, and pharmaceuticals. It can understand professional content such as medical records, examination reports, prescriptions, policy clauses, and medical literature, and has capabilities including professional medical Q&A, clinical reasoning, medication analysis, medical record processing, and medical insurance policy understanding, providing intelligent support for professional work at hospitals, medical insurance institutions, and pharmaceutical companies as well as for health consultation scenarios."
+    }
+  },
+  "sources": [
+    {
+      "title": "U2-Med | 云知声 Token Hub 模型介绍",
+      "url": "https://maas.unisound.com/models/insure-med",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型发布 | 云知声MaaS 文档中心（发布日期）",
+      "url": "https://maas.unisound.com/docs/release",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "U2-Med | 云知声模型广场（上下文 262K）",
+      "url": "https://maas.unisound.com/model-hub/u2-med",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型价格（按量计费）| 云知声MaaS 文档中心",
+      "url": "https://maas.unisound.com/docs/price/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI兼容-Chat | 云知声Maas平台 API 参考（可传模型、reasoning_effort 档位、流式）",
+      "url": "https://maas.unisound.com/docs/api/text/openai-compatible",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI兼容-Responses | 云知声Maas平台 API 参考",
+      "url": "https://maas.unisound.com/docs/api/text/responses-compatible",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Anthropic API兼容 | 云知声Maas平台 API 参考",
+      "url": "https://maas.unisound.com/docs/api/text/anthropic-compatible",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "文本生成 | 云知声MaaS 文档中心（base_url、OpenAI SDK 调用示例）",
+      "url": "https://maas.unisound.com/docs/guide/text/text-generation",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "u2-decision",
+  "object": "model",
+  "created": 1790294400,
+  "owned_by": "unisound",
+  "name": "U2-Decision",
+  "api": {
+    "types": [
+      "systemone"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 131072,
+    "input": 131072,
+    "output": 8192
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-09-25",
+    "knowledge_cutoff": null,
+    "description": "U2-Decision是云知声正式上线并开源的企业级决策大模型（4B），定位于多模型、多 Agent、多工具协作中的决策层，围绕「任务交给谁、任务能否执行、任务沿什么路径完成」三个问题，提供智能模型路由、安全决策与工作流路由三项核心能力。它不生成自然语言，直接输出带概率与置信度的结构化判定（choice / probabilities / confidence），毫秒级返回、token 开销极小，接口兼容 Jev 生态，可无缝接入现有 Agent 与工作流。",
+    "docs": "https://maas.unisound.com/models/u2-decision",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "unisound",
+      "model": "u2-decision",
+      "base_url": "https://maas-api.unisound.com",
+      "endpoints": {
+        "systemone": "POST /v1/systemone"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "U2-Decision is an enterprise-grade decision model (4B) officially launched and open-sourced by Unisound. Positioned as the decision layer in multi-model, multi-Agent, and multi-tool collaboration, it addresses three questions—who a task should be handed to, whether the task can be executed, and which path it should take to completion—and provides three core capabilities: intelligent model routing, safety decisions, and workflow routing. It does not generate natural language; it directly outputs structured judgments with probabilities and confidence (choice / probabilities / confidence), returning in milliseconds with minimal token overhead. Its interface is compatible with the Jev ecosystem and integrates seamlessly into existing Agents and workflows."
+    }
+  },
+  "sources": [
+    {
+      "title": "U2-Decision | 云知声 MaaS 模型介绍",
+      "url": "https://maas.unisound.com/models/u2-decision",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型发布 | 云知声MaaS 文档中心（发布日期）",
+      "url": "https://maas.unisound.com/docs/release",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "U2-Decision | 云知声模型广场（最大输入、上下文 128K，最大输出 8K）",
+      "url": "https://maas.unisound.com/model-hub/u2-decision",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型价格（按量计费）| 云知声MaaS 文档中心（限时免费，原价未公布）",
+      "url": "https://maas.unisound.com/docs/price/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SystemOne | 云知声Maas平台 API 参考（上下文上限 131072 token、images 参数）",
+      "url": "https://maas.unisound.com/docs/api/text/systemone",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

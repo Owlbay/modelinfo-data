@@ -1,0 +1,74 @@
+{
+  "id": "360zhinao-pro",
+  "object": "model",
+  "created": 1785888000,
+  "owned_by": "qihoo360",
+  "name": "360zhinao-pro",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 32000,
+    "input": null,
+    "output": 8192
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 2,
+      "output": 5,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-08-05",
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://ai.360.com/open/zh/models/360zhinao/360zhinao-pro",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "qihoo360",
+      "model": "360zhinao/360zhinao-pro",
+      "base_url": "https://api.360.cn/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "360zhinao/360zhinao-pro",
+    "360zhinao-pro-32k-260106"
+  ],
+  "translations": {},
+  "sources": [
+    {
+      "title": "360zhinao/360zhinao-pro_360智脑开放平台",
+      "url": "https://ai.360.com/open/zh/models/360zhinao/360zhinao-pro",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}
