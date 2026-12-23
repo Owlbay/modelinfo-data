@@ -35,8 +35,8 @@
     "status": "retired",
     "release_date": "2026-03-13",
     "knowledge_cutoff": null,
-    "description": "Multimodal cross-encoder reranker that scores how relevant a document page (image, text, or both) is to a text query.",
-    "docs": "https://build.nvidia.com/nvidia/llama-nemotron-rerank-vl-1b-v2/modelcard",
+    "description": "The llama-nemotron-rerank-vl-1b-v2 was developed by NVIDIA for multimodal question-answering retrieval. It is optimized for providing a logit score that represents how relevant a document page is to a given query. The model can process documents in the form of image, text, or image and text combined. The expected images are screenshots of document pages or slides. Documents are ranked given a user query in text form. The model supports images containing text, tables, charts, and infographics. We report the model's performance by evaluating it on the popular ViDoRe V1, V2 and the new Vidore V3 (see Vidore LB for details) multimodal retrieval benchmarks, and on two internally curated visual retrieval datasets.",
+    "docs": "https://build.nvidia.com/nvidia/llama-nemotron-rerank-vl-1b-v2",
     "verified_at": "2026-12-22",
     "lifecycle": {
       "shutdown_date": "2026-11-16",
@@ -59,10 +59,15 @@
   ],
   "translations": {
     "zh": {
-      "description": "多模态交叉编码器重排模型，对文档页面（图像、文本或两者）与文本查询的相关程度打分。"
+      "description": "llama-nemotron-rerank-vl-1b-v2 由 NVIDIA 为多模态问答检索开发。它经过优化，提供一个 logit 分数，表示某个文档页面与给定查询的相关程度。该模型可以处理图像、文本或图文组合形式的文档。预期的图像是文档页面或幻灯片的截图。给定文本形式的用户查询，对文档进行排序。该模型支持包含文本、表格、图表和信息图的图像。我们通过在广受使用的 ViDoRe V1、V2 和新的 Vidore V3（详见 Vidore LB）多模态检索基准以及两个内部整理的视觉检索数据集上进行评估来报告模型性能。"
     }
   },
   "sources": [
+    {
+      "title": "llama-nemotron-rerank-vl-1b-v2 Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/llama-nemotron-rerank-vl-1b-v2",
+      "retrieved_at": "2026-12-23"
+    },
     {
       "title": "llama-nemotron-rerank-vl-1b-v2 Model Card | NVIDIA NIM",
       "url": "https://build.nvidia.com/nvidia/llama-nemotron-rerank-vl-1b-v2/modelcard",
@@ -77,11 +82,6 @@
       "title": "Reranking (nvidia/llama-nemotron-rerank-vl-1b-v2) | NVIDIA NIM API Reference",
       "url": "https://docs.api.nvidia.com/nim/reference/nvidia-llama-nemotron-rerank-vl-1b-v2-infer",
       "retrieved_at": "2026-10-11"
-    },
-    {
-      "title": "llama-nemotron-rerank-vl-1b-v2 Model by NVIDIA | NVIDIA NIM",
-      "url": "https://build.nvidia.com/nvidia/llama-nemotron-rerank-vl-1b-v2",
-      "retrieved_at": "2026-12-22"
     }
   ]
 }

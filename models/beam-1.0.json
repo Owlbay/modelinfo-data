@@ -48,8 +48,8 @@
     "status": "active",
     "release_date": "2026-10-16",
     "knowledge_cutoff": "2026-06-30",
-    "description": "Open-weight sparse mixture-of-experts model with 501.3B total parameters and 23.4B active parameters. It takes text input and generates text, with a 1M-token context length and a knowledge cutoff of 2026-06-30. Weights are Apache 2.0. Reasoning values are low, medium (default), high, xhigh, and max, and the model supports tool calling. No first-party API price is published.",
-    "docs": "https://huggingface.co/reflection/Beam-1.0-501B-A23B",
+    "description": "Beam is an open model built by Reflection. Beam takes text as input and generates text as output. This release includes the instruction-tuned model in BF16, FP8, and NVFP4 numerics. Beam uses a sparse mixture-of-experts (MoE) architecture with 501B total parameters and 23B active parameters. It supports a context window of 1M tokens and was developed predominantly for English.",
+    "docs": "https://reflection.ai/beam-model-card",
     "verified_at": "2026-11-04"
   },
   "providers": [
@@ -68,10 +68,15 @@
   ],
   "translations": {
     "zh": {
-      "description": "开源稀疏混合专家模型，模型卡写明总参数 501.3B、激活参数 23.4B，输入和输出均为文本，上下文长度 1M tokens，知识截止日期 2026-06-30。权重为 Apache 2.0。推理档位为 low、medium（默认）、high、xhigh 和 max，并支持工具调用。未公布第一方 API 价格。"
+      "description": "Beam 是 Reflection 打造的开放模型。Beam 接受文本输入并生成文本输出。本次发布包含 BF16、FP8 和 NVFP4 数值格式的指令微调模型。Beam 采用稀疏混合专家（MoE）架构，总参数 501B，激活参数 23B。它支持 1M token 的上下文窗口，主要面向英语开发。"
     }
   },
   "sources": [
+    {
+      "title": "Beam Model Card — Reflection",
+      "url": "https://reflection.ai/beam-model-card",
+      "retrieved_at": "2026-12-23"
+    },
     {
       "title": "Introducing Beam | Reflection",
       "url": "https://reflection.ai/blog/introducing-beam",
@@ -90,16 +95,6 @@
     {
       "title": "Models | Reflection Developer Docs",
       "url": "https://developers.reflection.ai/models",
-      "retrieved_at": "2026-11-04"
-    },
-    {
-      "title": "models.dev — providers/reflection (first-party Reflection API) SDK npm mapping (api.sdk only)",
-      "url": "https://github.com/anomalyco/models.dev/blob/dev/providers/reflection/provider.toml",
-      "retrieved_at": "2026-11-04"
-    },
-    {
-      "title": "models.dev — Beam-1.0-501B-A23B.toml on Reflection (api.sdk only)",
-      "url": "https://github.com/anomalyco/models.dev/blob/dev/providers/reflection/models/Beam-1.0-501B-A23B.toml",
       "retrieved_at": "2026-11-04"
     },
     {

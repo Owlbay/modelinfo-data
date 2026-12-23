@@ -49,7 +49,7 @@
     "status": "active",
     "release_date": "2026-06-16",
     "knowledge_cutoff": null,
-    "description": "xAI video generation model, priced at $0.08 per second of output.",
+    "description": "grok-imagine-video-1.5 generates lip-synced speech, renders text-to-video and image-to-video at native 1080p, takes up to 14 reference images and 3 voice references, and pins first, last, and mid-video frames, in clips up to 15 seconds.",
     "docs": "https://docs.x.ai/developers/models/grok-imagine-video-1.5",
     "verified_at": "2026-11-04"
   },
@@ -71,14 +71,19 @@
   ],
   "translations": {
     "zh": {
-      "description": "xAI 视频生成模型，价格为每秒输出 $0.08。"
+      "description": "grok-imagine-video-1.5 可生成口型同步的语音，以原生 1080p 渲染文生视频和图生视频，接受最多 14 张参考图像和 3 个声音参考，并可固定首帧、尾帧和视频中间帧，片段最长 15 秒。"
     }
   },
   "sources": [
     {
       "title": "Grok Imagine Video 1.5 | xAI Docs",
       "url": "https://docs.x.ai/developers/models/grok-imagine-video-1.5",
-      "retrieved_at": "2026-11-04"
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Video overview: Grok Video API | SpaceXSI Docs",
+      "url": "https://docs.x.ai/developers/model-capabilities/video/overview",
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Models and Pricing | xAI Docs",
@@ -99,26 +104,6 @@
       "title": "Videos | xAI REST API",
       "url": "https://docs.x.ai/developers/rest-api-reference/inference/videos",
       "retrieved_at": "2026-10-11"
-    },
-    {
-      "title": "models.dev — SDK npm mapping (api.sdk only)",
-      "url": "https://models.dev/api.json",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/xai (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/xai",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "xai-sdk-ts src/resources/batches.ts — Batches API paths (official xAI GitHub)",
-      "url": "https://github.com/xai-org/xai-sdk-ts/blob/main/src/resources/batches.ts",
-      "retrieved_at": "2026-11-04"
-    },
-    {
-      "title": "xai-sdk-ts src/constants.ts — DEFAULT_BASE_URL (official xAI GitHub)",
-      "url": "https://github.com/xai-org/xai-sdk-ts/blob/main/src/constants.ts",
-      "retrieved_at": "2026-11-04"
     },
     {
       "title": "Batch API (Not every model accepts Batch API requests; POST https://api.x.ai/v1/batches) | xAI Docs",

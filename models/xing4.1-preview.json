@@ -48,7 +48,7 @@
     "status": "preview",
     "release_date": "2026-11-23",
     "knowledge_cutoff": null,
-    "description": "Xing4.1-Preview is China Telecom's open-weight sparse MoE model (285B total, 17B active) for agentic coding and long-horizon agent tasks, with MLA plus DeepSeek Sparse Attention and a native 1M context. On Alibaba Cloud Model Studio it is served directly by XingChen (Beijing region only) as a hybrid thinking model, thinking on by default and toggled with enable_thinking.",
+    "description": "Xing/Xing4.1-Preview 是由星辰大模型提供推理服务的 Preview 档大模型，让大模型从“会回答”升级为“会做事”的任务执行者。总参数 285B，单次激活 17B，基于全国产昇腾算力生态训练，面向政企知识库、文档处理与数据分析等复杂任务场景深度优化。原生支持 1M 超长上下文，可高效处理长程 Agent 任务，支持多步骤规划、工具调用与复杂推理链路执行。仅支持文本输入。",
     "docs": "https://help.aliyun.com/zh/model-studio/xing-4-1-preview-by-xing",
     "verified_at": "2026-12-12"
   },
@@ -67,24 +67,19 @@
     "Xing4.1-Preview"
   ],
   "translations": {
-    "zh": {
-      "description": "Xing4.1-Preview 是中国电信的开放权重稀疏 MoE 模型（总参数 285B，激活 17B），面向 Agent 编程与长程 Agent 任务，结合 MLA 与 DeepSeek 稀疏注意力，原生支持 1M 上下文。在阿里云百炼上由星辰大模型直供（仅华北2（北京）地域），为混合思考模型，默认开启思考，可用 enable_thinking 切换。"
+    "en": {
+      "description": "Xing/Xing4.1-Preview is a Preview-tier large model with inference served by the Xingchen large model, a task executor that upgrades large models from \"able to answer\" to \"able to get things done\". It has 285B total parameters with 17B activated per pass, is trained on a fully domestic Ascend compute ecosystem, and is deeply optimized for complex task scenarios such as government and enterprise knowledge bases, document processing, and data analysis. It natively supports a 1M ultra-long context, efficiently handles long-horizon agent tasks, and supports multi-step planning, tool calling, and complex reasoning chain execution. Text input only."
     }
   },
   "sources": [
     {
       "title": "Xing/Xing4.1-Preview（推理服务供应商为星辰大模型；上下文 1048576，最大输入 917504，最大输出 131072；输入 1.5 元、输出 6 元、缓存命中 0.03 元每百万 Token）| 阿里云百炼",
-      "url": "https://help.aliyun.com/zh/model-studio/xing-4-1-preview-by-xing.md",
-      "retrieved_at": "2026-12-12"
+      "url": "https://help.aliyun.com/zh/model-studio/xing-4-1-preview-by-xing",
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Xing-星辰大模型（华北2（北京）；OpenAI 兼容；enable_thinking；Function Calling、隐式缓存、json_object）| 阿里云百炼",
       "url": "https://help.aliyun.com/zh/model-studio/xing.md",
-      "retrieved_at": "2026-12-12"
-    },
-    {
-      "title": "Xing4.1-Preview（2026-11-23 Open-sourced；285B total / 17B active；native 1M context）| XingChen-AGI",
-      "url": "https://github.com/XingChen-AGI/Xing4.1-Preview",
       "retrieved_at": "2026-12-12"
     }
   ]

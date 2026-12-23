@@ -35,7 +35,7 @@
     "status": "preview",
     "release_date": "2026-10-20",
     "knowledge_cutoff": null,
-    "description": "8B multimodal reranking model that scores how relevant a text or document-image passage is to a query.",
+    "description": "Nemotron-3.5-Rerank-8B-BF16 was developed by NVIDIA for multilingual and multimodal question-answering retrieval. It is a world-class reranker optimized to produce a logit representing the relevance of a document to a text query. Documents may contain text, page images, or both, including charts, tables, and infographics. The model can be integrated into classical or agentic vision RAG pipelines. For text retrieval, the model was evaluated across 34 languages: English, Arabic, Assamese, Bengali, Bulgarian, Chinese, Danish, Dutch, Finnish, French, German, Hindi, Hinglish, Indonesian, Italian, Japanese, Korean, Malay, Marathi, Nepali, Norwegian, Persian, Portuguese, Romanian, Russian, Spanish, Swahili, Swedish, Tamil, Telugu, Thai, Ukrainian, Urdu, and Vietnamese. For image retrieval, it was evaluated across 18 languages: Arabic, Bengali, Chinese, English, Persian, Finnish, French, German, Hindi, Indonesian, Japanese, Korean, Russian, Spanish, Swahili, Telugu, Thai, and Yoruba. The model may support additional languages beyond these evaluation sets.",
     "docs": "https://docs.api.nvidia.com/nim/reference/nvidia-nemotron-3_5-rerank-8b",
     "verified_at": "2026-11-04"
   },
@@ -55,24 +55,14 @@
   ],
   "translations": {
     "zh": {
-      "description": "8B 多模态重排模型，为文本或文档图像段落与查询的相关性打分。"
+      "description": "Nemotron-3.5-Rerank-8B-BF16 由 NVIDIA 为多语言和多模态问答检索开发。它是一款世界级重排序器，经过优化以生成一个表示文档与文本查询相关性的 logit。文档可包含文本、页面图像或两者兼有，包括图表、表格和信息图。该模型可集成到经典或智能体式视觉 RAG 流水线中。在文本检索方面，该模型在 34 种语言上进行了评估：英语、阿拉伯语、阿萨姆语、孟加拉语、保加利亚语、中文、丹麦语、荷兰语、芬兰语、法语、德语、印地语、印地英语、印尼语、意大利语、日语、韩语、马来语、马拉地语、尼泊尔语、挪威语、波斯语、葡萄牙语、罗马尼亚语、俄语、西班牙语、斯瓦希里语、瑞典语、泰米尔语、泰卢固语、泰语、乌克兰语、乌尔都语和越南语。在图像检索方面，在 18 种语言上进行了评估：阿拉伯语、孟加拉语、中文、英语、波斯语、芬兰语、法语、德语、印地语、印尼语、日语、韩语、俄语、西班牙语、斯瓦希里语、泰卢固语、泰语和约鲁巴语。该模型可能支持这些评估集之外的其他语言。"
     }
   },
   "sources": [
     {
       "title": "nvidia / nemotron-3.5-rerank-8b | NVIDIA NIM API Reference",
       "url": "https://docs.api.nvidia.com/nim/reference/nvidia-nemotron-3_5-rerank-8b",
-      "retrieved_at": "2026-10-24"
-    },
-    {
-      "title": ".env.example — NVIDIA API catalog rerank endpoint and model (official NVIDIA/auto-ontology source)",
-      "url": "https://github.com/NVIDIA/auto-ontology/blob/main/.env.example",
-      "retrieved_at": "2026-11-04"
-    },
-    {
-      "title": "model_config.py — nvapi- key defaults for RERANK_ENDPOINT / RERANK_MODEL (official NVIDIA/auto-ontology source)",
-      "url": "https://github.com/NVIDIA/auto-ontology/blob/main/auto_ontology/utils/model_config.py",
-      "retrieved_at": "2026-11-04"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "nemotron-3.5-rerank-8b Model by NVIDIA | build.nvidia.com",

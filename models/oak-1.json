@@ -52,8 +52,8 @@
     "status": "active",
     "release_date": "2026-10-14",
     "knowledge_cutoff": null,
-    "description": "Speechmatics multilingual speech-to-text model tuned for healthcare audio such as ambient scribes and dictation, available for Batch and, since 2026-10-27, Realtime transcription. The stored price is the Batch rate; Realtime is $0.46 per hour.",
-    "docs": "https://docs.speechmatics.com/speech-to-text/models",
+    "description": "Oak 1 is a multilingual model tuned for healthcare audio, such as ambient scribes and dictation tools. Like Melia 1, it transcribes audio that contains more than one language, including speakers who switch language mid-conversation, and returns a single continuous transcript. It does not require you to select a language pack.",
+    "docs": "https://docs.speechmatics.com/speech-to-text/models#oak-1",
     "verified_at": "2026-10-31"
   },
   "providers": [
@@ -89,14 +89,14 @@
   "aliases": [],
   "translations": {
     "zh": {
-      "description": "Speechmatics 多语言语音转文字模型，针对环境记录员（ambient scribe）和听写等医疗音频调优，支持批量处理，并自 2026-10-27 起支持实时转写。记录的是批量处理价格；实时转写为每小时 $0.46。"
+      "description": "Oak 1 是一款针对医疗健康音频（如环境记录助手和听写工具）调优的多语言模型。与 Melia 1 一样，它转写包含多种语言的音频（包括说话人在对话中途切换语言的情况），并返回单一连续的转写文本。它不要求您选择语言包。"
     }
   },
   "sources": [
     {
       "title": "Models | Speechmatics Docs",
-      "url": "https://docs.speechmatics.com/speech-to-text/models",
-      "retrieved_at": "2026-12-22"
+      "url": "https://docs.speechmatics.com/speech-to-text/models#oak-1",
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Pricing（oak-1: Pre-recorded $0.30/hr, Real-time $0.46/hr base rate）| Speechmatics",
@@ -107,11 +107,6 @@
       "title": "Official API reference",
       "url": "https://docs.speechmatics.com/api-ref/batch/create-a-new-job",
       "retrieved_at": "2026-10-11"
-    },
-    {
-      "title": "SDK support — @speechmatics/batch-client (api.sdk only)",
-      "url": "https://github.com/speechmatics/speechmatics-js-sdk",
-      "retrieved_at": "2026-10-31"
     },
     {
       "title": "Meet Oak: medical transcription that follows the conversation across languages and speakers | Speechmatics",

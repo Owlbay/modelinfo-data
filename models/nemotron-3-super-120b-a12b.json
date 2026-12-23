@@ -46,8 +46,8 @@
     "status": "retired",
     "release_date": "2026-03-11",
     "knowledge_cutoff": "2025-06",
-    "description": "Open, efficient hybrid Mamba-Transformer MoE with 1M context, excelling in agentic reasoning, coding, planning and tool calling.",
-    "docs": "https://build.nvidia.com/nvidia/nemotron-3-super-120b-a12b/modelcard",
+    "description": "Nemotron-3-Super-120B-A12B-BF16 is a large language model (LLM) trained by NVIDIA, designed to deliver strong agentic, reasoning, and conversational capabilities. It is optimized for collaborative agents and high-volume workloads such as IT ticket automation. Like other models in the family, it responds to user queries and tasks by first generating a reasoning trace and then concluding with a final response. The model's reasoning capabilities can be configured through a flag in the chat template.\nThe model employs a hybrid Latent Mixture-of-Experts (LatentMoE) architecture, utilizing interleaved Mamba-2 and MoE layers, along with select Attention layers. Distinct from the Nano model, the Super model incorporates Multi-Token Prediction (MTP) layers for faster text generation and improved quality, and it is trained using NVFP4 quantization to maximize compute efficiency. The model has 12B active parameters and 120B parameters in total.",
+    "docs": "https://build.nvidia.com/nvidia/nemotron-3-super-120b-a12b",
     "verified_at": "2026-12-22",
     "lifecycle": {
       "shutdown_date": "2026-10-19",
@@ -110,10 +110,15 @@
   ],
   "translations": {
     "zh": {
-      "description": "开放、高效的 Mamba-Transformer 混合 MoE 模型，支持 1M 上下文，在智能体推理、编程、规划和工具调用方面表现出色。"
+      "description": "Nemotron-3-Super-120B-A12B-BF16 是 NVIDIA 训练的大语言模型（LLM），旨在提供强大的智能体、推理和对话能力。它针对协作智能体和 IT 工单自动化等高并发量工作负载进行了优化。与该家族的其他模型一样，它在响应用户查询和任务时先生成推理轨迹，再给出最终回复。模型的推理能力可通过聊天模板中的一个标志进行配置。\n该模型采用混合潜在专家混合（LatentMoE）架构，使用交错的 Mamba-2 和 MoE 层以及部分注意力层。与 Nano 模型不同，Super 模型引入了多 token 预测（MTP）层，以实现更快的文本生成和更高的质量，并使用 NVFP4 量化进行训练以最大化计算效率。该模型有 12B 激活参数、总计 120B 参数。"
     }
   },
   "sources": [
+    {
+      "title": "nemotron-3-super-120b-a12b Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/nemotron-3-super-120b-a12b",
+      "retrieved_at": "2026-12-23"
+    },
     {
       "title": "nemotron-3-super-120b-a12b Model Card | NVIDIA NIM",
       "url": "https://build.nvidia.com/nvidia/nemotron-3-super-120b-a12b/modelcard",
@@ -128,46 +133,6 @@
       "title": "Create chat completion (nvidia/nemotron-3-super-120b-a12b) | NVIDIA NIM API Reference",
       "url": "https://docs.api.nvidia.com/nim/reference/nvidia-nemotron-3-super-120b-a12b-infer",
       "retrieved_at": "2026-11-05"
-    },
-    {
-      "title": "models.dev — SDK npm mapping (api.sdk only)",
-      "url": "https://models.dev/api.json",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — openai (api.sdk only)",
-      "url": "https://github.com/openai/openai-node",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai-compatible (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/openai-compatible-providers",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/openai",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "aws-samples/sample-per-model-bedrock — NVIDIA Nemotron on Amazon Bedrock (official AWS GitHub; nvidia.nemotron-super-3-120b on bedrock-mantle /v1 Chat Completions and bedrock-runtime Converse, reasoning_effort none/low/medium/high, context window 262,144)",
-      "url": "https://github.com/aws-samples/sample-per-model-bedrock/blob/main/10-nvidia-nemotron/01-nemotron-nano-and-super.ipynb",
-      "retrieved_at": "2026-11-04"
-    },
-    {
-      "title": "aws-samples/sample-per-model-bedrock — Endpoints, authentication and URL paths (official AWS GitHub; bedrock-mantle.{region}.api.aws, /v1 path for open-weight families)",
-      "url": "https://github.com/aws-samples/sample-per-model-bedrock/blob/main/00-foundations/01-endpoints-auth-and-the-three-paths.ipynb",
-      "retrieved_at": "2026-11-04"
-    },
-    {
-      "title": "boto/botocore — Amazon Bedrock Runtime service model (official AWS SDK; Converse POST /model/{modelId}/converse, InvokeModel POST /model/{modelId}/invoke)",
-      "url": "https://github.com/boto/botocore/blob/develop/botocore/data/bedrock-runtime/2023-09-30/service-2.json",
-      "retrieved_at": "2026-11-04"
-    },
-    {
-      "title": "nemotron-3-super-120b-a12b Model by NVIDIA | NVIDIA NIM",
-      "url": "https://build.nvidia.com/nvidia/nemotron-3-super-120b-a12b",
-      "retrieved_at": "2026-12-22"
     }
   ]
 }

@@ -38,8 +38,8 @@
     "status": "active",
     "release_date": "2026-03-16",
     "knowledge_cutoff": null,
-    "description": "Embedding model built on ModernBERT for Southeast Asian languages (1024-dimensional embeddings).",
-    "docs": "https://docs.sea-lion.ai/guides/inferencing/api",
+    "description": "This encoder-only model leverages the advanced ModernBERT architecture combined with the Gemma 3 SentencePiece tokenizer. The adoption of the Gemma 3 tokenizer with ModernBERT allows the model to achieve highly efficient and culturally nuanced text processing. This combination significantly improves the tokenization fertility and compression rates for complex regional scripts and diverse Southeast Asian languages, enabling the model to handle longer context windows and cross-lingual tasks with greater computational efficiency.",
+    "docs": "https://docs.sea-lion.ai/models/sea-embedding/sea-modernbert",
     "verified_at": "2026-10-11"
   },
   "providers": [
@@ -58,18 +58,18 @@
   ],
   "translations": {
     "zh": {
-      "description": "基于 ModernBERT、面向东南亚语言的向量模型（1024 维向量）。"
+      "description": "这款纯编码器模型利用先进的 ModernBERT 架构，并结合 Gemma 3 SentencePiece 分词器。在 ModernBERT 上采用 Gemma 3 分词器，使模型能够实现高效且贴合文化细微差别的文本处理。这一组合显著改善了复杂地区文字和多样的东南亚语言的分词能产性与压缩率，使模型能够以更高的计算效率处理更长的上下文窗口和跨语言任务。"
     }
   },
   "sources": [
     {
-      "title": "Inferencing API | SEA-LION Docs",
-      "url": "https://docs.sea-lion.ai/guides/inferencing/api",
-      "retrieved_at": "2026-10-11"
-    },
-    {
       "title": "SEA-LION-ModernBERT | SEA-LION Docs",
       "url": "https://docs.sea-lion.ai/models/sea-embedding/sea-modernbert",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Inferencing API | SEA-LION Docs",
+      "url": "https://docs.sea-lion.ai/guides/inferencing/api",
       "retrieved_at": "2026-10-11"
     },
     {
@@ -81,21 +81,6 @@
       "title": "Announcing the SEA-LION Embedding Suite | SEA-LION",
       "url": "https://sea-lion.ai/blog/bridging-the-semantic-gap-announcing-the-sea-lion-embedding-suite/",
       "retrieved_at": "2026-10-11"
-    },
-    {
-      "title": "SDK support — openai (api.sdk only)",
-      "url": "https://github.com/openai/openai-node",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai-compatible (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/openai-compatible-providers",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/openai",
-      "retrieved_at": "2026-10-13"
     }
   ]
 }

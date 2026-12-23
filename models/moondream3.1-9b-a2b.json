@@ -51,7 +51,7 @@
     "status": "active",
     "release_date": "2026-07-07",
     "knowledge_cutoff": null,
-    "description": "Open-weight vision-language model with 9.0B total parameters and 2.0B active per token. It reads image and text into a 32,768-token context, returns text, and supports grounded reasoning. Weights use the Moondream License. Real-time cloud price is $0.30 per million input tokens and $1.00 per million output tokens. The batch price is half of that and is not stored. The model card still labels its figures preliminary.",
+    "description": "Moondream 3.1 is an open-weight vision-language model built for engineers who need pixel-grounded answers, exact box, point, mask, or field they asked for. It has a sparse mixture-of-experts architecture with 9.0B total / 2.0B active per token, reads image + text into a 32K context, ships under Moondream License, runs on Transformers and Photon, and exposes five native skills: query, caption, detect, point, and segment.",
     "docs": "https://moondream.ai/models/moondream_3-1_9B_A2B",
     "verified_at": "2026-11-05"
   },
@@ -72,14 +72,14 @@
   ],
   "translations": {
     "zh": {
-      "description": "开放权重的视觉语言模型，总参数 9.0B，每 token 激活 2.0B。它把图像和文本读入 32,768 token 上下文，输出文本，并支持带定位的推理。权重使用 Moondream License。云端实时价为每百万输入 token 0.30 美元、每百万输出 token 1.00 美元。批量价是该价格的一半，未记入。模型卡仍把数字标为初步结果。"
+      "description": "Moondream 3.1 是一款开放权重视觉语言模型，为需要像素级依据的回答、并需要所请求的确切框、点、掩码或字段的工程师打造。它采用稀疏混合专家架构，总参数 9.0B、每 token 激活 2.0B，将图像 + 文本读入 32K 上下文，以 Moondream License 发布，可在 Transformers 和 Photon 上运行，并提供五项原生技能：query、caption、detect、point 和 segment。"
     }
   },
   "sources": [
     {
       "title": "Moondream 3.1 9B A2B model card（Knowledge cutoff: training data through 2025-12; Freshness / cutoff: data through May 2026）",
       "url": "https://moondream.ai/models/moondream_3-1_9B_A2B",
-      "retrieved_at": "2026-11-05"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Pricing | Moondream",
@@ -95,11 +95,6 @@
       "title": "Moondream 3.1: Beyond Benchmarks",
       "url": "https://moondream.ai/blog/moondream-3-1-beyond-benchmarks",
       "retrieved_at": "2026-12-22"
-    },
-    {
-      "title": "OpenAI Compatibility | Moondream Docs (m87-labs/md-docs GitHub)",
-      "url": "https://github.com/m87-labs/md-docs/blob/main/docs/openai.md",
-      "retrieved_at": "2026-11-04"
     },
     {
       "title": "OpenAI Compatibility | Moondream Docs（max_completion_tokens up to 4096, including reasoning tokens; reasoning boolean parameter; model moondream3.1-9B-A2B or moondream3-preview）",

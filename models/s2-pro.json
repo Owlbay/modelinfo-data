@@ -47,8 +47,8 @@
     "status": "active",
     "release_date": null,
     "knowledge_cutoff": null,
-    "description": "Previous-generation open-source Fish Audio S2 text-to-speech model with 80+ languages and free-form [bracket] natural-language control. The changelog dates it only to March 2026. Billed at $15.00 per million UTF-8 bytes of input text, a unit outside the price enum, so prices is left empty.",
-    "docs": "https://docs.fish.audio/developer-guide/models-pricing/models/legacy",
+    "description": "Fish Audio S2 Pro is a leading text-to-speech model with fine-grained inline control of prosody and emotion. Trained on over 10M+ hours of audio data across 80+ languages, it combines reinforcement learning alignment with a Dual-Autoregressive (Dual-AR) architecture — a 4B-parameter Slow AR for semantic prediction and a 400M-parameter Fast AR for acoustic detail. The release includes model weights, fine-tuning code, and an SGLang-based streaming inference engine.\nS2 Pro enables localized control over speech generation by embedding natural-language instructions directly within the text using [tag] syntax. Rather than relying on a fixed set of predefined tags, S2 Pro accepts free-form textual descriptions — such as [whisper in small voice], [professional broadcast tone], or [pitch up] — allowing open-ended expression control at the word level. Over 15,000 unique tags are supported, including [pause], [emphasis], [laughing], [excited], [whisper], [singing], and many more.",
+    "docs": "https://fish.audio/s2/",
     "verified_at": "2026-12-22"
   },
   "providers": [
@@ -65,10 +65,15 @@
   "aliases": [],
   "translations": {
     "zh": {
-      "description": "Fish Audio 上一代开源 S2 语音合成模型，支持 80 多种语言与自由形式的 [方括号] 自然语言控制。changelog 只写到 2026 年 3 月。按输入文本每百万 UTF-8 字节 $15.00 计费，该单位不在价格枚举内，因此 prices 留空。"
+      "description": "Fish Audio S2 Pro 是一款领先的文本转语音模型，可对韵律和情感进行细粒度的行内控制。它基于覆盖 80 多种语言的 1000 万小时以上音频数据训练，将强化学习对齐与双自回归（Dual-AR）架构相结合——用于语义预测的 40 亿参数 Slow AR 和用于声学细节的 4 亿参数 Fast AR。本次发布包含模型权重、微调代码以及基于 SGLang 的流式推理引擎。\nS2 Pro 使用 [tag] 语法将自然语言指令直接嵌入文本，从而对语音生成进行局部控制。S2 Pro 不依赖一套固定的预定义标签，而是接受自由形式的文字描述——例如 [whisper in small voice]、[professional broadcast tone] 或 [pitch up]——实现词级别的开放式表达控制。支持超过 15,000 种不同标签，包括 [pause]、[emphasis]、[laughing]、[excited]、[whisper]、[singing] 等。"
     }
   },
   "sources": [
+    {
+      "title": "Fish Audio S2 — Fish Audio",
+      "url": "https://fish.audio/s2/",
+      "retrieved_at": "2026-12-23"
+    },
     {
       "title": "Legacy Models（S2-Pro：80+ languages, open-source）| Fish Audio Docs",
       "url": "https://docs.fish.audio/developer-guide/models-pricing/models/legacy.md",

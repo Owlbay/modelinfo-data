@@ -47,8 +47,8 @@
     "status": "active",
     "release_date": null,
     "knowledge_cutoff": null,
-    "description": "A 27B decision model from Base Labs that returns probabilities over predefined options without generating text, built for classification, routing, and scoring.",
-    "docs": "https://docs.baseten.co/inference/model-apis/decision-models",
+    "description": "mammoth-1 is a 27B decision model from Base Labs, fine-tuned from Qwen3.5-27B to return probabilities over predefined answers rather than generate text. Given an input and a set of questions, it produces structured decisions for tasks such as classification, routing, and scoring without requiring applications to parse a generated response.\nmammoth-1 supports multiple-choice, yes/no, and ordinal scoring questions. Its block-bidirectional attention lets each question incorporate its available options, while shared-prefix caching reuses the input across questions. Per-option probabilities let applications set thresholds for accepting a decision or escalating it for further review.",
+    "docs": "https://www.baseten.co/library/mammoth-1/",
     "verified_at": "2026-11-27"
   },
   "providers": [
@@ -67,10 +67,15 @@
   ],
   "translations": {
     "zh": {
-      "description": "来自 Base Labs 的 27B 决策模型，不生成文本，而是返回预定义选项的概率，用于分类、路由和打分。"
+      "description": "mammoth-1 是 Base Labs 的 27B 决策模型，基于 Qwen3.5-27B 微调，返回预定义答案上的概率而非生成文本。给定输入和一组问题，它为分类、路由和评分等任务生成结构化决策，应用无需解析生成的回复。\nmammoth-1 支持多选题、是/否题和有序评分题。其块状双向注意力使每个问题能纳入其可选项，而共享前缀缓存可在多个问题间复用输入。逐选项概率让应用可以设置阈值，以决定接受某个决策或将其升级做进一步审查。"
     }
   },
   "sources": [
+    {
+      "title": "Baseten Model Library — mammoth-1",
+      "url": "https://www.baseten.co/library/mammoth-1/",
+      "retrieved_at": "2026-12-23"
+    },
     {
       "title": "Decision models — supported models, slugs, context limits, image inputs, SDK clients",
       "url": "https://docs.baseten.co/inference/model-apis/decision-models",
@@ -84,11 +89,6 @@
     {
       "title": "Baseten pricing — decision model token prices (input only)",
       "url": "https://www.baseten.co/pricing/",
-      "retrieved_at": "2026-11-27"
-    },
-    {
-      "title": "Baseten Model Library — mammoth-1",
-      "url": "https://www.baseten.co/library/mammoth-1/",
       "retrieved_at": "2026-11-27"
     },
     {

@@ -53,8 +53,8 @@
     "status": "active",
     "release_date": "2025-03-20",
     "knowledge_cutoff": null,
-    "description": "Text reranking model for semantic retrieval and RAG.",
-    "docs": "https://help.aliyun.com/zh/model-studio/embedding-rerank-model",
+    "description": "A multilingual text reranking model for semantic retrieval and RAG, ranking candidate documents by relevance to queries.",
+    "docs": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/gte-rerank-v2",
     "verified_at": "2026-12-22"
   },
   "providers": [
@@ -71,10 +71,15 @@
   "aliases": [],
   "translations": {
     "zh": {
-      "description": "用于语义检索和 RAG 的文本重排模型。"
+      "description": "gte-rerank-v2是通义实验室研发的多语言文本统一排序模型，面向全球多个主流语种，提供高水平的文本排序服务。通常用于语义检索、RAG等场景，可以简单、有效地提升文本检索的效果。给定查询 (Query) 和一系列候选文本 (documents)，模型会根据与查询的语义相关性从高到低对候选文本进行排序。"
     }
   },
   "sources": [
+    {
+      "title": "gte-rerank-v2 — Alibaba Cloud Model Studio",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/gte-rerank-v2",
+      "retrieved_at": "2026-12-23"
+    },
     {
       "title": "向量与重排序 | 大模型服务平台百炼",
       "url": "https://help.aliyun.com/zh/model-studio/embedding-rerank-model",
@@ -94,11 +99,6 @@
       "title": "Alibaba Cloud Model Studio API Reference — text-rerank-api",
       "url": "https://help.aliyun.com/zh/model-studio/text-rerank-api",
       "retrieved_at": "2026-10-11"
-    },
-    {
-      "title": "SDK support — dashscope-sdk-official (api.sdk only)",
-      "url": "https://github.com/dashscope/dashscope-sdk-nodejs",
-      "retrieved_at": "2026-10-13"
     },
     {
       "title": "Alibaba Cloud Model Studio model prices - Alibaba Cloud Model Studio - Alibaba Cloud Documentation Center",

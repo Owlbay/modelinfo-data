@@ -43,7 +43,7 @@
     "status": "active",
     "release_date": "2025-10-01",
     "knowledge_cutoff": null,
-    "description": "Listwise multilingual reranker (597M parameters) that ranks a query against candidate documents in one context window.",
+    "description": "jina-reranker-v3 is a 597M-parameter multilingual listwise reranker that introduces 'last but not late' (LBNL) interaction — a paradigm shift from pairwise cross-encoder scoring. Instead of evaluating each query-document pair in isolation, it processes an entire list of candidate documents simultaneously within a single 131K-token context window, using causal attention to capture inter-document relationships. It achieves state-of-the-art BEIR performance (61.94 NDCG@10) with 2.5× fewer parameters than the next-closest competitor.",
     "docs": "https://jina.ai/models/jina-reranker-v3",
     "verified_at": "2026-11-19"
   },
@@ -61,14 +61,14 @@
   "aliases": [],
   "translations": {
     "zh": {
-      "description": "列表式多语言重排模型（597M 参数），在一个上下文窗口内将查询与候选文档进行排序。"
+      "description": "jina-reranker-v3 是一款 597M 参数的多语言列表式重排序器，引入了“last but not late”（LBNL）交互——相对于成对交叉编码器打分的一次范式转变。它不是孤立地评估每个查询-文档对，而是在单个 131K token 上下文窗口内同时处理整个候选文档列表，利用因果注意力捕捉文档间关系。它以比次优竞争者少 2.5 倍的参数达到最先进的 BEIR 性能（61.94 NDCG@10）。"
     }
   },
   "sources": [
     {
       "title": "jina-reranker-v3 | Jina AI",
       "url": "https://jina.ai/models/jina-reranker-v3",
-      "retrieved_at": "2026-10-11"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Jina AI API docs",

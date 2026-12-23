@@ -50,8 +50,8 @@
     "status": "active",
     "release_date": "2026-03-27",
     "knowledge_cutoff": null,
-    "description": "Meta's segmentation model that returns boxes and masks for objects in images and video from a short text prompt.",
-    "docs": "https://dev.meta.ai/docs/media-segmentation",
+    "description": "Detect, segment and track objects in images and video on Meta Model API, with nothing to host or tune.\nSAM 3.1 is our leading perception model for object detection, segmentation and tracking, served on inference built specifically for its DETR architecture.",
+    "docs": "https://dev.meta.ai/models/sam-3-1",
     "verified_at": "2026-10-11"
   },
   "providers": [
@@ -68,10 +68,15 @@
   "aliases": [],
   "translations": {
     "zh": {
-      "description": "Meta 的分割模型，可根据简短文本提示返回图像和视频中对象的边界框和掩码。"
+      "description": "在 Meta Model API 上对图像和视频中的对象进行检测、分割和跟踪，无需托管或调优任何东西。\nSAM 3.1 是我们用于目标检测、分割和跟踪的领先感知模型，运行在专为其 DETR 架构构建的推理服务上。"
     }
   },
   "sources": [
+    {
+      "title": "Segment Anything Model (SAM) 3.1 | Meta",
+      "url": "https://dev.meta.ai/models/sam-3-1",
+      "retrieved_at": "2026-12-23"
+    },
     {
       "title": "Models | Meta Model API",
       "url": "https://dev.meta.ai/docs/models",
@@ -91,16 +96,6 @@
       "title": "SAM 3.1 | Meta AI",
       "url": "https://ai.meta.com/blog/segment-anything-model-3/",
       "retrieved_at": "2026-10-11"
-    },
-    {
-      "title": "SDK support — openai (api.sdk only)",
-      "url": "https://github.com/openai/openai-node",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/openai",
-      "retrieved_at": "2026-10-13"
     }
   ]
 }

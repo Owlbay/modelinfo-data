@@ -56,7 +56,7 @@
     "status": "deprecated",
     "release_date": "2026-07-23",
     "knowledge_cutoff": null,
-    "description": "Cost-effective hybrid reasoning model with high throughput, suited to high-frequency and batch tasks.",
+    "description": "Ling-3.0-flash is AntLing’s attempt to push token efficiency into the model design itself. It is a 124B-parameter Mixture-of-Experts model with only 5.1B active parameters per token. In an MoE model, active parameters are the part that actually runs for each token, so this number maps directly to serving cost, latency and throughput.",
     "docs": "https://developer.ant-ling.com/en/docs/models/ling",
     "verified_at": "2026-12-22",
     "lifecycle": {
@@ -84,14 +84,19 @@
   ],
   "translations": {
     "zh": {
-      "description": "高性价比的混合推理模型，吞吐量高，适用于高频和批量任务。"
+      "description": "Ling-3.0-flash 是 AntLing 将 token 效率融入模型设计本身的一次尝试。它是一个 124B 参数的混合专家（MoE）模型，每个 token 仅激活 5.1B 参数。在 MoE 模型中，激活参数是每个 token 实际运行的部分，因此这个数字直接对应服务成本、延迟和吞吐量。"
     }
   },
   "sources": [
     {
       "title": "Ling | Ant Ling Docs",
       "url": "https://developer.ant-ling.com/en/docs/models/ling",
-      "retrieved_at": "2026-10-11"
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Ling-3.0-flash: More Useful Work per Token",
+      "url": "https://developer.ant-ling.com/en/blogs/ling-3.0-flash-release",
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Pricing | Ant Ling Docs",
@@ -112,31 +117,6 @@
       "title": "Anthropic Compatible API | Ant Ling Docs",
       "url": "https://developer.ant-ling.com/en/docs/api-reference/anthropic/",
       "retrieved_at": "2026-10-11"
-    },
-    {
-      "title": "SDK support — openai (api.sdk only)",
-      "url": "https://github.com/openai/openai-node",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai-compatible (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/openai-compatible-providers",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/openai",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @anthropic-ai/sdk (api.sdk only)",
-      "url": "https://github.com/anthropics/anthropic-sdk-typescript",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/anthropic (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/anthropic",
-      "retrieved_at": "2026-10-13"
     },
     {
       "title": "SDK support — openai (api.sdk only)",

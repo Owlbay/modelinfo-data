@@ -39,8 +39,8 @@
     "status": "active",
     "release_date": null,
     "knowledge_cutoff": null,
-    "description": "The fast generation variant. Supports text-to-video, image-to-video (first / last frame), and reference-to-video (reference image / video / audio); 480P / 768P resolution, 2K is not supported; 5–15s duration.",
-    "docs": "https://platform.minimax.io/docs/api-reference/video-generation-v2-create",
+    "description": "Fast generation variant supporting text-to-video, image-to-video, first-and-last-frame, and reference-to-video. Supports 480P / 768P / 1080P output and 5–15s duration.",
+    "docs": "https://platform.minimax.io/docs/faq/models",
     "verified_at": "2026-12-03"
   },
   "providers": [
@@ -59,10 +59,15 @@
   ],
   "translations": {
     "zh": {
-      "description": "快速生成版本。支持文生视频、图生视频（首帧/尾帧）和参考生视频（参考图像/视频/音频）；分辨率为 480P/768P，不支持 2K；时长 5–15 秒。"
+      "description": "快速生成变体，支持文生视频、图生视频、首尾帧生成和参考生视频。支持 480P / 768P / 1080P 输出，时长 5–15 秒。"
     }
   },
   "sources": [
+    {
+      "title": "Model List — MiniMax API Docs",
+      "url": "https://platform.minimax.io/docs/faq/models",
+      "retrieved_at": "2026-12-23"
+    },
     {
       "title": "H3 Series Extended Models pricing (MiniMax-H3-Max, provider: fal) — mixed output-video seconds, input-video seconds and per-image charges; prices not representable by one unit",
       "url": "https://platform.minimax.io/docs/pricing/overview",
@@ -72,11 +77,6 @@
       "title": "Create Video Generation Task | MiniMax API Docs",
       "url": "https://platform.minimax.io/docs/api-reference/video-generation-v2-create",
       "retrieved_at": "2026-12-03"
-    },
-    {
-      "title": "SDK support — @ai-sdk/minimax（Video Models: MiniMax-H3, MiniMax-H3-Max）(api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/minimax",
-      "retrieved_at": "2026-11-04"
     }
   ]
 }

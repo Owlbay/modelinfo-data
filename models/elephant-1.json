@@ -49,8 +49,8 @@
     "status": "active",
     "release_date": null,
     "knowledge_cutoff": null,
-    "description": "A 9B decision model that turns structured context into calibrated choice, yes/no, and scoring probabilities in a single forward pass.",
-    "docs": "https://docs.baseten.co/inference/model-apis/decision-models",
+    "description": "elephant-1 is a 9B decision model, fine-tuned from Qwen3.5-9B to turn structured context into structured answers. Given a state and one or more typed questions, it returns answer probabilities and confidence in a single forward pass without generating free-form text that an application must parse.\nUse it for tasks such as routing requests, classifying cases, answering yes/no checks, or scoring against a rubric. It supports choice questions, yes/no questions, and ordered scoring, returning probabilities your application can use to select an answer or set confidence thresholds.",
+    "docs": "https://www.baseten.co/library/elephant-1/",
     "verified_at": "2026-11-27"
   },
   "providers": [
@@ -69,10 +69,15 @@
   ],
   "translations": {
     "zh": {
-      "description": "9B 决策模型，在一次前向计算中把结构化上下文转为经过校准的选择、是/否与打分概率。"
+      "description": "elephant-1 是一款 9B 决策模型，基于 Qwen3.5-9B 微调，将结构化上下文转化为结构化答案。给定一个状态和一个或多个带类型的问题，它在单次前向传播中返回答案概率和置信度，而不生成应用还需解析的自由格式文本。\n可将其用于路由请求、案例分类、回答是/否检查或按评分标准打分等任务。它支持选择题、是/否题和有序评分，返回的概率可供您的应用用来选择答案或设置置信度阈值。"
     }
   },
   "sources": [
+    {
+      "title": "Baseten Model Library — elephant-1",
+      "url": "https://www.baseten.co/library/elephant-1/",
+      "retrieved_at": "2026-12-23"
+    },
     {
       "title": "Decision models — supported models, slugs, context limits, image inputs, SDK clients",
       "url": "https://docs.baseten.co/inference/model-apis/decision-models",
@@ -86,11 +91,6 @@
     {
       "title": "Baseten pricing — decision model token prices (input only)",
       "url": "https://www.baseten.co/pricing/",
-      "retrieved_at": "2026-11-27"
-    },
-    {
-      "title": "Baseten Model Library — elephant-1",
-      "url": "https://www.baseten.co/library/elephant-1/",
       "retrieved_at": "2026-11-27"
     },
     {

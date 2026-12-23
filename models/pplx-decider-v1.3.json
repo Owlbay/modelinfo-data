@@ -50,8 +50,8 @@
     "status": "active",
     "release_date": null,
     "knowledge_cutoff": null,
-    "description": null,
-    "docs": "https://docs.perplexity.ai/docs/decisions/decisions",
+    "description": "Recommended default. Start here for nuanced judgments, such as grading against a detailed rubric or checking a claim against long source text, or where a wrong answer is costly.\nBoth models accept text and images, have a 256K-token context window, answer all four question types, and take the same request.",
+    "docs": "https://docs.perplexity.ai/docs/decisions/decisions#models",
     "verified_at": "2026-12-22"
   },
   "providers": [
@@ -69,11 +69,16 @@
     "pplx-decider-latest",
     "perplexity/pplx-decider-latest"
   ],
+  "translations": {
+    "zh": {
+      "description": "推荐的默认选择。需要细致判断时从这里开始，例如按详细的评分标准打分、对照长篇原文核查某个说法，或答错代价高昂的场景。\n两个模型都接受文本和图像，具有 256K token 的上下文窗口，可回答全部四种问题类型，并使用相同的请求格式。"
+    }
+  },
   "sources": [
     {
       "title": "Decisions: pplx-decider-v1.3 (27B, alias pplx-decider-latest), text and image input, 256K-token context window, Python/TypeScript SDK client.decisions.create",
-      "url": "https://docs.perplexity.ai/docs/decisions/decisions",
-      "retrieved_at": "2026-12-22"
+      "url": "https://docs.perplexity.ai/docs/decisions/decisions#models",
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Decisions API pricing: pplx-decider-v1.3 $0.02 per 1M input tokens, output tokens free, no per-request fee",

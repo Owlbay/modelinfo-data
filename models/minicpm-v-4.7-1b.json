@@ -38,8 +38,8 @@
     "status": "active",
     "release_date": "2026-10-12",
     "knowledge_cutoff": null,
-    "description": "Open-weight multimodal model with 1.55B parameters. The docs list a 256K context and support for single-image, multi-image, and video understanding. Thinking is switched with enable_thinking; no effort values are listed. The page does not publish a calendar date, a maximum output, a standard API price, or a first-party request URL.",
-    "docs": "https://openbmb.cn/docs/en/guides/minicpm-v/minicpm-v-4.7",
+    "description": "MiniCPM-V 4.7 is the newest generation of the MiniCPM-V series, offered in two sizes: the edge-friendly 1B and the sparse MoE 35B-A3B — the first MoE model in the series. It carries on the family's single-image, multi-image and video understanding, and focuses on answering one question: can an MoE model run smoothly on device? With the Lookahead Expert Scheduling (LES) expert prefetch scheduling proposed alongside MiniCPM-V 4.7, layer-wise fine-grained quantization and DSpark speculative decoding, the 35B-A3B becomes the first open-source MoE model that runs fluently on device without sacrificing performance, reaching 13+ tokens/s decoding on an iPhone 17 Pro Max.",
+    "docs": "https://openbmb.cn/docs/en/models/minicpm-v/minicpm-v-4.7",
     "verified_at": "2026-12-22"
   },
   "providers": [
@@ -58,10 +58,15 @@
   ],
   "translations": {
     "zh": {
-      "description": "开放权重多模态模型，参数 1.55B。文档列出 256K 上下文，并支持单图、多图和视频理解。思考由 enable_thinking 开关控制，没有列出强度取值。页面没有给出日历日期、最大输出、API 标准价或第一方请求 URL。"
+      "description": "MiniCPM-V 4.7 是 MiniCPM-V 系列的最新一代，提供两种规格：适合端侧的 1B 和稀疏 MoE 的 35B-A3B——后者是该系列首个 MoE 模型。它延续了该系列的单图、多图和视频理解能力，并专注于回答一个问题：MoE 模型能否在设备上流畅运行？借助与 MiniCPM-V 4.7 一同提出的 Lookahead Expert Scheduling（LES）专家预取调度、逐层细粒度量化和 DSpark 投机解码，35B-A3B 成为首个在设备上流畅运行且不牺牲性能的开源 MoE 模型，在 iPhone 17 Pro Max 上解码速度达 13 tokens/s 以上。"
     }
   },
   "sources": [
+    {
+      "title": "MiniCPM-V 4.7 — OpenBMB Docs",
+      "url": "https://openbmb.cn/docs/en/models/minicpm-v/minicpm-v-4.7",
+      "retrieved_at": "2026-12-23"
+    },
     {
       "title": "MiniCPM-V 4.7 | OpenBMB",
       "url": "https://openbmb.cn/docs/en/guides/minicpm-v/minicpm-v-4.7",
@@ -71,11 +76,6 @@
       "title": "Changelog | OpenBMB Knowledge Base",
       "url": "https://openbmb.cn/docs/en/changelog",
       "retrieved_at": "2026-10-31"
-    },
-    {
-      "title": "MiniCPM-V API Guide | OpenBMB GitHub",
-      "url": "https://github.com/OpenBMB/MiniCPM-V/blob/main/docs/api.md",
-      "retrieved_at": "2026-11-04"
     },
     {
       "title": "openbmb/MiniCPM-V-4.7-1B config.json",

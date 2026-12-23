@@ -41,8 +41,8 @@
     "status": "retired",
     "release_date": "2026-06-02",
     "knowledge_cutoff": null,
-    "description": "Multilingual, multimodal model for detecting unsafe and toxic content.",
-    "docs": "https://build.nvidia.com/nvidia/nemotron-3.5-content-safety/modelcard",
+    "description": "The Nemotron 3.5 Content Safety model is a small language model (SLM) that uses Google's Gemma-3-4B-it as the base and is fine-tuned by NVIDIA on multimodal and multilingual content-safety related datasets. It can act as a content-safety moderator for both inputs to and responses from LLMs and VLMs. It can be considered an extension of the popular Nemotron 8B content-safety model, which evaluates the safety of prompts and responses only for LLMs. The model takes as input a prompt, an optional image, and an optional response, and returns a string containing safety labels for the input (prompt and image) and for the response (if present). If either the input or the response is unsafe, it can also optionally return a list of the safety categories that were violated. The model uses the same safety taxonomy as the Nemotron 8B content-safety model.",
+    "docs": "https://build.nvidia.com/nvidia/nemotron-3.5-content-safety",
     "verified_at": "2026-12-22",
     "lifecycle": {
       "shutdown_date": "2026-12-16",
@@ -65,10 +65,15 @@
   ],
   "translations": {
     "zh": {
-      "description": "用于检测不安全和有害内容的多语言、多模态模型。"
+      "description": "Nemotron 3.5 Content Safety 模型是一款小语言模型（SLM），以 Google 的 Gemma-3-4B-it 为基础，由 NVIDIA 在多模态和多语言内容安全相关数据集上微调。它可以作为内容安全审核器，审核 LLM 和 VLM 的输入与回复。可将其视为广受使用的 Nemotron 8B 内容安全模型的扩展，后者仅评估 LLM 的提示和回复的安全性。该模型接收一个提示、一张可选图像和一个可选回复作为输入，返回一个字符串，包含针对输入（提示和图像）以及回复（如有）的安全标签。如果输入或回复不安全，它还可以选择返回被违反的安全类别列表。该模型使用与 Nemotron 8B 内容安全模型相同的安全分类体系。"
     }
   },
   "sources": [
+    {
+      "title": "nemotron-3.5-content-safety Model by NVIDIA | NVIDIA NIM",
+      "url": "https://build.nvidia.com/nvidia/nemotron-3.5-content-safety",
+      "retrieved_at": "2026-12-23"
+    },
     {
       "title": "nemotron-3.5-content-safety Model Card | NVIDIA NIM",
       "url": "https://build.nvidia.com/nvidia/nemotron-3.5-content-safety/modelcard",
@@ -80,34 +85,9 @@
       "retrieved_at": "2026-10-11"
     },
     {
-      "title": "models.dev — SDK npm mapping (api.sdk only)",
-      "url": "https://models.dev/api.json",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — openai (api.sdk only)",
-      "url": "https://github.com/openai/openai-node",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai-compatible (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/openai-compatible-providers",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/openai",
-      "retrieved_at": "2026-10-13"
-    },
-    {
       "title": "NVIDIA nemotron-3.5-content-safety inference API",
       "url": "https://docs.api.nvidia.com/nim/reference/nvidia-nemotron-3-5-content-safety-infer",
       "retrieved_at": "2026-10-20"
-    },
-    {
-      "title": "nemotron-3.5-content-safety Model by NVIDIA | NVIDIA NIM",
-      "url": "https://build.nvidia.com/nvidia/nemotron-3.5-content-safety",
-      "retrieved_at": "2026-12-22"
     }
   ]
 }

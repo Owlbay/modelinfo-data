@@ -43,7 +43,7 @@
     "status": "deprecated",
     "release_date": "2024-02-29",
     "knowledge_cutoff": null,
-    "description": "Our first reranker model maximizing search and RAG relevance",
+    "description": "jina-reranker-v1-base-en is a 137M-parameter English cross-encoder reranker that refines search results by performing token-level analysis of query-document pairs. It delivers a 20% improvement in search accuracy over baseline vector search, making it the workhorse of Jina's first-generation reranker family. It is now superseded by the multilingual v2 and listwise v3 families.",
     "docs": "https://jina.ai/models/jina-reranker-v1-base-en/",
     "verified_at": "2026-11-27"
   },
@@ -59,11 +59,16 @@
     }
   ],
   "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "jina-reranker-v1-base-en 是一款 137M 参数的英语交叉编码器重排序器，通过对查询-文档对进行 token 级分析来优化搜索结果。它的搜索准确度比基线向量搜索提高 20%，是 Jina 第一代重排序器家族的主力。现在它已被多语言 v2 和列表式 v3 系列取代。"
+    }
+  },
   "sources": [
     {
       "title": "jina-reranker-v1-base-en | Jina AI（This model is deprecated by newer models：jina-reranker-v2-base-multilingual）",
       "url": "https://jina.ai/models/jina-reranker-v1-base-en/",
-      "retrieved_at": "2026-11-27"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Jina API reference — TextRerankerRequest",

@@ -45,7 +45,7 @@
     "status": "deprecated",
     "release_date": "2023-10-28",
     "knowledge_cutoff": null,
-    "description": "On par with OpenAI's text-embedding-ada-002",
+    "description": "jina-embeddings-v2-base-en is a 137M-parameter English text embedding model with an 8,192-token context window — 16× the standard 512-token limit of its era. Built on a BERT-small backbone with symmetric bidirectional ALiBi (Attention with Linear Biases), it was the first open-source Jina embedding to natively handle long documents without truncation or chunking. It produces 768-dimensional vectors and remains a solid choice for English-only retrieval where multilingual or long-context v3/v5 features are not needed.",
     "docs": "https://jina.ai/models/jina-embeddings-v2-base-en/",
     "verified_at": "2026-11-27"
   },
@@ -61,11 +61,16 @@
     }
   ],
   "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "jina-embeddings-v2-base-en 是一款 137M 参数的英语文本嵌入模型，上下文窗口为 8,192 token——是同时代标准 512 token 限制的 16 倍。它构建于带对称双向 ALiBi（带线性偏置的注意力）的 BERT-small 骨干网络之上，是首个无需截断或分块即可原生处理长文档的开源 Jina 嵌入模型。它生成 768 维向量，对于不需要 v3/v5 多语言或长上下文特性的纯英语检索仍是可靠选择。"
+    }
+  },
   "sources": [
     {
       "title": "jina-embeddings-v2-base-en | Jina AI（This model is deprecated by newer models：jina-embeddings-v3）",
       "url": "https://jina.ai/models/jina-embeddings-v2-base-en/",
-      "retrieved_at": "2026-11-27"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Jina Embeddings v2 Base EN model card",

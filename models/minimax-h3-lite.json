@@ -37,7 +37,7 @@
     "status": "active",
     "release_date": null,
     "knowledge_cutoff": null,
-    "description": "The lightweight variant. Supports text-to-video, image-to-video (first / last frame), and reference-to-video (reference image / video / audio); 480P / 768P resolution, 2K is not supported; 4–15s duration.",
+    "description": "On some hardware, H3-Lite generates a five-second 768P clip in about eight seconds. Video output for that clip costs about $0.20, with lower rates for high-volume use.\nH3-Lite's speed and low cost make it easier to work efficiently. Early in a project, you can test several ideas, compare the results, and choose a direction while spending less time and money.",
     "docs": "https://platform.minimax.io/docs/api-reference/video-generation-v2-create",
     "verified_at": "2026-11-30"
   },
@@ -57,18 +57,23 @@
   ],
   "translations": {
     "zh": {
-      "description": "轻量版本。支持文生视频、图生视频（首帧/尾帧）和参考生视频（参考图像/视频/音频）；分辨率为 480P/768P，不支持 2K；时长 4–15 秒。"
+      "description": "在部分硬件上，H3-Lite 生成一段 5 秒的 768P 视频约需 8 秒。该视频的输出成本约为 0.20 美元，大批量使用费率更低。\nH3-Lite 速度快、成本低，让高效工作更容易。在项目早期，你可以测试多个想法、比较结果并选定方向，同时花费更少的时间和金钱。"
     }
   },
   "sources": [
     {
-      "title": "Model List | MiniMax API Docs",
-      "url": "https://platform.minimax.io/docs/faq/models",
-      "retrieved_at": "2026-11-02"
-    },
-    {
       "title": "Create Video Generation Task | MiniMax API Docs",
       "url": "https://platform.minimax.io/docs/api-reference/video-generation-v2-create",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "The H3 Family: Models, Community, and What's Next - MiniMax Research | MiniMax",
+      "url": "https://www.minimax.io/blog/minimax-h3-family",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model List | MiniMax API Docs",
+      "url": "https://platform.minimax.io/docs/faq/models",
       "retrieved_at": "2026-11-02"
     },
     {

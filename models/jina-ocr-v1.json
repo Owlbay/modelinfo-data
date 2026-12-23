@@ -53,7 +53,7 @@
     "status": "active",
     "release_date": "2026-09-14",
     "knowledge_cutoff": null,
-    "description": "Page-to-Markdown document parser handling text, formulas, tables and reading order; used by the Reader API.",
+    "description": "jina-ocr-v1 turns a page into Markdown in one pass: text, formulas, tables and reading order together. What makes it different is where the engineering went. Parsing quality is crowded, so the model attacks the part that actually costs money in production, which is decoding. OCR output is locally predictable, so the model drafts three tokens ahead and lets the verifier check them greedily. Because verification is greedy, the result is lossless, byte-identical to plain autoregressive decoding, and the model commits 2.7 tokens per verifier pass on average instead of one.\nThe rest follows from the same goal. It is a mixture of experts with 3.4B total parameters but only about 570M active per token, so the running cost is that of a small model while the capacity is not. It scores 91.14 on OmniDocBench v1.6 and 83.4 on olmOCR-Bench at its default dynamic-resolution setting.\nLanguage coverage is inherited from the base model. DeepSeek-OCR was pretrained on 30M PDF pages spanning about 100 languages, and jina-ocr-v1 keeps that encoder and decoder, so the same breadth applies to document parsing.\nReaderLM-v2 converts already-extracted HTML into Markdown. jina-ocr-v1 starts one step earlier and reads the rendered page itself.",
     "docs": "https://jina.ai/models/jina-ocr-v1",
     "verified_at": "2026-11-04"
   },
@@ -80,14 +80,14 @@
   "aliases": [],
   "translations": {
     "zh": {
-      "description": "页面转 Markdown 的文档解析器，可处理文本、公式、表格和阅读顺序；供 Reader API 使用。"
+      "description": "jina-ocr-v1 一次完成将页面转换为 Markdown：文本、公式、表格和阅读顺序一并处理。它的不同之处在于工程投入的方向。解析质量领域已经很拥挤，因此该模型主攻生产中真正花钱的环节，即解码。OCR 输出在局部是可预测的，所以模型提前起草三个 token，再让验证器以贪心方式检查它们。由于验证是贪心的，结果是无损的，与普通自回归解码逐字节一致，并且模型平均每次验证器推理提交 2.7 个 token，而不是一个。\n其余设计都服务于同一目标。它是一个专家混合模型，总参数 3.4B，但每个 token 只激活约 570M，因此运行成本相当于小模型，而容量并不小。在默认动态分辨率设置下，它在 OmniDocBench v1.6 上得分 91.14，在 olmOCR-Bench 上得分 83.4。\n语言覆盖继承自基础模型。DeepSeek-OCR 在覆盖约 100 种语言的 3000 万页 PDF 上预训练，jina-ocr-v1 保留了其编码器和解码器，因此同样的广度适用于文档解析。\nReaderLM-v2 将已提取的 HTML 转换为 Markdown。jina-ocr-v1 则从更早一步开始，直接读取渲染后的页面本身。"
     }
   },
   "sources": [
     {
       "title": "jina-ocr-v1 | Jina AI",
       "url": "https://jina.ai/models/jina-ocr-v1",
-      "retrieved_at": "2026-10-11"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Jina AI API docs",
@@ -103,31 +103,6 @@
       "title": "Jina Search Foundation API - OpenAPI",
       "url": "https://api.jina.ai/openapi.json",
       "retrieved_at": "2026-10-11"
-    },
-    {
-      "title": "SDK support — openai (api.sdk only)",
-      "url": "https://github.com/openai/openai-node",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai-compatible (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/openai-compatible-providers",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/openai",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "Jina AI meta-prompt v14 (Reader API) | jina-ai GitHub",
-      "url": "https://github.com/jina-ai/meta-prompt/blob/main/v14.txt",
-      "retrieved_at": "2026-11-04"
-    },
-    {
-      "title": "Jina AI API OpenAPI spec | jina-ai GitHub",
-      "url": "https://github.com/jina-ai/meta-prompt/blob/main/api-docs/openapi.json",
-      "retrieved_at": "2026-11-04"
     }
   ]
 }

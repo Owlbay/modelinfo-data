@@ -45,7 +45,7 @@
     "status": "active",
     "release_date": null,
     "knowledge_cutoff": null,
-    "description": "腾讯混元开源的交互式视频世界模型，支持多轮文本指令与相机控制交替驱动，逐段生成并持续演化视频世界。凭借世界记忆能力，支持长时视频生成，并可借助世界模型底座提升场景一致性；最高支持 1080P 输出，最长可连续生成 60 秒视频。",
+    "description": "Hy 实时世界模型（Hy-Nomas） 是面向自由交互的世界生成模型，将语言指令、镜头运动与视觉记忆融合在同一个持续演进的世界中。创建世界后，通过 WebSocket 长连接实时接收视频画面；运行过程中可随时下发文字指令或镜头轨迹，一轮一轮地决定接下来发生什么、从哪个角度看，完成后输出成片视频。",
     "docs": "https://cloud.tencent.com/document/product/1823/141361",
     "verified_at": "2026-12-22"
   },
@@ -72,10 +72,15 @@
   "aliases": [],
   "translations": {
     "en": {
-      "description": "Tencent Hunyuan's open-source interactive video world model, driven alternately by multiple rounds of text instructions and camera control, generating and continuously evolving a video world segment by segment. With world memory it supports long video generation and improves scene consistency through its world-model foundation; it supports up to 1080P output and up to 60 seconds of continuous generation."
+      "description": "The Hy real-time world model (Hy-Nomas) is a world generation model for free interaction that fuses language instructions, camera motion and visual memory into one continuously evolving world. After a world is created, video frames are received in real time over a long-lived WebSocket connection; while running, text instructions or camera trajectories can be sent at any time to decide, round by round, what happens next and from which angle it is viewed, and a finished video is output when done."
     }
   },
   "sources": [
+    {
+      "title": "大模型服务平台 TokenHub Hy Nomas 调用指南",
+      "url": "https://cloud.tencent.com/document/product/1823/141361",
+      "retrieved_at": "2026-12-23"
+    },
     {
       "title": "大模型服务平台 TokenHub 模型列表",
       "url": "https://cloud.tencent.com/document/product/1823/130051",
@@ -84,11 +89,6 @@
     {
       "title": "大模型服务平台 TokenHub 模型价格",
       "url": "https://cloud.tencent.com/document/product/1823/130055",
-      "retrieved_at": "2026-12-22"
-    },
-    {
-      "title": "大模型服务平台 TokenHub Hy Nomas 调用指南",
-      "url": "https://cloud.tencent.com/document/product/1823/141361",
       "retrieved_at": "2026-12-22"
     }
   ]

@@ -52,8 +52,8 @@
     "status": "active",
     "release_date": "2026-06-17",
     "knowledge_cutoff": null,
-    "description": "Speechmatics multilingual speech-to-text model that handles speakers switching languages mid-conversation, available for Batch and, since 2026-10-13, Realtime transcription. The stored price is the Batch rate; Realtime is $0.40 per hour.",
-    "docs": "https://docs.speechmatics.com/speech-to-text/models",
+    "description": "Melia 1 is a multilingual model. It transcribes audio that contains more than one language, including speakers who switch language mid-conversation, and returns a single continuous transcript. It does not require you to select a language pack, and its accuracy is on par with the Standard model.",
+    "docs": "https://docs.speechmatics.com/speech-to-text/models#melia-1",
     "verified_at": "2026-10-31"
   },
   "providers": [
@@ -89,14 +89,14 @@
   "aliases": [],
   "translations": {
     "zh": {
-      "description": "Speechmatics 多语言语音转文字模型，可处理说话人在对话中途切换语言的情况，支持批量处理，并自 2026-10-13 起支持实时转写。记录的是批量处理价格；实时转写为每小时 $0.40。"
+      "description": "Melia 1 是一款多语言模型。它转写包含多种语言的音频（包括说话人在对话中途切换语言的情况），并返回单一连续的转写文本。它不要求您选择语言包，准确率与 Standard 模型相当。"
     }
   },
   "sources": [
     {
       "title": "Models | Speechmatics Docs",
-      "url": "https://docs.speechmatics.com/speech-to-text/models",
-      "retrieved_at": "2026-12-22"
+      "url": "https://docs.speechmatics.com/speech-to-text/models#melia-1",
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Pricing（melia-1: Pre-recorded $0.24/hr, Real-time $0.40/hr base rate）| Speechmatics",
@@ -112,11 +112,6 @@
       "title": "Official API reference",
       "url": "https://docs.speechmatics.com/api-ref/batch/create-a-new-job",
       "retrieved_at": "2026-10-11"
-    },
-    {
-      "title": "SDK support — @speechmatics/batch-client (api.sdk only)",
-      "url": "https://github.com/speechmatics/speechmatics-js-sdk",
-      "retrieved_at": "2026-10-31"
     },
     {
       "title": "Release Notes（2026.10.13 Realtime SaaS: Melia 1 now available in Realtime）| Speechmatics",

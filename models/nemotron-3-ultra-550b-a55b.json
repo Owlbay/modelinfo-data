@@ -45,7 +45,7 @@
     "status": "active",
     "release_date": "2026-06-04",
     "knowledge_cutoff": "2025-09",
-    "description": "Open, efficient hybrid Mamba-Transformer MoE with 1M context, excelling in agentic reasoning, coding, planning and tool calling.",
+    "description": "Nemotron-3-Ultra-550B-A55B-NVFP4 is a frontier-scale large language model (LLM) trained by NVIDIA, designed to deliver strong agentic, reasoning, and conversational capabilities. It is optimized for the most demanding workloads, including complex multi-step agents, long-context analysis, and high-accuracy reasoning over code, math, and science. Like other models in the family, it responds to user queries and tasks by first generating a reasoning trace and then concluding with a final response. The model's reasoning capabilities can be configured through a flag in the chat template.\nThe model employs a hybrid Latent Mixture-of-Experts (LatentMoE) architecture, utilizing interleaved Mamba-2 and MoE layers, along with select Attention layers. Like the Super model, the Ultra model incorporates Multi-Token Prediction (MTP) layers for faster text generation and improved quality, and it is trained using an NVFP4 pre-training recipe to maximize compute efficiency. The model has 55B active parameters and 550B parameters in total.",
     "docs": "https://build.nvidia.com/nvidia/nemotron-3-ultra-550b-a55b/modelcard",
     "verified_at": "2026-11-05"
   },
@@ -65,14 +65,14 @@
   ],
   "translations": {
     "zh": {
-      "description": "开放、高效的 Mamba-Transformer 混合 MoE 模型，支持 1M 上下文，在智能体推理、编程、规划和工具调用方面表现出色。"
+      "description": "Nemotron-3-Ultra-550B-A55B-NVFP4 是 NVIDIA 训练的前沿规模大语言模型（LLM），旨在提供强大的智能体、推理和对话能力。它针对最苛刻的工作负载进行了优化，包括复杂的多步智能体、长上下文分析，以及在代码、数学和科学上的高准确度推理。与该家族的其他模型一样，它在响应用户查询和任务时先生成推理轨迹，再给出最终回复。模型的推理能力可通过聊天模板中的一个标志进行配置。\n该模型采用混合潜在专家混合（LatentMoE）架构，使用交错的 Mamba-2 和 MoE 层以及部分注意力层。与 Super 模型一样，Ultra 模型引入了多 token 预测（MTP）层，以实现更快的文本生成和更高的质量，并使用 NVFP4 预训练配方进行训练以最大化计算效率。该模型有 55B 激活参数、总计 550B 参数。"
     }
   },
   "sources": [
     {
       "title": "nemotron-3-ultra-550b-a55b Model Card | NVIDIA NIM",
       "url": "https://build.nvidia.com/nvidia/nemotron-3-ultra-550b-a55b/modelcard",
-      "retrieved_at": "2026-10-11"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "nvidia / nemotron-3-ultra-550b-a55b | NVIDIA NIM API Reference",
@@ -83,26 +83,6 @@
       "title": "Create chat completion (nvidia/nemotron-3-ultra-550b-a55b) | NVIDIA NIM API Reference",
       "url": "https://docs.api.nvidia.com/nim/reference/nvidia-nemotron-3-ultra-550b-a55b-infer",
       "retrieved_at": "2026-11-05"
-    },
-    {
-      "title": "models.dev — SDK npm mapping (api.sdk only)",
-      "url": "https://models.dev/api.json",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — openai (api.sdk only)",
-      "url": "https://github.com/openai/openai-node",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai-compatible (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/openai-compatible-providers",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/openai",
-      "retrieved_at": "2026-10-13"
     }
   ]
 }

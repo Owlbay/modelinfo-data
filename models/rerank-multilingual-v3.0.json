@@ -46,8 +46,8 @@
     "status": "active",
     "release_date": "2024-04-09",
     "knowledge_cutoff": null,
-    "description": "Reranker for non-English documents and JSON.",
-    "docs": "https://docs.cohere.com/docs/rerank-overview",
+    "description": "A model for documents and semi-structure data (JSON) that are not in English. Supports the same languages as embed-multilingual-v3.0.",
+    "docs": "https://docs.cohere.com/docs/rerank",
     "verified_at": "2026-10-11"
   },
   "providers": [
@@ -64,10 +64,15 @@
   "aliases": [],
   "translations": {
     "zh": {
-      "description": "面向非英文文档和 JSON 的重排模型。"
+      "description": "面向非英语文档和半结构化数据（JSON）的模型。支持与 embed-multilingual-v3.0 相同的语言。"
     }
   },
   "sources": [
+    {
+      "title": "Rerank Overview (context length of 4096 tokens) | Cohere Docs",
+      "url": "https://docs.cohere.com/docs/rerank",
+      "retrieved_at": "2026-12-23"
+    },
     {
       "title": "Rerank Multilingual v3.0 | Cohere Docs",
       "url": "https://docs.cohere.com/docs/rerank-overview",
@@ -84,11 +89,6 @@
       "retrieved_at": "2026-10-10"
     },
     {
-      "title": "Rerank Overview (context length of 4096 tokens) | Cohere Docs",
-      "url": "https://docs.cohere.com/docs/rerank",
-      "retrieved_at": "2026-10-10"
-    },
-    {
       "title": "Advanced Retrieval Launch release (Rerank 3) | Cohere Release Notes",
       "url": "https://docs.cohere.com/changelog/advanced-retrieval-launch",
       "retrieved_at": "2026-10-11"
@@ -97,16 +97,6 @@
       "title": "存档：官方模型发布/价格文档（原网址 https://cohere.com/pricing）",
       "url": "https://web.archive.org/web/20240830235218/https://cohere.com/pricing",
       "retrieved_at": "2026-10-11"
-    },
-    {
-      "title": "SDK support — cohere-ai (api.sdk only)",
-      "url": "https://github.com/cohere-ai/cohere-typescript",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/cohere (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/cohere",
-      "retrieved_at": "2026-10-13"
     }
   ]
 }

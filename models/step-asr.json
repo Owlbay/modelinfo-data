@@ -38,14 +38,12 @@
       "cache_write": null
     }
   ],
-  "features": [
-    "streaming"
-  ],
+  "features": [],
   "info": {
     "status": "active",
     "release_date": null,
     "knowledge_cutoff": null,
-    "description": "Speech recognition for Chinese and English, supporting realtime and offline recognition.",
+    "description": "An ASR model with strong Chinese and English recognition. It distinguishes speech from noise and supports mixed Chinese-English speech and heavily accented Mandarin for voice input, voice control, and meeting transcription.",
     "docs": "https://platform.stepfun.ai/docs/en/guides/models/overview",
     "verified_at": "2026-12-22"
   },
@@ -70,29 +68,24 @@
   "aliases": [],
   "translations": {
     "zh": {
-      "description": "中英文语音识别，支持实时和离线识别。"
+      "description": "一款中英文识别能力出色的 ASR 模型。它能区分语音与噪声，支持中英混说和口音较重的普通话，适用于语音输入、语音控制和会议转写。"
     }
   },
   "sources": [
+    {
+      "title": "Model Overview | StepFun Documentation",
+      "url": "https://platform.stepfun.ai/docs/en/guides/models/overview",
+      "retrieved_at": "2026-12-23"
+    },
     {
       "title": "Pricing and Rate Limits | StepFun Documentation",
       "url": "https://platform.stepfun.ai/docs/en/guides/pricing/details",
       "retrieved_at": "2026-11-04"
     },
     {
-      "title": "Model Overview | StepFun Documentation",
-      "url": "https://platform.stepfun.ai/docs/en/guides/models/overview",
-      "retrieved_at": "2026-10-11"
-    },
-    {
       "title": "API 定价 | StepFun 开放平台文档",
       "url": "https://platform.stepfun.com/docs/zh/guides/pricing/details",
       "retrieved_at": "2026-12-22"
-    },
-    {
-      "title": "StepAudio-Skills step-asr transcribe.py | stepfun-ai GitHub",
-      "url": "https://github.com/stepfun-ai/StepAudio-Skills/blob/main/skills/step-asr/scripts/transcribe.py",
-      "retrieved_at": "2026-11-04"
     },
     {
       "title": "音频转写（POST https://api.stepfun.com/v1/audio/transcriptions；model 支持 stepaudio-2.5-asr、step-asr（旧模型名称））| 阶跃星辰开放平台",
@@ -103,11 +96,6 @@
       "title": "语音识别（流式返回文本）（POST /v1/audio/asr/sse；model 支持 stepaudio-2-asr-pro、stepaudio-2.5-asr、stepaudio-3-asr-max）| 阶跃星辰开放平台",
       "url": "https://platform.stepfun.com/docs/zh/api-reference/audio/asr-sse",
       "retrieved_at": "2026-11-04"
-    },
-    {
-      "title": "StepAudio-Skills step-asr（HTTP SSE streaming）| stepfun-ai GitHub",
-      "url": "https://github.com/stepfun-ai/StepAudio-Skills/blob/main/skills/step-asr/SKILL.md",
-      "retrieved_at": "2026-12-23"
     }
   ]
 }

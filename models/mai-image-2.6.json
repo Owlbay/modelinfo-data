@@ -50,8 +50,8 @@
     "status": "active",
     "release_date": "2026-09-04",
     "knowledge_cutoff": null,
-    "description": "Microsoft AI text-to-image generation and image-to-image editing model with stronger text rendering, portraits and 3D imagery.",
-    "docs": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/use-foundry-models-mai-image",
+    "description": "MAI-Image-2.6 is a diffusion-based generative model designed for both high-quality text-to-image synthesis and precise, controllable image-to-image editing. It progressively transforms random noise into a coherent image aligned with a given text prompt, leveraging a flow-matching loss to learn a continuous transformation between the noise distribution and the data distribution. MAI-Image-2.6 excels at precise, surgical edits with consistency - enabling users and developers to make targeted object edits, adapt layouts, update text, clean up artifacts like motion blur, and preserve visual consistency across iterations.",
+    "docs": "https://ai.azure.com/catalog/models/MAI-Image-2.6",
     "verified_at": "2026-12-22"
   },
   "providers": [
@@ -70,10 +70,15 @@
   ],
   "translations": {
     "zh": {
-      "description": "Microsoft AI 文生图和图像编辑（图生图）模型，在文字渲染、人像和 3D 图像方面更强。"
+      "description": "MAI-Image-2.6 是一款基于扩散的生成模型，专为高质量文生图合成和精确可控的图生图编辑而设计。它利用流匹配损失学习噪声分布与数据分布之间的连续变换，将随机噪声逐步转化为与给定文本提示相符的连贯图像。MAI-Image-2.6 擅长一致的精准手术式编辑，让用户和开发者能够进行有针对性的物体编辑、调整布局、更新文字、清除运动模糊等伪影，并在多次迭代中保持视觉一致性。"
     }
   },
   "sources": [
+    {
+      "title": "MAI-Image-2.6 — Microsoft Foundry Model Catalog",
+      "url": "https://ai.azure.com/catalog/models/MAI-Image-2.6",
+      "retrieved_at": "2026-12-23"
+    },
     {
       "title": "Deploy and use MAI image models in Microsoft Foundry | Microsoft Learn",
       "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/use-foundry-models-mai-image",
@@ -83,21 +88,6 @@
       "title": "Pushing the quality-cost frontier with MAI-Image-2.6 | Microsoft AI",
       "url": "https://microsoft.ai/news/pushing-the-quality-cost-frontier-with-mai-image-2-6/",
       "retrieved_at": "2026-10-11"
-    },
-    {
-      "title": "SDK support — openai (api.sdk only)",
-      "url": "https://github.com/openai/openai-node",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai-compatible (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/openai-compatible-providers",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/openai",
-      "retrieved_at": "2026-10-13"
     },
     {
       "title": "Azure Retail Prices API（MAI Models：Image 2.6 Text Input Glbl / Image Output Glbl）| Microsoft",

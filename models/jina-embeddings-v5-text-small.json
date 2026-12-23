@@ -51,7 +51,7 @@
     "status": "active",
     "release_date": "2026-02-18",
     "knowledge_cutoff": null,
-    "description": "Multilingual text embedding model (677M parameters) with task-specific adapters.",
+    "description": "jina-embeddings-v5-text-small is a 677M-parameter multilingual text embedding model built on the Qwen3-0.6B-Base backbone. It supports 32K token context, produces 1024-dimensional embeddings with Matryoshka truncation down to 32 dimensions, and achieves the highest MTEB average among all models under 1B parameters. It is the default embedding model for Jina's API and the primary recommendation for production RAG pipelines.",
     "docs": "https://jina.ai/models/jina-embeddings-v5-text-small",
     "verified_at": "2026-10-11"
   },
@@ -70,14 +70,14 @@
   "aliases": [],
   "translations": {
     "zh": {
-      "description": "多语言文本向量模型（677M 参数），带有任务专用适配器。"
+      "description": "jina-embeddings-v5-text-small 是一款基于 Qwen3-0.6B-Base 骨干网络构建的 677M 参数多语言文本嵌入模型。它支持 32K token 上下文，生成 1024 维嵌入，可用 Matryoshka 截断降至 32 维，在所有 1B 参数以下模型中取得最高的 MTEB 平均分。它是 Jina API 的默认嵌入模型，也是生产级 RAG 流水线的首选推荐。"
     }
   },
   "sources": [
     {
       "title": "jina-embeddings-v5-text-small | Jina AI",
       "url": "https://jina.ai/models/jina-embeddings-v5-text-small",
-      "retrieved_at": "2026-10-11"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Jina AI API docs",
@@ -98,26 +98,6 @@
       "title": "Jina Search Foundation API - OpenAPI",
       "url": "https://api.jina.ai/openapi.json",
       "retrieved_at": "2026-10-11"
-    },
-    {
-      "title": "SDK support — openai (api.sdk only)",
-      "url": "https://github.com/openai/openai-node",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai-compatible (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/openai-compatible-providers",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/openai",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — jina-ai-provider (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/community-providers/jina-ai",
-      "retrieved_at": "2026-10-13"
     }
   ]
 }

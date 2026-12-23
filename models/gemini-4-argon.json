@@ -61,7 +61,7 @@
     "status": "retired",
     "release_date": "2026-10-13",
     "knowledge_cutoff": "2026-03",
-    "description": "Flagship reasoning model for complex software engineering, deep mathematical and scientific problem solving, and autonomous multi-step agents. The default synchronous max output is 65,536 tokens; long decode can continue up to 1,048,576 tokens minus the input. Standard price is $4 input, $20 output, and $0.20 implicit cache read per 1M tokens. Also supports code execution, computer use (preview), search grounding, URL context, and file search.",
+    "description": "Gemini 4 Argon (gemini-4-argon) is a deprecated Gemini 4 frontier reasoning model. API requests from existing projects automatically route to Gemini Carbon. New projects cannot call gemini-4-argon. Like Carbon, it supports a unified 1M-token context window and long decode up to 1M tokens.",
     "docs": "https://ai.google.dev/gemini-api/docs/models/gemini-4-argon",
     "verified_at": "2026-12-17"
   },
@@ -94,10 +94,15 @@
   "aliases": [],
   "translations": {
     "zh": {
-      "description": "旗舰推理模型，面向复杂软件工程、深度数学与科学问题求解，以及自主多步智能体。同步默认最大输出为 65,536 token；开启 long decode 后，输出可延续到 1,048,576 减去输入。标准价为每百万 token 输入 4 美元、输出 20 美元、隐式缓存读取 0.20 美元。另支持代码执行、Computer use（预览）、搜索接地、URL context 和 File search。"
+      "description": "Gemini 4 Argon（gemini-4-argon）是一款已弃用的 Gemini 4 前沿推理模型。来自现有项目的 API 请求会自动路由到 Gemini Carbon。新项目无法调用 gemini-4-argon。与 Carbon 一样，它支持统一的 100 万 token 上下文窗口和最高 100 万 token 的长解码。"
     }
   },
   "sources": [
+    {
+      "title": "Gemini 4 Argon — Gemini API Docs",
+      "url": "https://ai.google.dev/gemini-api/docs/models/gemini-4-argon",
+      "retrieved_at": "2026-12-23"
+    },
     {
       "title": "Gemini 4 Argon | Gemini API",
       "url": "https://aistudio.google.com/docs/models/gemini-4-argon",
@@ -124,44 +129,9 @@
       "retrieved_at": "2026-11-02"
     },
     {
-      "title": "SDK support — @google/genai (api.sdk only)",
-      "url": "https://github.com/googleapis/js-genai",
-      "retrieved_at": "2026-10-13"
-    },
-    {
       "title": "Long decode with the GenerateContent API | Gemini API",
       "url": "https://ai.google.dev/gemini-api/docs/generate-content/long-decode",
       "retrieved_at": "2026-10-15"
-    },
-    {
-      "title": "Batch_mode.ipynb — Gemini API Batch mode quickstart (official google-gemini/cookbook source)",
-      "url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Batch_mode.ipynb",
-      "retrieved_at": "2026-11-04"
-    },
-    {
-      "title": "batches.py — Google Gen AI Python SDK batch request paths (official googleapis/python-genai SDK source)",
-      "url": "https://github.com/googleapis/python-genai/blob/main/google/genai/batches.py",
-      "retrieved_at": "2026-11-04"
-    },
-    {
-      "title": "_api_client.py — Google Gen AI Python SDK base URLs and API versions (official googleapis/python-genai SDK source)",
-      "url": "https://github.com/googleapis/python-genai/blob/main/google/genai/_api_client.py",
-      "retrieved_at": "2026-11-04"
-    },
-    {
-      "title": "_transformers.py — Google Gen AI Python SDK model resource names (official googleapis/python-genai SDK source)",
-      "url": "https://github.com/googleapis/python-genai/blob/main/google/genai/_transformers.py",
-      "retrieved_at": "2026-11-04"
-    },
-    {
-      "title": "intro_gemini_4_argon.ipynb — Agent Platform (formerly Vertex AI) sample (official GoogleCloudPlatform/generative-ai sample source)",
-      "url": "https://github.com/GoogleCloudPlatform/generative-ai/blob/main/gemini/getting-started/intro_gemini_4_argon.ipynb",
-      "retrieved_at": "2026-11-04"
-    },
-    {
-      "title": "intro_gemini_curl.ipynb — Agent Platform REST request URL (official GoogleCloudPlatform/generative-ai sample source)",
-      "url": "https://github.com/GoogleCloudPlatform/generative-ai/blob/main/gemini/getting-started/intro_gemini_curl.ipynb",
-      "retrieved_at": "2026-11-04"
     },
     {
       "title": "Gemini 4 Argon (Model ID gemini-4-argon; Global: global) | Gemini Enterprise Agent Platform | Google Cloud Documentation",

@@ -45,8 +45,8 @@
     "status": "active",
     "release_date": "2026-02-26",
     "knowledge_cutoff": null,
-    "description": "Perplexity contextualized text embedding model, 2560 dimensions, for document chunks that share context.",
-    "docs": "https://docs.perplexity.ai/docs/embeddings/quickstart",
+    "description": "pplx-embed-context-v1-0.6b and pplx-embed-context-v1-4b use mean pooling and require no instruction prefix. They run on POST /v1/contextualizedembeddings and embed text only.",
+    "docs": "https://docs.perplexity.ai/docs/embeddings/contextualized-embeddings#v1-models",
     "verified_at": "2026-10-11"
   },
   "providers": [
@@ -63,18 +63,18 @@
   "aliases": [],
   "translations": {
     "zh": {
-      "description": "Perplexity 上下文向量模型，2560 维，用于共享上下文的文档分块。"
+      "description": "pplx-embed-context-v1-0.6b 和 pplx-embed-context-v1-4b 使用均值池化，无需指令前缀。它们运行在 POST /v1/contextualizedembeddings 上，仅嵌入文本。"
     }
   },
   "sources": [
     {
-      "title": "Embeddings API | Perplexity Docs",
-      "url": "https://docs.perplexity.ai/docs/embeddings/quickstart",
-      "retrieved_at": "2026-10-11"
+      "title": "Contextualized Embeddings | Perplexity Docs",
+      "url": "https://docs.perplexity.ai/docs/embeddings/contextualized-embeddings#v1-models",
+      "retrieved_at": "2026-12-23"
     },
     {
-      "title": "Contextualized Embeddings | Perplexity Docs",
-      "url": "https://docs.perplexity.ai/docs/embeddings/contextualized-embeddings",
+      "title": "Embeddings API | Perplexity Docs",
+      "url": "https://docs.perplexity.ai/docs/embeddings/quickstart",
       "retrieved_at": "2026-10-11"
     },
     {
@@ -91,11 +91,6 @@
       "title": "Introducing pplx-embed | Perplexity API Platform Forum",
       "url": "https://community.perplexity.ai/t/introducing-pplx-embed-state-of-the-art-embedding-models-for-web-scale-retrieval/4732",
       "retrieved_at": "2026-10-11"
-    },
-    {
-      "title": "SDK support — @ai-sdk/perplexity (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/perplexity",
-      "retrieved_at": "2026-10-13"
     }
   ]
 }

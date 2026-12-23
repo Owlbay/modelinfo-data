@@ -47,8 +47,8 @@
     "status": "active",
     "release_date": "2026-10-20",
     "knowledge_cutoff": null,
-    "description": "Legacy Fish Audio realtime speech-to-text model for cascaded voice agents, transcribing live audio turn by turn with turn detection; the default model on the realtime WebSocket when none is named. Followed by transcribe-stream-2.",
-    "docs": "https://docs.fish.audio/developer-guide/models-pricing/models/legacy",
+    "description": "transcribe-stream-1 is built for cascaded voice agents, where speech recognition feeds a language model and a text-to-speech model speaks the reply. It transcribes live audio turn by turn and detects when the user has finished speaking, so your agent knows when to answer.",
+    "docs": "https://docs.fish.audio/developer-guide/models-pricing/models/legacy#transcribe-stream-1",
     "verified_at": "2026-12-12"
   },
   "providers": [
@@ -65,14 +65,14 @@
   "aliases": [],
   "translations": {
     "zh": {
-      "description": "Fish Audio 的旧版实时语音识别模型，面向级联式语音 Agent，逐轮转写实时音频并检测话轮；未指定模型时是实时 WebSocket 的默认模型。后继为 transcribe-stream-2。"
+      "description": "transcribe-stream-1 为级联式语音智能体打造，在这类架构中语音识别将结果送入语言模型，再由文本转语音模型说出回复。它逐话轮转写实时音频，并检测用户何时说完，让你的智能体知道何时应答。"
     }
   },
   "sources": [
     {
       "title": "Legacy Models（transcribe-stream-1：wss://api.fish.audio/v1/asr/realtime）| Fish Audio Docs",
-      "url": "https://docs.fish.audio/developer-guide/models-pricing/models/legacy.md",
-      "retrieved_at": "2026-12-12"
+      "url": "https://docs.fish.audio/developer-guide/models-pricing/models/legacy#transcribe-stream-1",
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Pricing & Rate Limits（transcribe-stream-1 $0.36 / session hour）| Fish Audio Docs",

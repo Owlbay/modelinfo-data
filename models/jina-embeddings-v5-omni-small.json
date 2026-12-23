@@ -52,7 +52,7 @@
     "status": "active",
     "release_date": "2026-05-07",
     "knowledge_cutoff": null,
-    "description": "Multimodal embedding model (~1.74B parameters) for text, image, video, audio, and PDF in a shared 1024-dimensional space.",
+    "description": "jina-embeddings-v5-omni-small is a ~1.74B-parameter multimodal embedding model that accepts text, images, video, audio, and PDF, producing embeddings in a shared 1024-dimensional vector space. It is the default embedding model for Jina's API and offers the best accuracy-efficiency tradeoff among Jina's multimodal embedding models. Text-only outputs are bit-identical to jina-embeddings-v5-text-small, enabling seamless migration from text-only to multimodal without reindexing.",
     "docs": "https://jina.ai/models/jina-embeddings-v5-omni-small",
     "verified_at": "2026-10-11"
   },
@@ -70,14 +70,14 @@
   "aliases": [],
   "translations": {
     "zh": {
-      "description": "多模态向量模型（约 1.74B 参数），将文本、图像、视频、音频和 PDF 映射到共享的 1024 维空间。"
+      "description": "jina-embeddings-v5-omni-small 是一款约 1.74B 参数的多模态嵌入模型，接受文本、图像、视频、音频和 PDF，在共享的 1024 维向量空间中生成嵌入。它是 Jina API 的默认嵌入模型，在 Jina 的多模态嵌入模型中提供最佳的准确度与效率权衡。纯文本输出与 jina-embeddings-v5-text-small 逐位一致，可无需重建索引地从纯文本无缝迁移到多模态。"
     }
   },
   "sources": [
     {
       "title": "jina-embeddings-v5-omni-small | Jina AI",
       "url": "https://jina.ai/models/jina-embeddings-v5-omni-small",
-      "retrieved_at": "2026-10-11"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Jina AI API docs",
@@ -88,26 +88,6 @@
       "title": "Models | Jina AI API",
       "url": "https://api.jina.ai/v1/models",
       "retrieved_at": "2026-10-11"
-    },
-    {
-      "title": "SDK support — openai (api.sdk only)",
-      "url": "https://github.com/openai/openai-node",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai-compatible (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/openai-compatible-providers",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — @ai-sdk/openai (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/openai",
-      "retrieved_at": "2026-10-13"
-    },
-    {
-      "title": "SDK support — jina-ai-provider (api.sdk only)",
-      "url": "https://ai-sdk.dev/providers/community-providers/jina-ai",
-      "retrieved_at": "2026-10-13"
     }
   ]
 }

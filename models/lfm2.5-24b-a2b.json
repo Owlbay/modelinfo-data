@@ -49,8 +49,8 @@
     "status": "active",
     "release_date": "2026-10-13",
     "knowledge_cutoff": null,
-    "description": "Open-weight text model with 24B total parameters, about 2B active, and a 131,072-token context window. The model card documents tool use, and the model always thinks. Liquid Console API inference is priced at $0.05 per 1M input tokens, $0.025 per 1M cached input tokens, and $0.70 per 1M output tokens. A $2 signup credit is separate from that token price. The pages do not publish a cache-write price, a maximum output, or a request URL.",
-    "docs": "https://www.liquid.ai/blog/lfm2-5-24b-a2b",
+    "description": "LFM2.5-24B-A2B is the largest LFM2.5 model, a Mixture-of-Experts model combining 24B total parameters with only 2B active parameters per token and a 131K context window. It is a reasoning model that always thinks before it answers, post-trained for tool calling and multi-step agentic tasks on-device.",
+    "docs": "https://docs.liquid.ai/lfm/models/lfm25-24b-a2b",
     "verified_at": "2026-11-05"
   },
   "providers": [
@@ -74,10 +74,15 @@
   ],
   "translations": {
     "zh": {
-      "description": "开放权重文本模型，总参数 24B、激活约 2B，上下文窗口 131,072 tokens。模型卡写明支持工具使用，并且模型始终思考。Liquid Console API 推理价格为输入每百万 tokens 0.05 美元、缓存输入 0.025 美元、输出 0.70 美元。注册赠送的 2 美元额度与该 token 价格分开。页面没有给出缓存写入价、最大输出或请求 URL。"
+      "description": "LFM2.5-24B-A2B 是最大的 LFM2.5 模型，一款混合专家（Mixture-of-Experts）模型，总参数 24B，每个 token 仅激活 2B 参数，上下文窗口为 131K。它是一款推理模型，回答前总会先思考，并针对端侧的工具调用和多步智能体任务做了后训练。"
     }
   },
   "sources": [
+    {
+      "title": "LFM2.5-24B-A2B — Liquid Docs",
+      "url": "https://docs.liquid.ai/lfm/models/lfm25-24b-a2b",
+      "retrieved_at": "2026-12-23"
+    },
     {
       "title": "LFM2.5-24B-A2B | Liquid AI",
       "url": "https://www.liquid.ai/blog/lfm2-5-24b-a2b",

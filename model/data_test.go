@@ -81,6 +81,9 @@ func TestValidateRules(t *testing.T) {
 		{"别名被其他模型使用", func(m *Model) {}, reg(map[string][]string{"qwen3.8-max-0902": {"qwen3.8-max", "other"}}), "已被模型 other 使用"},
 		{"ID 是其他模型的别名", func(m *Model) {}, reg(map[string][]string{"qwen3.8-max": {"qwen3.8-max", "other"}}), "已是模型 other 的别名"},
 		{"第三方聚合站来源", func(m *Model) { m.Sources[0].URL = "https://openrouter.ai/qwen/qwen3.8-max" }, nil, "第三方聚合站"},
+		{"SDK 目录来源", func(m *Model) { m.Sources[0].URL = "https://models.dev/api.json" }, nil, "models.dev 是第三方聚合站"},
+		{"代码托管来源", func(m *Model) { m.Sources[0].URL = "https://github.com/openai/openai-node" }, nil, "github.com 不是官方文档"},
+		{"第一条来源不是详情页", func(m *Model) { m.Info.Docs = ptr("https://example.com/other") }, nil, "sources[0].url：第一条来源必须是模型详情页"},
 	}
 	for _, c := range cases {
 		m, _, _ := Decode(raw)

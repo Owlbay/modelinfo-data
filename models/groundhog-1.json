@@ -47,8 +47,8 @@
     "status": "active",
     "release_date": "2026-11-20",
     "knowledge_cutoff": null,
-    "description": "A long-context, multimodal mixture-of-experts decision model from Base Labs",
-    "docs": "https://docs.baseten.co/inference/model-apis/decision-models",
+    "description": "groundhog-1 is a decision model post-trained from Gemma 4 26B A4B for classification, routing, and scoring. Give it text or images and a set of questions; it returns structured decisions and option probabilities without generating free-form text. Its 131,072-token context window supports decisions over long inputs.\nUse it for tasks such as routing requests, classifying cases, answering yes/no checks, or scoring against a rubric. It supports choice questions, yes/no questions, and ordered scoring, returning probabilities your application can use to select an answer or set confidence thresholds.",
+    "docs": "https://www.baseten.co/library/groundhog-1/",
     "verified_at": "2026-11-27"
   },
   "providers": [
@@ -67,10 +67,15 @@
   ],
   "translations": {
     "zh": {
-      "description": "来自 Base Labs 的长上下文、多模态混合专家决策模型"
+      "description": "groundhog-1 是一款基于 Gemma 4 26B A4B 后训练的决策模型，用于分类、路由和评分。向它提供文本或图像以及一组问题；它返回结构化决策和各选项概率，而不生成自由格式文本。其 131,072 token 的上下文窗口支持对长输入做决策。\n可将其用于路由请求、案例分类、回答是/否检查或按评分标准打分等任务。它支持选择题、是/否题和有序评分，返回的概率可供您的应用用来选择答案或设置置信度阈值。"
     }
   },
   "sources": [
+    {
+      "title": "Baseten Model Library — groundhog-1",
+      "url": "https://www.baseten.co/library/groundhog-1/",
+      "retrieved_at": "2026-12-23"
+    },
     {
       "title": "Decision models — supported models, slugs, context limits, image inputs, SDK clients",
       "url": "https://docs.baseten.co/inference/model-apis/decision-models",
@@ -84,11 +89,6 @@
     {
       "title": "Baseten pricing — decision model token prices (input only)",
       "url": "https://www.baseten.co/pricing/",
-      "retrieved_at": "2026-11-27"
-    },
-    {
-      "title": "Baseten Model Library — groundhog-1",
-      "url": "https://www.baseten.co/library/groundhog-1/",
       "retrieved_at": "2026-11-27"
     },
     {
