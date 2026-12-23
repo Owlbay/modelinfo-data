@@ -46,7 +46,14 @@
     "knowledge_cutoff": null,
     "description": "Deprecated 4B-parameter Fish Audio text-to-speech model with 13 languages and (parenthesis) emotion tags, retiring December 31, 2026, after which s1 requests are served and billed as s3-pro. The changelog dates it only to June 2025. Billed at $15.00 per million UTF-8 bytes of input text, a unit outside the price enum, so prices is left empty.",
     "docs": "https://docs.fish.audio/developer-guide/models-pricing/models/legacy",
-    "verified_at": "2026-12-22"
+    "verified_at": "2026-12-22",
+    "lifecycle": {
+      "shutdown_date": "2026-12-31",
+      "replacement": [
+        "s3-pro"
+      ],
+      "source": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits"
+    }
   },
   "providers": [
     {
