@@ -35,7 +35,7 @@
 | `prices` | Price[] | 官方标价，见 [Price](#price)；没有公开价时 `[]` |
 | `price_details` | PriceDetail[] | **可省略**。结构化详细价格，见 [PriceDetail](#pricedetail)；没有时省略，不写空数组亦可。`prices` 为 `[]` 时仍可使用 |
 | `features` | string[] | 文档明确支持的功能，取值见下表；没有时 `[]` |
-| `info.status` | string | `preview` 预览 · `active` 可用 · `deprecated` 已宣布下线但仍可调用 · `retired` 已下线 |
+| `info.status` | string | `preview` 预览 · `active` 可用 · `deprecated` 已宣布下线但仍可调用（厂商自家接口已停、但 Amazon Bedrock、Microsoft Foundry 等官方云仍可调用的也算） · `retired` 已下线（官方云上也已停用） |
 | `info.release_date` | string \| null | 发布日期 `YYYY-MM-DD`，只用官方明确写出的日期；只有月份时写 `null` |
 | `info.knowledge_cutoff` | string \| null | 训练数据截止，按官方写法（如 `2026-06`） |
 | `info.description` | string \| null | 模型简介，照录模型详情页的完整描述（多为英文），不缩写、不改写、不翻译 |
