@@ -66,13 +66,13 @@
     "knowledge_cutoff": "2026-05",
     "description": "SpaceXSI's frontier model for coding, agentic tasks, and knowledge work.",
     "docs": "https://docs.x.ai/developers/models/grok-4.7",
-    "verified_at": "2026-11-05"
+    "verified_at": "2026-12-23"
   },
   "providers": [
     {
       "id": "xai",
       "model": "grok-4.7",
-      "base_url": "https://api.x.ai",
+      "base_url": "https://api.grok.com",
       "endpoints": {
         "chat": "POST /v1/chat/completions",
         "responses": "POST /v1/responses",
@@ -115,7 +115,9 @@
       "reasoning_param": null
     }
   ],
-  "aliases": [],
+  "aliases": [
+    "grok-4.7-latest"
+  ],
   "translations": {
     "zh": {
       "description": "SpaceXSI 的前沿模型，面向编程、智能体任务和知识工作。"
@@ -211,6 +213,11 @@
       "title": "Grok 4.7",
       "url": "https://docs.x.ai/developers/grok-4-7",
       "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "API reference - REST API Reference | SpaceXSI Docs（Base URLs：Inference API 为 https://api.grok.com）",
+      "url": "https://docs.grok.com/developers/rest-api-reference/inference",
+      "retrieved_at": "2026-12-23"
     }
   ]
 }
