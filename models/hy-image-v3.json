@@ -46,7 +46,15 @@
     "knowledge_cutoff": null,
     "description": "Hy-Image-3.0：凭文本提示词同步生成图片，支持参考生图、自定义尺寸、生成种子、prompt 自动改写与图片水印脚注。",
     "docs": "https://cloud.tencent.com/document/product/1823/135745",
-    "verified_at": "2026-11-25"
+    "verified_at": "2026-11-25",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-10-22",
+      "shutdown_date": "2026-11-12",
+      "replacement": [
+        "hy-image-v3.5-preview"
+      ],
+      "source": "https://cloud.tencent.com/announce/detail/2524"
+    }
   },
   "providers": [
     {
@@ -59,7 +67,9 @@
       "reasoning_param": null
     }
   ],
-  "aliases": [],
+  "aliases": [
+    "hy-image-v3.0"
+  ],
   "translations": {
     "en": {
       "description": "Hy-Image-3.0: synchronously generates images from text prompts, with support for reference-based generation, custom sizes, generation seeds, automatic prompt rewriting and image watermark footnotes."
@@ -80,6 +90,16 @@
       "title": "模型定价 | 腾讯云 TokenHub",
       "url": "https://cloud.tencent.com/document/product/1823/130055",
       "retrieved_at": "2026-10-11"
+    },
+    {
+      "title": "大模型服务平台 TokenHub 产品公告",
+      "url": "https://cloud.tencent.com/document/product/1823/130758",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "关于 Hy-Image-3.0&Seedream-Image-v5.0-lite 模型下线的通知",
+      "url": "https://cloud.tencent.com/announce/detail/2524",
+      "retrieved_at": "2026-12-23"
     }
   ]
 }

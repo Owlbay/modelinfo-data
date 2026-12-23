@@ -53,7 +53,15 @@
     "knowledge_cutoff": "2021-09-01",
     "description": "Legacy GPT model for cheaper chat and non-chat tasks\nGPT-3.5 Turbo models can understand and generate natural language or code and have been optimized for chat using the Chat Completions API but work well for non-chat tasks as well. As of July 2024, use gpt-4o-mini in place of GPT-3.5 Turbo, as it is cheaper, more capable, multimodal, and just as fast. GPT-3.5 Turbo was shut down on October 23, 2026, and is no longer available in the API.",
     "docs": "https://developers.openai.com/api/docs/models/gpt-3.5-turbo",
-    "verified_at": "2026-11-02"
+    "verified_at": "2026-11-02",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-04-22",
+      "shutdown_date": "2026-10-23",
+      "replacement": [
+        "gpt-5.6-terra"
+      ],
+      "source": "https://developers.openai.com/api/docs/deprecations"
+    }
   },
   "providers": [
     {
@@ -95,7 +103,7 @@
     {
       "title": "Deprecations | OpenAI API",
       "url": "https://developers.openai.com/api/docs/deprecations",
-      "retrieved_at": "2026-11-02"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "存档：官方模型发布/价格文档（原网址 https://openai.com/blog/introducing-chatgpt-and-whisper-apis）",

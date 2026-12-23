@@ -1,7 +1,7 @@
 {
   "id": "qwen3-omni-flash",
   "object": "model",
-  "created": 1764806400,
+  "created": 1758499200,
   "owned_by": "alibaba",
   "name": "Qwen3-Omni-Flash",
   "category": "multimodal",
@@ -61,12 +61,20 @@
     "streaming"
   ],
   "info": {
-    "status": "active",
-    "release_date": "2025-12-04",
+    "status": "deprecated",
+    "release_date": "2025-09-22",
     "knowledge_cutoff": null,
     "description": "The Qwen3-Omni-Flash multimodal large model is built on the Thinker–Talker mixture-of-experts (MoE) architecture. It supports efficient understanding of text, images, audio, and video as well as speech generation, enables text interactions in 119 languages and speech interactions in 20 languages, and generates human-like speech for accurate cross-language communication. The model offers strong instruction following and system prompt customization, flexibly adapting to conversation styles and personas. It is widely used in scenarios such as text creation, voice assistants, and multimedia analysis, delivering a natural and smooth multimodal interaction experience.",
     "docs": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen3-omni-flash",
-    "verified_at": "2026-11-06"
+    "verified_at": "2026-11-06",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-11-30",
+      "shutdown_date": "2027-03-01",
+      "replacement": [
+        "qwen3.8-omni-flash"
+      ],
+      "source": "https://help.aliyun.com/zh/model-studio/model-depreciation"
+    }
   },
   "providers": [
     {
@@ -128,6 +136,26 @@
       "title": "qwen3-omni-flash | Alibaba Cloud Model Studio",
       "url": "https://www.alibabacloud.com/help/en/model-studio/qwen3-omni-flash",
       "retrieved_at": "2026-11-06"
+    },
+    {
+      "title": "模型下线机制说明-大模型服务平台百炼-阿里云",
+      "url": "https://help.aliyun.com/zh/model-studio/model-depreciation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型上架与更新-大模型服务平台百炼-阿里云（web.archive.org 2025-11-22 存档）",
+      "url": "https://web.archive.org/web/20251122000921/https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "【大模型服务平台百炼】部分历史老旧模型下线通知",
+      "url": "https://www.aliyun.com/notice/118917",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "部分历史老旧模型下线通知",
+      "url": "https://platform.qianwenai.com/docs/changelog/model-deprecations/118917.md",
+      "retrieved_at": "2026-12-23"
     }
   ]
 }

@@ -45,7 +45,13 @@
     "knowledge_cutoff": null,
     "description": "jina-reranker-v1-turbo-en is a 37.8M-parameter English cross-encoder reranker that delivers 95% of the base model's accuracy while processing documents three times faster and using 75% less memory. It was designed for production search systems where the quality-latency tradeoff of full cross-encoders was impractical, offering a practical path to search refinement at scale.",
     "docs": "https://jina.ai/models/jina-reranker-v1-turbo-en/",
-    "verified_at": "2026-11-27"
+    "verified_at": "2026-11-27",
+    "lifecycle": {
+      "replacement": [
+        "jina-reranker-v2-base-multilingual"
+      ],
+      "source": "https://jina.ai/models/jina-reranker-v1-turbo-en"
+    }
   },
   "providers": [
     {
@@ -84,6 +90,11 @@
       "title": "Jina model catalogue — context_length 8192, per-token input pricing",
       "url": "https://api.jina.ai/v1/models",
       "retrieved_at": "2026-11-27"
+    },
+    {
+      "title": "jina-reranker-v1-turbo-en - Jina AI",
+      "url": "https://jina.ai/models/jina-reranker-v1-turbo-en",
+      "retrieved_at": "2026-12-23"
     }
   ]
 }

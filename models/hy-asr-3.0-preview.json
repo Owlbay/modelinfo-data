@@ -1,7 +1,7 @@
 {
   "id": "hy-asr-3.0-preview",
   "object": "model",
-  "created": null,
+  "created": 1785801600,
   "owned_by": "tencent",
   "name": "Hy-ASR-3.0-Preview",
   "category": "speech",
@@ -42,12 +42,21 @@
     "timestamps"
   ],
   "info": {
-    "status": "preview",
-    "release_date": null,
+    "status": "deprecated",
+    "release_date": "2026-08-04",
     "knowledge_cutoff": null,
     "description": "中文普通话+英语＋多方言混合引擎，除中英外，支持多种方言，包括粤语、东北话、河南话、陕西话、成都话、重庆话、武汉话、贵阳话、青岛话、济南话、长沙话、合肥话等。",
     "docs": "https://cloud.tencent.com/document/product/1823/135791",
-    "verified_at": "2026-10-11"
+    "verified_at": "2026-10-11",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-12-10",
+      "shutdown_date": "2026-12-31",
+      "replacement": [
+        "wand-asr-v1",
+        "hy-asr-3.0"
+      ],
+      "source": "https://cloud.tencent.com/announce/detail/2616"
+    }
   },
   "providers": [
     {
@@ -81,6 +90,21 @@
       "title": "模型定价 | 腾讯云 TokenHub",
       "url": "https://cloud.tencent.com/document/product/1823/130055",
       "retrieved_at": "2026-10-11"
+    },
+    {
+      "title": "关于 Hy-ASR-3.0-preview 模型下线的通知",
+      "url": "https://cloud.tencent.com/announce/detail/2616",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "语音识别 产品动态",
+      "url": "https://cloud.tencent.com/document/product/1093/46797",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "大模型服务平台 TokenHub 产品公告",
+      "url": "https://cloud.tencent.com/document/product/1823/130758",
+      "retrieved_at": "2026-12-23"
     }
   ]
 }

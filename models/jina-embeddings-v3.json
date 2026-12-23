@@ -52,7 +52,13 @@
     "knowledge_cutoff": null,
     "description": "jina-embeddings-v3 is a 570M-parameter multilingual text embedding model supporting 89 languages and an 8,192-token context window. Its defining innovation is the use of task-specific LoRA adapters: the same 570M backbone produces optimized embeddings for retrieval, classification, clustering, and text-matching by swapping lightweight adapter weights (each under 60M parameters). It achieved state-of-the-art MTEB performance at release, outperforming OpenAI and Cohere proprietary embeddings on English tasks.",
     "docs": "https://jina.ai/models/jina-embeddings-v3",
-    "verified_at": "2026-11-07"
+    "verified_at": "2026-11-07",
+    "lifecycle": {
+      "replacement": [
+        "jina-embeddings-v5-text-small"
+      ],
+      "source": "https://jina.ai/models/jina-embeddings-v3"
+    }
   },
   "providers": [
     {

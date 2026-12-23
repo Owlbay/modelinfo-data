@@ -50,7 +50,16 @@
     "knowledge_cutoff": "2023-12-01",
     "description": "An older fast GPT model\nThis is a research preview of the GPT-4 Turbo model, an older high-intelligence GPT model.",
     "docs": "https://developers.openai.com/api/docs/models/gpt-4-turbo-preview",
-    "verified_at": "2026-10-15"
+    "verified_at": "2026-10-15",
+    "lifecycle": {
+      "deprecation_notice_date": "2025-09-26",
+      "shutdown_date": "2026-03-26",
+      "replacement": [
+        "gpt-5",
+        "gpt-4.1"
+      ],
+      "source": "https://developers.openai.com/api/docs/deprecations"
+    }
   },
   "providers": [
     {
@@ -66,7 +75,8 @@
   ],
   "aliases": [
     "gpt-4-0125-preview",
-    "gpt-4-1106-vision-preview"
+    "gpt-4-1106-vision-preview",
+    "gpt-4-1106-preview"
   ],
   "translations": {
     "zh": {
@@ -82,7 +92,7 @@
     {
       "title": "Deprecations | OpenAI API",
       "url": "https://developers.openai.com/api/docs/deprecations",
-      "retrieved_at": "2026-10-11"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Official model release / pricing documentation",

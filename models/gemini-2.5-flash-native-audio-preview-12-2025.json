@@ -56,7 +56,14 @@
     "knowledge_cutoff": "2025-01",
     "description": "The Live API enables low-latency, real-time voice and video interactions with Gemini 2.5 Flash. It processes continuous streams of audio, video, or text to deliver immediate, human-like spoken responses, creating a natural conversational experience for your users.",
     "docs": "https://ai.google.dev/gemini-api/docs/models/gemini-2.5-flash-native-audio-preview-12-2025",
-    "verified_at": "2026-10-30"
+    "verified_at": "2026-10-30",
+    "lifecycle": {
+      "shutdown_date": "2027-03-31",
+      "replacement": [
+        "gemini-live-1"
+      ],
+      "source": "https://aistudio.google.com/docs/deprecations.md"
+    }
   },
   "providers": [
     {
@@ -69,7 +76,9 @@
       "reasoning_param": null
     }
   ],
-  "aliases": [],
+  "aliases": [
+    "gemini-2.5-flash-native-audio-preview-09-2025"
+  ],
   "translations": {
     "zh": {
       "description": "Live API 支持与 Gemini 2.5 Flash 进行低延迟的实时语音和视频交互。它处理连续的音频、视频或文本流，即时给出类似真人的语音回复，为你的用户营造自然的对话体验。"
@@ -110,6 +119,11 @@
       "title": "Official API reference",
       "url": "https://ai.google.dev/api/live",
       "retrieved_at": "2026-10-11"
+    },
+    {
+      "title": "Gemini deprecations",
+      "url": "https://aistudio.google.com/docs/deprecations.md",
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Gemini 2.5 Flash live preview",

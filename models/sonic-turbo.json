@@ -39,7 +39,14 @@
     "knowledge_cutoff": null,
     "description": "Cartesia low-latency text-to-speech model for 9 languages; stopped working after 2026-10-20 per the official sunset notice; migrate to Sonic 3.6.",
     "docs": "https://docs.cartesia.ai/build-with-cartesia/tts-models/older-models",
-    "verified_at": "2026-11-07"
+    "verified_at": "2026-11-07",
+    "lifecycle": {
+      "shutdown_date": "2026-10-20",
+      "replacement": [
+        "sonic-3.6"
+      ],
+      "source": "https://docs.cartesia.ai/build-with-cartesia/tts-models/older-models.md"
+    }
   },
   "providers": [
     {
@@ -53,7 +60,8 @@
     }
   ],
   "aliases": [
-    "sonic-turbo-2025-06-04"
+    "sonic-turbo-2025-06-04",
+    "sonic-turbo-2025-03-07"
   ],
   "translations": {
     "zh": {
@@ -70,6 +78,11 @@
       "title": "Pricing | Cartesia Docs",
       "url": "https://docs.cartesia.ai/pricing",
       "retrieved_at": "2026-10-11"
+    },
+    {
+      "title": "Older Models | Cartesia Docs",
+      "url": "https://docs.cartesia.ai/build-with-cartesia/tts-models/older-models.md",
+      "retrieved_at": "2026-12-23"
     }
   ]
 }

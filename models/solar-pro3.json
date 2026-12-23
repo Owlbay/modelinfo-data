@@ -1,7 +1,7 @@
 {
   "id": "solar-pro3",
   "object": "model",
-  "created": 1774224000,
+  "created": 1769385600,
   "owned_by": "upstage",
   "name": "Solar Pro 3",
   "category": "text",
@@ -57,11 +57,18 @@
   ],
   "info": {
     "status": "retired",
-    "release_date": "2026-03-23",
+    "release_date": "2026-01-26",
     "knowledge_cutoff": "2025-07",
     "description": "Mixture-of-experts Solar model (102B total parameters); Upstage API support ended on 2026-10-30, migrate to Solar Pro 4.",
     "docs": "https://console.upstage.ai/docs/models/solar-pro-3",
-    "verified_at": "2026-10-31"
+    "verified_at": "2026-10-31",
+    "lifecycle": {
+      "shutdown_date": "2026-10-30",
+      "replacement": [
+        "solar-pro4"
+      ],
+      "source": "https://console.upstage.ai/docs/resources/changelog.md"
+    }
   },
   "providers": [
     {
@@ -113,6 +120,11 @@
       "title": "Changelog (October 30, 2026: deprecation) | Upstage Docs",
       "url": "https://console.upstage.ai/docs/resources/changelog",
       "retrieved_at": "2026-10-31"
+    },
+    {
+      "title": "Changelog | Upstage",
+      "url": "https://console.upstage.ai/docs/resources/changelog.md",
+      "retrieved_at": "2026-12-23"
     }
   ]
 }

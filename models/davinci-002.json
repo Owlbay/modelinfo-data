@@ -48,7 +48,15 @@
     "knowledge_cutoff": "2021-09-01",
     "description": "Replacement for the GPT-3 curie and davinci base models\nGPT base models can understand and generate natural language or code but are not trained with instruction following. These models are made to be replacements for our original GPT-3 base models and use the legacy Completions API. Most customers should use GPT-3.5 or GPT-4.",
     "docs": "https://developers.openai.com/api/docs/models/davinci-002",
-    "verified_at": "2026-10-11"
+    "verified_at": "2026-10-11",
+    "lifecycle": {
+      "deprecation_notice_date": "2025-09-26",
+      "shutdown_date": "2026-09-28",
+      "replacement": [
+        "gpt-5.6-terra"
+      ],
+      "source": "https://developers.openai.com/api/docs/deprecations"
+    }
   },
   "providers": [
     {
@@ -76,7 +84,7 @@
     {
       "title": "Deprecations | OpenAI API",
       "url": "https://developers.openai.com/api/docs/deprecations",
-      "retrieved_at": "2026-10-11"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Official model release / pricing documentation",

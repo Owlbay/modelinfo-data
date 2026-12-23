@@ -45,7 +45,13 @@
     "knowledge_cutoff": null,
     "description": "jina-reranker-v1-tiny-en is a 33M-parameter English cross-encoder reranker — the smallest in Jina's v1 family. Through aggressive knowledge distillation, it retains 92.5% of the base model's accuracy while processing documents five times faster and using 13% less memory than the turbo variant. It is designed for edge computing, mobile applications, and high-throughput search systems with strict latency budgets.",
     "docs": "https://jina.ai/models/jina-reranker-v1-tiny-en/",
-    "verified_at": "2026-11-27"
+    "verified_at": "2026-11-27",
+    "lifecycle": {
+      "replacement": [
+        "jina-reranker-v2-base-multilingual"
+      ],
+      "source": "https://jina.ai/models/jina-reranker-v1-tiny-en"
+    }
   },
   "providers": [
     {
@@ -84,6 +90,11 @@
       "title": "Jina model catalogue — context_length 8192, per-token input pricing",
       "url": "https://api.jina.ai/v1/models",
       "retrieved_at": "2026-11-27"
+    },
+    {
+      "title": "jina-reranker-v1-tiny-en - Jina AI",
+      "url": "https://jina.ai/models/jina-reranker-v1-tiny-en",
+      "retrieved_at": "2026-12-23"
     }
   ]
 }

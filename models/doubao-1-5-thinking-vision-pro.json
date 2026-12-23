@@ -1,7 +1,7 @@
 {
   "id": "doubao-1-5-thinking-vision-pro",
   "object": "model",
-  "created": null,
+  "created": 1747094400,
   "owned_by": "bytedance",
   "name": "Doubao-1.5-thinking-vision-pro",
   "category": "multimodal",
@@ -47,11 +47,19 @@
   "features": [],
   "info": {
     "status": "retired",
-    "release_date": null,
+    "release_date": "2025-05-13",
     "knowledge_cutoff": null,
     "description": "Doubao-1.5-thinking-vision-pro 视觉深度思考模型，具备更强的通用多模态理解和推理能力，在 60 个公开评测基准中的 38 个上取得 SOTA 表现。支持 128k 上下文窗口，输出长度支持最大 16k tokens。",
     "docs": "https://console.volcengine.com/ark/region:cn-beijing/model/detail?Id=doubao-1-5-thinking-vision-pro",
-    "verified_at": "2026-10-11"
+    "verified_at": "2026-10-11",
+    "lifecycle": {
+      "deprecation_notice_date": "2025-12-19",
+      "shutdown_date": "2026-03-31",
+      "replacement": [
+        "doubao-seed-2-0-lite"
+      ],
+      "source": "https://ark.volcengine.com/region:cn-beijing/docs/model-deprecation-notice.md"
+    }
   },
   "providers": [
     {
@@ -101,6 +109,16 @@
       "title": "SDK support — openai (api.sdk only)",
       "url": "https://docs.volcengine.com/docs/ark/compatible-with-openai-sdk?lang=en",
       "retrieved_at": "2026-10-13"
+    },
+    {
+      "title": "First Release of Seed VLM Tech Report",
+      "url": "https://seed.bytedance.com/en/blog/seed-vlm-%E6%8A%80%E6%9C%AF%E6%8A%A5%E5%91%8A%E9%A6%96%E6%AC%A1%E5%85%AC%E5%BC%80-%E5%9B%BE%E5%83%8F-%E8%A7%86%E9%A2%91-gui-game-%E5%AE%8C%E5%85%A8%E4%BD%93",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型下线公告",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/model-deprecation-notice.md",
+      "retrieved_at": "2026-12-23"
     }
   ]
 }

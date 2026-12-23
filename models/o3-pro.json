@@ -54,7 +54,15 @@
     "knowledge_cutoff": "2024-06-01",
     "description": "Version of o3 with more compute for better responses\nThe o-series of models are trained with reinforcement learning to think before they answer and perform complex reasoning. The o3-pro model uses more compute to think harder and provide consistently better answers.\no3-pro is available in the Responses API only to enable support for multi-turn model interactions before responding to API requests, and other advanced API features in the future. Since o3-pro is designed to tackle tough problems, some requests may take several minutes to finish. To avoid timeouts, try using background mode.",
     "docs": "https://developers.openai.com/api/docs/models/o3-pro",
-    "verified_at": "2026-12-12"
+    "verified_at": "2026-12-12",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-06-11",
+      "shutdown_date": "2026-12-11",
+      "replacement": [
+        "gpt-6.2-sol"
+      ],
+      "source": "https://developers.openai.com/api/docs/deprecations"
+    }
   },
   "providers": [
     {
@@ -109,7 +117,7 @@
     {
       "title": "Deprecations | OpenAI API",
       "url": "https://developers.openai.com/api/docs/deprecations",
-      "retrieved_at": "2026-11-02"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Foundry Models sold by Azure - Microsoft Foundry | Microsoft Learn",

@@ -40,10 +40,17 @@
   "info": {
     "status": "retired",
     "release_date": "2026-03-06",
-    "knowledge_cutoff": null,
+    "knowledge_cutoff": "2025-06",
     "description": "A 30B parameter Mixture-of-Experts reasoning model trained from scratch, optimized for Indian languages with only 2.4B active parameters per token. Delivers strong reasoning, coding, and conversational capabilities while remaining efficient to deploy.",
     "docs": "https://docs.sarvam.ai/api/getting-started/models/sarvam-30b",
-    "verified_at": "2026-10-20"
+    "verified_at": "2026-10-20",
+    "lifecycle": {
+      "shutdown_date": "2026-08-18",
+      "replacement": [
+        "sarvam-105b"
+      ],
+      "source": "https://docs.sarvam.ai/changelog/2026/8/18"
+    }
   },
   "providers": [
     {
@@ -71,7 +78,7 @@
     {
       "title": "August 18, 2026: Sarvam-30B Deprecated | Sarvam API Docs",
       "url": "https://docs.sarvam.ai/changelog/2026/8/18",
-      "retrieved_at": "2026-10-20"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "May 1, 2026: sarvam-30b serves full 64K context | Sarvam API Docs",
@@ -81,12 +88,17 @@
     {
       "title": "Open-Sourcing Sarvam 30B and 105B | Sarvam AI",
       "url": "https://www.sarvam.ai/blogs/sarvam-30b-105b",
-      "retrieved_at": "2026-10-20"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "SDK support — sarvamai (api.sdk only)",
       "url": "https://docs.sarvam.ai/api/getting-started/sdks",
       "retrieved_at": "2026-10-20"
+    },
+    {
+      "title": "Deprecations and legacy APIs",
+      "url": "https://docs.sarvam.ai/api/getting-started/deprecations.md",
+      "retrieved_at": "2026-12-23"
     }
   ]
 }

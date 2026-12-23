@@ -47,7 +47,14 @@
     "knowledge_cutoff": null,
     "description": "PaLM 2 Bison text model for language tasks such as code generation, text generation and editing, problem solving, recommendations and information extraction.",
     "docs": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions",
-    "verified_at": "2026-11-04"
+    "verified_at": "2026-11-04",
+    "lifecycle": {
+      "shutdown_date": "2025-04-21",
+      "replacement": [
+        "gemini-2.5-flash-lite"
+      ],
+      "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions"
+    }
   },
   "providers": [
     {
@@ -58,7 +65,10 @@
       "reasoning_param": null
     }
   ],
-  "aliases": [],
+  "aliases": [
+    "text-bison@002",
+    "text-bison@001"
+  ],
   "translations": {
     "zh": {
       "description": "PaLM 2 Bison 文本模型，适用于代码生成、文本生成与编辑、问题求解、推荐生成和信息提取等语言任务。"

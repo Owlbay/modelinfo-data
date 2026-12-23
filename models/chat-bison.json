@@ -38,7 +38,14 @@
     "knowledge_cutoff": null,
     "description": "PaLM 2 for Chat (chat-bison) large language model fine-tuned for natural multi-turn conversations, suited to text tasks that need back-and-forth interaction.",
     "docs": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions",
-    "verified_at": "2026-11-04"
+    "verified_at": "2026-11-04",
+    "lifecycle": {
+      "shutdown_date": "2025-04-21",
+      "replacement": [
+        "gemini-2.5-flash-lite"
+      ],
+      "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions"
+    }
   },
   "providers": [
     {
@@ -49,7 +56,10 @@
       "reasoning_param": null
     }
   ],
-  "aliases": [],
+  "aliases": [
+    "chat-bison@002",
+    "chat-bison@001"
+  ],
   "translations": {
     "zh": {
       "description": "PaLM 2 for Chat（chat-bison）大语言模型，针对自然多轮对话微调，适合需要来回交互的文本任务。"

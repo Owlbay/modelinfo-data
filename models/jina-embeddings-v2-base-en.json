@@ -47,7 +47,13 @@
     "knowledge_cutoff": null,
     "description": "jina-embeddings-v2-base-en is a 137M-parameter English text embedding model with an 8,192-token context window — 16× the standard 512-token limit of its era. Built on a BERT-small backbone with symmetric bidirectional ALiBi (Attention with Linear Biases), it was the first open-source Jina embedding to natively handle long documents without truncation or chunking. It produces 768-dimensional vectors and remains a solid choice for English-only retrieval where multilingual or long-context v3/v5 features are not needed.",
     "docs": "https://jina.ai/models/jina-embeddings-v2-base-en/",
-    "verified_at": "2026-11-27"
+    "verified_at": "2026-11-27",
+    "lifecycle": {
+      "replacement": [
+        "jina-embeddings-v3"
+      ],
+      "source": "https://jina.ai/models/jina-embeddings-v2-base-en"
+    }
   },
   "providers": [
     {
@@ -86,6 +92,11 @@
       "title": "Jina model catalogue — per-token input pricing",
       "url": "https://api.jina.ai/v1/models",
       "retrieved_at": "2026-11-27"
+    },
+    {
+      "title": "jina-embeddings-v2-base-en - Jina AI",
+      "url": "https://jina.ai/models/jina-embeddings-v2-base-en",
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Jina AI Search Foundation Models",

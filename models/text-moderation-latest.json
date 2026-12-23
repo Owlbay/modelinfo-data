@@ -38,7 +38,15 @@
     "knowledge_cutoff": "2021-09-01",
     "description": "Previous generation text-only moderation model\nModeration models are free models designed to detect harmful content. This is our text only moderation model; we expect omni-moderation-* models to be the best default moving forward.",
     "docs": "https://developers.openai.com/api/docs/models/text-moderation-latest",
-    "verified_at": "2026-10-11"
+    "verified_at": "2026-10-11",
+    "lifecycle": {
+      "deprecation_notice_date": "2025-04-28",
+      "shutdown_date": "2025-10-27",
+      "replacement": [
+        "omni-moderation-latest"
+      ],
+      "source": "https://developers.openai.com/api/docs/deprecations"
+    }
   },
   "providers": [
     {
@@ -69,7 +77,7 @@
     {
       "title": "Deprecations | OpenAI API",
       "url": "https://developers.openai.com/api/docs/deprecations",
-      "retrieved_at": "2026-10-11"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "text-moderation-stable Model | OpenAI API",

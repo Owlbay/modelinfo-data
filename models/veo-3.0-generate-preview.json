@@ -1,7 +1,7 @@
 {
   "id": "veo-3.0-generate-preview",
   "object": "model",
-  "created": 1753920000,
+  "created": 1752710400,
   "owned_by": "google",
   "name": "Veo 3.0 Generate Preview",
   "category": "video",
@@ -36,11 +36,19 @@
   "features": [],
   "info": {
     "status": "retired",
-    "release_date": "2025-07-31",
+    "release_date": "2025-07-17",
     "knowledge_cutoff": null,
     "description": "Veo 3 video generation model producing 8-second 720p or 1080p videos from text prompts, with natively generated audio.",
     "docs": "https://ai.google.dev/gemini-api/docs/deprecations",
-    "verified_at": "2026-10-11"
+    "verified_at": "2026-10-11",
+    "lifecycle": {
+      "deprecation_notice_date": "2025-10-15",
+      "shutdown_date": "2025-11-12",
+      "replacement": [
+        "gemini-omni-1.2-flash"
+      ],
+      "source": "https://aistudio.google.com/docs/deprecations.md"
+    }
   },
   "providers": [
     {
@@ -72,6 +80,16 @@
       "title": "Generate videos with Veo 3 in Gemini API (archived)",
       "url": "https://web.archive.org/web/20251001/https://ai.google.dev/gemini-api/docs/video",
       "retrieved_at": "2026-10-31"
+    },
+    {
+      "title": "Gemini API Release notes",
+      "url": "https://aistudio.google.com/docs/changelog.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Gemini deprecations",
+      "url": "https://aistudio.google.com/docs/deprecations.md",
+      "retrieved_at": "2026-12-23"
     }
   ]
 }

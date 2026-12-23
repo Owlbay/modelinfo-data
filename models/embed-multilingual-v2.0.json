@@ -47,7 +47,16 @@
     "knowledge_cutoff": null,
     "description": "Provides multilingual classification and embedding support.",
     "docs": "https://docs.cohere.com/docs/deprecations",
-    "verified_at": "2026-11-04"
+    "verified_at": "2026-11-04",
+    "lifecycle": {
+      "shutdown_date": "2026-04-04",
+      "replacement": [
+        "embed-english-v3.0",
+        "embed-multilingual-v3.0",
+        "embed-v4.0"
+      ],
+      "source": "https://docs.cohere.com/changelog/2026-04-04-embed-v2-aya-8b-retirement"
+    }
   },
   "providers": [
     {
@@ -58,7 +67,9 @@
       "reasoning_param": null
     }
   ],
-  "aliases": [],
+  "aliases": [
+    "multilingual-22-12"
+  ],
   "translations": {
     "zh": {
       "description": "提供多语言分类与向量支持。"
@@ -94,6 +105,11 @@
       "title": "Cohere Embed models | Cohere Docs",
       "url": "https://docs.cohere.com/docs/cohere-embed",
       "retrieved_at": "2026-11-04"
+    },
+    {
+      "title": "Retirement of Embed v2.0 and Aya Expanse / Vision 8B | Cohere Release Notes",
+      "url": "https://docs.cohere.com/changelog/2026-04-04-embed-v2-aya-8b-retirement",
+      "retrieved_at": "2026-12-23"
     }
   ]
 }
