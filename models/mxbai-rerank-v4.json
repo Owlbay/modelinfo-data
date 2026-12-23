@@ -1,0 +1,78 @@
+{
+  "id": "mxbai-rerank-v4",
+  "object": "model",
+  "created": 1796688000,
+  "owned_by": "mixedbread",
+  "name": "mxbai-rerank-v4",
+  "api": {
+    "types": [
+      "rerank"
+    ],
+    "sdk": [
+      "@mixedbread/sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-08",
+    "knowledge_cutoff": null,
+    "description": "Default. Our latest reranker.",
+    "docs": "https://www.mixedbread.com/docs/stores/search/rerank",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "mixedbread",
+      "model": "mixedbread-ai/mxbai-rerank-v4",
+      "base_url": "https://api.mixedbread.com",
+      "endpoints": {
+        "rerank": "POST /v1/stores/search"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "mixedbread-ai/mxbai-rerank-v4"
+  ],
+  "translations": {
+    "zh": {
+      "description": "默认模型。我们最新的重排序器。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Reranking | Mixedbread Docs",
+      "url": "https://www.mixedbread.com/docs/stores/search/rerank",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Lifecycle | Mixedbread Docs",
+      "url": "https://www.mixedbread.com/docs/production/model-lifecycle",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Mixedbread API OpenAPI 规范",
+      "url": "https://api.mixedbread.com/openapi.json",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

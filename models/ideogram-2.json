@@ -1,0 +1,102 @@
+{
+  "id": "ideogram-2",
+  "object": "model",
+  "created": 1724198400,
+  "owned_by": "ideogram",
+  "name": "Ideogram 2.0",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.05,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2024-08-21",
+    "knowledge_cutoff": null,
+    "description": "Generate images from a text prompt with Ideogram 2.0. Returns results directly by default; set async or supply a webhook_url to get a generation_id and poll GET /v2/generations/{generation_id}.",
+    "docs": "https://developer.ideogram.ai/api-reference/images/generate/ideogram-2",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "ideogram",
+      "model": "ideogram-2",
+      "base_url": "https://api.ideogram.ai",
+      "endpoints": {
+        "images": "POST /v2/image/generate/ideogram-2"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "V_2",
+    "V_2_TURBO"
+  ],
+  "translations": {
+    "zh": {
+      "description": "使用 Ideogram 2.0 根据文本提示生成图像。默认直接返回结果；设置 async 或提供 webhook_url 可获得 generation_id，并轮询 GET /v2/generations/{generation_id}。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Generate with Ideogram 2.0 | Ideogram API Docs",
+      "url": "https://developer.ideogram.ai/api-reference/images/generate/ideogram-2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Remix with Ideogram 2.0（输入图像 + 提示词）| Ideogram API Docs",
+      "url": "https://developer.ideogram.ai/api-reference/images/remix/ideogram-2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Generate (legacy)（model 取值 V_1、V_1_TURBO、V_2、V_2_TURBO）| Ideogram API Docs",
+      "url": "https://developer.ideogram.ai/v1/api-reference/legacy-endpoints/generate",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Lifecycle and Deprecations（2.0 仍可用；旧版 v1 端点继续可用，均无下线日期）| Ideogram API Docs",
+      "url": "https://developer.ideogram.ai/v2/ideogram-api/deprecations",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Ideogram API Pricing（Ideogram 2.0：Turbo $0.05、Default $0.08、Quality $0.12；Ideogram 1.0：Turbo $0.02、Default $0.06 每张）",
+      "url": "https://ideogram.ai/pricing/?pricing_tab=api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Ideogram 2.0（Aug 21, 2024 发布公告，存档；原网址 https://about.ideogram.ai/2.0）",
+      "url": "https://web.archive.org/web/20241006235806/https://about.ideogram.ai/2.0",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

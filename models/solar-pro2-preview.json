@@ -1,0 +1,93 @@
+{
+  "id": "solar-pro2-preview",
+  "object": "model",
+  "created": 1747699200,
+  "owned_by": "upstage",
+  "name": "Solar Pro 2 Preview",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 65536,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-05-20",
+    "knowledge_cutoff": "2025-03",
+    "description": null,
+    "docs": "https://console.upstage.ai/docs/models/history",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2025-07-15",
+      "replacement": [
+        "solar-pro-4"
+      ],
+      "source": "https://console.upstage.ai/docs/models/history"
+    }
+  },
+  "providers": [
+    {
+      "id": "upstage",
+      "model": "solar-pro2-preview",
+      "base_url": "https://api.upstage.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": "reasoning_effort"
+    }
+  ],
+  "aliases": [],
+  "translations": {},
+  "sources": [
+    {
+      "title": "All Models and Version History | Upstage Model Catalog",
+      "url": "https://console.upstage.ai/docs/models/history",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Solar Pro 2 Preview: Small. Powerful. Now with reasoning.（May 20, 2025）| Upstage Blog",
+      "url": "https://www.upstage.ai/blog/en/solar-pro-2-preview-small-powerful-now-with-reasoning",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat completions API | Upstage Docs",
+      "url": "https://console.upstage.ai/api/chat",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

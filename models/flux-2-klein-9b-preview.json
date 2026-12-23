@@ -1,0 +1,75 @@
+{
+  "id": "flux-2-klein-9b-preview",
+  "object": "model",
+  "created": null,
+  "owned_by": "black-forest-labs",
+  "name": "FLUX.2 [klein] 9B (preview)",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "preview",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Submits an image generation or editing task with the FLUX.2 [klein] 9B preview endpoint, where our latest quality and speed improvements land first. For stable production use, prefer FLUX.2 [klein] 9B (/flux-2-klein-9b).",
+    "docs": "https://docs.bfl.ml/api-reference/models/generate-or-edit-an-image-with-flux2-%5Bklein%5D-9b-preview",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "black-forest-labs",
+      "model": "flux-2-klein-9b-preview",
+      "base_url": "https://api.bfl.ai",
+      "endpoints": {
+        "images": "POST /v1/flux-2-klein-9b-preview"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "使用 FLUX.2 [klein] 9B 预览端点提交图像生成或编辑任务，我们最新的质量和速度改进会率先在此上线。如需稳定的生产使用，请优先选择 FLUX.2 [klein] 9B（/flux-2-klein-9b）。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Generate or edit an image with FLUX.2 [klein] 9B (preview) | Black Forest Labs Docs",
+      "url": "https://docs.bfl.ml/api-reference/models/generate-or-edit-an-image-with-flux2-%5Bklein%5D-9b-preview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FLUX.2 Overview | Black Forest Labs Docs",
+      "url": "https://docs.bfl.ml/flux_2/flux2_overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FLUX API OpenAPI specification",
+      "url": "https://api.bfl.ai/openapi.json",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

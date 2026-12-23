@@ -1,0 +1,73 @@
+{
+  "id": "mistral-embed-dim256-2510",
+  "object": "model",
+  "created": null,
+  "owned_by": "mistral",
+  "name": "mistral-embed-dim256-2510",
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": [
+      "@mistralai/mistralai",
+      "mistralai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://docs.mistral.ai/studio/search/search-toolkit/concepts/embedding-model",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "mistral",
+      "model": "mistral-embed-dim256-2510",
+      "base_url": "https://api.mistral.ai",
+      "endpoints": {
+        "embeddings": "POST /v1/embeddings"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {},
+  "sources": [
+    {
+      "title": "Embedding model（MISTRAL_EMBED_DIM_256：mistral-embed-dim256-2510，256 维，由 Mistral Embedding API 提供）| Mistral documentation",
+      "url": "https://docs.mistral.ai/studio/search/search-toolkit/concepts/embedding-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Embedders（MODEL_256_EMBEDDING：mistral-embed-dim256-2510；MistralEmbedder 调用 Mistral embeddings API）| Mistral documentation",
+      "url": "https://docs.mistral.ai/studio/search/search-toolkit/ingestion/embedders",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Embeddings（POST /v1/embeddings）| Mistral documentation",
+      "url": "https://docs.mistral.ai/api/endpoint/embeddings",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "groundedness-check",
+  "object": "model",
+  "created": 1714608000,
+  "owned_by": "upstage",
+  "name": "Groundedness Check",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 32768,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 1,
+      "output": 1,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-05-02",
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://console.upstage.ai/docs/others/groundedness-checking",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2025-10-21",
+      "source": "https://console.upstage.ai/docs/resources/changelog.md"
+    }
+  },
+  "providers": [
+    {
+      "id": "upstage",
+      "model": "groundedness-check",
+      "base_url": "https://api.upstage.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "groundedness-check-240502",
+    "solar-1-mini-groundedness-check"
+  ],
+  "translations": {},
+  "sources": [
+    {
+      "title": "Groundedness checking | Upstage Docs",
+      "url": "https://console.upstage.ai/docs/others/groundedness-checking",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "All Models and Version History | Upstage Model Catalog",
+      "url": "https://console.upstage.ai/docs/models/history",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Groundedness checking API | Upstage Docs",
+      "url": "https://console.upstage.ai/api/groundedness-checking",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Upstage",
+      "url": "https://console.upstage.ai/docs/resources/changelog.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Upstage AI（2025-10-05 存档）",
+      "url": "https://web.archive.org/web/20251005180944/https://upstage.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

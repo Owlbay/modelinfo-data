@@ -1,0 +1,67 @@
+{
+  "id": "imagev3",
+  "object": "model",
+  "created": null,
+  "owned_by": "iflytek",
+  "name": "图片理解（高级版）",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": 8192,
+    "output": 8192
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "本服务是星火大模型训练的视觉模型，支持用于基于上传的图片内容进行理解、推理和问答。 近期，整体效果全面升级，在万物识别方面重点提升识别准确性，增强推理能力",
+    "docs": "https://www.xfyun.cn/doc/spark/ImageUnderstanding.html",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "iflytek",
+      "model": "imagev3",
+      "base_url": "wss://spark-api.cn-huabei-1.xf-yun.com",
+      "endpoints": {
+        "generate": "WS /v2.1/image"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "This service is a vision model trained from the Spark large model, supporting understanding, reasoning and question answering based on the content of uploaded images. Recently, overall performance has been comprehensively upgraded, with a focus on improving recognition accuracy in general object recognition and enhancing reasoning capabilities"
+    }
+  },
+  "sources": [
+    {
+      "title": "图片理解 API 文档 | 讯飞开放平台",
+      "url": "https://www.xfyun.cn/doc/spark/ImageUnderstanding.html",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

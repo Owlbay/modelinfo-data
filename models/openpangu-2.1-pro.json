@@ -1,0 +1,110 @@
+{
+  "id": "openpangu-2.1-pro",
+  "object": "model",
+  "created": 1794700800,
+  "owned_by": "huawei",
+  "name": "openPangu-2.1-Pro",
+  "api": {
+    "types": [
+      "chat",
+      "messages"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 524288,
+    "input": 512000,
+    "output": 131072
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 0.8,
+      "output": 3.2,
+      "cache_read": 0.016,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-15",
+    "knowledge_cutoff": null,
+    "description": "openpangu-2.1-pro是开源盘古最新一代模型，在Agent、代码生成以及吞吐能力上有显著提升。擅长鸿蒙APP开发和昇腾算子生成，在深度研究、PPT自动生成等通用办公场景和金融行业垂直场景中表现出色。\n支持512K序列长度、最大输入500K、最大输出128K、最大思维链64K。\n支持思维链、Function Call、前缀续写、前缀缓存功能。",
+    "docs": "https://support.huaweicloud.com/model-list-maas/model_list_0001.html",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "huawei",
+      "model": "openpangu-2.1-pro",
+      "base_url": "https://api.modelarts-maas.com",
+      "endpoints": {
+        "chat": "POST /openai/v1/chat/completions",
+        "messages": "POST /anthropic/v1/messages"
+      },
+      "reasoning_param": "chat_template_kwargs.thinking",
+      "reasoning_params": {
+        "chat": "chat_template_kwargs.thinking",
+        "messages": "thinking.type"
+      }
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "openpangu-2.1-pro is the latest-generation openPangu model, with significant improvements in agents, code generation, and throughput. It excels at HarmonyOS app development and Ascend operator generation, and performs strongly in general office scenarios such as deep research and automatic PPT generation, as well as in vertical scenarios in the financial industry.\nSupports a 512K sequence length, up to 500K input, up to 128K output, and up to 64K chain of thought.\nSupports chain of thought, Function Call, prefix continuation, and prefix caching."
+    }
+  },
+  "sources": [
+    {
+      "title": "模型列表 | 华为云 MaaS",
+      "url": "https://support.huaweicloud.com/model-list-maas/model_list_0001.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "快速体验openPangu-2.1-Pro模型 | 华为云 MaaS",
+      "url": "https://support.huaweicloud.com/bestpractice-maas/bestpractice_maas_0021_03.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "文本生成模型计费 | 华为云 MaaS",
+      "url": "https://support.huaweicloud.com/price-maas/price-maas-0002.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "最新动态（2026年11月15日 openPangu-2.1-Pro模型上线）| 华为云 MaaS",
+      "url": "https://support.huaweicloud.com/wtsnew-maas/index.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI兼容接口 | 华为云 MaaS",
+      "url": "https://support.huaweicloud.com/model-call-maas/model-call-021.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Anthropic兼容接口 | 华为云 MaaS",
+      "url": "https://support.huaweicloud.com/model-call-maas/model-call-022.html",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

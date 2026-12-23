@@ -1,0 +1,84 @@
+{
+  "id": "voxcpm2",
+  "object": "model",
+  "created": null,
+  "owned_by": "openbmb",
+  "name": "VoxCPM2",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "VoxCPM2 is built for multilingual speech generation, voice design and controllable voice cloning, giving text a richer voice. It supports 30 languages and 9 Chinese dialects with native 48kHz output. Describe a voice in natural language, or provide reference audio to keep a speaker’s timbre, and adjust emotion, pace and style as needed. With streaming generation plus LoRA and full fine-tuning, you can go further into interactive voice apps and personalized voices.\nVoxCPM2 is the current flagship version of the VoxCPM speech series. Built on MiniCPM-4, it uses a diffusion autoregressive architecture without a discrete audio tokenizer, is trained on more than 2 million hours of multilingual speech, and targets multilingual text-to-speech, voice design, controllable voice cloning and streaming generation.",
+    "docs": "https://openbmb.cn/docs/en/models/voxcpm/voxcpm-2",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "modelbest",
+      "model": "VoxCPM2",
+      "base_url": "https://api.modelbest.cn/v1",
+      "endpoints": {
+        "audio": "POST /audio/speech"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "openbmb/VoxCPM2"
+  ],
+  "translations": {
+    "zh": {
+      "description": "VoxCPM2 面向多语言语音生成、声音设计和可控声音克隆而打造，让文字拥有更丰富的声音。它支持 30 种语言和 9 种中文方言，原生输出 48kHz 音频。你可以用自然语言描述一种声音，也可以提供参考音频来保留说话人的音色，并按需调整情绪、语速和风格。借助流式生成以及 LoRA 和全量微调，你可以进一步构建交互式语音应用和个性化声音。\nVoxCPM2 是 VoxCPM 语音系列当前的旗舰版本。它基于 MiniCPM-4 构建，采用无需离散音频分词器的扩散自回归架构，使用超过 200 万小时的多语言语音训练，面向多语言文本转语音、声音设计、可控声音克隆和流式生成。"
+    }
+  },
+  "sources": [
+    {
+      "title": "VoxCPM 2 | OpenBMB Docs",
+      "url": "https://openbmb.cn/docs/en/models/voxcpm/voxcpm-2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ModelBest 开放平台模型接口",
+      "url": "https://platform.modelbest.cn/api/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "语音合成 — ModelBest 开放平台文档",
+      "url": "https://platform.modelbest.cn/docs/api/audio",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型列表及价格 — ModelBest 开放平台文档",
+      "url": "https://platform.modelbest.cn/docs/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

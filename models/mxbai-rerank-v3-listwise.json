@@ -1,0 +1,90 @@
+{
+  "id": "mxbai-rerank-v3-listwise",
+  "object": "model",
+  "created": 1778198400,
+  "owned_by": "mixedbread",
+  "name": "mxbai-rerank-v3-listwise",
+  "api": {
+    "types": [
+      "rerank"
+    ],
+    "sdk": [
+      "@mixedbread/sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-05-08",
+    "knowledge_cutoff": null,
+    "description": "Today we are releasing mxbai-rerank-v3-listwise, a listwise reranking model co-designed with Wholembed v3. It is the first reranker we have shipped that improves results on every domain, language, and benchmark we tested, lifting all 56 Vidore v3 runs, +11% NDCG@10 on average. It also brings strong instruction-following capabilities. You can steer ranking with natural-language directives, like prioritizing recent documents, preferring internal sources, or resolving conflicts between knowledge bases.",
+    "docs": "https://www.mixedbread.com/blog/listwise-rerank",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-09-28",
+      "replacement": [
+        "mxbai-rerank-v4"
+      ],
+      "source": "https://www.mixedbread.com/docs/production/model-lifecycle"
+    }
+  },
+  "providers": [
+    {
+      "id": "mixedbread",
+      "model": "mixedbread-ai/mxbai-rerank-v3-listwise",
+      "base_url": "https://api.mixedbread.com",
+      "endpoints": {
+        "rerank": "POST /v1/stores/search"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "mixedbread-ai/mxbai-rerank-v3-listwise"
+  ],
+  "translations": {
+    "zh": {
+      "description": "今天我们发布 mxbai-rerank-v3-listwise，这是一款与 Wholembed v3 协同设计的列表式重排序模型。它是我们推出的首个在所测试的每个领域、每种语言和每项基准上都能改善结果的重排序器，全部 56 组 Vidore v3 测试均有提升，NDCG@10 平均提高 11%。它还具备强大的指令遵循能力。你可以用自然语言指令引导排序，例如优先考虑较新的文档、偏好内部来源，或解决知识库之间的冲突。"
+    }
+  },
+  "sources": [
+    {
+      "title": "mxbai-rerank-v3-listwise | Mixedbread Blog",
+      "url": "https://www.mixedbread.com/blog/listwise-rerank",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Lifecycle | Mixedbread Docs",
+      "url": "https://www.mixedbread.com/docs/production/model-lifecycle",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Reranking | Mixedbread Docs",
+      "url": "https://www.mixedbread.com/docs/stores/search/rerank",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Mixedbread Docs",
+      "url": "https://www.mixedbread.com/docs/changelog",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

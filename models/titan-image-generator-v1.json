@@ -1,0 +1,121 @@
+{
+  "id": "titan-image-generator-v1",
+  "object": "model",
+  "created": 1701216000,
+  "owned_by": "amazon",
+  "name": "Amazon Titan Image Generator G1 V1",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": [
+      "@aws-sdk/client-bedrock-runtime"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.008,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2023-11-29",
+    "knowledge_cutoff": null,
+    "description": "Amazon Titan Image Generator v1 enables users to generate and edit images in versatile ways. Users can create images that match their text-based descriptions by simply inputting natural language prompts. Furthermore, they can upload and edit existing images, including applying text-based prompts without the need for a mask, or editing specific parts of an image using an image mask. The model also supports outpainting, which extends the boundaries of an image, and inpainting, which fills in missing areas. It offers the ability to generate variations of an image based on an optional text prompt, as well as instant customization options that allow users to transfer styles using reference images or combine styles from multiple references, all without requiring any fine-tuning.",
+    "docs": "https://web.archive.org/web/20250209190126/https://docs.aws.amazon.com/bedrock/latest/userguide/titan-image-models.html",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2025-01-31",
+      "shutdown_date": "2025-08-15",
+      "replacement": [
+        "nova-canvas"
+      ],
+      "source": "https://web.archive.org/web/20251129123040/https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle.html"
+    }
+  },
+  "providers": [
+    {
+      "id": "amazon-bedrock",
+      "model": "amazon.titan-image-generator-v1",
+      "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com",
+      "endpoints": {
+        "images": "POST /model/{modelId}/invoke"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "amazon.titan-image-generator-v1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Amazon Titan Image Generator v1 使用户能够以多种方式生成和编辑图像。用户只需输入自然语言提示词，即可创建与文本描述相符的图像。此外，用户还可以上传并编辑现有图像，包括无需蒙版即可应用基于文本的提示词，或使用图像蒙版编辑图像的特定部分。该模型还支持外绘（outpainting），即扩展图像边界，以及内绘（inpainting），即填补缺失区域。它能够根据可选的文本提示词生成图像的变体，并提供即时定制选项，让用户可以使用参考图像迁移风格，或组合多个参考图像的风格，而且全程无需任何微调。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Amazon Titan Image Generator G1 models overview - Amazon Bedrock（原网址 https://docs.aws.amazon.com/bedrock/latest/userguide/titan-image-models.html）",
+      "url": "https://web.archive.org/web/20250209190126/https://docs.aws.amazon.com/bedrock/latest/userguide/titan-image-models.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Additional resources: AWS Foundation Model Catalog - Amazon Nova User Guide",
+      "url": "https://docs.aws.amazon.com/nova/latest/userguide/additional-resources.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Amazon Titan Image Generator G1 models (request parameters) - Amazon Bedrock",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-parameters-titan-image.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Amazon Titan Image Generator, Multimodal Embeddings, and Text models are now available in Amazon Bedrock | AWS News Blog",
+      "url": "https://aws.amazon.com/blogs/aws/amazon-titan-image-generator-multimodal-embeddings-and-text-models-are-now-available-in-amazon-bedrock/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Amazon Bedrock Pricing",
+      "url": "https://aws.amazon.com/bedrock/pricing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Model lifecycle - Amazon Bedrock（原网址 https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle.html）",
+      "url": "https://web.archive.org/web/20251129123040/https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "InvokeModel - Amazon Bedrock API Reference (POST /model/{modelId}/invoke)",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/APIReference/API_runtime_InvokeModel.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SDK support — @aws-sdk/client-bedrock-runtime (api.sdk only)",
+      "url": "https://docs.aws.amazon.com/AWSJavaScriptSDK/v3/latest/client/bedrock-runtime/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

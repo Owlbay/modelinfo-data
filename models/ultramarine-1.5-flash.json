@@ -1,0 +1,144 @@
+{
+  "id": "ultramarine-1.5-flash",
+  "object": "model",
+  "created": null,
+  "owned_by": "paperinstruments",
+  "name": "Ultramarine 1.5 Flash",
+  "api": {
+    "types": [
+      "chat",
+      "responses",
+      "messages"
+    ],
+    "sdk": [
+      "@anthropic-ai/sdk",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": 65536
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "minimal",
+      "low",
+      "medium",
+      "high",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.3,
+      "output": 1,
+      "cache_read": 0.03,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "An open model for professional work\nUltramarine 1.5 Flash is open-source state of the art on knowledge work spanning spreadsheets, jobs, and diligence, and a clear step up from Ultramarine 1 Flash on every benchmark we run.",
+    "docs": "https://www.paperinstruments.com/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "paperinstruments",
+      "model": "ultramarine-1.5-flash",
+      "base_url": "https://api.paperinstruments.com/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "messages": "POST /messages"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "messages": "output_config.effort"
+      }
+    },
+    {
+      "id": "paperinstruments",
+      "model": "ultramarine-1.5-flash",
+      "base_url": "https://api.paperinstruments.com/v1",
+      "endpoints": {
+        "responses": "POST /responses"
+      },
+      "reasoning_param": "reasoning.effort",
+      "reasoning_params": {
+        "responses": "reasoning.effort"
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      }
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "面向专业工作的开放模型\nUltramarine 1.5 Flash 在涵盖电子表格、职业任务和尽职调查的知识工作上达到开源模型的最先进水平，并且在我们运行的每一项基准测试上都较 Ultramarine 1 Flash 有明显提升。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Ultramarine 1.5 Flash | Paper Instruments",
+      "url": "https://www.paperinstruments.com/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Paper Instruments",
+      "url": "https://docs.paperinstruments.com/docs/ultramarine/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Billing | Paper Instruments",
+      "url": "https://docs.paperinstruments.com/docs/ultramarine/billing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat completions | Paper Instruments",
+      "url": "https://docs.paperinstruments.com/docs/ultramarine/chat-completions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Responses | Paper Instruments",
+      "url": "https://docs.paperinstruments.com/docs/ultramarine/responses",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Messages | Paper Instruments",
+      "url": "https://docs.paperinstruments.com/docs/ultramarine/messages",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Quickstart | Paper Instruments",
+      "url": "https://docs.paperinstruments.com/docs/ultramarine",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

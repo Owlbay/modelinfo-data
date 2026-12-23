@@ -1,0 +1,89 @@
+{
+  "id": "stable-audio-2",
+  "object": "model",
+  "created": 1742515200,
+  "owned_by": "stability",
+  "name": "Stable Audio 2.0",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "request",
+      "input": null,
+      "output": 0.2,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2025-03-21",
+    "knowledge_cutoff": null,
+    "description": "Built for text-to-audio and audio-to-audio generation, also capable of generating up to 3-minute, 44.1 kHz stereo. Stable Audio 2.0 is great for ideation, music demos, and ambient soundscapes. It's optimized for creative professionals seeking detailed and extended outputs from simple prompts.",
+    "docs": "https://docs.stability.ai/api-reference/stable-audio-2/text-to-audio",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "stability",
+      "model": "stable-audio-2",
+      "base_url": "https://api.stability.ai",
+      "endpoints": {
+        "audio": "POST /v2beta/audio/stable-audio-2/text-to-audio"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "专为文本转音频和音频转音频生成而打造，同样能够生成最长 3 分钟的 44.1 kHz 立体声音频。Stable Audio 2.0 非常适合构思创意、制作音乐小样和环境音景。它针对希望用简单提示词获得细致且较长输出的创意专业人士进行了优化。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Text-to-Audio - Stability AI API Platform",
+      "url": "https://docs.stability.ai/api-reference/stable-audio-2/text-to-audio",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Audio-to-Audio - Stability AI API Platform",
+      "url": "https://docs.stability.ai/api-reference/stable-audio-2/audio-to-audio",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Release Notes - Stability AI API Platform",
+      "url": "https://docs.stability.ai/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing - Stability AI API Platform",
+      "url": "https://docs.stability.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "generalv2",
+  "object": "model",
+  "created": null,
+  "owned_by": "iflytek",
+  "name": "Spark V2.0",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": 8192,
+    "output": 8192
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://web.archive.org/web/20240704102816/https://www.xfyun.cn/doc/spark/HTTP%E8%B0%83%E7%94%A8%E6%96%87%E6%A1%A3.html",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "iflytek",
+      "model": "generalv2",
+      "base_url": "https://spark-api-open.xf-yun.com/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {},
+  "sources": [
+    {
+      "title": "星火 HTTP 调用文档（存档 2024-07-04，原网址 https://www.xfyun.cn/doc/spark/HTTP%E8%B0%83%E7%94%A8%E6%96%87%E6%A1%A3.html）",
+      "url": "https://web.archive.org/web/20240704102816/https://www.xfyun.cn/doc/spark/HTTP%E8%B0%83%E7%94%A8%E6%96%87%E6%A1%A3.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "星火认知大模型 HTTP 接口文档 | 讯飞星火",
+      "url": "https://www.xfyun.cn/doc/spark/HTTP%E8%B0%83%E7%94%A8%E6%96%87%E6%A1%A3.html",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "cai-mistral-small-3-1-slim",
+  "object": "model",
+  "created": 1749600000,
+  "owned_by": "multiverse-computing",
+  "name": "Mistral Small 3.1 Slim",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.05,
+      "output": 0.08,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-06-11",
+    "knowledge_cutoff": null,
+    "description": "Introducing Mistral Small 3.1 Slim, a compact powerhouse fine-tuned for agility and fast inference. With CompactifAI’s smart compression, this model achieves exceptional speed, memory efficiency, and low latency without sacrificing accuracy—making it the perfect fit for chatbots, copilots, and scalable AI solutions where efficiency is non-negotiable.",
+    "docs": "https://web.archive.org/web/20250711115342/https://multiversecomputing.com/compactifai/mistral-small-3.1",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-08-25",
+      "source": "https://docs.compactif.ai/deprecations/"
+    }
+  },
+  "providers": [
+    {
+      "id": "compactifai",
+      "model": "cai-mistral-small-3-1-slim",
+      "base_url": "https://api.compactif.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "推出 Mistral Small 3.1 Slim，一款为敏捷和快速推理而微调的紧凑型强力模型。借助 CompactifAI 的智能压缩，该模型在不牺牲准确率的前提下实现了卓越的速度、内存效率和低延迟，非常适合聊天机器人、Copilot 助手以及对效率要求毫不妥协的可扩展 AI 解决方案。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Mistral Small 3.1 Slim by CompactifAI - Multiverse Computing（原网址 https://multiversecomputing.com/compactifai/mistral-small-3.1）",
+      "url": "https://web.archive.org/web/20250711115342/https://multiversecomputing.com/compactifai/mistral-small-3.1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deprecations | CompactifAI API",
+      "url": "https://docs.compactif.ai/deprecations/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | CompactifAI API",
+      "url": "https://docs.compactif.ai/changelog/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：CompactifAI API 模型与价格 - Multiverse Computing（原网址 https://multiversecomputing.com/compactifai/api）",
+      "url": "https://web.archive.org/web/20260612175355/https://multiversecomputing.com/compactifai/api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Frequently Asked Questions | CompactifAI API（模型 ID 与流式输出）（原网址 https://docs.compactif.ai/faq/）",
+      "url": "https://web.archive.org/web/20250612160447/https://docs.compactif.ai/faq/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat Completion | CompactifAI API（端点；2026-12-01 可用模型列表已不含该模型）",
+      "url": "https://docs.compactif.ai/features/chat-completion/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

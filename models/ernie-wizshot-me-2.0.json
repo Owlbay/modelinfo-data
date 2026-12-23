@@ -1,0 +1,90 @@
+{
+  "id": "ernie-wizshot-me-2.0",
+  "object": "model",
+  "created": null,
+  "owned_by": "baidu",
+  "name": "ERNIE-Wizshot-ME-2.0",
+  "api": {
+    "types": [
+      "video"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "output": [
+      "video"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "input": null,
+      "output": 0.7,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "AI 视频生成大模型，驱动图中人物自然开口演绎，无需实拍，产出 4–15s、1080p 高清真人视频",
+    "docs": "https://cloud.baidu.com/doc/qianfan-api/s/zmxea96va",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "baidu",
+      "model": "ernie-wizshot-me-2.0",
+      "base_url": "https://qianfan.baidubce.com",
+      "endpoints": {
+        "video": "POST /v2/mm/ernie"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "An AI video generation model that drives the person in an image to speak and perform naturally, with no live shooting needed, producing 4–15s, 1080p high-definition live-action videos"
+    }
+  },
+  "sources": [
+    {
+      "title": "创建视频生成任务（ERNIE-Wizshot-ME-2.0） | 百度千帆 API 参考",
+      "url": "https://cloud.baidu.com/doc/qianfan-api/s/zmxea96va",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "查询视频生成任务（ERNIE-Wizshot-ME-2.0） | 百度千帆 API 参考",
+      "url": "https://cloud.baidu.com/doc/qianfan-api/s/3mxea96tb",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "百度千帆产品页",
+      "url": "https://cloud.baidu.com/product/qianfan.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型服务计费 | 百度千帆",
+      "url": "https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": "solar-pro",
+  "object": "model",
+  "created": 1732579200,
+  "owned_by": "upstage",
+  "name": "Solar Pro",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 32768,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.25,
+      "output": 0.25,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-11-26",
+    "knowledge_cutoff": "2024-09",
+    "description": null,
+    "docs": "https://console.upstage.ai/docs/models/history",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2025-08-13",
+      "replacement": [
+        "solar-pro-4"
+      ],
+      "source": "https://console.upstage.ai/docs/models/history"
+    }
+  },
+  "providers": [
+    {
+      "id": "upstage",
+      "model": "solar-pro",
+      "base_url": "https://api.upstage.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "solar-pro-250422",
+    "solar-pro-241126"
+  ],
+  "translations": {},
+  "sources": [
+    {
+      "title": "All Models and Version History | Upstage Model Catalog",
+      "url": "https://console.upstage.ai/docs/models/history",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat | Upstage Docs（2025-01-21 存档）",
+      "url": "https://web.archive.org/web/20250121093844/https://console.upstage.ai/docs/capabilities/chat",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat | Upstage Docs（2025-04-20 存档）",
+      "url": "https://web.archive.org/web/20250420131237/https://console.upstage.ai/docs/capabilities/chat",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Upstage AI（2025-07-17 存档）",
+      "url": "https://web.archive.org/web/20250717143217/https://upstage.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat completions API | Upstage Docs（2025-07-26 存档）",
+      "url": "https://web.archive.org/web/20250726163324/https://console.upstage.ai/api/chat",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Solar Pro: The most intelligent LLM on a single GPU（December 5, 2024）| Upstage Blog",
+      "url": "https://www.upstage.ai/blog/en/solar-pro",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Upstage",
+      "url": "https://console.upstage.ai/docs/resources/changelog.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat completions API | Upstage Docs",
+      "url": "https://console.upstage.ai/api/chat",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

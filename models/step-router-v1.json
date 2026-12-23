@@ -1,0 +1,100 @@
+{
+  "id": "step-router-v1",
+  "object": "model",
+  "created": null,
+  "owned_by": "stepfun",
+  "name": "Step Router V1",
+  "api": {
+    "types": [
+      "chat",
+      "messages"
+    ],
+    "sdk": [
+      "anthropic",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "智能路由模型，自动在 step-5-preview 与 step-3.7-flash 之间切换",
+    "docs": "https://web.archive.org/web/20261203100848/https://platform.stepfun.com/docs/zh/step-plan/integrations/reasoning-api",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-12-22",
+      "replacement": [
+        "step-5",
+        "step-3.7-flash"
+      ],
+      "source": "https://platform.stepfun.com/docs/zh/announcements/step-router-v1-retirement"
+    }
+  },
+  "providers": [
+    {
+      "id": "stepfun",
+      "model": "step-router-v1",
+      "base_url": "https://api.stepfun.com/step_plan/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "messages": "POST /messages"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "An intelligent routing model that automatically switches between step-5-preview and step-3.7-flash"
+    }
+  },
+  "sources": [
+    {
+      "title": "推理模型接入 - StepFun 开放平台文档中心（存档，原网址 https://platform.stepfun.com/docs/zh/step-plan/integrations/reasoning-api）",
+      "url": "https://web.archive.org/web/20261203100848/https://platform.stepfun.com/docs/zh/step-plan/integrations/reasoning-api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat Completions API - StepFun 开放平台文档中心（存档，原网址 https://platform.stepfun.com/docs/zh/api-reference/chat/chat-completion-create）",
+      "url": "https://web.archive.org/web/20261205131024/https://platform.stepfun.com/docs/zh/api-reference/chat/chat-completion-create",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Messages API - StepFun 开放平台文档中心（存档，原网址 https://platform.stepfun.com/docs/zh/api-reference/chat/messages-create）",
+      "url": "https://web.archive.org/web/20261202082630/https://platform.stepfun.com/docs/zh/api-reference/chat/messages-create",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Step Router V1 下线公告",
+      "url": "https://platform.stepfun.com/docs/zh/announcements/step-router-v1-retirement",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型下线与迁移 - StepFun 开放平台文档中心",
+      "url": "https://platform.stepfun.com/docs/zh/guides/models/deprecations",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

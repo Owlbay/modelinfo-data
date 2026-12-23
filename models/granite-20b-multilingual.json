@@ -1,0 +1,94 @@
+{
+  "id": "granite-20b-multilingual",
+  "object": "model",
+  "created": 1710374400,
+  "owned_by": "ibm",
+  "name": "granite-20b-multilingual",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": [
+      "ibm-watsonx-ai"
+    ]
+  },
+  "limits": {
+    "context": 8192,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2024-03-14",
+    "knowledge_cutoff": null,
+    "description": "A foundation model from the IBM Granite family. The granite-20b-multilingual foundation model is based on the Granite Base 20 billion base model and is trained to understand and generate text in English, German, Spanish, French, and Portuguese.",
+    "docs": "https://dataplatform.cloud.ibm.com/docs/api/content/wsj/analyze-data/fm-models-ibm.html?context=wx",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "ibm",
+      "model": "ibm/granite-20b-multilingual-curated",
+      "base_url": "https://us-south.ml.cloud.ibm.com",
+      "endpoints": {
+        "generate": "POST /ml/v1/deployments/{deployment_id}/text/generation"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "ibm/granite-20b-multilingual",
+    "ibm/granite-20b-multilingual-curated"
+  ],
+  "translations": {
+    "zh": {
+      "description": "IBM Granite 家族的一个基础模型。granite-20b-multilingual 基础模型基于 Granite Base 200 亿参数基座模型，经训练可理解并生成英语、德语、西班牙语、法语和葡萄牙语文本。"
+    }
+  },
+  "sources": [
+    {
+      "title": "IBM foundation models | IBM watsonx",
+      "url": "https://dataplatform.cloud.ibm.com/docs/api/content/wsj/analyze-data/fm-models-ibm.html?context=wx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "watsonx.ai foundation_model_specs（IBM 官方公开接口，按需部署模型）",
+      "url": "https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2024-12-10&filters=curated&limit=200",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Supported foundation models in watsonx.ai",
+      "url": "https://dataplatform.cloud.ibm.com/docs/api/content/wsj/analyze-data/fm-models.html?context=wx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deploying and managing foundation models on-demand with REST API",
+      "url": "https://dataplatform.cloud.ibm.com/docs/api/content/wsj/analyze-data/deploy-on-demand-rest-api.html?context=wx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deploying foundation models on-demand with Python client library",
+      "url": "https://dataplatform.cloud.ibm.com/docs/api/content/wsj/analyze-data/deploy-on-demand-python-client.html?context=wx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "watsonx.ai pricing | IBM",
+      "url": "https://www.ibm.com/products/watsonx-ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

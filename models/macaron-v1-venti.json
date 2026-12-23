@@ -1,0 +1,85 @@
+{
+  "id": "macaron-v1-venti",
+  "object": "model",
+  "created": 1784592000,
+  "owned_by": "mindlab",
+  "name": "Macaron-V1-Venti",
+  "api": {
+    "types": [
+      "chat",
+      "messages",
+      "responses"
+    ],
+    "sdk": [
+      "@ai-sdk/openai"
+    ]
+  },
+  "limits": {
+    "context": 1048576,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-07-21",
+    "knowledge_cutoff": null,
+    "description": "A 748B-parameter flagship model, consisting of a 744B base model and four 1B-parameter LoRA specialists. It is the first model to be post-trained on GLM-5.2.",
+    "docs": "https://www.mindlab.im/updates/introducing-macaron-v1",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "拥有 748B 参数的旗舰模型，由一个 744B 基座模型和四个 1B 参数的 LoRA 专家组成。它是首个在 GLM-5.2 上进行后训练的模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Introducing Macaron-V1（07.21.2026；当天起提供官方托管 API）| Mind Lab",
+      "url": "https://www.mindlab.im/updates/introducing-macaron-v1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models（Hosted lineup：macaron-v1-venti、macaron-v1-coding-venti；单价只在登录后的控制台显示）| Mint Recursive Docs",
+      "url": "https://mint-doc.macaron.im/model-api/models/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Macaron Model（macaron-v1-venti 流式调用示例）| Mint Recursive Docs",
+      "url": "https://mint-doc.macaron.im/model-api/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Integrations（/v1/chat/completions；Claude Code 的 ANTHROPIC_BASE_URL；Codex wire_api = responses；OpenCode 用 @ai-sdk/openai；stream 示例）| Mint Recursive Docs",
+      "url": "https://mint-doc.macaron.im/model-api/integrations/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "mindlab-research/Macaron-V1-Venti 模型卡（Context length 1M；Mind Lab 官方 Hugging Face）| Hugging Face",
+      "url": "https://huggingface.co/mindlab-research/Macaron-V1-Venti",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "mindlab-research/Macaron-V1-Venti config.json（max_position_embeddings 1048576）| Hugging Face",
+      "url": "https://huggingface.co/mindlab-research/Macaron-V1-Venti/blob/main/config.json",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

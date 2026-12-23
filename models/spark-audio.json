@@ -1,0 +1,72 @@
+{
+  "id": "spark-audio",
+  "object": "model",
+  "created": null,
+  "owned_by": "iflytek",
+  "name": "Spark-Audio-1.0",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": 8192
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Spark-Audio-1.0支持文本和语音两个模态的输入以及文本模态的输出，可支持语音转写、多语言翻译、多方言识别、环境音理解、说话人分离、情感分析以及复杂的音频问答等场景任务的实现，使智能语音完成从“听清”到“听懂”的跃升。",
+    "docs": "https://www.xfyun.cn/services/Spark_Audio_1.0",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "iflytek",
+      "model": "spark-audio",
+      "base_url": "wss://tokens.xf-yun.com/omni",
+      "endpoints": {
+        "realtime": "WS /v1/realtime"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Spark-Audio-1.0 supports input in two modalities, text and speech, and output in the text modality. It supports scenario tasks such as speech transcription, multilingual translation, multi-dialect recognition, ambient sound understanding, speaker separation, sentiment analysis and complex audio question answering, taking intelligent speech from \"hearing clearly\" to \"understanding\"."
+    }
+  },
+  "sources": [
+    {
+      "title": "Spark-Audio-1.0 | 讯飞开放平台",
+      "url": "https://www.xfyun.cn/services/Spark_Audio_1.0",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Spark-Audio-1.0 API 文档 | 讯飞开放平台",
+      "url": "https://www.xfyun.cn/doc/spark/spark_audio.html",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

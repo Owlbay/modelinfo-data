@@ -1,0 +1,90 @@
+{
+  "id": "flux-erase-v1",
+  "object": "model",
+  "created": 1779321600,
+  "owned_by": "black-forest-labs",
+  "name": "FLUX Erase",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.03,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-05-21",
+    "knowledge_cutoff": null,
+    "description": "Remove objects from a photo via API — fast, mask-driven cleanup powered by FLUX.2 Klein 9B.\nFLUX Erase removes the masked object and reconstructs the scene behind it with contextually coherent content in a single call. Useful for product photography clean-up, removing unwanted elements, scene simplification, or privacy-aware image editing.",
+    "docs": "https://docs.bfl.ml/flux_tools/flux_erase",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "black-forest-labs",
+      "model": "flux-tools/erase-v1",
+      "base_url": "https://api.bfl.ai",
+      "endpoints": {
+        "images": "POST /v1/flux-tools/erase-v1"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "flux-tools/erase-v1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "通过 API 从照片中移除物体——由 FLUX.2 Klein 9B 驱动的快速蒙版清理。\nFLUX Erase 只需一次调用即可移除蒙版标记的物体，并以上下文连贯的内容重建其后方的场景。适用于产品摄影清理、移除不需要的元素、场景简化或注重隐私的图像编辑。"
+    }
+  },
+  "sources": [
+    {
+      "title": "FLUX Erase | Black Forest Labs Docs",
+      "url": "https://docs.bfl.ml/flux_tools/flux_erase",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Release Notes | Black Forest Labs Docs",
+      "url": "https://docs.bfl.ml/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Black Forest Labs",
+      "url": "https://bfl.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FLUX API OpenAPI specification",
+      "url": "https://api.bfl.ai/openapi.json",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

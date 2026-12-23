@@ -1,0 +1,109 @@
+{
+  "id": "step-1.5v-mini",
+  "object": "model",
+  "created": null,
+  "owned_by": "stepfun",
+  "name": "Step-1.5V Mini",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 32000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 8,
+      "output": 35,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "structured_output"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "该模型拥有强大的视频理解能力，暂时只开放文本、图像和视频输入，且仅支持文本生成。上下文长度为 32k。",
+    "docs": "https://web.archive.org/web/20250101035933/https://platform.stepfun.com/docs/llm/vision",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "stepfun",
+      "model": "step-1.5v-mini",
+      "base_url": "https://api.stepfun.com/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "This model has powerful video understanding capabilities. For now it only accepts text, image and video input, and only supports text generation. The context length is 32k."
+    }
+  },
+  "sources": [
+    {
+      "title": "视觉理解大模型 – Step API（存档，原网址 https://platform.stepfun.com/docs/llm/vision）",
+      "url": "https://web.archive.org/web/20250101035933/https://platform.stepfun.com/docs/llm/vision",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "定价与限速 – Step API（存档，原网址 https://platform.stepfun.com/docs/pricing/details）",
+      "url": "https://web.archive.org/web/20250512183459/https://platform.stepfun.com/docs/pricing/details",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "文本大模型 – Step API（存档，原网址 https://platform.stepfun.com/docs/llm/text）",
+      "url": "https://web.archive.org/web/20250203053316/https://platform.stepfun.com/docs/llm/text",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型能力总览 – Step API（存档，原网址 https://platform.stepfun.com/docs/llm/modeloverview）",
+      "url": "https://web.archive.org/web/20250731153837/https://platform.stepfun.com/docs/llm/modeloverview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat Completions API | StepFun 开放平台文档",
+      "url": "https://platform.stepfun.com/docs/zh/api-reference/chat/chat-completion-create",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "从 OpenAI 迁移至阶跃星辰 | StepFun 开放平台文档",
+      "url": "https://platform.stepfun.com/docs/zh/guides/developer/openai",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型列表 | StepFun 开放平台文档（现行列表已不含该模型）",
+      "url": "https://platform.stepfun.com/docs/zh/guides/models/list",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

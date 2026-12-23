@@ -1,0 +1,108 @@
+{
+  "id": "flux-pro-1.0-canny",
+  "object": "model",
+  "created": 1732147200,
+  "owned_by": "black-forest-labs",
+  "name": "FLUX.1 Canny [pro]",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.05,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-11-21",
+    "knowledge_cutoff": null,
+    "description": "Models trained to enable structural guidance based on canny edges extracted from an input image and a text prompt.",
+    "docs": "https://bfl.ai/blog/24-11-21-tools",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2025-10-03",
+      "shutdown_date": "2025-10-31",
+      "replacement": [
+        "flux-pro-1.1",
+        "flux-kontext-pro"
+      ],
+      "source": "https://docs.bfl.ml/release-notes"
+    }
+  },
+  "providers": [
+    {
+      "id": "black-forest-labs",
+      "model": "flux-pro-1.0-canny",
+      "base_url": "https://api.bfl.ai",
+      "endpoints": {
+        "images": "POST /v1/flux-pro-1.0-canny"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "经过训练的模型，可基于从输入图像中提取的 Canny 边缘和文本提示词实现结构引导。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Introducing FLUX.1 Tools | Black Forest Labs",
+      "url": "https://bfl.ai/blog/24-11-21-tools",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing FLUX.1 Tools（2024-11-26 存档，原网址 https://blackforestlabs.ai/flux-1-tools/，发布日 Nov 21, 2024）",
+      "url": "https://web.archive.org/web/20241126040130/https://blackforestlabs.ai/flux-1-tools/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "BFL API OpenAPI specification（2025-07-03 存档，原网址 https://api.bfl.ai/openapi.json）",
+      "url": "https://web.archive.org/web/20250703145522id_/https://api.bfl.ai/openapi.json",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing - BFL Docs（2025-03-28 存档，原网址 https://docs.bfl.ml/pricing/）",
+      "url": "https://web.archive.org/web/20250328074007/https://docs.bfl.ml/pricing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Release Notes | Black Forest Labs Docs",
+      "url": "https://docs.bfl.ml/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FLUX API OpenAPI specification",
+      "url": "https://api.bfl.ai/openapi.json",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

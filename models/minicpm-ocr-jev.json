@@ -1,0 +1,88 @@
+{
+  "id": "minicpm-ocr-jev",
+  "object": "model",
+  "created": 1793145600,
+  "owned_by": "openbmb",
+  "name": "MiniCPM-OCR-Jev",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-28",
+    "knowledge_cutoff": null,
+    "description": "MiniCPM-OCR is a family of models for efficient document parsing and text recognition, releasing a parsing model and a System-1 decision model together for the first time:\nMiniCPM-OCR 1.0 (parsing model): With just 1.3B parameters, it achieves SOTA results on both Real5-OmniDocBench (93.68) and OCRBench v2 (54.7), supporting efficient parsing of scans, photographs, curved, skewed and recaptured documents.\nMiniCPM-OCR Jev (decision model): It assesses the quality of text, formula and table parsing results and returns calibrated probabilities, without parsing text itself (JevOCRBench overall: 93.5), helping developers evaluate parsing quality and identify results that need closer review.",
+    "docs": "https://openbmb.cn/docs/en/models/minicpm-v/minicpm-ocr",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "modelbest",
+      "model": "MiniCPM-OCR-Jev",
+      "base_url": "https://api.modelbest.cn/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "minicpm-v-ocr-jev",
+    "openbmb/MiniCPM-OCR-Jev"
+  ],
+  "translations": {
+    "zh": {
+      "description": "MiniCPM-OCR 是面向高效文档解析与文字识别的模型家族，首次同时发布解析模型和 System-1 决策模型：\nMiniCPM-OCR 1.0（解析模型）：仅 1.3B 参数，即在 Real5-OmniDocBench（93.68）和 OCRBench v2（54.7）上均取得 SOTA 成绩，支持高效解析扫描件、拍照、弯曲、倾斜和翻拍文档。\nMiniCPM-OCR Jev（决策模型）：评估文本、公式和表格解析结果的质量并返回校准后的概率，自身不解析文本（JevOCRBench 总分：93.5），帮助开发者评估解析质量，并找出需要进一步复核的结果。"
+    }
+  },
+  "sources": [
+    {
+      "title": "MiniCPM-OCR | OpenBMB Docs",
+      "url": "https://openbmb.cn/docs/en/models/minicpm-v/minicpm-ocr",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ModelBest 开放平台模型接口",
+      "url": "https://platform.modelbest.cn/api/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OCR 正确性决策 — ModelBest 开放平台文档",
+      "url": "https://platform.modelbest.cn/docs/api/ocr-jev",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型列表及价格 — ModelBest 开放平台文档",
+      "url": "https://platform.modelbest.cn/docs/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | OpenBMB Docs",
+      "url": "https://openbmb.cn/docs/en/changelog",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "cai-whisper-large-v3-turbo-slim",
+  "object": "model",
+  "created": null,
+  "owned_by": "multiverse-computing",
+  "name": "Whisper Large V3 Turbo Slim",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "input": 0.000134,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Compressed turbo Whisper: ~50% smaller, 90%+ baseline WER retained, lower cost.",
+    "docs": "https://docs.compactif.ai/models/whisper_large_v3_turbo_slim/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "compactifai",
+      "model": "cai-whisper-large-v3-turbo-slim",
+      "base_url": "https://api.compactif.ai/v1",
+      "endpoints": {
+        "audio": "POST /audio/transcriptions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "压缩版 Turbo Whisper：体积缩小约 50%，保留 90% 以上的基线 WER，成本更低。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Whisper Large V3 Turbo Slim by CompactifAI | CompactifAI API",
+      "url": "https://docs.compactif.ai/models/whisper_large_v3_turbo_slim/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models Catalog | CompactifAI API（模型简介）",
+      "url": "https://docs.compactif.ai/models/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech to Text | CompactifAI API（端点与 stream 参数）",
+      "url": "https://docs.compactif.ai/features/speech-to-text/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | CompactifAI API",
+      "url": "https://docs.compactif.ai/pricing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：CompactifAI API 模型与价格 - Multiverse Computing（原网址 https://multiversecomputing.com/compactifai/api）",
+      "url": "https://web.archive.org/web/20260612175355/https://multiversecomputing.com/compactifai/api",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | CompactifAI API（2026-03-10 Whisper 转写端点支持流式）",
+      "url": "https://docs.compactif.ai/changelog/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI API Compatibility | CompactifAI API（OpenAI SDK 调用语音转写）",
+      "url": "https://docs.compactif.ai/openai-compatibility/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

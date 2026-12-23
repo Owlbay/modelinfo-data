@@ -1,0 +1,87 @@
+{
+  "id": "solar-mini-ja",
+  "object": "model",
+  "created": 1718323200,
+  "owned_by": "upstage",
+  "name": "Solar Mini Ja",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 32768,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-06-14",
+    "knowledge_cutoff": "2023-12",
+    "description": null,
+    "docs": "https://console.upstage.ai/docs/models/history",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2025-04-10",
+      "replacement": [
+        "solar-mini-4"
+      ],
+      "source": "https://console.upstage.ai/docs/models/history"
+    }
+  },
+  "providers": [
+    {
+      "id": "upstage",
+      "model": "solar-mini-ja",
+      "base_url": "https://api.upstage.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "solar-mini-ja-250123",
+    "solar-mini-ja-240612",
+    "solar-1-mini-chat-ja"
+  ],
+  "translations": {},
+  "sources": [
+    {
+      "title": "All Models and Version History | Upstage Model Catalog",
+      "url": "https://console.upstage.ai/docs/models/history",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat | Upstage Docs（2025-01-21 存档）",
+      "url": "https://web.archive.org/web/20250121093844/https://console.upstage.ai/docs/capabilities/chat",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat completions API | Upstage Docs",
+      "url": "https://console.upstage.ai/api/chat",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

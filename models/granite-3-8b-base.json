@@ -1,0 +1,99 @@
+{
+  "id": "granite-3-8b-base",
+  "object": "model",
+  "created": 1732492800,
+  "owned_by": "ibm",
+  "name": "granite-3-8b-base",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": [
+      "ibm-watsonx-ai"
+    ]
+  },
+  "limits": {
+    "context": 4096,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-11-25",
+    "knowledge_cutoff": null,
+    "description": "The Granite 8b foundation model is a base model that belongs to the IBM Granite family of models. The model is trained on 10 trillion tokens that are sourced from diverse domains, and then further trained on 2 trillion tokens of high-quality data that was carefully chosen to enhance the model's performance on specific tasks.",
+    "docs": "https://dataplatform.cloud.ibm.com/docs/api/content/wsj/analyze-data/fm-models-ibm.html?context=wx",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-09-14",
+      "shutdown_date": "2026-10-15",
+      "source": "https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2024-12-10&filters=curated&limit=200"
+    }
+  },
+  "providers": [
+    {
+      "id": "ibm",
+      "model": "ibm/granite-3-8b-base-curated",
+      "base_url": "https://us-south.ml.cloud.ibm.com",
+      "endpoints": {
+        "generate": "POST /ml/v1/deployments/{deployment_id}/text/generation"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "ibm/granite-3-8b-base",
+    "ibm/granite-3-8b-base-curated"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Granite 8b 基础模型是属于 IBM Granite 模型家族的基座模型。该模型先在来自不同领域的 10 万亿 Token 上训练，随后又在 2 万亿 Token 的高质量数据上进一步训练，这些数据经过精心挑选，以提升模型在特定任务上的表现。"
+    }
+  },
+  "sources": [
+    {
+      "title": "IBM foundation models | IBM watsonx",
+      "url": "https://dataplatform.cloud.ibm.com/docs/api/content/wsj/analyze-data/fm-models-ibm.html?context=wx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "watsonx.ai foundation_model_specs（IBM 官方公开接口，按需部署模型）",
+      "url": "https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2024-12-10&filters=curated&limit=200",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Supported foundation models in watsonx.ai",
+      "url": "https://dataplatform.cloud.ibm.com/docs/api/content/wsj/analyze-data/fm-models.html?context=wx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deploying and managing foundation models on-demand with REST API",
+      "url": "https://dataplatform.cloud.ibm.com/docs/api/content/wsj/analyze-data/deploy-on-demand-rest-api.html?context=wx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deploying foundation models on-demand with Python client library",
+      "url": "https://dataplatform.cloud.ibm.com/docs/api/content/wsj/analyze-data/deploy-on-demand-python-client.html?context=wx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "watsonx.ai pricing | IBM",
+      "url": "https://www.ibm.com/products/watsonx-ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

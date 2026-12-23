@@ -1,0 +1,110 @@
+{
+  "id": "deepset-mxbai-embed-de-large-v1",
+  "object": "model",
+  "created": 1721260800,
+  "owned_by": "mixedbread",
+  "name": "deepset-mxbai-embed-de-large-v1",
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": [
+      "@mixedbread/sdk"
+    ]
+  },
+  "limits": {
+    "context": 512,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.1,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2024-07-18",
+    "knowledge_cutoff": null,
+    "description": "We are happy to introduce the much requested result of a collaboration between deepset (the creators of Haystack) and Mixedbread on a project close to home: an open-source German/English embedding model. Our model sets a new performance standard among its open-source peers. Also, it supports binary quantization and Matryoshka representation learning (MRL) to benefit from order-of-magnitude reductions in storage and infrastructure costs.",
+    "docs": "https://www.mixedbread.com/blog/deepset-mxbai-embed-de-large-v1",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-12-21",
+      "shutdown_date": "2027-01-01",
+      "replacement": [
+        "mxbai-embed-large-v1"
+      ],
+      "source": "https://www.mixedbread.com/docs/production/model-lifecycle"
+    }
+  },
+  "providers": [
+    {
+      "id": "mixedbread",
+      "model": "mixedbread-ai/deepset-mxbai-embed-de-large-v1",
+      "base_url": "https://api.mixedbread.com",
+      "endpoints": {
+        "embeddings": "POST /v1/embeddings"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "mixedbread-ai/deepset-mxbai-embed-de-large-v1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "我们很高兴推出 deepset（Haystack 的创建者）与 Mixedbread 合作的成果，它备受期待，也是一个与我们自身息息相关的项目：一款开源的德语/英语向量模型。我们的模型在开源同类中树立了新的性能标准。此外，它支持二值量化和 Matryoshka 表示学习（MRL），可将存储和基础设施成本降低数个数量级。"
+    }
+  },
+  "sources": [
+    {
+      "title": "deepset-mxbai-embed-de-large-v1 | Mixedbread Blog",
+      "url": "https://www.mixedbread.com/blog/deepset-mxbai-embed-de-large-v1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Lifecycle | Mixedbread Docs",
+      "url": "https://www.mixedbread.com/docs/production/model-lifecycle",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：deepset-mxbai-embed-de-large-v1 | Mixedbread Docs（原网址 https://www.mixedbread.com/docs/models/embedding/deepset-mxbai-embed-de-large-v1）",
+      "url": "https://web.archive.org/web/20251204193130/https://www.mixedbread.com/docs/models/embedding/deepset-mxbai-embed-de-large-v1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：mxbai-embed-large-v1 | Mixedbread Docs（原网址 https://www.mixedbread.com/docs/embeddings/models/mxbai-embed-large-v1）",
+      "url": "https://web.archive.org/web/20250526021632/https://www.mixedbread.com/docs/embeddings/models/mxbai-embed-large-v1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Mixedbread API OpenAPI 规范",
+      "url": "https://api.mixedbread.com/openapi.json",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Mixedbread Docs",
+      "url": "https://www.mixedbread.com/docs/changelog",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

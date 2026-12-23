@@ -1,0 +1,85 @@
+{
+  "id": "stable-diffusion-xl-beta-v2-2-2",
+  "object": "model",
+  "created": 1681430400,
+  "owned_by": "stability",
+  "name": "Stable Diffusion XL Beta",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2023-04-14",
+    "knowledge_cutoff": null,
+    "description": "SDXL is the latest addition to the Stable Diffusion suite of models offered through Stability’s APIs catered to enterprise developers. SDXL produces more detailed imagery and composition than its predecessor Stable Diffusion 2.1, and represents an important step forward in the lineage of Stability’s image generation models.",
+    "docs": "https://stability.ai/news-updates/stable-diffusion-xl-beta-available-for-api-customers-and-dreamstudio-users",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2024-10-11",
+      "replacement": [
+        "stable-diffusion-xl-1024-v1-0",
+        "stable-image-ultra",
+        "Stable Diffusion 3 Model Suite",
+        "stable-image-core"
+      ],
+      "source": "https://docs.stability.ai/release-notes"
+    }
+  },
+  "providers": [
+    {
+      "id": "stability",
+      "model": "stable-diffusion-xl-beta-v2-2-2",
+      "base_url": "https://api.stability.ai",
+      "endpoints": {
+        "images": "POST /v1/generation/{engine_id}/text-to-image"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "SDXL 是 Stability 通过面向企业开发者的 API 提供的 Stable Diffusion 模型系列的最新成员。与前代 Stable Diffusion 2.1 相比，SDXL 能生成更细致的图像和构图，代表着 Stability 图像生成模型谱系向前迈出的重要一步。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Stable Diffusion XL Beta Available for API Customers and DreamStudio Users — Stability AI",
+      "url": "https://stability.ai/news-updates/stable-diffusion-xl-beta-available-for-api-customers-and-dreamstudio-users",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Release Notes - Stability AI API Platform",
+      "url": "https://docs.stability.ai/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Stability AI Platform 文档与价格页脚本（platform.stability.ai/docs、/pricing，2023-08-08）",
+      "url": "https://web.archive.org/web/20230808044844jm_/https://platform.stability.ai/assets/index-d49059be.js",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

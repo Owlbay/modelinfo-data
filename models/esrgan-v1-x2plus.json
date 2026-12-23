@@ -1,0 +1,85 @@
+{
+  "id": "esrgan-v1-x2plus",
+  "object": "model",
+  "created": 1679356800,
+  "owned_by": "stability",
+  "name": "Real-ESRGAN x2",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.002,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2023-03-21",
+    "knowledge_cutoff": null,
+    "description": "An upgraded ESRGAN trained with pure synthetic data is capable of enhancing details while removing annoying artifacts for common real-world images.",
+    "docs": "https://docs.stability.ai/release-notes",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2024-10-11",
+      "replacement": [
+        "Fast Upscaler"
+      ],
+      "source": "https://docs.stability.ai/release-notes"
+    }
+  },
+  "providers": [
+    {
+      "id": "stability",
+      "model": "esrgan-v1-x2plus",
+      "base_url": "https://api.stability.ai",
+      "endpoints": {
+        "images": "POST /v1/generation/{engine_id}/image-to-image/upscale"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "使用纯合成数据训练的升级版 ESRGAN，能够增强常见真实世界图像的细节，同时去除恼人的伪影。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Release Notes - Stability AI API Platform",
+      "url": "https://docs.stability.ai/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Stability AI Platform 文档与价格页脚本（platform.stability.ai/docs、/pricing，2023-08-08）",
+      "url": "https://web.archive.org/web/20230808044844jm_/https://platform.stability.ai/assets/index-d49059be.js",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "minicpm-o-5.5",
+  "object": "model",
+  "created": null,
+  "owned_by": "openbmb",
+  "name": "MiniCPM-o 5.5",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 256000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio",
+      "video"
+    ],
+    "output": [
+      "text",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "MiniCPM-o 5.5 通过单个 WebSocket 端点提供两种会话：普通双工（默认）和 FC 双工。查询参数 mode 决定输入是否带画面；session.init.payload.fc_duplex 决定会话模式。连接建立后两者都不能更改。\nFC 双工支持思考、工具调用和外部事件，功能完整且推荐使用；它不会默认开启，需要显式传入 fc_duplex: true。",
+    "docs": "https://platform.modelbest.cn/docs/api/realtime-o5",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "modelbest",
+      "model": "MiniCPM-o-5.5",
+      "base_url": "wss://api.modelbest.cn/v1",
+      "endpoints": {
+        "realtime": "WS /realtime"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "MiniCPM-o 5.5 provides two kinds of sessions through a single WebSocket endpoint: ordinary duplex (the default) and FC duplex. The query parameter mode determines whether the input includes video frames; session.init.payload.fc_duplex determines the session mode. Neither can be changed after the connection is established.\nFC duplex supports thinking, tool calls and external events; it is full-featured and recommended. It is not enabled by default and requires explicitly passing fc_duplex: true."
+    }
+  },
+  "sources": [
+    {
+      "title": "MiniCPM-o 5.5 实时协议 — ModelBest 开放平台文档",
+      "url": "https://platform.modelbest.cn/docs/api/realtime-o5",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ModelBest 开放平台模型接口",
+      "url": "https://platform.modelbest.cn/api/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

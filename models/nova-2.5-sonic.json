@@ -1,0 +1,107 @@
+{
+  "id": "nova-2.5-sonic",
+  "object": "model",
+  "created": 1791158400,
+  "owned_by": "amazon",
+  "name": "Amazon Nova 2.5 Sonic",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "@aws-sdk/client-bedrock-runtime"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": 65536
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "text",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 3,
+      "output": 12,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-05",
+    "knowledge_cutoff": null,
+    "description": "Nova 2.5 Sonic is Amazon's latest speech-to-speech foundation model for building natural, real-time voice conversation applications. It delivers improved reasoning, instruction following, and tool calling accuracy over Nova 2 Sonic, along with lower latency and more concise responses. These improvements make it well suited for agentic voice applications.",
+    "docs": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-2-5-sonic.html",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "amazon-bedrock",
+      "model": "amazon.nova-2-5-sonic",
+      "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com",
+      "endpoints": {
+        "realtime": "POST /model/{modelId}/invoke-with-bidirectional-stream"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "amazon.nova-2-5-sonic"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Nova 2.5 Sonic 是 Amazon 最新的语音到语音基础模型，用于构建自然的实时语音对话应用。与 Nova 2 Sonic 相比，它提升了推理、指令遵循和工具调用的准确性，同时延迟更低、回复更简洁。这些改进使其非常适合智能体语音应用。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Amazon Bedrock model card: Nova 2.5 Sonic",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-2-5-sonic.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Announcing Amazon Nova 2.5 Sonic with improved reasoning for voice agents - AWS",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/10/amazon-nova-2.5-Sonic/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Amazon Bedrock Pricing",
+      "url": "https://aws.amazon.com/bedrock/pricing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "InvokeModelWithBidirectionalStream - Amazon Bedrock API Reference (POST /model/{modelId}/invoke-with-bidirectional-stream)",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/APIReference/API_runtime_InvokeModelWithBidirectionalStream.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "What is Amazon Nova 2? - Amazon Nova (64K output = 65,536 tokens, K convention)",
+      "url": "https://docs.aws.amazon.com/nova/latest/nova2-userguide/what-is-nova-2.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "SDK support — @aws-sdk/client-bedrock-runtime (api.sdk only)",
+      "url": "https://docs.aws.amazon.com/AWSJavaScriptSDK/v3/latest/client/bedrock-runtime/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

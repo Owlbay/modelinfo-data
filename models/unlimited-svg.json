@@ -1,0 +1,80 @@
+{
+  "id": "unlimited-svg",
+  "object": "model",
+  "created": null,
+  "owned_by": "baidu",
+  "name": "Unlimited-SVG",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": 32768
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 2,
+      "output": 8,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Unlimited SVG 是百度提供的图像转矢量图（image-to-SVG）多模态模型，采用“高压缩视觉编码 + MoE ”架构，总参数约 3B 激活 0.5B，能将任意图像逐笔重绘为结构化、可编辑的 SVG 矢量图。适用于风景照片、场景图片、人物与角色图形、书法文字图形、科研图表、CAD 工程图等各类图像的矢量化转换，输出结构化、可编辑、可无损缩放的 SVG 矢量图，覆盖科研、设计资产生产、工程制图数字化、印刷出版与创意设计等业务场景。",
+    "docs": "https://cloud.baidu.com/doc/qianfan-api/s/6mxcqrj4i",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "baidu",
+      "model": "unlimited-svg",
+      "base_url": "https://qianfan.baidubce.com",
+      "endpoints": {
+        "chat": "POST /v2/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Unlimited SVG is a multimodal image-to-SVG model provided by Baidu. It uses a \"high-compression visual encoding + MoE\" architecture with about 3B total parameters and 0.5B activated, and can redraw any image stroke by stroke as a structured, editable SVG vector graphic. It is suitable for vectorizing all kinds of images, including landscape photos, scene images, people and character graphics, calligraphy and text graphics, scientific charts, and CAD engineering drawings. It outputs structured, editable, losslessly scalable SVG vector graphics, covering business scenarios such as scientific research, design asset production, digitization of engineering drawings, printing and publishing, and creative design."
+    }
+  },
+  "sources": [
+    {
+      "title": "Unlimited-SVG | 百度千帆 API 参考",
+      "url": "https://cloud.baidu.com/doc/qianfan-api/s/6mxcqrj4i",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型服务计费 | 百度千帆",
+      "url": "https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

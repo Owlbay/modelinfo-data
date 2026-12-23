@@ -1,0 +1,100 @@
+{
+  "id": "irag-1.0",
+  "object": "model",
+  "created": 1737590400,
+  "owned_by": "baidu",
+  "name": "iRAG-1.0",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "image",
+      "input": null,
+      "output": 0.14,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-01-23",
+    "knowledge_cutoff": null,
+    "description": "百度自研的iRAG（image based RAG），检索增强的文生图技术，将百度搜索的亿级图片资源跟强大的基础模型能力相结合，就可以生成各种超真实的图片，整体效果远远超过文生图原生系统，去掉了AI味儿，而且成本很低。iRAG具备无幻觉、超真实、立等可取等特点。",
+    "docs": "https://cloud.baidu.com/doc/qianfan/s/Kmh4stnjp",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-05-28",
+      "shutdown_date": "2026-07-28",
+      "source": "https://cloud.baidu.com/doc/qianfan/s/zmrykcisj"
+    }
+  },
+  "providers": [
+    {
+      "id": "baidu",
+      "model": "irag-1.0",
+      "base_url": "https://qianfan.baidubce.com",
+      "endpoints": {
+        "images": "POST /v2/images/generations"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "ERNIE-iRAG-1.0"
+  ],
+  "translations": {
+    "en": {
+      "description": "Baidu's self-developed iRAG (image based RAG) is a retrieval-augmented text-to-image technology. By combining Baidu Search's hundreds of millions of image resources with powerful foundation model capabilities, it can generate all kinds of ultra-realistic images; its overall results far exceed native text-to-image systems, removing the \"AI feel\", and at a very low cost. iRAG is hallucination-free, ultra-realistic, and instantly available."
+    }
+  },
+  "sources": [
+    {
+      "title": "模型更新记录 | 百度千帆",
+      "url": "https://cloud.baidu.com/doc/qianfan/s/Kmh4stnjp",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型版本升级及退役机制 | 百度千帆（模型退役历史记录列有 iRAG-1.0）",
+      "url": "https://cloud.baidu.com/doc/qianfan/s/zmh4stou3",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "7月28日服务停服通知 | 百度千帆",
+      "url": "https://cloud.baidu.com/doc/qianfan/s/zmrykcisj",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型服务计费 | 百度千帆（2025-11-13 存档）",
+      "url": "https://web.archive.org/web/20251113210835/https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "生成内容标识说明 | 百度千帆",
+      "url": "https://cloud.baidu.com/doc/qianfan-docs/s/Xmf552dlk",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

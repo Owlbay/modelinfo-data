@@ -1,0 +1,110 @@
+{
+  "id": "mxbai-embed-2d-large-v1",
+  "object": "model",
+  "created": 1709510400,
+  "owned_by": "mixedbread",
+  "name": "mxbai-embed-2d-large-v1",
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": [
+      "@mixedbread/sdk"
+    ]
+  },
+  "limits": {
+    "context": 512,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.1,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2024-03-04",
+    "knowledge_cutoff": null,
+    "description": "The 2D-🪆 model introduces a novel approach that enables you to reduce both the number of layers and the dimensions of embeddings within the model. This dual reduction strategy allows for a more compact model size while still delivering competitive performance compared to leading models, such as Nomic's embedding model. Specifically, reducing the model's layers by approximately 50% retains up to 85% of its original performance, even without additional training.",
+    "docs": "https://www.mixedbread.com/blog/mxbai-embed-2d-large-v1",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-12-21",
+      "shutdown_date": "2027-01-01",
+      "replacement": [
+        "mxbai-embed-large-v1"
+      ],
+      "source": "https://www.mixedbread.com/docs/production/model-lifecycle"
+    }
+  },
+  "providers": [
+    {
+      "id": "mixedbread",
+      "model": "mixedbread-ai/mxbai-embed-2d-large-v1",
+      "base_url": "https://api.mixedbread.com",
+      "endpoints": {
+        "embeddings": "POST /v1/embeddings"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "mixedbread-ai/mxbai-embed-2d-large-v1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "2D-🪆 模型引入了一种新方法，让你可以同时减少模型的层数和向量的维度。这种双重缩减策略可以得到更紧凑的模型，同时与 Nomic 的向量模型等领先模型相比仍具有竞争力。具体来说，即使不做额外训练，将模型层数减少约 50% 仍可保留最高 85% 的原始性能。"
+    }
+  },
+  "sources": [
+    {
+      "title": "mxbai-embed-2d-large-v1 | Mixedbread Blog",
+      "url": "https://www.mixedbread.com/blog/mxbai-embed-2d-large-v1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Lifecycle | Mixedbread Docs",
+      "url": "https://www.mixedbread.com/docs/production/model-lifecycle",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：mxbai-embed-2d-large-v1 | Mixedbread Docs（原网址 https://www.mixedbread.com/docs/models/embedding/mxbai-embed-2d-large-v1）",
+      "url": "https://web.archive.org/web/20251204204210/https://www.mixedbread.com/docs/models/embedding/mxbai-embed-2d-large-v1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：mxbai-embed-large-v1 | Mixedbread Docs（原网址 https://www.mixedbread.com/docs/embeddings/models/mxbai-embed-large-v1）",
+      "url": "https://web.archive.org/web/20250526021632/https://www.mixedbread.com/docs/embeddings/models/mxbai-embed-large-v1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Mixedbread API OpenAPI 规范",
+      "url": "https://api.mixedbread.com/openapi.json",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Mixedbread Docs",
+      "url": "https://www.mixedbread.com/docs/changelog",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

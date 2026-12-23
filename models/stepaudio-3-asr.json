@@ -1,0 +1,95 @@
+{
+  "id": "stepaudio-3-asr",
+  "object": "model",
+  "created": null,
+  "owned_by": "stepfun",
+  "name": "StepAudio 3 ASR",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "hour",
+      "input": 0.35,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "StepAudio 3 ASR 系列提供高准确率、低延迟的语音转写能力。",
+    "docs": "https://platform.stepfun.com/docs/zh/guides/models/stepaudio-3-asr",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "stepfun",
+      "model": "stepaudio-3-asr",
+      "base_url": "https://api.stepfun.com/v1",
+      "endpoints": {
+        "audio": "POST /audio/asr/sse"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "The StepAudio 3 ASR series provides highly accurate, low-latency speech transcription."
+    }
+  },
+  "sources": [
+    {
+      "title": "StepAudio 3 ASR | StepFun 开放平台文档",
+      "url": "https://platform.stepfun.com/docs/zh/guides/models/stepaudio-3-asr",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "API 定价 | StepFun 开放平台文档",
+      "url": "https://platform.stepfun.com/docs/zh/guides/pricing/details",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "语音识别（流式返回文本）| StepFun 开放平台文档",
+      "url": "https://platform.stepfun.com/docs/zh/api-reference/audio/asr-sse",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "音频文件识别 | StepFun 开放平台文档",
+      "url": "https://platform.stepfun.com/docs/zh/api-reference/audio/asr",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "StepAudio 3 系列正式版上线、迁移与定价公告",
+      "url": "https://platform.stepfun.com/docs/zh/announcements/stepaudio-3-release",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "granite-3-2b-instruct",
+  "object": "model",
+  "created": 1729468800,
+  "owned_by": "ibm",
+  "name": "granite-3-2b-instruct",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ibm-cloud/watsonx-ai",
+      "ibm-watsonx-ai"
+    ]
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": 8192
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.1,
+      "output": 0.1,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-10-21",
+    "knowledge_cutoff": null,
+    "description": "The Granite Instruct foundation models belong to the IBM Granite family of models. The granite-3-2b-instruct and granite-3-8b-instruct foundation models are Granite 3.1 Instruct foundation models. These models build on earlier iterations to provide better support for coding tasks and intrinsic functions for agents.",
+    "docs": "https://web.archive.org/web/20250616185646/https://dataplatform.cloud.ibm.com/docs/content/wsj/analyze-data/fm-models-ibm.html?context=wx",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2025-08-13",
+      "shutdown_date": "2025-11-12",
+      "replacement": [
+        "granite-3-3-8b-instruct"
+      ],
+      "source": "https://web.archive.org/web/20260118144736/https://www.ibm.com/docs/en/watsonx/saas?topic=model-foundation-lifecycle"
+    }
+  },
+  "providers": [
+    {
+      "id": "ibm",
+      "model": "ibm/granite-3-2b-instruct",
+      "base_url": "https://us-south.ml.cloud.ibm.com",
+      "endpoints": {
+        "chat": "POST /ml/v1/text/chat"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "ibm/granite-3-2b-instruct"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Granite Instruct 基础模型属于 IBM Granite 模型家族。granite-3-2b-instruct 和 granite-3-8b-instruct 基础模型是 Granite 3.1 Instruct 基础模型。这些模型在早期版本的基础上构建，为编码任务和智能体的内在函数提供更好的支持。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：IBM foundation models | IBM watsonx（原网址 https://dataplatform.cloud.ibm.com/docs/content/wsj/analyze-data/fm-models-ibm.html?context=wx）",
+      "url": "https://web.archive.org/web/20250616185646/https://dataplatform.cloud.ibm.com/docs/content/wsj/analyze-data/fm-models-ibm.html?context=wx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Foundation model lifecycle | IBM watsonx（原网址 https://www.ibm.com/docs/en/watsonx/saas?topic=model-foundation-lifecycle）",
+      "url": "https://web.archive.org/web/20260118144736/https://www.ibm.com/docs/en/watsonx/saas?topic=model-foundation-lifecycle",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Supported foundation models in watsonx.ai（原网址 https://dataplatform.cloud.ibm.com/docs/content/wsj/analyze-data/fm-models.html?context=wx）",
+      "url": "https://web.archive.org/web/20250324041229/https://dataplatform.cloud.ibm.com/docs/content/wsj/analyze-data/fm-models.html?context=wx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：watsonx.ai pricing | IBM（原网址 https://www.ibm.com/products/watsonx-ai/pricing）",
+      "url": "https://web.archive.org/web/20250725082431/https://www.ibm.com/products/watsonx-ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：What's new in IBM watsonx（原网址 https://dataplatform.cloud.ibm.com/docs/content/wsj/getting-started/whats-new-wx.html?context=wx）",
+      "url": "https://web.archive.org/web/20241205074519/https://dataplatform.cloud.ibm.com/docs/content/wsj/getting-started/whats-new-wx.html?context=wx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "What's new in IBM watsonx",
+      "url": "https://dataplatform.cloud.ibm.com/docs/api/content/wsj/getting-started/whats-new-wx.html?context=wx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Building agent-driven workflows with the chat API",
+      "url": "https://dataplatform.cloud.ibm.com/docs/api/content/wsj/analyze-data/fm-api-chat-tools.html?context=wx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Adding generative chat function to your applications with the chat API",
+      "url": "https://dataplatform.cloud.ibm.com/docs/api/content/wsj/analyze-data/fm-api-chat.html?context=wx",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

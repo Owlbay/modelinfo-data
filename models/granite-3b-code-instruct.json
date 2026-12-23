@@ -1,0 +1,103 @@
+{
+  "id": "granite-3b-code-instruct",
+  "object": "model",
+  "created": 1715212800,
+  "owned_by": "ibm",
+  "name": "granite-3b-code-instruct",
+  "api": {
+    "types": [
+      "chat",
+      "generate"
+    ],
+    "sdk": [
+      "ibm-watsonx-ai"
+    ]
+  },
+  "limits": {
+    "context": 128000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-05-09",
+    "knowledge_cutoff": null,
+    "description": "The Granite Code models are foundation models from the IBM Granite family. The foundation models are instruction-following models fine-tuned using a combination of Git commits paired with human instructions and open-source synthetically generated code instruction datasets.",
+    "docs": "https://dataplatform.cloud.ibm.com/docs/api/content/wsj/analyze-data/fm-models-ibm.html?context=wx",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-09-14",
+      "shutdown_date": "2026-10-15",
+      "source": "https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2024-12-10&filters=curated&limit=200"
+    }
+  },
+  "providers": [
+    {
+      "id": "ibm",
+      "model": "ibm/granite-3b-code-instruct-curated",
+      "base_url": "https://us-south.ml.cloud.ibm.com",
+      "endpoints": {
+        "chat": "POST /ml/v1/deployments/{deployment_id}/text/chat",
+        "generate": "POST /ml/v1/deployments/{deployment_id}/text/generation"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "ibm/granite-3b-code-instruct",
+    "ibm/granite-3b-code-instruct-curated"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Granite Code 模型是 IBM Granite 家族的基础模型。这些基础模型是遵循指令的模型，使用与人工指令配对的 Git 提交和开源合成代码指令数据集的组合进行微调。"
+    }
+  },
+  "sources": [
+    {
+      "title": "IBM foundation models | IBM watsonx",
+      "url": "https://dataplatform.cloud.ibm.com/docs/api/content/wsj/analyze-data/fm-models-ibm.html?context=wx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "watsonx.ai foundation_model_specs（IBM 官方公开接口，按需部署模型）",
+      "url": "https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2024-12-10&filters=curated&limit=200",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Supported foundation models in watsonx.ai",
+      "url": "https://dataplatform.cloud.ibm.com/docs/api/content/wsj/analyze-data/fm-models.html?context=wx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deploying and managing foundation models on-demand with REST API",
+      "url": "https://dataplatform.cloud.ibm.com/docs/api/content/wsj/analyze-data/deploy-on-demand-rest-api.html?context=wx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Deploying foundation models on-demand with Python client library",
+      "url": "https://dataplatform.cloud.ibm.com/docs/api/content/wsj/analyze-data/deploy-on-demand-python-client.html?context=wx",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "watsonx.ai pricing | IBM",
+      "url": "https://www.ibm.com/products/watsonx-ai/pricing",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

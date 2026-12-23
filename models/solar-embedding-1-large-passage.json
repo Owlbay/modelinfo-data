@@ -1,0 +1,103 @@
+{
+  "id": "solar-embedding-1-large-passage",
+  "object": "model",
+  "created": 1715299200,
+  "owned_by": "upstage",
+  "name": "Solar Embedding 1 Large Passage",
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 4000,
+    "input": 4000,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.1,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2024-05-10",
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://console.upstage.ai/docs/models/history",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-06-30",
+      "shutdown_date": "2026-12-31",
+      "replacement": [
+        "solar-embedding-2-passage"
+      ],
+      "source": "https://console.upstage.ai/docs/resources/changelog.md"
+    }
+  },
+  "providers": [
+    {
+      "id": "upstage",
+      "model": "solar-embedding-1-large-passage",
+      "base_url": "https://api.upstage.ai/v1",
+      "endpoints": {
+        "embeddings": "POST /embeddings"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "embedding-passage"
+  ],
+  "translations": {},
+  "sources": [
+    {
+      "title": "All Models and Version History | Upstage Model Catalog",
+      "url": "https://console.upstage.ai/docs/models/history",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Embeddings — Upstage Docs",
+      "url": "https://console.upstage.ai/docs/capabilities/embed",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Embeddings API | Upstage Docs",
+      "url": "https://console.upstage.ai/api/embeddings",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Upstage",
+      "url": "https://console.upstage.ai/docs/resources/changelog.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Upstage AI",
+      "url": "https://www.upstage.ai/pricing/api",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

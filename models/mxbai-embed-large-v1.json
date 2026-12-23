@@ -1,0 +1,102 @@
+{
+  "id": "mxbai-embed-large-v1",
+  "object": "model",
+  "created": 1709856000,
+  "owned_by": "mixedbread",
+  "name": "mxbai-embed-large-v1",
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": [
+      "@mixedbread/sdk"
+    ]
+  },
+  "limits": {
+    "context": 512,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.1,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2024-03-08",
+    "knowledge_cutoff": null,
+    "description": "Our English embedding model provides state-of-the-art performance among other efficiently sized models. It outperforms closed source models like OpenAI's text-embedding-v3.",
+    "docs": "https://www.mixedbread.com/blog/mxbai-embed-large-v1",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "mixedbread",
+      "model": "mixedbread-ai/mxbai-embed-large-v1",
+      "base_url": "https://api.mixedbread.com",
+      "endpoints": {
+        "embeddings": "POST /v1/embeddings"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "mixedbread-ai/mxbai-embed-large-v1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "我们的英文向量模型在同类高效尺寸的模型中具有最先进的性能。它的表现优于 OpenAI 的 text-embedding-v3 等闭源模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "mxbai-embed-large-v1 | Mixedbread Blog",
+      "url": "https://www.mixedbread.com/blog/mxbai-embed-large-v1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Lifecycle | Mixedbread Docs",
+      "url": "https://www.mixedbread.com/docs/production/model-lifecycle",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：mxbai-embed-large-v1 | Mixedbread Docs（原网址 https://www.mixedbread.com/docs/models/embedding/mxbai-embed-large-v1）",
+      "url": "https://web.archive.org/web/20251124150635/https://www.mixedbread.com/docs/models/embedding/mxbai-embed-large-v1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：mxbai-embed-large-v1 | Mixedbread Docs（原网址 https://www.mixedbread.com/docs/embeddings/models/mxbai-embed-large-v1）",
+      "url": "https://web.archive.org/web/20250526021632/https://www.mixedbread.com/docs/embeddings/models/mxbai-embed-large-v1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Mixedbread API OpenAPI 规范",
+      "url": "https://api.mixedbread.com/openapi.json",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Mixedbread Docs",
+      "url": "https://www.mixedbread.com/docs/changelog",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

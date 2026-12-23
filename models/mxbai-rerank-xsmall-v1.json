@@ -1,0 +1,105 @@
+{
+  "id": "mxbai-rerank-xsmall-v1",
+  "object": "model",
+  "created": 1709164800,
+  "owned_by": "mixedbread",
+  "name": "mxbai-rerank-xsmall-v1",
+  "api": {
+    "types": [
+      "rerank"
+    ],
+    "sdk": [
+      "@mixedbread/sdk"
+    ]
+  },
+  "limits": {
+    "context": 512,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "score"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.15,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2024-02-29",
+    "knowledge_cutoff": null,
+    "description": "mxbai-rerank-xsmall-v1 is a highly efficient, open-source reranking model designed to enhance search results with semantic relevance. As the most compact model in the Mixedbread rerank family, it offers a balance of good performance and minimal resource requirements, making it ideal for improving search systems with minimal infrastructure changes.",
+    "docs": "https://www.mixedbread.com/blog/mxbai-rerank-v1",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-12-21",
+      "shutdown_date": "2027-01-01",
+      "replacement": [
+        "mxbai-rerank-large-v2"
+      ],
+      "source": "https://www.mixedbread.com/docs/production/model-lifecycle"
+    }
+  },
+  "providers": [
+    {
+      "id": "mixedbread",
+      "model": "mixedbread-ai/mxbai-rerank-xsmall-v1",
+      "base_url": "https://api.mixedbread.com",
+      "endpoints": {
+        "rerank": "POST /v1/reranking"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "mixedbread-ai/mxbai-rerank-xsmall-v1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "mxbai-rerank-xsmall-v1 是一款高效的开源重排序模型，旨在以语义相关性增强搜索结果。作为 Mixedbread rerank 系列中最紧凑的模型，它兼顾良好的性能与极低的资源需求，非常适合在只需极少基础设施改动的情况下改进搜索系统。"
+    }
+  },
+  "sources": [
+    {
+      "title": "mxbai-rerank-v1 | Mixedbread Blog",
+      "url": "https://www.mixedbread.com/blog/mxbai-rerank-v1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Lifecycle | Mixedbread Docs",
+      "url": "https://www.mixedbread.com/docs/production/model-lifecycle",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：mxbai-rerank-xsmall-v1 | Mixedbread Docs（原网址 https://www.mixedbread.com/docs/models/reranking/mxbai-rerank-xsmall-v1）",
+      "url": "https://web.archive.org/web/20260120065704/https://www.mixedbread.com/docs/models/reranking/mxbai-rerank-xsmall-v1",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Mixedbread API OpenAPI 规范",
+      "url": "https://api.mixedbread.com/openapi.json",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Mixedbread Docs",
+      "url": "https://www.mixedbread.com/docs/changelog",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

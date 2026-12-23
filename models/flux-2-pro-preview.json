@@ -1,0 +1,94 @@
+{
+  "id": "flux-2-pro-preview",
+  "object": "model",
+  "created": 1772496000,
+  "owned_by": "black-forest-labs",
+  "name": "FLUX.2 [pro] (preview)",
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": null,
+      "output": 0.03,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "preview",
+    "release_date": "2026-03-03",
+    "knowledge_cutoff": null,
+    "description": "Submits an image generation or editing task with the FLUX.2 [pro] preview endpoint, where our latest quality and speed improvements land first. For stable production use, prefer FLUX.2 [pro] (/flux-2-pro).",
+    "docs": "https://docs.bfl.ml/api-reference/models/generate-or-edit-an-image-with-flux2-%5Bpro%5D-preview",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "black-forest-labs",
+      "model": "flux-2-pro-preview",
+      "base_url": "https://api.bfl.ai",
+      "endpoints": {
+        "images": "POST /v1/flux-2-pro-preview"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "使用 FLUX.2 [pro] 预览端点提交图像生成或编辑任务，我们最新的质量和速度改进会率先在此上线。如需稳定的生产使用，请优先选择 FLUX.2 [pro]（/flux-2-pro）。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Generate or edit an image with FLUX.2 [pro] (preview) | Black Forest Labs Docs",
+      "url": "https://docs.bfl.ml/api-reference/models/generate-or-edit-an-image-with-flux2-%5Bpro%5D-preview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FLUX.2 Overview | Black Forest Labs Docs",
+      "url": "https://docs.bfl.ml/flux_2/flux2_overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Release Notes | Black Forest Labs Docs",
+      "url": "https://docs.bfl.ml/release-notes",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | Black Forest Labs",
+      "url": "https://bfl.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "FLUX API OpenAPI specification",
+      "url": "https://api.bfl.ai/openapi.json",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

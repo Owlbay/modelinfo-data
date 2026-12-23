@@ -1,0 +1,92 @@
+{
+  "id": "minicpm-v-4.6-1b",
+  "object": "model",
+  "created": 1778976000,
+  "owned_by": "openbmb",
+  "name": "MiniCPM-V-4.6-1B",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2026-05-17",
+    "knowledge_cutoff": null,
+    "description": "MiniCPM-V 4.6 is OpenBMB's most edge-deployment-friendly multimodal model to date. Built on SigLIP2-400M and the Qwen3.5-0.8B LLM with 1.3B total parameters, it inherits the single-image, multi-image and video understanding of the MiniCPM-V family while focusing on computation efficiency: based on the intra-ViT early compression technique from LLaVA-UHD v4, it cuts visual encoding FLOPs by more than 50% and reaches ~1.5x the token throughput of Qwen3.5-0.8B. It is also the first in the series to support mixed 4×/16× visual token compression, letting you trade accuracy against speed per task.\nOn capability, 4.6 scores 13 on the Artificial Analysis Intelligence Index, beating Qwen3.5-0.8B's 10 with 19x fewer tokens and surpassing the larger Ministral 3 3B. It reaches Qwen3.5 2B-level results on benchmarks including OpenCompass, RefCOCO, HallusionBench, MUIRBench and OCRBench. The model runs on all three mainstream mobile platforms — iOS, Android and HarmonyOS — with every edge adaptation path open-sourced, and has been merged into Ollama's official model library.",
+    "docs": "https://openbmb.cn/docs/en/models/minicpm-v/minicpm-v-4.6",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-11-11",
+      "source": "https://platform.modelbest.cn/docs/announcements"
+    }
+  },
+  "providers": [
+    {
+      "id": "modelbest",
+      "model": "MiniCPM-V-4.6-1B",
+      "base_url": "https://api.modelbest.cn/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "MiniCPM-V 4.6 是 OpenBMB 迄今最便于端侧部署的多模态模型。它基于 SigLIP2-400M 和 Qwen3.5-0.8B LLM 构建，总参数量 1.3B，继承了 MiniCPM-V 家族的单图、多图和视频理解能力，同时专注于计算效率：基于 LLaVA-UHD v4 的 ViT 内早期压缩技术，它将视觉编码 FLOPs 降低 50% 以上，token 吞吐量达到 Qwen3.5-0.8B 的约 1.5 倍。它也是该系列中首个支持 4×/16× 混合视觉 token 压缩的模型，让你可以按任务在精度与速度之间取舍。\n能力方面，4.6 在 Artificial Analysis Intelligence Index 上得分 13，所用 token 仅约为 Qwen3.5-0.8B 的 1/19，却超过其 10 分的成绩，并超过更大的 Ministral 3 3B。它在 OpenCompass、RefCOCO、HallusionBench、MUIRBench 和 OCRBench 等基准上达到 Qwen3.5 2B 级别的成绩。该模型可在 iOS、Android 和 HarmonyOS 三大主流移动平台上运行，所有端侧适配路径均已开源，并已并入 Ollama 官方模型库。"
+    }
+  },
+  "sources": [
+    {
+      "title": "MiniCPM-V 4.6 Overview | OpenBMB Docs",
+      "url": "https://openbmb.cn/docs/en/models/minicpm-v/minicpm-v-4.6",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "平台公告 — ModelBest 开放平台文档",
+      "url": "https://platform.modelbest.cn/docs/announcements",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "多模态理解 — ModelBest 开放平台文档",
+      "url": "https://platform.modelbest.cn/docs/api/multimodal",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | OpenBMB Docs",
+      "url": "https://openbmb.cn/docs/en/changelog",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ModelBest 开放平台模型接口",
+      "url": "https://platform.modelbest.cn/api/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

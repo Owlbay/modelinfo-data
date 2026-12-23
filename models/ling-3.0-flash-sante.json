@@ -1,0 +1,133 @@
+{
+  "id": "ling-3.0-flash-sante",
+  "object": "model",
+  "created": null,
+  "owned_by": "ant",
+  "name": "Ling-3.0-flash-Sante",
+  "api": {
+    "types": [
+      "chat",
+      "messages"
+    ],
+    "sdk": [
+      "openai",
+      "anthropic"
+    ]
+  },
+  "limits": {
+    "context": 262000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.075,
+      "output": 0.22,
+      "cache_read": 0.015,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 0.5,
+      "output": 1.5,
+      "cache_read": 0.1,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "deprecated",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "Ling-3.0-flash-Sante 是一个健康和医疗能力增强的 MoE 模型。基于 Ling-3.0-flash （总参数 1240 亿参数、每 Token 激活约 51 亿）打造。模型擅长解决医学知识推理、临床安全边界、循证检索和长程医疗任务，并兼顾通用推理、代码与 Agent 能力。",
+    "docs": "https://maas.antdigital.com/models/modelservice-1788331411494001201",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-12-10",
+      "shutdown_date": "2026-12-25",
+      "replacement": [
+        "ling-3.2-air"
+      ],
+      "source": "https://maas.antdigital.com/dt-maas-docs/updates/ling-3-0-sante-fin-retirement"
+    }
+  },
+  "providers": [
+    {
+      "id": "computrix",
+      "model": "ling-3.0-flash-sante",
+      "base_url": "https://maas-api.computrix.ai",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "messages": "POST /v1/messages"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Ling-3.0-flash-Sante is an MoE model with enhanced health and medical capabilities. It is built on Ling-3.0-flash (124 billion total parameters, approximately 5.1 billion activated per token). The model excels at medical knowledge reasoning, clinical safety boundaries, evidence-based retrieval, and long-horizon medical tasks, while also offering general reasoning, coding, and agent capabilities."
+    }
+  },
+  "sources": [
+    {
+      "title": "Ling-3.0-flash-Sante | 蚂蚁数科大模型服务平台（DTMaaS）模型详情页",
+      "url": "https://maas.antdigital.com/models/modelservice-1788331411494001201",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Ling-3.0-flash-Sante | DTMaaS 模型信息接口（调用 ID、模态、协议、参数、价格）",
+      "url": "https://maas.antdigital.com/api/v1/model-service/public/get/modelservice-1788331411494001201",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Ling-3.0-flash-Sante | Computrix 模型页",
+      "url": "https://computrix.ai/sg/models/modelservice-1788517758945001251",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Ling-3.0-flash-Sante | Computrix 模型信息接口（调用地址、示例代码、协议）",
+      "url": "https://computrix.ai/api/v1/model-service/public/get/modelservice-1788517758945001251",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Ling 3.0 Sante、Fin 模型下线公告 | DTMaaS 文档",
+      "url": "https://maas.antdigital.com/dt-maas-docs/updates/ling-3-0-sante-fin-retirement",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型按量计费 | DTMaaS 文档（按量调用原价）",
+      "url": "https://maas.antdigital.com/dt-maas-docs/billing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Ling-3.0-flash-Sante 免费期结束公告 | DTMaaS 文档（原价与官网优惠价）",
+      "url": "https://maas.antdigital.com/dt-maas-docs/updates/ling-3-0-flash-sante-free-ending",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Ling-3.0-flash-Sante model card | inclusionAI（Thinking mode 默认开启）",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.0-flash-Sante",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

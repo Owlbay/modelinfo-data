@@ -1,0 +1,97 @@
+{
+  "id": "minicpm-v-4.5-9b",
+  "object": "model",
+  "created": 1756166400,
+  "owned_by": "openbmb",
+  "name": "MiniCPM-V-4.5-9B",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-08-26",
+    "knowledge_cutoff": null,
+    "description": "MiniCPM-V 4.5 is built on Qwen3-8B and SigLIP2-400M with 8B total parameters, and performs strongly on image / video understanding, OCR and document parsing. It averages 77.0 on OpenCompass across 8 benchmarks — with only 8B parameters it surpasses GPT-4o-latest, Gemini-2.0 Pro and Qwen2.5-VL 72B, making it the most performant MLLM under 30B. It leads GPT-4o-latest and Gemini 2.5 on OCRBench, ranks among the top general MLLMs for PDF document parsing on OmniDocBench, and supports more than 30 languages.\nIts three key improvements land in architecture, pre-training and post-training. A unified 3D-Resampler jointly compresses up to 6 consecutive video frames into just 64 tokens (a 96× compression rate), so the model can take in many more frames without extra LLM compute — enabling high-FPS (up to 10FPS) and long video understanding. Pre-training unifies OCR and document knowledge by corrupting text regions and asking the model to reconstruct them, removing the dependence on error-prone document parsers. Post-training uses hybrid reinforcement learning to optimize fast and deep thinking jointly, which is why a single checkpoint can switch between the two modes via enable_thinking.",
+    "docs": "https://openbmb.cn/docs/en/models/minicpm-v/minicpm-v-4.5",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-11-11",
+      "source": "https://platform.modelbest.cn/docs/announcements"
+    }
+  },
+  "providers": [
+    {
+      "id": "modelbest",
+      "model": "MiniCPM-V-4.5-9B",
+      "base_url": "https://api.modelbest.cn/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": "chat_template_kwargs.enable_thinking"
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "MiniCPM-V 4.5 基于 Qwen3-8B 和 SigLIP2-400M 构建，总参数量 8B，在图像/视频理解、OCR 和文档解析方面表现出色。它在 OpenCompass 的 8 项基准上平均得分 77.0——仅以 8B 参数就超过 GPT-4o-latest、Gemini-2.0 Pro 和 Qwen2.5-VL 72B，成为 30B 以下性能最强的多模态大模型。它在 OCRBench 上领先 GPT-4o-latest 和 Gemini 2.5，在 OmniDocBench 的 PDF 文档解析上位居通用多模态大模型前列，并支持 30 多种语言。\n它的三项关键改进分别落在架构、预训练和后训练上。统一的 3D-Resampler 可将最多 6 个连续视频帧联合压缩为仅 64 个 token（压缩率 96 倍），使模型无需增加 LLM 计算量即可接收更多帧，从而实现高帧率（最高 10FPS）和长视频理解。预训练通过破坏文本区域并要求模型重建，将 OCR 与文档知识统一起来，摆脱了对易出错的文档解析器的依赖。后训练使用混合强化学习联合优化快思考与深思考，因此同一个检查点可以通过 enable_thinking 在两种模式间切换。"
+    }
+  },
+  "sources": [
+    {
+      "title": "MiniCPM-V 4.5 Overview | OpenBMB Docs",
+      "url": "https://openbmb.cn/docs/en/models/minicpm-v/minicpm-v-4.5",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "MiniCPM-V 4.5 Deployment | OpenBMB Docs",
+      "url": "https://openbmb.cn/docs/en/models/minicpm-v/minicpm-v-4.5/deploy",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "平台公告 — ModelBest 开放平台文档",
+      "url": "https://platform.modelbest.cn/docs/announcements",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "多模态理解 — ModelBest 开放平台文档",
+      "url": "https://platform.modelbest.cn/docs/api/multimodal",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "ModelBest 开放平台模型接口",
+      "url": "https://platform.modelbest.cn/api/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | OpenBMB Docs",
+      "url": "https://openbmb.cn/docs/en/changelog",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

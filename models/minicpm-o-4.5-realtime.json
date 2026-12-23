@@ -1,0 +1,82 @@
+{
+  "id": "minicpm-o-4.5-realtime",
+  "object": "model",
+  "created": null,
+  "owned_by": "openbmb",
+  "name": "MiniCPM-o 4.5-Realtime",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "@openbmb/realtime-sdk",
+      "openbmb-realtime"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio",
+      "video"
+    ],
+    "output": [
+      "text",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "MiniCPM-o 4.5 is the most capable omnimodal model in the MiniCPM-o series. It is built end-to-end on SigLIP2, Whisper-medium, CosyVoice2 and Qwen3-8B with 9B total parameters. The modality encoders / decoders and the LLM are densely connected via hidden states, which gives better information flow and control and lets training fully exploit rich multimodal knowledge.\nIts signature capability is full-duplex multimodal live streaming: real-time video and audio input streams run alongside text and speech output streams without mutual blocking, so the model can see, listen and speak at the same time — and go beyond reactive answers to proactive interaction, such as initiating a reminder based on its continuous understanding of the scene. On vision it averages 77.6 on OpenCompass across 8 benchmarks, surpassing GPT-4o and Gemini 2.0 Pro and approaching Gemini 2.5 Flash with only 9B parameters, and supports both instruct and thinking modes in a single model. On speech it supports bilingual (English / Chinese) real-time conversation with configurable voices, plus voice cloning and role play from a single reference clip, outperforming CosyVoice2 on cloning. On OCR it handles images up to 1.8 million pixels in any aspect ratio and video up to 10fps, reaching state of the art for end-to-end English document parsing on OmniDocBench.",
+    "docs": "https://openbmb.cn/docs/en/models/minicpm-o/minicpm-o-4.5",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "modelbest",
+      "model": "MiniCPM-o-4.5-Realtime",
+      "base_url": "wss://api.modelbest.cn/v1",
+      "endpoints": {
+        "realtime": "WS /realtime"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "MiniCPM-o 4.5 是 MiniCPM-o 系列中能力最强的全模态模型。它基于 SigLIP2、Whisper-medium、CosyVoice2 和 Qwen3-8B 端到端构建，总参数量 9B。各模态的编码器/解码器与 LLM 通过隐藏状态稠密连接，带来更好的信息流动与控制，使训练能够充分利用丰富的多模态知识。\n它的标志性能力是全双工多模态实时流式交互：实时视频和音频输入流与文本和语音输出流同时运行、互不阻塞，因此模型可以同时看、听、说，并且不止于被动回答，还能主动交互，例如基于对场景的持续理解主动发起提醒。视觉方面，它在 OpenCompass 的 8 项基准上平均得分 77.6，仅以 9B 参数就超过 GPT-4o 和 Gemini 2.0 Pro，并接近 Gemini 2.5 Flash，且在单个模型中同时支持指令模式和思考模式。语音方面，它支持可配置音色的中英双语实时对话，并可凭单段参考音频进行声音克隆和角色扮演，克隆效果优于 CosyVoice2。OCR 方面，它可处理最高 180 万像素、任意宽高比的图像和最高 10fps 的视频，在 OmniDocBench 的端到端英文文档解析上达到最先进水平。"
+    }
+  },
+  "sources": [
+    {
+      "title": "MiniCPM-o 4.5 Overview | OpenBMB Docs",
+      "url": "https://openbmb.cn/docs/en/models/minicpm-o/minicpm-o-4.5",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "实时音视频 — ModelBest 开放平台文档",
+      "url": "https://platform.modelbest.cn/docs/api/realtime",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "模型列表及价格 — ModelBest 开放平台文档",
+      "url": "https://platform.modelbest.cn/docs/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

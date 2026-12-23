@@ -1,0 +1,84 @@
+{
+  "id": "generalv3.5",
+  "object": "model",
+  "created": null,
+  "owned_by": "iflytek",
+  "name": "Spark Max",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 8192,
+    "input": 8192,
+    "output": 8192
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "旗舰级大语言模型\n在结构化抽取、逻辑推理等场景表现优异",
+    "docs": "https://www.xfyun.cn/doc/spark/HTTP%E8%B0%83%E7%94%A8%E6%96%87%E6%A1%A3.html",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-03-10",
+      "replacement": [
+        "4.0ultra"
+      ],
+      "source": "https://www.xfyun.cn/doc/spark/HTTP%E8%B0%83%E7%94%A8%E6%96%87%E6%A1%A3.html"
+    }
+  },
+  "providers": [
+    {
+      "id": "iflytek",
+      "model": "generalv3.5",
+      "base_url": "https://spark-api-open.xf-yun.com/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Flagship large language model\nExcels in scenarios such as structured extraction and logical reasoning"
+    }
+  },
+  "sources": [
+    {
+      "title": "星火认知大模型 HTTP 接口文档 | 讯飞星火",
+      "url": "https://www.xfyun.cn/doc/spark/HTTP%E8%B0%83%E7%94%A8%E6%96%87%E6%A1%A3.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "星火认知大模型 Web 接口文档 | 讯飞星火",
+      "url": "https://www.xfyun.cn/doc/spark/Web.html",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "id": "comet-60b",
+  "object": "model",
+  "created": 1796169600,
+  "owned_by": "multiverse-computing",
+  "name": "Comet 60B",
+  "api": {
+    "types": [
+      "chat",
+      "messages",
+      "responses",
+      "completions"
+    ],
+    "sdk": [
+      "openai",
+      "anthropic"
+    ]
+  },
+  "limits": {
+    "context": 262144,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "none",
+      "low",
+      "medium",
+      "high",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.08,
+      "output": 0.35,
+      "cache_read": 0.02,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-02",
+    "knowledge_cutoff": null,
+    "description": "A compressed multimodal model for visual and language tasks.\nComet combines visual inputs with language. It reads charts, documents and screenshots alongside text, and keeps 12.3B parameters active per token.",
+    "docs": "https://docs.compactif.ai/models/comet_60b/",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "compactifai",
+      "model": "comet-60b",
+      "base_url": "https://api.compactif.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "messages": "POST /messages",
+        "responses": "POST /responses",
+        "completions": "POST /completions"
+      },
+      "reasoning_param": "reasoning.effort",
+      "reasoning_params": {
+        "chat": "reasoning.effort",
+        "messages": "thinking",
+        "responses": "reasoning.effort"
+      }
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "面向视觉与语言任务的压缩多模态模型。\nComet 将视觉输入与语言相结合。它可在处理文本的同时读取图表、文档和截图，每个 Token 保持 123 亿参数处于激活状态。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Comet 60B | CompactifAI API",
+      "url": "https://docs.compactif.ai/models/comet_60b/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Comet 60B - Model Library - Multiverse Computing（模型简介）",
+      "url": "https://multiversecomputing.com/models/comet-60b",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Pricing | CompactifAI API",
+      "url": "https://docs.compactif.ai/pricing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | CompactifAI API",
+      "url": "https://docs.compactif.ai/changelog/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models Catalog | CompactifAI API",
+      "url": "https://docs.compactif.ai/models/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Comet 60B 官方模型卡（262,144-token context window）",
+      "url": "https://huggingface.co/MultiverseComputingCAI/Comet_60B_A12B_BF16",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Chat Completion | CompactifAI API（端点、流式参数与可用模型）",
+      "url": "https://docs.compactif.ai/features/chat-completion/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Responses API | CompactifAI API",
+      "url": "https://docs.compactif.ai/features/responses/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Anthropic Messages API | CompactifAI API",
+      "url": "https://docs.compactif.ai/features/anthropic-messages/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Multi Modality | CompactifAI API",
+      "url": "https://docs.compactif.ai/features/multi-modality/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Frequently Asked Questions | CompactifAI API（流式输出）",
+      "url": "https://docs.compactif.ai/faq/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text Generation | CompactifAI API（/v1/completions 可用模型）",
+      "url": "https://docs.compactif.ai/features/text-generation/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "OpenAI API Compatibility | CompactifAI API（OpenAI SDK）",
+      "url": "https://docs.compactif.ai/openai-compatibility/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Tool Calling | CompactifAI API",
+      "url": "https://docs.compactif.ai/features/tool-calling/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Structured Output | CompactifAI API",
+      "url": "https://docs.compactif.ai/features/structured-output",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}
