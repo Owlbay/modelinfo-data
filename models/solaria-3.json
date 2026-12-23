@@ -7,7 +7,8 @@
   "category": "speech",
   "api": {
     "types": [
-      "audio"
+      "audio",
+      "realtime"
     ],
     "sdk": [
       "@gladiaio/sdk",
@@ -43,6 +44,7 @@
     }
   ],
   "features": [
+    "streaming",
     "diarization",
     "timestamps"
   ],
@@ -63,6 +65,60 @@
         "audio": "POST /v2/pre-recorded"
       },
       "reasoning_param": null
+    },
+    {
+      "id": "gladia",
+      "model": "solaria-3",
+      "base_url": "https://eu.api.gladia.io",
+      "endpoints": {
+        "realtime": "POST /v2/live"
+      },
+      "reasoning_param": null,
+      "modalities": {
+        "input": [
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "prices": [
+        {
+          "currency": "EUR",
+          "unit": "hour",
+          "input": 0.35,
+          "output": null,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    },
+    {
+      "id": "gladia",
+      "model": "solaria-3",
+      "base_url": "wss://eu.api.gladia.io",
+      "endpoints": {
+        "realtime": "WS /v2/live"
+      },
+      "reasoning_param": null,
+      "modalities": {
+        "input": [
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "prices": [
+        {
+          "currency": "EUR",
+          "unit": "hour",
+          "input": 0.35,
+          "output": null,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
     }
   ],
   "aliases": [],
@@ -115,6 +171,26 @@
     {
       "title": "Get result | Gladia API Reference",
       "url": "https://docs.gladia.io/api-reference/v2/pre-recorded/get",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Speech-to-text models（Gladia Connect；solaria-3 支持实时与预录）| Gladia Docs",
+      "url": "https://eu.docs.gladia.io/introduction/models/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Initiate a session（Gladia Connect；model 取值含 solaria-3）| Gladia API Reference",
+      "url": "https://eu.docs.gladia.io/api-reference/v2/live/init/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Live WebSocket（Gladia Connect）| Gladia API Reference",
+      "url": "https://eu.docs.gladia.io/api-reference/v2/live/websocket/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing a new generation of Gladia（2026-12-03，Solaria-3 实时引擎上线，0.35 欧元/小时起）| Gladia Blog",
+      "url": "https://www.gladia.io/blog/introducing-gladia-connect-real-time",
       "retrieved_at": "2026-12-23"
     }
   ]

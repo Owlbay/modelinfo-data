@@ -42,14 +42,17 @@
       "cache_write": null
     }
   ],
-  "features": [],
+  "features": [
+    "fine_tuning",
+    "editing"
+  ],
   "info": {
     "status": "retired",
     "release_date": "2024-12-03",
     "knowledge_cutoff": null,
     "description": "Nova Canvas was Amazon's image generation model. It added an invisible watermark and content credentials to the images that it generated.",
     "docs": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-canvas.html",
-    "verified_at": "2026-10-11",
+    "verified_at": "2026-12-23",
     "lifecycle": {
       "deprecation_notice_date": "2026-03-30",
       "shutdown_date": "2026-09-30",
@@ -95,6 +98,21 @@
       "title": "SDK support — @aws-sdk/client-bedrock-runtime (api.sdk only)",
       "url": "https://docs.aws.amazon.com/AWSJavaScriptSDK/v3/latest/client/bedrock-runtime/",
       "retrieved_at": "2026-10-13"
+    },
+    {
+      "title": "Generating images with Amazon Nova Canvas - Amazon Nova User Guide（Fine-tuning: Yes；text-to-image and imaging editing）",
+      "url": "https://docs.aws.amazon.com/nova/latest/userguide/image-generation.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Image generation and editing - Amazon Nova User Guide（INPAINTING、OUTPAINTING 等 Editing 任务，可用 maskPrompt 指定区域）",
+      "url": "https://docs.aws.amazon.com/nova/latest/userguide/image-gen-access.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Customize a model with fine-tuning in Amazon Bedrock（支持微调的模型表含 amazon.nova-canvas-v1:0）",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/custom-model-fine-tuning.html",
+      "retrieved_at": "2026-12-23"
     }
   ]
 }

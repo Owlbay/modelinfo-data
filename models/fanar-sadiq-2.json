@@ -7,7 +7,8 @@
   "category": "text",
   "api": {
     "types": [
-      "chat"
+      "chat",
+      "generate"
     ],
     "sdk": [
       "openai"
@@ -51,7 +52,31 @@
       "endpoints": {
         "chat": "POST /v1/chat/completions"
       },
+      "reasoning_param": null,
+      "features": [
+        "streaming"
+      ]
+    },
+    {
+      "id": "fanar",
+      "model": "Fanar-Sadiq-2",
+      "base_url": "https://api.fanar.qa",
+      "endpoints": {
+        "generate": "POST /v1/sadiq/deep-research"
+      },
       "reasoning_param": null
+    },
+    {
+      "id": "fanar",
+      "model": "Fanar-Sadiq-2",
+      "base_url": "https://api.fanar.qa",
+      "endpoints": {
+        "generate": "POST /v1/sadiq/validate"
+      },
+      "reasoning_param": null,
+      "features": [
+        "streaming"
+      ]
     }
   ],
   "aliases": [],
