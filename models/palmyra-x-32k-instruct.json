@@ -1,0 +1,101 @@
+{
+  "id": "palmyra-x-32k-instruct",
+  "object": "model",
+  "created": null,
+  "owned_by": "writer",
+  "name": "Palmyra X 32k Instruct",
+  "api": {
+    "types": [
+      "completions"
+    ],
+    "sdk": [
+      "writer-sdk"
+    ]
+  },
+  "limits": {
+    "context": 32000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 1,
+      "output": 2,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "palmyra-x-32k-instruct is a specialized language model with the largest context window. It’s designed to handle long-form text and can process input with up to 32,000 tokens. This model is ideal for applications that require a deep understanding of extensive textual context, such as document summarization, long-form question answering, and complex language generation tasks.",
+    "docs": "https://web.archive.org/web/20240803203108id_/https://dev.writer.com/home/models",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2024-09-06",
+      "source": "https://dev.writer.com/home/models.md"
+    }
+  },
+  "providers": [
+    {
+      "id": "writer",
+      "model": "palmyra-x-32k-instruct",
+      "base_url": "https://api.writer.com/v1",
+      "endpoints": {
+        "completions": "POST /completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "palmyra-x-32k-instruct 是一款拥有最大上下文窗口的专用语言模型。它专为处理长文本而设计，可处理最多 32,000 token 的输入。该模型非常适合需要深入理解大量文本上下文的应用，例如文档摘要、长篇问答和复杂的语言生成任务。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Models | Writer AI Studio（2024-08-03，原网址 https://dev.writer.com/home/models）",
+      "url": "https://web.archive.org/web/20240803203108id_/https://dev.writer.com/home/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Pricing | Writer AI Studio（2026-04-13）",
+      "url": "https://web.archive.org/web/20260413050049id_/https://dev.writer.com/home/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Choose a model | Writer AI Studio（Deprecated models 表：2024-09-06）",
+      "url": "https://dev.writer.com/home/models.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Text generation | Writer AI Studio（2024-09-12，POST /v1/completions，支持 stream）",
+      "url": "https://web.archive.org/web/20240912152325id_/https://dev.writer.com/api-guides/text-generation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Chat completion | Writer API Reference（2025-02-16，The chat model is always palmyra-x-004）",
+      "url": "https://web.archive.org/web/20250216030505id_/https://dev.writer.com/api-guides/api-reference/completion-api/chat-completion",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

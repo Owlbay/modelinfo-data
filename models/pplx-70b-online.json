@@ -1,0 +1,103 @@
+{
+  "id": "pplx-70b-online",
+  "object": "model",
+  "created": 1701216000,
+  "owned_by": "perplexity",
+  "name": "pplx-70b-online",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 4096,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2023-11-29",
+    "knowledge_cutoff": null,
+    "description": "We’re excited to share two new PPLX models: pplx-7b-online and pplx-70b-online! Our online models are focused on delivering helpful, up-to-date, and factual responses, and are publicly available via pplx-api, making it a first-of-its-kind API. pplx-7b-online and pplx-70b-online are also accessible via Perplexity Labs, our LLM playground.\npplx-70b-online: Perplexity’s model, which includes access to information from the internet. This model was finetuned using llama2-70b.",
+    "docs": "https://www.perplexity.ai/hub/blog/introducing-pplx-online-llms",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2024-02-23",
+      "shutdown_date": "2024-03-15",
+      "source": "https://web.archive.org/web/20240224154334id_/https://docs.perplexity.ai/changelog/api-updates-february-2024"
+    }
+  },
+  "providers": [
+    {
+      "id": "perplexity",
+      "model": "pplx-70b-online",
+      "base_url": "https://api.perplexity.ai",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "我们很高兴地分享两款新的 PPLX 模型：pplx-7b-online 和 pplx-70b-online！我们的在线模型专注于提供有用、最新且符合事实的回答，并通过 pplx-api 公开提供，使其成为同类首个 API。pplx-7b-online 和 pplx-70b-online 也可通过我们的 LLM 试玩平台 Perplexity Labs 使用。\npplx-70b-online：Perplexity 的模型，可访问来自互联网的信息。该模型使用 llama2-70b 微调而成。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Introducing PPLX online LLMs | Perplexity Blog",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-pplx-online-llms",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Supported Models | Perplexity Docs（2024-02-02，上下文 4096）",
+      "url": "https://web.archive.org/web/20240202213304id_/https://docs.perplexity.ai/docs/model-cards",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：API Updates February 2024 | Perplexity Docs（as of March 15 不再提供）",
+      "url": "https://web.archive.org/web/20240224154334id_/https://docs.perplexity.ai/changelog/api-updates-february-2024",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Model Deprecation Notice | Perplexity Docs（该名称又列入 5 月 14 日停用名单）",
+      "url": "https://web.archive.org/web/20240513183305id_/https://docs.perplexity.ai/changelog/new-models-llama-3-sonar-family",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Pricing | Perplexity Docs（2024-02-20，每千次请求 5 美元另加输出 Token 价，混合计费）",
+      "url": "https://web.archive.org/web/20240220101647id_/https://docs.perplexity.ai/docs/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Chat Completions | Perplexity API Reference（POST /chat/completions，model 取值含该 ID，支持 stream）",
+      "url": "https://web.archive.org/web/20240201144226id_/https://docs.perplexity.ai/reference/post_chat_completions",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Getting Started with pplx-api（OpenAI client-compatible）",
+      "url": "https://web.archive.org/web/20240301095240id_/https://docs.perplexity.ai/docs/getting-started",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

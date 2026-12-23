@@ -1,0 +1,115 @@
+{
+  "id": "j2-mid",
+  "object": "model",
+  "created": 1686182400,
+  "owned_by": "ai21",
+  "name": "Jurassic-2 Mid",
+  "api": {
+    "types": [
+      "completions"
+    ],
+    "sdk": [
+      "ai21"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": 8191,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.25,
+      "output": 1.25,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2023-06-08",
+    "knowledge_cutoff": "2022-07",
+    "description": "Jurassic-2 Mid: Optimal balance of quality, speed, and cost\nThis model offers enhanced text generation capabilities, making it well-suited to language tasks with a greater degree of complexity. Its fine-tuning options allow for optimization of quality, while maintaining an affordable price and high efficiency.",
+    "docs": "https://web.archive.org/web/20250126112755id_/https://docs.ai21.com/docs/jurassic-2-models",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2024-11-14",
+      "replacement": [
+        "jamba-instruct"
+      ],
+      "source": "https://web.archive.org/web/20250126112755id_/https://docs.ai21.com/docs/jurassic-2-models"
+    }
+  },
+  "providers": [
+    {
+      "id": "ai21",
+      "model": "j2-mid",
+      "base_url": "https://api.ai21.com/studio/v1",
+      "endpoints": {
+        "completions": "POST /j2-mid/complete"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "j2-grande",
+    "j2-grande-instruct"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Jurassic-2 Mid：质量、速度与成本的最佳平衡\n该模型提供增强的文本生成能力，非常适合复杂程度较高的语言任务。其微调选项可用于优化质量，同时保持实惠的价格和高效率。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Jurassic-2 models (END OF LIFE November 14, 2024) | AI21 Docs",
+      "url": "https://web.archive.org/web/20250126112755id_/https://docs.ai21.com/docs/jurassic-2-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：J2 Complete | AI21 API Reference（POST /studio/v1/j2-{model_type}/complete，提示不超过 8191 token）",
+      "url": "https://web.archive.org/web/20240225173650id_/https://docs.ai21.com/reference/j2-complete-ref",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Jurassic-2 Model Renaming | AI21 Docs（旧名自动转到新名）",
+      "url": "https://web.archive.org/web/20230924142108id_/https://docs.ai21.com/changelog/jurassic-2-model-renaming-no-action-needed-thanks-to-automatic-rerouting",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Simplifying Our Jurassic-2 Offering | AI21 Blog（Jun 8, 2023）",
+      "url": "https://www.ai21.com/blog/simplifying-our-jurassic-2-offering/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Pricing | AI21（2024-08-22，按每 1K token 标价）",
+      "url": "https://web.archive.org/web/20240822223629id_/https://www.ai21.com/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Migrating from Jurassic to Jamba | AI21 Docs",
+      "url": "https://web.archive.org/web/20240806103306id_/https://docs.ai21.com/docs/migrating-from-jurassic-to-jamba",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Python SDK | AI21 Docs（pip install ai21）",
+      "url": "https://web.archive.org/web/20240619001116id_/https://docs.ai21.com/docs/python-sdk",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

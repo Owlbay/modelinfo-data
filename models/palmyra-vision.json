@@ -1,0 +1,175 @@
+{
+  "id": "palmyra-vision",
+  "object": "model",
+  "created": 1742428800,
+  "owned_by": "writer",
+  "name": "Palmyra Vision",
+  "api": {
+    "types": [
+      "generate"
+    ],
+    "sdk": [
+      "writer-sdk"
+    ]
+  },
+  "limits": {
+    "context": 8000,
+    "input": null,
+    "output": 4096
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "price_details": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "amount": 7.5,
+      "charge": "input",
+      "modality": "text",
+      "condition": "text_input",
+      "billing_granularity": "token"
+    },
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "amount": 22.5,
+      "charge": "output",
+      "modality": "text",
+      "condition": "text_input",
+      "billing_granularity": "token"
+    },
+    {
+      "currency": "USD",
+      "unit": "image",
+      "amount": 0.005,
+      "charge": "input",
+      "modality": "image",
+      "condition": "image_input",
+      "billing_granularity": "image"
+    },
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "amount": 8,
+      "charge": "output",
+      "modality": "text",
+      "condition": "image_input",
+      "billing_granularity": "token"
+    },
+    {
+      "currency": "USD",
+      "unit": "second",
+      "amount": 0.005,
+      "charge": "input",
+      "modality": "video",
+      "condition": "video_input",
+      "billing_granularity": "second"
+    },
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "amount": 8,
+      "charge": "output",
+      "modality": "text",
+      "condition": "video_input",
+      "billing_granularity": "token"
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-03-20",
+    "knowledge_cutoff": null,
+    "description": "palmyra-vision is specifically designed for processing images. It combines the power of natural language processing with computer vision techniques to analyze and generate textual descriptions of images. Palmyra Vision can be used for tasks such as image captioning, visual question answering, and image-to-text generation.",
+    "docs": "https://web.archive.org/web/20260413054654id_/https://dev.writer.com/home/models",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-07-13",
+      "replacement": [
+        "palmyra-x5"
+      ],
+      "source": "https://web.archive.org/web/20260413054654id_/https://dev.writer.com/home/models"
+    }
+  },
+  "providers": [
+    {
+      "id": "writer",
+      "model": "palmyra-vision",
+      "base_url": "https://api.writer.com/v1",
+      "endpoints": {
+        "generate": "POST /vision"
+      },
+      "reasoning_param": null,
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      }
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "palmyra-vision 专为处理图像而设计。它将自然语言处理的能力与计算机视觉技术相结合，用于分析图像并生成图像的文字描述。Palmyra Vision 可用于图像描述、视觉问答和图像到文本生成等任务。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Choose a model | Writer AI Studio（2026-04-13，will be removed on July 13, 2026）",
+      "url": "https://web.archive.org/web/20260413054654id_/https://dev.writer.com/home/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Pricing | Writer AI Studio（2026-04-13）",
+      "url": "https://web.archive.org/web/20260413050049id_/https://dev.writer.com/home/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Choose a model | Writer AI Studio（Deprecated models 表：2026-07-13）",
+      "url": "https://dev.writer.com/home/models.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Agent Library migration & deprecation | WRITER Knowledge Base（are not available after deprecation）",
+      "url": "https://support.writer.com/articles/8335689949-migrating-no-code-agents",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Changelog | Writer AI Studio",
+      "url": "https://dev.writer.com/home/changelog.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Analyze images | Writer API Reference（POST /v1/vision）",
+      "url": "https://web.archive.org/web/20250613050620id_/https://dev.writer.com/api-reference/vision-api/analyze-images",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Analyze images | Writer AI Studio（2025-06-13）",
+      "url": "https://web.archive.org/web/20250613040407id_/https://dev.writer.com/home/analyze-images",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Palmyra Vision | Multimodal LLM - Writer（Image, video input, text output）",
+      "url": "https://web.archive.org/web/20250324040632id_/https://writer.com/llms/palmyra-vision/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

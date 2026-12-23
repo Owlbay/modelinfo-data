@@ -1,0 +1,116 @@
+{
+  "id": "palmyra-creative",
+  "object": "model",
+  "created": 1734393600,
+  "owned_by": "writer",
+  "name": "Palmyra Creative",
+  "api": {
+    "types": [
+      "chat",
+      "completions"
+    ],
+    "sdk": [
+      "writer-sdk"
+    ]
+  },
+  "limits": {
+    "context": 128000,
+    "input": null,
+    "output": 4096
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 5,
+      "output": 12,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-12-17",
+    "knowledge_cutoff": null,
+    "description": "palmyra-creative is Writer’s purpose-built language model, engineered to elevate creative thinking and writing across diverse professional contexts. With capabilities that amplify originality and adaptability, it caters to industries and teams where innovation drives success. Available via API, No-code tools, Agent Builder, and as an NVIDIA NIM microservice, Palmyra Creative is tailored to inspire bold ideas and solutions.",
+    "docs": "https://web.archive.org/web/20260413054654id_/https://dev.writer.com/home/models",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "shutdown_date": "2026-07-13",
+      "replacement": [
+        "palmyra-x5"
+      ],
+      "source": "https://web.archive.org/web/20260413054654id_/https://dev.writer.com/home/models"
+    }
+  },
+  "providers": [
+    {
+      "id": "writer",
+      "model": "palmyra-creative",
+      "base_url": "https://api.writer.com/v1",
+      "endpoints": {
+        "chat": "POST /chat",
+        "completions": "POST /completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "palmyra-creative 是 Writer 专门打造的语言模型，旨在提升各种专业场景中的创意思维和写作。它具备增强原创性和适应性的能力，服务于以创新推动成功的行业和团队。Palmyra Creative 可通过 API、无代码工具、Agent Builder 使用，也以 NVIDIA NIM 微服务形式提供，专为激发大胆的想法和解决方案而设计。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Choose a model | Writer AI Studio（2026-04-13，will be removed on July 13, 2026）",
+      "url": "https://web.archive.org/web/20260413054654id_/https://dev.writer.com/home/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Pricing | Writer AI Studio（2026-04-13）",
+      "url": "https://web.archive.org/web/20260413050049id_/https://dev.writer.com/home/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Choose a model | Writer AI Studio（Deprecated models 表：2026-07-13）",
+      "url": "https://dev.writer.com/home/models.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Agent Library migration & deprecation | WRITER Knowledge Base（are not available after deprecation）",
+      "url": "https://support.writer.com/articles/8335689949-migrating-no-code-agents",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Generate chat completions | Writer AI Studio（2026-04-13，POST /v1/chat，model 可选 palmyra-fin、palmyra-creative 等，支持 stream）",
+      "url": "https://web.archive.org/web/20260413045914id_/https://dev.writer.com/home/chat-completion",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Text generation | Writer API Reference",
+      "url": "https://web.archive.org/web/20250714192235id_/https://dev.writer.com/api-reference/completion-api/text-generation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Palmyra Creative: Unlocking creativity with AI | WRITER（2024-12-17）",
+      "url": "https://writer.com/blog/palmyra-creative/",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

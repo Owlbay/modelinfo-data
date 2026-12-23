@@ -1,0 +1,101 @@
+{
+  "id": "palmyra-x-002-instruct",
+  "object": "model",
+  "created": null,
+  "owned_by": "writer",
+  "name": "Palmyra X 002 Instruct",
+  "api": {
+    "types": [
+      "completions"
+    ],
+    "sdk": [
+      "writer-sdk"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 1,
+      "output": 2,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "palmyra-x-002-instruct is a widely used language model that strikes a balance between performance and output length. It’s capable of generating high-quality responses and providing valuable insights across various applications. With a larger number of tokens as input, palmyra-x-002-instruct excels in delivering accurate and contextually rich language generation.",
+    "docs": "https://web.archive.org/web/20240803203108id_/https://dev.writer.com/home/models",
+    "verified_at": "2026-12-23",
+    "lifecycle": {
+      "deprecation_notice_date": "2024-09-06",
+      "source": "https://dev.writer.com/home/models.md"
+    }
+  },
+  "providers": [
+    {
+      "id": "writer",
+      "model": "palmyra-x-002-instruct",
+      "base_url": "https://api.writer.com/v1",
+      "endpoints": {
+        "completions": "POST /completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "palmyra-x-002-instruct 是一款广泛使用的语言模型，在性能与输出长度之间取得平衡。它能够生成高质量的回复，并在各种应用中提供有价值的见解。凭借更多的输入 token，palmyra-x-002-instruct 擅长生成准确且上下文丰富的语言内容。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Models | Writer AI Studio（2024-08-03，原网址 https://dev.writer.com/home/models）",
+      "url": "https://web.archive.org/web/20240803203108id_/https://dev.writer.com/home/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Pricing | Writer AI Studio（2026-04-13）",
+      "url": "https://web.archive.org/web/20260413050049id_/https://dev.writer.com/home/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Choose a model | Writer AI Studio（Deprecated models 表：2024-09-06）",
+      "url": "https://dev.writer.com/home/models.md",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Text generation | Writer AI Studio（2024-09-12，POST /v1/completions，支持 stream）",
+      "url": "https://web.archive.org/web/20240912152325id_/https://dev.writer.com/api-guides/text-generation",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Chat completion | Writer API Reference（2025-02-16，The chat model is always palmyra-x-004）",
+      "url": "https://web.archive.org/web/20250216030505id_/https://dev.writer.com/api-guides/api-reference/completion-api/chat-completion",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

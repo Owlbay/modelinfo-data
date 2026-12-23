@@ -1,0 +1,156 @@
+{
+  "id": "reka-edge",
+  "object": "model",
+  "created": 1707696000,
+  "owned_by": "reka",
+  "name": "Reka Edge",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "reka-api"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.4,
+      "output": 1,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "price_details": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "amount": 0.4,
+      "charge": "input",
+      "modality": "text",
+      "billing_granularity": "token"
+    },
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "amount": 1,
+      "charge": "output",
+      "modality": "text",
+      "billing_granularity": "token"
+    },
+    {
+      "currency": "USD",
+      "unit": "image",
+      "amount": 0.001,
+      "charge": "input",
+      "modality": "image",
+      "billing_granularity": "image"
+    },
+    {
+      "currency": "USD",
+      "unit": "second",
+      "amount": 0.001,
+      "charge": "input",
+      "modality": "video",
+      "billing_granularity": "second"
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-02-12",
+    "knowledge_cutoff": null,
+    "description": "Reka Edge is our compact 7B model designed for local deployments and latency sensitive applications. On language evaluations, we report its performance on language benchmarks compared to other models of similar scale, i.e., Mistral 7B and Llama-2 7B. Our results show that Reka Edge outperforms both Llama 2 7B and Mistral 7B on standard language benchmarks.",
+    "docs": "https://reka.ai/news/reka-flash-efficient-and-capable-multimodal-language-models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "reka",
+      "model": "reka-edge",
+      "base_url": "https://api.reka.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "reka-edge-20240208"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Reka Edge 是我们紧凑的 7B 模型，专为本地部署和对延迟敏感的应用而设计。在语言评估方面，我们报告了它与其他相近规模模型（即 Mistral 7B 和 Llama-2 7B）在语言基准测试上的性能对比。我们的结果显示，Reka Edge 在标准语言基准测试中优于 Llama 2 7B 和 Mistral 7B。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Reka Flash: Efficient and Capable Multimodal Language Models（Feb 12, 2024）",
+      "url": "https://reka.ai/news/reka-flash-efficient-and-capable-multimodal-language-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Guide: List Available Models - Reka API documentation（v0，模型名与快照对照）",
+      "url": "https://v0.docs.reka.ai/guides/005-listing-models.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Reka Core: Our Frontier Class Multimodal Language Model（Apr 15, 2024）：three models allow image, video, and audio input",
+      "url": "https://reka.ai/news/reka-core-our-frontier-class-multimodal-language-model",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Models | Reka API（2026-01-14）",
+      "url": "https://web.archive.org/web/20260114165413id_/https://docs.reka.ai/chat/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Pricing | Reka AI（2024-03-24）",
+      "url": "https://web.archive.org/web/20240324201939id_/https://reka.ai/pricing/",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Chat | Reka API Documentation（2025-05-15，Streaming、reka-api SDK）",
+      "url": "https://web.archive.org/web/20250515125911id_/https://docs.reka.ai/chat",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Chat API Reference | Reka API Documentation（POST https://api.reka.ai/v1/chat）",
+      "url": "https://web.archive.org/web/20250106092234id_/https://docs.reka.ai/api-reference/chat/create",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Models | Reka API（2026-04-21，reka-edge 已改指 reka-edge-2603，不再列 reka-edge-20240208）",
+      "url": "https://web.archive.org/web/20260421040908id_/https://docs.reka.ai/chat/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Reka API Docs（现行模型列表已无该模型）",
+      "url": "https://docs.reka.ai/chat/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

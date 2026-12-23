@@ -1,0 +1,90 @@
+{
+  "id": "mercury-edit",
+  "object": "model",
+  "created": null,
+  "owned_by": "inception",
+  "name": "Mercury Edit",
+  "api": {
+    "types": [
+      "completions"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 32000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.25,
+      "output": 0.75,
+      "cache_read": 0.025,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "caching"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "A code editing LLM for autocomplete (FIM), apply edit, and next edit suggestions.",
+    "docs": "https://web.archive.org/web/20260306124753id_/https://docs.inceptionlabs.ai/get-started/models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "inception",
+      "model": "mercury-edit",
+      "base_url": "https://api.inceptionlabs.ai/v1",
+      "endpoints": {
+        "completions": "POST /fim/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "用于自动补全（FIM）、应用编辑和下一步编辑建议的代码编辑 LLM。"
+    }
+  },
+  "sources": [
+    {
+      "title": "存档：Models, Endpoints, and Pricing | Inception Platform（2026-03-06）",
+      "url": "https://web.archive.org/web/20260306124753id_/https://docs.inceptionlabs.ai/get-started/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Introducing Mercury Edit 2 | Inception（upgrades our previous next-edit model）",
+      "url": "https://www.inceptionlabs.ai/blog/introducing-mercury-edit-2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Inception Docs（现行列表已无该模型）",
+      "url": "https://docs.inceptionlabs.ai/get-started/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "List available models | Inception API（现行列表已无该模型）",
+      "url": "https://api.inceptionlabs.ai/v1/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}

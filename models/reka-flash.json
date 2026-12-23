@@ -1,0 +1,172 @@
+{
+  "id": "reka-flash",
+  "object": "model",
+  "created": 1707696000,
+  "owned_by": "reka",
+  "name": "Reka Flash",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai",
+      "reka-api"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "document"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.8,
+      "output": 2,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "price_details": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "amount": 0.8,
+      "charge": "input",
+      "modality": "text",
+      "billing_granularity": "token"
+    },
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "amount": 2,
+      "charge": "output",
+      "modality": "text",
+      "billing_granularity": "token"
+    },
+    {
+      "currency": "USD",
+      "unit": "image",
+      "amount": 0.01,
+      "charge": "input",
+      "modality": "image",
+      "billing_granularity": "image"
+    },
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "amount": 0.06,
+      "charge": "input",
+      "modality": "video",
+      "billing_granularity": "minute"
+    },
+    {
+      "currency": "USD",
+      "unit": "minute",
+      "amount": 0.015,
+      "charge": "input",
+      "modality": "audio",
+      "billing_granularity": "minute"
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2024-02-12",
+    "knowledge_cutoff": null,
+    "description": "We introduce Reka Flash, our efficient, fast, and highly capable multimodal and multilingual language model.\nReka Flash is a state-of-the-art 21B model trained entirely from scratch and pushed to its absolute limits. It serves as the “turbo-class” offering in our lineup of models. Reka Flash rivals the performance of many significantly larger models, making it an excellent choice for fast workloads that require high quality. On a myriad of language and vision benchmarks, it is competitive with Gemini Pro and GPT-3.5.",
+    "docs": "https://reka.ai/news/reka-flash-efficient-and-capable-multimodal-language-models",
+    "verified_at": "2026-12-23"
+  },
+  "providers": [
+    {
+      "id": "reka",
+      "model": "reka-flash",
+      "base_url": "https://api.reka.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "reka-flash-20240226"
+  ],
+  "translations": {
+    "zh": {
+      "description": "我们推出 Reka Flash，这是我们高效、快速且能力出众的多模态、多语言语言模型。\nReka Flash 是一款先进的 21B 模型，完全从零开始训练，并被推向其绝对极限。它是我们模型阵容中的“turbo 级”产品。Reka Flash 的性能可与许多大得多的模型相匹敌，是要求高质量的快速工作负载的绝佳选择。在众多语言和视觉基准测试中，它可与 Gemini Pro 和 GPT-3.5 竞争。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Reka Flash: Efficient and Capable Multimodal Language Models（Feb 12, 2024）",
+      "url": "https://reka.ai/news/reka-flash-efficient-and-capable-multimodal-language-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Guide: List Available Models - Reka API documentation（v0，模型名与快照对照）",
+      "url": "https://v0.docs.reka.ai/guides/005-listing-models.html",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Reka Flash Updates: Advanced Multimodal Understanding, Improved Reasoning, Better Agent Building Blocks and more.（Oct 4, 2024）",
+      "url": "https://reka.ai/news/reka-flash-updates",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Models | Reka API（2026-01-14）",
+      "url": "https://web.archive.org/web/20260114165413id_/https://docs.reka.ai/chat/models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：API Pricing | Reka API（2026-07-17）",
+      "url": "https://web.archive.org/web/20260717144639id_/https://docs.reka.ai/pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Function Calling | Reka API Documentation（2025-02，only Reka Flash supports function calling）",
+      "url": "https://web.archive.org/web/20250207030301id_/https://docs.reka.ai/function-calling",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Chat | Reka API Documentation（2025-05-15，Streaming、reka-api SDK）",
+      "url": "https://web.archive.org/web/20250515125911id_/https://docs.reka.ai/chat",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Chat | Reka API（2026-09-22，兼容 OpenAI 的 /v1/chat/completions，示例模型 reka-flash，支持流式）",
+      "url": "https://web.archive.org/web/20260922163626id_/https://docs.reka.ai/chat/overview",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Chat with Image, Video, and Audio | Reka API（2026-02-11，image_url、video_url、audio_url、pdf_url）",
+      "url": "https://web.archive.org/web/20260211143711id_/https://docs.reka.ai/chat/chat-with-image-video-and-audio",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Models | Reka API Docs（现行模型列表已无该模型）",
+      "url": "https://docs.reka.ai/chat/models",
+      "retrieved_at": "2026-12-23"
+    }
+  ]
+}
