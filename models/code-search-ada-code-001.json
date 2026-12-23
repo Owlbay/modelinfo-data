@@ -14,7 +14,7 @@
   },
   "limits": {
     "context": 2048,
-    "input": null,
+    "input": 2046,
     "output": null
   },
   "modalities": {
@@ -43,8 +43,8 @@
   "info": {
     "status": "retired",
     "release_date": "2022-01-25",
-    "knowledge_cutoff": null,
-    "description": null,
+    "knowledge_cutoff": "2020-08",
+    "description": "Code search: Find relevant code with a query in natural language.",
     "docs": "https://openai.com/index/introducing-text-and-code-embeddings/",
     "verified_at": "2026-12-23",
     "lifecycle": {
@@ -68,7 +68,11 @@
     }
   ],
   "aliases": [],
-  "translations": {},
+  "translations": {
+    "zh": {
+      "description": "代码搜索：用自然语言查询查找相关代码。"
+    }
+  },
   "sources": [
     {
       "title": "Introducing text and code embeddings | OpenAI",
@@ -88,6 +92,11 @@
     {
       "title": "Create embeddings | OpenAI API Reference",
       "url": "https://developers.openai.com/api/reference/resources/embeddings/methods/create",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "platform.openai.com 文档正文脚本：Embeddings 指南（第一代模型最大输入 2046、知识截止 Aug 2020）| OpenAI API（存档，2023-11-13）",
+      "url": "https://web.archive.org/web/20231113195222id_/https://openaiapi-site.azureedge.net/public-assets/d/c74a6031d2/static/js/913.cb3702d7.chunk.js",
       "retrieved_at": "2026-12-23"
     }
   ]

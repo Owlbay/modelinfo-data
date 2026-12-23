@@ -42,7 +42,7 @@
     "status": "preview",
     "release_date": "2026-10-08",
     "knowledge_cutoff": null,
-    "description": null,
+    "description": "Solar Decide Flash is Upstage's low-latency structured decision model, a faster variant of Solar Decide built on Solar Mini 4 and served through the same System One endpoint. Instead of generating text, it reads a state and answers typed questions, returning a choice, a score, or a yes/no answer, each with a probability taken directly from the model. Each decision takes a single forward pass and output tokens are free. It is tuned for consistently fast response times in routing, classification, and policy checks. It keeps the 512K context window, so an entire document can serve as the state, and carries Solar Mini 4's strong Korean understanding.",
     "docs": "https://console.upstage.ai/docs/models/solar-decide-flash",
     "verified_at": "2026-12-23"
   },
@@ -58,7 +58,11 @@
     }
   ],
   "aliases": [],
-  "translations": {},
+  "translations": {
+    "zh": {
+      "description": "Solar Decide Flash 是 Upstage 的低延迟结构化决策模型，是 Solar Decide 的更快变体，基于 Solar Mini 4 构建，并通过同一 System One 端点提供服务。它不生成文本，而是读取一个状态并回答带类型的问题，返回一个选项、一个分数或一个是/否答案，每个结果都附带直接取自模型的概率。每次决策只需一次前向传播，且输出 token 免费。它针对路由、分类和策略检查中始终快速的响应时间进行了调优。它保留了 512K 上下文窗口，因此整篇文档都可以作为状态，并具备 Solar Mini 4 出色的韩语理解能力。"
+    }
+  },
   "sources": [
     {
       "title": "Solar Decide Flash | Upstage Docs",

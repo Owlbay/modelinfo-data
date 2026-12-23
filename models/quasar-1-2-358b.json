@@ -9,7 +9,8 @@
     "types": [
       "chat",
       "messages",
-      "responses"
+      "responses",
+      "completions"
     ],
     "sdk": []
   },
@@ -39,7 +40,7 @@
       "unit": "1M_tokens",
       "input": 0.11,
       "output": 0.33,
-      "cache_read": 0.0099,
+      "cache_read": 0.006,
       "cache_write": null
     }
   ],
@@ -56,7 +57,7 @@
     "knowledge_cutoff": null,
     "description": "Quasar 1.2 358B is exposed through POST /v1/chat/completions using the standard OpenAI-compatible chat payload.",
     "docs": "https://docs.compactif.ai/models/quasar_1_2_358b/",
-    "verified_at": "2026-11-28"
+    "verified_at": "2026-12-23"
   },
   "providers": [
     {
@@ -66,7 +67,8 @@
       "endpoints": {
         "chat": "POST /chat/completions",
         "messages": "POST /messages",
-        "responses": "POST /responses"
+        "responses": "POST /responses",
+        "completions": "POST /completions"
       },
       "reasoning_param": "reasoning_effort",
       "reasoning_params": {
@@ -87,9 +89,19 @@
       "retrieved_at": "2026-12-23"
     },
     {
-      "title": "Official pricing — USD 0.0099 per 1M cached input tokens",
+      "title": "Official pricing — USD 0.006 per 1M cached input tokens",
       "url": "https://docs.compactif.ai/pricing/",
-      "retrieved_at": "2026-11-28"
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Inference API - Multiverse Computing — cached input USD 0.006 per 1M",
+      "url": "https://multiversecomputing.com/inference",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Text Generation — /v1/completions eligible models",
+      "url": "https://docs.compactif.ai/features/text-generation/",
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Changelog — October 7 availability and October 15 aliases",

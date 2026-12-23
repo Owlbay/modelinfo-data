@@ -23,6 +23,7 @@
       "video"
     ],
     "output": [
+      "text",
       "audio"
     ]
   },
@@ -42,15 +43,15 @@
     "knowledge_cutoff": null,
     "description": "GLM-Realtime 是一款音视频通话模型，能够提供实时的视频通话功能，通话记忆时长长达 2 分钟，具有跨文本、音频和视频进行实时推理的能力。",
     "docs": "https://docs.bigmodel.cn/cn/guide/models/sound-and-video/glm-realtime",
-    "verified_at": "2026-10-11"
+    "verified_at": "2026-12-23"
   },
   "providers": [
     {
       "id": "zhipu",
       "model": "glm-realtime",
-      "base_url": "https://open.bigmodel.cn/api/paas/v4",
+      "base_url": "wss://open.bigmodel.cn/api/paas/v4",
       "endpoints": {
-        "realtime": "GET /realtime"
+        "realtime": "WS /realtime"
       },
       "reasoning_param": null
     }
@@ -70,17 +71,22 @@
     {
       "title": "API 定价 | 智谱 AI 开放文档",
       "url": "https://docs.bigmodel.cn/cn/guide/start/pricing",
-      "retrieved_at": "2026-10-11"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "模型概览 | 智谱 AI 开放文档",
       "url": "https://docs.bigmodel.cn/cn/guide/start/model-overview",
-      "retrieved_at": "2026-10-11"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "核心参数（各模型 max_tokens，128K 输出为 131072）| 智谱 AI 开放文档",
       "url": "https://docs.bigmodel.cn/cn/guide/start/concept-param",
       "retrieved_at": "2026-10-11"
+    },
+    {
+      "title": "音视频通话（接口参数） | 智谱 AI 开放文档",
+      "url": "https://docs.bigmodel.cn/cn/asyncapi/realtime",
+      "retrieved_at": "2026-12-23"
     }
   ]
 }

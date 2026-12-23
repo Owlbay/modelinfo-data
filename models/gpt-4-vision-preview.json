@@ -14,9 +14,9 @@
     ]
   },
   "limits": {
-    "context": null,
+    "context": 128000,
     "input": null,
-    "output": null
+    "output": 4096
   },
   "modalities": {
     "input": [
@@ -45,10 +45,10 @@
   "info": {
     "status": "retired",
     "release_date": "2023-11-06",
-    "knowledge_cutoff": null,
+    "knowledge_cutoff": "2023-04",
     "description": null,
     "docs": null,
-    "verified_at": "2026-10-11",
+    "verified_at": "2026-12-23",
     "lifecycle": {
       "deprecation_notice_date": "2024-06-06",
       "shutdown_date": "2024-12-06",
@@ -63,11 +63,15 @@
       "id": "openai",
       "model": "gpt-4-vision-preview",
       "base_url": "https://api.openai.com",
-      "endpoints": {},
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
       "reasoning_param": null
     }
   ],
-  "aliases": [],
+  "aliases": [
+    "gpt-4-1106-vision-preview"
+  ],
   "sources": [
     {
       "title": "Deprecations | OpenAI API",
@@ -78,6 +82,16 @@
       "title": "Official model release / pricing documentation",
       "url": "https://developers.openai.com/api/docs/changelog",
       "retrieved_at": "2026-10-11"
+    },
+    {
+      "title": "platform.openai.com 文档正文脚本：gpt-4-vision-preview 指向 gpt-4-1106-vision-preview | OpenAI API（存档，2024-03-28）",
+      "url": "https://web.archive.org/web/20240328103620id_/https://openaiapi-site.azureedge.net/public-assets/d/e3c5f3708e/static/js/910.e43e8342.chunk.js",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "platform.openai.com 文档正文脚本：gpt-4-vision-preview 规格与 /v1/chat/completions | OpenAI API（存档，2023-11-13）",
+      "url": "https://web.archive.org/web/20231113195222id_/https://openaiapi-site.azureedge.net/public-assets/d/c74a6031d2/static/js/913.cb3702d7.chunk.js",
+      "retrieved_at": "2026-12-23"
     }
   ]
 }

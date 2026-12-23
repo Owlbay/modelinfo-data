@@ -40,6 +40,14 @@
       "output": 0.1,
       "cache_read": null,
       "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "input": null,
+      "output": 0.7,
+      "cache_read": null,
+      "cache_write": null
     }
   ],
   "features": [],
@@ -49,7 +57,7 @@
     "knowledge_cutoff": null,
     "description": "Wan2.1 start and end frames to video Plus version, generate a smooth transition video for two images. Support for large and complex movements, adherence to physical laws, rich artistic styles, and visual quality at the film and television level. The ability to follow instructions is further enhanced, resulting in richer details in the generated video.",
     "docs": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/wan2-1-kf2v-plus",
-    "verified_at": "2026-12-22",
+    "verified_at": "2026-12-23",
     "lifecycle": {
       "deprecation_notice_date": "2026-11-30",
       "shutdown_date": "2027-03-01",
@@ -68,6 +76,15 @@
         "video": "POST /api/v1/services/aigc/image2video/video-synthesis"
       },
       "reasoning_param": null
+    },
+    {
+      "id": "alibaba",
+      "model": "wanx2.1-kf2v-plus",
+      "base_url": "https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com",
+      "endpoints": {
+        "video": "POST /api/v1/services/aigc/image2video/video-synthesis"
+      },
+      "reasoning_param": null
     }
   ],
   "aliases": [
@@ -82,6 +99,21 @@
     {
       "title": "wan2.1-kf2v-plus — Alibaba Cloud Model Studio",
       "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/wan2-1-kf2v-plus",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "wanx2.1-kf2v-plus - 阿里云百炼",
+      "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/wanx2-1-kf2v-plus",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "阿里云百炼模型价格-大模型服务平台百炼(Model Studio)-阿里云帮助中心",
+      "url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "万相-首尾帧生视频API参考（2.2）-阿里云帮助中心",
+      "url": "https://help.aliyun.com/zh/model-studio/legacy-image-to-video-by-first-and-last-frame-api-reference",
       "retrieved_at": "2026-12-23"
     },
     {

@@ -39,6 +39,14 @@
       "output": 0.036,
       "cache_read": null,
       "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "input": null,
+      "output": 0.24,
+      "cache_read": null,
+      "cache_write": null
     }
   ],
   "features": [],
@@ -48,7 +56,7 @@
     "knowledge_cutoff": null,
     "description": "Wan2.1 text to video Turbo version, one sentence generated video. Support for large and complex movements, adherence to physical laws, artistic styles, and visual quality of movies. The ability to follow instructions is further improved, and the generation speed is faster.",
     "docs": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/wan2-1-t2v-turbo",
-    "verified_at": "2026-12-22",
+    "verified_at": "2026-12-23",
     "lifecycle": {
       "deprecation_notice_date": "2026-11-30",
       "shutdown_date": "2027-03-01",
@@ -67,6 +75,15 @@
         "video": "POST /api/v1/services/aigc/video-generation/video-synthesis"
       },
       "reasoning_param": null
+    },
+    {
+      "id": "alibaba",
+      "model": "wanx2.1-t2v-turbo",
+      "base_url": "https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com",
+      "endpoints": {
+        "video": "POST /api/v1/services/aigc/video-generation/video-synthesis"
+      },
+      "reasoning_param": null
     }
   ],
   "aliases": [
@@ -81,6 +98,26 @@
     {
       "title": "wan2.1-t2v-turbo — Alibaba Cloud Model Studio",
       "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/wan2-1-t2v-turbo",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "wanx2.1-t2v-turbo - 阿里云百炼",
+      "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/wanx2-1-t2v-turbo",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "阿里云百炼模型价格-大模型服务平台百炼(Model Studio)-阿里云帮助中心",
+      "url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "万相-文生视频API参考（2.1-2.6）-阿里云帮助中心",
+      "url": "https://help.aliyun.com/zh/model-studio/legacy-wan-text-to-video-api-reference",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Wan — 创建任务（文生视频，北京用 wanx2.1、新加坡用 wan2.1）- 千问AI平台",
+      "url": "https://platform.qianwenai.com/docs/api-reference/video-generation/wan-text-to-video/create-task.md",
       "retrieved_at": "2026-12-23"
     },
     {

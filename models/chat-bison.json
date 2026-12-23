@@ -7,7 +7,7 @@
   "category": "text",
   "api": {
     "types": [
-      "chat"
+      "generate"
     ],
     "sdk": [
       "@google-cloud/aiplatform"
@@ -15,8 +15,8 @@
   },
   "limits": {
     "context": null,
-    "input": null,
-    "output": null
+    "input": 8192,
+    "output": 2048
   },
   "modalities": {
     "input": [
@@ -30,15 +30,26 @@
     "supported": null,
     "efforts": []
   },
-  "prices": [],
-  "features": [],
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 0.25,
+      "output": 0.5,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
   "info": {
     "status": "retired",
     "release_date": "2023-05-10",
-    "knowledge_cutoff": null,
+    "knowledge_cutoff": "2023-02",
     "description": "PaLM 2 for Chat (chat-bison) large language model fine-tuned for natural multi-turn conversations, suited to text tasks that need back-and-forth interaction.",
     "docs": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions",
-    "verified_at": "2026-11-04",
+    "verified_at": "2026-12-23",
     "lifecycle": {
       "shutdown_date": "2025-04-21",
       "replacement": [
@@ -51,8 +62,10 @@
     {
       "id": "vertex-ai",
       "model": "chat-bison",
-      "base_url": "https://aiplatform.googleapis.com",
-      "endpoints": {},
+      "base_url": "https://us-central1-aiplatform.googleapis.com",
+      "endpoints": {
+        "generate": "POST /v1/projects/{PROJECT_ID}/locations/us-central1/publishers/google/models/chat-bison:predict"
+      },
       "reasoning_param": null
     }
   ],
@@ -79,7 +92,7 @@
     {
       "title": "存档：Chat | Generative AI on Vertex AI（原网址 https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/text-chat）",
       "url": "https://web.archive.org/web/20250210065349/https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/text-chat",
-      "retrieved_at": "2026-10-11"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "存档：PaLM API deprecation（原网址 https://ai.google.dev/palm_docs/deprecation）",
@@ -90,6 +103,16 @@
       "title": "Vertex AI release notes (May 10, 2023: Generative AI Support for Vertex AI Preview — PaLM 2 for Text text-bison@001, PaLM 2 for Chat chat-bison@001)",
       "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes",
       "retrieved_at": "2026-11-04"
+    },
+    {
+      "title": "存档：Legacy model information | Generative AI on Vertex AI（原网址 https://cloud.google.com/vertex-ai/generative-ai/docs/legacy/legacy-models）",
+      "url": "https://web.archive.org/web/20250120234238/https://cloud.google.com/vertex-ai/generative-ai/docs/legacy/legacy-models",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：Pricing | Generative AI on Vertex AI（原网址 https://cloud.google.com/vertex-ai/generative-ai/pricing）",
+      "url": "https://web.archive.org/web/20240601112854/https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "retrieved_at": "2026-12-23"
     }
   ]
 }

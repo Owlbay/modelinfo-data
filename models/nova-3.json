@@ -7,7 +7,8 @@
   "category": "speech",
   "api": {
     "types": [
-      "audio"
+      "audio",
+      "realtime"
     ],
     "sdk": [
       "@ai-sdk/deepgram",
@@ -52,7 +53,7 @@
     "knowledge_cutoff": null,
     "description": "Nova-3 represents a significant leap forward in speech AI technology, featuring substantial improvements in accuracy and real-world application capabilities. The model delivers industry-leading performance with a 54.2% reduction in word error rate (WER) for streaming and 47.4% for batch processing compared to competitors.\nNova-3 introduces groundbreaking features including real-time multilingual conversation transcription, enhanced comprehension of domain-specific terminology, and optional personal information redaction. Notably, it’s the first voice AI model to offer self-serve customization, enabling instant vocabulary adaptation without model retraining. In multilingual testing, Nova-3 demonstrated superior performance across all seven tested languages, with particularly strong results showing up to 8:1 preference ratios in certain languages.",
     "docs": "https://developers.deepgram.com/docs/models-languages-overview#nova-3",
-    "verified_at": "2026-10-11"
+    "verified_at": "2026-12-23"
   },
   "providers": [
     {
@@ -61,6 +62,15 @@
       "base_url": "https://api.deepgram.com",
       "endpoints": {
         "audio": "POST /v1/listen"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "deepgram",
+      "model": "nova-3",
+      "base_url": "wss://api.deepgram.com",
+      "endpoints": {
+        "realtime": "WS /v1/listen"
       },
       "reasoning_param": null
     }
@@ -82,7 +92,7 @@
     {
       "title": "Pricing | Deepgram",
       "url": "https://deepgram.com/pricing",
-      "retrieved_at": "2026-10-11"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Introducing Nova-3 | Deepgram",
@@ -90,9 +100,14 @@
       "retrieved_at": "2026-10-11"
     },
     {
-      "title": "Live audio",
+      "title": "Pre-recorded audio | Deepgram Docs",
+      "url": "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Live audio | Deepgram Docs",
       "url": "https://developers.deepgram.com/reference/speech-to-text/listen-streaming",
-      "retrieved_at": "2026-12-22"
+      "retrieved_at": "2026-12-23"
     },
     {
       "title": "Speaker Diarization",

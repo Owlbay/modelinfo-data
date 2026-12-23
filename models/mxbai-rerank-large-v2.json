@@ -30,7 +30,16 @@
     "supported": null,
     "efforts": []
   },
-  "prices": [],
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.15,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
   "features": [],
   "info": {
     "status": "active",
@@ -38,7 +47,7 @@
     "knowledge_cutoff": null,
     "description": "Today, we're releasing our second generation of state-of-the-art reranking models—the mxbai‑rerank‑v2 family. Licensed under Apache 2.0, they’re as open as ever but now trained with reinforcement-learning for extra crispiness!",
     "docs": "https://www.mixedbread.com/blog/mxbai-rerank-v2",
-    "verified_at": "2026-10-11"
+    "verified_at": "2026-12-23"
   },
   "providers": [
     {
@@ -46,7 +55,7 @@
       "model": "mixedbread-ai/mxbai-rerank-large-v2",
       "base_url": "https://api.mixedbread.com",
       "endpoints": {
-        "rerank": "POST /v1/stores/search"
+        "rerank": "POST /v1/reranking"
       },
       "reasoning_param": null
     }
@@ -63,6 +72,21 @@
     {
       "title": "mxbai-rerank-v2 | Mixedbread Blog",
       "url": "https://www.mixedbread.com/blog/mxbai-rerank-v2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Model Lifecycle | Mixedbread Docs",
+      "url": "https://www.mixedbread.com/docs/production/model-lifecycle",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "存档：mxbai-rerank-large-v2 | Mixedbread Docs（原网址 https://www.mixedbread.com/docs/models/reranking/mxbai-rerank-large-v2）",
+      "url": "https://web.archive.org/web/20260207215717/https://mixedbread.com/docs/models/reranking/mxbai-rerank-large-v2",
+      "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Mixedbread API OpenAPI 规范",
+      "url": "https://api.mixedbread.com/openapi.json",
       "retrieved_at": "2026-12-23"
     },
     {
