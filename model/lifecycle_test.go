@@ -78,23 +78,9 @@ func TestLifecycleAndPriceDetailsAccepted(t *testing.T) {
       "condition": "standby"
     }
   ],
-  "features": [
-    "tools",
-    "structured_output",
-    "streaming",
-    "caching",
-    "batch"
-  ],
-  "info": {`
+  "features": [`
 	raw := string(sample(t))
-	doc := strings.Replace(raw, `"features": [
-    "tools",
-    "structured_output",
-    "streaming",
-    "caching",
-    "batch"
-  ],
-  "info": {`, extra, 1)
+	doc := strings.Replace(raw, `"features": [`, extra, 1)
 	if doc == raw {
 		t.Fatal("插入 price_details 没有生效")
 	}

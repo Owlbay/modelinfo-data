@@ -18,7 +18,9 @@ import (
 var (
 	APITypes   = []string{"chat", "messages", "responses", "interactions", "completions", "generate", "batch", "realtime", "embeddings", "images", "video", "audio", "3d", "rerank", "ocr", "moderation", "systemone"}
 	ModalityIn = []string{"text", "image", "audio", "video", "document", "embedding", "score", "3d"}
-	Features   = []string{"tools", "structured_output", "streaming", "caching", "batch"}
+	Features   = []string{"tools", "structured_output", "streaming", "caching", "batch", "web_search", "code_execution", "computer_use", "fine_tuning", "editing", "voice_cloning", "diarization", "timestamps"}
+	// Categories 是模型用途分类，声明顺序即展示顺序；与模态的对应关系见 category 校验。
+	Categories = []string{"text", "multimodal", "image", "video", "speech", "music", "ocr", "embedding", "rerank", "translation", "moderation", "decision", "3d", "world", "embodied"}
 	Units      = []string{"1M_tokens", "1M_characters", "1M_bytes", "image", "second", "minute", "hour", "request", "page"}
 	Statuses   = []string{"preview", "active", "deprecated", "retired"}
 	// Langs 是译文可用的语言（原文多为英文，少数为中文）。
@@ -135,6 +137,7 @@ func Validate(m Model, reg *Registry) error {
 	unique(add, "api.sdk", m.API.SDK)
 	limits(add, "limits", m.Limits)
 	modalities(add, "modalities", m.Modalities)
+	category(add, "category", m.Category, m.Modalities)
 	if m.Reasoning.Efforts == nil {
 		add("reasoning.efforts", "不能为 null，没有时写空数组")
 	}
@@ -343,6 +346,43 @@ func modalities(add func(string, string, ...any), path string, m Modalities) {
 	enum(add, path+".output", m.Output, ModalityIn)
 }
 
+// category 检查分类取值及其与模型级模态的对应关系；c 为 nil 表示省略。
+// 未在下面列出的分类（ocr、rerank 等）不限模态。
+func category(add func(string, string, ...any), path string, c *string, m Modalities) {
+	if c == nil {
+		return
+	}
+	if !slices.Contains(Categories, *c) {
+		add(path, "未知取值 %s", *c)
+		return
+	}
+	in := func(v string) bool { return slices.Contains(m.Input, v) }
+	out := func(v string) bool { return slices.Contains(m.Output, v) }
+	nonText := func(v string) bool { return v != "text" }
+	switch *c {
+	case "text":
+		if slices.ContainsFunc(m.Input, nonText) || slices.ContainsFunc(m.Output, nonText) {
+			add(path, "text 要求输入、输出都只有 text")
+		}
+	case "multimodal":
+		if !slices.ContainsFunc(m.Input, nonText) || !out("text") {
+			add(path, "multimodal 要求输入含非 text 模态、输出含 text")
+		}
+	case "image", "video", "3d", "embedding":
+		if !out(*c) {
+			add(path, "%s 要求输出含 %s", *c, *c)
+		}
+	case "speech", "music":
+		if !in("audio") && !out("audio") {
+			add(path, "%s 要求输入或输出含 audio", *c)
+		}
+	case "decision":
+		if !out("score") && !out("text") {
+			add(path, "decision 要求输出含 score 或 text")
+		}
+	}
+}
+
 func price(add func(string, string, ...any), path string, p Price) {
 	if !reCurrency.MatchString(p.Currency) {
 		add(path+".currency", "三位大写币种代码")
@@ -446,6 +486,9 @@ func DecodeVendor(data []byte) (Vendor, error) {
 	}
 	if v.Icon != nil && !reOwner.MatchString(*v.Icon) {
 		p = append(p, "icon：只能用小写字母、数字与 -")
+	}
+	if v.Country != nil && !slices.Contains(countryCodes, *v.Country) {
+		p = append(p, "country：必须是已分配的 ISO 3166-1 alpha-2 代码（两位大写）")
 	}
 	if len(p) > 0 {
 		return v, p

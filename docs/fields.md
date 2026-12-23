@@ -13,7 +13,7 @@
 
 ## 模型 `models/<id>.json`
 
-公开接口 [`/v1/models`](https://modelinfo.dev/v1/models) 按应用的字段白名单输出（前四个与 OpenAI Models API 一致）；`providers`、`translations`、`sources` 是维护字段，不进入 `/v1/models`。`price_details`、`info.lifecycle`、`snapshot_lifecycle` 为可省略字段：现有文件不必补写；应用升级并发布之后，才在数据 PR 中开始使用。`info.lifecycle` 随 `info` 输出；`price_details` 与 `snapshot_lifecycle` 要等应用把它们加入白名单后才出现在接口里。
+公开接口 [`/v1/models`](https://modelinfo.dev/v1/models) 按应用的字段白名单输出（前四个与 OpenAI Models API 一致）；`providers`、`translations`、`sources` 是维护字段，不进入 `/v1/models`。`category`、`price_details`、`info.lifecycle`、`snapshot_lifecycle` 为可省略字段：现有文件不必补写。**模型的 `category`、厂商的 `country` 与 `web_search` 起的 8 个功能标签，在应用升级到数据格式 v0.8.0 并发布之前不要写进数据文件**：线上应用按固定版本严格校验，提前使用会让全部数据停止同步，而本仓库的校验拦不住。`info.lifecycle` 随 `info` 输出；`category`、`price_details` 与 `snapshot_lifecycle` 要等应用把它们加入白名单后才出现在接口里。
 
 | 字段 | 类型 | 含义与规则 |
 |---|---|---|
@@ -22,6 +22,7 @@
 | `created` | integer \| null | 发布时间，Unix 秒（发布日 UTC 0 点）。必须与 `info.release_date` 一致；未知为 `null` |
 | `owned_by` | string | 模型厂商 ID，必须存在于 `vendors/`。转售平台、云托管的第三方模型不算该平台的模型 |
 | `name` | string | 显示名称，按官方写法，不能为空 |
+| `category` | string | **可省略**。用途分类，一个模型只有一个，见 [Category](#category)。拿不准时省略整个字段，不写 `null` |
 | `api.types` | string[] | 支持的接口类型，至少一项，取值见下表 |
 | `api.sdk` | string[] | 可调用该模型的 SDK 包名（npm 或 PyPI，可含子路径），不重复；没有时 `[]` |
 | `limits.context` | integer \| null | 上下文窗口（Token），正整数 |
@@ -53,12 +54,63 @@
 |---|---|
 | `api.types`、`providers[].endpoints` 的键 | `chat`（OpenAI Chat Completions 兼容）· `messages`（Anthropic Messages 兼容）· `responses`（OpenAI Responses 兼容）· `interactions`（Google Interactions）· `completions` · `generate` · `batch` · `realtime` · `embeddings` · `images` · `video` · `audio` · `3d` · `rerank` · `ocr` · `moderation` · `systemone`（System One 接口，不生成文本：决策模型传 `state` + 类型化 `questions`，返回各选项概率；抽取模型传 `state` + 类型化 `fields`，返回类型化取值与置信度） |
 | `modalities.*` | `text` · `image` · `audio` · `video` · `document` · `embedding` · `score` · `3d` |
-| `features` | `tools` · `structured_output` · `streaming` · `caching` · `batch` |
+| `category` | `text` · `multimodal` · `image` · `video` · `speech` · `music` · `ocr` · `embedding` · `rerank` · `translation` · `moderation` · `decision` · `3d` · `world` · `embodied` |
+| `features` | `tools` · `structured_output` · `streaming` · `caching` · `batch` · `web_search` · `code_execution` · `computer_use` · `fine_tuning` · `editing` · `voice_cloning` · `diarization` · `timestamps`（含义见 [Features](#features)） |
 | `prices[].unit`、`price_details[].unit` | `1M_tokens` · `1M_characters` · `1M_bytes` · `image` · `second` · `minute` · `hour` · `request` · `page` |
 | `price_details[].charge` | `input` · `output` · `cache_read` · `cache_write` · `session` · `request` |
 | `price_details[].modality` | `text` · `audio` · `image` · `video` · `file` |
 | `price_details[].service_tier` | `standard` · `batch` · `priority` · `flex` · `fast` · `ultrafast` · `realtime` · `scale` |
 | `price_details[].billing_granularity` | `token` · `character` · `byte` · `second` · `minute` · `request` · `image` · `page` |
+
+### Category
+
+`category` 说明模型的主要用途。可省略；写出时只能取下表之一（表中顺序即展示顺序），并满足对应的模态要求（按模型级 `modalities` 检查，错误定位到 `category`）。
+
+| 取值 | 中文 | 判定 | 模态要求 |
+|---|---|---|---|
+| `text` | 文本与代码 | 只收文本、只出文本的通用或专业语言模型 | 输入、输出都只有 `text` |
+| `multimodal` | 多模态理解 | 收非文本输入、输出含文本的通用模型；含可经 chat 类接口调用的全模态模型 | 输入含非 `text`，输出含 `text` |
+| `image` | 图像 | 生成或编辑图像 | 输出含 `image` |
+| `video` | 视频 | 生成或编辑视频 | 输出含 `video` |
+| `speech` | 语音 | 语音识别、语音合成、语音对话与实时语音 | 输入或输出含 `audio` |
+| `music` | 音频与音乐 | 音乐、音效与非语音音频 | 输入或输出含 `audio` |
+| `ocr` | 文档与 OCR | 文档解析、文字识别、文档抽取与分类 | 不限 |
+| `embedding` | 向量 | 输出向量 | 输出含 `embedding` |
+| `rerank` | 重排 | 对候选文档按相关性排序 | 不限 |
+| `translation` | 翻译 | 专用翻译，含语音与图片翻译 | 不限 |
+| `moderation` | 内容审核 | 审核、护栏、安全分类 | 不限 |
+| `decision` | 决策与抽取 | 返回类型化选项、概率或字段，不生成自由文本 | 输出含 `score` 或 `text` |
+| `3d` | 3D | 输出 3D 资产 | 输出含 `3d` |
+| `world` | 世界模型 | 可交互或可持续演化的世界/场景生成 | 不限 |
+| `embodied` | 具身智能 | 面向机器人的推理与控制 | 不限 |
+
+判定按**专用优先**：先看是否落入专用类，再按输出模态，最后才是通用类。依次判断：
+
+`world` → `embodied` → `3d` → `embedding` → `rerank` → `moderation` → `ocr` → `translation` → `decision` → `music` → `video` → `image` → `speech` → `multimodal` → `text`
+
+- 「专用」指官方把该用途作为模型的主要定位；通用模型顺带支持 OCR 或翻译不算。
+- `speech` 与 `multimodal` 的界线：输入只有文本/音频，或接口只有 `realtime` / `audio` → `speech`；能看图或视频且有 chat 类接口 → `multimodal`。
+- `image`、`video` 与 `multimodal` 的界线：官方主要定位是生成或编辑图像、视频 → `image` / `video`；通用对话或研究模型附带输出图像 → `multimodal`。
+
+### Features
+
+只标官方文档明确写出的能力。没有标签表示「官方文档未确认」，不表示「不支持」。「主要适用」只是说明，校验不要求标签与分类对应。`web_search` 及其后共 8 个标签，在应用升级到数据格式 v0.8.0 并发布之前不要使用。
+
+| 取值 | 中文 | 含义 | 主要适用 |
+|---|---|---|---|
+| `tools` | 工具调用 | 自定义函数/工具调用 | 语言、实时语音 |
+| `structured_output` | 结构化输出 | JSON 模式或 JSON Schema | 语言 |
+| `streaming` | 流式输出 | 增量返回结果 | 语言、语音 |
+| `caching` | 提示缓存 | 自动或显式的输入缓存 | 语言 |
+| `batch` | 批量处理 | 异步批量接口 | 全部 |
+| `web_search` | 联网搜索 | 厂商托管的搜索工具或内置联网 | 语言 |
+| `code_execution` | 代码执行 | 厂商托管的代码沙箱 | 语言 |
+| `computer_use` | 电脑操作 | 官方支持的屏幕操作工具 | 语言 |
+| `fine_tuning` | 微调 | 厂商 API 可对该模型做微调 | 全部 |
+| `editing` | 编辑 | 按指令修改已有图像或视频 | 图像、视频 |
+| `voice_cloning` | 声音克隆 | 用样本音频复刻音色 | 语音 |
+| `diarization` | 说话人分离 | 区分不同说话人 | 语音 |
+| `timestamps` | 时间戳 | 返回词级或句级时间 | 语音 |
 
 ### Price
 
@@ -188,6 +240,9 @@
 | `name` | string | 显示名称 |
 | `url` | string | 官网 `https://` 网址 |
 | `icon` | string | **可省略**。[@lobehub/icons](https://github.com/lobehub/lobe-icons) 的单色图标名 |
+| `country` | string | **可省略**。开发该模型的机构的**运营总部**所在国家/地区，ISO 3166-1 alpha-2 两位大写（如 `US`、`CN`、`FR`），必须是已分配的代码。子品牌取自身运营总部；注册地、机房不算；查不到官方依据就省略。模型不重复存国家，由 `owned_by` 推出 |
+
+`country` 在应用升级到数据格式 v0.8.0 并发布之前不要使用。
 
 ## 供应商 `providers/<id>.json`
 
