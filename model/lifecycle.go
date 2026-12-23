@@ -47,8 +47,8 @@ func lifecycleFields(add func(string, string, ...any), path string, notice, shut
 	if source != nil {
 		if !isURL(*source, "http://", "https://") {
 			add(path+".source", "必须是 http 或 https 网址")
-		} else if h := thirdParty(*source); h != "" {
-			add(path+".source", "%s 是第三方聚合站，来源必须是厂商官方页面", h)
+		} else if why := notOfficial(*source); why != "" {
+			add(path+".source", "%s，来源必须是厂商官方页面", why)
 		}
 	}
 }

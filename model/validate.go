@@ -93,6 +93,12 @@ func NewNames(models []Model) map[string][]string {
 var ThirdPartyHosts = []string{
 	"openrouter.ai", "artificialanalysis.ai", "llm-stats.com", "lmarena.ai",
 	"llmpricecheck.com", "pricepertoken.com", "docsbot.ai", "helicone.ai", "wikipedia.org",
+	"models.dev",
+}
+
+// NonDocHosts 是不能作为来源的代码托管、SDK 目录与社交媒体（含其子域名）：即使账号属于厂商，也不是官方文档。
+var NonDocHosts = []string{
+	"github.com", "githubusercontent.com", "gitcode.com", "ai-sdk.dev", "x.com", "twitter.com",
 }
 
 // Problems 是校验失败的字段列表（路径：说明）。
@@ -211,13 +217,15 @@ func Validate(m Model, reg *Registry) error {
 	}
 	if len(m.Sources) == 0 {
 		add("sources", "至少一条官方来源")
+	} else if m.Info.Docs != nil && m.Sources[0].URL != *m.Info.Docs {
+		add("sources[0].url", "第一条来源必须是模型详情页，与 info.docs 相同")
 	}
 	for i, s := range m.Sources {
 		path := fmt.Sprintf("sources[%d]", i)
 		if !isURL(s.URL, "https://") {
 			add(path+".url", "必须是 https 网址")
-		} else if h := thirdParty(s.URL); h != "" {
-			add(path+".url", "%s 是第三方聚合站，来源必须是厂商官方页面", h)
+		} else if why := notOfficial(s.URL); why != "" {
+			add(path+".url", "%s，来源必须是厂商官方页面", why)
 		}
 		if !reDate.MatchString(s.RetrievedAt) {
 			add(path+".retrieved_at", "日期格式为 YYYY-MM-DD")
@@ -239,8 +247,8 @@ func othersThan(ids []string, self string) []string {
 	return out
 }
 
-// thirdParty 返回网址所属的第三方聚合站域名；不是时返回空串。
-func thirdParty(raw string) string {
+// notOfficial 说明网址为什么不能作来源（第三方聚合站、非官方文档站）；可以作来源时返回空串。
+func notOfficial(raw string) string {
 	u, err := url.Parse(raw)
 	if err != nil {
 		return ""
@@ -248,7 +256,12 @@ func thirdParty(raw string) string {
 	host := strings.ToLower(u.Hostname())
 	for _, h := range ThirdPartyHosts {
 		if host == h || strings.HasSuffix(host, "."+h) {
-			return h
+			return h + " 是第三方聚合站"
+		}
+	}
+	for _, h := range NonDocHosts {
+		if host == h || strings.HasSuffix(host, "."+h) {
+			return h + " 不是官方文档"
 		}
 	}
 	return ""

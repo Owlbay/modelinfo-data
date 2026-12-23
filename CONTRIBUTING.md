@@ -2,7 +2,7 @@
 
 感谢你帮忙维护 ModelInfo 的数据！本仓库是 [modelinfo.dev](https://modelinfo.dev) 与 `https://modelinfo.dev/v1/models` 的**唯一数据来源**：PR 合并到 `main` 后会自动导入线上。
 
-> **English summary** — This repo is the single source of truth for modelinfo.dev. One JSON file per model in `models/`, vendors in `vendors/`, API providers in `providers/`. Every value must be found on an **official vendor/provider page** listed in `sources`; third-party aggregators (OpenRouter, Artificial Analysis, Wikipedia, …) don't count. If the official page doesn't say, write `null` (or `[]`) — never guess, never fill in 0. Prices are listed in every currency the vendor officially publishes, primary currency first, never converted. Plans (Token Plan, Coding Plan, subscriptions) live in `plans/`, one file per product, under the same official-source rule; third-party comparison tables are leads only. The `measurements[]` section is exported by the maintainers from an internal evaluation ledger and must not be hand-edited (open an issue if a measurement looks wrong); `estimates[]` is generated from it by `go run ./cmd/check --fix`. Before opening a PR run `go run ./cmd/check --fix` (Go 1.23+) and keep one kind of change per PR. Field reference: [docs/fields.md](docs/fields.md). Issues and PRs in English are welcome.
+> **English summary** — This repo is the single source of truth for modelinfo.dev. One JSON file per model in `models/`, vendors in `vendors/`, API providers in `providers/`. Every value must be found on an **official vendor/provider page** listed in `sources`; third-party aggregators (OpenRouter, models.dev, Artificial Analysis, Wikipedia, …), code hosting (GitHub) and social media don't count. The first source must be the vendor's own model detail page and equal `info.docs`; `info.description` quotes that page's full description. If the official page doesn't say, write `null` (or `[]`) — never guess, never fill in 0. Prices are listed in every currency the vendor officially publishes, primary currency first, never converted. Plans (Token Plan, Coding Plan, subscriptions) live in `plans/`, one file per product, under the same official-source rule; third-party comparison tables are leads only. The `measurements[]` section is exported by the maintainers from an internal evaluation ledger and must not be hand-edited (open an issue if a measurement looks wrong); `estimates[]` is generated from it by `go run ./cmd/check --fix`. Before opening a PR run `go run ./cmd/check --fix` (Go 1.23+) and keep one kind of change per PR. Field reference: [docs/fields.md](docs/fields.md). Issues and PRs in English are welcome.
 
 ## 目录
 
@@ -32,7 +32,7 @@
 1. 确认厂商已在 `vendors/`、供应商已在 `providers/` 中；没有就先新建（见[下文](#新增厂商或供应商)）。
 2. 复制同一厂商的一个相近模型文件为 `models/<id>.json`，**文件名与 `id` 一致**。`id` 用厂商的稳定模型 ID；带日期的快照 ID、`-latest` 等放进 `aliases`，不另建文件。
 3. 逐个字段对照官方页面填写；查不到的写 `null` 或 `[]`，不要保留复制来的旧值。`category` 按 [docs/fields.md](docs/fields.md#category) 的「专用优先」顺序选一个；`features` 只标官方文档明确写出的能力（见 [Features](docs/fields.md#features)），依据页面列进 `sources`。`category` 每个模型都要写（测试会检查），拿不准时在 PR 中说明取舍。
-4. `sources` 列出你用到的每个官方页面，`retrieved_at` 与 `info.verified_at` 写今天的日期。
+4. `sources` 列出你用到的每个官方页面，模型详情页排第一并与 `info.docs` 相同；`retrieved_at` 与 `info.verified_at` 写今天的日期。
 5. 运行 `go run ./cmd/check --fix`。
 
 收录范围：在模型厂商自家官方 API 上可调用（或曾经可调用、已下线）的模型，所有类型都收（对话、推理、视觉、代码、向量、重排、OCR、审核、图像、视频、音频）。需要审批、邀请或加入特定计划才能调用的模型也收录，前提是官方公开了它的 API 模型 ID。只有开源权重而没有官方 API、或官方没有公开可调用模型 ID 的不收录。
@@ -83,11 +83,11 @@
 
 ## 来源规则
 
-**算作官方来源：** 模型厂商或供应商的官方文档、模型页、价格页、更新日志、官方公告与博客、官方 GitHub / Hugging Face 组织下的模型卡、上述页面在 web.archive.org 的存档。
+**算作官方来源：** 模型厂商或供应商的官方文档、模型页、价格页、更新日志、官方公告与博客、上述页面在 web.archive.org 的存档。厂商官方 Hugging Face 组织下的模型卡只在官网没有写明时使用。
 
-**不算：** OpenRouter、Artificial Analysis、LLM Stats、LMArena 等聚合站或榜单，维基百科，新闻报道，个人博客与社交媒体转述，第三方 API 网关的价格页。它们可以作为线索，但数值必须回到官方页面确认。`go run ./cmd/check` 会拒绝常见的聚合站域名。
+**不算：** github.com、gitcode.com 等代码托管站（包括厂商自己的组织），models.dev、ai-sdk.dev 等 SDK 目录，x.com 等社交媒体（包括厂商自己的账号），OpenRouter、Artificial Analysis、LLM Stats、LMArena 等聚合站或榜单，维基百科，新闻报道，个人博客与社交媒体转述，第三方 API 网关的价格页。它们可以作为线索，但数值必须回到官方页面确认。`go run ./cmd/check` 会拒绝这些域名。`api.sdk` 也一样：可以拿包仓库、SDK 目录当线索，但不写进 `sources`。
 
-唯一例外：`api.sdk` 可参考 models.dev 的 SDK 包映射，来源标题写明 `api.sdk only`；这个例外不适用于价格、上下文等任何其他字段。
+**第一条来源是模型详情页**：厂商官网专门介绍这个模型的页面，例如 `https://console.volcengine.com/ark/region:cn-beijing/model/detail?Id=doubao-seed-character`。`info.docs` 写同一个网址，`check` 会核对两者一致。没有专属页时，用官网上介绍它的模型列表或系列页；价格页、弃用公告排在后面。
 
 **套餐的官方来源**：出售方自己的套餐页、文档、价格页、活动页、公告，及其在 web.archive.org 的存档。需要登录的控制台页面只能作 `api_key_url`、`usage_url`，不能作数值的来源。第三方整理的表格、对照文章、社区帖子、媒体报道**不算，只能当线索**，数值必须回到官方页面确认，确认不了就写 `null`。`rules`、`condition` 这类文字对照官方页面自己写，不复制第三方整理的文字。活动价必须有 `condition` 或 `until`，否则读者分不清它和标价。
 
@@ -101,7 +101,7 @@
 - **功能与协议**：`features` 与 `api.types` 只列文档明确支持的；不能从同系列其他模型外推。
 - **接口地址**：`providers[].endpoints` 只写文档给出的路径；HTTP 用 `https://`，WebSocket 用 `wss://` 与 `WS`，不同协议拆成两个 provider。
 - **官方信息自相矛盾**（如输入上限大于上下文）：冲突值写 `null`，在 PR 中说明，不自行修正。
-- **简介与译文**：`info.description` 照录官方原文；译文写在 `translations.zh` / `translations.en`，只翻译不增删。
+- **简介与译文**：`info.description` 照录模型详情页上的完整描述，不缩写、不改写；详情页没有描述时，才用其他官方页面的介绍；译文写在 `translations.zh` / `translations.en`，只翻译不增删。
 
 ## 提交前检查
 
@@ -113,7 +113,7 @@ go run ./cmd/check         # 只校验，不改文件（CI 跑的就是这个）
 go test ./...              # 修改了 Go 代码或 schema 时
 ```
 
-`check` 会检查：JSON 语法、缺少或多余的字段、字段顺序、取值（枚举、日期格式、正整数、价格非负……）、`created` 与发布日期一致、文件名等于 `id`、引用的厂商和供应商存在、模型 ID 与别名不冲突、来源不是聚合站、文件为标准格式。错误会指出文件、行号与字段，例如：
+`check` 会检查：JSON 语法、缺少或多余的字段、字段顺序、取值（枚举、日期格式、正整数、价格非负……）、`created` 与发布日期一致、文件名等于 `id`、引用的厂商和供应商存在、模型 ID 与别名不冲突、来源是官方页面、第一条来源与 `info.docs` 相同、文件为标准格式。错误会指出文件、行号与字段，例如：
 
 ```
 models/grok-3.json:5: owned_by：厂商 x-ai 不存在

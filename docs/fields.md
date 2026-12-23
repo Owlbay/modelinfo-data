@@ -38,8 +38,8 @@
 | `info.status` | string | `preview` 预览 · `active` 可用 · `deprecated` 已宣布下线但仍可调用 · `retired` 已下线 |
 | `info.release_date` | string \| null | 发布日期 `YYYY-MM-DD`，只用官方明确写出的日期；只有月份时写 `null` |
 | `info.knowledge_cutoff` | string \| null | 训练数据截止，按官方写法（如 `2026-06`） |
-| `info.description` | string \| null | 一句话简介，照录官方原文（多为英文），不翻译 |
-| `info.docs` | string \| null | 官方文档页网址 |
+| `info.description` | string \| null | 模型简介，照录模型详情页的完整描述（多为英文），不缩写、不改写、不翻译 |
+| `info.docs` | string \| null | 模型详情页网址：厂商官网专门介绍该模型的页面；没有专属页时用官网的模型列表或系列页。必须与 `sources` 第一条的 `url` 相同 |
 | `info.verified_at` | string \| null | 最近一次对照官方页面核实的日期 `YYYY-MM-DD` |
 | `info.lifecycle` | Lifecycle | **可省略**。弃用与下线计划，见 [Lifecycle](#lifecycle)。`status` 为 `active` 时也可以填写 `shutdown_date`（已宣布但尚未停用） |
 | `providers` | Provider[] | 能调用该模型的官方接入点，见 [Provider](#provider)；没有时 `[]` |
@@ -227,10 +227,12 @@
 | 字段 | 类型 | 含义 |
 |---|---|---|
 | `title` | string | 页面标题 |
-| `url` | string | `https://` 网址，必须是模型厂商或供应商的**官方页面**（文档、模型页、价格页、官方公告、官方博客、官方 GitHub / Hugging Face 组织）。官方页面已撤下时可用该网址在 web.archive.org 的存档，`title` 注明「存档」 |
+| `url` | string | `https://` 网址，必须是模型厂商或供应商的**官方页面**（文档、模型页、价格页、官方公告、官方博客；官网没有写明时可用厂商官方 Hugging Face 模型卡）。官方页面已撤下时可用该网址在 web.archive.org 的存档，`title` 注明「存档」 |
 | `retrieved_at` | string | 查阅日期 `YYYY-MM-DD` |
 
-第三方聚合站（OpenRouter、Artificial Analysis、LLM Stats、LMArena、维基百科等）不能作来源，`go run ./cmd/check` 会拒绝其中常见的域名。唯一例外：`api.sdk` 可参考 models.dev 的 SDK 映射，来源标题写明 `api.sdk only`。
+第三方聚合站（OpenRouter、models.dev、Artificial Analysis、LLM Stats、LMArena、维基百科等）、代码托管站（github.com 等）、SDK 目录（ai-sdk.dev）与社交媒体（x.com 等）不能作来源，`go run ./cmd/check` 会拒绝这些域名。
+
+模型文件的第一条来源必须是模型详情页，与 `info.docs` 相同（`info.docs` 为 `null` 时不检查）。
 
 ## 模型厂商 `vendors/<id>.json`
 

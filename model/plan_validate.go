@@ -99,8 +99,8 @@ func ValidatePlan(p Plan, reg *Registry) error {
 		path := fmt.Sprintf("sources[%d]", i)
 		if !isURL(s.URL, "https://") {
 			add(path+".url", "必须是 https 网址")
-		} else if h := thirdParty(s.URL); h != "" {
-			add(path+".url", "%s 是第三方聚合站，来源必须是出售方的官方页面", h)
+		} else if why := notOfficial(s.URL); why != "" {
+			add(path+".url", "%s，来源必须是出售方的官方页面", why)
 		}
 		date(add, path+".retrieved_at", &s.RetrievedAt)
 	}
