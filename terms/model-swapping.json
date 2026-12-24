@@ -5,14 +5,15 @@
     "偷换模型",
     "以次充好",
     "掺假",
+    "注水",
     "model substitution"
   ],
   "category": "access",
   "summary": "花钱买的是 A 模型，实际给你的却是更便宜的模型或缩水的版本。",
   "body": [
-    "常见的形式有：用小模型冒充大模型、用量化版冒充完整版、暗中缩短上下文，或者只在一部分请求里替换，让人不易察觉。",
-    "用户很难证实。直接问模型「你是谁」并不可靠，它可能答错，回答也可以被人事先设定。2025 年的一篇论文发现，只靠分析输出来判断有没有换模型，方法本身就不够可靠。",
-    "所以「感觉不对」只能算疑点，不能算证据。比较稳妥的做法是选官方或授权渠道，并用同一批题目与官方接口对比。"
+    "常见的形式有：用小模型冒充大模型、用量化版冒充完整版、暗中缩短上下文，或者只在一部分请求里替换，让人不易察觉。虚报词元数、偷偷裁掉一部分上下文，也常被叫作掺水。",
+    "用户很难证实。直接问模型「你是谁」并不可靠，它可能答错，回答也可以被人事先设定。2025 年的一篇论文发现，只靠软件手段（分析输出、比对概率）来判断有没有换模型，本身就不可靠。",
+    "所以「感觉不对」只能算疑点，不能算证据。比较稳妥的做法是选官方或授权渠道。拿同一批题目和官方接口对比，能发现明显的差距，但查不出细微或部分替换，对方也可能专门识别测试题。"
   ],
   "example": "同一道题官方能过，这家十次错八次，怀疑掺水了。",
   "related": [
@@ -25,6 +26,10 @@
     {
       "title": "Are You Getting What You Pay For? Auditing Model Substitution in LLM APIs",
       "url": "https://arxiv.org/abs/2504.04715"
+    },
+    {
+      "title": "Real Money, Fake Models: Deceptive Model Claims in Shadow APIs",
+      "url": "https://arxiv.org/abs/2603.01919"
     }
   ],
   "updated_at": "2026-12-24",
@@ -33,9 +38,9 @@
       "term": "Model swapping",
       "summary": "Paying for one model but secretly being served a cheaper or cut-down one.",
       "body": [
-        "It can mean a small model posing as a large one, a quantized version sold as the full one, a quietly shortened context, or swaps on only some requests so that nobody notices. The Chinese slang literally means \"watered down\".",
-        "It's hard to prove. Asking the model who it is doesn't work well: it can be wrong or told what to say. A 2025 paper found that methods relying only on the model's output are fundamentally unreliable.",
-        "So a bad feeling is a clue, not evidence. Prefer official or authorized channels, and compare against the official API with the same set of prompts."
+        "It can mean a small model posing as a large one, a quantized version sold as the full one, a quietly shortened context, or swaps on only some requests so that nobody notices. Inflated token counts and silently trimmed context get called this too. The Chinese slang literally means \"watered down\".",
+        "It's hard to prove. Asking the model who it is doesn't work well: it can be wrong or told what to say. A 2025 paper found that software-only checks, such as analyzing outputs or probabilities, are fundamentally unreliable.",
+        "So a bad feeling is a clue, not evidence. Prefer official or authorized channels. Running the same prompts against the official API can reveal a large gap, but not subtle or partial swaps, and a dishonest seller may recognize test questions."
       ],
       "example": "The official API gets this right. This one fails eight times out of ten. I suspect they're swapping models."
     }
