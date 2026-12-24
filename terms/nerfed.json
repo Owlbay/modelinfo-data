@@ -10,9 +10,9 @@
   "category": "behavior",
   "summary": "用户觉得同一个模型变笨了：以前能做好的事，现在做不好。",
   "body": [
-    "「降智」描述的多半是用户的感受，通常没有定论。常见的猜测有：服务商换了更省钱的版本、调低了思考量、改了系统提示词，或高峰期质量下降。",
+    "「降智」描述的多半是用户的感受，通常没有定论。常见的猜测有：服务商换了更省钱的版本、调低了思考量、改了系统提示词。中文圈说 ChatGPT「降智」，还常特指账号或网络环境被判为高风险后，被悄悄换成较差的模型；这是用户的推测，没有查到官方证实。",
     "感受不等于事实。模型的回答本来就有随机性，任务变难、对话变长、新鲜感过去，都会让人觉得它变笨了。",
-    "也有被证实的情况：Anthropic 在 2025 年发过一份复盘，确认几个基础设施故障让部分回答变差，同时说明从不因需求量或负载而主动降低质量。想判断是否真的变差，最好用同一批题目前后对比。"
+    "也有被证实的情况：Anthropic 在 2025 年的复盘里确认，几个基础设施故障让部分回答变差；2026 年 4 月又承认，调低 Claude Code 的默认思考强度等三处改动影响了质量，并已改回或修复。想判断是否真的变差，最好用同一批题目前后对比。"
   ],
   "example": "今天是不是又降智了？昨天一遍过的题，现在改三次都不对。",
   "related": [
@@ -25,6 +25,10 @@
     {
       "title": "A postmortem of three recent issues",
       "url": "https://www.anthropic.com/research/a-postmortem-of-three-recent-issues"
+    },
+    {
+      "title": "An update on Claude Code quality reports",
+      "url": "https://www.anthropic.com/research/april-23-postmortem"
     }
   ],
   "updated_at": "2026-12-24",
@@ -33,9 +37,9 @@
       "term": "Nerfed",
       "summary": "The feeling that a model has quietly got dumber: it now fails at things it used to handle well.",
       "body": [
-        "Borrowed from gaming, where a nerf is a patch that weakens a character or weapon. With models it usually describes a user's impression, not an established fact. Popular theories include a cheaper version being served, less thinking time, or a changed system prompt.",
+        "Borrowed from gaming, where a nerf is a patch that weakens a character or weapon. It usually describes an impression, not an established fact. Popular theories include a cheaper version being served, less thinking time, or a changed system prompt. Chinese users also use their word for it (降智) for the belief that ChatGPT quietly gives \"high-risk\" accounts or IP addresses a weaker model; we found no official confirmation.",
         "Impressions can mislead. Outputs are partly random, and harder tasks, longer chats or fading novelty can all make a model seem worse.",
-        "Some cases are confirmed. In 2025 Anthropic published a postmortem saying infrastructure bugs had degraded some responses, while stating that it never lowers quality because of demand or load. Rerunning the same prompts over time is the best way to check."
+        "Some cases are confirmed. In 2025 Anthropic said infrastructure bugs had degraded some responses. In April 2026 it acknowledged that three changes, including a lower default reasoning effort in Claude Code, had hurt quality, and said they were resolved. Rerunning the same prompts over time is the best way to check."
       ],
       "example": "Did they nerf it again? It one-shotted this yesterday and now it can't get it right in three tries."
     }

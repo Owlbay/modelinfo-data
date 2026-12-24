@@ -11,7 +11,7 @@
   "body": [
     "模型读长内容要花不少计算。如果连续几次请求的开头都一样，比如同一份系统提示词或同一个文件，服务商可以把算好的结果暂存起来，下次直接用。",
     "关键在「开头完全一致」：前面只要改动一处，后面的缓存就用不上了。所以常把固定的内容放在前面，变化的内容放在后面。缓存也有时效，隔太久会失效。",
-    "价格表里的「缓存输入」或「缓存读取」就是命中后的单价，有的厂商对写入缓存另外收费。它只影响费用和速度，不改变回答质量。"
+    "价格表里的「缓存输入」或「缓存读取」就是命中后的单价，有的厂商对写入缓存另外收费。它影响费用和速度，有的厂商还不把命中的部分计入限流额度，但不改变回答质量。"
   ],
   "example": "把当前时间写在提示词最前面，难怪缓存命中率是零。",
   "related": [
@@ -27,6 +27,10 @@
     {
       "title": "Prompt caching | OpenAI API",
       "url": "https://developers.openai.com/api/docs/guides/prompt-caching"
+    },
+    {
+      "title": "Rate limits - Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/api/rate-limits"
     }
   ],
   "updated_at": "2026-12-24",
@@ -37,7 +41,7 @@
       "body": [
         "Reading long input takes real computation. If several requests begin with the same content, such as a system prompt or a file, the provider can store the processed result and reuse it.",
         "The beginning has to match exactly. Change something early on and everything after it misses the cache, so put fixed content first and changing content last. Caches also expire after a while.",
-        "\"Cached input\" or \"cache read\" on a price list is the rate for a hit; some vendors also charge for writing to the cache. Caching affects cost and speed, not answer quality."
+        "\"Cached input\" or \"cache read\" on a price list is the rate for a hit; some vendors also charge for writing to the cache. Caching affects cost and speed, and some vendors don't count cached input toward rate limits, but it doesn't change answer quality."
       ],
       "example": "You put the current time at the very top of the prompt. No wonder the cache hit rate is zero."
     }

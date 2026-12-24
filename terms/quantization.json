@@ -8,7 +8,7 @@
   "category": "training",
   "summary": "用更低的精度存放模型参数，体积变小、更省显存，代价是略微变差。",
   "body": [
-    "模型由海量数字组成。量化就是把每个数字记得粗略一些，好比把小数点后很多位四舍五入。名字里的 INT8、4bit、Q4 都表示用多少位来存一个数，位数越少越省，损失通常也越大。",
+    "模型由海量数字组成。量化就是把每个数字记得粗略一些，好比把小数点后很多位四舍五入。名字里的 INT8、4bit、Q4 都表示用多少位来存一个数，位数越少越省，损失通常也越大。本地部署常见的 GGUF 是一种模型文件格式，文件名里的 Q4_K_M 之类就是量化档位。",
     "它让普通电脑也能跑起较大的模型，是本地部署最常用的办法。压得适度时，日常使用不容易察觉差别；压得太狠，就可能变笨或复读。",
     "这里的「量化」与金融里的「量化交易」无关。"
   ],
@@ -21,6 +21,10 @@
   ],
   "sources": [
     {
+      "title": "GGUF - Hugging Face Hub",
+      "url": "https://huggingface.co/docs/hub/gguf"
+    },
+    {
       "title": "Quantization overview - Hugging Face Transformers",
       "url": "https://huggingface.co/docs/transformers/main/en/quantization/overview"
     }
@@ -31,7 +35,7 @@
       "term": "Quantization",
       "summary": "Storing a model's numbers at lower precision, so it takes less memory at a small cost in quality.",
       "body": [
-        "A model is a huge collection of numbers. Quantization stores each one more roughly, a bit like rounding off decimals. Labels such as INT8, 4-bit or Q4 say how many bits each number takes. Fewer bits save more memory but usually lose more quality.",
+        "A model is a huge collection of numbers. Quantization stores each one more roughly, a bit like rounding off decimals. Labels such as INT8, 4-bit or Q4 say how many bits each number takes. Fewer bits save more memory but usually lose more quality. GGUF, common for local use, is a model file format; tags such as Q4_K_M in its file names are quantization levels.",
         "It's the most common way to run larger models on ordinary computers. Moderate quantization is hard to notice in everyday use; pushed too far, the model can get noticeably worse or start repeating itself."
       ],
       "example": "Not enough VRAM? Get the 4-bit quant. It's slightly worse, but it runs."
