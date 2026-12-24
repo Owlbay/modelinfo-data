@@ -52,7 +52,17 @@
     "docs": "https://www.teleai.com.cn/product/Xing4_29B_Intent",
     "verified_at": "2026-12-23"
   },
-  "providers": [],
+  "providers": [
+    {
+      "id": "teleai",
+      "model": "Xing4.0-29B-Intent",
+      "base_url": "https://api-maas.teleai.com.cn",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": "chat_template_kwargs.enable_thinking"
+    }
+  ],
   "aliases": [
     "Xing4.0-29B-Intent"
   ],
@@ -70,12 +80,12 @@
     {
       "title": "Xing4.0-29B-Intent - 兼容OpenAI 协议接口文档 | 天翼AI开放平台",
       "url": "https://www.teleai.com.cn/doc/1MBaE2xId9JYYxLXUz2R/3jUbsGzfAj0Qe4A38Y0s",
-      "retrieved_at": "2026-12-23"
+      "retrieved_at": "2026-12-24"
     },
     {
       "title": "首次调用 API（模型能力、上下文长度 256K、协议支持）| 天翼AI开放平台",
       "url": "https://www.teleai.com.cn/doc/gWIMlX7SG3URnprakWGF/zBu7z5IBYuEJwcDsFB8g",
-      "retrieved_at": "2026-12-23"
+      "retrieved_at": "2026-12-24"
     },
     {
       "title": "Xing/Xing4.1-Preview（同厂商 1M / 896K / 128K 对应 1048576 / 917504 / 131072，用于确认 1K = 1024）| 阿里云百炼",

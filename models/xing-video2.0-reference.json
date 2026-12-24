@@ -73,7 +73,17 @@
     "docs": "https://www.teleai.com.cn/product/Video-Generation",
     "verified_at": "2026-12-23"
   },
-  "providers": [],
+  "providers": [
+    {
+      "id": "teleai",
+      "model": "Xing-Video2.0-Reference",
+      "base_url": "https://api-maas.teleai.com.cn",
+      "endpoints": {
+        "video": "POST /aipaas/mllm/v1/videoGenReferenceBl/video-synthesis"
+      },
+      "reasoning_param": null
+    }
+  ],
   "aliases": [
     "Xing-Video2.0-Reference"
   ],
@@ -91,7 +101,7 @@
     {
       "title": "Xing-Video2.0-Reference（算法编码：8005400063）接口文档 | 天翼AI开放平台",
       "url": "https://www.teleai.com.cn/doc/uLnGkMitBGtSSH0Fqg8M/TiIKLjeeKFdhxEGwDgsM",
-      "retrieved_at": "2026-12-23"
+      "retrieved_at": "2026-12-24"
     }
   ]
 }

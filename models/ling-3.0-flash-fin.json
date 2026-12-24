@@ -75,6 +75,16 @@
   },
   "providers": [
     {
+      "id": "dtmaas",
+      "model": "ling-3.0-flash-fin",
+      "base_url": "https://maas-api.antdigital.com",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "messages": "POST /v1/messages"
+      },
+      "reasoning_param": "enable_thinking"
+    },
+    {
       "id": "computrix",
       "model": "ling-3.0-flash-fin",
       "base_url": "https://maas-api.computrix.ai",
@@ -105,7 +115,7 @@
     {
       "title": "Ling-3.0-flash-Fin | DTMaaS 模型信息接口（调用 ID、模态、协议、参数、价格）",
       "url": "https://maas.antdigital.com/api/v1/model-service/public/get/modelservice-1787725633593001818",
-      "retrieved_at": "2026-12-23"
+      "retrieved_at": "2026-12-24"
     },
     {
       "title": "Ling-3.0-flash-Fin | Computrix 模型页",
@@ -146,6 +156,11 @@
       "title": "Public Summary of Training Content — Ling-3.0 LLM（inclusionAI/AI-Transparency）",
       "url": "https://huggingface.co/inclusionAI/AI-Transparency/resolve/main/Ling-3.0-LLM_TDS-Summary.pdf",
       "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "快速接入（统一接入端点）| DTMaaS 文档",
+      "url": "https://maas.antdigital.com/dt-maas-docs/quick-access",
+      "retrieved_at": "2026-12-24"
     }
   ]
 }

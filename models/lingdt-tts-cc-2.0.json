@@ -51,7 +51,17 @@
     "docs": "https://maas.antdigital.com/models/modelservice-1794215054529001720",
     "verified_at": "2026-12-23"
   },
-  "providers": [],
+  "providers": [
+    {
+      "id": "dtmaas",
+      "model": "lingdt-tts-cc-2.0",
+      "base_url": "wss://maas-api.antdigital.com",
+      "endpoints": {
+        "realtime": "WS /api-ws/v1/realtime"
+      },
+      "reasoning_param": null
+    }
+  ],
   "aliases": [],
   "translations": {
     "en": {
@@ -67,7 +77,7 @@
     {
       "title": "LingDT-TTS-CC-2.0 | DTMaaS 模型信息接口（调用 ID、模态、协议、参数、价格）",
       "url": "https://maas.antdigital.com/api/v1/model-service/public/get/modelservice-1794215054529001720",
-      "retrieved_at": "2026-12-23"
+      "retrieved_at": "2026-12-24"
     }
   ]
 }

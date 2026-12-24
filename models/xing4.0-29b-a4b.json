@@ -54,7 +54,24 @@
     "docs": "https://www.teleai.com.cn/product/Xing4_29B",
     "verified_at": "2026-12-23"
   },
-  "providers": [],
+  "providers": [
+    {
+      "id": "teleai",
+      "model": "Xing4.0-29B-A4B",
+      "base_url": "https://api-maas.teleai.com.cn",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "messages": "POST /v1/messages",
+        "responses": "POST /v1/responses"
+      },
+      "reasoning_param": "chat_template_kwargs.enable_thinking",
+      "reasoning_params": {
+        "chat": "chat_template_kwargs.enable_thinking",
+        "messages": "thinking.budget_tokens",
+        "responses": "reasoning.effort"
+      }
+    }
+  ],
   "aliases": [
     "Xing4.0-29B-A4B"
   ],
@@ -72,12 +89,12 @@
     {
       "title": "首次调用 API（模型能力、上下文长度 256K、协议支持）| 天翼AI开放平台",
       "url": "https://www.teleai.com.cn/doc/gWIMlX7SG3URnprakWGF/zBu7z5IBYuEJwcDsFB8g",
-      "retrieved_at": "2026-12-23"
+      "retrieved_at": "2026-12-24"
     },
     {
       "title": "星辰语义大模型 - 兼容 Chat Completions API | 天翼AI开放平台",
       "url": "https://www.teleai.com.cn/doc/cQo5DXMRNoHECdaPasOv/hjQ3zhABy0YZFlT3o42b",
-      "retrieved_at": "2026-12-23"
+      "retrieved_at": "2026-12-24"
     },
     {
       "title": "Xing/Xing4.1-Preview（同厂商 1M / 896K / 128K 对应 1048576 / 917504 / 131072，用于确认 1K = 1024）| 阿里云百炼",
@@ -88,6 +105,16 @@
       "title": "XingChen-AGI/Xing4.0-29B-A4B config.json",
       "url": "https://huggingface.co/XingChen-AGI/Xing4.0-29B-A4B/raw/main/config.json",
       "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "星辰语义大模型 - 兼容Anthropic API | 天翼AI开放平台",
+      "url": "https://www.teleai.com.cn/doc/AKxJsPoX7N11msPFN7UM/R5HZSEjwFqL7M0XismLR",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "星辰语义大模型 - 兼容Responses API | 天翼AI开放平台",
+      "url": "https://www.teleai.com.cn/doc/kwbjg00Gl0k4e5V3hrFZ/gnAv94SmMlMXptipTp2F",
+      "retrieved_at": "2026-12-24"
     }
   ]
 }

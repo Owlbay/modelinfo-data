@@ -1,0 +1,101 @@
+{
+  "id": "gigachat-4-708b-a41",
+  "object": "model",
+  "created": 1795651200,
+  "owned_by": "sber",
+  "name": "GigaChat 4 708B",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 1000000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "RUB",
+      "unit": "1M_tokens",
+      "input": 0,
+      "output": 0,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "preview",
+    "release_date": "2026-11-26",
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://cloud.ru/products/evolution-ai-factory/catalog-foundation-models",
+    "verified_at": "2026-12-24"
+  },
+  "providers": [
+    {
+      "id": "cloud-ru",
+      "model": "GigaChat/GigaChat-4-708B-A41",
+      "base_url": "https://foundation-models.api.cloud.ru/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "sources": [
+    {
+      "title": "Каталог Foundation Models（模型、价格、上下文）| Cloud.ru",
+      "url": "https://cloud.ru/products/evolution-ai-factory/catalog-foundation-models",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Foundation Models API: GET /v1/models（调用 ID、端点、能力、上下文、价格）| Cloud.ru",
+      "url": "https://foundation-models.api.cloud.ru/v1/models",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Справочник API Foundation Models（接入地址）| Cloud.ru",
+      "url": "https://cloud.ru/docs/foundation-models/ug/topics/api-ref",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "GigaChat API: как подключить и использовать в продуктах | Cloud.ru",
+      "url": "https://cloud.ru/blog/gigachat-api",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Тарифы «Evolution Foundation Models»（含增值税价，2026-12-03 生效）| Cloud.ru",
+      "url": "https://cloud.ru/documents/tariffs/evolution/foundation-models",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Тарифы GigaChat API для юрлиц（企业客户改用 cloud.ru）| Документация для разработчиков",
+      "url": "https://developers.sber.ru/docs/ru/gigachat/tariffs/legal-tariffs",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "GigaChat 4: две мощные модели, миллион токенов и новые агентные навыки（2026-11-26 发布）| GigaChat",
+      "url": "https://giga.chat/blog/posts/gigachat-4",
+      "retrieved_at": "2026-12-24"
+    }
+  ]
+}
