@@ -1,7 +1,7 @@
 {
   "id": "kumo-tabular",
   "object": "model",
-  "created": null,
+  "created": 1790121600,
   "owned_by": "nvidia",
   "name": "Kumo Tabular",
   "category": "decision",
@@ -33,7 +33,7 @@
   "features": [],
   "info": {
     "status": "active",
-    "release_date": null,
+    "release_date": "2026-09-23",
     "knowledge_cutoff": null,
     "description": "Kumo-Tabular 1.0 is NVIDIA's tabular foundation model. It predicts classification labels and regression targets for tabular data by in-context learning: given a table of labeled context rows and unlabeled query rows with the same columns, the network returns class probabilities or numeric predictions for the query rows in a single forward pass. No task-specific training, gradient updates, or hyperparameter tuning is needed.\n\nKumo-Tabular 1.0 is part of the Kumo family of structured-data models, alongside Kumo Relational. It was pretrained only on synthetic tables generated from structural causal models; no real-world data was used for training. Three sizes are released: Kumo-Tabular-Small (about 28M parameters), Kumo-Tabular-Medium (about 62M parameters), and Kumo-Tabular-Large (about 215M parameters). The model accepts structured-data arrays or Arrow IPC payloads through the NVIDIA structured-data-models library for synchronous inference.\n\nThis model is ready for commercial or non-commercial use.",
     "docs": "https://build.nvidia.com/nvidia/kumo-tabular",
@@ -68,6 +68,11 @@
       "title": "API Reference | Kumo Tabular Model by NVIDIA | NVIDIA NIM",
       "url": "https://build.nvidia.com/nvidia/kumo-tabular/apireference",
       "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Kumo Tabular Model Card | NVIDIA NIM（Hugging Face: 09/23/2026）",
+      "url": "https://build.nvidia.com/nvidia/kumo-tabular/modelcard",
+      "retrieved_at": "2026-12-24"
     }
   ]
 }
