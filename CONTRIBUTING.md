@@ -48,7 +48,8 @@
 ### 标记弃用或下线
 
 - **已宣布下线但仍可调用**：`info.status` 改为 `deprecated`，把写明下线计划的官方公告或弃用页加入 `sources`。
-- **已下线**：`info.status` 改为 `retired`，把写明下线的官方页面加入 `sources`。**不要删除文件**，其余字段保留下线前的官方值。
+- **没有下线公告**：官方现行模型列表和价格页都已不列该模型，或只对新用户停用、老用户仍可调用时，`info.status` 改为 `deprecated`，把能看出这一点的现行官方页面加入 `sources`；两处中仍有一处列出的，保持原状态。
+- **已下线**：官方写明已停用，或官方接口明确返回该模型已下线时，`info.status` 改为 `retired`，把写明下线的官方页面加入 `sources`。**不要删除文件**，其余字段保留下线前的官方值。
 - **生命周期日期**（格式 PR 合并、发版并且应用升级之后才填写）：可省略的 `info.lifecycle` 记录 `deprecation_notice_date`、`shutdown_date`、`replacement`、`source`；各快照另写可省略的 `snapshot_lifecycle`，不改 `aliases`。允许 `status: "active"` 且已填写 `shutdown_date`（已宣布但尚未停用）。`shutdown_date` 早于今天且状态仍为 `active` 或 `deprecated` 时，普通校验不报错，由 `go run ./cmd/check --stale` 提示。字段含义与示例见 [docs/fields.md](docs/fields.md#lifecycle)。
 - 官方页面已撤下时，可用该网址在 [web.archive.org](https://web.archive.org) 的存档快照作来源，`title` 注明「存档」与原网址。
 
