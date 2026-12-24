@@ -1,0 +1,98 @@
+{
+  "id": "subq-preview",
+  "object": "model",
+  "created": null,
+  "owned_by": "subquadratic",
+  "name": "SubQ Preview",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat",
+      "responses"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 4000000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.1,
+      "output": 0.5,
+      "cache_read": 0.01,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "caching"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://docs.subq.ai/using-the-api/release-notes/",
+    "verified_at": "2026-12-24",
+    "lifecycle": {
+      "shutdown_date": "2026-11-25",
+      "replacement": [
+        "subq-savant-1.4"
+      ],
+      "source": "https://docs.subq.ai/using-the-api/release-notes/"
+    }
+  },
+  "providers": [
+    {
+      "id": "subquadratic",
+      "model": "subq-preview",
+      "base_url": "https://api.subq.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "responses": "reasoning.effort"
+      }
+    }
+  ],
+  "aliases": [],
+  "translations": {},
+  "sources": [
+    {
+      "title": "Release notes | SubQ Docs（SubQ Savant 前身为 SubQ Preview；subq-preview 于 2026-11-25 停用，停用前已由 Savant 1.4 应答）",
+      "url": "https://docs.subq.ai/using-the-api/release-notes/",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Models（存档：subq-preview 的接口、模态与功能）| SubQ Docs",
+      "url": "https://web.archive.org/web/20261020/https://docs.subq.ai/using-the-api/models/",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Models & pricing | SubQ Docs（停用表）",
+      "url": "https://docs.subq.ai/using-the-api/models/",
+      "retrieved_at": "2026-12-24"
+    }
+  ]
+}

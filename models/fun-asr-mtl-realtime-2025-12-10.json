@@ -1,0 +1,93 @@
+{
+  "id": "fun-asr-mtl-realtime-2025-12-10",
+  "object": "model",
+  "created": null,
+  "owned_by": "alibaba",
+  "name": "Fun-ASR-MTL-Realtime 2025-12-10",
+  "category": "speech",
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": 0.000047,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "input": 0.00033,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://help.aliyun.com/zh/model-studio/model-pricing",
+    "verified_at": "2026-12-24"
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "fun-asr-mtl-realtime-2025-12-10",
+      "base_url": "wss://{WorkspaceId}.cn-beijing.maas.aliyuncs.com",
+      "endpoints": {
+        "realtime": "WS /api-ws/v1/inference"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {},
+  "sources": [
+    {
+      "title": "阿里云百炼模型价格（现行价格表仍列 fun-asr-mtl-realtime-2025-12-10）",
+      "url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Alibaba Cloud Model Studio model pricing（国际站价格）",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Fun-ASR-Realtime Android SDK - QwenCloud（该快照支持的语种）",
+      "url": "https://docs.qwencloud.com/api-reference/speech-recognition/fun-asr-realtime/android-sdk",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "模型下线机制说明 | 阿里云百炼（下线名单只含主 ID，不含该快照）",
+      "url": "https://help.aliyun.com/zh/model-studio/model-depreciation",
+      "retrieved_at": "2026-12-24"
+    }
+  ]
+}

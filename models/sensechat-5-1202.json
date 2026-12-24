@@ -1,0 +1,95 @@
+{
+  "id": "sensechat-5-1202",
+  "object": "model",
+  "created": 1735516800,
+  "owned_by": "sensetime",
+  "name": "SenseChat-5-1202",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "openai",
+      "sensenova"
+    ]
+  },
+  "limits": {
+    "context": 32768,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 8,
+      "output": 20,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools"
+  ],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2024-12-30",
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://web.archive.org/web/20260218161648/https://www.sensecore.cn/help/docs/model-as-a-service/nova/model/llm/GeneralLLM",
+    "verified_at": "2026-12-24"
+  },
+  "providers": [
+    {
+      "id": "sensenova",
+      "model": "SenseChat-5-1202",
+      "base_url": "https://api.sensenova.cn/compatible-mode/v2",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {},
+  "sources": [
+    {
+      "title": "商量大语言模型-通用（2026-02-18 存档，原网址 https://www.sensecore.cn/help/docs/model-as-a-service/nova/model/llm/GeneralLLM，现已 404）",
+      "url": "https://web.archive.org/web/20260218161648/https://www.sensecore.cn/help/docs/model-as-a-service/nova/model/llm/GeneralLLM",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Tokens按量后付费（2026-01-14 存档：输入 0.008、输出 0.02 元/千 tokens）",
+      "url": "https://web.archive.org/web/20260114034653/https://www.sensecore.cn/help/docs/model-as-a-service/nova/pricing",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Tokens按量后付费 | 大装置帮助中心（现行价格页已不列该模型）",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/pricing",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "OpenAI 接口兼容模式 | 大装置帮助中心（现行模型列表已不列该模型）",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/overview/compatible-mode",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "发布动态 | 大装置帮助中心（2024-12-30 发布）",
+      "url": "https://www.sensecore.cn/help/docs/model-as-a-service/nova/release",
+      "retrieved_at": "2026-12-24"
+    }
+  ]
+}

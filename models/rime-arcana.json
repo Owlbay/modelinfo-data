@@ -1,0 +1,105 @@
+{
+  "id": "rime-arcana",
+  "object": "model",
+  "created": 1745452800,
+  "owned_by": "rime",
+  "name": "Arcana",
+  "category": "speech",
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 40,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming"
+  ],
+  "info": {
+    "status": "retired",
+    "release_date": "2025-04-24",
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://web.archive.org/web/2025/https://www.rime.ai/blog/introducing-arcana/",
+    "verified_at": "2026-12-24",
+    "lifecycle": {
+      "deprecation_notice_date": "2026-07-29",
+      "shutdown_date": "2026-08-15",
+      "replacement": [
+        "rime-coda"
+      ],
+      "source": "https://docs.rime.ai/docs/migrate-arcana-to-coda"
+    }
+  },
+  "providers": [
+    {
+      "id": "rime",
+      "model": "arcana",
+      "base_url": "https://users.rime.ai",
+      "endpoints": {
+        "audio": "POST /v1/rime-tts"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {},
+  "sources": [
+    {
+      "title": "Introducing Arcana: AI Voices with Vibes（存档，原网址 https://www.rime.ai/blog/introducing-arcana/）",
+      "url": "https://web.archive.org/web/2025/https://www.rime.ai/blog/introducing-arcana/",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Models - Rime Docs（2025 年存档：modelId 为 arcana）",
+      "url": "https://web.archive.org/web/2025/https://docs.rime.ai/api-reference/models",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Streaming MP3 - Rime Docs（2025 年存档：Arcana 接口参数）",
+      "url": "https://web.archive.org/web/2025/https://docs.rime.ai/api-reference/arcana/streaming-mp3",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Remove Arcana model IDs - Rime Docs（2026-08-15 停用）",
+      "url": "https://docs.rime.ai/docs/migrate-arcana-to-coda",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Changelog - Rime Docs（2026-07-29 预告停用）",
+      "url": "https://docs.rime.ai/docs/changelog",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Pricing | Rime（存档 2026-06-12：Arcana $0.04 / 1k characters）",
+      "url": "https://web.archive.org/web/20260612051822/https://rime.ai/pricing",
+      "retrieved_at": "2026-12-24"
+    }
+  ]
+}

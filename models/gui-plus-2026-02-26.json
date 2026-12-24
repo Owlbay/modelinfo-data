@@ -1,0 +1,94 @@
+{
+  "id": "gui-plus-2026-02-26",
+  "object": "model",
+  "created": 1773792000,
+  "owned_by": "alibaba",
+  "name": "GUI-Plus 2026-02-26",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "dashscope",
+      "dashscope-sdk-official",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": 32768
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 1.5,
+      "output": 4.5,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming",
+    "computer_use"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-03-18",
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://docs.bailian.console.aliyun.com/zh/model-studio/gui-plus",
+    "verified_at": "2026-12-24"
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "gui-plus-2026-02-26",
+      "base_url": "https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com",
+      "endpoints": {
+        "chat": "POST /compatible-mode/v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {},
+  "sources": [
+    {
+      "title": "gui-plus | 阿里云百炼（快照版本 gui-plus-2026-02-26 的能力、上下文与价格）",
+      "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/gui-plus",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "界面交互专用模型：GUI Plus | 阿里云百炼（上下文写 262,144，与模型页的 256,000 不一致，故留空）",
+      "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/gui-automation",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "GUI-Plus OpenAI 兼容 API | 千问AI平台",
+      "url": "https://platform.qianwenai.com/docs/api-reference/gui-plus/openai.md",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "模型上架与更新 | 阿里云百炼（2026-03-18 上架）",
+      "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-24"
+    }
+  ]
+}

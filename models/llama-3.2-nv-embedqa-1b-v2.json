@@ -1,0 +1,81 @@
+{
+  "id": "llama-3.2-nv-embedqa-1b-v2",
+  "object": "model",
+  "created": null,
+  "owned_by": "nvidia",
+  "name": "Llama 3.2 NV EmbedQA 1B v2",
+  "category": "embedding",
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 8192,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://build.nvidia.com/nvidia/llama-3_2-nv-embedqa-1b-v2",
+    "verified_at": "2026-12-24",
+    "lifecycle": {
+      "shutdown_date": "2026-05-18",
+      "source": "https://build.nvidia.com/nvidia/llama-3_2-nv-embedqa-1b-v2"
+    }
+  },
+  "providers": [
+    {
+      "id": "nvidia",
+      "model": "nvidia/llama-3.2-nv-embedqa-1b-v2",
+      "base_url": "https://integrate.api.nvidia.com",
+      "endpoints": {
+        "embeddings": "POST /v1/embeddings"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "nvidia/llama-3.2-nv-embedqa-1b-v2"
+  ],
+  "translations": {},
+  "sources": [
+    {
+      "title": "llama-3.2-nv-embedqa-1b-v2 Model by NVIDIA | NVIDIA NIM（弃用公告：2026-05-18 后不再支持）",
+      "url": "https://build.nvidia.com/nvidia/llama-3_2-nv-embedqa-1b-v2",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "llama-3.2-nv-embedqa-1b-v2 模型卡（官方 Markdown 版）",
+      "url": "https://build.nvidia.com/nvidia/llama-3_2-nv-embedqa-1b-v2.md",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Release Notes for NVIDIA NeMo Retriever Embedding NIM（1.13.0：改名为 llama-nemotron-embed-1b-v2）",
+      "url": "https://docs.nvidia.com/nim/nemo-retriever/text-embedding/1.13.0/release-notes.html",
+      "retrieved_at": "2026-12-24"
+    }
+  ]
+}

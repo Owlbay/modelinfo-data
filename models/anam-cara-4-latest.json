@@ -1,0 +1,78 @@
+{
+  "id": "anam-cara-4-latest",
+  "object": "model",
+  "created": null,
+  "owned_by": "anam",
+  "name": "Cara 4 Latest",
+  "category": "video",
+  "api": {
+    "types": [
+      "realtime",
+      "video"
+    ],
+    "sdk": [
+      "@anam-ai/js-sdk",
+      "anam"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "video",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "preview",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://anam.ai/docs/introduction/models",
+    "verified_at": "2026-12-24"
+  },
+  "providers": [
+    {
+      "id": "anam",
+      "model": "cara-4-latest",
+      "base_url": "https://api.anam.ai/v1",
+      "endpoints": {
+        "realtime": "POST /auth/session-token",
+        "video": "POST /avatar-videos"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {},
+  "sources": [
+    {
+      "title": "Choose an Anam Avatar Model | Anam Docs（cara-4-latest：指向最新研究模型，可能变化）",
+      "url": "https://anam.ai/docs/introduction/models",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "create session token | Anam API reference（avatarModel 可选值）",
+      "url": "https://anam.ai/docs/api-reference/sessions/create-session-token",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "create avatar video | Anam API reference（avatarModel 示例）",
+      "url": "https://anam.ai/docs/api-reference/avatar-videos/create-an-avatar-video",
+      "retrieved_at": "2026-12-24"
+    }
+  ]
+}
