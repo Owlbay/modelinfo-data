@@ -9,10 +9,10 @@
   "summary": "控制模型回答随机程度的参数：越低越稳定，越高越发散。",
   "body": [
     "模型写每个词时都有一串候选，各有各的概率。温度低，它几乎总选最有把握的那个；温度高，冷门的词也有机会被选中。",
-    "一般来说，提取信息、写代码适合低温度，想点子、写故事可以高一些；调得太高，会开始语无伦次。有些推理模型不开放这个参数。",
+    "一般来说，写代码适合低温度，想点子、写故事可以高一些；调得太高，会开始语无伦次。不少新模型已经不让调了：Claude、Gemini 的新版接口和 OpenAI 的部分新模型，会报错或直接忽略这个参数。开源模型和部分厂商仍然支持，用之前先查文档。",
     "两个常见误解：温度低不等于更正确，它只会更稳定地给出同一个答案，哪怕答案是错的；温度设为 0，在实际服务里也不保证每次输出完全一样。"
   ],
-  "example": "做数据提取把温度调到 0，别让它自由发挥。",
+  "example": "先查查这个模型还支不支持温度，支持的话调低一点，别让它自由发挥。",
   "related": [
     "gacha",
     "repetition-loop",
@@ -22,6 +22,22 @@
     {
       "title": "Defeating Nondeterminism in LLM Inference",
       "url": "https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/"
+    },
+    {
+      "title": "Thinking configuration - Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/reference/configuration"
+    },
+    {
+      "title": "What's new in Gemini 3.6 Flash and 3.5 Flash-Lite - Gemini API",
+      "url": "https://aistudio.google.com/docs/whats-new-gemini-3.6"
+    },
+    {
+      "title": "Changelog | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/changelog"
+    },
+    {
+      "title": "The Temperature Parameter | DeepSeek API Docs",
+      "url": "https://api-docs.deepseek.com/quick_start/parameter_settings"
     }
   ],
   "updated_at": "2026-12-24",
@@ -31,10 +47,10 @@
       "summary": "A setting for how random a model's output is: lower is steadier, higher is more varied.",
       "body": [
         "For each word, a model has a list of candidates with different probabilities. At a low temperature it nearly always takes the likeliest one; at a high temperature, less likely words get a chance.",
-        "Low settings suit data extraction and code, higher ones suit brainstorming and fiction, and very high ones produce nonsense. Some reasoning models don't let you change it.",
+        "Low settings suit code, higher ones suit brainstorming and fiction, and very high ones produce nonsense. Many newer models no longer let you change it: recent Claude and Gemini APIs and some new OpenAI models reject the setting or silently ignore it. Open models and some vendors still support it, so check the docs first.",
         "Two common myths: a low temperature doesn't make answers more correct, only more consistent, even when they're wrong. And setting it to 0 doesn't guarantee identical output every time on real-world services."
       ],
-      "example": "Set the temperature to 0 for data extraction. We don't want it getting creative."
+      "example": "Check whether this model still accepts a temperature. If it does, turn it down. We don't want it getting creative."
     }
   }
 }

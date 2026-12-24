@@ -11,7 +11,7 @@
   "body": [
     "模型的训练资料大多来自网络，而很多评测题和答案也公开在网上，所以污染常常是无意中发生的，不一定是故意作弊。",
     "它很难清理干净。2023 年的一篇论文发现，把题目改写或翻译一下，就能躲过常见的查重，而练过这些改写题的模型照样能考出虚高的分数。",
-    "应对办法有：使用不公开的题库、不断换新题，或只用模型训练完成之后才出现的题目。"
+    "应对办法有：使用不公开的题库、不断换新题，或只用模型训练完成之后才出现的题目。新闻里说的「数据污染」常是另一个意思：训练数据里混进了虚假或有害的内容，有时是有人故意投放的，也叫「数据投毒」。"
   ],
   "example": "这套题早就在网上传遍了，污染这么严重，分数没参考价值。",
   "related": [
@@ -23,6 +23,10 @@
     {
       "title": "Rethinking Benchmark and Contamination for Language Models with Rephrased Samples",
       "url": "https://arxiv.org/abs/2311.04850"
+    },
+    {
+      "title": "0.01%虚假训练文本可致有害内容增加11.2% 警惕人工智能“数据投毒”",
+      "url": "https://www.news.cn/politics/20250805/052915fcff1e47888f571467459d5ca3/c.html"
     }
   ],
   "updated_at": "2026-12-24",
@@ -33,7 +37,7 @@
       "body": [
         "Models learn largely from the web, and many benchmark questions and answers are posted there too. Contamination is often accidental and doesn't necessarily mean anyone cheated.",
         "It's hard to clean up. A 2023 paper showed that rewording or translating test questions gets them past common duplicate checks, and that a model trained on those variants still earns inflated scores.",
-        "Countermeasures include private question sets, regularly refreshed ones, and questions written only after the model was trained."
+        "Countermeasures include private question sets, regularly refreshed ones, and questions written only after the model was trained. In Chinese news, \"data contamination\" often means something else: false or harmful content getting into training data, sometimes planted on purpose, which is also called data poisoning."
       ],
       "example": "That test set has been all over the web for ages. With that much contamination the score means nothing."
     }

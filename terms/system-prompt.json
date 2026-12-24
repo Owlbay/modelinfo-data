@@ -3,13 +3,12 @@
   "term": "系统提示词",
   "aliases": [
     "系统提示",
-    "人设",
     "system prompt"
   ],
   "category": "prompting",
   "summary": "开发者预先写给模型的说明，规定它的身份、语气和规矩，用户通常看不到。",
   "body": [
-    "每次对话开始前，它就放在最前面，例如「你是某公司的客服，只回答售后问题」。同一个模型在不同产品里性格不同，系统提示词往往是原因之一。",
+    "它通常放在对话最前面，例如「你是某公司的客服，只回答售后问题」。同一个模型在不同产品里性格不同，系统提示词往往是原因之一。其中规定身份和语气的部分，常被叫作「人设」。",
     "它对模型的影响通常比用户的话更大，但并不是牢不可破的锁：用户可能套出内容，也可能绕过其中的规则。所以密码、密钥这类东西不能写进去。",
     "普通用户在一些产品里填写的「自定义指令」，作用与它相似。"
   ],
@@ -27,7 +26,7 @@
       "term": "System prompt",
       "summary": "Instructions a developer gives the model up front to set its role, tone and rules. Users usually don't see it.",
       "body": [
-        "It sits at the start of every conversation, for example: \"You are a support agent for this company. Only answer after-sales questions.\" It's one reason the same model can feel so different from one product to another.",
+        "It usually sits at the start of a conversation, for example: \"You are a support agent for this company. Only answer after-sales questions.\" It's one reason the same model can feel so different from one product to another.",
         "Models generally give it more weight than user messages, but it isn't a lock. People may get the model to reveal it or work around its rules, so never put passwords or keys in it.",
         "The custom instructions you can set in some chat apps do a similar job."
       ],

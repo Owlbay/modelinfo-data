@@ -10,8 +10,8 @@
   "category": "evaluation",
   "summary": "让用户盲选两个匿名模型的回答哪个更好，再按大量投票给模型排名。",
   "body": [
-    "做法是：你提一个问题，两个不显示名字的模型同时回答，你选出更喜欢的一个，然后才揭晓身份。最有名的是 Chatbot Arena，它的论文发表于 2024 年。",
-    "优点是题目来自真实用户，不容易提前背题。局限是它测的是「更讨人喜欢」，排版漂亮、语气讨好的回答可能占便宜，不等于更正确。",
+    "做法是：你提一个问题，两个不显示名字的模型同时回答，你选出更喜欢的一个，然后才揭晓身份。最有名的是 Chatbot Arena，后来改名 LMArena，2026 年 1 月起就叫 Arena；介绍它的论文发表于 2024 年。",
+    "优点是题目来自真实用户，不容易提前背题，但拿到大量对战数据的厂商仍可能针对它优化。局限是它测的是「更讨人喜欢」，排版漂亮、语气讨好的回答可能占便宜，不等于更正确。",
     "2025 年有研究指出，部分厂商能私下测试多个版本，只公开最好的成绩，会让排名失真。榜单值得看，但别当成唯一标准。"
   ],
   "example": "竞技场上排名很高，但那是人的偏好，不代表它写代码也强。",
@@ -28,6 +28,10 @@
     {
       "title": "The Leaderboard Illusion",
       "url": "https://arxiv.org/abs/2504.20879"
+    },
+    {
+      "title": "LMArena is now Arena",
+      "url": "https://arena.ai/blog/lmarena-is-now-arena"
     }
   ],
   "updated_at": "2026-12-24",
@@ -36,8 +40,8 @@
       "term": "Arena",
       "summary": "A ranking built from blind votes: people compare answers from two anonymous models and pick the better one.",
       "body": [
-        "You ask a question, two unnamed models answer, you choose the one you prefer, and only then are the names revealed. The best-known example is Chatbot Arena, described in a 2024 paper.",
-        "Because the questions come from real users, they're hard to memorize in advance. But the votes measure preference, so nicely formatted or flattering answers can win without being more correct.",
+        "You ask a question, two unnamed models answer, you choose the one you prefer, and only then are the names revealed. The best-known example is Chatbot Arena, described in a 2024 paper, later renamed LMArena and, since January 2026, simply Arena.",
+        "Because the questions come from real users, they're hard to memorize in advance, though labs with lots of arena data can still tune for it. The votes measure preference, so nicely formatted or flattering answers can win without being more correct.",
         "A 2025 study reported that some providers could privately test several variants and publish only the best result, which skews the ranking. It's a useful signal, just not the only one."
       ],
       "example": "It ranks high in the arena, but that's human preference. It doesn't mean it can code."

@@ -8,10 +8,10 @@
     "tokens per second"
   ],
   "category": "access",
-  "summary": "模型开始回答后每秒能写出多少词元，数字越大写得越快。",
+  "summary": "模型每秒能写出多少词元，数字越大写得越快。",
   "body": [
     "单位常写作 TPS 或 tokens/s。同一个模型在不同服务商那里速度可能差很多，因为硬件、优化和当时的负载都不一样。",
-    "看数据要分清口径：一种是单个用户感受到的速度，另一种是整套系统同时服务所有人的总吞吐。后者大得多，不能拿来和前者比较。",
+    "看数据要分清口径：一种是单个用户感受到的速度，另一种是整套系统同时服务所有人的总吞吐，并发高时后者大得多，两者不能比较。算单个用户的速度时，有的从第一个字出来后开始算，有的把等待首字的时间也算进去；推理模型还要看思考词元算不算在内。",
     "还要留意，不同模型切分词元的方式不同，每秒词元数相同，实际写出的字数也可能不同。速度快也不代表答得好。"
   ],
   "example": "这家吐字速度快得离谱，一篇长文几秒就写完了。",
@@ -24,16 +24,20 @@
     {
       "title": "Metrics | NVIDIA NIM Benchmarking Documentation",
       "url": "https://docs.nvidia.com/nim/benchmarking/llm/metrics"
+    },
+    {
+      "title": "Language Model API Performance Benchmarking | Artificial Analysis",
+      "url": "https://artificialanalysis.ai/methodology/performance-benchmarking"
     }
   ],
   "updated_at": "2026-12-24",
   "translations": {
     "en": {
       "term": "Output speed (TPS)",
-      "summary": "How many tokens per second a model produces once it starts answering. Higher means faster.",
+      "summary": "How many tokens per second a model produces. Higher means faster.",
       "body": [
         "You'll see it written as TPS or tokens/s. The same model can run at very different speeds on different providers, depending on hardware, optimization and current load.",
-        "Check what's being measured. One figure is the speed a single user sees; another is the total throughput of a system serving everyone at once. The second is far larger, and the two can't be compared.",
+        "Check what's being measured. The speed one user sees and the total throughput of a system serving everyone at once can't be compared; under heavy load the second is far larger. Even for one user, some figures start at the first token and others include the wait before it. With reasoning models, ask whether thinking tokens count.",
         "Models also split text into tokens differently, so equal TPS doesn't always mean equal words per second. And fast says nothing about good."
       ],
       "example": "This provider's output speed is ridiculous. A long article in a few seconds."
