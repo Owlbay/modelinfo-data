@@ -1,0 +1,43 @@
+{
+  "id": "abliterated",
+  "term": "去审查版",
+  "aliases": [
+    "消融版",
+    "无审查版",
+    "abliterated",
+    "abliteration"
+  ],
+  "category": "training",
+  "summary": "直接改动模型参数，去掉「拒绝回答」倾向后的版本。",
+  "body": [
+    "模型在训练中学会了拒绝一部分请求。有人发现，这种拒绝在模型内部有迹可循，改动相应的参数就能把它削弱，不需要重新训练。这样处理过的开放权重模型，名字里常带 abliterated。",
+    "它和越狱不同：越狱是用话术绕过限制，模型本身没变；这里是模型被改过了。",
+    "代价是它可能变笨，也失去了安全防护，会照答有害或错误的内容。使用者要自己承担后果，拿去对外提供服务，还可能违反许可证或当地法规。"
+  ],
+  "example": "这个是去审查版，什么都敢答，但答得对不对得自己核。",
+  "related": [
+    "jailbreak",
+    "open-weights",
+    "alignment",
+    "fine-tuning"
+  ],
+  "sources": [
+    {
+      "title": "Uncensor any LLM with abliteration",
+      "url": "https://huggingface.co/blog/mlabonne/abliteration"
+    }
+  ],
+  "updated_at": "2026-12-24",
+  "translations": {
+    "en": {
+      "term": "Abliterated model",
+      "summary": "A model whose parameters have been edited to remove its tendency to refuse requests.",
+      "body": [
+        "Models learn to refuse some requests during training. People found that refusal leaves a recognizable trace inside the model, and that editing the matching parameters weakens it without retraining. Open-weights models treated this way often have \"abliterated\" in their names.",
+        "It differs from a jailbreak, which talks its way around the limits of an unchanged model. Here the model itself has been altered.",
+        "The cost is that it may get worse at other things, and its safety behavior is gone, so it will answer with harmful or wrong material. Users carry the consequences, and offering it to the public may break a license or local law."
+      ],
+      "example": "It's an abliterated version. It'll answer anything, but check whether it's right."
+    }
+  }
+}

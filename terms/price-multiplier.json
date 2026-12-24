@@ -1,0 +1,37 @@
+{
+  "id": "price-multiplier",
+  "term": "倍率",
+  "aliases": [
+    "系数",
+    "计费倍率",
+    "price multiplier"
+  ],
+  "category": "access",
+  "summary": "中转站的计价系数：用模型的标准价乘以它来扣费，数字越小越便宜。",
+  "body": [
+    "比如倍率 0.5，大意是按标准价的一半扣费。不同模型、不同渠道的倍率可以不一样，所以价目表上常是一长串小数。",
+    "倍率低不等于总价低。还要看它以哪个价格为基准、充值时怎么换算、缓存是否打折，以及词元数有没有多算。低得离谱时，要想想货源从哪里来，是不是掺了水。",
+    "有些编程工具里也写「某模型 3 倍」，意思是用它会按三倍消耗套餐额度，和中转站的折扣不是一回事。"
+  ],
+  "example": "这家倍率是低，可缓存不打折，算下来没便宜多少。",
+  "related": [
+    "relay",
+    "model-swapping",
+    "cache-hit",
+    "token"
+  ],
+  "sources": [],
+  "updated_at": "2026-12-24",
+  "translations": {
+    "en": {
+      "term": "Price multiplier",
+      "summary": "A relay's pricing factor: the standard model price times this number. Lower means cheaper.",
+      "body": [
+        "A multiplier of 0.5 roughly means you're charged half the standard price. It can vary by model and supply channel, so price lists are often long columns of decimals.",
+        "A low multiplier doesn't mean a low bill. Check which price it's based on, how top-ups convert, whether cached input is discounted and whether tokens are over-counted. If it's absurdly low, ask where the supply comes from and whether you're getting the real model.",
+        "Some coding tools also show a figure like \"3x\" next to a model. That means it uses up your plan's allowance three times as fast, which is a different thing."
+      ],
+      "example": "The multiplier is low, but there's no cache discount, so it's hardly cheaper."
+    }
+  }
+}

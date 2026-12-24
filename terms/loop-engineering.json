@@ -1,0 +1,47 @@
+{
+  "id": "loop-engineering",
+  "term": "Loop Engineering",
+  "aliases": [
+    "循环工程",
+    "Ralph Loop",
+    "Ralph",
+    "loop engineering"
+  ],
+  "category": "agent",
+  "summary": "不再逐句指挥，而是设计一个循环，让智能体自己反复做、自己检查。",
+  "body": [
+    "人要想清楚的是：任务从哪里来、怎样算做完、怎么检查、什么时候停。循环搭好后，智能体做一轮、检查一轮，没达标就继续。",
+    "它的一个朴素版本叫 Ralph Loop，由 Geoffrey Huntley 在 2025 年 7 月的文章里提出，名字取自《辛普森一家》的角色：用最简单的循环，把同一份说明一遍遍交给智能体。",
+    "它不保证质量。检查标准定得不好，就会反复烧词元，甚至朝错误的方向越跑越远。一定要设好次数或费用上限。"
+  ],
+  "example": "别一句句催了，写个循环让它跑到测试全过为止。",
+  "related": [
+    "agent",
+    "harness",
+    "reward-hacking",
+    "tokenmaxxing"
+  ],
+  "sources": [
+    {
+      "title": "What Is Loop Engineering? | IBM",
+      "url": "https://www.ibm.com/think/topics/loop-engineering"
+    },
+    {
+      "title": "Ralph Wiggum as a \"software engineer\"",
+      "url": "https://ghuntley.com/ralph/"
+    }
+  ],
+  "updated_at": "2026-12-24",
+  "translations": {
+    "en": {
+      "term": "Loop engineering",
+      "summary": "Designing a loop in which an agent works, checks and repeats, instead of prompting it step by step.",
+      "body": [
+        "The human decides where tasks come from, what counts as done, how to check it and when to stop. After that the agent does a round, checks it, and goes again if it falls short.",
+        "A bare-bones version is the Ralph loop, described by Geoffrey Huntley in July 2025 and named after a character in The Simpsons: the simplest possible loop, handing the agent the same instructions over and over.",
+        "It doesn't guarantee quality. With a poor check, the loop just burns tokens or runs further in the wrong direction, so always cap the rounds or the cost."
+      ],
+      "example": "Stop nudging it. Write a loop and let it run until the tests pass."
+    }
+  }
+}
