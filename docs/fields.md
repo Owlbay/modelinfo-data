@@ -36,7 +36,7 @@
 | `price_details` | PriceDetail[] | **可省略**。结构化详细价格，见 [PriceDetail](#pricedetail)；没有时省略，不写空数组亦可。`prices` 为 `[]` 时仍可使用 |
 | `features` | string[] | 文档明确支持的功能，取值见下表；没有时 `[]` |
 | `info.status` | string | `preview` 预览 · `active` 可用 · `deprecated` 已弃用：已宣布下线但仍可调用（厂商自家接口已停、但 Amazon Bedrock、Microsoft Foundry 等官方云仍可调用的也算）；没有下线公告、但官方现行模型列表和价格页都已不列；或只对新用户停用、老用户仍可调用 · `retired` 已下线：官方写明已停用，或官方接口明确返回已下线（官方云上也已停用） |
-| `info.release_date` | string \| null | 发布日期 `YYYY-MM-DD`，只用官方明确写出的日期；只有月份时写 `null` |
+| `info.release_date` | string \| null | 发布日期 `YYYY-MM-DD`，取模型首次公开发布日（含公开预览、开放权重；只向获批客户开放的不算），只用官方明确写出的日期；只有月份时写 `null` |
 | `info.knowledge_cutoff` | string \| null | 训练数据截止，按官方写法（如 `2026-06`） |
 | `info.description` | string \| null | 模型简介，照录模型详情页的完整描述（多为英文），不缩写、不改写、不翻译 |
 | `info.docs` | string \| null | 模型详情页网址：厂商官网专门介绍该模型的页面；没有专属页时用官网的模型列表或系列页。必须与 `sources` 第一条的 `url` 相同 |
