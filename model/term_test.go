@@ -207,7 +207,7 @@ func TestLoadTerms(t *testing.T) {
 		{"被引用的词条有误时只报它自己", map[string][]byte{
 			"distillation.json": canonicalTerm(t),
 			"fine-tuning.json":  bytes.Replace(fineTuning, []byte(`"training"`), []byte(`"misc"`), 1),
-		}, []string{"terms/fine-tuning.json:8: category：只能是 behavior、training、evaluation、prompting、agent、access"}},
+		}, []string{"terms/fine-tuning.json:8: category：只能是 behavior、training、evaluation、prompting、agent、access、industry"}},
 		{"文件名与 id 不同", map[string][]byte{"other.json": canonicalTerm(t)},
 			[]string{"terms/other.json:2: id：文件名应为 distillation.json（与 id 一致）"}},
 	} {
