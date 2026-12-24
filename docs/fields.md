@@ -63,6 +63,15 @@
 | `price_details[].service_tier` | `standard` · `batch` · `priority` · `flex` · `fast` · `ultrafast` · `realtime` · `scale` |
 | `price_details[].billing_granularity` | `token` · `character` · `byte` · `second` · `minute` · `request` · `image` · `page` |
 
+### 视频模型的音频输出
+
+`modalities.output` 含 `video` 时，只有官方文档写明模型会**生成**声音（对白、音效、环境声、配乐，或配音译制的新语音），才同时写 `audio`；声音可以开关，或只在部分规格提供，也写。以下情况不写：
+
+- 只保留、复制或去除原视频的声音，如放大、换人、动作迁移。
+- 只把调用方提供的音频合进视频，如对口型、音频驱动的数字人。
+- 声音由单独的语音合成产生，模型只负责画面，如先合成讲稿语音、再驱动数字人。
+- 官方文档没有说明有无声音，或只写了可用音频作参考。
+
 ### Category
 
 `category` 说明模型的主要用途。本仓库的模型都要写，只能取下表之一（表中顺序即展示顺序），并满足对应的模态要求（按模型级 `modalities` 检查，错误定位到 `category`）。
