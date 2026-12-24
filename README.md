@@ -3,7 +3,7 @@
 [![check](https://github.com/Owlbay/modelinfo-data/actions/workflows/check.yml/badge.svg)](https://github.com/Owlbay/modelinfo-data/actions/workflows/check.yml)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
 
-[modelinfo.dev](https://modelinfo.dev) 的模型数据：模型规格、价格与供应商，每个数值都来自模型厂商的官方页面。
+[modelinfo.dev](https://modelinfo.dev) 的模型数据：模型规格、价格与供应商，每个数值都来自模型厂商的官方页面；另有一份大模型圈黑话与术语的词条。
 
 本仓库是**唯一数据来源**：合并到 `main` 的改动会在几秒内自动同步到 modelinfo.dev 与 `https://modelinfo.dev/v1/models`。欢迎提 PR 补充新模型、更新价格或修正错误，规则见 [CONTRIBUTING.md](CONTRIBUTING.md)；发现错误但不方便改，请[提 Issue](https://github.com/Owlbay/modelinfo-data/issues/new/choose)。
 
@@ -17,6 +17,7 @@
 | `vendors/` | 模型厂商（模型的 `owned_by`） |
 | `providers/` | API 供应商（模型的 `providers[].id`） |
 | `plans/` | 套餐产品（Token Plan、Coding Plan、会员、加量包），每个产品一个 JSON 文件，档位在文件内 |
+| `terms/` | 知识速览的词条（圈内黑话与术语），每条一个 JSON 文件，中英文都有 |
 | `docs/fields.md` | 全部字段的含义与取值 |
 | `docs/plan-quota.md` | 套餐实测与推算的公开方法（算法、测试方法、发布门槛） |
 | `schema/` | 编辑器用的 JSON Schema |
@@ -62,7 +63,7 @@ go run ./cmd/check --fix   # 改写为标准格式并校验全部数据（需要
 
 ## 编辑器支持
 
-仓库自带 [`.vscode/settings.json`](.vscode/settings.json)，用 VS Code 打开本仓库即可在 `models/`、`vendors/`、`providers/`、`plans/` 下的文件中获得字段补全、取值下拉与悬停说明，写错时会出现波浪线。
+仓库自带 [`.vscode/settings.json`](.vscode/settings.json)，用 VS Code 打开本仓库即可在 `models/`、`vendors/`、`providers/`、`plans/`、`terms/` 下的文件中获得字段补全、取值下拉与悬停说明，写错时会出现波浪线。
 
 其他编辑器或想手动配置时，把下面的映射加到用户设置（JetBrains 系列在 *Settings → Languages & Frameworks → Schemas and DTDs → JSON Schema Mappings* 中添加同样的映射）：
 
@@ -72,7 +73,8 @@ go run ./cmd/check --fix   # 改写为标准格式并校验全部数据（需要
     { "fileMatch": ["/models/*.json"], "url": "./schema/model.schema.json" },
     { "fileMatch": ["/vendors/*.json"], "url": "./schema/vendor.schema.json" },
     { "fileMatch": ["/providers/*.json"], "url": "./schema/provider.schema.json" },
-    { "fileMatch": ["/plans/*.json"], "url": "./schema/plan.schema.json" }
+    { "fileMatch": ["/plans/*.json"], "url": "./schema/plan.schema.json" },
+    { "fileMatch": ["/terms/*.json"], "url": "./schema/term.schema.json" }
   ]
 }
 ```

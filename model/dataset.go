@@ -51,7 +51,7 @@ type File struct {
 	Node jsonx.Node
 }
 
-// ModelFile、VendorFile、ProviderFile、PlanFile 是通过校验的文件及其解析结果。
+// ModelFile、VendorFile、ProviderFile、PlanFile、TermFile 是通过校验的文件及其解析结果。
 type (
 	ModelFile struct {
 		File
@@ -69,6 +69,10 @@ type (
 		File
 		Plan Plan
 	}
+	TermFile struct {
+		File
+		Term Term
+	}
 )
 
 // Dataset 是整个数据目录中通过校验的数据（按文件名排序）与引用目录。
@@ -77,15 +81,16 @@ type Dataset struct {
 	Providers []ProviderFile
 	Models    []ModelFile
 	Plans     []PlanFile // 没有 plans/ 目录时为空
+	Terms     []TermFile // 没有 terms/ 目录时为空
 	Registry  *Registry
 }
 
-// LoadDir 读取并校验数据目录 dir（含 vendors/、providers/、models/，可选 plans/），见 Load。
+// LoadDir 读取并校验数据目录 dir（含 vendors/、providers/、models/，可选 plans/、terms/），见 Load。
 func LoadDir(dir string) (*Dataset, Issues) { return Load(os.DirFS(dir)) }
 
 // Load 读取并校验数据目录中的全部文件：JSON 语法、结构与字段顺序、取值规则、文件名等于 id、
-// 引用的厂商与供应商存在、模型 ID 与别名不冲突、文件为标准格式（Format 的输出）。
-// plans/ 目录可以不存在。返回通过校验的数据与全部问题；没有问题时 Issues 为 nil。
+// 引用的厂商、供应商与词条存在、模型 ID 与别名不冲突、文件为标准格式（Format 的输出）。
+// plans/、terms/ 目录可以不存在。返回通过校验的数据与全部问题；没有问题时 Issues 为 nil。
 func Load(fsys fs.FS) (*Dataset, Issues) {
 	ds := &Dataset{Registry: &Registry{Vendors: map[string]bool{}, Providers: map[string]bool{}}}
 	var issues Issues
@@ -144,6 +149,7 @@ func Load(fsys fs.FS) (*Dataset, Issues) {
 	}
 	issues = append(issues, checkSiteHosts(ds)...)
 	issues = append(issues, checkPlans(ds)...)
+	issues = append(issues, checkTerms(ds, files[KindTerm])...)
 	slices.SortStableFunc(issues, func(a, b Issue) int {
 		if c := strings.Compare(a.File, b.File); c != 0 {
 			return c
@@ -176,6 +182,10 @@ func checkFile(ds *Dataset, k Kind, f *File, report func(File, error)) {
 		var pl Plan
 		pl, f.Node, err = CheckPlan(f.Raw, ds.Registry)
 		id, add = pl.ID, func() { ds.Plans = append(ds.Plans, PlanFile{*f, pl}) }
+	case KindTerm:
+		var t Term
+		t, f.Node, err = CheckTerm(f.Raw)
+		id, add = t.ID, func() { ds.Terms = append(ds.Terms, TermFile{*f, t}) }
 	default:
 		var m Model
 		m, f.Node, err = CheckModel(f.Raw, ds.Registry)
@@ -383,6 +393,25 @@ func checkPlans(ds *Dataset) Issues {
 					issue(pf.File, at, "题库 %s 下模型 %s 的用量（input %d、cache_read %d、output %d）与 %s 的 %s（input %d、cache_read %d、output %d）不同：同一题库、同一模型的基准用量相同",
 						m.Suite, u.Model, u.Input, u.CacheRead, u.Output, first.file, first.at, first.u.Input, first.u.CacheRead, first.u.Output)
 				}
+			}
+		}
+	}
+	return out
+}
+
+// checkTerms 检查词条的跨文件规则：related 指向的词条存在。
+// 按文件名（files 是全部词条文件）判断是否存在，避免一个词条有误时引用它的词条连带报错（该文件自身仍会报错）。
+func checkTerms(ds *Dataset, files []File) Issues {
+	ids := map[string]bool{}
+	for _, f := range files {
+		ids[strings.TrimSuffix(path.Base(f.Path), ".json")] = true
+	}
+	var out Issues
+	for _, tf := range ds.Terms {
+		for i, id := range tf.Term.Related {
+			if !ids[id] {
+				at := fmt.Sprintf("related[%d]", i)
+				out = append(out, Issue{File: tf.Path, Line: jsonx.Locate(tf.Raw, at), Path: at, Msg: fmt.Sprintf("词条 %s 不存在", id)})
 			}
 		}
 	}

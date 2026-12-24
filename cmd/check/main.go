@@ -29,8 +29,8 @@ func main() {
 const usage = `用法：go run ./cmd/check [--fix] [--dir 数据目录] [文件...]
       go run ./cmd/check --stale [--today YYYY-MM-DD] [--days N] [--dir 数据目录] [文件...]
 
-校验 vendors/、providers/、models/、plans/ 下的全部 JSON：语法、字段与顺序、取值规则、
-文件名等于 id、引用的厂商、供应商与模型存在、ID 与别名不冲突、标准格式，
+校验 vendors/、providers/、models/、plans/、terms/ 下的全部 JSON：语法、字段与顺序、取值规则、
+文件名等于 id、引用的厂商、供应商、模型与词条存在、ID 与别名不冲突、标准格式，
 以及套餐里推算值与实测的复算一致（--fix 会重算）。
 
 --stale 不做校验，只报告随日期变化的待处理项（每项一行「文件:行: 字段：原因」，写到标准输出）：
@@ -49,7 +49,7 @@ func run(args []string, stdout, stderr io.Writer, getenv func(string) string) in
 		fs.PrintDefaults()
 	}
 	fix := fs.Bool("fix", false, "先把文件改写为标准格式（套餐另重算推算值）再校验")
-	dir := fs.String("dir", ".", "数据目录（含 vendors/、providers/、models/，可含 plans/）")
+	dir := fs.String("dir", ".", "数据目录（含 vendors/、providers/、models/，可含 plans/、terms/）")
 	stale := fs.Bool("stale", false, "报告随日期变化的待处理项（过期提醒、模型停用日期已过），不是校验")
 	today := fs.String("today", "", "与 --stale 同用：以哪一天为今天，格式 YYYY-MM-DD（默认北京时间的今天）")
 	days := fs.Int("days", model.PlanStaleDays, "与 --stale 同用：目录层核对与实测超过多少天算待处理")
@@ -103,7 +103,7 @@ func run(args []string, stdout, stderr io.Writer, getenv func(string) string) in
 	if len(only) > 0 {
 		issues = slices.DeleteFunc(issues, func(i model.Issue) bool { return !only[i.File] })
 	}
-	counts := fmt.Sprintf("%d 个模型、%d 个厂商、%d 个供应商、%d 个套餐", len(ds.Models), len(ds.Vendors), len(ds.Providers), len(ds.Plans))
+	counts := fmt.Sprintf("%d 个模型、%d 个厂商、%d 个供应商、%d 个套餐、%d 条词条", len(ds.Models), len(ds.Vendors), len(ds.Providers), len(ds.Plans), len(ds.Terms))
 	if len(issues) == 0 {
 		fmt.Fprintf(stdout, "校验通过：%s。\n", counts)
 		return 0

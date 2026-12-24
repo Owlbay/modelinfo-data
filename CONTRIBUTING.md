@@ -2,12 +2,12 @@
 
 感谢你帮忙维护 ModelInfo 的数据！本仓库是 [modelinfo.dev](https://modelinfo.dev) 与 `https://modelinfo.dev/v1/models` 的**唯一数据来源**：PR 合并到 `main` 后会自动导入线上。
 
-> **English summary** — This repo is the single source of truth for modelinfo.dev. One JSON file per model in `models/`, vendors in `vendors/`, API providers in `providers/`. Every value must be found on an **official vendor/provider page** listed in `sources`; third-party aggregators (OpenRouter, models.dev, Artificial Analysis, Wikipedia, …), code hosting (GitHub) and social media don't count. The first source must be the vendor's own model detail page and equal `info.docs`; `info.description` quotes that page's full description. If the official page doesn't say, write `null` (or `[]`) — never guess, never fill in 0. Prices are listed in every currency the vendor officially publishes, primary currency first, never converted. Plans (Token Plan, Coding Plan, subscriptions) live in `plans/`, one file per product, under the same official-source rule; third-party comparison tables are leads only. The `measurements[]` section is exported by the maintainers from an internal evaluation ledger and must not be hand-edited (open an issue if a measurement looks wrong); `estimates[]` is generated from it by `go run ./cmd/check --fix`. Before opening a PR run `go run ./cmd/check --fix` (Go 1.23+) and keep one kind of change per PR. Field reference: [docs/fields.md](docs/fields.md). Issues and PRs in English are welcome.
+> **English summary** — This repo is the single source of truth for modelinfo.dev. One JSON file per model in `models/`, vendors in `vendors/`, API providers in `providers/`. Every value must be found on an **official vendor/provider page** listed in `sources`; third-party aggregators (OpenRouter, models.dev, Artificial Analysis, Wikipedia, …), code hosting (GitHub) and social media don't count. The first source must be the vendor's own model detail page and equal `info.docs`; `info.description` quotes that page's full description. If the official page doesn't say, write `null` (or `[]`) — never guess, never fill in 0. Prices are listed in every currency the vendor officially publishes, primary currency first, never converted. Plans (Token Plan, Coding Plan, subscriptions) live in `plans/`, one file per product, under the same official-source rule; third-party comparison tables are leads only. The `measurements[]` section is exported by the maintainers from an internal evaluation ledger and must not be hand-edited (open an issue if a measurement looks wrong); `estimates[]` is generated from it by `go run ./cmd/check --fix`. Glossary terms (LLM slang and jargon) live in `terms/`, one file per term, in both Chinese and English; `sources` may be empty there, but is required whenever the text says who coined a term, cites a paper or gives an official definition. Before opening a PR run `go run ./cmd/check --fix` (Go 1.23+) and keep one kind of change per PR. Field reference: [docs/fields.md](docs/fields.md). Issues and PRs in English are welcome.
 
 ## 目录
 
 - [基本原则](#基本原则)
-- [常见改动](#常见改动)：新增模型 · 更新价格 · 标记弃用或下线 · 新增厂商或供应商 · 新增或更新套餐
+- [常见改动](#常见改动)：新增模型 · 更新价格 · 标记弃用或下线 · 新增厂商或供应商 · 新增或更新套餐 · 新增或修改词条
 - [来源规则](#来源规则)
 - [数据约定](#数据约定)
 - [提交前检查](#提交前检查)
@@ -19,6 +19,7 @@
 
 1. **每个数值都能在 `sources` 列出的官方页面找到。** 来源必须是模型厂商或供应商的官方页面，第三方聚合站不算。
    - **例外（套餐）**：`plans/` 里的 `measurements[]`（团队实测）由维护团队从内部评测库导出，依据是公开的方法文档 [docs/plan-quota.md](docs/plan-quota.md)，数值在官方页面上找不到；它是导出件，不接受手改，实测有误请开 issue。`estimates[]`（按额度比例推算）由维护团队建项、`go run ./cmd/check --fix` 生成；你改了档位 `quota` 后 `--fix` 重算出的 `factor` 与各行可以随 PR 提交，但不新增、不删除推算项。套餐的其余部分（目录层）完全遵守本条。
+   - **例外（词条）**：`terms/` 里的黑话是约定俗成的说法，没有官方页面，`sources` 可以为 `[]`；但写到「谁提出、哪篇论文、官方怎么定义」时必须列来源。
 2. **未知写 `null` 或 `[]`，不推算、不填 0。** 不从模型名、相近模型、SDK 用法推断数值；官方只给计算规则时写 `null`。
 3. **价格只列官方币种，不换算汇率。** 有 USD 时 USD 在前，其余主币种在前；分时段、阶梯价只记标准价（取最低一档）。结构化分档、分模态、会话状态、Batch/Priority/Flex 等细节写入可省略的 `price_details`（见 [docs/fields.md](docs/fields.md#pricedetail)）；本格式合并、发版并且应用升级之前，不要在数据文件中使用新字段。
 4. **一个 PR 一类改动。** 例如「新增 3 个 Mistral 模型」或「按 OpenAI 价格页更新 5 个模型价格」，不要把新增、调价、改格式混在一起。
@@ -83,7 +84,31 @@
 2. **运行 `go run ./cmd/check --fix`**：格式化并重算推算；再用 `go run ./cmd/check plans/<产品 id>.json` 只看这个文件的问题。
 3. **一个 PR 一类改动**，描述里列出核对过的官方页面。
 
+### 新增或修改词条
+
+词条是大模型圈的黑话与术语，显示在 modelinfo.dev 的「知识速览」页。一条一个文件：`terms/<id>.json`，字段与长度上限见 [docs/fields.md](docs/fields.md#词条-termsidjson)。
+
+1. 先搜一遍有没有收录：`grep -rl "<词>" terms/`。只是另一种叫法时，加进已有词条的 `aliases`，不另建文件。
+2. 新建 `terms/<id>.json`，**文件名与 `id` 一致**。`id` 用英文义（如 `distillation`），只用小写字母、数字与 `-`；合并后不再改，分享链接用它。
+3. 按下面的写法要求写中文，再写 `translations.en`。中英文都必填；英文按英文读者的习惯写，不逐字翻译。
+4. `related` 只写已有词条的 `id`（可以是同一个 PR 里新增的）；没有写 `[]`。
+5. `updated_at` 写今天。修改已有词条的内容时也要更新它。
+6. 运行 `go run ./cmd/check --fix`；再用 `go run ./cmd/check terms/<id>.json` 只看这个文件的问题。
+
+写法要求：
+
+- 先说人话，再补原理；读者没有技术背景也能看懂 `summary`。
+- 一个词有「本义」和「圈内用法」时，两个都写清楚（如「蒸馏」「开源」）。
+- 灰色话题（越狱、逆向、号池、拼车、中转站）只解释含义与风险，不写做法，不列站点。
+- 不点名贬损具体厂商或模型；「降智」这类没有定论的说法，写明是用户感受还是已证实的事实。
+- 不写会过期的数值（价格、榜单名次、上下文长度）。
+- `body` 是纯文本，不用 Markdown 与 HTML；要分段就在数组里多写一项。
+
+来源：没有可查证的事实时写 `[]`。写到谁提出、哪篇论文、官方怎么定义时，打开原页面核实后列进 `sources`（`{title, url}`，`https://` 网址）；核实不了就不写这句话。
+
 ## 来源规则
+
+本节针对模型、厂商、供应商与套餐；词条的来源见[新增或修改词条](#新增或修改词条)。
 
 **算作官方来源：** 模型厂商或供应商的官方文档、模型页、价格页、更新日志、官方公告与博客、上述页面在 web.archive.org 的存档。厂商官方 Hugging Face 组织下的模型卡只在官网没有写明时使用。
 
@@ -115,7 +140,7 @@ go run ./cmd/check         # 只校验，不改文件（CI 跑的就是这个）
 go test ./...              # 修改了 Go 代码或 schema 时
 ```
 
-`check` 会检查：JSON 语法、缺少或多余的字段、字段顺序、取值（枚举、日期格式、正整数、价格非负……）、`created` 与发布日期一致、文件名等于 `id`、引用的厂商和供应商存在、模型 ID 与别名不冲突、来源是官方页面、第一条来源与 `info.docs` 相同、文件为标准格式。错误会指出文件、行号与字段，例如：
+`check` 会检查：JSON 语法、缺少或多余的字段、字段顺序、取值（枚举、日期格式、正整数、价格非负……）、`created` 与发布日期一致、文件名等于 `id`、引用的厂商、供应商和词条存在、模型 ID 与别名不冲突、来源是官方页面、第一条来源与 `info.docs` 相同、文件为标准格式。错误会指出文件、行号与字段，例如：
 
 ```
 models/grok-3.json:5: owned_by：厂商 x-ai 不存在
@@ -168,6 +193,7 @@ go run ./cmd/check --stale
 - [ ] 套餐：活动价都有 `condition` 或截止日 `until`。
 - [ ] 套餐：模型清单的每一项都有 `evidence` 与 `source`（`measured` 除外）。
 - [ ] 套餐：没有手改 `measurements[]`（实测是从内部评测库导出的，不接受手改）；改了额度或扣费表的 PR，已在说明里写明，由维护者处理该产品的实测与推算。
+- [ ] 词条：符合[写法要求](#新增或修改词条)，中英文意思一致；写到出处、论文、官方定义的都有来源，链接能打开。
 - [ ] CI 通过（`go run ./cmd/check`）。
 - [ ] 一个 PR 只包含一类改动，标题说明改了什么，例如 `数据：收录 Mistral Medium 4` 或 `data: update GPT-5 prices`。
 
@@ -181,7 +207,7 @@ go run ./cmd/check --stale
 
 `model`、`jsonx` 两个包（`github.com/Owlbay/modelinfo-data/model`）是数据格式的权威定义，modelinfo 应用直接引用。修改格式时：
 
-1. 改 `model/model.go`（套餐是 `model/plan.go`；字段顺序即标准顺序）与 `model/validate.go`；
+1. 改 `model/model.go`（套餐是 `model/plan.go`，词条的定义与校验都在 `model/term.go`；字段顺序即标准顺序）与 `model/validate.go`；
 2. 同步 `schema/*.schema.json` 与 `docs/fields.md`；`go test ./schema` 会检查 schema 的字段、必填项与枚举是否与 Go 一致，并用 schema 校验全部数据；
 3. 公开接口 `/v1/models` 的字段只增不改。
 4. 给已有种类**加字段**时不能直接要求必填：线上应用用固定版本的 `model` 包严格解码，数据合并后几秒就同步。顺序是：先以**可省略**字段（Go 里带 `omitempty`）发格式 PR 与新版本，现有数据不动；应用升级依赖并发布；之后才合并使用新字段的数据。要改成必填时，等全部文件都有了它，再按同样的顺序走一遍。删字段或改字段含义反过来：先让数据不再使用它，再发版删除。给已有枚举**加取值**也按这个顺序。已按此加入的有 `info.lifecycle`、`snapshot_lifecycle`、`price_details`、`prices[].unit` 的 `1M_bytes`、模型的 `category`、厂商的 `country` 与 `features` 的 8 个新取值；格式 PR 只改格式、校验、schema 与文档，不改任何现有数据文件。

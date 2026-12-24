@@ -185,13 +185,13 @@ func planFixture(t *testing.T) (string, string) {
 func TestCheckPlanPasses(t *testing.T) {
 	dir, _ := planFixture(t)
 	code, out, errs := runCheck(t, nil, "--dir", dir)
-	if code != 0 || !strings.Contains(out, "校验通过：2 个模型、1 个厂商、1 个供应商、1 个套餐。") {
+	if code != 0 || !strings.Contains(out, "校验通过：2 个模型、1 个厂商、1 个供应商、1 个套餐、0 条词条。") {
 		t.Fatalf("退出码 %d\n%s%s", code, out, errs)
 	}
 	// 没有 plans/ 时计 0 个套餐
 	dir, _ = fixture(t)
 	_, out, _ = runCheck(t, nil, "--dir", dir)
-	if !strings.Contains(out, "0 个套餐。") {
+	if !strings.Contains(out, "0 个套餐、0 条词条。") {
 		t.Fatalf("没有 plans/ 时应计 0 个套餐：%s", out)
 	}
 }
@@ -407,5 +407,35 @@ func TestStaleUnreadableData(t *testing.T) {
 	code, out, errs := runCheck(t, nil, "--dir", dir, "--stale", "--today", "2099-01-01")
 	if code != 1 || out != "" || !strings.Contains(errs, "请先运行 go run ./cmd/check") {
 		t.Errorf("退出码 %d\n%s%s", code, out, errs)
+	}
+}
+
+// termDoc 是一条最小的词条，键顺序合法，缩进不标准；经 --fix 得到标准格式。
+const termDoc = `{
+"id": "distillation", "term": "蒸馏", "aliases": [], "category": "training",
+"summary": "用大模型的输出去训练小模型。", "body": ["大模型当老师，小模型当学生。"], "example": null,
+"related": [], "sources": [], "updated_at": "2026-12-24",
+"translations": {"en": {"term": "Distillation", "summary": "Training a small model on a large one.", "body": ["The large model teaches."], "example": null}}
+}`
+
+func TestCheckTerms(t *testing.T) {
+	dir, _ := fixture(t)
+	p := filepath.Join(dir, "terms", "distillation.json")
+	if err := os.MkdirAll(filepath.Dir(p), 0o755); err != nil {
+		t.Fatal(err)
+	}
+	if err := os.WriteFile(p, []byte(termDoc), 0o644); err != nil {
+		t.Fatal(err)
+	}
+	code, out, errs := runCheck(t, nil, "--fix", "--dir", dir)
+	if code != 0 || !strings.Contains(out, "已改写 terms/distillation.json") || !strings.Contains(out, "0 个套餐、1 条词条。") {
+		t.Fatalf("--fix 后应通过并计 1 条词条（退出码 %d）：\n%s%s", code, out, errs)
+	}
+	// 指向不存在的词条：报出文件、行号与字段，并输出注解
+	edit(t, p, `"related": []`, "\"related\": [\n    \"nope\"\n  ]")
+	code, out, errs = runCheck(t, map[string]string{"GITHUB_ACTIONS": "true"}, "--dir", dir)
+	if code != 1 || !strings.Contains(errs, "terms/distillation.json:12: related[0]：词条 nope 不存在") ||
+		!strings.Contains(out, "::error file=terms/distillation.json,line=12,") {
+		t.Fatalf("应报告不存在的词条（退出码 %d）：\n%s%s", code, out, errs)
 	}
 }

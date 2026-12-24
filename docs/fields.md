@@ -2,12 +2,13 @@
 
 每个文件是一个 JSON 对象，**字段顺序固定**（按下表顺序；`go run ./cmd/check --fix` 会自动排好）。除标注「可省略」的字段外都必须出现；官方没有给出的值写 `null` 或 `[]`，不推算、不填 0。
 
-格式的权威定义是 Go 包 [`model`](../model/model.go)（结构体字段顺序即标准顺序）与 [`model/validate.go`](../model/validate.go)（取值规则）；编辑器提示用的 [JSON Schema](../schema/) 由测试保证与之一致。
+格式的权威定义是 Go 包 [`model`](../model/model.go)（结构体字段顺序即标准顺序）与 [`model/validate.go`](../model/validate.go)（取值规则），套餐与词条分别在 `model/plan*.go` 与 [`model/term.go`](../model/term.go)；编辑器提示用的 [JSON Schema](../schema/) 由测试保证与之一致。
 
 - [模型 `models/<id>.json`](#模型-modelsidjson)
 - [模型厂商 `vendors/<id>.json`](#模型厂商-vendorsidjson)
 - [供应商 `providers/<id>.json`](#供应商-providersidjson)
 - [套餐 `plans/<id>.json`](#套餐-plansidjson)
+- [词条 `terms/<id>.json`](#词条-termsidjson)
 - [跨文件规则](#跨文件规则)
 - [标准格式](#标准格式)
 
@@ -585,12 +586,71 @@ Usage：一项是一个模型的原厂基准跑完一套（三题）的用量。
 
 **谁写、谁算**：建不建一项、`anchor`、`note` 由维护团队决定；`factor` 与整个 `entries` 永远由 `go run ./cmd/check --fix` 生成（`factor` 用 `model.PlanQuota30` 算），不手填（新建时写 `"factor": 0, "entries": []`，跑一次 `--fix`）。锚的实测重新导出、或你改了某档的 `quota` 后，运行 `--fix` 会重新生成受影响的推算，这个机械重算的改动可以随你的 PR 提交；忘了跑时校验会报「与复算不符」。`--fix` 不改 `tier`、`anchor`、`basis`、`note`，不新增、不删除推算项；推算条件不再成立（被推算的档位有了实测、单位变了、锚没有可镜像的行）时由校验报错，维护团队删除这一项。
 
+## 词条 `terms/<id>.json`
+
+一个文件一条大模型圈的黑话或术语，供 modelinfo.dev 的「知识速览」页使用。字段顺序固定（即下表顺序），全部字段都必须出现，没有写 `null` 或 `[]`。长度按 Unicode 字符计，汉字、字母、标点、空格各算一个。怎么写见 [CONTRIBUTING.md](../CONTRIBUTING.md#新增或修改词条)。
+
+| 字段 | 类型 | 含义与规则 |
+|---|---|---|
+| `id` | string | 词条 ID，`[a-z0-9-]+`，与文件名一致；用英文义，如 `distillation`。**发布后不改**：分享链接用它 |
+| `term` | string | 中文界面显示的词，如「蒸馏」；圈内直接用英文的就写英文，如「Vibe Coding」。不能为空 |
+| `aliases` | string[] | 其他叫法，中英文都放这里，供搜索与「也叫」一行；不重复，也不等于 `term`；没有写 `[]` |
+| `category` | string | 分类，只选一个，见 [TermCategory](#termcategory) |
+| `summary` | string | 一句话解释，不超过 60 个字符，不换行 |
+| `body` | string[] | 1–3 段纯文本，每段不超过 200 个字符；不含 Markdown（粗体、反引号、链接、行首的标题、列表与引用）与 HTML 标签 |
+| `example` | string \| null | 一句圈内的实际说法；没有自然的例子写 `null`，不写空串 |
+| `related` | string[] | 相关词条的 `id`；必须存在于 `terms/`，不能是自己，不重复；没有写 `[]` |
+| `sources` | TermSource[] | 来源 `{title, url}`，`title` 为页面标题，`url` 为 `https://` 网址；没有写 `[]`。写到谁提出、哪篇论文、官方怎么定义时必须列。与模型的 [Source](#source) 不同：不写 `retrieved_at`，`check` 也不限制域名 |
+| `updated_at` | string | 内容最近一次修改的日期 `YYYY-MM-DD` |
+| `translations` | object | 必填，只有 `en` 一个键，见下表 |
+
+`translations.en`：
+
+| 字段 | 类型 | 含义与规则 |
+|---|---|---|
+| `term` | string | 英文界面显示的词，不能为空 |
+| `summary` | string | 一句话解释，不超过 160 个字符，不换行 |
+| `body` | string[] | 1–3 段纯文本，每段不超过 500 个字符；不含 Markdown 与 HTML |
+| `example` | string \| null | 与中文 `example` 同为 `null` 或同不为 `null` |
+
+### TermCategory
+
+表中顺序就是页面顺序（Go 变量 `model.TermCategories`）。
+
+| `category` | 中文 | 英文 |
+|---|---|---|
+| `behavior` | 模型表现 | Model behavior |
+| `training` | 训练与架构 | Training & architecture |
+| `evaluation` | 评测与榜单 | Benchmarks |
+| `prompting` | 提示与玩法 | Prompting |
+| `agent` | 智能体与编程 | Agents & coding |
+| `access` | 渠道与计费 | Access & billing |
+
+示例（内容仅示意格式）：
+
+```json
+{
+  "id": "distillation",
+  "term": "蒸馏",
+  "aliases": ["知识蒸馏", "distillation"],
+  "category": "training",
+  "summary": "用大模型的输出去训练小模型，让小模型学到接近的本事。",
+  "body": ["大模型当老师，小模型当学生：……", "圈里说某模型「是蒸出来的」，常带贬义，指……"],
+  "example": "这模型一开口就自称是别家的，八成是蒸的。",
+  "related": ["fine-tuning"],
+  "sources": [{ "title": "Distilling the Knowledge in a Neural Network", "url": "https://arxiv.org/abs/1503.02531" }],
+  "updated_at": "2026-12-24",
+  "translations": { "en": { "term": "Distillation", "summary": "…", "body": ["…", "…"], "example": "…" } }
+}
+```
+
 ## 跨文件规则
 
 - 文件名等于 `id`：`models/gpt-5.json` 的 `id` 必须是 `gpt-5`。
 - 引用必须存在：模型的 `owned_by` → `vendors/`，`providers[].id` → `providers/`，供应商的 `owned_by` → `vendors/`。新厂商、新供应商先建文件再加模型（可在同一个 PR 里）。
 - 模型 ID 与别名共用一个命名空间：别名不能等于其他模型的 ID，也不能同时挂在两个模型下（`-latest` 这类会漂移的别名只挂在当前指向的模型上）。
 - 套餐：产品的 `owned_by` → `vendors/`，`provider`（非空时）→ `providers/` 且其 `owned_by` 与套餐相同；`models[].model`、`deductions[].model`、`measurements[].entries[].model` 非空时必须是 `models/` 里的规范 ID（写成别名会报错并提示规范 ID）；档位 ID 全仓库唯一且不等于任何产品 ID；以套餐供应商为 `providers[].id` 的模型，其 `base_url` 必须出现在引用该供应商的套餐的 `access.endpoints` 里；同一（`suite`, `model`）的 `measurements[].usage` 在全部套餐文件里三项相同。没有 `plans/` 目录不是错误。
+- 词条：`related` 指向的词条存在。没有 `terms/` 目录不是错误。
 - 随日期变化的事（活动价过期、实测或核实超过 45 天、引用的模型已下线、模型 `shutdown_date` 已过但状态仍为 `active` 或 `deprecated`）不是校验错误，由 `go run ./cmd/check --stale` 报告。
 
 ## 标准格式
