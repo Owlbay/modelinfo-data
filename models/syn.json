@@ -1,0 +1,84 @@
+{
+  "id": "syn",
+  "object": "model",
+  "created": null,
+  "owned_by": "upstage",
+  "name": "Syn",
+  "category": "text",
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": [
+      "@ai-sdk/openai",
+      "@ai-sdk/openai-compatible",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 32768,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "retired",
+    "release_date": null,
+    "knowledge_cutoff": "2024-01",
+    "description": null,
+    "docs": "https://console.upstage.ai/docs/models/history",
+    "verified_at": "2026-12-24",
+    "lifecycle": {
+      "shutdown_date": "2026-10-30",
+      "replacement": [
+        "solar-mini4"
+      ],
+      "source": "https://console.upstage.ai/docs/resources/changelog.md"
+    }
+  },
+  "providers": [
+    {
+      "id": "upstage",
+      "model": "syn",
+      "base_url": "https://api.upstage.ai/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "syn-250326"
+  ],
+  "translations": {},
+  "sources": [
+    {
+      "title": "All Models and Version History | Upstage Model Catalog（syn-250326）",
+      "url": "https://console.upstage.ai/docs/models/history",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Changelog | Upstage（2026-10-30 停止支持 syn 及其全部版本）",
+      "url": "https://console.upstage.ai/docs/resources/changelog.md",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Chat completions API | Upstage Docs",
+      "url": "https://console.upstage.ai/api/chat",
+      "retrieved_at": "2026-12-24"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "morph-dsv41flash-uncensored",
+  "object": "model",
+  "created": null,
+  "owned_by": "morph",
+  "name": "DeepSeek V4.1 Flash Uncensored",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "chat",
+      "messages",
+      "responses"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 1048576,
+    "input": null,
+    "output": 1048576
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "high",
+      "xhigh",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.3,
+      "output": 1.2,
+      "cache_read": 0.03,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://docs.morphllm.com/sdk/components/fast-models.md",
+    "verified_at": "2026-12-24"
+  },
+  "providers": [
+    {
+      "id": "morph",
+      "model": "morph-dsv41flash-uncensored",
+      "base_url": "https://api.morphllm.com/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "messages": "POST /messages",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "messages": null,
+        "responses": null
+      }
+    }
+  ],
+  "aliases": [
+    "morph-dsv41flash-abliterated",
+    "morph-dsv41flash-1214-uncensored",
+    "morph-dsv41flash-1214-abliterated"
+  ],
+  "translations": {},
+  "sources": [
+    {
+      "title": "Fast Models | Morph Docs（模型 ID、上下文、接口、能力；需申请开通）",
+      "url": "https://docs.morphllm.com/sdk/components/fast-models.md",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Morph Pricing（官方 Markdown 版）",
+      "url": "https://www.morphllm.com/pricing.md",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Morph 官方实时模型清单（-abliterated ID、模态与标价）",
+      "url": "https://www.morphllm.com/api/models/json?prices=list",
+      "retrieved_at": "2026-12-24"
+    }
+  ]
+}
