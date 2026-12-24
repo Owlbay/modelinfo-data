@@ -1,0 +1,42 @@
+{
+  "id": "harness",
+  "term": "Harness",
+  "aliases": [
+    "智能体框架",
+    "脚手架",
+    "agent harness"
+  ],
+  "category": "agent",
+  "summary": "套在模型外面的那层程序，负责给工具、管上下文、执行操作。",
+  "body": [
+    "模型本身只会输出文字，读文件、运行命令、记住进度都要靠外面这层程序。Harness 原意是马具：马有力气，套上马具才能拉车。Claude Code 的官方文档说自己就是模型外面的这一层，提供工具并管理模型看到的上下文。",
+    "所以同一个模型放进不同的编程工具，表现可能差很多，差别往往就在这里。",
+    "在评测领域，它还有另一个意思：自动出题、运行并打分的测试程序，也叫 evaluation harness。"
+  ],
+  "example": "模型没换，换了个 harness，成功率就上去了。",
+  "related": [
+    "agent",
+    "context-engineering",
+    "subagent",
+    "wrapper"
+  ],
+  "sources": [
+    {
+      "title": "How Claude Code works",
+      "url": "https://code.claude.com/docs/en/how-claude-code-works"
+    }
+  ],
+  "updated_at": "2026-12-24",
+  "translations": {
+    "en": {
+      "term": "Harness",
+      "summary": "The software around a model that gives it tools, manages its context and carries out its actions.",
+      "body": [
+        "A model only outputs text. Reading files, running commands and tracking progress are the job of the program around it. The image is a horse's harness: the strength is the horse's, but it takes a harness to pull a cart. Claude Code's docs describe it as this layer, providing tools and managing the context the model sees.",
+        "That's why the same model can perform very differently in two coding tools.",
+        "In testing, the word has another meaning: an evaluation harness is the program that runs a model through test questions and scores it."
+      ],
+      "example": "Same model, different harness, and the success rate went up."
+    }
+  }
+}

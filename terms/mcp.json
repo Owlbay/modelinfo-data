@@ -1,0 +1,45 @@
+{
+  "id": "mcp",
+  "term": "MCP",
+  "aliases": [
+    "模型上下文协议",
+    "Model Context Protocol"
+  ],
+  "category": "agent",
+  "summary": "让 AI 连接外部工具和数据的通用接口标准，官方比作 AI 界的 USB-C。",
+  "body": [
+    "以前每接一个工具，比如日历、数据库或设计软件，都要单独写一套对接。有了统一标准，工具方做一个「MCP 服务器」，支持 MCP 的 AI 应用就都能用。",
+    "它由 Anthropic 在 2024 年 11 月发布并开源，全称是 Model Context Protocol。",
+    "接入前要留意来源：MCP 服务器可能读到你的数据，也可能替你执行操作。只装信得过的，权限给到够用就好。接得太多也会占用上下文，让模型挑花眼。"
+  ],
+  "example": "装个 MCP，它就能直接查数据库了。",
+  "related": [
+    "agent",
+    "harness",
+    "prompt-injection",
+    "context-engineering"
+  ],
+  "sources": [
+    {
+      "title": "Introducing the Model Context Protocol",
+      "url": "https://www.anthropic.com/news/model-context-protocol"
+    },
+    {
+      "title": "What is the Model Context Protocol (MCP)?",
+      "url": "https://modelcontextprotocol.io/docs/getting-started/intro"
+    }
+  ],
+  "updated_at": "2026-12-24",
+  "translations": {
+    "en": {
+      "term": "MCP",
+      "summary": "A shared standard for connecting AI to outside tools and data. Its docs compare it to a USB-C port for AI.",
+      "body": [
+        "Connecting an AI app to a calendar, database or design tool used to need custom work each time. With a common standard, a tool maker builds one MCP server and any app that supports MCP can use it.",
+        "MCP stands for Model Context Protocol. Anthropic released it as open source in November 2024.",
+        "Check where a server comes from before you connect it: it may see your data or act on your behalf. Install only ones you trust and grant only what's needed. Too many servers also take up context and make it harder for the model to choose the right tool."
+      ],
+      "example": "Add the MCP server and it can query the database directly."
+    }
+  }
+}

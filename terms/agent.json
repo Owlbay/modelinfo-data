@@ -1,0 +1,42 @@
+{
+  "id": "agent",
+  "term": "智能体",
+  "aliases": [
+    "Agent",
+    "AI Agent",
+    "AI 代理"
+  ],
+  "category": "agent",
+  "summary": "能自己规划步骤、调用工具，把一件事做完的 AI，不只是聊天。",
+  "body": [
+    "普通聊天是你问一句它答一句。智能体拿到目标后会自己循环：想下一步、动手（搜索、改文件、运行程序）、看结果、再调整，直到完成或需要问你。",
+    "这个词被用得很宽，有的产品只是固定流程也叫智能体。Anthropic 的划分是：步骤由代码事先写死的叫工作流，由模型自己决定怎么走的才叫智能体。",
+    "能动手就可能闯祸，它还会消耗更多词元。所以要控制权限，重要操作让人确认。"
+  ],
+  "example": "让智能体自己去跑测试，跑通了再叫我。",
+  "related": [
+    "harness",
+    "mcp",
+    "subagent",
+    "human-in-the-loop"
+  ],
+  "sources": [
+    {
+      "title": "Building effective AI agents",
+      "url": "https://www.anthropic.com/research/building-effective-agents"
+    }
+  ],
+  "updated_at": "2026-12-24",
+  "translations": {
+    "en": {
+      "term": "Agent",
+      "summary": "An AI that plans its own steps and uses tools to get a task done, instead of only chatting.",
+      "body": [
+        "In a normal chat, you ask and it answers. An agent takes a goal and loops: decide the next step, act (search, edit files, run programs), look at the result and adjust, until it finishes or needs to ask you.",
+        "The label gets stretched, and some \"agents\" are just fixed scripts. Anthropic draws the line this way: in a workflow, the steps are set in code; in an agent, the model decides how to proceed.",
+        "Being able to act also means being able to break things, and agents use more tokens than chat. Limit their permissions and confirm important actions."
+      ],
+      "example": "Let the agent run the tests and ping me when they pass."
+    }
+  }
+}

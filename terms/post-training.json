@@ -1,0 +1,40 @@
+{
+  "id": "post-training",
+  "term": "后训练",
+  "aliases": [
+    "post-training"
+  ],
+  "category": "training",
+  "summary": "模型读完海量资料之后的「岗前培训」，教它对话、守规矩、会推理。",
+  "body": [
+    "训练大致分两段。预训练让模型阅读海量文本，学会语言和知识；后训练再教它怎么当助手，包括听懂指令、按格式回答、使用工具、拒绝有害请求。",
+    "常见方法有监督微调（照着好答案学）、偏好优化（学人更喜欢哪个回答）和强化学习（答对了就奖励）。",
+    "同一个预训练底座，后训练不同，性格和能力可以差很多。发布说明里写「底座没换，只更新了后训练」，就是这个意思。"
+  ],
+  "example": "底座还是那个底座，这次提升全靠后训练。",
+  "related": [
+    "alignment",
+    "fine-tuning",
+    "reward-hacking",
+    "distillation"
+  ],
+  "sources": [
+    {
+      "title": "Tulu 3: Pushing Frontiers in Open Language Model Post-Training",
+      "url": "https://arxiv.org/abs/2411.15124"
+    }
+  ],
+  "updated_at": "2026-12-24",
+  "translations": {
+    "en": {
+      "term": "Post-training",
+      "summary": "The job training a model gets after reading huge amounts of text: how to chat, follow rules and reason.",
+      "body": [
+        "Training has two broad stages. In pre-training, the model reads vast amounts of text and picks up language and knowledge. Post-training then teaches it to be an assistant: following instructions, formatting answers, using tools and declining harmful requests.",
+        "Common methods include supervised fine-tuning (copying good answers), preference optimization (learning which answers people prefer) and reinforcement learning (rewarding correct results).",
+        "Two models built on the same base can feel very different because of post-training alone."
+      ],
+      "example": "Same base model as before. All the gains came from post-training."
+    }
+  }
+}

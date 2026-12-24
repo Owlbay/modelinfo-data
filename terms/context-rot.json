@@ -1,0 +1,40 @@
+{
+  "id": "context-rot",
+  "term": "上下文腐烂",
+  "aliases": [
+    "上下文腐化",
+    "context rot"
+  ],
+  "category": "behavior",
+  "summary": "对话或资料越长，模型越容易漏看、记混，回答质量随之下降。",
+  "body": [
+    "模型一次能读的内容有上限，但没到上限不代表都能用好。内容越多，关键信息越容易被淹没，表现就是忘记前面的要求、重复犯同一个错。",
+    "Chroma 在 2025 年的技术报告里测试了 18 个模型，发现即使是很简单的任务，输入变长后表现也会变得不稳定。",
+    "常用的应对办法是：一件事开一个新对话，只放相关的材料，聊得太长时先让它总结要点，再带着总结重新开始。"
+  ],
+  "example": "聊了两小时，它已经上下文腐烂了，开个新会话吧。",
+  "related": [
+    "context-engineering",
+    "needle-in-a-haystack",
+    "subagent"
+  ],
+  "sources": [
+    {
+      "title": "Context Rot: How Increasing Input Tokens Impacts LLM Performance",
+      "url": "https://www.trychroma.com/research/context-rot"
+    }
+  ],
+  "updated_at": "2026-12-24",
+  "translations": {
+    "en": {
+      "term": "Context rot",
+      "summary": "The longer the conversation or input gets, the more a model overlooks, mixes up or forgets.",
+      "body": [
+        "Every model has a limit on how much it can read at once, but staying under that limit doesn't mean it uses everything well. As input piles up, key details get buried: it forgets earlier instructions or repeats a mistake you already corrected.",
+        "In a 2025 technical report, Chroma tested 18 models and found that performance became less reliable as inputs grew longer, even on simple tasks.",
+        "Common fixes: start a new chat for each task, include only relevant material, and when a chat drags on, have the model summarize it and carry the summary into a fresh one."
+      ],
+      "example": "We're two hours in and context rot has kicked in. Time for a new session."
+    }
+  }
+}

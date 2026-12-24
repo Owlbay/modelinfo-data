@@ -1,0 +1,41 @@
+{
+  "id": "jailbreak",
+  "term": "越狱",
+  "aliases": [
+    "破限",
+    "破甲",
+    "jailbreak"
+  ],
+  "category": "prompting",
+  "summary": "用特殊话术绕过模型的安全限制，让它回答本该拒绝的内容。",
+  "body": [
+    "说法借自手机越狱。模型经过安全训练，会拒绝一些危险或违规的请求；越狱就是想办法让这层防护失效。",
+    "2023 年的一篇论文把原因归为两类：「有求必应」和「保证安全」这两个目标会互相冲突；安全训练也没能覆盖模型会的所有东西。所以厂商一直在修补，但很难彻底堵死。",
+    "风险要清楚：这通常违反服务条款，可能导致封号；得到的内容可能有害或根本是错的，拿去用还可能承担法律责任。安全人员做这类测试，应当事先取得授权。"
+  ],
+  "example": "网上流传的越狱提示词，大多很快就失效了。",
+  "related": [
+    "prompt-injection",
+    "alignment",
+    "system-prompt"
+  ],
+  "sources": [
+    {
+      "title": "Jailbroken: How Does LLM Safety Training Fail?",
+      "url": "https://arxiv.org/abs/2307.02483"
+    }
+  ],
+  "updated_at": "2026-12-24",
+  "translations": {
+    "en": {
+      "term": "Jailbreak",
+      "summary": "Wording a request to get around a model's safety limits, so it answers something it should refuse.",
+      "body": [
+        "The term is borrowed from phone jailbreaking. Models are trained to refuse certain dangerous or prohibited requests, and a jailbreak tries to make that protection fail.",
+        "A 2023 paper points to two causes: being helpful and being safe can pull in opposite directions, and safety training doesn't cover everything a model is capable of. Vendors keep patching, but closing every gap is hard.",
+        "It usually breaks the terms of service and can get an account banned. The output may be harmful or simply wrong, and using it can carry legal risk. Security testing of this kind should be authorized first."
+      ],
+      "example": "Most of the jailbreak prompts going around stop working pretty quickly."
+    }
+  }
+}

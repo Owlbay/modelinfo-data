@@ -1,0 +1,42 @@
+{
+  "id": "ttft",
+  "term": "首字延迟",
+  "aliases": [
+    "首 token 延迟",
+    "首包时间",
+    "TTFT",
+    "time to first token"
+  ],
+  "category": "access",
+  "summary": "从发出请求到看见第一个字要等多久，决定了「反应快不快」的感觉。",
+  "body": [
+    "它包括网络传输、排队，以及模型读完你全部输入的时间。所以输入越长，通常等得越久；高峰期排队也会拉长。",
+    "看推理模型时要分清口径：有的统计从第一个思考词元算起，有的从正式回答算起，两者可能差很多。",
+    "它和吐字速度是两回事：有的模型开口快、写得慢，有的正相反。聊天、语音场景更看重首字延迟，写长文更看重吐字速度。"
+  ],
+  "example": "首字延迟要好几秒，做语音助手肯定不行。",
+  "related": [
+    "tps",
+    "cache-hit",
+    "chain-of-thought"
+  ],
+  "sources": [
+    {
+      "title": "Metrics | NVIDIA NIM Benchmarking Documentation",
+      "url": "https://docs.nvidia.com/nim/benchmarking/llm/metrics"
+    }
+  ],
+  "updated_at": "2026-12-24",
+  "translations": {
+    "en": {
+      "term": "Time to first token (TTFT)",
+      "summary": "How long you wait between sending a request and seeing the first bit of the answer.",
+      "body": [
+        "It covers network time, any queue, and the time the model needs to read your whole input. Longer inputs usually mean a longer wait, and so do busy periods.",
+        "With reasoning models, check how it's measured. Some figures count from the first thinking token, others from the first token of the actual answer, and the gap can be large.",
+        "It isn't the same as output speed. A model can start fast and write slowly, or the reverse. Chat and voice depend more on TTFT; long documents depend more on output speed."
+      ],
+      "example": "Several seconds to first token? That won't work for a voice assistant."
+    }
+  }
+}

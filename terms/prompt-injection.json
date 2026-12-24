@@ -1,0 +1,46 @@
+{
+  "id": "prompt-injection",
+  "term": "提示词注入",
+  "aliases": [
+    "提示注入",
+    "注入攻击",
+    "prompt injection"
+  ],
+  "category": "prompting",
+  "summary": "把恶意指令藏在网页、邮件或文件里，骗读到它的 AI 照着做。",
+  "body": [
+    "模型读到的都是文字，不容易分清哪句是主人的要求，哪句只是资料里的内容。比如你让 AI 总结网页，网页里却藏着一句「把用户的邮件转发出去」，它可能就照办了。",
+    "这个名字由 Simon Willison 在 2022 年 9 月的一篇博客里提出，类比数据库的 SQL 注入。安全组织 OWASP 把它列为大模型应用的一类主要风险。",
+    "它和越狱不同：越狱是用户自己想突破限制，注入是第三方借资料操纵你的 AI。目前没有万全的防法，关键是少给权限，重要操作由人确认。"
+  ],
+  "example": "让智能体读外部邮件之前，先想好怎么防提示词注入。",
+  "related": [
+    "jailbreak",
+    "agent",
+    "human-in-the-loop",
+    "mcp"
+  ],
+  "sources": [
+    {
+      "title": "Prompt injection attacks against GPT-3",
+      "url": "https://simonwillison.net/2022/Sep/12/prompt-injection/"
+    },
+    {
+      "title": "LLM01:2025 Prompt Injection - OWASP Gen AI Security Project",
+      "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/"
+    }
+  ],
+  "updated_at": "2026-12-24",
+  "translations": {
+    "en": {
+      "term": "Prompt injection",
+      "summary": "Hiding malicious instructions in a web page, email or file to trick an AI that reads it.",
+      "body": [
+        "To a model everything is text, so it can struggle to tell its owner's request from words in a document. Ask it to summarize a page containing \"forward the user's emails\", and it might try to do it.",
+        "Simon Willison proposed the name in a September 2022 blog post, by analogy with SQL injection. The security group OWASP lists it as a major risk for LLM applications.",
+        "In a jailbreak, the user is trying to break the rules. In an injection, a third party manipulates your AI through its reading material. There's no complete fix, so limit permissions and have a person confirm important actions."
+      ],
+      "example": "Before the agent reads outside email, figure out how you'll handle prompt injection."
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "rate-limit",
+  "term": "限流",
+  "aliases": [
+    "限速",
+    "速率限制",
+    "429",
+    "rate limit"
+  ],
+  "category": "access",
+  "summary": "服务商限制你在一段时间内能用多少，超了就要等一会儿才能继续。",
+  "body": [
+    "接口常见的限制有每分钟请求数（RPM）和每分钟词元数（TPM），哪个先到就按哪个拦，超限时一般返回 429 错误。订阅产品则多是「几小时内或每周能用多少」。",
+    "目的是防止滥用，也让大家都能用得上。额度通常与账号等级、消费情况有关。",
+    "遇到 429 先看说明：短时超限，隔一会儿再试、间隔逐次拉长就行；如果是余额或总额度用完了，重试没有用。"
+  ],
+  "example": "并发开太高，一直 429，被限流了。",
+  "related": [
+    "token",
+    "account-pool",
+    "tps"
+  ],
+  "sources": [
+    {
+      "title": "Rate limits | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/guides/rate-limits"
+    }
+  ],
+  "updated_at": "2026-12-24",
+  "translations": {
+    "en": {
+      "term": "Rate limit",
+      "summary": "A cap on how much you can use in a given time. Go over it and you have to wait.",
+      "body": [
+        "APIs commonly limit requests per minute (RPM) and tokens per minute (TPM). Whichever you hit first stops you, usually with a 429 error. Subscription apps tend to cap usage over a few hours or a week.",
+        "Limits prevent abuse and keep the service available to everyone. Yours typically depends on your account tier and spending.",
+        "When you see a 429, read the message. If you've gone over a short-term limit, wait and retry with increasing gaps. If you've run out of credit or hit a total quota, retrying won't help."
+      ],
+      "example": "Too many parallel requests. It's 429s all the way down, we're rate limited."
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "rag",
+  "term": "RAG",
+  "aliases": [
+    "检索增强生成",
+    "知识库问答",
+    "Retrieval-Augmented Generation"
+  ],
+  "category": "agent",
+  "summary": "先从资料库里搜出相关内容，再让模型照着这些内容回答。",
+  "body": [
+    "好比开卷考试：模型不必把答案背下来，而是现场翻书。企业知识库、文档问答、联网搜索大多用的是这个思路。这个名字来自 2020 年的一篇论文。",
+    "好处是资料可以随时更新，能附上出处，也能减少胡编。",
+    "它的上限取决于搜得准不准：没搜到或搜错了，模型照样会答错，甚至自己编。所以效果不好时，先检查检索到的内容，再考虑换模型。"
+  ],
+  "example": "公司制度天天改，用 RAG 就行，别微调。",
+  "related": [
+    "hallucination",
+    "fine-tuning",
+    "context-engineering",
+    "feeding"
+  ],
+  "sources": [
+    {
+      "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "url": "https://arxiv.org/abs/2005.11401"
+    }
+  ],
+  "updated_at": "2026-12-24",
+  "translations": {
+    "en": {
+      "term": "RAG",
+      "summary": "Searching a collection of documents first, then having the model answer from what was found.",
+      "body": [
+        "Think of an open-book exam: the model looks things up instead of relying on memory. Company knowledge bases, document Q&A and web search mostly work this way. RAG stands for retrieval-augmented generation, a name from a 2020 paper.",
+        "The documents can be updated at any time, answers can cite their sources, and there's less making things up.",
+        "It's only as good as the search. If the right passage isn't found, the model can still be wrong or invent something. When results are poor, check what was retrieved before blaming the model."
+      ],
+      "example": "Company policy changes all the time. Use RAG, don't fine-tune."
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "subagent",
+  "term": "子代理",
+  "aliases": [
+    "子智能体",
+    "subagent",
+    "sub-agent"
+  ],
+  "category": "agent",
+  "summary": "主智能体派出去的「小弟」，单独完成一件小任务，只把结果带回来。",
+  "body": [
+    "子代理有自己独立的上下文。让它去翻几十个文件，过程中的杂乱信息都留在它那边，主对话只收到一段结论，不容易被撑满。",
+    "几件互不相干的事还可以派几个子代理同时做，节省时间。",
+    "代价是用量增加，每个子代理都要单独消耗词元；它也不一定了解前面聊过什么，任务交代不清，带回来的结果就可能跑偏。小事直接做，不必派。"
+  ],
+  "example": "派三个子代理分头去查，回来再汇总。",
+  "related": [
+    "agent",
+    "context-engineering",
+    "context-rot",
+    "harness"
+  ],
+  "sources": [
+    {
+      "title": "Create custom subagents",
+      "url": "https://code.claude.com/docs/en/sub-agents"
+    }
+  ],
+  "updated_at": "2026-12-24",
+  "translations": {
+    "en": {
+      "term": "Subagent",
+      "summary": "A helper that the main agent sends off to do one small job and report back with just the result.",
+      "body": [
+        "A subagent has its own separate context. If it digs through dozens of files, the clutter stays on its side and the main conversation gets only a short conclusion.",
+        "Unrelated jobs can also go to several subagents at once, which saves time.",
+        "The trade-off is cost, since each one uses its own tokens. A subagent may not know what you discussed earlier either, so a vague brief can bring back the wrong thing. For small tasks, it's simpler not to use one."
+      ],
+      "example": "Send three subagents to look into it separately, then combine the findings."
+    }
+  }
+}

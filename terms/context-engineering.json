@@ -1,0 +1,41 @@
+{
+  "id": "context-engineering",
+  "term": "上下文工程",
+  "aliases": [
+    "上下文管理",
+    "context engineering"
+  ],
+  "category": "agent",
+  "summary": "安排好模型每一步能看到什么：给够有用的信息，去掉没用的。",
+  "body": [
+    "提示词工程关心一句话怎么写；上下文工程管的是模型看到的全部内容，包括系统提示词、对话历史、文件、工具说明和搜索结果。Anthropic 把它看作提示词工程的自然延伸。",
+    "模型的注意力有限，塞得越多越容易分心。常见做法有：用到时再去查资料、把旧对话压缩成摘要、把笔记存到文件里、把杂活交给子代理。",
+    "普通人也用得上：开新对话、只贴相关段落、先说清背景和目标，都属于上下文工程。"
+  ],
+  "example": "别光改提示词了，问题出在上下文工程，它根本没看到那个文件。",
+  "related": [
+    "context-rot",
+    "system-prompt",
+    "rag",
+    "subagent"
+  ],
+  "sources": [
+    {
+      "title": "Effective context engineering for AI agents",
+      "url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents"
+    }
+  ],
+  "updated_at": "2026-12-24",
+  "translations": {
+    "en": {
+      "term": "Context engineering",
+      "summary": "Managing what a model sees at each step: enough useful information, and as little clutter as possible.",
+      "body": [
+        "Prompt engineering is about how you word a request. Context engineering covers everything the model sees: system prompt, chat history, files, tool descriptions and search results. Anthropic calls it the natural progression of prompt engineering.",
+        "Attention is limited, so clutter hurts. Common techniques include fetching information only when needed, summarizing old conversation, keeping notes in files and handing side jobs to subagents.",
+        "It's useful in everyday chats too: start fresh, paste only the relevant part, and explain the background and goal."
+      ],
+      "example": "Stop tweaking the prompt. This is a context engineering problem: it never saw that file."
+    }
+  }
+}

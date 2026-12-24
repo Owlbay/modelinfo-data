@@ -1,0 +1,42 @@
+{
+  "id": "distillation",
+  "term": "蒸馏",
+  "aliases": [
+    "知识蒸馏",
+    "蒸",
+    "distillation"
+  ],
+  "category": "training",
+  "summary": "用大模型的输出去训练小模型，让小模型学到接近的本事。",
+  "body": [
+    "大模型当老师，小模型当学生：学生不只看标准答案，还模仿老师怎么回答。这样得到的小模型更便宜、更快，但通常比不上老师。这方面的经典论文发表于 2015 年。",
+    "它本来是正当而常用的技术，很多厂商会蒸馏自己的大模型来做小版本。",
+    "圈里说某个模型「是蒸出来的」，往往带贬义，指它拿别家模型的输出来训练。不少服务条款禁止这样做，但只凭模型自称是别家的，并不能证明它是蒸馏的，网上的训练数据里本来就混有各家模型的回答。"
+  ],
+  "example": "这模型一开口就自称是别家的，八成是蒸的。",
+  "related": [
+    "fine-tuning",
+    "full-power",
+    "open-weights",
+    "wrapper"
+  ],
+  "sources": [
+    {
+      "title": "Distilling the Knowledge in a Neural Network",
+      "url": "https://arxiv.org/abs/1503.02531"
+    }
+  ],
+  "updated_at": "2026-12-24",
+  "translations": {
+    "en": {
+      "term": "Distillation",
+      "summary": "Training a smaller model on a larger model's outputs so it picks up similar abilities.",
+      "body": [
+        "The large model is the teacher and the small one is the student, which learns to imitate how the teacher answers. The result is cheaper and faster, though usually not as good. The classic paper dates from 2015.",
+        "It's a standard, legitimate technique, and many labs distill their own large models into smaller ones.",
+        "As gossip, \"it's distilled\" is often an accusation: that a model was trained on a competitor's outputs, which many terms of service forbid. A model claiming to be someone else's isn't proof, because web training data already contains text written by many different models."
+      ],
+      "example": "It introduced itself as a completely different model. Definitely distilled."
+    }
+  }
+}
