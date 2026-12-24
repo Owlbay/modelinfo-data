@@ -1,0 +1,109 @@
+{
+  "id": "nex-n2.6",
+  "object": "model",
+  "created": null,
+  "owned_by": "mosi",
+  "name": "Nex-N2.6",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "chat",
+      "messages",
+      "responses"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": 131072
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "high",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 0.8,
+      "output": 2.8,
+      "cache_read": 0.23,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": null,
+    "docs": "https://platform.moss.cn/docs/models/nex-n2.6",
+    "verified_at": "2026-12-24"
+  },
+  "providers": [
+    {
+      "id": "mosi",
+      "model": "nex-n2.6",
+      "base_url": "https://api.mosi.cn",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "messages": "POST /v1/messages",
+        "responses": "POST /v1/responses"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "messages": "output_config.effort",
+        "responses": null
+      }
+    }
+  ],
+  "aliases": [
+    "nex-n2.6-2026-11-05"
+  ],
+  "translations": {},
+  "sources": [
+    {
+      "title": "Nex-N2.6 - MOSS API（接口、模态、价格、输出上限、快照）",
+      "url": "https://platform.moss.cn/docs/models/nex-n2.6",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "创建对话补全 - MOSS API（推理强度、工具、JSON 模式）",
+      "url": "https://platform.moss.cn/docs/reference/chat-completions",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "创建消息 - MOSS API（output_config.effort）",
+      "url": "https://platform.moss.cn/docs/reference/messages",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Nex | MOSS（由上海创智学院牵头、模思智能为主要贡献方；11 月发布 Nex-N2.6）",
+      "url": "https://www.moss.cn/models/nex",
+      "retrieved_at": "2026-12-24"
+    }
+  ]
+}
