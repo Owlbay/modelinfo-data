@@ -1,0 +1,41 @@
+{
+  "id": "repetition-loop",
+  "term": "复读机",
+  "aliases": [
+    "复读",
+    "死循环",
+    "repetition loop"
+  ],
+  "category": "behavior",
+  "summary": "模型卡住了，反复输出同一句话或同一段内容，停不下来。",
+  "body": [
+    "模型每写一个词都会参考前面的内容。某句话一旦重复了几次，再重复一次的概率就更高，于是越陷越深。",
+    "2019 年的一篇论文就讨论过这个现象：如果总是挑概率最高的词，写出来的文字会平淡而且重复。适当加入随机性能缓解。小模型、量化较重的模型和很长的输出里更容易遇到。",
+    "碰到时直接停止生成，换个说法重来，或开一个新对话。圈里也用「复读机」调侃它翻来覆去只会那几句话。"
+  ],
+  "example": "它又变复读机了，同一行代码刷了满屏。",
+  "related": [
+    "temperature",
+    "quantization",
+    "context-rot"
+  ],
+  "sources": [
+    {
+      "title": "The Curious Case of Neural Text Degeneration",
+      "url": "https://arxiv.org/abs/1904.09751"
+    }
+  ],
+  "updated_at": "2026-12-24",
+  "translations": {
+    "en": {
+      "term": "Repetition loop",
+      "summary": "When a model gets stuck and keeps printing the same phrase or passage over and over.",
+      "body": [
+        "A model looks at what it has already written to choose the next word. Once a phrase has repeated a few times, repeating it again becomes even more likely, so the loop feeds itself.",
+        "A 2019 paper examined the effect: always choosing the most likely text gives bland, repetitive output, and some randomness helps. You're more likely to see it with small models, heavily quantized ones and very long outputs.",
+        "Stop the generation, then rephrase or start a new chat. Chinese users call it a \"repeater\", which also covers a model that keeps giving the same few answers."
+      ],
+      "example": "It's stuck in a loop again. The same line of code, all the way down the screen."
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "moe",
+  "term": "MoE",
+  "aliases": [
+    "混合专家",
+    "混合专家模型",
+    "Mixture of Experts"
+  ],
+  "category": "training",
+  "summary": "把模型拆成许多「专家」，每次只叫几个出来干活，又大又省。",
+  "body": [
+    "传统模型每写一个词都要动用全部参数。MoE 里有一个「调度员」，为每个词元挑几位专家来计算，其余的歇着。所以介绍里常有两个数：总参数量和激活参数量，后者更能反映计算开销。",
+    "「专家」只是比喻，它们并不是分好工的数学专家、写作专家，分工是训练中自己形成的，人往往说不清。",
+    "2017 年的一篇论文展示了大规模稀疏 MoE 层在语言模型上的效果。要注意，歇着的专家也得装进内存，所以 MoE 算得省，占的空间并不小。"
+  ],
+  "example": "别看总参数吓人，它是 MoE，激活的没多少。",
+  "related": [
+    "scaling-law",
+    "quantization",
+    "open-weights"
+  ],
+  "sources": [
+    {
+      "title": "Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer",
+      "url": "https://arxiv.org/abs/1701.06538"
+    }
+  ],
+  "updated_at": "2026-12-24",
+  "translations": {
+    "en": {
+      "term": "MoE (Mixture of Experts)",
+      "summary": "A design that splits a model into many \"experts\" and uses only a few at a time, so it's big but cheap to run.",
+      "body": [
+        "A conventional model uses all its parameters for every word. In an MoE model, a router picks a few experts for each token while the rest sit idle. That's why spec sheets list both total and active parameters; the active figure says more about computing cost.",
+        "\"Expert\" is only a metaphor. There's no designated math expert or writing expert: the split emerges in training and is often hard to interpret.",
+        "A 2017 paper showed large sparse MoE layers working well for language tasks. Idle experts still have to be loaded, so MoE saves computation, not memory."
+      ],
+      "example": "Ignore the scary total parameter count. It's MoE, so only a fraction is active."
+    }
+  }
+}

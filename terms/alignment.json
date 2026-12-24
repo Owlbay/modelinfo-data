@@ -1,0 +1,42 @@
+{
+  "id": "alignment",
+  "term": "对齐",
+  "aliases": [
+    "AI 对齐",
+    "价值对齐",
+    "alignment"
+  ],
+  "category": "training",
+  "summary": "让模型的行为符合人的意图和价值观：听得懂要求，也守得住底线。",
+  "body": [
+    "只会接话的模型不一定有用，它可能答非所问、胡说或给出有害内容。对齐就是把它调教成有帮助、诚实、不作恶的样子，常见做法是让人给回答打分，再用这些偏好来训练。",
+    "2022 年介绍 InstructGPT 的论文指出，把模型做大，并不会自动让它更懂用户的意图；用人的反馈微调后，小得多的模型反而更受评测者喜欢。",
+    "在更长远的讨论里，对齐还指如何确保能力很强的 AI 始终按人类的利益行事。圈外说的「对齐一下」是职场用语，意思是统一想法，两者不同。"
+  ],
+  "example": "这模型对齐做过头了，问个正常的医学问题也拒答。",
+  "related": [
+    "post-training",
+    "sycophancy",
+    "jailbreak",
+    "reward-hacking"
+  ],
+  "sources": [
+    {
+      "title": "Training language models to follow instructions with human feedback",
+      "url": "https://arxiv.org/abs/2203.02155"
+    }
+  ],
+  "updated_at": "2026-12-24",
+  "translations": {
+    "en": {
+      "term": "Alignment",
+      "summary": "Making a model act in line with human intentions and values: helpful, honest and within safe limits.",
+      "body": [
+        "A model that only predicts text isn't automatically useful: it may miss the point, make things up or produce something harmful. Alignment shapes it into a good assistant, often by having people rate answers and training on those preferences.",
+        "The 2022 InstructGPT paper noted that making models bigger doesn't by itself make them better at following user intent. After tuning on human feedback, a far smaller model was preferred by its evaluators.",
+        "In longer-term discussions, alignment is also about ensuring that very capable AI keeps acting in humanity's interest."
+      ],
+      "example": "They overdid the alignment. It refuses perfectly normal medical questions."
+    }
+  }
+}

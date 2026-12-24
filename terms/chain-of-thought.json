@@ -1,0 +1,45 @@
+{
+  "id": "chain-of-thought",
+  "term": "思维链",
+  "aliases": [
+    "CoT",
+    "思考过程",
+    "chain of thought"
+  ],
+  "category": "training",
+  "summary": "让模型先一步步推理再给答案，就像做题时写草稿。",
+  "body": [
+    "数学、逻辑和编程题一步答对很难，写出中间步骤，正确率往往更高。2022 年的一篇论文发现，只要在提示词里给几个带推理过程的例子，足够大的模型解题能力就会明显提升。",
+    "后来的「推理模型」把这一步训练成了习惯，回答前会自己先想一段。界面上折叠起来的「思考过程」就是它或它的摘要，这部分通常也计费。",
+    "思考过程不一定是真实的推理依据。2023 年有研究表明，模型写出的理由可能与真正影响答案的因素不一致。"
+  ],
+  "example": "把思维链打开看看，它是从哪一步开始想歪的。",
+  "related": [
+    "token",
+    "post-training",
+    "agent"
+  ],
+  "sources": [
+    {
+      "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+      "url": "https://arxiv.org/abs/2201.11903"
+    },
+    {
+      "title": "Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting",
+      "url": "https://arxiv.org/abs/2305.04388"
+    }
+  ],
+  "updated_at": "2026-12-24",
+  "translations": {
+    "en": {
+      "term": "Chain of thought (CoT)",
+      "summary": "Having a model reason step by step before answering, like showing your work on a math problem.",
+      "body": [
+        "Math, logic and coding problems are hard to get right in one jump. A 2022 paper found that showing a sufficiently large model a few worked examples made it noticeably better at solving them.",
+        "Reasoning models are trained to do this by default. The collapsible \"thinking\" section in many apps is that reasoning or a summary of it, and it usually counts toward your bill.",
+        "Don't read it as a faithful record. A 2023 study showed that the reasons a model writes down can differ from what actually influenced its answer."
+      ],
+      "example": "Open up the chain of thought and see where it went off the rails."
+    }
+  }
+}

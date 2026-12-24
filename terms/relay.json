@@ -1,0 +1,36 @@
+{
+  "id": "relay",
+  "term": "中转站",
+  "aliases": [
+    "中转",
+    "API 中转",
+    "API relay"
+  ],
+  "category": "access",
+  "summary": "第三方搭的转发服务：你把请求发给它，它再转给模型厂商，从中收费。",
+  "body": [
+    "它多半不是厂商的授权渠道。用的人图的是付款方便、一个接口能调多家模型，或者价格低。背后的货源各不相同，有的是正规接口转售，有的来自号池或逆向。",
+    "主要风险有：对话内容会经过它的服务器，对方有能力看到并留存；模型可能被掺水；余额可能因为跑路或被封而拿不回来；通常也没有正式的服务保障。",
+    "它与正规的聚合平台、云厂商不同，后者有公开的公司主体、合同和授权。重要或敏感的业务，建议走官方或授权渠道。"
+  ],
+  "example": "便宜的中转站别充太多，说没就没了。",
+  "related": [
+    "reverse-proxy-api",
+    "model-swapping",
+    "account-pool"
+  ],
+  "sources": [],
+  "updated_at": "2026-12-24",
+  "translations": {
+    "en": {
+      "term": "API relay",
+      "summary": "A third-party service that takes your requests, forwards them to a model vendor and charges you for it.",
+      "body": [
+        "Most of these services, common in the Chinese market, aren't authorized by the vendors. People use them for easier payment, one interface to many models, or lower prices. Supply varies: some resell genuine API access, others rely on pooled accounts or reverse-engineered access.",
+        "The risks: your conversations pass through the operator's servers, where they can be read and stored; a cheaper model may be swapped in; prepaid credit can vanish overnight; and there's usually no formal support.",
+        "Legitimate aggregators and cloud platforms are different: they have a known company, contracts and authorization. Use official or authorized channels for anything important or sensitive."
+      ],
+      "example": "Don't load much credit onto a cheap relay. It could be gone tomorrow."
+    }
+  }
+}

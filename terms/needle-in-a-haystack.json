@@ -1,0 +1,41 @@
+{
+  "id": "needle-in-a-haystack",
+  "term": "大海捞针",
+  "aliases": [
+    "捞针测试",
+    "NIAH",
+    "needle in a haystack"
+  ],
+  "category": "evaluation",
+  "summary": "在超长文本里藏一句话再提问，测试模型能不能把它找出来。",
+  "body": [
+    "「针」是藏进去的一条信息，「草堆」是大量无关的文字。测试时会改变文本长度和藏的位置，看模型在哪里开始漏掉。网上有现成的开源工具可以直接跑。",
+    "它用来检验「支持很长的上下文」是不是说到做到。但它只考查找，比较简单，考得好不代表模型能读懂整本书，或把分散的信息串起来推理。",
+    "因此后来又有了升级版：同时藏好几根针、放入相似的干扰项，或者要求把几条线索连起来。"
+  ],
+  "example": "大海捞针能过，真让它通读合同找矛盾就不行了。",
+  "related": [
+    "context-rot",
+    "rag",
+    "context-engineering"
+  ],
+  "sources": [
+    {
+      "title": "gkamradt/needle-in-a-haystack",
+      "url": "https://github.com/gkamradt/needle-in-a-haystack"
+    }
+  ],
+  "updated_at": "2026-12-24",
+  "translations": {
+    "en": {
+      "term": "Needle in a haystack",
+      "summary": "A test that hides one fact in a very long text and checks whether the model can find it.",
+      "body": [
+        "The needle is the hidden fact and the haystack is a mass of unrelated text. Testers vary the length and the needle's position to see where the model starts to miss it. Open-source tools for running it are available.",
+        "It checks whether a long context window actually works. But it only tests lookup, so a good score doesn't prove a model can understand a whole book or connect scattered details.",
+        "Harder versions hide several needles, add similar-looking distractors, or require linking multiple clues."
+      ],
+      "example": "It aces needle in a haystack, but ask it to find contradictions in a contract and it's lost."
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "hallucination",
+  "term": "幻觉",
+  "aliases": [
+    "AI 幻觉",
+    "胡编",
+    "hallucination"
+  ],
+  "category": "behavior",
+  "summary": "模型一本正经地说错话：编出不存在的事实、论文或链接，语气还很肯定。",
+  "body": [
+    "模型的工作是接着往下写出「看起来合理」的文字，它并不会先去查证。遇到不知道的事，它很可能编一个像样的答案，所以人名、数字、引文和网址最容易出错。",
+    "2025 年的一篇论文认为，常见的训练和评测方式会奖励「猜一个」，而不奖励承认「不知道」，这是幻觉难以消除的原因之一。",
+    "联网搜索、让模型附上出处能减少幻觉，但不能根除。重要的信息要自己点开来源核对。"
+  ],
+  "example": "它给我列了五篇参考文献，三篇是幻觉，根本搜不到。",
+  "related": [
+    "rag",
+    "sycophancy",
+    "temperature"
+  ],
+  "sources": [
+    {
+      "title": "Why Language Models Hallucinate",
+      "url": "https://arxiv.org/abs/2509.04664"
+    }
+  ],
+  "updated_at": "2026-12-24",
+  "translations": {
+    "en": {
+      "term": "Hallucination",
+      "summary": "When a model states something false with full confidence: invented facts, papers, quotes or links.",
+      "body": [
+        "A language model writes text that sounds plausible; it doesn't check facts first. When it doesn't know something, it may well produce a convincing guess, so names, numbers, citations and URLs are the usual trouble spots.",
+        "A 2025 paper argues that common training and evaluation methods reward guessing over admitting uncertainty, which helps explain why hallucinations persist.",
+        "Web search and asking for sources reduce the problem but don't remove it. If something matters, open the source and check."
+      ],
+      "example": "It gave me five references and three were hallucinated. They don't exist anywhere."
+    }
+  }
+}

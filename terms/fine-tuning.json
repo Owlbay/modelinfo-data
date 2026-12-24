@@ -1,0 +1,42 @@
+{
+  "id": "fine-tuning",
+  "term": "微调",
+  "aliases": [
+    "精调",
+    "finetune",
+    "fine-tuning"
+  ],
+  "category": "training",
+  "summary": "在现成的模型上，用自己的数据再训练一小段，让它更擅长某类任务。",
+  "body": [
+    "相当于给一个已经毕业的人做岗位培训，不必从头教认字。常见用途是固定语气、固定输出格式，或适应某个专业领域。",
+    "全部参数都重新训练很贵，所以常用 LoRA：原模型保持不动，只训练一小组附加参数。这个方法出自 2021 年的一篇论文。",
+    "微调不等于「把资料喂给它」。如果只是想让模型能查到公司文档，用 RAG 往往更合适，资料更新时也不用重新训练。"
+  ],
+  "example": "先把提示词写好，不够再考虑微调。",
+  "related": [
+    "rag",
+    "post-training",
+    "distillation",
+    "feeding"
+  ],
+  "sources": [
+    {
+      "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+      "url": "https://arxiv.org/abs/2106.09685"
+    }
+  ],
+  "updated_at": "2026-12-24",
+  "translations": {
+    "en": {
+      "term": "Fine-tuning",
+      "summary": "Training an existing model a little more on your own data so it gets better at a particular job.",
+      "body": [
+        "Think of it as on-the-job training for someone who has already graduated. It's commonly used to lock in a tone or output format, or to adapt to a specialist field.",
+        "Retraining every parameter is expensive, so many people use LoRA, introduced in a 2021 paper: the original model stays frozen and only a small set of added parameters is trained.",
+        "Fine-tuning isn't the same as giving a model your documents. If you just want it to look things up in company files, RAG is often a better fit, and you don't have to retrain when the files change."
+      ],
+      "example": "Get the prompt right first. Only fine-tune if that isn't enough."
+    }
+  }
+}
