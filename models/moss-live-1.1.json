@@ -42,6 +42,47 @@
       "cache_write": null
     }
   ],
+  "price_details": [
+    {
+      "currency": "CNY",
+      "unit": "minute",
+      "amount": 0.25,
+      "charge": "session",
+      "modality": "audio",
+      "condition": "active"
+    },
+    {
+      "currency": "CNY",
+      "unit": "minute",
+      "amount": 0.4,
+      "charge": "session",
+      "modality": "video",
+      "condition": "active_with_video"
+    },
+    {
+      "currency": "CNY",
+      "unit": "minute",
+      "amount": 0.05,
+      "charge": "session",
+      "condition": "standby"
+    },
+    {
+      "currency": "CNY",
+      "unit": "minute",
+      "amount": 0.08,
+      "charge": "session",
+      "modality": "video",
+      "condition": "standby_with_video"
+    },
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "amount": 0.02,
+      "charge": "request",
+      "condition": "web_search",
+      "note": "按成功调用次数计费"
+    }
+  ],
   "features": [
     "tools",
     "streaming",
@@ -99,7 +140,7 @@
     {
       "title": "MOSS-Live-1.1 - MOSS API",
       "url": "https://platform.moss.cn/docs/models/moss-live-1.1",
-      "retrieved_at": "2026-12-23"
+      "retrieved_at": "2026-12-24"
     },
     {
       "title": "创建实时对话（WebSocket） - MOSS API",
