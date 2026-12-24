@@ -46,7 +46,17 @@
       "source": "https://maas.antdigital.com/dt-maas-docs/updates/lingdt-decision-1-1-upgrade"
     }
   },
-  "providers": [],
+  "providers": [
+    {
+      "id": "dtmaas",
+      "model": "lingdt-decision-1.0-27b",
+      "base_url": "https://maas-api.antdigital.com",
+      "endpoints": {
+        "systemone": "POST /v1/systemone"
+      },
+      "reasoning_param": null
+    }
+  ],
   "aliases": [],
   "translations": {
     "en": {
@@ -67,7 +77,7 @@
     {
       "title": "LingDT-Decision 调用指南 | DTMaaS 文档",
       "url": "https://maas.antdigital.com/dt-maas-docs/lingdt-decision-api-guide",
-      "retrieved_at": "2026-12-23"
+      "retrieved_at": "2026-12-24"
     }
   ]
 }

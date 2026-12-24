@@ -55,7 +55,18 @@
     "docs": "https://docs.cloud.google.com/speech-to-text/docs/v1/latest-models",
     "verified_at": "2026-12-23"
   },
-  "providers": [],
+  "providers": [
+    {
+      "id": "google-cloud-speech",
+      "model": "latest_short",
+      "base_url": "https://speech.googleapis.com",
+      "endpoints": {
+        "audio": "POST /v1/speech:recognize",
+        "batch": "POST /v1/speech:longrunningrecognize"
+      },
+      "reasoning_param": null
+    }
+  ],
   "aliases": [
     "short"
   ],
@@ -73,7 +84,7 @@
     {
       "title": "Select a transcription model（V1）| Cloud Speech-to-Text",
       "url": "https://docs.cloud.google.com/speech-to-text/docs/v1/transcription-model",
-      "retrieved_at": "2026-12-23"
+      "retrieved_at": "2026-12-24"
     },
     {
       "title": "Cloud Speech-to-Text V1 supported languages",
@@ -104,6 +115,16 @@
       "title": "Cloud Speech-to-Text client libraries（npm install @google-cloud/speech；pip install --upgrade google-cloud-speech）",
       "url": "https://docs.cloud.google.com/speech-to-text/docs/libraries",
       "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Method: speech.recognize（V1 REST）| Cloud Speech-to-Text",
+      "url": "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v1/speech/recognize",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Method: speech.longrunningrecognize（V1 REST）| Cloud Speech-to-Text",
+      "url": "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v1/speech/longrunningrecognize",
+      "retrieved_at": "2026-12-24"
     }
   ]
 }

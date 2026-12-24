@@ -51,7 +51,17 @@
     "docs": "https://maas.antdigital.com/models/modelservice-1789906291802001676",
     "verified_at": "2026-12-23"
   },
-  "providers": [],
+  "providers": [
+    {
+      "id": "dtmaas",
+      "model": "lingdt-ocr-1.1",
+      "base_url": "https://maas-api.antdigital.com",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
   "aliases": [],
   "translations": {
     "en": {
@@ -67,7 +77,12 @@
     {
       "title": "LingDT-OCR-1.1 | DTMaaS 模型信息接口（调用 ID、模态、协议、参数、价格）",
       "url": "https://maas.antdigital.com/api/v1/model-service/public/get/modelservice-1789906291802001676",
-      "retrieved_at": "2026-12-23"
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "快速接入（统一接入端点）| DTMaaS 文档",
+      "url": "https://maas.antdigital.com/dt-maas-docs/quick-access",
+      "retrieved_at": "2026-12-24"
     }
   ]
 }

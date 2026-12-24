@@ -50,7 +50,17 @@
     "docs": "https://docs.cloud.google.com/speech-to-text/docs/speech-to-text-supported-languages",
     "verified_at": "2026-12-23"
   },
-  "providers": [],
+  "providers": [
+    {
+      "id": "google-cloud-speech",
+      "model": "chirp_telephony",
+      "base_url": "https://{REGION}-speech.googleapis.com",
+      "endpoints": {
+        "audio": "POST /v2/projects/{PROJECT_ID}/locations/{REGION}/recognizers/_:recognize"
+      },
+      "reasoning_param": null
+    }
+  ],
   "aliases": [],
   "translations": {
     "zh": {
@@ -61,7 +71,7 @@
     {
       "title": "Speech-to-Text supported languages | Cloud Speech-to-Text",
       "url": "https://docs.cloud.google.com/speech-to-text/docs/speech-to-text-supported-languages",
-      "retrieved_at": "2026-12-23"
+      "retrieved_at": "2026-12-24"
     },
     {
       "title": "Cloud Speech-to-Text release notes",
@@ -77,6 +87,11 @@
       "title": "Cloud Speech-to-Text client libraries（npm install @google-cloud/speech；pip install --upgrade google-cloud-speech）",
       "url": "https://docs.cloud.google.com/speech-to-text/docs/libraries",
       "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "Method: projects.locations.recognizers.recognize（V2 REST）| Cloud Speech-to-Text",
+      "url": "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers/recognize",
+      "retrieved_at": "2026-12-24"
     }
   ]
 }

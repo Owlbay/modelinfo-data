@@ -61,6 +61,15 @@
         "audio": "POST /v1beta1/projects/{PROJECT_ID}/locations/global/publishers/google/models/gemini-2.5-pro-tts:generateContent"
       },
       "reasoning_param": null
+    },
+    {
+      "id": "google-cloud-tts",
+      "model": "gemini-2.5-pro-tts",
+      "base_url": "https://texttospeech.googleapis.com",
+      "endpoints": {
+        "audio": "POST /v1/text:synthesize"
+      },
+      "reasoning_param": null
     }
   ],
   "aliases": [],
@@ -73,7 +82,7 @@
     {
       "title": "Gemini-TTS（Gemini 2.5 Pro TTS：gemini-2.5-pro-tts；Input 8,192，Output 16,384；Cloud Text-to-Speech API 与 Vertex AI API 均可调用）| Cloud Text-to-Speech",
       "url": "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts#gemini-2-5-pro-tts",
-      "retrieved_at": "2026-12-23"
+      "retrieved_at": "2026-12-24"
     },
     {
       "title": "Text-to-Speech pricing | Google Cloud",

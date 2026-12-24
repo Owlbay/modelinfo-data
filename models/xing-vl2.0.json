@@ -52,7 +52,17 @@
     "docs": "https://www.teleai.com.cn/product/Xing_VL2",
     "verified_at": "2026-12-23"
   },
-  "providers": [],
+  "providers": [
+    {
+      "id": "teleai",
+      "model": "TeleAI/TeleMM",
+      "base_url": "https://api-maas.teleai.com.cn",
+      "endpoints": {
+        "chat": "POST /aipaas/mllm/v1/telemm30b/completions"
+      },
+      "reasoning_param": "chat_template_kwargs.enable_thinking"
+    }
+  ],
   "aliases": [
     "TeleAI/TeleMM"
   ],
@@ -70,7 +80,7 @@
     {
       "title": "Xing-VL2.0（算法编码：8005400044）接口文档（model 填写时必须为 TeleAI/TeleMM；最大生成 6144）| 天翼AI开放平台",
       "url": "https://www.teleai.com.cn/doc/V8kLnfmnH1DhV1X4lhpK/vo495VKWgXyTR4WoeD5q",
-      "retrieved_at": "2026-12-23"
+      "retrieved_at": "2026-12-24"
     }
   ]
 }

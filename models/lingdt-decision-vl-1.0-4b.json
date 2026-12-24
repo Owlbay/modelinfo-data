@@ -48,7 +48,17 @@
     "docs": "https://maas.antdigital.com/models/modelservice-1795486701620001497",
     "verified_at": "2026-12-23"
   },
-  "providers": [],
+  "providers": [
+    {
+      "id": "dtmaas",
+      "model": "lingdt-decision-vl-1.0-4b",
+      "base_url": "https://maas-api.antdigital.com",
+      "endpoints": {
+        "systemone": "POST /v1/systemone"
+      },
+      "reasoning_param": null
+    }
+  ],
   "aliases": [],
   "translations": {
     "en": {
@@ -64,7 +74,7 @@
     {
       "title": "LingDT-Decision-VL-1.0-4B | DTMaaS 模型信息接口（调用 ID、模态、协议、参数、价格）",
       "url": "https://maas.antdigital.com/api/v1/model-service/public/get/modelservice-1795486701620001497",
-      "retrieved_at": "2026-12-23"
+      "retrieved_at": "2026-12-24"
     },
     {
       "title": "Ling 及 Ming 部分模型恢复原价公告 | DTMaaS 文档（限时折扣与刊例价原价）",

@@ -59,7 +59,17 @@
       "source": "https://maas.antdigital.com/dt-maas-docs/updates/ling-3-0-retirement"
     }
   },
-  "providers": [],
+  "providers": [
+    {
+      "id": "dtmaas",
+      "model": "lingdt-3.0-flash",
+      "base_url": "https://maas-api.antdigital.com",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
   "aliases": [],
   "translations": {},
   "sources": [
@@ -77,6 +87,11 @@
       "title": "Ling 3.0 部分模型下线公告 | DTMaaS 文档",
       "url": "https://maas.antdigital.com/dt-maas-docs/updates/ling-3-0-retirement",
       "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "快速接入（统一接入端点）| DTMaaS 文档",
+      "url": "https://maas.antdigital.com/dt-maas-docs/quick-access",
+      "retrieved_at": "2026-12-24"
     }
   ]
 }

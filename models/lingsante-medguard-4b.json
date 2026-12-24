@@ -52,6 +52,15 @@
   },
   "providers": [
     {
+      "id": "dtmaas",
+      "model": "lingsante-medguard-4b",
+      "base_url": "https://maas-api.antdigital.com",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions"
+      },
+      "reasoning_param": null
+    },
+    {
       "id": "computrix",
       "model": "lingsante-medguard-4b",
       "base_url": "https://maas-api.computrix.ai",
@@ -77,7 +86,7 @@
     {
       "title": "LingSante-MedGuard-4B | DTMaaS 模型信息接口（调用 ID、模态、协议、参数、价格）",
       "url": "https://maas.antdigital.com/api/v1/model-service/public/get/modelservice-1794920007808001899",
-      "retrieved_at": "2026-12-23"
+      "retrieved_at": "2026-12-24"
     },
     {
       "title": "LingSante-MedGuard-4B | Computrix 模型页",
@@ -88,6 +97,11 @@
       "title": "LingSante-MedGuard-4B | Computrix 模型信息接口（调用地址、示例代码、协议）",
       "url": "https://computrix.ai/api/v1/model-service/public/get/modelservice-1795168023799001647",
       "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "快速接入（统一接入端点）| DTMaaS 文档",
+      "url": "https://maas.antdigital.com/dt-maas-docs/quick-access",
+      "retrieved_at": "2026-12-24"
     }
   ]
 }

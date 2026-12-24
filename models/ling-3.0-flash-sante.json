@@ -73,6 +73,16 @@
   },
   "providers": [
     {
+      "id": "dtmaas",
+      "model": "ling-3.0-flash-sante",
+      "base_url": "https://maas-api.antdigital.com",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "messages": "POST /v1/messages"
+      },
+      "reasoning_param": null
+    },
+    {
       "id": "computrix",
       "model": "ling-3.0-flash-sante",
       "base_url": "https://maas-api.computrix.ai",
@@ -98,7 +108,7 @@
     {
       "title": "Ling-3.0-flash-Sante | DTMaaS 模型信息接口（调用 ID、模态、协议、参数、价格）",
       "url": "https://maas.antdigital.com/api/v1/model-service/public/get/modelservice-1788331411494001201",
-      "retrieved_at": "2026-12-23"
+      "retrieved_at": "2026-12-24"
     },
     {
       "title": "Ling-3.0-flash-Sante | Computrix 模型页",
@@ -129,6 +139,11 @@
       "title": "Ling-3.0-flash-Sante model card | inclusionAI（Thinking mode 默认开启）",
       "url": "https://huggingface.co/inclusionAI/Ling-3.0-flash-Sante",
       "retrieved_at": "2026-12-23"
+    },
+    {
+      "title": "快速接入（统一接入端点）| DTMaaS 文档",
+      "url": "https://maas.antdigital.com/dt-maas-docs/quick-access",
+      "retrieved_at": "2026-12-24"
     }
   ]
 }
