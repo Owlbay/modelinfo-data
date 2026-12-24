@@ -28,7 +28,7 @@ func TestRepoDataPassesSchema(t *testing.T) {
 	for _, k := range model.Kinds {
 		s := load(t, k)
 		files, _ := filepath.Glob(filepath.Join("..", k.Dir(), "*.json"))
-		if len(files) == 0 && k != model.KindPlan { // 套餐目录允许暂时为空
+		if len(files) == 0 && k != model.KindPlan && k != model.KindTerm { // 套餐与词条目录允许暂时为空
 			t.Fatalf("%s/ 下没有文件", k.Dir())
 		}
 		for _, f := range files {
@@ -200,6 +200,7 @@ func TestSchemaMatchesGoTypes(t *testing.T) {
 		{model.KindVendor, reflect.TypeFor[model.Vendor]()},
 		{model.KindProvider, reflect.TypeFor[model.ProviderInfo]()},
 		{model.KindPlan, reflect.TypeFor[model.Plan]()},
+		{model.KindTerm, reflect.TypeFor[model.Term]()},
 	} {
 		t.Run(string(c.k), func(t *testing.T) {
 			s := load(t, c.k)
@@ -296,6 +297,9 @@ func TestSchemaEnums(t *testing.T) {
 			{"#/definitions/entry/properties/comparison", model.PlanComparisons},
 			{"#/definitions/entry/properties/basis", model.PlanBases},
 			{"#/definitions/estimate/properties/basis", model.PlanEstimateBases},
+		}},
+		{model.KindTerm, []enumCase{
+			{"#/properties/category", model.TermCategories},
 		}},
 	} {
 		t.Run(string(c.k), func(t *testing.T) {
@@ -492,6 +496,77 @@ func TestBrokenPlansRejectedByBoth(t *testing.T) {
 		}
 		if _, _, err := model.CheckPlan([]byte(doc), nil); err == nil {
 			t.Errorf("%s：Go 校验应拒绝", c.name)
+		}
+	}
+}
+
+// 词条的内联夹具（不读 terms/）：一份有效文档，及其上的坏例子。
+const termFixture = `{
+"id": "distillation",
+"term": "蒸馏",
+"aliases": ["知识蒸馏", "distillation"],
+"category": "training",
+"summary": "用大模型的输出去训练小模型。",
+"body": ["大模型当老师，小模型当学生。"],
+"example": "八成是蒸的。",
+"related": ["fine-tuning"],
+"sources": [{"title": "Distilling the Knowledge in a Neural Network", "url": "https://arxiv.org/abs/1503.02531"}],
+"updated_at": "2026-12-24",
+"translations": {"en": {"term": "Distillation", "summary": "Training a small model on a large one.", "body": ["The large model teaches."], "example": "Probably distilled."}}
+}`
+
+// 词条的合法写法两边都接受（含恰好到上限的长度），坏文档两边都拒绝。
+func TestTermsBoth(t *testing.T) {
+	s := load(t, model.KindTerm)
+	zh := func(n int) string { return strings.Repeat("字", n) }
+	const (
+		summary, enSummary = `"summary": "用大模型的输出去训练小模型。"`, `"summary": "Training a small model on a large one."`
+		body, enBody       = `"body": ["大模型当老师，小模型当学生。"]`, `"body": ["The large model teaches."]`
+	)
+	cases := []struct {
+		name, from, to string
+		ok             bool
+	}{
+		{"原样", "", "", true},
+		{"空数组", `"related": ["fine-tuning"]`, `"related": []`, true},
+		{"summary 60 字", summary, `"summary": "` + zh(60) + `"`, true},
+		{"body 200 字", body, `"body": ["` + zh(200) + `"]`, true},
+		{"英文 summary 160 字", enSummary, `"summary": "` + zh(160) + `"`, true},
+		{"英文 body 500 字", enBody, `"body": ["` + zh(500) + `"]`, true},
+
+		{"缺少字段", `"term": "蒸馏",`, ``, false},
+		{"未知字段", `"term": "蒸馏",`, `"term": "蒸馏", "foo": 1,`, false},
+		{"ID 大写", `"id": "distillation"`, `"id": "Distillation"`, false},
+		{"term 为空", `"term": "蒸馏"`, `"term": ""`, false},
+		{"别名重复", `"知识蒸馏", "distillation"`, `"知识蒸馏", "知识蒸馏"`, false},
+		{"分类取值", `"category": "training"`, `"category": "misc"`, false},
+		{"summary 换行", summary, `"summary": "一\n二"`, false},
+		{"summary 61 字", summary, `"summary": "` + zh(61) + `"`, false},
+		{"body 为空", body, `"body": []`, false},
+		{"body 201 字", body, `"body": ["` + zh(201) + `"]`, false},
+		{"example 为空串", `"example": "八成是蒸的。"`, `"example": ""`, false},
+		{"related 重复", `["fine-tuning"]`, `["fine-tuning", "fine-tuning"]`, false},
+		{"来源不是 https", `"url": "https://`, `"url": "http://`, false},
+		{"来源有多余字段", `"title": "Dis`, `"retrieved_at": "2026-12-24", "title": "Dis`, false},
+		{"日期格式", `"2026-12-24"`, `"2026/12/24"`, false},
+		{"缺 translations.en", `"translations": {"en": {`, `"translations": {"fr": {`, false},
+		{"译文缺字段", `"term": "Distillation", `, ``, false},
+		{"英文 summary 161 字", enSummary, `"summary": "` + zh(161) + `"`, false},
+		{"英文 body 501 字", enBody, `"body": ["` + zh(501) + `"]`, false},
+	}
+	for _, c := range cases {
+		doc := strings.Replace(termFixture, c.from, c.to, 1)
+		if c.from != "" && doc == termFixture {
+			t.Fatalf("%s：替换没有生效", c.name)
+		}
+		n, err := jsonx.Parse([]byte(doc))
+		if err != nil {
+			t.Fatalf("%s：%v", c.name, err)
+		}
+		errs := s.Validate(n)
+		_, _, goErr := model.CheckTerm([]byte(doc))
+		if (len(errs) == 0) != c.ok || (goErr == nil) != c.ok {
+			t.Errorf("%s：schema %v，Go %v，应接受 = %v", c.name, errs, goErr, c.ok)
 		}
 	}
 }

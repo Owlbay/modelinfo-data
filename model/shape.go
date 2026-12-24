@@ -18,12 +18,13 @@ const (
 	KindVendor   Kind = "vendor"
 	KindProvider Kind = "provider"
 	KindPlan     Kind = "plan"
+	KindTerm     Kind = "term"
 )
 
-// Kinds 是全部实体种类，按校验顺序（被引用的在前；套餐引用模型，排在模型之后）。
-var Kinds = []Kind{KindVendor, KindProvider, KindModel, KindPlan}
+// Kinds 是全部实体种类，按校验顺序（被引用的在前；套餐引用模型，排在模型之后；词条只引用词条，排在最后）。
+var Kinds = []Kind{KindVendor, KindProvider, KindModel, KindPlan, KindTerm}
 
-// Dir 返回该种类数据文件所在的目录名：models、vendors、providers、plans。
+// Dir 返回该种类数据文件所在的目录名：models、vendors、providers、plans、terms。
 func (k Kind) Dir() string { return string(k) + "s" }
 
 // goType 返回该种类对应的 Go 结构体类型。
@@ -35,6 +36,8 @@ func (k Kind) goType() reflect.Type {
 		return reflect.TypeFor[ProviderInfo]()
 	case KindPlan:
 		return reflect.TypeFor[Plan]()
+	case KindTerm:
+		return reflect.TypeFor[Term]()
 	}
 	return reflect.TypeFor[Model]()
 }

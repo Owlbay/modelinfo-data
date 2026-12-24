@@ -3,6 +3,7 @@ package model
 import (
 	"bytes"
 	"encoding/json"
+	"slices"
 	"strings"
 	"testing"
 	"testing/fstest"
@@ -305,8 +306,8 @@ func TestPlanFields(t *testing.T) {
 	if got := strings.Join(Fields(KindPlan), ","); got != want {
 		t.Fatalf("套餐字段顺序：%s", got)
 	}
-	if KindPlan.Dir() != "plans" || Kinds[len(Kinds)-1] != KindPlan {
-		t.Fatalf("KindPlan 应排在最后、目录为 plans：%v %s", Kinds, KindPlan.Dir())
+	if KindPlan.Dir() != "plans" || slices.Index(Kinds, KindPlan) < slices.Index(Kinds, KindModel) {
+		t.Fatalf("KindPlan 应排在模型之后、目录为 plans：%v %s", Kinds, KindPlan.Dir())
 	}
 }
 
