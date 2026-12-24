@@ -644,6 +644,9 @@ Usage：一项是一个模型的原厂基准跑完一套（三题）的用量。
 | `prompting` | 提示与玩法 | Prompting |
 | `agent` | 智能体与编程 | Agents & coding |
 | `access` | 渠道与计费 | Access & billing |
+| `industry` | 行业与外号 | Industry & nicknames |
+
+`industry` 收公司与模型的外号、行业角色、创业方式、立场与阵营。讲技术、用法或计费的词仍放前面的分类。
 
 示例（内容仅示意格式）：
 

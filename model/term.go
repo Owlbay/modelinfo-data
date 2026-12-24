@@ -50,7 +50,7 @@ type TermTranslation struct {
 }
 
 // TermCategories 是词条分类，声明顺序即展示顺序。新增取值时同时更新 schema/term.schema.json 与 docs/fields.md。
-var TermCategories = []string{"behavior", "training", "evaluation", "prompting", "agent", "access"}
+var TermCategories = []string{"behavior", "training", "evaluation", "prompting", "agent", "access", "industry"}
 
 // 词条文字的长度上限，按 Unicode 字符计。同时写在 schema/term.schema.json 的 pattern 里（body 段数除外）。
 const (
