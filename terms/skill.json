@@ -1,0 +1,47 @@
+{
+  "id": "skill",
+  "term": "Skill",
+  "aliases": [
+    "技能",
+    "技能包",
+    "Agent Skills",
+    "skills"
+  ],
+  "category": "agent",
+  "summary": "给智能体用的「做事说明书」，把一类任务的做法打包，用到时才读取。",
+  "body": [
+    "它通常是一个文件夹，里面有一份 SKILL.md，写着什么时候用、按什么步骤做，还可以带上脚本和模板。智能体平时只看名字和简介，需要时才读全文，所以不太占上下文。",
+    "这个格式由 Anthropic 在 2025 年 10 月推出，后来作为开放标准发布，被多家工具采用。它和 MCP 的分工是：MCP 让 AI 连得上工具，Skill 教 AI 怎么把事做好。",
+    "别人写的 Skill 可能带有会执行的脚本，也可能藏着恶意指令。安装前先看内容，只用信得过的来源。"
+  ],
+  "example": "把写周报的要求做成 Skill，以后一句话就按格式出。",
+  "related": [
+    "mcp",
+    "agent",
+    "context-engineering",
+    "distilled-colleague"
+  ],
+  "sources": [
+    {
+      "title": "Introducing Agent Skills | Claude by Anthropic",
+      "url": "https://www.anthropic.com/news/skills"
+    },
+    {
+      "title": "Agent Skills Overview - Agent Skills",
+      "url": "https://agentskills.io/home"
+    }
+  ],
+  "updated_at": "2026-12-24",
+  "translations": {
+    "en": {
+      "term": "Skill",
+      "summary": "A packaged how-to for an agent: instructions for one kind of task, loaded only when it's needed.",
+      "body": [
+        "It's usually a folder with a SKILL.md file saying when to use it and what steps to follow, plus optional scripts and templates. The agent normally sees only the name and description and reads the rest when needed, so it takes up little context.",
+        "Anthropic introduced the format in October 2025 and later released it as an open standard that many tools have adopted. MCP connects an AI to tools; a skill teaches it how to do the job well.",
+        "Skills written by others may include scripts that run on your machine, or hidden malicious instructions. Read one before installing it and stick to sources you trust."
+      ],
+      "example": "Turn the weekly report rules into a skill, and one sentence gets you the right format."
+    }
+  }
+}

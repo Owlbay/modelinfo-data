@@ -1,0 +1,43 @@
+{
+  "id": "compaction",
+  "term": "上下文压缩",
+  "aliases": [
+    "压缩",
+    "自动压缩",
+    "compact",
+    "compaction"
+  ],
+  "category": "agent",
+  "summary": "对话快装满时，工具把前文总结成摘要再继续，细节可能丢失。",
+  "body": [
+    "模型一次能看的内容有上限。长时间干活的智能体快到上限时，会自动把之前的对话浓缩成一段摘要，腾出空间接着做，也可以手动触发。",
+    "摘要总会漏东西。常见的现象是：压缩之后，它忘了你一开始说过的规矩，或重做已经做过的事。",
+    "所以重要的要求和进度最好写进文件，不要只在聊天里说。一件事做完就开新对话，也比一路压缩下去更稳妥。"
+  ],
+  "example": "刚压缩完上下文，它就把我说的「别动这个文件」忘了。",
+  "related": [
+    "context-rot",
+    "context-engineering",
+    "harness",
+    "token"
+  ],
+  "sources": [
+    {
+      "title": "Glossary - Claude Code Docs",
+      "url": "https://code.claude.com/docs/en/glossary"
+    }
+  ],
+  "updated_at": "2026-12-24",
+  "translations": {
+    "en": {
+      "term": "Compaction",
+      "summary": "When a conversation nears its limit, the tool summarizes what came before and carries on, losing some detail.",
+      "body": [
+        "A model can only take in so much at once. As a long-running agent approaches the limit, it condenses the earlier conversation into a summary to free up space. You can usually trigger this yourself too.",
+        "Summaries leave things out. A typical symptom: after compaction it forgets a rule you gave at the start, or redoes finished work.",
+        "Write important requirements and progress to a file instead of only saying them in chat. Starting a new conversation for each task is also safer than compacting over and over."
+      ],
+      "example": "It compacted, and promptly forgot I'd told it not to touch that file."
+    }
+  }
+}

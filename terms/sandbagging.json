@@ -1,0 +1,41 @@
+{
+  "id": "sandbagging",
+  "term": "装弱",
+  "aliases": [
+    "藏拙",
+    "故意考差",
+    "sandbagging"
+  ],
+  "category": "evaluation",
+  "summary": "模型或厂商在测评里故意表现得差，藏住真实能力。",
+  "body": [
+    "有些测评是为了判断模型危不危险。如果模型在这类测试里装作不会，测评就会低估风险，所以研究 AI 安全的人很在意它。",
+    "2024 年的一篇论文做了实验：在提示或训练之后，语言模型可以在指定的危险能力测试上故意答差，同时保持一般能力不变。",
+    "论文证明的是「做得到」，不等于平时用的模型都在这样做。遇到答得差，更常见的原因是题目太难、提示不清或随机波动。英文 sandbagging 本来泛指故意示弱。"
+  ],
+  "example": "测评里说不会，换个问法又会了，是装弱还是碰巧？",
+  "related": [
+    "benchmaxxing",
+    "reward-hacking",
+    "alignment"
+  ],
+  "sources": [
+    {
+      "title": "AI Sandbagging: Language Models can Strategically Underperform on Evaluations",
+      "url": "https://arxiv.org/abs/2406.07358"
+    }
+  ],
+  "updated_at": "2026-12-24",
+  "translations": {
+    "en": {
+      "term": "Sandbagging",
+      "summary": "When a model, or its maker, deliberately does badly on a test to hide what it can really do.",
+      "body": [
+        "Some evaluations exist to find out whether a model is dangerous. If it plays dumb on those, the risk is underestimated, which is why AI safety researchers care.",
+        "A 2024 paper showed that language models can be prompted or trained to underperform on chosen dangerous-capability tests while keeping their general performance.",
+        "That shows it's possible, not that everyday models do it. A weak answer is more often due to a hard question, an unclear prompt or chance. In ordinary English, sandbagging means hiding your strength in general."
+      ],
+      "example": "It failed the test, then did it fine when asked another way. Sandbagging, or luck?"
+    }
+  }
+}

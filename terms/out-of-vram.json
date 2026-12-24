@@ -1,0 +1,42 @@
+{
+  "id": "out-of-vram",
+  "term": "爆显存",
+  "aliases": [
+    "显存溢出",
+    "显存不足",
+    "OOM",
+    "CUDA out of memory"
+  ],
+  "category": "access",
+  "summary": "模型或任务太大，显卡的显存装不下，程序报错停下。",
+  "body": [
+    "显存是显卡自带的内存。跑模型时，参数、对话内容和中间结果都要放进去，放不下就会报错，常见提示是「CUDA out of memory」，简称 OOM。",
+    "模型能装下，不代表一直够用：上下文越长、同时处理的请求越多、图片分辨率越高，占用就越大，所以常有聊着聊着才爆的情况。",
+    "常见的解决办法是：换量化版或更小的模型，缩短上下文，减少并发，或者把一部分放到普通内存里，代价是变慢。"
+  ],
+  "example": "上下文一拉长就爆显存，换个 4bit 的试试。",
+  "related": [
+    "quantization",
+    "moe",
+    "open-weights"
+  ],
+  "sources": [
+    {
+      "title": "请问ModelScope显存够了吗，够了的话怎么解决爆显存的问题？ - 阿里云开发者社区",
+      "url": "https://developer.aliyun.com/ask/657723"
+    }
+  ],
+  "updated_at": "2026-12-24",
+  "translations": {
+    "en": {
+      "term": "Out of VRAM",
+      "summary": "The model or task is too big for the graphics card's memory, so the program stops with an error.",
+      "body": [
+        "VRAM is the memory on a graphics card. Running a model means fitting its parameters, the conversation and intermediate results into it. If they don't fit, you get an error such as \"CUDA out of memory\", or OOM for short.",
+        "Loading the model successfully isn't the end of it. Longer context, more simultaneous requests and higher image resolution all use more, so it often fails partway through a session.",
+        "Typical fixes: use a quantized or smaller model, shorten the context, handle fewer requests at once, or move part of it to ordinary memory, which is slower."
+      ],
+      "example": "It runs out of VRAM as soon as the context gets long. Try a 4-bit version."
+    }
+  }
+}

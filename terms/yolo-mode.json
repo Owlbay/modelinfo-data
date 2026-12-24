@@ -1,0 +1,47 @@
+{
+  "id": "yolo-mode",
+  "term": "YOLO 模式",
+  "aliases": [
+    "YOLO",
+    "跳过确认",
+    "全自动模式",
+    "YOLO mode"
+  ],
+  "category": "agent",
+  "summary": "关掉逐步确认，让智能体不再询问，直接执行几乎所有操作。",
+  "body": [
+    "YOLO 是英文「你只活一次」的缩写，有豁出去的意思。编程智能体默认会在改文件、运行命令前问一句；开了这个模式就不问了，省事，也没人把关。各家工具的正式名称不同。",
+    "风险在于它在哪里运行。在自己的电脑上，一条错误命令就可能删掉文件或泄露密钥。Claude Code 的官方文档要求，只在容器、虚拟机这类隔离环境里使用这种模式。",
+    "如果只是嫌确认太多，可以把常用的安全操作加进允许清单，不必全部放开。"
+  ],
+  "example": "开了 YOLO 去吃饭，回来发现文件没了。",
+  "related": [
+    "human-in-the-loop",
+    "agent",
+    "vibe-coding",
+    "lethal-trifecta"
+  ],
+  "sources": [
+    {
+      "title": "What is YOLO Mode? | Docker",
+      "url": "https://www.docker.com/blog/what-is-yolo-mode"
+    },
+    {
+      "title": "Choose a permission mode - Claude Code Docs",
+      "url": "https://code.claude.com/docs/en/permission-modes"
+    }
+  ],
+  "updated_at": "2026-12-24",
+  "translations": {
+    "en": {
+      "term": "YOLO mode",
+      "summary": "Turning off confirmations so an agent carries out almost everything without asking first.",
+      "body": [
+        "YOLO stands for \"you only live once\". Coding agents normally ask before changing files or running commands. In this mode they don't, which is convenient and leaves nobody checking. Each tool has its own official name for it.",
+        "What matters is where it runs. On your own computer, one wrong command can delete files or leak credentials. Claude Code's docs say to use its version only in isolated environments such as containers or virtual machines.",
+        "If the prompts are simply annoying, put common safe actions on an allowlist instead of switching everything off."
+      ],
+      "example": "I turned on YOLO mode, went to lunch, and came back to missing files."
+    }
+  }
+}
