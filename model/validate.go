@@ -23,6 +23,8 @@ var (
 	Categories = []string{"text", "multimodal", "image", "video", "speech", "music", "ocr", "embedding", "rerank", "translation", "moderation", "decision", "3d", "world", "embodied"}
 	Units      = []string{"1M_tokens", "1M_characters", "1M_bytes", "image", "second", "minute", "hour", "request", "page"}
 	Statuses   = []string{"preview", "active", "deprecated", "retired"}
+	// WeightStatuses 是 weights.status 的取值：开源（公开权重）、闭源、未知。
+	WeightStatuses = []string{"open", "closed", "unknown"}
 	// Langs 是译文可用的语言（原文多为英文，少数为中文）。
 	Langs = []string{"zh", "en"}
 	// PriceCharges、PriceModalities、PriceServiceTiers、PriceBillingGranularities 是 price_details 的受控枚举。
@@ -144,6 +146,7 @@ func Validate(m Model, reg *Registry) error {
 	limits(add, "limits", m.Limits)
 	modalities(add, "modalities", m.Modalities)
 	category(add, "category", m.Category, m.Modalities)
+	weights(add, "weights", m.Weights)
 	if m.Reasoning.Efforts == nil {
 		add("reasoning.efforts", "不能为 null，没有时写空数组")
 	}

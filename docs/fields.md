@@ -14,7 +14,7 @@
 
 ## 模型 `models/<id>.json`
 
-公开接口 [`/v1/models`](https://modelinfo.dev/v1/models) 按应用的字段白名单输出（前四个与 OpenAI Models API 一致）；`providers`、`translations`、`sources` 是维护字段，不进入 `/v1/models`。`category`、`price_details`、`info.lifecycle`、`snapshot_lifecycle` 在格式上可省略；其中 `category` 本仓库的每个模型都要写（测试会检查），其余没有时省略。读取本仓库数据需要数据格式 v0.8.0 或更新的版本。这四个字段都会输出（`info.lifecycle` 随 `info`），文件里没有写的不出现在接口里。
+公开接口 [`/v1/models`](https://modelinfo.dev/v1/models) 按应用的字段白名单输出（前四个与 OpenAI Models API 一致）；`providers`、`translations`、`sources` 是维护字段，不进入 `/v1/models`。`category`、`weights`、`price_details`、`info.lifecycle`、`snapshot_lifecycle` 在格式上可省略；其中 `category` 本仓库的每个模型都要写（测试会检查），其余没有时省略。读取本仓库数据需要数据格式 v0.8.0 或更新的版本；写入 `weights` 的文件需要包含该字段的更新格式版本。这些可省略字段都会输出（`info.lifecycle` 随 `info`），文件里没有写的不出现在接口里。
 
 | 字段 | 类型 | 含义与规则 |
 |---|---|---|
@@ -24,6 +24,7 @@
 | `owned_by` | string | 模型厂商 ID，必须存在于 `vendors/`。转售平台、云托管的第三方模型不算该平台的模型 |
 | `name` | string | 显示名称，按官方写法，不能为空 |
 | `category` | string | 用途分类，一个模型只有一个，见 [Category](#category)。格式上可省略，本仓库的模型都要写；不写 `null` |
+| `weights` | Weights | **可省略**。权重是否公开及开源协议，见 [Weights](#weights)。尚未填写时省略整个对象，不写 `null` |
 | `api.types` | string[] | 支持的接口类型，至少一项，取值见下表 |
 | `api.sdk` | string[] | 可调用该模型的 SDK 包名（npm 或 PyPI，可含子路径），不重复；没有时 `[]`。同一厂商的 Python 与 Node 包名不同时两个都写，如阿里云百炼的 `dashscope`（PyPI）与 `dashscope-sdk-official`（npm）；某个包不支持该接口时不写 |
 | `limits.context` | integer \| null | 上下文窗口（Token），正整数 |
@@ -56,6 +57,7 @@
 | `api.types`、`providers[].endpoints` 的键 | `chat`（OpenAI Chat Completions 兼容）· `messages`（Anthropic Messages 兼容）· `responses`（OpenAI Responses 兼容）· `interactions`（Google Interactions）· `completions` · `generate` · `batch` · `realtime` · `embeddings` · `images` · `video` · `audio` · `3d` · `rerank` · `ocr` · `moderation` · `systemone`（System One 接口，不生成文本：决策模型传 `state` + 类型化 `questions`，返回各选项概率；抽取模型传 `state` + 类型化 `fields`，返回类型化取值与置信度） |
 | `modalities.*` | `text` · `image` · `audio` · `video` · `document` · `embedding` · `score` · `3d` |
 | `category` | `text` · `multimodal` · `image` · `video` · `speech` · `music` · `ocr` · `embedding` · `rerank` · `translation` · `moderation` · `decision` · `3d` · `world` · `embodied` |
+| `weights.status` | `open` · `closed` · `unknown` |
 | `features` | `tools` · `structured_output` · `streaming` · `caching` · `batch` · `web_search` · `code_execution` · `computer_use` · `fine_tuning` · `editing` · `voice_cloning` · `diarization` · `timestamps`（含义见 [Features](#features)） |
 | `prices[].unit`、`price_details[].unit` | `1M_tokens` · `1M_characters` · `1M_bytes` · `image` · `second` · `minute` · `hour` · `request` · `page` |
 | `price_details[].charge` | `input` · `output` · `cache_read` · `cache_write` · `session` · `request` |
@@ -71,6 +73,33 @@
 - 只把调用方提供的音频合进视频，如对口型、音频驱动的数字人。
 - 声音由单独的语音合成产生，模型只负责画面，如先合成讲稿语音、再驱动数字人。
 - 官方文档没有说明有无声音，或只写了可用音频作参考。
+
+### Weights
+
+`weights` 记录模型权重是否由厂商官方公开发布、可公开下载，以及所用开源协议。整个对象可省略；写出时 `status` 与 `license` 都必须出现。本格式合并、发版并且应用升级之前，不要在数据文件中使用该字段。
+
+「开源」按厂商官方发布、可公开下载的权重理解。自定义权重许可（如厂商自拟的模型许可）仍算开源，协议名照官方写法记录。仅提供 API、没有公开权重的记为闭源。官方没有写明的标为未知，不从同系列其他模型、模型名或第三方聚合站推断。
+
+| 字段 | 类型 | 含义 |
+|---|---|---|
+| `status` | string | `open` 开源：官方发布可公开下载的权重 · `closed` 闭源：仅提供 API 或官方未发布可下载权重 · `unknown` 未知：官方页面没有写明 |
+| `license` | string \| null | 开源协议的官方名称，照官方写法（如 `Apache License 2.0`、`MIT`、厂商自拟许可的官方名称）。`status` 为 `closed` 或 `unknown` 时必须为 `null`。`status` 为 `open` 但官方未写出协议名时也写 `null`，不编造协议名 |
+
+协议对应的官方页面（许可证文本、模型卡上的许可说明、官方博客中的许可声明）写入已有的 `sources`，不另设来源字段，也不为此放宽第三方来源规则。Hugging Face、ModelScope 上厂商官方组织的模型卡或 LICENSE，仍按现有来源规则：官网没有写明时可用。
+
+```json
+"weights": {
+  "status": "open",
+  "license": "Apache License 2.0"
+}
+```
+
+```json
+"weights": {
+  "status": "closed",
+  "license": null
+}
+```
 
 ### Category
 

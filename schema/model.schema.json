@@ -35,6 +35,10 @@
       "description": "（可省略）用途分类，一个模型一个；判定规则与模态要求见 docs/fields.md / Optional primary use category.",
       "$ref": "#/definitions/category"
     },
+    "weights": {
+      "description": "（可省略）权重是否公开及开源协议。尚未填写时省略整个对象；协议页写入 sources / Optional weight availability and license.",
+      "$ref": "#/definitions/weights"
+    },
     "api": {
       "description": "接口类型与官方 SDK / API types and official SDK packages.",
       "type": "object",
@@ -175,6 +179,27 @@
     },
     "category": {
       "enum": ["text", "multimodal", "image", "video", "speech", "music", "ocr", "embedding", "rerank", "translation", "moderation", "decision", "3d", "world", "embodied"]
+    },
+    "weightStatus": {
+      "description": "open 开源（公开权重）· closed 闭源 · unknown 未知",
+      "enum": ["open", "closed", "unknown"]
+    },
+    "weights": {
+      "description": "权重公开情况与开源协议；写出时 status 与 license 都必须出现 / Weight availability and license.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "license"],
+      "properties": {
+        "status": {
+          "description": "open 开源 · closed 闭源 · unknown 未知 / open, closed, or unknown.",
+          "$ref": "#/definitions/weightStatus"
+        },
+        "license": {
+          "description": "开源协议的官方名称；闭源、未知或官方未写出协议名时为 null。status 为 closed 或 unknown 时必须为 null，由 go run ./cmd/check 检查 / Official license name; null when closed, unknown, or unnamed.",
+          "type": ["string", "null"],
+          "pattern": "\\S"
+        }
+      }
     },
     "date": {
       "type": "string",

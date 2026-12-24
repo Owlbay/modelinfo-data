@@ -15,8 +15,8 @@ func TestOldJSONStillValid(t *testing.T) {
 	if err != nil {
 		t.Fatalf("旧 JSON 应继续通过：%v", err)
 	}
-	if m.Info.Lifecycle != nil || m.PriceDetails != nil || m.SnapshotLifecycle != nil {
-		t.Fatalf("旧 JSON 不应带出新字段：%+v %+v %+v", m.Info.Lifecycle, m.PriceDetails, m.SnapshotLifecycle)
+	if m.Info.Lifecycle != nil || m.PriceDetails != nil || m.SnapshotLifecycle != nil || m.Weights != nil {
+		t.Fatalf("旧 JSON 不应带出新字段：%+v %+v %+v %+v", m.Info.Lifecycle, m.PriceDetails, m.SnapshotLifecycle, m.Weights)
 	}
 	out, err := Format(KindModel, raw)
 	if err != nil || !bytes.Equal(out, raw) {

@@ -32,7 +32,7 @@
 
 1. 确认厂商已在 `vendors/`、供应商已在 `providers/` 中；没有就先新建（见[下文](#新增厂商或供应商)）。
 2. 复制同一厂商的一个相近模型文件为 `models/<id>.json`，**文件名与 `id` 一致**。`id` 用厂商的稳定模型 ID；带日期的快照 ID、`-latest` 等放进 `aliases`，不另建文件。
-3. 逐个字段对照官方页面填写；查不到的写 `null` 或 `[]`，不要保留复制来的旧值。`category` 按 [docs/fields.md](docs/fields.md#category) 的「专用优先」顺序选一个；`features` 只标官方文档明确写出的能力（见 [Features](docs/fields.md#features)），依据页面列进 `sources`。`category` 每个模型都要写（测试会检查），拿不准时在 PR 中说明取舍。
+3. 逐个字段对照官方页面填写；查不到的写 `null` 或 `[]`，不要保留复制来的旧值。`category` 按 [docs/fields.md](docs/fields.md#category) 的「专用优先」顺序选一个；`features` 只标官方文档明确写出的能力（见 [Features](docs/fields.md#features)），依据页面列进 `sources`。`category` 每个模型都要写（测试会检查），拿不准时在 PR 中说明取舍。`weights` 在格式 PR 合并、发版并且应用升级之后才填写，规则见 [docs/fields.md](docs/fields.md#weights)。
 4. `sources` 列出你用到的每个官方页面，模型详情页排第一并与 `info.docs` 相同；`retrieved_at` 与 `info.verified_at` 写今天的日期。
 5. 运行 `go run ./cmd/check --fix`。
 
@@ -212,4 +212,4 @@ go run ./cmd/check --stale
 1. 改 `model/model.go`（套餐是 `model/plan.go`，词条的定义与校验都在 `model/term.go`；字段顺序即标准顺序）与 `model/validate.go`；
 2. 同步 `schema/*.schema.json` 与 `docs/fields.md`；`go test ./schema` 会检查 schema 的字段、必填项与枚举是否与 Go 一致，并用 schema 校验全部数据；
 3. 公开接口 `/v1/models` 的字段只增不改。
-4. 给已有种类**加字段**时不能直接要求必填：线上应用用固定版本的 `model` 包严格解码，数据合并后几秒就同步。顺序是：先以**可省略**字段（Go 里带 `omitempty`）发格式 PR 与新版本，现有数据不动；应用升级依赖并发布；之后才合并使用新字段的数据。要改成必填时，等全部文件都有了它，再按同样的顺序走一遍。删字段或改字段含义反过来：先让数据不再使用它，再发版删除。给已有枚举**加取值**也按这个顺序。已按此加入的有 `info.lifecycle`、`snapshot_lifecycle`、`price_details`、`prices[].unit` 的 `1M_bytes`、模型的 `category`、厂商的 `country` 与 `features` 的 8 个新取值；格式 PR 只改格式、校验、schema 与文档，不改任何现有数据文件。
+4. 给已有种类**加字段**时不能直接要求必填：线上应用用固定版本的 `model` 包严格解码，数据合并后几秒就同步。顺序是：先以**可省略**字段（Go 里带 `omitempty`）发格式 PR 与新版本，现有数据不动；应用升级依赖并发布；之后才合并使用新字段的数据。要改成必填时，等全部文件都有了它，再按同样的顺序走一遍。删字段或改字段含义反过来：先让数据不再使用它，再发版删除。给已有枚举**加取值**也按这个顺序。已按此加入的有 `info.lifecycle`、`snapshot_lifecycle`、`price_details`、`prices[].unit` 的 `1M_bytes`、模型的 `category`、厂商的 `country`、`features` 的 8 个新取值与模型的 `weights`；格式 PR 只改格式、校验、schema 与文档，不改任何现有数据文件。
