@@ -1,0 +1,208 @@
+{
+  "id": "gemini-helium-cyber-permissive",
+  "object": "model",
+  "created": 1797984000,
+  "owned_by": "google",
+  "name": "Gemini Helium for cyber",
+  "category": "multimodal",
+  "api": {
+    "types": [
+      "generate",
+      "chat",
+      "batch",
+      "interactions"
+    ],
+    "sdk": [
+      "@google/genai",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 1048576,
+    "input": null,
+    "output": 65536
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "document"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "minimal",
+      "low",
+      "medium",
+      "high",
+      "xhigh"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 1.5,
+      "output": 7.5,
+      "cache_read": 0.075,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching",
+    "batch",
+    "web_search",
+    "code_execution",
+    "computer_use"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-23",
+    "knowledge_cutoff": "2026-03",
+    "description": "Gemini Helium for cyber (`gemini-helium-cyber-permissive`) is a version of Gemini Helium built for high-volume defensive cybersecurity workflows. Use Helium for cyber to continuously scan for vulnerabilities, triage CVE reachability, draft patches, verify web security findings in authorized tests, and run parallel security subagents. Helium for cyber is a Google Frontier Cyber Model subject to Section 31 of the Service Specific Terms (for details, see Abuse monitoring).",
+    "docs": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium#cyber",
+    "verified_at": "2026-12-24"
+  },
+  "providers": [
+    {
+      "id": "vertex-ai",
+      "model": "gemini-helium-cyber-permissive",
+      "base_url": "https://aiplatform.googleapis.com",
+      "endpoints": {
+        "generate": "POST /v1/projects/{PROJECT_ID}/locations/global/publishers/google/models/gemini-helium-cyber-permissive:generateContent",
+        "interactions": "POST /v1/projects/{PROJECT_ID}/locations/global/interactions"
+      },
+      "reasoning_param": "generationConfig.thinkingConfig.thinkingLevel",
+      "reasoning_params": {
+        "generate": "generationConfig.thinkingConfig.thinkingLevel",
+        "interactions": "generation_config.thinking_level"
+      }
+    },
+    {
+      "id": "vertex-ai",
+      "model": "google/gemini-helium-cyber-permissive",
+      "base_url": "https://aiplatform.googleapis.com",
+      "endpoints": {
+        "chat": "POST /v1/projects/{PROJECT_ID}/locations/global/endpoints/openapi/chat/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Gemini Helium for cyber（`gemini-helium-cyber-permissive`）是 Gemini Helium 的一个版本，面向大批量防御性网络安全工作流。使用 Helium for cyber 可持续扫描漏洞、研判 CVE 可达性、起草补丁、在授权测试中验证 Web 安全发现，并运行并行安全子智能体。Helium for cyber 是一款 Google Frontier Cyber Model，受《服务专用条款》第 31 节约束（详情请参阅滥用监控）。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Gemini Helium（Gemini Helium for cyber；Model ID gemini-helium-cyber-permissive；Allowlist only / Fairwind Program；GA behind an allowlist as a short-term availability model；Gemini platform API only；默认 HIGH，支持 MINIMAL、LOW、MEDIUM、HIGH、XHIGH；Computer use Supported；Batch inference API and SDK only；Knowledge cutoff March 2026）| Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium#cyber",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Model versions and lifecycle | Gemini platform | Google Cloud Documentation（gemini-helium-cyber-permissive，December 23, 2026）",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/model-versions",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Gemini platform pricing | Google Cloud（Gemini Helium Cyber Permissive Global 标准价 $1.50 / $7.50，cache read $0.075）",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Thinking（Gemini Helium for cyber：MINIMAL、LOW、MEDIUM、HIGH、XHIGH；默认 HIGH）| Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/capabilities/thinking",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Interactions API（Supported models 含 Gemini Helium for cyber）| Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/capabilities/interactions",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Interactions API developer guide（POST /v1/projects/PROJECT_ID/locations/global/interactions）| Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/capabilities/interactions/developer-guide",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Chat Completions API（支持的模型含 Gemini Helium for cyber）| Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/migrate/openai",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Batch inference（支持的模型含 Gemini Helium for cyber）| Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/consumption-options/batch-inference",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Structured output（支持的模型含 Gemini Helium for cyber）| Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/capabilities/control-generated-output",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Context caching（Implicit / durable caching 支持的模型含 Gemini Helium for cyber；explicit caching 不支持）| Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/capabilities/context-caching",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Function calling（支持的模型含 Gemini Helium for cyber）| Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/tools/function-calling",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Get started with the Gemini platform（API_ENDPOINT https://aiplatform.googleapis.com；npm install @google/genai）| Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/start",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "OpenAI compatibility（base_url https://aiplatform.googleapis.com/v1/projects/{project_id}/locations/{location}/endpoints/openapi；模型名 google/<model>） | Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/start/openai",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Get started with the latest Gemini models（latest Gemini models 统一 1,048,576 Token 上限；默认单次请求输出 65,536；gemini-helium-cyber-permissive 支持 minimal / xhigh）| Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/start/get-started-with-gemini-4",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Developer's guide to Gemini Helium（Helium for cyber 仅 Gemini platform API；global / us；thinkingConfig.thinkingLevel）| Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/guides/gemini-helium",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Release notes（December 23, 2026：Gemini Helium for cyber GA；仅 Gemini platform API；global / us）| Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/release-notes",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Text generation（streamGenerateContent 流式输出）| Gemini platform | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/capabilities/send-chat-prompts-gemini",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Grounding with Google Search（支持的模型含 Gemini Helium for cyber）",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/tools/grounding/grounding-with-google-search",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Code execution（支持的模型含 Gemini Helium for cyber）",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/tools/code-execution",
+      "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "Computer use（支持的模型含 Gemini Helium for cyber）",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/tools/computer-use",
+      "retrieved_at": "2026-12-24"
+    }
+  ]
+}
