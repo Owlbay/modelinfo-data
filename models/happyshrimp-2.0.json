@@ -1,0 +1,133 @@
+{
+  "id": "happyshrimp-2.0",
+  "object": "model",
+  "created": 1798156800,
+  "owned_by": "alibaba",
+  "name": "HappyShrimp 2.0",
+  "category": "music",
+  "weights": {
+    "status": "closed",
+    "license": null
+  },
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "input": null,
+      "output": 0.2,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "price_details": [
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "amount": 0.2,
+      "charge": "output",
+      "modality": "audio",
+      "condition": "without_reference_audio",
+      "billing_granularity": "request",
+      "note": "无参考音频输入，按输出音乐首数计费，与时长无关"
+    },
+    {
+      "currency": "CNY",
+      "unit": "request",
+      "amount": 0.4,
+      "charge": "output",
+      "modality": "audio",
+      "condition": "with_reference_audio",
+      "billing_granularity": "request",
+      "note": "有参考音频输入，按输出音乐首数计费，与参考音频条数无关"
+    }
+  ],
+  "features": [
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-25",
+    "knowledge_cutoff": null,
+    "description": "HappyShrimp 2.0 支持文生音乐、参考生音乐和音乐编辑：通过提示词描述曲风、情绪、乐器、演唱方式及歌曲结构生成音乐，可选自定义歌词；也可引入最多 3 条参考音频进行参考创作、改编或对作品做精细化编辑。生成音频时长为 10 秒至 10 分钟，输出采样率 44.1 kHz 的 MP3 与 WAV 音频。",
+    "docs": "https://help.aliyun.com/zh/model-studio/happyshrimp-2-0",
+    "verified_at": "2026-12-26"
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "happyshrimp-2.0",
+      "base_url": "https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com",
+      "endpoints": {
+        "audio": "POST /api/v1/services/aigc/music-generation/music-synthesis"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "HappyShrimp 2.0 supports text-to-music, reference-to-music, and music editing: generate music by describing the genre, mood, instruments, vocals, and song structure in a prompt, with optional custom lyrics; or provide up to 3 reference audio clips for reference-based creation, adaptation, or fine-grained editing. Generated audio ranges from 10 seconds to 10 minutes, output as 44.1 kHz MP3 and WAV audio."
+    }
+  },
+  "sources": [
+    {
+      "title": "happyshrimp-2.0 模型信息-大模型服务平台百炼(Model Studio)-阿里云帮助中心",
+      "url": "https://help.aliyun.com/zh/model-studio/happyshrimp-2-0",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "title": "happyshrimp-2.0 model information - Alibaba Cloud Model Studio",
+      "url": "https://help.aliyun.com/en/model-studio/happyshrimp-2-0",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "title": "模型上架与更新 | 阿里云百炼（2026-12-25 上架 happyshrimp-2.0）",
+      "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "title": "模型价格 | 阿里云百炼（HappyShrimp，元/首）",
+      "url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "title": "Model inference pricing | Alibaba Cloud Model Studio（HappyShrimp，CNY per track）",
+      "url": "https://help.aliyun.com/en/model-studio/model-pricing",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "title": "HappyShrimp-音乐生成 | 阿里云百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/happyshrimp-guide",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "title": "HappyShrimp-音乐生成API参考 | 阿里云百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/happyshrimp-music-generation-api-reference",
+      "retrieved_at": "2026-12-26"
+    }
+  ]
+}
