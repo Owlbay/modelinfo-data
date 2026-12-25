@@ -1,0 +1,131 @@
+{
+  "id": "macaron-v1.1-venti-max",
+  "object": "model",
+  "created": 1798156800,
+  "owned_by": "mindlab",
+  "name": "Macaron-V1.1-Venti-Max",
+  "category": "multimodal",
+  "weights": {
+    "status": "closed",
+    "license": null
+  },
+  "api": {
+    "types": [
+      "chat",
+      "messages"
+    ],
+    "sdk": [
+      "anthropic",
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 1048576,
+    "input": 1048576,
+    "output": 131072
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 4,
+      "output": 20,
+      "cache_read": 0.2,
+      "cache_write": 0.2
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-25",
+    "knowledge_cutoff": null,
+    "description": "Deeply optimized for Coding scenarios, balancing inference speed and code quality to efficiently handle complex development tasks.",
+    "docs": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/macaron-v1-1-venti-max-by-mindlab",
+    "verified_at": "2026-12-26"
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "mindlab/macaron-v1.1-venti-max",
+      "base_url": "https://{WorkspaceId}.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": "reasoning_effort"
+    },
+    {
+      "id": "alibaba",
+      "model": "mindlab/macaron-v1.1-venti-max",
+      "base_url": "https://{WorkspaceId}.ap-southeast-1.maas.aliyuncs.com/apps/anthropic",
+      "endpoints": {
+        "messages": "POST /v1/messages"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "mindlab/macaron-v1.1-venti-max"
+  ],
+  "translations": {
+    "zh": {
+      "description": "深度优化编程场景，在推理速度与代码质量之间取得平衡，高效应对复杂开发任务。"
+    }
+  },
+  "sources": [
+    {
+      "title": "mindlab/macaron-v1.1-venti-max — Alibaba Cloud Model Studio",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/macaron-v1-1-venti-max-by-mindlab",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "title": "mindlab/macaron-v1.1-venti-max（推理服务供应商 MindLab；输入模态 Text, Image, Video；Context Window 1048576、Max Input 1048576、Max Output 131072；Function Calling/Structured output/Cache 支持；International：Input 4、Output 20、Input cache hit 0.2、Explicit cache creation 0.2 USD per 1M tokens）| Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/macaron-v1-1-venti-max-by-mindlab",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "title": "mindlab/macaron-v1.1-venti-max 模型信息（深度优化编程场景；输入模态 Text Image Video；深度思考相关上下文限制）| 阿里云百炼",
+      "url": "https://www.alibabacloud.com/help/zh/model-studio/macaron-v1-1-venti-max-by-mindlab",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "title": "Macaron-MindLab（仅新加坡地域；列出 mindlab/macaron-v1.1-venti-max；OpenAI 兼容 /compatible-mode/v1 chat.completions 与 Anthropic 兼容 /apps/anthropic/v1/messages；hybrid reasoning，reasoning_effort low/medium/high/xhigh/max；stream、response_format、tools 支持）| Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/macaron-mindlab",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "title": "Model lifecycle and updates（2026-12-25 mindlab/macaron-v1.1-venti-max）| Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "title": "Model Studio model pricing（mindlab/macaron-v1.1-venti-max International：Input $4、Output $20 per 1M tokens）| Alibaba Cloud",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "retrieved_at": "2026-12-26"
+    }
+  ]
+}
