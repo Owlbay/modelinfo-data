@@ -51,8 +51,10 @@ func TestOptionalNewFieldsAcceptedByBoth(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
+	// 先去掉样本自带的顶层 weights，作为旧文件使用，下面再插入
+	old := regexp.MustCompile(`(?m)^  "weights": \{\n(?:    .*\n)*  \},\n`).ReplaceAllString(string(raw), "")
 	// 核验日期随数据更新，不写死
-	doc := regexp.MustCompile(`"verified_at": "[^"]*"\n  }`).ReplaceAllString(string(raw), `"verified_at": "2026-11-12",
+	doc := regexp.MustCompile(`"verified_at": "[^"]*"\n  }`).ReplaceAllString(old, `"verified_at": "2026-11-12",
     "lifecycle": {
       "shutdown_date": "2027-06-01",
       "source": "https://example.com/deprecation"

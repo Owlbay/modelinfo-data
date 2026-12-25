@@ -41,6 +41,8 @@ func sample(t *testing.T) []byte {
 	if err != nil {
 		t.Fatal(err)
 	}
+	// 去掉顶层 weights：样本用作不带该字段的旧数据，需要时由 withWeights 插入
+	raw = regexp.MustCompile(`(?m)^  "weights": \{\n(?:    .*\n)*  \},\n`).ReplaceAll(raw, nil)
 	// 核验日期随数据更新，统一成固定值，测试里的文本替换才不受影响
 	return regexp.MustCompile(`"verified_at": "[^"]*"`).ReplaceAll(raw, []byte(`"verified_at": "2026-11-12"`))
 }
