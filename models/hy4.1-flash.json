@@ -50,7 +50,27 @@
     "docs": "https://hunyuan.tencent.com/model/hy-model",
     "verified_at": "2026-12-24"
   },
-  "providers": [],
+  "providers": [
+    {
+      "id": "fireworks",
+      "model": "accounts/fireworks/models/hy4p1-flash",
+      "base_url": "https://api.fireworks.ai/inference/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "input": 0.07,
+          "output": 0.281,
+          "cache_read": 0.003,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
   "aliases": [],
   "translations": {
     "en": {
@@ -92,6 +112,11 @@
       "title": "【大模型服务平台 TokenHub】&【智能体开发平台 ADP】& 【云开发 CloudBase】关于 Hy4 flash 模型静默升级为 Hy4.1 flash 模型的通知（API model 仍为 hy4-flash，计费不变）",
       "url": "https://cloud.tencent.com/announce/detail/2636",
       "retrieved_at": "2026-12-24"
+    },
+    {
+      "title": "HY4.1 Flash API & Playground | Fireworks AI",
+      "url": "https://fireworks.ai/models/fireworks/hy4p1-flash",
+      "retrieved_at": "2026-12-26"
     }
   ]
 }
