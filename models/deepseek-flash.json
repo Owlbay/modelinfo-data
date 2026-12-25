@@ -193,6 +193,26 @@
           "cache_write": null
         }
       ]
+    },
+    {
+      "id": "huawei",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "base_url": "https://api.modelarts-maas.com",
+      "endpoints": {
+        "chat": "POST /openai/v1/chat/completions",
+        "messages": "POST /anthropic/v1/messages"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "messages": "reasoning_effort"
+      },
+      "reasoning_efforts": [
+        "none",
+        "low",
+        "high",
+        "max"
+      ]
     }
   ],
   "aliases": [
@@ -289,6 +309,31 @@
       "title": "Computer Use",
       "url": "https://api-docs.deepseek.com/guides/computer_use",
       "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "模型列表 | 华为云 MaaS",
+      "url": "https://support.huaweicloud.com/model-list-maas/model_list_0001.html",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "title": "OpenAI兼容接口 | 华为云 MaaS",
+      "url": "https://support.huaweicloud.com/model-call-maas/model-call-021.html",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "title": "Anthropic兼容接口 | 华为云 MaaS",
+      "url": "https://support.huaweicloud.com/model-call-maas/model-call-022.html",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "title": "文本生成模型计费 | 华为云 MaaS",
+      "url": "https://support.huaweicloud.com/price-maas/price-maas-0002.html",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "title": "Billing for Text Generation Models | Huawei Cloud MaaS",
+      "url": "https://support.huaweicloud.com/intl/en-us/price-maas/price-maas-0002.html",
+      "retrieved_at": "2026-12-26"
     }
   ]
 }
