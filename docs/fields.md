@@ -14,7 +14,7 @@
 
 ## 模型 `models/<id>.json`
 
-公开接口 [`/v1/models`](https://modelinfo.dev/v1/models) 按应用的字段白名单输出（前四个与 OpenAI Models API 一致）；`providers`、`translations`、`sources` 是维护字段，不进入 `/v1/models`。`category`、`weights`、`price_details`、`info.lifecycle`、`snapshot_lifecycle` 在格式上可省略；其中 `category` 本仓库的每个模型都要写（测试会检查），其余没有时省略。读取本仓库数据需要数据格式 v0.8.0 或更新的版本；写入 `weights` 的文件需要包含该字段的更新格式版本。这些可省略字段都会输出（`info.lifecycle` 随 `info`），文件里没有写的不出现在接口里。
+公开接口 [`/v1/models`](https://modelinfo.dev/v1/models) 按应用的字段白名单输出（前四个与 OpenAI Models API 一致）；`providers`、`translations`、`sources` 是维护字段，不进入 `/v1/models`。`category`、`weights`、`price_details`、`info.lifecycle`、`snapshot_lifecycle` 在格式上可省略；其中 `category`、`weights` 本仓库的每个模型都要写（测试会检查），其余没有时省略。读取本仓库数据需要数据格式 v0.11.0 或更新的版本（`weights` 从该版本起支持）。这些可省略字段都会输出（`info.lifecycle` 随 `info`），文件里没有写的不出现在接口里。
 
 | 字段 | 类型 | 含义与规则 |
 |---|---|---|
@@ -24,7 +24,7 @@
 | `owned_by` | string | 模型厂商 ID，必须存在于 `vendors/`。转售平台、云托管的第三方模型不算该平台的模型 |
 | `name` | string | 显示名称，按官方写法，不能为空 |
 | `category` | string | 用途分类，一个模型只有一个，见 [Category](#category)。格式上可省略，本仓库的模型都要写；不写 `null` |
-| `weights` | Weights | **可省略**。权重是否公开及开源协议，见 [Weights](#weights)。尚未填写时省略整个对象，不写 `null` |
+| `weights` | Weights | 权重是否公开及开源协议，见 [Weights](#weights)。格式上可省略，本仓库的每个模型都要写（测试会检查）；不写 `null` |
 | `api.types` | string[] | 支持的接口类型，至少一项，取值见下表 |
 | `api.sdk` | string[] | 可调用该模型的 SDK 包名（npm 或 PyPI，可含子路径），不重复；没有时 `[]`。同一厂商的 Python 与 Node 包名不同时两个都写，如阿里云百炼的 `dashscope`（PyPI）与 `dashscope-sdk-official`（npm）；某个包不支持该接口时不写 |
 | `limits.context` | integer \| null | 上下文窗口（Token），正整数 |
@@ -76,7 +76,7 @@
 
 ### Weights
 
-`weights` 记录厂商官方是否公开发布过这个模型的权重，以及权重所用的协议。整个对象可省略；写出时 `status` 与 `license` 都必须出现。本格式合并、发版并且应用升级之前，不要在数据文件中使用该字段。
+`weights` 记录厂商官方是否公开发布过这个模型的权重，以及权重所用的协议。整个对象在格式上可省略，本仓库的每个模型都要写（测试会检查）；写出时 `status` 与 `license` 都必须出现。
 
 | 字段 | 类型 | 含义 |
 |---|---|---|
@@ -114,6 +114,7 @@
 
 - 通用协议统一写全称，大小写固定，如 `Apache License 2.0`、`MIT License`、`Creative Commons Attribution 4.0 International`；模型卡上的 `apache-2.0`、`mit` 标签换成对应全称。遇到其他通用协议，用 SPDX 列出的全称。
 - 厂商自拟协议照 LICENSE 标题原文写。
+- 模型卡与仓库 LICENSE 文件写的协议不一致时，以 LICENSE 文件为准。
 - 一个模型有多份协议时，写约束权重的那一份，不写代码的协议。
 
 #### 来源

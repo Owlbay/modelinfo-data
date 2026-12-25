@@ -23,15 +23,23 @@ func TestRepoData(t *testing.T) {
 		t.Fatalf("数据过少：%d 个模型、%d 个厂商、%d 个供应商", len(ds.Models), len(ds.Vendors), len(ds.Providers))
 	}
 	// 标准格式是 Format 的不动点
+	var noWeights []string
 	for _, f := range ds.Models {
 		out, err := Format(KindModel, f.Raw)
 		if err != nil || !bytes.Equal(out, f.Raw) {
 			t.Errorf("%s：不是标准格式", f.Path)
 		}
-		// category 在格式里可省略（兼容旧数据），仓库内的模型都必须有
-		if m, _, err := Decode(f.Raw); err != nil || m.Category == nil {
+		// category、weights 在格式里可省略（兼容旧数据），仓库内的模型都必须有
+		m, _, err := Decode(f.Raw)
+		if err != nil || m.Category == nil {
 			t.Errorf("%s：缺少 category", f.Path)
 		}
+		if err != nil || m.Weights == nil {
+			noWeights = append(noWeights, strings.TrimSuffix(filepath.Base(f.Path), ".json"))
+		}
+	}
+	if len(noWeights) > 0 {
+		t.Errorf("%d 个模型缺少 weights：%s", len(noWeights), strings.Join(noWeights, "、"))
 	}
 }
 
