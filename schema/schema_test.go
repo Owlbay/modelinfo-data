@@ -82,6 +82,11 @@ func TestOptionalNewFieldsAcceptedByBoth(t *testing.T) {
   "snapshot_lifecycle": [
     {"id": "qwen3.8-max-0902", "shutdown_date": "2027-01-01"}
   ],`, 1)
+	doc = strings.Replace(doc, `"category": "multimodal",`, `"category": "multimodal",
+  "weights": {
+    "status": "closed",
+    "license": null
+  },`, 1)
 	formatted, err := model.Format(model.KindModel, []byte(doc))
 	if err != nil {
 		t.Fatal(err)
@@ -278,6 +283,7 @@ func TestSchemaEnums(t *testing.T) {
 			{"#/definitions/priceDetail/properties/service_tier", model.PriceServiceTiers},
 			{"#/definitions/priceDetail/properties/billing_granularity", model.PriceBillingGranularities},
 			{"#/properties/info/properties/status", model.Statuses},
+			{"#/definitions/weightStatus", model.WeightStatuses},
 			{"#/properties/translations/propertyNames", model.Langs},
 		}},
 		{model.KindPlan, []enumCase{

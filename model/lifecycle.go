@@ -7,6 +7,27 @@ import (
 	"strings"
 )
 
+// weights 检查可省略的 weights 对象；w 为 nil 表示省略。
+func weights(add func(string, string, ...any), path string, w *Weights) {
+	if w == nil {
+		return
+	}
+	if !slices.Contains(WeightStatuses, w.Status) {
+		add(path+".status", "只能是 %s", strings.Join(WeightStatuses, "、"))
+	}
+	if w.License != nil && strings.TrimSpace(*w.License) == "" {
+		add(path+".license", "不能为空，没有时写 null")
+	}
+	switch w.Status {
+	case "open":
+		// 开源但官方未写出协议名时 license 为 null，不编造协议名
+	case "closed", "unknown":
+		if w.License != nil {
+			add(path+".license", "status 为 %s 时必须为 null", w.Status)
+		}
+	}
+}
+
 // lifecycle 检查模型级生命周期字段；lc 为 nil 表示省略。
 func lifecycle(add func(string, string, ...any), path string, lc *Lifecycle) {
 	if lc == nil {

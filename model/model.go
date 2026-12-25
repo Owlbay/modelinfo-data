@@ -31,6 +31,14 @@ type Modalities struct {
 	Output []string `json:"output"`
 }
 
+// Weights 是模型权重的公开情况与开源协议。写出时 status 与 license 都必须出现。
+// status 为 open 时 license 为官方协议名称，官方未写出协议名时为 null；
+// status 为 closed 或 unknown 时 license 必须为 null。协议页写入已有 sources，不另设字段。
+type Weights struct {
+	Status  string  `json:"status"`  // open 开源 · closed 闭源 · unknown 未知
+	License *string `json:"license"` // 开源协议的官方名称；闭源、未知或官方未写出协议名时为 null
+}
+
 // Lifecycle 是模型的弃用与下线计划。各字段均可省略；未知或官方未宣布时省略整个对象。
 type Lifecycle struct {
 	DeprecationNoticeDate *string  `json:"deprecation_notice_date,omitempty"` // 官方发出弃用/下线通知的日期 YYYY-MM-DD
@@ -97,7 +105,9 @@ type Model struct {
 	Name    string `json:"name"`
 	// Category 是用途分类（取值见 Categories），每个模型至多一个；可省略。
 	Category *string `json:"category,omitempty"`
-	API      struct {
+	// Weights 是权重是否公开及所用协议。整个对象可省略；尚未填写时省略。
+	Weights *Weights `json:"weights,omitempty"`
+	API     struct {
 		Types []string `json:"types"`
 		SDK   []string `json:"sdk"`
 	} `json:"api"`

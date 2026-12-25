@@ -14,7 +14,7 @@
 
 ## 模型 `models/<id>.json`
 
-公开接口 [`/v1/models`](https://modelinfo.dev/v1/models) 按应用的字段白名单输出（前四个与 OpenAI Models API 一致）；`providers`、`translations`、`sources` 是维护字段，不进入 `/v1/models`。`category`、`price_details`、`info.lifecycle`、`snapshot_lifecycle` 在格式上可省略；其中 `category` 本仓库的每个模型都要写（测试会检查），其余没有时省略。读取本仓库数据需要数据格式 v0.8.0 或更新的版本。这四个字段都会输出（`info.lifecycle` 随 `info`），文件里没有写的不出现在接口里。
+公开接口 [`/v1/models`](https://modelinfo.dev/v1/models) 按应用的字段白名单输出（前四个与 OpenAI Models API 一致）；`providers`、`translations`、`sources` 是维护字段，不进入 `/v1/models`。`category`、`weights`、`price_details`、`info.lifecycle`、`snapshot_lifecycle` 在格式上可省略；其中 `category` 本仓库的每个模型都要写（测试会检查），其余没有时省略。读取本仓库数据需要数据格式 v0.8.0 或更新的版本；写入 `weights` 的文件需要包含该字段的更新格式版本。这些可省略字段都会输出（`info.lifecycle` 随 `info`），文件里没有写的不出现在接口里。
 
 | 字段 | 类型 | 含义与规则 |
 |---|---|---|
@@ -24,6 +24,7 @@
 | `owned_by` | string | 模型厂商 ID，必须存在于 `vendors/`。转售平台、云托管的第三方模型不算该平台的模型 |
 | `name` | string | 显示名称，按官方写法，不能为空 |
 | `category` | string | 用途分类，一个模型只有一个，见 [Category](#category)。格式上可省略，本仓库的模型都要写；不写 `null` |
+| `weights` | Weights | **可省略**。权重是否公开及开源协议，见 [Weights](#weights)。尚未填写时省略整个对象，不写 `null` |
 | `api.types` | string[] | 支持的接口类型，至少一项，取值见下表 |
 | `api.sdk` | string[] | 可调用该模型的 SDK 包名（npm 或 PyPI，可含子路径），不重复；没有时 `[]`。同一厂商的 Python 与 Node 包名不同时两个都写，如阿里云百炼的 `dashscope`（PyPI）与 `dashscope-sdk-official`（npm）；某个包不支持该接口时不写 |
 | `limits.context` | integer \| null | 上下文窗口（Token），正整数 |
@@ -56,6 +57,7 @@
 | `api.types`、`providers[].endpoints` 的键 | `chat`（OpenAI Chat Completions 兼容）· `messages`（Anthropic Messages 兼容）· `responses`（OpenAI Responses 兼容）· `interactions`（Google Interactions）· `completions` · `generate` · `batch` · `realtime` · `embeddings` · `images` · `video` · `audio` · `3d` · `rerank` · `ocr` · `moderation` · `systemone`（System One 接口，不生成文本：决策模型传 `state` + 类型化 `questions`，返回各选项概率；抽取模型传 `state` + 类型化 `fields`，返回类型化取值与置信度） |
 | `modalities.*` | `text` · `image` · `audio` · `video` · `document` · `embedding` · `score` · `3d` |
 | `category` | `text` · `multimodal` · `image` · `video` · `speech` · `music` · `ocr` · `embedding` · `rerank` · `translation` · `moderation` · `decision` · `3d` · `world` · `embodied` |
+| `weights.status` | `open` · `closed` · `unknown` |
 | `features` | `tools` · `structured_output` · `streaming` · `caching` · `batch` · `web_search` · `code_execution` · `computer_use` · `fine_tuning` · `editing` · `voice_cloning` · `diarization` · `timestamps`（含义见 [Features](#features)） |
 | `prices[].unit`、`price_details[].unit` | `1M_tokens` · `1M_characters` · `1M_bytes` · `image` · `second` · `minute` · `hour` · `request` · `page` |
 | `price_details[].charge` | `input` · `output` · `cache_read` · `cache_write` · `session` · `request` |
@@ -71,6 +73,70 @@
 - 只把调用方提供的音频合进视频，如对口型、音频驱动的数字人。
 - 声音由单独的语音合成产生，模型只负责画面，如先合成讲稿语音、再驱动数字人。
 - 官方文档没有说明有无声音，或只写了可用音频作参考。
+
+### Weights
+
+`weights` 记录厂商官方是否公开发布过这个模型的权重，以及权重所用的协议。整个对象可省略；写出时 `status` 与 `license` 都必须出现。本格式合并、发版并且应用升级之前，不要在数据文件中使用该字段。
+
+| 字段 | 类型 | 含义 |
+|---|---|---|
+| `status` | string | `open` 开源：厂商官方发布过可下载权重 · `closed` 闭源：查过官方页面，没有对应权重 · `unknown` 未知：无法确定 |
+| `license` | string \| null | 权重的协议名，写法见下文。`status` 为 `closed` 或 `unknown` 时必须为 `null`。`status` 为 `open` 但官方没有写明协议时也写 `null`，不编造协议名 |
+
+#### 判定规则
+
+按顺序判断，命中即停：
+
+| 顺序 | 情况 | `status` | `license` |
+|---|---|---|---|
+| 1 | 厂商官方发布过可下载权重，且能对应到这个模型 | `open` | 官方协议名；没写明时 `null` |
+| 2 | 有相近的官方权重，但官方没说明与这个 API 模型是否相同；或官方页面互相矛盾 | `unknown` | `null` |
+| 3 | 查过官方模型页和厂商官方权重组织（没有组织也算查过），没有对应权重 | `closed` | `null` |
+| 4 | 官方页面与存档都打不开，无法做第 3 步的检查 | `unknown` | `null` |
+
+「能对应」指：官方文档或模型卡点名这个 API 模型 ID，或两边的模型名、版本、规格一致且官方没有说明两者不同。官方明确说两者是不同模型时，按没有对应权重处理。
+
+不得从模型名、同系列其他模型或第三方页面推断。闭源不要求官方写出「闭源」二字。
+
+以下情况按此认定：
+
+- 自拟协议、限制商用的权重也算开源。这个字段记录的是权重能否下载，使用限制由协议名体现。
+- 需要登录或同意条款才能下载的算开源；只向个别获批客户开放的不算公开发布。
+- 曾经公开、后来撤下的权重仍算开源，来源用存档。
+
+例子：
+
+- `glm-5.4`：Z.ai 官方组织发布了 `zai-org/GLM-5.4`，记 `open`，协议名从模型卡取。
+- `qwen3.8-flash`：开源的是 Flash-Next，两者规格不同，官方没说权重相同，按第 2 条记 `unknown`。
+- 只提供 API、官方组织里也没有权重的模型，记 `closed`。
+
+#### 协议名写法
+
+- 通用协议统一写全称，大小写固定，如 `Apache License 2.0`、`MIT License`、`Creative Commons Attribution 4.0 International`；模型卡上的 `apache-2.0`、`mit` 标签换成对应全称。遇到其他通用协议，用 SPDX 列出的全称。
+- 厂商自拟协议照 LICENSE 标题原文写。
+- 一个模型有多份协议时，写约束权重的那一份，不写代码的协议。
+
+#### 来源
+
+- `open`：`sources` 必须有权重页或写明协议的官方页，`retrieved_at` 写核对当天；已有同一网址时只更新日期。
+- `closed`、`unknown`：不强制加来源，避免塞入无关页面。
+- 只为填写 `weights` 做核对时不改 `info.verified_at`，这不是整份复核。
+
+来源写入已有的 `sources`，不另设字段，也不为此放宽第三方来源规则：第三方转载、量化版、聚合站不算。Hugging Face、ModelScope 上厂商官方组织的模型卡或 LICENSE，仍按现有来源规则：官网没有写明时可用。官方页面已撤下时可用存档，见 [Source](#source)。
+
+```json
+"weights": {
+  "status": "open",
+  "license": "Apache License 2.0"
+}
+```
+
+```json
+"weights": {
+  "status": "closed",
+  "license": null
+}
+```
 
 ### Category
 
