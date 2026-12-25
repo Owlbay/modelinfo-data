@@ -81,6 +81,25 @@
         "messages": "POST /api/anthropic/v1/messages"
       },
       "reasoning_param": "reasoning_effort"
+    },
+    {
+      "id": "fireworks",
+      "model": "accounts/fireworks/models/glm-5p4",
+      "base_url": "https://api.fireworks.ai/inference/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "input": 1.4,
+          "output": 4.4,
+          "cache_read": 0.26,
+          "cache_write": null
+        }
+      ]
     }
   ],
   "aliases": [],
@@ -134,6 +153,11 @@
       "title": "Claude API 兼容（/api/anthropic/v1/messages, glm-5.4） | 智谱AI开放文档",
       "url": "https://docs.bigmodel.cn/cn/guide/develop/claude/introduction",
       "retrieved_at": "2026-12-03"
+    },
+    {
+      "title": "GLM-5.4 API & Playground | Fireworks AI",
+      "url": "https://fireworks.ai/models/fireworks/glm-5p4",
+      "retrieved_at": "2026-12-25"
     }
   ]
 }
