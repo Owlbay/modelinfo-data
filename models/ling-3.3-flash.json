@@ -1,0 +1,113 @@
+{
+  "id": "ling-3.3-flash",
+  "object": "model",
+  "created": 1798156800,
+  "owned_by": "ant",
+  "name": "Ling-3.3-flash",
+  "category": "multimodal",
+  "weights": {
+    "status": "open",
+    "license": "MIT License"
+  },
+  "api": {
+    "types": [
+      "chat",
+      "messages"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 1048576,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 2.2,
+      "output": 8.8,
+      "cache_read": 0.22,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-25",
+    "knowledge_cutoff": null,
+    "description": "We introduce Ling-3.3-flash, a native multimodal mixture-of-experts model with 560B total parameters and 25B active per token. It supports text, image, and video inputs in a 1M-token context window. At the same parameter scale as Ling-3.2-flash, Ling-3.3-flash scores 41 on the Artificial Analysis Intelligence Index v5.1.1, up 11 points from 30.",
+    "docs": "https://developer.ant-ling.com/en/docs/models/ling",
+    "verified_at": "2026-12-26"
+  },
+  "providers": [
+    {
+      "id": "ant",
+      "model": "Ling-3.3-flash",
+      "base_url": "https://api.ant-ling.com",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "messages": "POST /anthropic/v1/messages"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [
+    "Ling-3.3-flash"
+  ],
+  "translations": {
+    "zh": {
+      "description": "我们推出 Ling-3.3-flash，这是一款原生多模态混合专家模型，总参数 560B，每个 token 激活 25B。它在 1M token 的上下文窗口中支持文本、图像和视频输入。在与 Ling-3.2-flash 相同的参数规模下，Ling-3.3-flash 在 Artificial Analysis Intelligence Index v5.1.1 上得分 41，比 30 分提高了 11 分。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Ling | Ant Ling Docs（系列页；Ling-3.3-flash 尚无独立详情页）",
+      "url": "https://developer.ant-ling.com/en/docs/models/ling",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "title": "Pricing | Ant Ling Docs（Ling-3.3-flash 标准价：输入 ¥2.20 / 输出 ¥8.80 / 缓存读取 ¥0.22 每 1M tokens）",
+      "url": "https://developer.ant-ling.com/en/docs/models/price",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "title": "定价 | 蚂蚁百灵开发者文档（Ling-3.3-flash 标准价：输入 ¥2.20 / 输出 ¥8.80 / 缓存读取 ¥0.22 每百万 token）",
+      "url": "https://developer.ant-ling.com/zh-CN/docs/models/price",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "title": "inclusionAI/Ling-3.3-flash 模型卡 | Hugging Face（license: mit；560B 总参数 / 25B 激活；text、image、video 输入；1M-token 上下文；默认开启 thinking）",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "title": "inclusionAI/Ling-3.3-flash config.json | Hugging Face（text_config.max_position_embeddings: 1048576）",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash/blob/main/config.json",
+      "retrieved_at": "2026-12-25"
+    },
+    {
+      "title": "Public Summary of Training Content — Ling-3.3-flash（投放日期 2026-12-25）",
+      "url": "https://huggingface.co/inclusionAI/AI-Transparency/resolve/main/Ling-3.3-flash_TDS-Summary.pdf",
+      "retrieved_at": "2026-12-25"
+    }
+  ]
+}
