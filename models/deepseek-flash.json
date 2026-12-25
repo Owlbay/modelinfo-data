@@ -78,7 +78,7 @@
     "knowledge_cutoff": null,
     "description": "V4.1-Flash-1214 systematically addresses key limitations of its predecessor and dramatically reduces end-to-end task time through parallel tool calls at comparable output lengths. On benchmarks, it now rivals open-source models several times its size in overall performance, though a gap remains with leading proprietary models.",
     "docs": "https://api-docs.deepseek.com/quick_start/pricing",
-    "verified_at": "2026-12-17"
+    "verified_at": "2026-12-26"
   },
   "providers": [
     {
@@ -193,6 +193,104 @@
           "cache_write": null
         }
       ]
+    },
+    {
+      "id": "byteplus",
+      "model": "deepseek-v4-1-flash-261214",
+      "base_url": "https://ark.ap-southeast.bytepluses.com/api/v3",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "responses": "reasoning.effort"
+      },
+      "reasoning_efforts": [
+        "none",
+        "low",
+        "high",
+        "max"
+      ],
+      "prices": [
+        {
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "input": 0.3,
+          "output": 1.2,
+          "cache_read": 0.006,
+          "cache_write": null
+        }
+      ]
+    },
+    {
+      "id": "byteplus",
+      "model": "deepseek-v4-1-flash-261214",
+      "base_url": "https://ark.ap-southeast.bytepluses.com/api/compatible",
+      "endpoints": {
+        "messages": "POST /v1/messages"
+      },
+      "reasoning_param": "output_config.effort",
+      "prices": [
+        {
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "input": 0.3,
+          "output": 1.2,
+          "cache_read": 0.006,
+          "cache_write": null
+        }
+      ]
+    },
+    {
+      "id": "byteplus",
+      "model": "deepseek-v4-1-flash-economy-261214",
+      "base_url": "https://ark.ap-southeast.bytepluses.com/api/v3",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "responses": "reasoning.effort"
+      },
+      "reasoning_efforts": [
+        "none",
+        "low",
+        "high",
+        "max"
+      ],
+      "prices": [
+        {
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "input": 0.24,
+          "output": 0.96,
+          "cache_read": 0.005,
+          "cache_write": null
+        }
+      ]
+    },
+    {
+      "id": "byteplus",
+      "model": "deepseek-v4-1-flash-economy-261214",
+      "base_url": "https://ark.ap-southeast.bytepluses.com/api/compatible",
+      "endpoints": {
+        "messages": "POST /v1/messages"
+      },
+      "reasoning_param": "output_config.effort",
+      "prices": [
+        {
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "input": 0.24,
+          "output": 0.96,
+          "cache_read": 0.005,
+          "cache_write": null
+        }
+      ]
     }
   ],
   "aliases": [
@@ -289,6 +387,51 @@
       "title": "Computer Use",
       "url": "https://api-docs.deepseek.com/guides/computer_use",
       "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "Model catalog | BytePlus ModelArk",
+      "url": "https://docs.byteplus.com/en/docs/modelark/model-list",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "title": "Pricing | BytePlus ModelArk",
+      "url": "https://docs.byteplus.com/en/docs/modelark/model-pricing",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "title": "Model releases | BytePlus ModelArk",
+      "url": "https://docs.byteplus.com/en/docs/modelark/model-release-announcement",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "title": "DeepSeek-V4.1-Flash | BytePlus ModelArk",
+      "url": "https://docs.byteplus.com/en/docs/modelark/deepseek-v4-1-flash",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "title": "Chat Completions | BytePlus ModelArk",
+      "url": "https://docs.byteplus.com/en/docs/modelark/chat-api",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "title": "Create message | BytePlus ModelArk",
+      "url": "https://docs.byteplus.com/en/docs/modelark/messages-api",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "title": "Deep reasoning | BytePlus ModelArk",
+      "url": "https://docs.byteplus.com/en/docs/modelark/deep-thinking",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "title": "Deep reasoning (Responses API) | BytePlus ModelArk",
+      "url": "https://docs.byteplus.com/en/docs/modelark/responses-api-deep-thinking",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "title": "Base URL and authentication | BytePlus ModelArk",
+      "url": "https://docs.byteplus.com/en/docs/modelark/base-url-and-authentication",
+      "retrieved_at": "2026-12-26"
     }
   ]
 }
