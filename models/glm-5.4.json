@@ -73,7 +73,7 @@
     "knowledge_cutoff": null,
     "description": "GLM-5.4 is Z.ai's latest flagship model and the first built on the Loop Transformer architecture, reaching intelligence levels comparable to 2T-3T parameter models.",
     "docs": "https://docs.z.ai/guides/llm/glm-5.4",
-    "verified_at": "2026-12-03"
+    "verified_at": "2026-12-26"
   },
   "providers": [
     {
@@ -94,6 +94,25 @@
         "chat": "POST /chat/completions"
       },
       "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "input": 1.4,
+          "output": 4.4,
+          "cache_read": 0.26,
+          "cache_write": null
+        }
+      ]
+    },
+    {
+      "id": "byteplus",
+      "model": "glm-5-4-261123",
+      "base_url": "https://ark.ap-southeast.bytepluses.com/api/v3",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": "reasoning_effort",
       "prices": [
         {
           "currency": "USD",
@@ -167,6 +186,31 @@
       "title": "zai-org/GLM-5.4 模型卡 | Hugging Face",
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "retrieved_at": "2026-12-25"
+    },
+    {
+      "title": "Model list | BytePlus ModelArk",
+      "url": "https://docs.byteplus.com/en/docs/modelark/model-list",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "title": "Model pricing (USD, Standard) | BytePlus ModelArk",
+      "url": "https://docs.byteplus.com/en/docs/modelark/model-pricing",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "title": "Model releases | BytePlus ModelArk",
+      "url": "https://docs.byteplus.com/en/docs/modelark/model-release-announcement",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "title": "Chat API | BytePlus ModelArk",
+      "url": "https://docs.byteplus.com/en/docs/modelark/chat-api",
+      "retrieved_at": "2026-12-26"
+    },
+    {
+      "title": "Deep reasoning | BytePlus ModelArk",
+      "url": "https://docs.byteplus.com/en/docs/modelark/deep-thinking",
+      "retrieved_at": "2026-12-26"
     }
   ]
 }
