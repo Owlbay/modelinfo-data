@@ -1,0 +1,80 @@
+{
+  "id": "medgemma-2-26b-a4b-it",
+  "object": "model",
+  "created": 1796256000,
+  "owned_by": "google",
+  "name": "MedGemma 2 26B MoE",
+  "category": "multimodal",
+  "weights": {
+    "status": "open",
+    "license": "Health AI Developer Foundations Terms of Use"
+  },
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 262144,
+    "input": null,
+    "output": 131072
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-03",
+    "knowledge_cutoff": null,
+    "description": "MedGemma 2 26B MoE (A4B): A 26B Mixture-of-Experts model (approximately 4B active parameters per token) designed for hospital on-premises servers and private cloud deployments, supporting a context window of up to 256K tokens.",
+    "docs": "https://developers.google.com/health-ai-developer-foundations/medgemma/model-card",
+    "verified_at": "2026-12-28"
+  },
+  "providers": [],
+  "aliases": [
+    "google/medgemma-2-26B-A4B-it"
+  ],
+  "translations": {
+    "zh": {
+      "description": "MedGemma 2 26B MoE（A4B）：一款 26B 混合专家模型（每个 token 约激活 4B 参数），面向医院本地服务器和私有云部署设计，支持最高 256K token 的上下文窗口。"
+    }
+  },
+  "sources": [
+    {
+      "title": "MedGemma 2 模型卡（2026-12-03 首次发布，输入输出、上下文、思考模式与工具调用）| Google",
+      "url": "https://developers.google.com/health-ai-developer-foundations/medgemma/model-card",
+      "retrieved_at": "2026-12-28"
+    },
+    {
+      "title": "Health AI Developer Foundations 使用条款 | Google",
+      "url": "https://developers.google.com/health-ai-developer-foundations/terms",
+      "retrieved_at": "2026-12-28"
+    },
+    {
+      "title": "Gemma model releases（2026-12-03 发布 MedGemma 2）| Google",
+      "url": "https://gemma.ai/models/releases/",
+      "retrieved_at": "2026-12-28"
+    },
+    {
+      "title": "google/medgemma-2-26B-A4B-it 模型卡 | Hugging Face",
+      "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+      "retrieved_at": "2026-12-28"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "muse-glimmer-30b",
+  "object": "model",
+  "created": 1786320000,
+  "owned_by": "meta",
+  "name": "Muse Glimmer",
+  "category": "multimodal",
+  "weights": {
+    "status": "open",
+    "license": "Apache License 2.0"
+  },
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "xhigh"
+    ]
+  },
+  "prices": [],
+  "features": [
+    "tools"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-08-10",
+    "knowledge_cutoff": "2026-01-04",
+    "description": "Muse Glimmer is a 30-billion-parameter causal language model with a dedicated perception encoder, distilled from Muse Spark and purpose-built for autonomous agentic tasks on consumer hardware. The model integrates multi-step reasoning, reliable tool use, multimodal understanding, and failure recovery into a single model that runs locally without requiring cloud infrastructure or network access.",
+    "docs": "https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model",
+    "verified_at": "2026-12-28"
+  },
+  "providers": [],
+  "aliases": [
+    "meta-models/Muse-Glimmer-30B"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Muse Glimmer 是一款 300 亿参数的因果语言模型，带有专用感知编码器，由 Muse Spark 蒸馏而来，专为在消费级硬件上执行自主智能体任务而打造。它把多步推理、可靠的工具使用、多模态理解和失败恢复整合到同一个模型中，可在本地运行，无需云基础设施或网络连接。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Introducing Muse Glimmer（2026-08-10 发布，Apache 2.0）| Meta",
+      "url": "https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model",
+      "retrieved_at": "2026-12-28"
+    },
+    {
+      "title": "Muse Glimmer 概览（版本、输入输出、协议）| Meta",
+      "url": "https://dev.meta.ai/docs/muse-glimmer",
+      "retrieved_at": "2026-12-28"
+    },
+    {
+      "title": "Muse Glimmer 推荐设置（推理等级、上下文长度）| Meta",
+      "url": "https://dev.meta.ai/docs/muse-glimmer/settings",
+      "retrieved_at": "2026-12-28"
+    },
+    {
+      "title": "meta-models/Muse-Glimmer-30B 模型卡（协议、上下文、知识截止日期） | Hugging Face",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-30B",
+      "retrieved_at": "2026-12-28"
+    }
+  ]
+}

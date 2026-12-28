@@ -1,0 +1,73 @@
+{
+  "id": "bienenelfe-mini",
+  "object": "model",
+  "created": 1797033600,
+  "owned_by": "aleph-alpha",
+  "name": "Bienenelfe-Mini",
+  "category": "text",
+  "weights": {
+    "status": "open",
+    "license": "Apache License 2.0"
+  },
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 1048576,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "none",
+      "low",
+      "medium",
+      "high"
+    ]
+  },
+  "prices": [],
+  "features": [
+    "tools"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-12",
+    "knowledge_cutoff": "2026-06-18",
+    "description": "Bienenelfe-Mini is the smallest member of Aleph Alpha's Bienenelfe family of English and German mixture-of-experts (MoE) models. It has 11.9B total and 0.65B active parameters and shares the architecture of Bienenelfe 1 at a smaller width. It is pre-trained with the recipe of Bienenelfe 1 and post-trained with an updated version of the recipe of Bienenelfe 1.1 at reduced scale (shorter SFT, half the RL batch size and context length, more RL steps).\n\nBienenelfe-Mini is intended for researchers who want to conduct experiments with a small-scale MoE model.",
+    "docs": "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
+    "verified_at": "2026-12-28"
+  },
+  "providers": [],
+  "aliases": [
+    "Aleph-Alpha/Bienenelfe-Mini"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Bienenelfe-Mini 是 Aleph Alpha 的 Bienenelfe 英德双语混合专家（MoE）模型系列中最小的成员。它总参数 11.9B、激活参数 0.65B，与 Bienenelfe 1 架构相同但宽度更小。它按 Bienenelfe 1 的方案预训练，并以缩小的规模（更短的 SFT、减半的 RL 批大小和上下文长度、更多的 RL 步数）采用 Bienenelfe 1.1 方案的更新版进行后训练。\n\nBienenelfe-Mini 面向希望用小规模 MoE 模型开展实验的研究人员。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Bienenelfe-Mini: A Capable MoE for Research（2026-12-12 发布）| Aleph Alpha",
+      "url": "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
+      "retrieved_at": "2026-12-28"
+    },
+    {
+      "title": "Aleph-Alpha/Bienenelfe-Mini 模型卡（Apache 2.0，原生上下文 262,144、最高 1,048,576 token，推理等级与知识截止日期） | Hugging Face",
+      "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+      "retrieved_at": "2026-12-28"
+    }
+  ]
+}

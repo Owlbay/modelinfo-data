@@ -1,0 +1,66 @@
+{
+  "id": "paddleocr-vl-1.8",
+  "object": "model",
+  "created": 1796256000,
+  "owned_by": "baidu",
+  "name": "PaddleOCR-VL-1.8",
+  "category": "ocr",
+  "weights": {
+    "status": "open",
+    "license": "Apache License 2.0"
+  },
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-03",
+    "knowledge_cutoff": null,
+    "description": "We introduce PaddleOCR-VL-1.8, which keeps the two-stage design and the 0.9B recognition model of the PaddleOCR-VL series and targets the errors that remain: layout mistakes on photographed and deformed pages, and long-tail content the recognizer rarely sees. Its new layout model, PP-DocLayoutV4, predicts quadrilateral boxes, estimates page geometry for rectification and orders elements by jointly modeling successor and precedence relations.",
+    "docs": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8",
+    "verified_at": "2026-12-28"
+  },
+  "providers": [],
+  "aliases": [
+    "PaddlePaddle/PaddleOCR-VL-1.8"
+  ],
+  "translations": {
+    "zh": {
+      "description": "我们推出 PaddleOCR-VL-1.8。它沿用 PaddleOCR-VL 系列的两阶段设计和 0.9B 识别模型，着力解决仍然存在的错误：拍摄页面和变形页面上的版面错误，以及识别模型很少见到的长尾内容。全新的版面模型 PP-DocLayoutV4 可预测四边形框、估计页面几何形状以便矫正，并通过联合建模后继关系与先后关系来确定元素顺序。"
+    }
+  },
+  "sources": [
+    {
+      "title": "PaddlePaddle/PaddleOCR-VL-1.8 模型卡（Apache 2.0，2026-12-03 发布） | Hugging Face",
+      "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8",
+      "retrieved_at": "2026-12-28"
+    },
+    {
+      "title": "PaddlePaddle/PaddleOCR-VL-1.8 config.json（max_position_embeddings: 131072）| Hugging Face",
+      "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8/blob/main/config.json",
+      "retrieved_at": "2026-12-28"
+    }
+  ]
+}

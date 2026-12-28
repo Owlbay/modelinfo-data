@@ -1,0 +1,68 @@
+{
+  "id": "zaya1.5-8b-diffusion",
+  "object": "model",
+  "created": 1796860800,
+  "owned_by": "zyphra",
+  "name": "ZAYA1.5-8B-Diffusion",
+  "category": "text",
+  "weights": {
+    "status": "open",
+    "license": "Apache License 2.0"
+  },
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-10",
+    "knowledge_cutoff": null,
+    "description": "ZAYA1.5-8B-Diffusion is a self-speculative diffusion language model with 8.8B total and 1.3B active parameters. The diffusion draft heads are counted separately and add 0.67B, for 9.5B in the checkpoint. One set of weights drafts a block of tokens with one-step masked diffusion and verifies it autoregressively in the same forward pass. The output follows the same distribution as autoregressive decoding at any temperature, and decoding is up to 2.1 times faster.",
+    "docs": "https://zyphra.com/our-work/zaya1.5-8b-diffusion",
+    "verified_at": "2026-12-28"
+  },
+  "providers": [],
+  "aliases": [
+    "Zyphra/ZAYA1.5-8B-Diffusion"
+  ],
+  "translations": {
+    "zh": {
+      "description": "ZAYA1.5-8B-Diffusion 是一款自推测扩散语言模型，总参数 8.8B，激活参数 1.3B。扩散草稿头单独计算，另有 0.67B，检查点合计 9.5B。同一组权重先用单步掩码扩散起草一个 token 块，再在同一次前向传播中以自回归方式验证。在任何温度下，输出分布都与自回归解码相同，解码速度最高快 2.1 倍。"
+    }
+  },
+  "sources": [
+    {
+      "title": "ZAYA1.5-8B-Diffusion: Fast Agentic Diffusion（2026-12-10 发布）| Zyphra",
+      "url": "https://zyphra.com/our-work/zaya1.5-8b-diffusion",
+      "retrieved_at": "2026-12-28"
+    },
+    {
+      "title": "Zyphra/ZAYA1.5-8B-Diffusion 模型卡（Apache 2.0、上下文、思考开关、工具调用） | Hugging Face",
+      "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
+      "retrieved_at": "2026-12-28"
+    }
+  ]
+}
