@@ -1,0 +1,44 @@
+{
+  "id": "speculative-decoding",
+  "term": "推测解码",
+  "aliases": [
+    "投机解码",
+    "投机采样",
+    "猜测解码",
+    "speculative decoding",
+    "speculative sampling"
+  ],
+  "category": "training",
+  "summary": "让小模型先猜几个词，大模型一次检查完，从而加快输出。",
+  "body": [
+    "大模型平时一次只写一个词元，写长文就慢。推测解码请一个小而快的「草稿模型」先往下猜几个，大模型一口气核对：对的留下，从第一个错的地方重写。",
+    "2022 年的一篇谷歌论文提出了这个名字和做法，并说明在不改变输出分布的前提下也能加速。换句话说，按标准做法，它只提速，不降质。",
+    "能快多少，看草稿猜得准不准。代码、格式固定的内容好猜，提速明显；天马行空的内容猜不中，收益就小。有的模型自带草稿模块，不需要另配小模型。"
+  ],
+  "example": "开了推测解码，写代码快了一大截，写诗没啥变化。",
+  "related": [
+    "tps",
+    "token",
+    "quantization",
+    "distillation"
+  ],
+  "sources": [
+    {
+      "title": "Fast Inference from Transformers via Speculative Decoding",
+      "url": "https://arxiv.org/abs/2211.17192"
+    }
+  ],
+  "updated_at": "2026-12-28",
+  "translations": {
+    "en": {
+      "term": "Speculative decoding",
+      "summary": "A small model guesses the next few words and the big model checks them in one go, so output comes faster.",
+      "body": [
+        "Large models normally write one token at a time, which is slow for long text. Here a small, quick draft model guesses several ahead. The big model checks them together, keeps the correct ones and rewrites from the first mistake.",
+        "A 2022 Google paper introduced the name and method, and showed it can speed things up without changing the output distribution. Done by the book, it makes a model faster, not worse.",
+        "The gain depends on how good the guesses are. Code and fixed formats are easy to predict and speed up a lot; free-form writing less so. Some models have a built-in drafter and need no separate small model."
+      ],
+      "example": "Speculative decoding made coding much faster. Poetry, not so much."
+    }
+  }
+}

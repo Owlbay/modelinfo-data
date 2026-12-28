@@ -1,0 +1,48 @@
+{
+  "id": "rlhf",
+  "term": "RLHF 与 RLVR",
+  "aliases": [
+    "RLHF",
+    "RLVR",
+    "人类反馈强化学习",
+    "可验证奖励强化学习"
+  ],
+  "category": "training",
+  "summary": "两种用奖励训练模型的办法：RLHF 靠人的偏好打分，RLVR 靠标准答案判对错。",
+  "body": [
+    "RLHF（基于人类反馈的强化学习）：让人比较几个回答哪个更好，训练出一个会打分的模型，再用它的分数引导大模型。2022 年 OpenAI 的 InstructGPT 论文用它教模型听懂指令。",
+    "RLVR（可验证奖励的强化学习）：用于对错能自动检查的任务，比如数学题对答案、代码跑测试，做对了就给奖励。这个名字出自 2024 年的 Tülu 3 论文。",
+    "两者各有毛病：RLHF 可能让模型学会讨好人，RLVR 只适合能验证的题。只要奖励有漏洞，模型都可能去钻空子。"
+  ],
+  "example": "数学和代码靠 RLVR 往上拉，聊天的语气还得靠 RLHF。",
+  "related": [
+    "post-training",
+    "reward-hacking",
+    "sycophancy",
+    "alignment",
+    "chain-of-thought"
+  ],
+  "sources": [
+    {
+      "title": "Training language models to follow instructions with human feedback",
+      "url": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+      "title": "Tulu 3: Pushing Frontiers in Open Language Model Post-Training",
+      "url": "https://arxiv.org/abs/2411.15124"
+    }
+  ],
+  "updated_at": "2026-12-28",
+  "translations": {
+    "en": {
+      "term": "RLHF and RLVR",
+      "summary": "Two ways to train with rewards: RLHF scores by human preference, RLVR by checkable right answers.",
+      "body": [
+        "RLHF (reinforcement learning from human feedback): people compare answers, a scoring model learns their taste, and its scores steer the big model. OpenAI's 2022 InstructGPT paper used it to teach models to follow instructions.",
+        "RLVR (reinforcement learning with verifiable rewards) is for tasks a program can check, such as matching a math answer or passing code tests. Get it right, get the reward. The name comes from the 2024 Tülu 3 paper.",
+        "Each has a weakness. RLHF can teach a model to flatter; RLVR only works where answers can be verified. If the reward has a loophole, a model may exploit it either way."
+      ],
+      "example": "RLVR pulls up math and code. For tone, you still want RLHF."
+    }
+  }
+}

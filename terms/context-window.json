@@ -1,0 +1,45 @@
+{
+  "id": "context-window",
+  "term": "上下文窗口",
+  "aliases": [
+    "上下文长度",
+    "上下文",
+    "窗口大小",
+    "context window",
+    "context length"
+  ],
+  "category": "behavior",
+  "summary": "模型一次最多能看到多少内容，相当于它的工作记忆，按词元计算。",
+  "body": [
+    "你的提问、之前的对话、上传的文件、系统提示词，还有模型正在写的回答，通常都要挤在这个窗口里。它和训练时读过的海量资料是两回事。",
+    "聊得太长装不下时，不同产品做法不同：有的报错，有的丢掉最早的内容，有的先压缩成摘要。所以聊久了，它可能「忘记」你开头说过的话。",
+    "窗口大不等于记得牢。内容越多，模型越容易漏看或混淆，也更花钱。只放有用的材料，往往比全塞进去效果好。"
+  ],
+  "example": "文件太大，超出上下文窗口了，拆开再传吧。",
+  "related": [
+    "token",
+    "context-rot",
+    "compaction",
+    "context-engineering",
+    "needle-in-a-haystack"
+  ],
+  "sources": [
+    {
+      "title": "Context windows | Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/context-windows"
+    }
+  ],
+  "updated_at": "2026-12-28",
+  "translations": {
+    "en": {
+      "term": "Context window",
+      "summary": "How much a model can see at once: its working memory, measured in tokens.",
+      "body": [
+        "Your question, the earlier conversation, uploaded files, the system prompt and the reply being written usually all share this space. It's separate from the huge body of text the model was trained on.",
+        "When a chat outgrows the window, products differ: some return an error, some drop the oldest messages, some compress them into a summary. That's why a long chat can \"forget\" how it started.",
+        "A bigger window doesn't mean better recall. The more you put in, the easier it is for the model to miss or mix things up, and the more it costs. Only the useful material often beats everything."
+      ],
+      "example": "The file doesn't fit in the context window. Split it up."
+    }
+  }
+}

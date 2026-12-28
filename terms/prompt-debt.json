@@ -1,0 +1,45 @@
+{
+  "id": "prompt-debt",
+  "term": "提示词债",
+  "aliases": [
+    "提示词债务",
+    "prompt debt"
+  ],
+  "category": "agent",
+  "summary": "提示词里越堆越多的补丁，换个模型就可能失灵，迟早要还。",
+  "body": [
+    "借自软件行业的「技术债」：为了赶进度先凑合，以后再花时间还。放在提示词上，就是模型一犯错就加一句「千万不要」，久了没人说得清哪句还有用。",
+    "开发者 Drew Breunig 用这个词指团队与模型的训练习惯对着干所付出的隐性成本：这些补丁是针对某个模型写的，模型一升级，就可能不起作用，甚至帮倒忙。",
+    "常见的还法是准备一组测试用例，换模型后重跑，把没用的句子删掉。学术论文里也有同名说法，范围不同，指代码注释里自己承认的提示词问题。"
+  ],
+  "example": "这段系统提示词三千字，全是债，没人敢删。",
+  "related": [
+    "system-prompt",
+    "context-engineering",
+    "cognitive-debt",
+    "big-sleep-theory"
+  ],
+  "sources": [
+    {
+      "title": "Prompt Debt and \"Fighting the Weights\" | O'Reilly",
+      "url": "https://www.oreilly.com/radar/prompt-debt-and-fighting-the-weights/"
+    },
+    {
+      "title": "PromptDebt: A Comprehensive Study of Technical Debt Across LLM Projects",
+      "url": "https://arxiv.org/abs/2509.20497"
+    }
+  ],
+  "updated_at": "2026-12-28",
+  "translations": {
+    "en": {
+      "term": "Prompt debt",
+      "summary": "Patches piled into a prompt that may stop working when the model changes, and have to be paid off eventually.",
+      "body": [
+        "Like technical debt in software: cut a corner now, pay later. Every time the model slips, someone adds another \"never do this\", until nobody knows which lines still matter.",
+        "Developer Drew Breunig uses it for the hidden cost of fighting a model's training. The patches were written for one model; after an upgrade they may do nothing, or even get in the way.",
+        "The usual way to pay it down is to keep a set of test cases, rerun them on each new model and delete what no longer helps. An academic paper uses the same name more narrowly, for prompt problems that developers admit to in code comments."
+      ],
+      "example": "That system prompt is 3,000 words of debt and nobody dares delete a line."
+    }
+  }
+}

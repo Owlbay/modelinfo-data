@@ -1,0 +1,48 @@
+{
+  "id": "reasoning-effort",
+  "term": "推理强度",
+  "aliases": [
+    "思考强度",
+    "推理等级",
+    "思考深度",
+    "reasoning effort",
+    "effort"
+  ],
+  "category": "access",
+  "summary": "调节模型回答前花多少功夫去想：档位越高，通常越仔细，也越慢越贵。",
+  "body": [
+    "常见档位有 low、medium、high，有的模型还有更低或更高的档。各家档位的名称、数量和默认值都不一样，同样叫 high，也不能直接比较。",
+    "调高后，模型一般会用更多词元来推理，而这部分通常也要计费。有的厂商的强度设置还会影响回答长短和调用工具的次数。",
+    "不是越高越好。改错别字、简单分类用低档就够；复杂的代码、数学和多步任务再调高。看跑分时也要留意，成绩是在哪一档测出来的。"
+  ],
+  "example": "这点小事别开 high，low 就够了。",
+  "related": [
+    "chain-of-thought",
+    "token",
+    "ttft",
+    "tokenmaxxing"
+  ],
+  "sources": [
+    {
+      "title": "Reasoning models | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/guides/reasoning"
+    },
+    {
+      "title": "Effort | Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/effort"
+    }
+  ],
+  "updated_at": "2026-12-28",
+  "translations": {
+    "en": {
+      "term": "Reasoning effort",
+      "summary": "A setting for how hard a model thinks before answering. Higher is usually more careful, slower and pricier.",
+      "body": [
+        "Common levels are low, medium and high, and some models go lower or higher. Names, number of levels and defaults differ by vendor, so one model's \"high\" isn't comparable to another's.",
+        "Turning it up generally means more tokens spent on reasoning, which you usually pay for. With some vendors it also affects how long answers are and how often tools are called.",
+        "Higher isn't always better. Low is fine for typos and simple sorting; save the top levels for hard code, math and multi-step work. When reading benchmarks, check which level was used."
+      ],
+      "example": "You don't need high for this. Low is plenty."
+    }
+  }
+}
