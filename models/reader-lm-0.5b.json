@@ -1,0 +1,82 @@
+{
+  "id": "reader-lm-0.5b",
+  "object": "model",
+  "created": null,
+  "owned_by": "jina",
+  "name": "reader-lm-0.5b",
+  "category": "ocr",
+  "weights": {
+    "status": "open",
+    "license": "Creative Commons Attribution Non Commercial 4.0 International"
+  },
+  "api": {
+    "types": [
+      "ocr"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 256000,
+    "input": 256000,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "reader-lm-0.5b is a 494M-parameter small language model specialized for converting messy HTML documents into clean, structured Markdown. It addresses a critical bottleneck in modern data pipelines: transforming web content for LLM consumption without brittle rule-based systems or resource-intensive large models. It achieves professional-grade HTML processing with a compact footprint, handling documents up to 256K tokens.",
+    "docs": "https://jina.ai/models/reader-lm-0.5b/",
+    "verified_at": "2026-12-27",
+    "lifecycle": {
+      "replacement": [
+        "readerlm-v2"
+      ],
+      "source": "https://jina.ai/models/reader-lm-0.5b/"
+    }
+  },
+  "providers": [],
+  "aliases": [
+    "jinaai/reader-lm-0.5b"
+  ],
+  "translations": {
+    "zh": {
+      "description": "reader-lm-0.5b 是一个 494M 参数的小型语言模型，专门将杂乱的 HTML 文档转换为干净、结构化的 Markdown。它解决了现代数据管道中的关键瓶颈：无需依赖脆弱的规则系统或耗费资源的大模型，就能把网页内容转换为可供 LLM 使用的形式。它以紧凑的体积实现专业级 HTML 处理，可处理长达 256K tokens 的文档。"
+    }
+  },
+  "sources": [
+    {
+      "title": "reader-lm-0.5b | Jina AI",
+      "url": "https://jina.ai/models/reader-lm-0.5b/",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "title": "jinaai/reader-lm-0.5b 模型卡（协议）| Hugging Face",
+      "url": "https://huggingface.co/jinaai/reader-lm-0.5b",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "title": "jinaai/reader-lm-0.5b config.json（max_position_embeddings: 256000）| Hugging Face",
+      "url": "https://huggingface.co/jinaai/reader-lm-0.5b/blob/main/config.json",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "title": "Reader-LM 发布博客 | Jina AI（2024-09-11 发布，与模型页的 2024-08-11 矛盾，发布日期留空）",
+      "url": "https://jina.ai/news/reader-lm-small-language-models-for-cleaning-and-converting-html-to-markdown",
+      "retrieved_at": "2026-12-27"
+    }
+  ]
+}

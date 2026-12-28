@@ -1,0 +1,79 @@
+{
+  "id": "flint-v1.1",
+  "object": "model",
+  "created": null,
+  "owned_by": "recursive",
+  "name": "Flint 1.1",
+  "category": "text",
+  "weights": {
+    "status": "open",
+    "license": "Apache License 2.0"
+  },
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 262144,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [
+    "tools",
+    "structured_output"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": null,
+    "knowledge_cutoff": "2026-06",
+    "description": "Flint is designed for agentic coding: understanding repositories, generating code, making edits, and running tests. The model generates text and tool requests; your harness executes the tools and returns their results.\nFlint 1.1 is a newly post-trained release using the same pretrained base as Flint. The BF16 checkpoint includes the configuration, tokenizer, chat template, and an SGLang serving kit. It is released under Apache 2.0.",
+    "docs": "https://docs.recursive.com/models/flint",
+    "verified_at": "2026-12-27"
+  },
+  "providers": [],
+  "aliases": [
+    "RecursiveSI/flint-v1.1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Flint 专为智能体编程设计：理解代码仓库、生成代码、进行编辑和运行测试。模型生成文本和工具请求，由你的运行框架执行工具并返回结果。\nFlint 1.1 是重新进行后训练的版本，使用与 Flint 相同的预训练基座。BF16 检查点包含配置、分词器、聊天模板和 SGLang 部署套件，以 Apache 2.0 协议发布。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Flint 1.1 | Recursive 文档（上下文、模态、推理、工具、协议）",
+      "url": "https://docs.recursive.com/models/flint",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "title": "RecursiveSI/flint-v1.1 模型卡（知识截止、协议）| Hugging Face",
+      "url": "https://huggingface.co/RecursiveSI/flint-v1.1",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "title": "FAQ | Recursive 文档（API 仅向部分合作伙伴开放，未公开模型 ID）",
+      "url": "https://docs.recursive.com/resources/faq",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "title": "SGLang | Recursive 文档（response_format 支持 json_schema、json_object）",
+      "url": "https://docs.recursive.com/gpu/sglang",
+      "retrieved_at": "2026-12-27"
+    }
+  ]
+}

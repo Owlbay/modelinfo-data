@@ -1,0 +1,78 @@
+{
+  "id": "daisyrose-27b",
+  "object": "model",
+  "created": 1794960000,
+  "owned_by": "radixark",
+  "name": "DaisyRose-27B",
+  "category": "multimodal",
+  "weights": {
+    "status": "open",
+    "license": "Apache License 2.0"
+  },
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 262144,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "medium",
+      "xhigh"
+    ]
+  },
+  "prices": [],
+  "features": [
+    "tools"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-18",
+    "knowledge_cutoff": null,
+    "description": "Today we are releasing DaisyRose-27B, RadixArk’s first model, built on Qwen3.8-27B and trained with reinforcement learning using Miles. We trained it on long-horizon agent tasks with sessions up to 1M tokens, with just 1,200 curated tasks in 18 days on 144 H200 GPUs. DaisyRose-27B improves Terminal-Bench 4.1 pass@1 from 5.6% to 12.0%. Beyond Terminal-Bench 4.1, it also delivers gains on a variety of other reasoning, instruction following, and coding benchmarks.",
+    "docs": "https://www.radixark.com/blog/daisyrose-27b",
+    "verified_at": "2026-12-27"
+  },
+  "providers": [],
+  "aliases": [
+    "RadixArk/DaisyRose-27B"
+  ],
+  "translations": {
+    "zh": {
+      "description": "今天我们发布 DaisyRose-27B，这是 RadixArk 的首个模型，基于 Qwen3.8-27B 构建，并使用 Miles 进行强化学习训练。我们用会话长度达 1M tokens 的长程智能体任务训练它，仅用 1,200 个精选任务，在 144 张 H200 GPU 上训练 18 天。DaisyRose-27B 将 Terminal-Bench 4.1 的 pass@1 从 5.6% 提升到 12.0%。除 Terminal-Bench 4.1 外，它在其他多项推理、指令遵循和编程基准上也有提升。"
+    }
+  },
+  "sources": [
+    {
+      "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency | RadixArk Blog",
+      "url": "https://www.radixark.com/blog/daisyrose-27b",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "title": "RadixArk/DaisyRose-27B 模型卡（协议、262,144 上下文、模态、思考、工具调用解析）| Hugging Face",
+      "url": "https://huggingface.co/RadixArk/DaisyRose-27B",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "title": "RadixArk/DaisyRose-27B chat_template.jinja（推理档位 xhigh、medium、low）| Hugging Face",
+      "url": "https://huggingface.co/RadixArk/DaisyRose-27B/blob/main/chat_template.jinja",
+      "retrieved_at": "2026-12-27"
+    }
+  ]
+}

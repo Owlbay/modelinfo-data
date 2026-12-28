@@ -1,0 +1,72 @@
+{
+  "id": "jina-embedding-b-en-v1",
+  "object": "model",
+  "created": 1686960000,
+  "owned_by": "jina",
+  "name": "Jina Embedding B EN v1",
+  "category": "embedding",
+  "weights": {
+    "status": "open",
+    "license": "Apache License 2.0"
+  },
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 512,
+    "input": 512,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "deprecated",
+    "release_date": "2023-06-17",
+    "knowledge_cutoff": null,
+    "description": "jina-embedding-b-en-v1 was Jina AI's first publicly released text embedding model: a 110M-parameter bidirectional encoder that maps English text into 768-dimensional vectors. Designed for semantic search, similarity comparison, and content recommendation at a time when 512-token context was the industry standard, it established Jina's entry into the open-source embedding space. The model is now legacy and has been superseded by the v2 and v3 families, which support 8K+ token contexts and multilingual input.",
+    "docs": "https://jina.ai/models/jina-embedding-b-en-v1/",
+    "verified_at": "2026-12-27",
+    "lifecycle": {
+      "replacement": [
+        "jina-embeddings-v3"
+      ],
+      "source": "https://jina.ai/models/jina-embedding-b-en-v1/"
+    }
+  },
+  "providers": [],
+  "aliases": [
+    "jinaai/jina-embedding-b-en-v1"
+  ],
+  "translations": {
+    "zh": {
+      "description": "jina-embedding-b-en-v1 是 Jina AI 首个公开发布的文本向量模型：一个 110M 参数的双向编码器，将英语文本映射为 768 维向量。它面向语义搜索、相似度比较和内容推荐而设计，当时 512 token 上下文是行业标准，它标志着 Jina 进入开源向量模型领域。该模型现已成为遗留模型，被支持 8K 以上 token 上下文和多语言输入的 v2 和 v3 系列取代。"
+    }
+  },
+  "sources": [
+    {
+      "title": "jina-embedding-b-en-v1 | Jina AI",
+      "url": "https://jina.ai/models/jina-embedding-b-en-v1/",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "title": "jinaai/jina-embedding-b-en-v1 模型卡（协议）| Hugging Face",
+      "url": "https://huggingface.co/jinaai/jina-embedding-b-en-v1",
+      "retrieved_at": "2026-12-27"
+    }
+  ]
+}
