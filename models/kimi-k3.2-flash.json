@@ -20,7 +20,7 @@
   "limits": {
     "context": 1048576,
     "input": null,
-    "output": null
+    "output": 1048576
   },
   "modalities": {
     "input": [
@@ -36,7 +36,9 @@
     "supported": true,
     "efforts": [
       "low",
+      "medium",
       "high",
+      "xhigh",
       "max"
     ]
   },
@@ -60,6 +62,7 @@
   ],
   "features": [
     "tools",
+    "structured_output",
     "streaming",
     "caching"
   ],
@@ -69,9 +72,52 @@
     "knowledge_cutoff": null,
     "description": "Kimi K3.2 Flash is Kimi's first Flash model, designed with a focus on speed and cost efficiency for everyday, high-frequency, and latency-sensitive workloads. With a 1M-token context window and native support for image and video inputs, it delivers strong performance across coding, reasoning, and agentic tasks.",
     "docs": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-    "verified_at": "2026-12-22"
+    "verified_at": "2026-12-29"
   },
-  "providers": [],
+  "providers": [
+    {
+      "id": "moonshot",
+      "model": "kimi-k3.2-flash",
+      "base_url": "https://api.moonshot.ai",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "messages": "POST /anthropic/v1/messages",
+        "responses": "POST /v1/responses"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "messages": "output_config.effort",
+        "responses": "reasoning.effort"
+      }
+    },
+    {
+      "id": "moonshot",
+      "model": "kimi-k3.2-flash",
+      "base_url": "https://api.moonshot.cn",
+      "endpoints": {
+        "chat": "POST /v1/chat/completions",
+        "messages": "POST /anthropic/v1/messages",
+        "responses": "POST /v1/responses"
+      },
+      "reasoning_param": "reasoning_effort",
+      "reasoning_params": {
+        "chat": "reasoning_effort",
+        "messages": "output_config.effort",
+        "responses": "reasoning.effort"
+      },
+      "prices": [
+        {
+          "currency": "CNY",
+          "unit": "1M_tokens",
+          "input": 2,
+          "output": 8,
+          "cache_read": 0.04,
+          "cache_write": 2
+        }
+      ]
+    }
+  ],
   "aliases": [
     "k3.2-flash"
   ],
@@ -82,9 +128,14 @@
   },
   "sources": [
     {
-      "title": "Kimi K3.2 Flash — Kimi API Platform",
+      "title": "Kimi K3.2 Flash | Kimi API Platform (model=\"kimi-k3.2-flash\"; base_url https://api.moonshot.ai/v1; reasoning_effort low/medium/high/xhigh/max, default max; max_completion_tokens defaults to 131072, up to 1048576; structured output via json_schema; access requires account balance)",
       "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "retrieved_at": "2026-12-23"
+      "retrieved_at": "2026-12-29"
+    },
+    {
+      "title": "Kimi K3.2 Flash | Kimi API 开放平台（model=\"kimi-k3.2-flash\"；base_url https://api.moonshot.cn/v1；reasoning_effort 五档 low/medium/high/xhigh/max，默认 max；max_completion_tokens 默认 131072，最大可设置为 1048576；结构化输出 json_schema；调用前需账户有可用余额）",
+      "url": "https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart",
+      "retrieved_at": "2026-12-29"
     },
     {
       "title": "Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work | Kimi (datePublished 2026-12-22; API access and open weights in the coming weeks)",
@@ -112,14 +163,14 @@
       "retrieved_at": "2026-12-22"
     },
     {
-      "title": "Chat Model Pricing | Kimi API Platform (kimi-k3.2-flash $0.30 / $1.20 / cached $0.006 / 5m writes $0.30 / 1h writes $0.60 per MTok; isn't available on the Kimi API Platform yet)",
+      "title": "Model Inference Pricing | Kimi API Platform (kimi-k3.2-flash $0.30 / $1.20 / cached input $0.006 / 5m writes $0.30 / 1h writes $0.60 per MTok)",
       "url": "https://platform.kimi.ai/docs/pricing/chat",
-      "retrieved_at": "2026-12-22"
+      "retrieved_at": "2026-12-29"
     },
     {
-      "title": "对话模型定价 | Kimi API 开放平台（kimi-k3.2-flash ¥2.00 / ¥8.00 / 缓存命中 ¥0.04 / 缓存写入 5min ¥2.00 / 1h ¥4.00 每 MTok；暂未上线 API 开放平台）",
+      "title": "模型推理价格说明 | Kimi API 开放平台（kimi-k3.2-flash ¥2.00 / ¥8.00 / 缓存命中 ¥0.04 / 缓存写入 5min ¥2.00 / 1h ¥4.00 每 MTok）",
       "url": "https://platform.kimi.com/docs/pricing/chat",
-      "retrieved_at": "2026-12-22"
+      "retrieved_at": "2026-12-29"
     },
     {
       "title": "Kimi Research & Tech Blog index (Kimi K3.2 Flash, 2026-12-22)",
@@ -130,6 +181,46 @@
       "title": "Using Kimi in Codex | Kimi Code Docs",
       "url": "https://www.kimi.com/code/docs/en/third-party-tools/codex.html",
       "retrieved_at": "2026-12-22"
+    },
+    {
+      "title": "Model Parameter Reference | Kimi API Platform (kimi-k3.2-flash: reasoning_effort \"low\" / \"medium\" / \"high\" / \"xhigh\" / \"max\", default \"max\"; tool_choice auto/none/required; 1M context)",
+      "url": "https://platform.kimi.ai/docs/api/models-overview",
+      "retrieved_at": "2026-12-29"
+    },
+    {
+      "title": "模型参数参考 | Kimi API 开放平台（kimi-k3.2-flash：reasoning_effort \"low\" / \"medium\" / \"high\" / \"xhigh\" / \"max\"，默认 \"max\"；tool_choice auto/none/required；100 万上下文）",
+      "url": "https://platform.kimi.com/docs/api/models-overview",
+      "retrieved_at": "2026-12-29"
+    },
+    {
+      "title": "Messages API (POST /anthropic/v1/messages, server https://api.moonshot.ai, base URL https://api.moonshot.ai/anthropic; kimi-k3.2-flash request schema with output_config.effort low/medium/high/xhigh/max, default max) | Kimi API Platform",
+      "url": "https://platform.kimi.ai/docs/api/messages",
+      "retrieved_at": "2026-12-29"
+    },
+    {
+      "title": "Messages API（POST /anthropic/v1/messages，base URL https://api.moonshot.cn/anthropic；kimi-k3.2-flash 请求 schema，output_config.effort low/medium/high/xhigh/max，默认 max）| Kimi API 开放平台",
+      "url": "https://platform.kimi.com/docs/api/messages",
+      "retrieved_at": "2026-12-29"
+    },
+    {
+      "title": "Responses API (POST /v1/responses, server https://api.moonshot.ai; kimi-k3.2-flash request schema with reasoning.effort low/medium/high/xhigh/max, default max; max_output_tokens defaults to 131072, up to 1048576) | Kimi API Platform",
+      "url": "https://platform.kimi.ai/docs/api/responses",
+      "retrieved_at": "2026-12-29"
+    },
+    {
+      "title": "Responses API（POST /v1/responses；kimi-k3.2-flash 请求 schema，reasoning.effort low/medium/high/xhigh/max，默认 max）| Kimi API 开放平台",
+      "url": "https://platform.kimi.com/docs/api/responses",
+      "retrieved_at": "2026-12-29"
+    },
+    {
+      "title": "Platform Changelog (December 2026: Kimi K3.2 Flash launched, kimi-k3.2-flash is now available) | Kimi API Platform",
+      "url": "https://platform.kimi.ai/docs/platform-changelog",
+      "retrieved_at": "2026-12-29"
+    },
+    {
+      "title": "平台新功能发布记录（2026年12月：Kimi K3.2 Flash 模型上线）| Kimi API 开放平台",
+      "url": "https://platform.kimi.com/docs/changelog/index",
+      "retrieved_at": "2026-12-29"
     }
   ]
 }
