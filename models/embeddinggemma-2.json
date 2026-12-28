@@ -1,0 +1,74 @@
+{
+  "id": "embeddinggemma-2",
+  "object": "model",
+  "created": 1791244800,
+  "owned_by": "google",
+  "name": "EmbeddingGemma 2",
+  "category": "embedding",
+  "weights": {
+    "status": "open",
+    "license": "Apache License 2.0"
+  },
+  "api": {
+    "types": [
+      "embeddings"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 8192,
+    "input": 8192,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "output": [
+      "embedding"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-10-06",
+    "knowledge_cutoff": null,
+    "description": "EmbeddingGemma 2 is an open multimodal embedding model built by Google DeepMind which maps text (incl. code), images, video, and audio inputs—and combinations thereof—into a single, unified 768-dimensional vector space. The model has 740M total parameters, combining a 270M parameter text model with modular vision (170M) and audio (300M) encoders.\n\nDesigned to run on consumer hardware such as mobile devices and laptops, EmbeddingGemma 2 delivers low-latency semantic representations for on-device applications, like search, retrieval-augmented generation (RAG), classification, and clustering.",
+    "docs": "https://gemma.ai/models/embeddinggemma/model-card-v2/",
+    "verified_at": "2026-12-28"
+  },
+  "providers": [],
+  "aliases": [
+    "google/embeddinggemma-2"
+  ],
+  "translations": {
+    "zh": {
+      "description": "EmbeddingGemma 2 是 Google DeepMind 打造的开放多模态向量模型，可将文本（含代码）、图像、视频和音频输入及其组合映射到同一个 768 维向量空间。模型总参数 740M，由 270M 参数的文本模型与模块化的视觉（170M）、音频（300M）编码器组成。\n\nEmbeddingGemma 2 面向手机、笔记本电脑等消费级硬件设计，为搜索、检索增强生成（RAG）、分类和聚类等设备端应用提供低延迟的语义表示。"
+    }
+  },
+  "sources": [
+    {
+      "title": "EmbeddingGemma 2 模型卡（8,192 token 上下文、输入模态）| Google",
+      "url": "https://gemma.ai/models/embeddinggemma/model-card-v2/",
+      "retrieved_at": "2026-12-28"
+    },
+    {
+      "title": "EmbeddingGemma 2 发布博客（2026-10-06）| Google",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2/",
+      "retrieved_at": "2026-12-28"
+    },
+    {
+      "title": "google/embeddinggemma-2 模型卡（Apache 2.0） | Hugging Face",
+      "url": "https://huggingface.co/google/embeddinggemma-2",
+      "retrieved_at": "2026-12-28"
+    }
+  ]
+}
