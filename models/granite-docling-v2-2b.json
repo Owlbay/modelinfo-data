@@ -1,0 +1,72 @@
+{
+  "id": "granite-docling-v2-2b",
+  "object": "model",
+  "created": 1795996800,
+  "owned_by": "ibm",
+  "name": "Granite Docling V2 2B",
+  "category": "ocr",
+  "weights": {
+    "status": "open",
+    "license": "Apache License 2.0"
+  },
+  "api": {
+    "types": [
+      "chat"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 131072,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2026-11-30",
+    "knowledge_cutoff": null,
+    "description": "Granite Docling V2 2B is a compact vision-language model that converts a page image into DocLang, a markup language that records each element's type, position and reading order along with its content. One generation gives you headings, paragraphs, lists, tables with merged and header cells, LaTeX formulas, code, pictures with their captions and the text printed inside them, and page headers and footers. You can export the result to Markdown, HTML or JSON with docling-core. It succeeds SmolDocling and Granite-Docling 258M, from the Docling team at IBM.",
+    "docs": "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work",
+    "verified_at": "2026-12-28"
+  },
+  "providers": [],
+  "aliases": [
+    "ibm-granite/granite-docling-v2-2b"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Granite Docling V2 2B 是一款紧凑的视觉语言模型，可将页面图像转换为 DocLang，这是一种在记录内容的同时记录每个元素类型、位置和阅读顺序的标记语言。一次生成即可得到标题、段落、列表、含合并单元格和表头单元格的表格、LaTeX 公式、代码、图片及其说明和图中文字，以及页眉页脚。结果可用 docling-core 导出为 Markdown、HTML 或 JSON。它出自 IBM 的 Docling 团队，是 SmolDocling 和 Granite-Docling 258M 的后继模型。"
+    }
+  },
+  "sources": [
+    {
+      "title": "New Granite models help agents put documents to work（2026-11-30 发布）| IBM Research",
+      "url": "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work",
+      "retrieved_at": "2026-12-28"
+    },
+    {
+      "title": "ibm-granite/granite-docling-v2-2b 模型卡（Apache 2.0，输入输出） | Hugging Face",
+      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+      "retrieved_at": "2026-12-28"
+    },
+    {
+      "title": "ibm-granite/granite-docling-v2-2b config.json（max_position_embeddings: 131072）| Hugging Face",
+      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b/blob/main/config.json",
+      "retrieved_at": "2026-12-28"
+    }
+  ]
+}
