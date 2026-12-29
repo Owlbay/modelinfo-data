@@ -22,6 +22,7 @@
 | `docs/plan-quota.md` | 套餐实测与推算的公开方法（算法、测试方法、发布门槛） |
 | `schema/` | 编辑器用的 JSON Schema |
 | `cmd/check/` | 校验与格式化命令 |
+| `scripts/check-layout.py` | 检查目录结构（登记在 `.repo-layout.json`） |
 | `model/`、`jsonx/` | 数据格式的 Go 包（定义、校验、标准格式），modelinfo 应用直接引用 |
 
 ## 快速开始
