@@ -29,3 +29,6 @@ jobs:
       - name: go test
         if: ${{ !cancelled() }}
         run: go test ./...
+      - name: 目录结构
+        if: ${{ !cancelled() }}
+        run: python3 scripts/check-layout.py
