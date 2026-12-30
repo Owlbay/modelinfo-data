@@ -1,0 +1,112 @@
+{
+  "id": "qwen-image-3.5",
+  "object": "model",
+  "created": 1798588800,
+  "owned_by": "alibaba",
+  "name": "Qwen-Image-3.5",
+  "category": "image",
+  "weights": {
+    "status": "closed",
+    "license": null
+  },
+  "api": {
+    "types": [
+      "images"
+    ],
+    "sdk": [
+      "dashscope",
+      "dashscope-sdk-official"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "image"
+    ]
+  },
+  "reasoning": {
+    "supported": false,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "image",
+      "input": 0.008,
+      "output": 0.012,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "image",
+      "input": 0.05,
+      "output": 0.08,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "editing"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-30",
+    "knowledge_cutoff": null,
+    "description": "Qwen-Image-3.5 is a unified model for image generation and editing, supporting text-to-image, image-to-image, and other workflows. Compared with its predecessor, it delivers significantly faster inference and improved visual consistency. It supports up to 10 reference images in a single request, combining references for people, products, backgrounds, and styles, with flexible input options including region selection, masking, and brush annotations. It maintains pixel-level consistency across more than 100 rounds of iterative editing. Four-channel RGBA output with an alpha channel enables direct generation of product images, logos, icons, and sprite sheets with transparent backgrounds, eliminating the need for background removal. The model supports text rendering in dozens of languages for global commercial image generation and uses a new agentic architecture to enhance its knowledge capabilities and deepen its understanding of the real world.",
+    "docs": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen-image-3-5",
+    "verified_at": "2026-12-30"
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "qwen-image-3.5",
+      "base_url": "https://{WorkspaceId}.ap-southeast-1.maas.aliyuncs.com",
+      "endpoints": {
+        "images": "POST /api/v1/services/aigc/multimodal-generation/generation"
+      },
+      "reasoning_param": null
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "Qwen-Image-3.5 是图像生成与编辑一体化模型，支持文生图、图生图等工作流。相比上一代推理明显更快、视觉一致性更好；单次最多支持 10 张参考图，可组合人物、商品、背景和风格参考，并支持框选、蒙版和画笔标注等输入方式；连续编辑 100 多轮仍保持像素级一致；可直接输出带 alpha 通道的四通道 RGBA 图像，无需抠图即可生成透明背景的商品图、Logo、图标和精灵图；支持数十种语言的文字渲染，并采用新的智能体架构增强知识能力和对真实世界的理解。"
+    }
+  },
+  "sources": [
+    {
+      "title": "qwen-image-3.5 — Alibaba Cloud Model Studio",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen-image-3-5",
+      "retrieved_at": "2026-12-30"
+    },
+    {
+      "title": "Model releases and updates | Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-30"
+    },
+    {
+      "title": "Model Studio model pricing | Alibaba Cloud",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "retrieved_at": "2026-12-30"
+    },
+    {
+      "title": "模型调用价格",
+      "url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "retrieved_at": "2026-12-30"
+    },
+    {
+      "title": "Qwen-Image Generation and Editing API Reference",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen-image-generation-and-editing-api-reference",
+      "retrieved_at": "2026-12-30"
+    }
+  ]
+}
