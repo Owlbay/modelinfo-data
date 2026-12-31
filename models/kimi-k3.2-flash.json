@@ -166,6 +166,39 @@
           "cache_write": 2
         }
       ]
+    },
+    {
+      "id": "fireworks",
+      "model": "accounts/fireworks/models/kimi-k3p2-flash",
+      "base_url": "https://api.fireworks.ai/inference/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null,
+      "limits": {
+        "context": null,
+        "input": null,
+        "output": null
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "prices": [
+        {
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "input": 0.3,
+          "output": 1.2,
+          "cache_read": 0.006,
+          "cache_write": null
+        }
+      ]
     }
   ],
   "aliases": [
@@ -336,6 +369,26 @@
       "title": "上下文缓存 | 火山方舟（仅 Kimi-K3.2-Flash 可用 prompt_cache_options.ttl / cache_control.ttl 设置隐式缓存有效期；未指定时默认 5m；5m 与 1h 两档）",
       "url": "https://docs.volcengine.com/docs/ark/context-cache?lang=zh",
       "retrieved_at": "2026-12-29"
+    },
+    {
+      "title": "Kimi K3.2 Flash API & Playground | Fireworks AI（model path accounts/fireworks/models/kimi-k3p2-flash；Serverless $0.30 / $0.006 / $1.20 per 1M input/cached input/output；Context Length N/A；Function Calling Supported；Supporting image input Supported；描述写 text and image inputs、1-million-token context）",
+      "url": "https://fireworks.ai/models/fireworks/kimi-k3p2-flash",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "Serverless pricing | Fireworks Docs（Kimi K3.2 Flash Standard $0.30 / $0.006 / $1.20 per 1M input/cached input/output；Priority $0.45 / $0.009 / $1.80；未列 US / Spot / Fast / Flex）",
+      "url": "https://docs.fireworks.ai/serverless/pricing.md",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "Text models（base URL https://api.fireworks.ai/inference/v1，POST /chat/completions，model accounts/fireworks/models/…）| Fireworks Docs",
+      "url": "https://docs.fireworks.ai/guides/querying-text-models",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "Vision models（image input via Chat Completions；base URL https://api.fireworks.ai/inference/v1）| Fireworks Docs",
+      "url": "https://docs.fireworks.ai/guides/querying-vision-language-models",
+      "retrieved_at": "2026-12-31"
     }
   ]
 }
