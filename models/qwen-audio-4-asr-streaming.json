@@ -1,0 +1,158 @@
+{
+  "id": "qwen-audio-4-asr-streaming",
+  "object": "model",
+  "created": 1798588800,
+  "owned_by": "alibaba",
+  "name": "Qwen-Audio-4-ASR-Streaming",
+  "category": "speech",
+  "weights": {
+    "status": "closed",
+    "license": null
+  },
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "dashscope"
+    ]
+  },
+  "limits": {
+    "context": 1000000,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": 0.00005,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "input": 0.00025,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-30",
+    "knowledge_cutoff": null,
+    "description": "Qwen-Audio-4-ASR-Streaming是面向实时语音识别的流式模型，可随音频输入持续返回增量转写文本，适用于语音输入、实时字幕、会议和客服通话等场景。模型支持多语言与中文方言识别，本次新增可按需开启的实时分角色转写。核心能力:1.流式语音识别：边接收音频边返回增量文本，适合需要随说随看的语音输入、字幕和在线转写。2.实时分角色转写：开启后，在转写过程中输出带说话人标识的文本，可按说话人展示会议、访谈或通话内容。关闭后，输出常规流式转写文本。3.重叠语音识别：支持识别多人同时发言时的语音，适用于讨论中出现插话或发言交叠的场景。4.多语言与方言识别：支持多种语言和中文方言，可进行方言原文转写，也可将中文方言转写为普通话文本。5.热词定制：可提供人名、产品名和专业术语等业务词汇，辅助模型识别容易听错的专有名词。6.上下文辅助识别：可结合业务上下文辅助判断同音词、术语和实体名称，让转写更贴合当前场景。本次主要新增可选的实时分角色能力：需要区分发言人时，可在流式识别过程中获取带说话人标识的转写。语音输入、实时字幕等场景可继续使用常规流式转写。",
+    "docs": "https://help.aliyun.com/zh/model-studio/qwen-audio-4-asr-streaming",
+    "verified_at": "2026-12-31"
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "qwen-audio-4-asr-streaming",
+      "base_url": "wss://{WorkspaceId}.ap-southeast-1.maas.aliyuncs.com",
+      "endpoints": {
+        "realtime": "WS /api-ws/v1/inference"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "alibaba",
+      "model": "qwen-audio-4-asr-streaming",
+      "base_url": "wss://{WorkspaceId}.cn-beijing.maas.aliyuncs.com",
+      "endpoints": {
+        "realtime": "WS /api-ws/v1/inference"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "USD",
+          "unit": "second",
+          "input": 0.000035,
+          "output": null,
+          "cache_read": null,
+          "cache_write": null
+        },
+        {
+          "currency": "CNY",
+          "unit": "second",
+          "input": 0.00025,
+          "output": null,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Qwen-Audio-4-ASR-Streaming is a streaming model designed for real-time automatic speech recognition (ASR). It provides continuous, incremental transcriptions as audio is received, making it ideal for applications such as voice input, real-time subtitling, meetings, and customer service calls. The model supports a wide range of languages and Chinese dialects, and now includes an optional, on-demand real-time speaker diarization (speaker-attributed transcription) feature. Key capabilities include: 1. Streaming ASR: Delivers incremental text as audio is processed, perfect for scenarios requiring immediate, real-time transcription, such as voice input, live subtitling, or online transcription services. 2. Real-time Speaker Diarization: When enabled, the model identifies and labels each speaker during transcription, allowing for the organization of meeting, interview, or call content by individual speaker. When disabled, it provides standard, non-attributed streaming transcription. 3. Overlapping Speech Recognition: Capable of recognizing speech when multiple people speak simultaneously—useful for discussions involving interruptions or overlapping dialogue. 4. Multilingual and Dialect Support: Supports various languages and Chinese dialects; it can transcribe dialects in their original form or convert them into Standard Mandarin. 5. Custom Hotwords: Allows for the inclusion of specific business terminology—such as personal names, product names, or technical jargon—to improve the recognition of terms that might otherwise be misidentified. 6. Context-Aware Recognition: Leverages business context to help disambiguate homophones, technical terms, and entity names, ensuring the transcription is better tailored to the specific scenario. This update introduces the optional real-time speaker diarization feature: users can obtain speaker-attributed transcriptions during the streaming process whenever distinguishing between speakers is necessary, while standard streaming transcription remains available for use cases like voice input or live subtitling."
+    }
+  },
+  "sources": [
+    {
+      "title": "qwen-audio-4-asr-streaming 模型信息-大模型服务平台百炼(Model Studio)-阿里云帮助中心",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-audio-4-asr-streaming",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "qwen-audio-4-asr-streaming model information - Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-4-asr-streaming",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "模型上下架与更新 | 大模型服务平台百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "Newly released models - Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "模型调用价格 | 大模型服务平台百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "Model Studio model pricing | Alibaba Cloud",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "Qwen-Audio-ASR-Streaming real-time speech recognition WebSocket API reference - Alibaba Cloud Model Studio",
+      "url": "https://help.aliyun.com/en/model-studio/qwen-audio-asr-streaming-websocket-api",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "Qwen-Audio-ASR-Streaming Python SDK - Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-streaming-websocket-sdk-python",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "Qwen-Audio-ASR-Streaming server-side events - Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-streaming-server-events",
+      "retrieved_at": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "id": "qwen-audio-4-tts",
+  "object": "model",
+  "created": 1798588800,
+  "owned_by": "alibaba",
+  "name": "Qwen-Audio-4-TTS",
+  "category": "speech",
+  "weights": {
+    "status": "closed",
+    "license": null
+  },
+  "api": {
+    "types": [
+      "realtime",
+      "audio"
+    ],
+    "sdk": [
+      "dashscope"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_characters",
+      "input": 20,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "1M_characters",
+      "input": 140,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "streaming",
+    "voice_cloning",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-30",
+    "knowledge_cutoff": null,
+    "description": "Qwen-Audio-4-TTS 是面向多语言、高自然度语音生成场景打造的语音合成大模型，扩展了语言、中文方言和口音覆盖，并进一步增强了语音表达的可控性。模型支持音色与说话风格解耦，通过灵活组合不同音色与说话风格，实现更加丰富的语音表达。在声音复刻场景中，提供多种复刻模式，以满足不同的声音还原与表达需求。同时，模型支持时长、重音及更灵活的 FineTag 控制，可用于内容创作、有声书、播客和影视配音等语音生成场景。",
+    "docs": "https://help.aliyun.com/zh/model-studio/qwen-audio-4-tts",
+    "verified_at": "2026-12-31"
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "qwen-audio-4-tts",
+      "base_url": "https://{WorkspaceId}.ap-southeast-1.maas.aliyuncs.com",
+      "endpoints": {
+        "audio": "POST /api/v1/services/audio/tts/SpeechSynthesizer"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "alibaba",
+      "model": "qwen-audio-4-tts",
+      "base_url": "wss://{WorkspaceId}.ap-southeast-1.maas.aliyuncs.com",
+      "endpoints": {
+        "realtime": "WS /api-ws/v1/inference"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "alibaba",
+      "model": "qwen-audio-4-tts",
+      "base_url": "https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com",
+      "endpoints": {
+        "audio": "POST /api/v1/services/audio/tts/SpeechSynthesizer"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "USD",
+          "unit": "1M_characters",
+          "input": 19.7866,
+          "output": null,
+          "cache_read": null,
+          "cache_write": null
+        },
+        {
+          "currency": "CNY",
+          "unit": "1M_characters",
+          "input": 140,
+          "output": null,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    },
+    {
+      "id": "alibaba",
+      "model": "qwen-audio-4-tts",
+      "base_url": "wss://{WorkspaceId}.cn-beijing.maas.aliyuncs.com",
+      "endpoints": {
+        "realtime": "WS /api-ws/v1/inference"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "USD",
+          "unit": "1M_characters",
+          "input": 19.7866,
+          "output": null,
+          "cache_read": null,
+          "cache_write": null
+        },
+        {
+          "currency": "CNY",
+          "unit": "1M_characters",
+          "input": 140,
+          "output": null,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Qwen-Audio-4-TTS is a speech synthesis model for generating natural-sounding speech in multiple languages. It covers more languages, Chinese dialects, and accents and gives you finer control over speech delivery. You can control timbre and speaking style independently and combine them for a wider range of expression. Multiple voice cloning modes let you choose how closely to reproduce the original voice and how much to vary its delivery. You can also set the target duration, emphasize words, and use FineTag for more flexible control over speech. Use cases include content creation, audiobooks, podcasts, and dubbing for film and television."
+    }
+  },
+  "sources": [
+    {
+      "title": "qwen-audio-4-tts 模型信息-大模型服务平台百炼(Model Studio)-阿里云帮助中心",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-audio-4-tts",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "qwen-audio-4-tts - Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-4-tts",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "模型上下架与更新 | 大模型服务平台百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "Newly released models - Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "模型调用价格 | 大模型服务平台百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "Model Studio model pricing | Alibaba Cloud",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "Qwen-Audio-TTS HTTP API - Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "Qwen-Audio-TTS WebSocket API reference - Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-websocket-api",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "Qwen-Audio-TTS Python SDK - Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-websocket-sdk-python",
+      "retrieved_at": "2026-12-31"
+    }
+  ]
+}
