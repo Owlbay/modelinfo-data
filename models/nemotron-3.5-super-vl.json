@@ -53,7 +53,7 @@
     "knowledge_cutoff": null,
     "description": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4 is the quantized release of NVIDIA Nemotron 3.5 Super VL, a vision-language model for reasoning, coding, tool use, document understanding, and video understanding. It uses NVFP4 quantization to reduce memory requirements, with quantization-aware distillation from the BF16 model.\nThe model combines interleaved Mamba-2, Mixture-of-Experts (MoE), and attention layers with a C-RADIO vision encoder and a vision-language connector. It has 120B total parameters and 12B active parameters and supports context lengths up to 1M tokens. Multi-Token Prediction (MTP) enables native speculative decoding.",
     "docs": "https://build.nvidia.com/nvidia/nemotron-3.5-super-vl-120b-a12b/modelcard",
-    "verified_at": "2026-11-05"
+    "verified_at": "2026-12-31"
   },
   "providers": [
     {
@@ -64,6 +64,25 @@
         "chat": "POST /v1/chat/completions"
       },
       "reasoning_param": "reasoning_effort"
+    },
+    {
+      "id": "fireworks",
+      "model": "accounts/fireworks/models/nemotron-3p5-super-vl",
+      "base_url": "https://api.fireworks.ai/inference/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "input": 0.2,
+          "output": 0.5,
+          "cache_read": 0.04,
+          "cache_write": null
+        }
+      ]
     }
   ],
   "aliases": [
@@ -104,6 +123,21 @@
       "title": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16 模型卡 | Hugging Face",
       "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
       "retrieved_at": "2026-12-25"
+    },
+    {
+      "title": "NVIDIA Nemotron 3.5 Super VL API & Playground | Fireworks AI",
+      "url": "https://fireworks.ai/models/fireworks/nemotron-3p5-super-vl",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "Serverless pricing | Fireworks Docs",
+      "url": "https://docs.fireworks.ai/serverless/pricing.md",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "Vision models | Fireworks Docs",
+      "url": "https://docs.fireworks.ai/guides/querying-vision-language-models",
+      "retrieved_at": "2026-12-31"
     }
   ]
 }
