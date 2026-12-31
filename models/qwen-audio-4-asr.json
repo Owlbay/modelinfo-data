@@ -1,0 +1,269 @@
+{
+  "id": "qwen-audio-4-asr",
+  "object": "model",
+  "created": 1798588800,
+  "owned_by": "alibaba",
+  "name": "Qwen-Audio-4-ASR",
+  "category": "speech",
+  "weights": {
+    "status": "closed",
+    "license": null
+  },
+  "api": {
+    "types": [
+      "audio"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": 0.00003,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "input": 0.0002,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "price_details": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "amount": 0.00003,
+      "charge": "input",
+      "dimensions": {
+        "region": "international"
+      },
+      "billing_granularity": "second"
+    },
+    {
+      "currency": "USD",
+      "unit": "second",
+      "amount": 0.000028,
+      "charge": "input",
+      "dimensions": {
+        "region": "cn-beijing"
+      },
+      "billing_granularity": "second"
+    },
+    {
+      "currency": "USD",
+      "unit": "second",
+      "amount": 0.00003,
+      "charge": "input",
+      "dimensions": {
+        "region": "eu-central-1"
+      },
+      "billing_granularity": "second"
+    },
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "amount": 0.0002,
+      "charge": "input",
+      "dimensions": {
+        "region": "cn-beijing"
+      },
+      "billing_granularity": "second"
+    },
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "amount": 0.000219,
+      "charge": "input",
+      "dimensions": {
+        "region": "international"
+      },
+      "billing_granularity": "second"
+    },
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "amount": 0.000219,
+      "charge": "input",
+      "dimensions": {
+        "region": "eu-central-1"
+      },
+      "billing_granularity": "second"
+    }
+  ],
+  "features": [
+    "streaming",
+    "diarization",
+    "timestamps"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-30",
+    "knowledge_cutoff": null,
+    "description": "Qwen-Audio-4-ASR 是面向语音识别和分角色转写的音频语言模型，可将录音转换为文本，并输出与说话人对应的转写内容及时间信息，适用于多语言和复杂声学环境中的录音转写。核心能力如下：1.SDR 分角色识别：输出与说话人对应的转写文本和时间信息，保持跨轮次说话人标签一致，并支持短应答与重叠发言。2.多语言与方言识别：支持多语言、中文方言和语种混用，支持方言原文转写与方言转普通话。3.语种指令：支持不指定语种的自动识别，也可指定目标语种，引导模型输出对应的转写结果。4.复杂场景识别：覆盖噪声、远场、背景对话及多人声等复杂声学场景下的语音识别。5.行业实体与热词定制：支持人名、产品名和专业术语等业务实体识别，以及热词定制。6.上下文辅助识别：利用历史转写内容和业务上下文辅助识别同音词、专业术语与实体名称，保持连续对话中的实体表达一致。7.分角色转写：在转写结果中保留说话人、时间信息及重叠发言。8.业务适配：结合语种指令、热词和历史上下文，适配多语言录音与行业转写需求.",
+    "docs": "https://help.aliyun.com/zh/model-studio/qwen-audio-4-asr",
+    "verified_at": "2026-12-31"
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "qwen-audio-4-asr",
+      "base_url": "https://{WorkspaceId}.ap-southeast-1.maas.aliyuncs.com",
+      "endpoints": {
+        "audio": "POST /api/v1/services/aigc/multimodal-generation/generation"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "alibaba",
+      "model": "qwen-audio-4-asr",
+      "base_url": "https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com",
+      "endpoints": {
+        "audio": "POST /api/v1/services/aigc/multimodal-generation/generation"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "USD",
+          "unit": "second",
+          "input": 0.000028,
+          "output": null,
+          "cache_read": null,
+          "cache_write": null
+        },
+        {
+          "currency": "CNY",
+          "unit": "second",
+          "input": 0.0002,
+          "output": null,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    },
+    {
+      "id": "alibaba",
+      "model": "qwen-audio-4-asr",
+      "base_url": "https://{WorkspaceId}.eu-central-1.maas.aliyuncs.com",
+      "endpoints": {
+        "audio": "POST /api/v1/services/aigc/multimodal-generation/generation"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "USD",
+          "unit": "second",
+          "input": 0.00003,
+          "output": null,
+          "cache_read": null,
+          "cache_write": null
+        },
+        {
+          "currency": "CNY",
+          "unit": "second",
+          "input": 0.000219,
+          "output": null,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Qwen-Audio-4-ASR is an audio language model for speech recognition and speaker diarization. It transcribes recordings with speaker labels and timestamps, including multilingual recordings and speech captured in challenging acoustic conditions. Key capabilities: 1. Speaker diarization (SDR): The model associates each speaker’s words with timestamps and keeps speaker labels consistent across turns. It handles brief replies and overlapping speech. 2. Multiple languages and dialects: The model recognizes multiple languages, Chinese dialects, and code-switching. It can preserve dialect expressions or transcribe them in Mandarin. 3. Language instructions: The model detects the language automatically, or you can specify a target language to guide transcription. 4. Challenging acoustic conditions: The model recognizes speech in noisy environments, in far-field recordings, and in the presence of background conversations or multiple speakers. 5. Domain-specific entities and custom hotwords: The model recognizes names of people and products, as well as technical terms. You can customize hotwords for your domain. 6. Contextual speech recognition: Previous transcripts and domain context help the model distinguish homophones, recognize technical terms and entity names, and spell names consistently throughout a conversation. 7. Speaker-attributed transcripts: The transcript preserves speaker labels, timestamps, and overlapping speech. 8. Domain adaptation: Combine language instructions, hotwords, and conversation history to transcribe multilingual recordings and specialized content."
+    }
+  },
+  "sources": [
+    {
+      "title": "qwen-audio-4-asr 模型信息-大模型服务平台百炼(Model Studio)-阿里云帮助中心",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-audio-4-asr",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "qwen-audio-4-asr model information - Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-4-asr",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "模型上下架与更新 | 大模型服务平台百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "Newly released models - Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "模型调用价格 | 大模型服务平台百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "Model Studio model pricing | Alibaba Cloud",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "Qwen-Audio-ASR HTTP API | 大模型服务平台百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-audio-asr-http-api",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "Qwen-Audio-ASR HTTP API - Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "Non-real-time speech recognition - Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "限流 | 大模型服务平台百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/rate-limit",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "Rate limits | Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/rate-limit",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "非实时语音识别 | 大模型服务平台百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/non-realtime-speech-recognition-user-guide",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "Speech-to-text overview - Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/asr-model",
+      "retrieved_at": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "id": "qwen-audio-4-live",
+  "object": "model",
+  "created": 1798588800,
+  "owned_by": "alibaba",
+  "name": "Qwen-Audio-4-Live",
+  "category": "speech",
+  "weights": {
+    "status": "closed",
+    "license": null
+  },
+  "api": {
+    "types": [
+      "realtime"
+    ],
+    "sdk": [
+      "dashscope"
+    ]
+  },
+  "limits": {
+    "context": null,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "audio"
+    ],
+    "output": [
+      "text",
+      "audio"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "input": 0.00065,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "input": 0.003,
+      "output": null,
+      "cache_read": null,
+      "cache_write": null
+    }
+  ],
+  "price_details": [
+    {
+      "currency": "USD",
+      "unit": "second",
+      "amount": 0.00065,
+      "charge": "session",
+      "condition": "active",
+      "dimensions": {
+        "region": "international"
+      },
+      "service_tier": "realtime",
+      "billing_granularity": "second"
+    },
+    {
+      "currency": "USD",
+      "unit": "second",
+      "amount": 0.000325,
+      "charge": "session",
+      "condition": "standby",
+      "dimensions": {
+        "region": "international"
+      },
+      "service_tier": "realtime",
+      "billing_granularity": "second"
+    },
+    {
+      "currency": "USD",
+      "unit": "second",
+      "amount": 0.000424,
+      "charge": "session",
+      "condition": "active",
+      "dimensions": {
+        "region": "cn-beijing"
+      },
+      "service_tier": "realtime",
+      "billing_granularity": "second"
+    },
+    {
+      "currency": "USD",
+      "unit": "second",
+      "amount": 0.000212,
+      "charge": "session",
+      "condition": "standby",
+      "dimensions": {
+        "region": "cn-beijing"
+      },
+      "service_tier": "realtime",
+      "billing_granularity": "second"
+    },
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "amount": 0.003,
+      "charge": "session",
+      "condition": "active",
+      "dimensions": {
+        "region": "cn-beijing"
+      },
+      "service_tier": "realtime",
+      "billing_granularity": "second"
+    },
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "amount": 0.0015,
+      "charge": "session",
+      "condition": "standby",
+      "dimensions": {
+        "region": "cn-beijing"
+      },
+      "service_tier": "realtime",
+      "billing_granularity": "second"
+    },
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "amount": 0.00474,
+      "charge": "session",
+      "condition": "active",
+      "dimensions": {
+        "region": "international"
+      },
+      "service_tier": "realtime",
+      "billing_granularity": "second"
+    },
+    {
+      "currency": "CNY",
+      "unit": "second",
+      "amount": 0.00237,
+      "charge": "session",
+      "condition": "standby",
+      "dimensions": {
+        "region": "international"
+      },
+      "service_tier": "realtime",
+      "billing_granularity": "second"
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming",
+    "voice_cloning"
+  ],
+  "info": {
+    "status": "active",
+    "release_date": "2026-12-30",
+    "knowledge_cutoff": null,
+    "description": "千问实时语音模型服务（Qwen-Audio-4-Live）是新一代原生全双工语音交互模型服务，全面升级模型智能、低时延双工交互与 Agentic 任务执行能力，带来更聪明、更自然、更能办事的“边听边说、边聊边办”体验。模型进一步提升复杂问题理解、逻辑推理、多轮上下文理解及指令遵循能力，能够更准确地理解用户需求，处理复杂问题及多约束任务。同时，大幅降低接话时延，通过语义级话轮控制，结合上下文、语气及停顿，更准确地判断用户是在思考、附和、补充信息还是主动打断，并支持模型主动插话与双向打断，实现更流畅、更具主动性、更接近真人的实时交流。服务采用前台语音模型与后台推理模型协同的架构，进一步强化任务意图识别、执行决策与工具调用能力，支持前后台分别注册工具，实现任务智能分发与协同执行。简单任务由前台快速处理，复杂任务交由后台执行。任务执行期间，用户仍可持续交流，随时补充、修改或取消任务，模型将任务进展与执行结果自然融入对话。此外，服务进一步提升语音生成的自然度、稳定性与情感表现力，增强方言、唱歌、共情及角色扮演能力，支持多人语音交互，并引入 Standby 待机模式，降低长连接场景下的空闲推理开销，适用于个人智能助手、办公 Agent、智能座舱、具身智能、AI 硬件、客户服务、教育陪练及情感陪伴等场景。",
+    "docs": "https://help.aliyun.com/zh/model-studio/qwen-audio-4-live",
+    "verified_at": "2026-12-31"
+  },
+  "providers": [
+    {
+      "id": "alibaba",
+      "model": "qwen-audio-4-live",
+      "base_url": "wss://{WorkspaceId}.ap-southeast-1.maas.aliyuncs.com",
+      "endpoints": {
+        "realtime": "WS /api-ws/v1/live?model=qwen-audio-4-live"
+      },
+      "reasoning_param": null
+    },
+    {
+      "id": "alibaba",
+      "model": "qwen-audio-4-live",
+      "base_url": "wss://{WorkspaceId}.cn-beijing.maas.aliyuncs.com",
+      "endpoints": {
+        "realtime": "WS /api-ws/v1/live?model=qwen-audio-4-live"
+      },
+      "reasoning_param": null,
+      "prices": [
+        {
+          "currency": "USD",
+          "unit": "second",
+          "input": 0.000424,
+          "output": null,
+          "cache_read": null,
+          "cache_write": null
+        },
+        {
+          "currency": "CNY",
+          "unit": "second",
+          "input": 0.003,
+          "output": null,
+          "cache_read": null,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "en": {
+      "description": "Qwen-Audio-4-Live is a next-generation, natively full-duplex speech interaction model service that delivers significant advancements in model intelligence, low-latency full-duplex interaction, and agentic task execution. It enables smarter, more natural, and more capable voice experiences, allowing users to converse and accomplish tasks simultaneously. The model enhances complex query understanding, logical reasoning, multi-turn context comprehension, and instruction following, enabling it to better understand user intent and handle complex tasks involving multiple constraints. With significantly reduced response latency and semantic turn-taking control, the model leverages conversational context, intonation, and pauses to distinguish between hesitation, acknowledgment, additional input, and intentional interruptions. It also supports proactive interjections and bidirectional interruptions, enabling more fluid, responsive, and human-like conversations. The service adopts a collaborative architecture combining a foreground speech model with a background reasoning model. Enhanced intent recognition, execution planning, and tool-calling capabilities enable intelligent task routing and coordinated execution, with independent tool registration for foreground and background models. Simple tasks can be handled directly by the foreground model, while complex tasks are delegated to the background model. Users can continue the conversation and provide additional instructions, modify requests, or cancel tasks during execution. Task progress and results are seamlessly integrated into the ongoing conversation. Qwen-Audio-4-Live also improves speech naturalness, generation stability, and emotional expressiveness, with enhanced capabilities in dialects, singing, empathetic interaction, and role-playing. It supports multi-party voice interactions and introduces a Standby mode to reduce inference overhead during idle periods in persistent connections. The service is suitable for personal AI assistants, workplace agents, intelligent cockpits, embodied AI, AI-powered hardware, customer service, educational coaching, and emotional companionship."
+    }
+  },
+  "sources": [
+    {
+      "title": "qwen-audio-4-live-大模型服务平台百炼(Model Studio)-阿里云帮助中心",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-audio-4-live",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "qwen-audio-4-live - Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-4-live",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "模型上下架与更新 | 大模型服务平台百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "Newly released models - Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "模型调用价格 | 大模型服务平台百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "Model Studio model pricing | Alibaba Cloud",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "Qwen-Audio-Live WebSocket 接入 | 大模型服务平台百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-audio-live-websocket-access",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "Qwen-Audio-Live WebSocket access - Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-live-websocket-access",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "Qwen-Audio-Live - Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-live",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "Qwen-Audio-Live Python SDK - Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-live-python-sdk",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "限流 | 大模型服务平台百炼",
+      "url": "https://help.aliyun.com/zh/model-studio/rate-limit",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "Rate limits | Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/rate-limit",
+      "retrieved_at": "2026-12-31"
+    },
+    {
+      "title": "Qwen-Audio-Live API reference - Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-live-api-reference",
+      "retrieved_at": "2026-12-31"
+    }
+  ]
+}
