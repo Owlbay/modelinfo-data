@@ -1,0 +1,202 @@
+{
+  "id": "grok-5-beta",
+  "object": "model",
+  "created": null,
+  "owned_by": "xai",
+  "name": "Grok 5 Beta",
+  "category": "multimodal",
+  "weights": {
+    "status": "closed",
+    "license": null
+  },
+  "api": {
+    "types": [
+      "responses"
+    ],
+    "sdk": [
+      "@ai-sdk/xai",
+      "@grok/sdk",
+      "openai",
+      "xai-sdk"
+    ]
+  },
+  "limits": {
+    "context": 576000,
+    "input": null,
+    "output": 128000
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "medium",
+      "high",
+      "max"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 2,
+      "output": 6,
+      "cache_read": 0.2,
+      "cache_write": null
+    }
+  ],
+  "price_details": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "amount": 2,
+      "charge": "input",
+      "dimensions": {
+        "max_input_tokens": 255999
+      },
+      "service_tier": "standard",
+      "billing_granularity": "token"
+    },
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "amount": 6,
+      "charge": "output",
+      "dimensions": {
+        "max_input_tokens": 255999
+      },
+      "service_tier": "standard",
+      "billing_granularity": "token"
+    },
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "amount": 0.2,
+      "charge": "cache_read",
+      "dimensions": {
+        "max_input_tokens": 255999
+      },
+      "service_tier": "standard",
+      "billing_granularity": "token"
+    },
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "amount": 4,
+      "charge": "input",
+      "condition": "long_context",
+      "dimensions": {
+        "min_input_tokens": 256000
+      },
+      "service_tier": "standard",
+      "billing_granularity": "token"
+    },
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "amount": 12,
+      "charge": "output",
+      "condition": "long_context",
+      "dimensions": {
+        "min_input_tokens": 256000
+      },
+      "service_tier": "standard",
+      "billing_granularity": "token"
+    },
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "amount": 0.4,
+      "charge": "cache_read",
+      "condition": "long_context",
+      "dimensions": {
+        "min_input_tokens": 256000
+      },
+      "service_tier": "standard",
+      "billing_granularity": "token"
+    }
+  ],
+  "features": [
+    "tools",
+    "structured_output",
+    "streaming",
+    "caching",
+    "web_search",
+    "code_execution"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "SpaceX's frontier model for coding, agentic tasks, and knowledge work.",
+    "docs": "https://docs.x.ai/developers/models/grok-5-beta",
+    "verified_at": "2027-01-01"
+  },
+  "providers": [
+    {
+      "id": "xai",
+      "model": "grok-5-beta",
+      "base_url": "https://api.grok.com",
+      "endpoints": {
+        "responses": "POST /v1/responses"
+      },
+      "reasoning_param": "reasoning.effort"
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "SpaceX 的前沿模型，面向编程、智能体任务和知识工作。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Grok 5 Beta | SpaceXSI Docs",
+      "url": "https://docs.x.ai/developers/models/grok-5-beta",
+      "retrieved_at": "2027-01-01"
+    },
+    {
+      "title": "Models and Pricing | SpaceXSI Docs",
+      "url": "https://docs.x.ai/developers/models",
+      "retrieved_at": "2027-01-01"
+    },
+    {
+      "title": "Grok 5 Beta guide | SpaceXSI Docs",
+      "url": "https://docs.x.ai/developers/grok-5-beta",
+      "retrieved_at": "2027-01-01"
+    },
+    {
+      "title": "API Pricing | SpaceXSI Docs",
+      "url": "https://docs.x.ai/developers/pricing",
+      "retrieved_at": "2027-01-01"
+    },
+    {
+      "title": "Reasoning | SpaceXSI Docs",
+      "url": "https://docs.x.ai/developers/model-capabilities/text/reasoning",
+      "retrieved_at": "2027-01-01"
+    },
+    {
+      "title": "Streaming (supported by all models with text output capability) | SpaceXSI Docs",
+      "url": "https://docs.x.ai/developers/model-capabilities/text/streaming",
+      "retrieved_at": "2027-01-01"
+    },
+    {
+      "title": "API reference - REST API Reference | SpaceXSI Docs（Base URLs：Inference API 为 https://api.grok.com）",
+      "url": "https://docs.x.ai/developers/rest-api-reference/inference",
+      "retrieved_at": "2027-01-01"
+    },
+    {
+      "title": "Introducing Grok 5 | SpaceX Super Intelligence（Dec 31, 2026）",
+      "url": "https://x.ai/news/grok-5",
+      "retrieved_at": "2027-01-01"
+    }
+  ]
+}
