@@ -1,0 +1,169 @@
+{
+  "id": "agnes-3.1-pro",
+  "object": "model",
+  "created": null,
+  "owned_by": "agnes",
+  "name": "Agnes 3.1 Pro",
+  "category": "multimodal",
+  "weights": {
+    "status": "open",
+    "license": "Qwen Community License 1.0"
+  },
+  "api": {
+    "types": [
+      "chat",
+      "messages",
+      "responses"
+    ],
+    "sdk": [
+      "openai"
+    ]
+  },
+  "limits": {
+    "context": 1000000,
+    "input": null,
+    "output": 65536
+  },
+  "modalities": {
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": true,
+    "efforts": [
+      "low",
+      "medium",
+      "xhigh"
+    ]
+  },
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.15,
+      "output": 0.6,
+      "cache_read": 0.003,
+      "cache_write": null
+    },
+    {
+      "currency": "CNY",
+      "unit": "1M_tokens",
+      "input": 1,
+      "output": 4,
+      "cache_read": 0.02,
+      "cache_write": null
+    }
+  ],
+  "features": [
+    "tools",
+    "streaming",
+    "caching"
+  ],
+  "info": {
+    "status": "preview",
+    "release_date": null,
+    "knowledge_cutoff": null,
+    "description": "A complex-task agent model optimized for advanced productivity, scientific reasoning and long-horizon 3D coding.",
+    "docs": "https://agnes-ai.com/en/docs/agnes-31-pro",
+    "verified_at": "2027-01-01"
+  },
+  "providers": [
+    {
+      "id": "agnes",
+      "model": "agnes-3.1-pro",
+      "base_url": "https://apihub.agnes-ai.com/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "messages": "POST /messages",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": "thinking",
+      "reasoning_params": {
+        "messages": "thinking"
+      }
+    },
+    {
+      "id": "agnes",
+      "model": "agnes-3.1-pro",
+      "base_url": "https://api.agnes-ai.cn/v1",
+      "endpoints": {
+        "chat": "POST /chat/completions",
+        "messages": "POST /messages",
+        "responses": "POST /responses"
+      },
+      "reasoning_param": "thinking",
+      "reasoning_params": {
+        "messages": "thinking"
+      },
+      "prices": [
+        {
+          "currency": "CNY",
+          "unit": "1M_tokens",
+          "input": 1,
+          "output": 4,
+          "cache_read": 0.02,
+          "cache_write": null
+        }
+      ]
+    }
+  ],
+  "aliases": [],
+  "translations": {
+    "zh": {
+      "description": "复杂任务 Agent 模型，面向专业办公、科学推理和长程 3D 编程。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Agnes 3.1 Pro - Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/agnes-31-pro",
+      "retrieved_at": "2027-01-01"
+    },
+    {
+      "title": "Agnes 3.1 Pro（中国站）- Agnes-Ai Docs",
+      "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/agnes-31-pro",
+      "retrieved_at": "2027-01-01"
+    },
+    {
+      "title": "Model Pricing（取刊例价 List price，不取天使用户体验价）- Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/pricing",
+      "retrieved_at": "2027-01-01"
+    },
+    {
+      "title": "模型定价（中国站人民币刊例价）- Agnes-Ai Docs",
+      "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
+      "retrieved_at": "2027-01-01"
+    },
+    {
+      "title": "FAQs（国际站 Base URL）- Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/faqs",
+      "retrieved_at": "2027-01-01"
+    },
+    {
+      "title": "常见问题（中国站 Base URL）- Agnes-Ai Docs",
+      "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/faqs",
+      "retrieved_at": "2027-01-01"
+    },
+    {
+      "title": "Overview（API Compatibility：OpenAI 兼容）- Agnes-Ai Docs",
+      "url": "https://agnes-ai.com/en/docs/overview",
+      "retrieved_at": "2027-01-01"
+    },
+    {
+      "title": "Agnes-AI/Agnes-3.1-Pro 模型卡（开放权重、上下文 1,000,000）| Hugging Face",
+      "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro",
+      "retrieved_at": "2027-01-01"
+    },
+    {
+      "title": "Agnes-AI/Agnes-3.1-Pro LICENSE（标题 Qwen Community License 1.0）| Hugging Face",
+      "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro/raw/main/LICENSE",
+      "retrieved_at": "2027-01-01"
+    }
+  ]
+}
