@@ -18,7 +18,7 @@
   "limits": {
     "context": 1048576,
     "input": null,
-    "output": null
+    "output": 131072
   },
   "modalities": {
     "input": [
@@ -32,7 +32,16 @@
     "supported": null,
     "efforts": []
   },
-  "prices": [],
+  "prices": [
+    {
+      "currency": "USD",
+      "unit": "1M_tokens",
+      "input": 0.5,
+      "output": 2.5,
+      "cache_read": 0.05,
+      "cache_write": null
+    }
+  ],
   "features": [],
   "info": {
     "status": "active",
@@ -40,9 +49,19 @@
     "knowledge_cutoff": null,
     "description": "Today we are releasing River-1-Base, a 2.66-trillion-parameter open-weight foundation model that activates 52.8B parameters per token (50× sparsity) with a native 1M-token context. Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs at unprecedented training efficiency (57% MFU), River-1-Base outperforms base and post-trained models built with 2× to 10× more pretraining compute.",
     "docs": "https://river.ai/river-1-base",
-    "verified_at": "2026-12-31"
+    "verified_at": "2027-01-02"
   },
-  "providers": [],
+  "providers": [
+    {
+      "id": "river",
+      "model": "river/River-1-Base",
+      "base_url": "https://api.river.ai",
+      "endpoints": {
+        "completions": "POST /v1/completions"
+      },
+      "reasoning_param": null
+    }
+  ],
   "aliases": [
     "riverai-org/River-1-Base"
   ],
@@ -66,6 +85,21 @@
       "title": "River Open Model License Agreement（Effective Date: December 31, 2026）| Hugging Face",
       "url": "https://huggingface.co/riverai-org/River-1-Base/blob/main/LICENSE",
       "retrieved_at": "2027-01-01"
+    },
+    {
+      "title": "Models and pricing | River",
+      "url": "https://docs.river.ai/guides/inference-models/",
+      "retrieved_at": "2027-01-02"
+    },
+    {
+      "title": "Models and access | River",
+      "url": "https://docs.river.ai/guides/models/",
+      "retrieved_at": "2027-01-02"
+    },
+    {
+      "title": "Quickstart | River",
+      "url": "https://docs.river.ai/guides/inference/",
+      "retrieved_at": "2027-01-02"
     }
   ]
 }
