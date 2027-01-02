@@ -1,0 +1,72 @@
+{
+  "id": "neo-flash-base",
+  "object": "model",
+  "created": 1798761600,
+  "owned_by": "arcee",
+  "name": "Neo-Flash-Base",
+  "category": "text",
+  "weights": {
+    "status": "open",
+    "license": "OpenMDW License Agreement, version 1.1 (OpenMDW-1.1)"
+  },
+  "api": {
+    "types": [
+      "completions"
+    ],
+    "sdk": []
+  },
+  "limits": {
+    "context": 524288,
+    "input": null,
+    "output": null
+  },
+  "modalities": {
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ]
+  },
+  "reasoning": {
+    "supported": null,
+    "efforts": []
+  },
+  "prices": [],
+  "features": [],
+  "info": {
+    "status": "active",
+    "release_date": "2027-01-01",
+    "knowledge_cutoff": null,
+    "description": "Neo-Flash-Base is a looped transformer with 426B total parameters, 7.04B active parameters per single pass, and 13.19B weight activations per token when accounting for layer looping. The model was trained in approximately 19 days on 18 trillion tokens with layer looping enabled for the final 7.5 trillion tokens.",
+    "docs": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+    "verified_at": "2027-01-02"
+  },
+  "providers": [],
+  "aliases": [
+    "Neo-Flash-Base",
+    "arcee-ai/Neo-Flash-Base"
+  ],
+  "translations": {
+    "zh": {
+      "description": "Neo-Flash-Base 是一款循环 Transformer，总参数 4260 亿，单次前向激活 70.4 亿参数；计入层循环后，每个 Token 的权重激活为 131.9 亿。该模型在约 19 天内用 18 万亿 Token 训练完成，其中最后 7.5 万亿 Token 启用了层循环。"
+    }
+  },
+  "sources": [
+    {
+      "title": "Introducing Neo-Flash-Base & Neo-Lite-Base | Arcee AI Blog（2027-01-01）",
+      "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+      "retrieved_at": "2027-01-02"
+    },
+    {
+      "title": "arcee-ai/Neo-Flash-Base 模型卡（426B 总参数、单次前向激活 7.04B、上下文 524,288、纯文本补全基座）| Hugging Face",
+      "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+      "retrieved_at": "2027-01-02"
+    },
+    {
+      "title": "arcee-ai/Neo-Flash-Base LICENSE（OpenMDW License Agreement, version 1.1 (OpenMDW-1.1)）| Hugging Face",
+      "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/blob/main/LICENSE",
+      "retrieved_at": "2027-01-02"
+    }
+  ]
+}
